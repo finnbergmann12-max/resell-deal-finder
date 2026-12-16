@@ -17,7 +17,11 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 25
     steps:
-      - uses: actions/checkout@v4
+      # Eigener Checkout, weil dieses Repo das neue SHA-256-Format nutzt
+      - name: Code holen
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: git clone --depth 1 "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" .
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
