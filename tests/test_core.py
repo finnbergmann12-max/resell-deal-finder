@@ -2,8 +2,8 @@ import json
 from datetime import date, timedelta
 
 from finder import cart, learning, matching, scoring
-from finder.sources import ebay, mydealz
-from finder.sources.ebay import Sale
+from finder.sources import mydealz
+from finder.sources.ebay_api import Listing
 
 TODAY = date(2026, 12, 16)
 
@@ -23,19 +23,29 @@ def test_classify():
     assert matching.classify("Pokémon Plüsch Pikachu", cats) is None
 
 
-def mk(n, price, title="LEGO 10316 Bruchtal NEU OVP", start=1):
-    return [Sale(title, price + (i % 5) * 3, TODAY - timedelta(days=start + i)) for i in range(n)]
+def L(title, price, sold=None, age=None, i=[0]):
+    i[0] += 1
+    return Listing(str(i[0]), title, price, f"https://ebay.de/itm/{i[0]}", sold, age)
 
 
-def test_valuate_filters_and_stats():
+def test_filter_and_valuate():
     prod = matching.product("LEGO Icons 10316 Bruchtal", "lego")
-    sales = mk(20, 450) + [Sale("LEGO 10316 nur Anleitung", 10, TODAY), Sale("LEGO 10316 + 10305 Bundle", 900, TODAY),
-                           Sale("LEGO 10316 Bruchtal", 5, TODAY)]
-    v = scoring.valuate(sales, prod, TODAY, 60, active=10)
-    assert v["n"] == 21  # Anleitung und Bundle raus, 5-€-Ausreißer wird per MAD entfernt
-    assert 450 <= v["median"] <= 462
-    assert v["confidence"] > 0.6
-    assert v["days_to_sell"] < 30
+    ls = [L("LEGO 10316 Bruchtal NEU OVP", 440 + k * 4, sold=k % 3, age=30) for k in range(15)]
+    ls += [L("LEGO 10316 nur Anleitung", 10), L("LEGO 10316 + 10305 Bundle", 900), L("LEGO 10316 Bruchtal", 5),
+           L("LEGO 42143 Ferrari", 300)]
+    kept, _ = scoring.filter_listings(ls, prod)
+    assert len(kept) == 15
+    v = scoring.valuate(kept, 40, prod)
+    assert 440 <= v["median"] <= 500
+    assert v["sold_total"] == 15 and v["basis"] == "verkaufsgewichtet"
+    assert 0 < v["days_to_sell"] < 60 and v["confidence"] > 0.5
+
+
+def test_valuate_without_sales_uses_lower_quartile():
+    prod = matching.product("LEGO 10316", "lego")
+    kept, _ = scoring.filter_listings([L("LEGO 10316", 400 + k * 10) for k in range(8)], prod)
+    v = scoring.valuate(kept, 8, prod)
+    assert v["median"] < 420 and v["confidence"] < 0.5
 
 
 def test_profit_and_risk():
@@ -69,18 +79,11 @@ def test_amazon_cart():
     assert cart.checkout_link("https://www.mediamarkt.de/de/product/_lego-123.html")["type"] == "product"
 
 
-def test_ebay_parser():
-    html = """<h1 class="srp-controls__count-heading"><span>1.234</span> Ergebnisse</h1><ul class="srp-results">
-    <li class="s-card"><div class="s-card__title"><span>LEGO 10316 Bruchtal NEU</span></div>
-    <span class="s-card__caption">Verkauft  3. Dez 2026</span><span class="s-card__price">EUR 449,99</span>
-    <a href="https://www.ebay.de/itm/123?x=1">x</a></li>
-    <li class="s-item"><div class="s-item__title">Neues Angebot LEGO 10316</div><span class="s-item__price">429,00 €</span>
-    <span>Verkauft am 28. Nov. 2026</span></li></ul>"""
-    sales, count = ebay.parse_results(html)
-    assert count == 1234
-    assert [s.price for s in sales] == [449.99, 429.0]
-    assert sales[0].sold == date(2026, 12, 3) and sales[1].sold == date(2026, 11, 28)
-    assert sales[0].url == "https://www.ebay.de/itm/123"
+def test_mydealz_rss():
+    xml = """<rss xmlns:pepper="http://www.pepper.com/rss"><channel><item><title>LEGO 10316 Bruchtal für 299,99€</title>
+    <link>https://www.mydealz.de/deals/lego-10316-2851757</link><pepper:merchant name="Amazon" price="299,99€"/></item></channel></rss>"""
+    d = mydealz.parse_rss(xml)
+    assert d[0].id == "2851757" and d[0].price == 299.99 and d[0].merchant == "Amazon"
 
 
 def test_mydealz_parser():

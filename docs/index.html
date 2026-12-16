@@ -175,7 +175,7 @@ function card(d) {
   const link = d.checkout || {url: d.shop_url, label: "Zum Angebot", type: "product"};
   const channels = ok ? Object.values(d.channels).map(c => `<tr><td>${esc(c.label)}</td><td>${eur(c.sale)}</td><td>${eur(c.fees)}</td><td class="${c.profit >= 0 ? "pos" : "neg"}">${eur(c.profit)}</td><td>${pct(c.roi_pct)}</td></tr>`).join("") : "";
   const rparts = ok ? Object.entries(d.risk.parts).map(([k, x]) => `<div class="rrow"><span>${RLABEL[k] || k}</span><div class="bar"><i style="width:${x * 100}%;background:${x < .35 ? "var(--green)" : x < .6 ? "var(--yellow)" : "var(--red)"}"></i></div><span>${Math.round(x * 100)}</span></div>`).join("") : "";
-  const sales = (v.samples || []).map(s => `<div><span><a href="${esc(s.u)}" target="_blank" rel="noopener">${esc(s.t)}</a></span><span>${eur(s.p)} · ${s.d ? new Date(s.d).toLocaleDateString("de-DE", {day: "2-digit", month: "2-digit"}) : ""}</span></div>`).join("");
+  const sales = (v.samples || []).map(s => `<div><span><a href="${esc(s.u)}" target="_blank" rel="noopener">${esc(s.t)}</a></span><span>${eur(s.p)}${s.s != null ? ` · ${s.s}× verkauft in ${s.a} T.` : ""}</span></div>`).join("");
   return `<article class="card ${d.qualifies ? "hot" : ""} ${d.stale ? "stale" : ""}" id="deal-${d.id}">
     <div class="chead" data-toggle>
       <div class="thumb" style="${d.image ? `background-image:url('${esc(d.image)}')` : ""}"></div>
@@ -193,15 +193,15 @@ function card(d) {
     <div class="more">
       ${ok ? `<h4>Marktwert</h4>
       <div>${eur(d.resale)} <span class="sub">(typisch ${eur(d.resale_range[0])} – ${eur(d.resale_range[1])})</span></div>
-      <div class="sub">Aus ${v.n} passenden eBay-Verkäufen (neu) der letzten 60 Tage, gewichtet nach Aktualität · ${v.sold_per_30d} Verkäufe/30 Tage · ${v.active ?? "?"} aktive Angebote · Datensicherheit ${Math.round(v.confidence * 100)} %${d.calibration.price_factor !== 1 ? ` · Lernkorrektur ×${d.calibration.price_factor}` : ""}</div>
+      <div class="sub">Aus ${v.n} passenden eBay-Angeboten (neu, Deutschland) mit zusammen ${v.sold_total} Verkäufen, ${esc(v.basis)} · günstigstes Angebot ${eur(v.lowest)} · ca. ${v.sold_per_30d} Verkäufe/30 Tage · ${v.active ?? "?"} Angebote insgesamt · Datensicherheit ${Math.round(v.confidence * 100)} %${d.calibration.price_factor !== 1 ? ` · Lernkorrektur ×${d.calibration.price_factor}` : ""}</div>
       <h4>Gewinn je Kanal</h4>
       <table><tr><th>Kanal</th><th>Erlös</th><th>Gebühren</th><th>Gewinn</th><th>Rendite</th></tr>${channels}</table>
       <h4>Risiko ${d.risk.score}/100 · Erfolgschance ${Math.round(d.success_p * 100)} % (${esc(d.success_source)})</h4>
       ${rparts}
       ${d.risk.reasons.length ? `<ul class="reasons">${d.risk.reasons.map(r => `<li>${esc(r)}</li>`).join("")}</ul>` : ""}
       ${spark(d.history)}
-      <h4>Vergleichsverkäufe</h4><div class="sales">${sales || "<span class='sub'>keine</span>"}</div>` :
-      `<div class="sub">Zu wenige passende eBay-Verkäufe (${v.n || 0}), um einen fundierten Wert zu nennen. Lieber manuell prüfen.</div>`}
+      <h4>Vergleichsangebote auf eBay</h4><div class="sales">${sales || "<span class='sub'>keine</span>"}</div>` :
+      `<div class="sub">${esc(v.note || `Zu wenige passende eBay-Angebote (${v.n || 0}), um einen fundierten Wert zu nennen. Lieber manuell prüfen.`)}</div>`}
     </div>
     <div class="cfoot">
       <a class="btn primary" href="${esc(link.url)}" target="_blank" rel="noopener">${link.type === "cart" ? "🛒 In den Warenkorb" : "Zum Angebot"}</a>

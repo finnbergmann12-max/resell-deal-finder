@@ -6,7 +6,6 @@ import statistics
 from datetime import date
 
 from . import matching
-from .sources.ebay import Sale
 
 
 # ---------------------------------------------------------------- Marktwert
@@ -31,64 +30,67 @@ def _quantile(values: list[float], q: float) -> float:
     return s[lo] + (s[hi] - s[lo]) * (pos - lo)
 
 
-def valuate(sales: list[Sale], prod: dict, today: date, lookback_days: int = 60,
-            active: int | None = None, half_life: float = 21.0) -> dict:
-    """Robuster Marktwert aus verkauften, passenden Angeboten."""
+def filter_listings(listings: list, prod: dict) -> tuple[list, list[float]]:
+    """Nur Angebote behalten, die wirklich dasselbe Produkt sind."""
     min_sim = 1.0 if prod.get("strict") else 0.6
-    used, sims = [], []
-    for s in sales:
-        if not matching.listing_ok(s.title):
+    kept, sims = [], []
+    for l in listings:
+        if not matching.listing_ok(l.title):
             continue
-        sim = matching.similarity(prod["core"], s.title)
+        sim = matching.similarity(prod["core"], l.title)
         if sim < min_sim:
             continue
         if prod.get("strict"):
             # Bei Lego darf keine andere Setnummer im Titel stehen (Bundles, "passt zu ...")
-            others = {n for n in matching.LEGO_SET.findall(matching.norm(s.title)) if len(n) >= 5}
+            others = {n for n in matching.LEGO_SET.findall(matching.norm(l.title)) if len(n) >= 5}
             if others - set(prod["core"]):
                 continue
-        age = (today - s.sold).days if s.sold else lookback_days / 2
-        if age > lookback_days or age < 0:
-            continue
-        used.append((s, age))
+        kept.append(l)
         sims.append(sim)
+    if len(kept) >= 4:
+        # Ausreißer (Lots, Fantasiepreise, falsche Produkte) per MAD entfernen
+        prices = [l.price for l in kept]
+        med = statistics.median(prices)
+        mad = statistics.median([abs(p - med) for p in prices]) or med * 0.05
+        pairs = [(l, s) for l, s in zip(kept, sims) if abs(l.price - med) <= 3.5 * 1.4826 * mad]
+        kept, sims = [l for l, _ in pairs], [s for _, s in pairs]
+    return kept, sims
 
-    res = {"n": len(used), "n_raw": len(sales), "active": active}
-    if len(used) < 2:
+
+def valuate(listings: list, total_active: int, prod: dict) -> dict:
+    """Marktwert aus aktuellen eBay-Angeboten und deren echten Verkaufszahlen.
+
+    listings: gefilterte Angebote; die günstigsten davon tragen sold/age_days (Verkäufe und Alter).
+    Verkaufspreis = Preis gewichtet mit der Verkaufsrate je Angebot: Angebote, die oft verkaufen,
+    zeigen den Preis, den Käufer wirklich zahlen.
+    """
+    res = {"n": len(listings), "active": total_active}
+    if len(listings) < 3:
         res.update(median=None, confidence=0.0)
         return res
-
-    prices = [s.price for s, _ in used]
-    # Ausreißer (falsche Produkte, Lots, Spaßangebote) per MAD entfernen
-    med = statistics.median(prices)
-    mad = statistics.median([abs(p - med) for p in prices]) or med * 0.05
-    kept = [(s, a) for s, a in used if abs(s.price - med) <= 3.5 * 1.4826 * mad]
-    if len(kept) < 2:
-        kept = used
-    prices = [s.price for s, _ in kept]
-    weights = [0.5 ** (a / half_life) for _, a in kept]
-    wmed = _wmedian(prices, weights)
+    prices = [l.price for l in listings]
+    enriched = [l for l in listings if l.sold is not None and l.age_days]
+    rates = [(l.price, l.sold / max(l.age_days, 7)) for l in enriched if l.sold]
+    total_sold = sum(l.sold for l in enriched)
+    if rates and sum(r for _, r in rates) > 0:
+        value = _wmedian([p for p, _ in rates], [r for _, r in rates])
+        basis = "verkaufsgewichtet"
+    else:
+        value = _quantile(prices, 0.25) * 0.97
+        basis = "unteres Angebotsviertel (noch keine Verkaufszahlen)"
+    sold_per_day = sum(r for _, r in rates)
+    cheaper = sum(1 for p in prices if p <= value)
+    days = min(365.0, (cheaper + 1) / max(sold_per_day, 1 / 120))
     mean = statistics.fmean(prices)
     cv = statistics.pstdev(prices) / mean if mean else 1.0
-
-    recent = [s.price for s, a in kept if a <= 21]
-    older = [s.price for s, a in kept if a > 21]
-    trend = (statistics.median(recent) / statistics.median(older) - 1) if len(recent) >= 2 and len(older) >= 2 else 0.0
-
-    n = len(kept)
-    sold_per_day = n / lookback_days
-    if len(sales) >= 110:  # Seite voll: echte Verkaufsrate ist mindestens so hoch
-        sold_per_day *= 1.3
-    competing = (active or 0) / 2 + 1
-    days = min(365.0, competing / max(sold_per_day, 1 / 120))
-
-    conf = (1 - math.exp(-n / 8)) * max(0.0, 1 - cv / 0.6) * statistics.fmean(sims)
+    sold_factor = min(1.0, 0.5 + total_sold / 20)
+    conf = (1 - math.exp(-len(listings) / 8)) * max(0.0, 1 - cv / 0.6) * sold_factor
     res.update(
-        median=round(wmed, 2), p25=round(_quantile(prices, 0.25), 2), p75=round(_quantile(prices, 0.75), 2),
-        cv=round(cv, 3), trend=round(trend, 3), sold_per_30d=round(sold_per_day * 30, 1),
-        days_to_sell=round(days, 1), confidence=round(conf, 2),
-        samples=[{"t": s.title[:90], "p": s.price, "d": s.sold.isoformat() if s.sold else None, "u": s.url}
-                 for s, _ in sorted(kept, key=lambda x: x[1])[:8]],
+        median=round(value, 2), p25=round(_quantile(prices, 0.25), 2), p75=round(_quantile(prices, 0.75), 2),
+        lowest=round(min(prices), 2), cv=round(cv, 3), trend=0.0, sold_total=total_sold,
+        sold_per_30d=round(sold_per_day * 30, 1), days_to_sell=round(days, 1), confidence=round(conf, 2), basis=basis,
+        samples=[{"t": l.title[:90], "p": round(l.price, 2), "s": l.sold, "a": round(l.age_days or 0), "u": l.url}
+                 for l in sorted(enriched or listings, key=lambda x: x.price)[:8]],
     )
     return res
 

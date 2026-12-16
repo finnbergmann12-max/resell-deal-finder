@@ -11,7 +11,7 @@ from pathlib import Path
 import yaml
 
 from . import cart, http, learning, matching, notify, scoring
-from .sources import ebay, mydealz
+from .sources import ebay_api, mydealz
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
@@ -38,22 +38,43 @@ def dashboard_url() -> str:
     return ""
 
 
-def get_valuation(prod: dict, cat_cfg: dict, cfg: dict, cache: dict, now: float) -> dict:
+def market_value(prod: dict, cat_cfg: dict, enrich_top: int = 12) -> dict:
+    cat_id = cat_cfg.get("ebay_category", 0)
+    listings, total = ebay_api.search(prod["query"], cat_id)
+    kept, _ = scoring.filter_listings(listings, prod)
+    for l in sorted(kept, key=lambda x: x.price)[:enrich_top]:
+        try:
+            ebay_api.enrich(l)
+        except Exception as e:
+            print(f"  ! eBay-Details {l.id}: {e}")
+    val = scoring.valuate(kept, total, prod)
+    val["search_url"] = ebay_api.human_search_url(prod["query"], cat_id)
+    return val
+
+
+def get_valuation(prod: dict, cat_cfg: dict, cfg: dict, cache: dict, now: float, history: dict) -> dict:
+    if not ebay_api.enabled():
+        return {"n": 0, "median": None, "confidence": 0.0, "note": "eBay-API-Zugang fehlt (Secrets EBAY_CLIENT_ID/SECRET)",
+                "search_url": ebay_api.human_search_url(prod["query"], cat_cfg.get("ebay_category", 0))}
     c = cache.get(prod["key"])
     if c and now - c["ts"] < VAL_CACHE_HOURS * 3600:
         return c["val"]
-    sales, _, search_url = ebay.sold(prod["query"], cat_cfg.get("ebay_category", 0))
-    active = ebay.active_count(prod["query"], cat_cfg.get("ebay_category", 0)) if sales else None
-    val = scoring.valuate(sales, prod, ebay.today(), cfg["http"]["ebay_lookback_days"], active)
-    val["search_url"] = search_url
+    val = market_value(prod, cat_cfg)
+    # Trend: heutiger Wert gegen den Wert vor ca. 3 Wochen aus dem eigenen Verlauf
+    h = history.get(prod["key"], [])
+    if val.get("median") and h:
+        ref_day = (date.today() - timedelta(days=21)).isoformat()
+        older = [x for x in h if x[0] <= ref_day]
+        if older:
+            val["trend"] = round(val["median"] / older[-1][1] - 1, 3)
     cache[prod["key"]] = {"ts": now, "val": val}
     return val
 
 
-def evaluate(deal, cat: str, cfg: dict, model: dict, cache: dict, now: float) -> dict | None:
+def evaluate(deal, cat: str, cfg: dict, model: dict, cache: dict, now: float, history: dict) -> dict | None:
     cat_cfg = cfg["categories"][cat]
     prod = matching.product(deal.title, cat)
-    val = get_valuation(prod, cat_cfg, cfg, cache, now)
+    val = get_valuation(prod, cat_cfg, cfg, cache, now, history)
     out = {
         "id": deal.id, "title": deal.title, "category": cat, "category_label": cat_cfg["label"],
         "merchant": deal.merchant, "price": deal.price, "list_price": deal.list_price,
@@ -106,10 +127,11 @@ def backtest(predictions: list, cfg: dict, model: dict, now: float, limit: int =
     due = [p for p in predictions if not p.get("checked") and now - p["at"] > BACKTEST_DAYS * 86400][:limit]
     for p in due:
         cat_cfg = cfg["categories"].get(p["category"], {})
-        sales, _, _ = ebay.sold(p["product"]["query"], cat_cfg.get("ebay_category", 0))
-        val = scoring.valuate(sales, p["product"], ebay.today(), 21)
+        if not ebay_api.enabled():
+            return
+        val = market_value(p["product"], cat_cfg)
         p["checked"] = True
-        if val.get("median") and val["n"] >= 3:
+        if val.get("median") and val["n"] >= 3 and val.get("sold_total", 0) > 0:
             learning.add_price_obs(model, p["category"], p["raw_median"], val["median"], learning.W_AUTO)
             model["stats"]["auto_checks"] += 1
             p["actual"] = val["median"]
@@ -120,7 +142,7 @@ def push(d: dict, link: dict, dash: str) -> None:
     bp = d["channels"][d["best_channel"]]
     title = f"{d['category_label']}: +{bp['profit']:.0f} € ({bp['roi_pct']:.0f} %) · Risiko {d['risk']['label']}"
     msg = (f"{d['title'][:90]}\n{d['price']:.2f} € bei {d['merchant'] or 'Shop'} → Marktwert {d['resale']:.0f} €"
-           f" ({d['valuation']['n']} Verkäufe)\nVerkauf über {bp['label']}, ~{d['days_to_sell']:.0f} Tage")
+           f" ({d['valuation'].get('sold_total', 0)} eBay-Verkäufe)\nVerkauf über {bp['label']}, ~{d['days_to_sell']:.0f} Tage")
     actions = [{"action": "view", "label": "Warenkorb" if link["type"] == "cart" else "Zum Shop", "url": link["url"]}]
     if dash:
         actions.append({"action": "view", "label": "Details", "url": f"{dash}#deal-{d['id']}"})
@@ -163,7 +185,7 @@ def main() -> int:
     results = {}
     for d, cat in cands:
         try:
-            r = evaluate(d, cat, cfg, model, cache, now)
+            r = evaluate(d, cat, cfg, model, cache, now, history)
         except Exception as e:  # ein kaputter Deal soll den Scan nicht stoppen
             print(f"  ! {d.title[:60]}: {e}")
             continue

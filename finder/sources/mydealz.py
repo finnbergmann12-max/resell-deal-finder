@@ -133,18 +133,14 @@ def parse_rss(text: str) -> list[Deal]:
 
 
 def fetch_group(group: str) -> list[Deal]:
-    """Neueste Deals einer Gruppe. Erst HTML, dann RSS als Rückfallebene."""
-    r = http.get(f"{BASE}/gruppe/{group}", params={"sortBy": "new"})
-    deals = parse_group_html(r.text) if r is not None and r.ok else []
-    if not deals:
-        for url in (f"{BASE}/rss/gruppe/{group}", f"{BASE}/rss/groups/{group}"):
-            r = http.get(url)
-            if r is not None and r.ok and "<rss" in r.text[:500]:
-                deals = parse_rss(r.text)
-                if deals:
-                    break
+    """Neueste Deals einer Gruppe über den offiziellen RSS-Feed von mydealz."""
+    r = http.get(f"{BASE}/rss/gruppe/{group}")
+    deals = parse_rss(r.text) if r is not None and r.ok else []
     status = r.status_code if r is not None else "keine Antwort"
     print(f"  mydealz/{group}: {len(deals)} Deals (HTTP {status})")
+    if r is not None and r.ok and deals and all(d.price is None for d in deals):
+        i = r.text.find("<item>")
+        print("  ! Keine Preise erkannt, Beispiel:", r.text[i:i + 800].replace("\n", " "))
     return deals
 
 
