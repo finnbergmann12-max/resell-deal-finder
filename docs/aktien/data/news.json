@@ -1,10 +1,11 @@
 {
- "stand": "2026-12-16T21:28:36Z",
+ "stand": "2026-12-16T21:33:53Z",
  "meldungen": [
   {
    "key": "371fbadb7b5f97:NVDA",
    "ticker": "NVDA",
-   "titel": "Exclusive-Spacex Plans to Use TSMC to Manufac",
+   "titel": "Exklusiv: SpaceX plant Fertigung bei TSMC",
+   "titel_original": "Exclusive-Spacex Plans to Use TSMC to Manufac",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOeHFIZ0JudkUxeEtkMktMY0I1bHVHNHhuN0IyYllMSTIzaEVJcWhSY2d3SldLNmdsOXRNdGwxZGx1UGhrejBiV0dQTTByUlc5bVF4NDdkRzFWeUhBMkxsekx1d181b3AxeGdwem80UVctR0kwb2tPMkhudlNoZGNZaTV4Umdub2xTNzh6OUpabGR3eTh3bzFjRGd4TU94X2p2Zkk0M1pR?oc=5",
    "quelle": "Moomoo",
    "zeit": "2026-12-16T21:22:08Z",
@@ -15,18 +16,27 @@
    ],
    "stimmung": 0,
    "wichtigkeit": 1,
-   "zeitraum": "langfristig",
-   "kategorie": "Zulieferer",
-   "zusammenfassung": "Laut einem Exklusivbericht plant SpaceX, Chips bei TSMC fertigen zu lassen. Details fehlen, der Text ist abgeschnitten.",
-   "wirkung": "Mehr Nachfrage bei TSMC kann langfristig um Fertigungskapazität konkurrieren, die Nvidia benötigt. Der Effekt dürfte aber gering sein und ist unklar.",
-   "sicherheit": 0.4,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "SpaceX will laut Bericht Chips bei TSMC fertigen lassen. Details fehlen.",
+   "wirkung": "Zusätzliche Nachfrage bei TSMC könnte Kapazitäten minimal verknappen, für Nvidia praktisch ohne Kurswirkung.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
    "methode": "ki",
-   "gefunden": "2026-12-16T21:27:36Z"
+   "gefunden": "2026-12-16T21:30:43Z",
+   "reaktion": {
+    "start": 123.28,
+    "seit": 0.0
+   }
   },
   {
    "key": "f74c97a3110d48:AAPL",
    "ticker": "AAPL",
-   "titel": "Merry Chipmas — TSMC, Samsung, Micron cap off banner year with massive US investments",
+   "titel": "Frohe Chip-Weihnachten – TSMC, Samsung, Micron beenden Rekordjahr mit massiven US-Investitionen",
+   "titel_original": "Merry Chipmas — TSMC, Samsung, Micron cap off banner year with massive US investments",
    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQQVhOYWhfckc0ZHRTTkw0aUxtc2ZGNHpxTlhHOHBXekV6anZUZ2VPY3JYSVNwODNTTy1RZGZmbWhTT1k3dm95dmZaUjZCSGoxcFNkRkxhZ2JRdmNFVk96elV6cGNVZ21tSzlienp2LTAtWlNqMWJHUFRLczdlY3hBdk12TkZ4NEhZY2VnT1duUklmUEUyY0FuQ2F1bUIyLThwLUpKOVpOOUo1c3pEX3psanZNTkdXTmF3WlA4d2JtajZFeU1TQ1JDWDdtX2ZJWkRfa0FPdVdIUmpXdw?oc=5",
    "quelle": "The Register",
    "zeit": "2026-12-16T21:21:28Z",
@@ -40,17 +50,26 @@
    "stimmung": 0,
    "wichtigkeit": 1,
    "zeitraum": "langfristig",
-   "kategorie": "Zulieferer",
-   "zusammenfassung": "TSMC, Samsung und Micron beenden das Jahr mit großen Investitionen in den USA.",
-   "wirkung": "Mehr US-Fertigung kann Apples Lieferkette langfristig gegen Zölle absichern. Kurzfristig ist kaum eine Kurswirkung zu erwarten.",
-   "sicherheit": 0.5,
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "Überblick über große US-Investitionen von TSMC, Samsung und Micron in Chipfabriken.",
+   "wirkung": "Mehr US-Fertigung bei Apples Zulieferern kann langfristig Zollrisiken mindern. Für den Apple-Kurs kurzfristig kaum relevant.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
    "methode": "ki",
-   "gefunden": "2026-12-16T21:27:13Z"
+   "gefunden": "2026-12-16T21:30:16Z",
+   "reaktion": {
+    "start": 326.57,
+    "seit": 0.0
+   }
   },
   {
    "key": "f74c97a3110d48:NVDA",
    "ticker": "NVDA",
-   "titel": "Merry Chipmas — TSMC, Samsung, Micron cap off banner year with massive US investments",
+   "titel": "Frohe Chip-Weihnachten: TSMC, Samsung und Micron beschließen Rekordjahr mit massiven US-Investitionen",
+   "titel_original": "Merry Chipmas — TSMC, Samsung, Micron cap off banner year with massive US investments",
    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQQVhOYWhfckc0ZHRTTkw0aUxtc2ZGNHpxTlhHOHBXekV6anZUZ2VPY3JYSVNwODNTTy1RZGZmbWhTT1k3dm95dmZaUjZCSGoxcFNkRkxhZ2JRdmNFVk96elV6cGNVZ21tSzlienp2LTAtWlNqMWJHUFRLczdlY3hBdk12TkZ4NEhZY2VnT1duUklmUEUyY0FuQ2F1bUIyLThwLUpKOVpOOUo1c3pEX3psanZNTkdXTmF3WlA4d2JtajZFeU1TQ1JDWDdtX2ZJWkRfa0FPdVdIUmpXdw?oc=5",
    "quelle": "The Register",
    "zeit": "2026-12-16T21:21:28Z",
@@ -64,39 +83,55 @@
    "stimmung": 0,
    "wichtigkeit": 1,
    "zeitraum": "langfristig",
-   "kategorie": "Zulieferer",
-   "zusammenfassung": "Ein Jahresrückblick zu den großen US-Investitionen von TSMC, Samsung und Micron.",
-   "wirkung": "Mehr US-Fertigung bei Zulieferern kann Nvidias Lieferkette langfristig robuster machen. Kurzfristig ergibt sich kaum ein Kurseffekt.",
-   "sicherheit": 0.5,
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "Jahresrückblick über große US-Investitionen der Zulieferer TSMC, Samsung und Micron.",
+   "wirkung": "Mehr US-Fertigung stärkt langfristig die Lieferkette von Nvidia und mindert politische Risiken; kurzfristig keine Wirkung.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
    "methode": "ki",
-   "gefunden": "2026-12-16T21:27:36Z"
+   "gefunden": "2026-12-16T21:30:43Z",
+   "reaktion": {
+    "start": 123.28,
+    "seit": 0.0
+   }
   },
   {
    "key": "5668cef4cc4b2b:NVDA",
    "ticker": "NVDA",
-   "titel": "Nvidia Stock Is Having One of the Worst Quarters in Its History. Here's My Take on the Stock Now.",
+   "titel": "Nvidia-Aktie erlebt eines der schlechtesten Quartale ihrer Geschichte – meine Einschätzung",
+   "titel_original": "Nvidia Stock Is Having One of the Worst Quarters in Its History. Here's My Take on the Stock Now.",
    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRGd5ODFMWkt4Mzl6R3FjYnJSUHpkNzNOTXRsSHBreHdfN2tNanh6c1h4THBOX0VPcTdJZEhheGJDT1ZTUmtEYk9ONE00aE4yemFlYjlHZTVlclhJYmRDVVlaZy1iZm9US0I5emNaa3gzbUo3VGhia3lSQjRteDk0QmNVczI2Q285bTBibENhTW1aVk5ieUg3b2RyZEFjQnZvUnI2VGRtS3BNNC1haWktWFZBMDBzMnlFSFBhcldCOElSQUhBQXJTeGdHSXM4ekRHSVdiNw?oc=5",
    "quelle": "The Motley Fool",
    "zeit": "2026-12-16T21:19:01Z",
    "via": null,
    "via_name": null,
-   "knoten": [
-    "nvidia-datacenter"
-   ],
+   "knoten": [],
    "stimmung": 0,
    "wichtigkeit": 1,
    "zeitraum": "kurzfristig",
-   "kategorie": "Meinung",
-   "zusammenfassung": "Ein Motley-Fool-Kommentar dazu, dass die Nvidia-Aktie eines ihrer schwächsten Quartale erlebt.",
-   "wirkung": "Es handelt sich um einen Meinungsbeitrag ohne neue Fakten. Er bestätigt lediglich die schwache Kursphase.",
-   "sicherheit": 0.6,
+   "kategorie": "Markt",
+   "zusammenfassung": "Meinungsartikel zur schwachen Kursentwicklung von Nvidia im laufenden Quartal.",
+   "wirkung": "Kommentar ohne neue Fakten, keine eigene Kurswirkung.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
    "methode": "ki",
-   "gefunden": "2026-12-16T21:27:36Z"
+   "gefunden": "2026-12-16T21:30:43Z",
+   "reaktion": {
+    "start": 123.28,
+    "seit": 0.0
+   }
   },
   {
    "key": "fb65df3d906b17:AAPL",
    "ticker": "AAPL",
-   "titel": "TSMC to Invest $22.6 Billion in Texas Chip Hub; Shares Rise 5.48% Intraday",
+   "titel": "TSMC investiert 22,6 Milliarden Dollar in Chip-Standort Texas; Aktie steigt im Handelsverlauf um 5,48 %",
+   "titel_original": "TSMC to Invest $22.6 Billion in Texas Chip Hub; Shares Rise 5.48% Intraday",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1lNGZabTdLbmpNdjFZdXBVYU9IYjVvczJmYm5VMTZoYWhwWTRqckdzeTJJVlJ0dHNSdnk1eGNTazBxb28xYlIwRUg0d3NfYnJfWGZJUA?oc=5",
    "quelle": "bloomingbit",
    "zeit": "2026-12-16T21:16:39Z",
@@ -106,65 +141,92 @@
     "tsmc",
     "zoelle"
    ],
-   "stimmung": 1,
+   "stimmung": 0,
    "wichtigkeit": 2,
    "zeitraum": "langfristig",
-   "kategorie": "Zulieferer",
-   "zusammenfassung": "TSMC investiert 22,6 Mrd. Dollar in einen Chip-Standort in Texas, die TSMC-Aktie stieg um rund 5,5 %.",
-   "wirkung": "TSMC fertigt alle Apple-Chips. Mehr Fertigung in den USA verringert Apples Abhängigkeit von Taiwan und das Zollrisiko. Der Effekt tritt erst über Jahre ein und ist für Apples Kurs gering.",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "TSMC kündigt eine Investition von 22,6 Milliarden Dollar in Texas an, die TSMC-Aktie steigt deutlich.",
+   "wirkung": "TSMC fertigt alle Apple-Chips; mehr US-Kapazität verringert langfristig Abhängigkeit von Taiwan und Zollrisiken. Höhere US-Kosten könnten aber an Apple weitergegeben werden, daher Wirkung neutral.",
    "sicherheit": 0.55,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
    "methode": "ki",
-   "gefunden": "2026-12-16T21:27:13Z"
+   "gefunden": "2026-12-16T21:30:16Z",
+   "reaktion": {
+    "start": 326.57,
+    "seit": 0.0
+   }
   },
   {
    "key": "fb65df3d906b17:NVDA",
    "ticker": "NVDA",
-   "titel": "TSMC to Invest $22.6 Billion in Texas Chip Hub; Shares Rise 5.48% Intraday",
+   "titel": "TSMC investiert 22,6 Milliarden Dollar in Chip-Standort Texas; Aktie steigt im Handel um 5,48 %",
+   "titel_original": "TSMC to Invest $22.6 Billion in Texas Chip Hub; Shares Rise 5.48% Intraday",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1lNGZabTdLbmpNdjFZdXBVYU9IYjVvczJmYm5VMTZoYWhwWTRqckdzeTJJVlJ0dHNSdnk1eGNTazBxb28xYlIwRUg0d3NfYnJfWGZJUA?oc=5",
    "quelle": "bloomingbit",
    "zeit": "2026-12-16T21:16:39Z",
    "via": "tsmc",
    "via_name": "TSMC",
    "knoten": [
+    "exportverbot",
     "tsmc"
    ],
    "stimmung": 1,
    "wichtigkeit": 2,
    "zeitraum": "langfristig",
-   "kategorie": "Zulieferer",
-   "zusammenfassung": "TSMC will 22,6 Mrd. Dollar in einen Chip-Standort in Texas investieren, die TSMC-Aktie stieg daraufhin um rund 5,5 %.",
-   "wirkung": "Zusätzliche Kapazität, besonders in den USA, kann Nvidias Lieferengpässe und geopolitische Risiken langfristig mindern. Der direkte Kurseffekt auf Nvidia dürfte begrenzt sein.",
-   "sicherheit": 0.6,
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "TSMC kündigt eine Milliardeninvestition in Texas an, die Aktie legte deutlich zu.",
+   "wirkung": "Mehr US-Kapazität beim wichtigsten Fertiger kann Nvidias Lieferkette absichern und Zollrisiken mindern; direkte Kurswirkung gering.",
+   "sicherheit": 0.55,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
    "methode": "ki",
-   "gefunden": "2026-12-16T21:27:36Z"
+   "gefunden": "2026-12-16T21:30:43Z",
+   "reaktion": {
+    "start": 123.28,
+    "seit": 0.0
+   }
   },
   {
    "key": "d33fb6b015c5a6:SAP.DE",
    "ticker": "SAP.DE",
-   "titel": "Too big, and still failing? What the latest Microsoft outage reveals about cloud giants",
+   "titel": "Zu groß und trotzdem fehleranfällig? Was der jüngste Microsoft-Ausfall über Cloud-Riesen verrät",
+   "titel_original": "Too big, and still failing? What the latest Microsoft outage reveals about cloud giants",
    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPeHVrNHB6Z2xpUHI2MnBXSmx0ajV2eXJZU1duX0hYNGpURG1KYUtCQTlnRU8zdVFVVDk4M1haUE5icWx4OVhFVWdkWmZJQlA1Tjg4YnYydnMxT1J0b3BUamlBdUxqRF84NFlDdmJ4ZkcxSjE1Yjc0WmZlWWRnQ2NPSkxLQ0xkUjNFa2lhUG1XLUl2NlpzQUxKLURsT3lSRF9WZUxHWGxqRUhvMWlqN3Uya0tnZVdyVzhJNFZrRHlSYjV0cnMta2ppVG9R?oc=5",
    "quelle": "The London School of Economics and Political Science",
    "zeit": "2026-12-16T21:16:22Z",
    "via": "microsoft",
    "via_name": "Microsoft",
    "knoten": [
-    "microsoft",
-    "s4hana"
+    "microsoft"
    ],
    "stimmung": 0,
    "wichtigkeit": 1,
-   "zeitraum": "mittelfristig",
-   "kategorie": "Cloud/Infrastruktur",
-   "zusammenfassung": "Ein LSE-Beitrag diskutiert, was ein jüngster Microsoft-Ausfall über die Abhängigkeit von großen Cloud-Anbietern aussagt.",
-   "wirkung": "SAP betreibt Teile seiner Cloud auf Azure, daher betreffen Ausfallrisiken indirekt auch SAP-Kunden. Ein Kommentar ohne neue Fakten dürfte den Kurs aber kaum bewegen.",
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Ein Kommentar der LSE beleuchtet einen Microsoft-Cloud-Ausfall und die Abhängigkeit von großen Cloud-Anbietern.",
+   "wirkung": "SAP betreibt Cloud-Angebote teils auf Azure, ein Ausfall könnte indirekt Kunden betreffen. Es handelt sich um einen Meinungsbeitrag ohne konkrete Folgen für SAP, daher kaum Kurswirkung.",
    "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
    "methode": "ki",
-   "gefunden": "2026-12-16T21:27:54Z"
+   "gefunden": "2026-12-16T21:31:06Z",
+   "reaktion": {
+    "start": 179.08,
+    "seit": 0.0
+   }
   },
   {
    "key": "fba1158e200794:NVDA",
    "ticker": "NVDA",
-   "titel": "What Would Happen to Nvidia Stock If the Proposed Chip Security Act Passes",
+   "titel": "Was mit der Nvidia-Aktie passieren würde, wenn der geplante Chip Security Act verabschiedet wird",
+   "titel_original": "What Would Happen to Nvidia Stock If the Proposed Chip Security Act Passes",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPV1VzeE0zd0JEVTVzbFl5TW1UTllNZ0t2Q2E3blluc2g2bXlQenFtWlAzR3NvUkdscEFtNERvZVJ2a0NudGRVNXh3WktEZURsMkpKZW1Sd3NYM21kTTJ4WlBHLVFGQzA1bU1fcEtqdTJCbWNwX0lYQ092b2JPWjE4NEh2VVZZUklaOUh4Y1huMERfOWJWSVowRmNvOWZpMEI2SktfSC1jWUptNXJSTkdxTTJTZGFvOEhyb0E?oc=5",
    "quelle": "Barchart.com",
    "zeit": "2026-12-16T21:11:19Z",
@@ -178,17 +240,91 @@
    "stimmung": -1,
    "wichtigkeit": 2,
    "zeitraum": "mittelfristig",
-   "kategorie": "Regulierung",
-   "zusammenfassung": "Barchart analysiert, wie sich der geplante Chip Security Act auf Nvidia auswirken könnte. Das Gesetz sieht unter anderem Standortkontrollen für exportierte Chips vor.",
-   "wirkung": "Strengere Exportauflagen könnten das China-Geschäft weiter belasten und zusätzliche Kosten verursachen. Ob und in welcher Form das Gesetz beschlossen wird, ist offen.",
+   "kategorie": "Politik",
+   "zusammenfassung": "Analyse zu einem US-Gesetzentwurf, der Standortverfolgung und strengere Exportkontrollen für KI-Chips vorsieht.",
+   "wirkung": "Ein solches Gesetz könnte Exporte und das China-Geschäft weiter erschweren; ob es verabschiedet wird, ist offen.",
    "sicherheit": 0.5,
+   "erwartung": [
+    -1.0,
+    0.0
+   ],
    "methode": "ki",
-   "gefunden": "2026-12-16T21:27:36Z"
+   "gefunden": "2026-12-16T21:30:43Z",
+   "reaktion": {
+    "start": 123.28,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "178865e56da88f:NBIS",
+   "ticker": "NBIS",
+   "titel": "Nebius-Aktie steigt im Handelsverlauf um 10 %, bleibt unter wichtigem Widerstand",
+   "titel_original": "Nebius Group Shares Rise 10% Intraday, Stay Below Key Resistance",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBZcVJJVTNVLU5oM25KeV84MWlQOUJOU3N3dW9LUjUzNVV0bXJoem0tc05nR2ZNYmZIeVdlMjNiZ0RfcW1lbTVpUzVkbmFBWHhNLXNPVUhrY1ZzZw?oc=5",
+   "quelle": "www.tokenpost.com",
+   "zeit": "2026-12-16T21:09:37Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "nebius-cloud"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Die Nebius-Aktie legte im Tagesverlauf rund 10 % zu, blieb aber unter einer charttechnischen Widerstandsmarke.",
+   "wirkung": "Kurszettel ohne neuen Inhalt; der Anstieg ist bereits passiert. Kein zusätzlicher Effekt.",
+   "sicherheit": 0.8,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-16T21:32:27Z",
+   "reaktion": {
+    "start": 93.4,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "284d5016a2ed58:NBIS",
+   "ticker": "NBIS",
+   "titel": "CoreWeave, Nebius und SanDisk springen an, da 4,3-Mrd.-$-Kredit Finanzierungssorgen bei Neo-Clouds dämpft",
+   "titel_original": "CoreWeave, Nebius and SanDisk Jump as $4.3 Billion Loan Eases Financing Concerns for Neo Cloud",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQVWhFSWVPSEpqZHByUDdKVlhsSkFMT21qNmlGSG5SSlZrcTQ1cTBKdzZNaFBoNlpHSFFqaElQMXBaODlMZjN2TmhfWHBWRkl0UzE5c2xZdzV0UGUtNVhqYmV4QlU4ODFKT0diWXVDZTFIVk9vbFNSaTlIWVdUYlBENmZfenNyM05jbVJwV2t2YTA4T2VRRHlWeHd5emNPMnBrd2w5ZGdxeHFaMHNRT2tFRGlOVUt4R1FnT05pcm42Z2Noc3dpdUFfZGhJWGdIUExI?oc=5",
+   "quelle": "FXLeaders",
+   "zeit": "2026-12-16T21:09:32Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "coreweave",
+    "finanzierung",
+    "ki-boom",
+    "rz-ausbau"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Finanzierung",
+   "zusammenfassung": "Ein Kredit über 4,3 Mrd. $ für CoreWeave zeigt, dass Neo-Cloud-Anbieter weiter Zugang zu Fremdkapital haben; Nebius stieg mit.",
+   "wirkung": "Die Sorge um die Finanzierbarkeit des Rechenzentrumsausbaus ist ein zentraler Belastungsfaktor für Nebius; ein großer Kredit beim Konkurrenten senkt dieses Risiko für den ganzen Sektor. Der Effekt ist am Tag weitgehend eingepreist, Rückschläge bei dieser volatilen Aktie sind möglich.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -2.0,
+    4.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-16T21:32:27Z",
+   "reaktion": {
+    "start": 93.4,
+    "seit": 0.0
+   }
   },
   {
    "key": "fbd257449c27c2:NVDA",
    "ticker": "NVDA",
-   "titel": "Nvidia leads semiconductor stocks higher after China says Trump vowed to 'cooperate' in chip sector",
+   "titel": "Nvidia führt Chipwerte an, nachdem China erklärt, Trump habe Zusammenarbeit im Chipsektor zugesagt",
+   "titel_original": "Nvidia leads semiconductor stocks higher after China says Trump vowed to 'cooperate' in chip sector",
    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQNGVScm9UUmp0RV8xd2N0eV9ieGJvc0NLQU9fdXVqZmlQMnpvbS1Hbnp0R2VURFVqa3gzTm1KNlVXRk5zNG01SnFzTHBobnZ5U3NMdXhLRmc4ZG1qbHRmOTNiUm5JTzhOTElqZWhwNGh3c3lhSkNKXzRwZTFFbzBsS3BFd2d3VXcwNkcwSkJDdG1JX3pDMklpYUZ3T2FDNUYtMURjbk5KTXM2bTFsN0Z3cnVjYTJ4WlRjTmxVVlVQSG0teHlvWTBvMzcwYzJISEt2STZybQ?oc=5",
    "quelle": "Yahoo Finance",
    "zeit": "2026-12-16T21:05:16Z",
@@ -199,20 +335,60 @@
     "exportverbot",
     "nvidia-datacenter"
    ],
-   "stimmung": 2,
-   "wichtigkeit": 4,
+   "stimmung": 1,
+   "wichtigkeit": 3,
    "zeitraum": "kurzfristig",
-   "kategorie": "Politik/Export",
-   "zusammenfassung": "Nvidia führt Halbleiterwerte an, nachdem China erklärte, Trump habe Zusammenarbeit im Chipsektor zugesagt.",
-   "wirkung": "Eine Entspannung bei Exportregeln könnte Nvidia den China-Markt wieder stärker öffnen. Konkrete Regeländerungen sind aber noch offen, die Wirkung kann sich wieder abschwächen.",
-   "sicherheit": 0.7,
+   "kategorie": "Politik",
+   "zusammenfassung": "Laut China hat Trump eine Kooperation im Halbleiterbereich zugesagt; Chipaktien stiegen, angeführt von Nvidia.",
+   "wirkung": "Hoffnung auf gelockerte Exportregeln und besseren China-Zugang stützt den Kurs, ein Teil ist bereits eingepreist. Konkrete Zusagen fehlen, die Lage kann schnell kippen.",
+   "sicherheit": 0.55,
+   "erwartung": [
+    0.0,
+    3.0
+   ],
    "methode": "ki",
-   "gefunden": "2026-12-16T21:12:58Z"
+   "gefunden": "2026-12-16T21:30:43Z",
+   "reaktion": {
+    "start": 123.28,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "32554fbbca8dd0:NBIS",
+   "ticker": "NBIS",
+   "titel": "Nebius-Aktie im Fokus: Handel bei 94,13 $, plus 10 %",
+   "titel_original": "Nebius Group stock Analysis trades at $94.13, up 10%",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNjhQV2kxYnZQb2kzRnNWamVaMkhhWE92U2VWeVVSVVQzN3dfZG1vQmtCVHpCT0M0VlpPaGFyVndYNVZrd0ZzdmpMbjdERDE0ZzBwOXExQXI4OERhV3lkdFpsN3JVYXJpWklsUmlrZWJuX0liUWZTUDdSTjlKMmZmNGtJRWRPejA3cVdB?oc=5",
+   "quelle": "The Cryptonomist",
+   "zeit": "2026-12-16T21:04:43Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "nebius-cloud"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Kurzbericht über den Tagesanstieg der Nebius-Aktie auf 94,13 $.",
+   "wirkung": "Kurszettel ohne neue Information, kein eigener Effekt.",
+   "sicherheit": 0.85,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-16T21:32:27Z",
+   "reaktion": {
+    "start": 93.4,
+    "seit": 0.0
+   }
   },
   {
    "key": "a7f5fedf5e18d5:AAPL",
    "ticker": "AAPL",
-   "titel": "Tech Stocks Rebounded After Two Losing Sessions. Markets Gained.",
+   "titel": "Tech-Aktien erholen sich nach zwei Verlusttagen, Märkte im Plus",
+   "titel_original": "Tech Stocks Rebounded After Two Losing Sessions. Markets Gained.",
    "link": "https://www.ibtimes.com/us-markets-tech-rebound-micron-apple-memory-deal-3810984?.tsrc=rss",
    "quelle": "Yahoo Finance",
    "zeit": "2026-12-16T21:04:36Z",
@@ -223,16 +399,25 @@
    "wichtigkeit": 1,
    "zeitraum": "kurzfristig",
    "kategorie": "Markt",
-   "zusammenfassung": "Tech-Aktien erholten sich nach zwei Verlusttagen. Micron stieg nach einem Speicher-Deal mit Apple um fast 8 %.",
-   "wirkung": "Es handelt sich um einen Marktbericht. Den Deal profitiert vor allem Micron, für Apple ist der Effekt neutral bis leicht positiv.",
-   "sicherheit": 0.6,
+   "zusammenfassung": "Tech-Werte erholten sich; Micron stieg fast 8 % nach einem Speicherdeal mit Apple.",
+   "wirkung": "Marktbericht ohne neue Information zu Apple; der Deal wird in anderen Meldungen bewertet.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
    "methode": "ki",
-   "gefunden": "2026-12-16T21:27:13Z"
+   "gefunden": "2026-12-16T21:30:16Z",
+   "reaktion": {
+    "start": 326.57,
+    "seit": 0.0
+   }
   },
   {
    "key": "b7c048ea1bf2be:AAPL",
    "ticker": "AAPL",
-   "titel": "Samsung, TSMC Plan $155B Texas Chip Investment - Taiwan Semiconductor (NYSE:TSM)",
+   "titel": "Samsung und TSMC planen 155 Milliarden Dollar Chip-Investitionen in Texas",
+   "titel_original": "Samsung, TSMC Plan $155B Texas Chip Investment - Taiwan Semiconductor (NYSE:TSM)",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbzRtX2pZSEhROXdJdUJGaTBha2JwRzBkN1Y2dnFxNnE4c201MDVweGZWMDhJX284N0c5M2g1OFlnaXJGN3ljZ1RBUmNzVkdHWHVmODEycUpDQ0dlY3p4OXJTM1lFZm1raW1UMklPUVZzeHd5TnZMcUJwTnJnVUx6c092WldJeVBRcmJpZUV0NUl6WlpNQ1F3dEJBMVdxYTlRcERz?oc=5",
    "quelle": "Benzinga",
    "zeit": "2026-12-16T21:02:07Z",
@@ -244,19 +429,28 @@
     "zoelle"
    ],
    "stimmung": 0,
-   "wichtigkeit": 2,
+   "wichtigkeit": 1,
    "zeitraum": "langfristig",
-   "kategorie": "Zulieferer",
-   "zusammenfassung": "Samsung und TSMC planen laut Benzinga zusammen Chip-Investitionen von rund 155 Mrd. Dollar in Texas.",
-   "wirkung": "Mehr US-Fertigung bei TSMC kann Apples Lieferkette langfristig gegen Zölle und Taiwan-Risiken absichern. Ein kurzfristiger Kurseffekt bei Apple ist kaum zu erwarten, höhere US-Fertigungskosten könnten die Marge leicht belasten.",
-   "sicherheit": 0.5,
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "Samsung und TSMC planen zusammen Investitionen von 155 Milliarden Dollar in Texas.",
+   "wirkung": "Stärkt die US-Lieferkette für Apple langfristig, kurzfristig kein spürbarer Kurseffekt.",
+   "sicherheit": 0.55,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
    "methode": "ki",
-   "gefunden": "2026-12-16T21:12:36Z"
+   "gefunden": "2026-12-16T21:30:16Z",
+   "reaktion": {
+    "start": 326.57,
+    "seit": 0.0
+   }
   },
   {
    "key": "b7c048ea1bf2be:NVDA",
    "ticker": "NVDA",
-   "titel": "Samsung, TSMC Plan $155B Texas Chip Investment - Taiwan Semiconductor (NYSE:TSM)",
+   "titel": "Samsung und TSMC planen Chip-Investitionen von 155 Milliarden Dollar in Texas",
+   "titel_original": "Samsung, TSMC Plan $155B Texas Chip Investment - Taiwan Semiconductor (NYSE:TSM)",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbzRtX2pZSEhROXdJdUJGaTBha2JwRzBkN1Y2dnFxNnE4c201MDVweGZWMDhJX284N0c5M2g1OFlnaXJGN3ljZ1RBUmNzVkdHWHVmODEycUpDQ0dlY3p4OXJTM1lFZm1raW1UMklPUVZzeHd5TnZMcUJwTnJnVUx6c092WldJeVBRcmJpZUV0NUl6WlpNQ1F3dEJBMVdxYTlRcERz?oc=5",
    "quelle": "Benzinga",
    "zeit": "2026-12-16T21:02:07Z",
@@ -267,19 +461,28 @@
     "tsmc"
    ],
    "stimmung": 0,
-   "wichtigkeit": 2,
+   "wichtigkeit": 1,
    "zeitraum": "langfristig",
-   "kategorie": "Zulieferer",
-   "zusammenfassung": "Samsung und TSMC planen laut Bericht Investitionen von 155 Mrd. Dollar in Chipfabriken in Texas.",
-   "wirkung": "Mehr US-Fertigung könnte Nvidias Lieferkette langfristig gegenüber Taiwan-Risiken und Zöllen absichern. Kurzfristig kaum Kurseffekt.",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "Samsung und TSMC kündigen zusammen große Investitionen in Texas an.",
+   "wirkung": "Langfristig positiv für die Versorgungssicherheit, kurzfristig ohne Einfluss auf Nvidia.",
    "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
    "methode": "ki",
-   "gefunden": "2026-12-16T21:12:58Z"
+   "gefunden": "2026-12-16T21:30:43Z",
+   "reaktion": {
+    "start": 123.28,
+    "seit": 0.0
+   }
   },
   {
    "key": "13c30d1ab87777:TSLA",
    "ticker": "TSLA",
-   "titel": "Elon Musk Said He’d Buy ‘All of Their Chips.’ Now Samsung and TSMC Are Planning $156 Billion in Texas Investments",
+   "titel": "Elon Musk sagte, er kaufe 'alle ihre Chips'. Jetzt planen Samsung und TSMC Investitionen von 156 Milliarden Dollar in Texas",
+   "titel_original": "Elon Musk Said He’d Buy ‘All of Their Chips.’ Now Samsung and TSMC Are Planning $156 Billion in Texas Investments",
    "link": "https://www.benzinga.com/markets/prediction-markets/26/12/64231210/samsung-tsmc-texas-chip-investment?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
    "quelle": "Yahoo Finance",
    "zeit": "2026-12-16T21:02:07Z",
@@ -293,17 +496,26 @@
    "stimmung": 1,
    "wichtigkeit": 2,
    "zeitraum": "langfristig",
-   "kategorie": "Zulieferer/Chips",
-   "zusammenfassung": "Samsung und TSMC planen zusammen rund 156 Mrd. Dollar Investitionen in Texas, nachdem Musk angekündigt hatte, alle ihre Chips abzunehmen.",
-   "wirkung": "Mehr Chipkapazität in den USA könnte langfristig die Versorgung für FSD, Robotaxi und Optimus sichern. Kurzfristig ist kaum eine Kurswirkung zu erwarten, es gibt zudem hohe Investitionszusagen von Tesla selbst.",
-   "sicherheit": 0.5,
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "Samsung und TSMC kündigen große Investitionen in Chipfabriken in Texas an, nachdem Musk zugesagt hatte, alle verfügbaren Chips abzunehmen.",
+   "wirkung": "Mehr Chipkapazität in den USA kann langfristig die Versorgung für FSD, Robotaxi und Optimus sichern. Kurzfristig kaum kursrelevant, da die Fabriken erst in Jahren produzieren.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
    "methode": "ki",
-   "gefunden": "2026-12-16T21:13:57Z"
+   "gefunden": "2026-12-16T21:31:59Z",
+   "reaktion": {
+    "start": 363.56,
+    "seit": 0.0
+   }
   },
   {
    "key": "d149cce52e1e1e:NVDA",
    "ticker": "NVDA",
    "titel": "Nvidia Aktie: Erholung ohne Entwarnung",
+   "titel_original": "Nvidia Aktie: Erholung ohne Entwarnung",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9ZU2dMS2VubWUzVDNPamROd2RTQWVtdGQwQV82YkROR1cyMEd0cWlNTTRtRjUwVTJ2MjIteGwwWFR6Sm1WYVdoVzFCNWRjVml0Sl9hVk1qOVllc0NzS013YlhKWUhmQk5wVElQMkd3eVFISUdpYlhn?oc=5",
    "quelle": "AktienCheck.de",
    "zeit": "2026-12-16T21:02:06Z",
@@ -313,39 +525,90 @@
    "stimmung": 0,
    "wichtigkeit": 1,
    "zeitraum": "kurzfristig",
-   "kategorie": "Kursbericht",
-   "zusammenfassung": "Ein Kurskommentar beschreibt eine Erholung der Nvidia-Aktie, sieht aber noch keine Entwarnung.",
-   "wirkung": "Der Beitrag enthält keine neuen Informationen und ist reines Marktrauschen.",
-   "sicherheit": 0.6,
+   "kategorie": "Markt",
+   "zusammenfassung": "Kurzer Marktkommentar zur Kurserholung, die noch nicht als Trendwende gilt.",
+   "wirkung": "Keine neuen Fakten, keine eigene Wirkung.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
    "methode": "ki",
-   "gefunden": "2026-12-16T21:27:36Z"
+   "gefunden": "2026-12-16T21:30:43Z",
+   "reaktion": {
+    "start": 123.28,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "483cb083c68e94:QBTS",
+   "ticker": "QBTS",
+   "titel": "Mehr als dreimal der Quartalsumsatz: Was der Auftrag aus Connecticut für die D-Wave Quantum-Aktie bedeutet",
+   "titel_original": "Mehr als dreimal der Quartalsumsatz: Was der Auftrag aus Connecticut für die D-Wave Quantum-Aktie bedeutet",
+   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNTU1DQmdYY1l2V3VoSzhReTdHZWh0Rk03WTZHS3NTRnRtUkNSVkZveWhGdEx2d2RlVWxZZnEyS0FXUVBpaUM3UUtyZlFkSktrbkRLSVpQT3JPX2ZwdDhib09MaGJ1Q0VJQlUwZFg3eGJ3T1piT1p3STZGTzhDMmVqeE5xaGdlM29yckp2eTl2dEFxTkZJMFMwVE5keTdfVDdIWUh5X05yUkRqN29KRHJ3R0FiMGFDMjRFbjFud0JGU1M2UGp2WEhadlEzWTdWQ05fN0xPWVY2RDhZdkFSYkFTM0pGWkdRUDRWU0RKRzlHTTZjUEhlWXFtU3R0X1hYejZzUWc2eWFBNW94d1p3?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-16T21:02:00Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "dwave-gate",
+    "quanten-thema"
+   ],
+   "stimmung": 2,
+   "wichtigkeit": 4,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Auftrag",
+   "zusammenfassung": "D-Wave hat offenbar einen Auftrag aus Connecticut erhalten, der mehr als dem Dreifachen eines Quartalsumsatzes entspricht. Der Artikel ordnet den Auftrag für die Aktie ein.",
+   "wirkung": "Ein Auftrag dieser Größe ist für das umsatzschwache Unternehmen bedeutend und kann den Kurs stützen. Da die Meldung schon am Tag zuvor bekannt wurde und die Aktie bereits stieg, dürfte ein Teil eingepreist sein.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    2.0,
+    10.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-16T21:33:16Z",
+   "reaktion": {
+    "start": 8.69,
+    "seit": 0.0
+   }
   },
   {
    "key": "f06afec1c0801e:TSLA",
    "ticker": "TSLA",
    "titel": "BYD Aktie: Goldman sieht Branchengewinne sinken",
+   "titel_original": "BYD Aktie: Goldman sieht Branchengewinne sinken",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOT0doOVZFeG9oV3BaQ1FVX1JmcVllSFpBZFZ0SVNOMW01TF8zaHBDbmhrczc3SHZNN1BqN1F3MEJ4N0FOSXZJUTI3TzRFUnJQdzVQbFhGZEZncVAxVkFPY0YydzVScGVaRGh2NThoNVZZb2ZZS2VHM2Y1REluNkxDYzhPeUxWbEFMMHFGc3dSaE9sdnRiWE02NEZVNHNoYkk?oc=5",
    "quelle": "Börse Express",
    "zeit": "2026-12-16T21:01:05Z",
    "via": "byd",
    "via_name": "BYD",
    "knoten": [
-    "byd"
+    "byd",
+    "china"
    ],
    "stimmung": -1,
    "wichtigkeit": 2,
-   "zeitraum": "kurzfristig",
-   "kategorie": "Kurs",
-   "zusammenfassung": "BYD Aktie: Goldman sieht Branchengewinne sinken",
-   "wirkung": "Bericht über eine Kursbewegung, eher Folge als Ursache.",
-   "sicherheit": 0.3,
-   "methode": "regel",
-   "gefunden": "2026-12-16T21:03:31Z"
+   "zeitraum": "mittelfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Goldman Sachs erwartet sinkende Gewinne in der (chinesischen) Autobranche; Details fehlen.",
+   "wirkung": "Ein schwächerer Branchenausblick deutet auf anhaltenden Preiskampf in China hin, der auch Teslas Margen dort belasten kann. Ohne Details bleibt die Wirkung unsicher.",
+   "sicherheit": 0.4,
+   "erwartung": [
+    -1.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-16T21:31:59Z",
+   "reaktion": {
+    "start": 363.56,
+    "seit": 0.0
+   }
   },
   {
    "key": "f58ad7876c228a:NVDA",
    "ticker": "NVDA",
-   "titel": "‘The Robust Growth Continues in Q1 2027,’ Says Broadcom CEO Hock Tan. The Stock Just Rose 4%, Extending a 17% One-Week Rally",
+   "titel": "„Das starke Wachstum setzt sich im 1. Quartal 2027 fort“, sagt Broadcom-Chef Hock Tan; Aktie steigt um 4 % und baut Wochenrally auf 17 % aus",
+   "titel_original": "‘The Robust Growth Continues in Q1 2027,’ Says Broadcom CEO Hock Tan. The Stock Just Rose 4%, Extending a 17% One-Week Rally",
    "link": "https://247wallst.com/investing/2026/12/16/the-robust-growth-continues-in-q1-2027-says-broadcom-ceo-hock-tan-the-stock-just-rose-4-extending-a-17-one-week-rally/?.tsrc=rss",
    "quelle": "Yahoo Finance",
    "zeit": "2026-12-16T20:57:31Z",
@@ -354,276 +617,318 @@
    "knoten": [
     "alphabet",
     "broadcom",
-    "nvidia-datacenter"
+    "ki-boom"
    ],
    "stimmung": -1,
    "wichtigkeit": 2,
-   "zeitraum": "mittelfristig",
-   "kategorie": "Konkurrenz/Analysten",
-   "zusammenfassung": "Broadcom meldet robustes Wachstum, Bank of America stuft Broadcom statt Nvidia als Top-Chipwert ein.",
-   "wirkung": "Zeigt wachsende Konkurrenz durch Spezialchips (ASICs) und verschiebt Anlegerinteresse. Nvidias Geschäft wird dadurch nicht direkt geschwächt, das Sentiment aber leicht belastet.",
-   "sicherheit": 0.6,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Konkurrenz",
+   "zusammenfassung": "Broadcom meldet anhaltend starkes Wachstum, Bank of America bevorzugt nun Broadcom statt Nvidia als Top-Chipwert.",
+   "wirkung": "Die Herabstufung in der Favoritenliste und der Erfolg von Spezialchips können Kapital von Nvidia abziehen; gleichzeitig bestätigt Broadcoms Wachstum den anhaltenden KI-Boom.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -1.5,
+    0.5
+   ],
    "methode": "ki",
-   "gefunden": "2026-12-16T21:12:58Z"
+   "gefunden": "2026-12-16T21:30:43Z",
+   "reaktion": {
+    "start": 123.06,
+    "seit": 0.18
+   }
+  },
+  {
+   "key": "50c2ebcc75904c:NBIS",
+   "ticker": "NBIS",
+   "titel": "Nebius steigt um 9 % trotz Abstufung durch Baird und Kurszielsenkung von 200 $ auf 110 $ wegen Finanzierungssorgen für 2027",
+   "titel_original": "Nebius Jumps 9% Despite Baird Downgrading the AI Cloud Stock and Cutting Its Price Target to $110 From $200 Over 2027 Funding Worries",
+   "link": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxPYTVVMlBoMlZvT1NDREI0LTBPeHBLM0xKR1VHUVdzdTFJX3RTSW15MkdYZHlPS3ROZkQzUTJKN0VWNGhGZzYyTFg2VFZ4NEw3RWx6cUFYNVhVTGlEd0E0am00d251aHlsZWVlQ3ZfZkdORmhkSzlsdlBSSWZ0bzZ6VU1nZS1MRFJ1bWRrUlJ4TlFIVGcxREJ3UDlSYTNvUDBFd2xPQ3k1N25yaVpqTHEza0pja0RRVzRtTTNsb0xaMEJCQkc3WVpyeHIySTUxNFdVdEJIMlV6UmVaZktGVDFFajJjUHlMaEY4RERSRm1hRzRTWk52N0liZGY3MC1fZHRmelhxZGxsM05DUzlpcE1fTG4wNGY4NnBQQ1JiclpsSzhCUy0tbjVHTEkyYWFJTUZNamd4amlGZVgyczg?oc=5",
+   "quelle": "The Globe and Mail",
+   "zeit": "2026-12-16T20:56:58Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "finanzierung",
+    "nebius-cloud",
+    "rz-ausbau"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 3,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Baird stuft Nebius ab und halbiert das Kursziel fast auf 110 $, begründet mit Finanzierungsbedarf ab 2027. Die Aktie stieg dennoch dank Sektorstimmung.",
+   "wirkung": "Die Abstufung benennt das Kernrisiko Finanzierung und kann mittelfristig belasten, etwa bei künftigen Kapitalerhöhungen. Kurzfristig überlagert die positive Sektornachricht den Effekt; das Kursziel liegt zudem noch über dem aktuellen Kurs.",
+   "sicherheit": 0.55,
+   "erwartung": [
+    -5.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-16T21:32:27Z",
+   "reaktion": {
+    "start": 93.38,
+    "seit": 0.02
+   }
   },
   {
    "key": "dc1d795a623bba:AAPL",
    "ticker": "AAPL",
-   "titel": "Sandisk Surges 12% Alongside Micron's Rally on an $8.5 Billion Apple Memory Deal, Even as the Stock Sits 17% Below Where It Was a Month Ago",
+   "titel": "Sandisk steigt um 12 % parallel zur Micron-Rally nach 8,5-Milliarden-Dollar-Speicherdeal mit Apple",
+   "titel_original": "Sandisk Surges 12% Alongside Micron's Rally on an $8.5 Billion Apple Memory Deal, Even as the Stock Sits 17% Below Where It Was a Month Ago",
    "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPSkR3dndPdzBfYVk3Y1dfcnRuaXZHRG5NdkUzWHR1MktFYkJHVnRlSk9LQ3QwOTltWk5ibzlBWGpqekJodDZ3ZkdDQ24zZGlFdGhLNVFLdzRqb1lsUTVNbUNDdF9yWGFfZEIzSHpRSUNONDVwYS1PRHZUU1QwM2ZLd1NpYWlROUxGNU1NMW1Vb3k1MVlndlFHM0ZhOFlsNmVYVXNFX21hZ2lLbXdfS0lVT0o5UmkydHpYLWZ6ZElWcEt0M1ZJLWU5VHdrZ081SEp6M1lsRUpneE9pQmNiZGlLZzdBSU5waHJXOThwUlRfb1JVRHZOcXAyb2o0YmhKWlNrMTZ0d01IVEpDZw?oc=5",
    "quelle": "24/7 Wall St.",
    "zeit": "2026-12-16T20:56:00Z",
    "via": null,
    "via_name": null,
    "knoten": [],
-   "stimmung": 1,
-   "wichtigkeit": 2,
-   "zeitraum": "kurzfristig",
-   "kategorie": "Kurs",
-   "zusammenfassung": "Sandisk Surges 12% Alongside Micron's Rally on an $8.5 Billion Apple Memory Deal, Even as the Stock Sits 17% Below Where It Was a Month Ago",
-   "wirkung": "Bericht über eine Kursbewegung, eher Folge als Ursache.",
-   "sicherheit": 0.3,
-   "methode": "regel",
-   "gefunden": "2026-12-16T21:03:31Z"
-  },
-  {
-   "key": "3ab440431ac319:NVDA",
-   "ticker": "NVDA",
-   "titel": "Analyst Sees Microsoft Beginning Xbox Spin-Off in 2027 as Losses Mount",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE45SllMSXlOMlRzdDVrT2RHcUV4RFB1ZVphdXBfZDMxSHAwZzV5QW9YOUlDd0g0bmxqQ0lVdnE0dW9YQzA1MS1UeUFFTk5xTy1VcVJlZWZQeVVuYTR5V2hCRzFnUVZmLVd6T205LVZ5RUk2MU43UHc?oc=5",
-   "quelle": "BigGo Finance",
-   "zeit": "2026-12-16T20:55:00Z",
-   "via": "microsoft",
-   "via_name": "Microsoft",
-   "knoten": [
-    "microsoft"
-   ],
    "stimmung": 0,
    "wichtigkeit": 1,
    "zeitraum": "kurzfristig",
-   "kategorie": "Allgemein",
-   "zusammenfassung": "Analyst Sees Microsoft Beginning Xbox Spin-Off in 2027 as Losses Mount",
-   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
-   "sicherheit": 0.15,
-   "methode": "regel",
-   "gefunden": "2026-12-16T21:03:31Z"
-  },
-  {
-   "key": "3ab440431ac319:SAP.DE",
-   "ticker": "SAP.DE",
-   "titel": "Analyst Sees Microsoft Beginning Xbox Spin-Off in 2027 as Losses Mount",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE45SllMSXlOMlRzdDVrT2RHcUV4RFB1ZVphdXBfZDMxSHAwZzV5QW9YOUlDd0g0bmxqQ0lVdnE0dW9YQzA1MS1UeUFFTk5xTy1VcVJlZWZQeVVuYTR5V2hCRzFnUVZmLVd6T205LVZ5RUk2MU43UHc?oc=5",
-   "quelle": "BigGo Finance",
-   "zeit": "2026-12-16T20:55:00Z",
-   "via": "microsoft",
-   "via_name": "Microsoft",
-   "knoten": [
-    "microsoft"
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "Speicherwerte wie Sandisk profitieren vom Apple-Micron-Deal.",
+   "wirkung": "Betrifft vor allem die Speicherhersteller; für Apple keine zusätzliche Information.",
+   "sicherheit": 0.65,
+   "erwartung": [
+    0.0,
+    0.0
    ],
-   "stimmung": 0,
-   "wichtigkeit": 1,
-   "zeitraum": "kurzfristig",
-   "kategorie": "Allgemein",
-   "zusammenfassung": "Analyst Sees Microsoft Beginning Xbox Spin-Off in 2027 as Losses Mount",
-   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
-   "sicherheit": 0.15,
-   "methode": "regel",
-   "gefunden": "2026-12-16T21:03:31Z"
+   "methode": "ki",
+   "gefunden": "2026-12-16T21:30:16Z",
+   "reaktion": {
+    "start": 326.49,
+    "seit": 0.02
+   }
   },
   {
    "key": "67bb9da350a431:NVDA",
    "ticker": "NVDA",
-   "titel": "Anthropic Is in Talks to Borrow $17 Billion for Nvidia Chips. That’s Good News for Nvidia’s Cash Flow",
+   "titel": "Anthropic verhandelt über 17 Milliarden Dollar Kredit für Nvidia-Chips – gut für Nvidias Cashflow",
+   "titel_original": "Anthropic Is in Talks to Borrow $17 Billion for Nvidia Chips. That’s Good News for Nvidia’s Cash Flow",
    "link": "https://www.tikr.com/blog/anthropic-is-in-talks-to-borrow-17-billion-for-nvidia-chips-thats-good-news-for-nvidias-cash-flow?ref=yahoofinance&tlnk=yf-261216-qhrw8vc6&.tsrc=rss",
    "quelle": "Yahoo Finance",
    "zeit": "2026-12-16T20:45:30Z",
    "via": null,
    "via_name": null,
-   "knoten": [],
-   "stimmung": 0,
-   "wichtigkeit": 1,
-   "zeitraum": "kurzfristig",
-   "kategorie": "Allgemein",
-   "zusammenfassung": "Anthropic Is in Talks to Borrow $17 Billion for Nvidia Chips. That’s Good News for Nvidia’s Cash Flow",
-   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
-   "sicherheit": 0.15,
-   "methode": "regel",
-   "gefunden": "2026-12-16T21:03:31Z"
+   "knoten": [
+    "ki-boom",
+    "nvidia-datacenter"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Auftrag",
+   "zusammenfassung": "Anthropic führt laut Bericht frühe Gespräche über einen von Goldman Sachs, Apollo und Blackstone arrangierten Kredit von rund 17 Milliarden Dollar, um Nvidia-Chips zu kaufen.",
+   "wirkung": "Ein großer, fremdfinanzierter Auftrag würde Umsatz stützen, ohne dass Nvidia das Kreditrisiko trägt. Gespräche sind früh, Abschluss unsicher; Sorgen über schuldenfinanzierte KI-Ausgaben bleiben.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    2.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-16T21:30:43Z",
+   "reaktion": {
+    "start": 123.06,
+    "seit": 0.18
+   }
   },
   {
    "key": "fb7b288b7c5eb5:AAPL",
    "ticker": "AAPL",
-   "titel": "Apple Commits $8.5 Billion to Micron Memory Running Past 2030. The Bear Case Needed Prices to Fall in 2028",
+   "titel": "Apple verpflichtet sich zu 8,5 Milliarden Dollar für Micron-Speicher bis über 2030 hinaus",
+   "titel_original": "Apple Commits $8.5 Billion to Micron Memory Running Past 2030. The Bear Case Needed Prices to Fall in 2028",
    "link": "https://www.tikr.com/blog/apple-commits-8-5-billion-to-micron-memory-running-past-2030-the-bear-case-needed-prices-to-fall-in-2028?ref=yahoofinance&tlnk=yf-261216-grrgj84f&.tsrc=rss",
    "quelle": "Yahoo Finance",
    "zeit": "2026-12-16T20:44:30Z",
    "via": null,
    "via_name": null,
-   "knoten": [],
-   "stimmung": 0,
-   "wichtigkeit": 1,
-   "zeitraum": "kurzfristig",
-   "kategorie": "Allgemein",
-   "zusammenfassung": "Apple Commits $8.5 Billion to Micron Memory Running Past 2030. The Bear Case Needed Prices to Fall in 2028",
-   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
-   "sicherheit": 0.15,
-   "methode": "regel",
-   "gefunden": "2026-12-16T21:03:31Z"
-  },
-  {
-   "key": "b91f9dd3e23820:NVDA",
-   "ticker": "NVDA",
-   "titel": "Michael Burry Swapped His Last NVIDIA Puts for Long-Dated Calls. Today NVDA Stock Is Up 4%, Even as Burry Warns of an 'Extended Bear Market'",
-   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQbWZXeHlMYjdZMDYyS2c4cnV3NWFTcWp0cG83Z3VUSHdsbS1KRWItUkFGZl9EcFVIR21Yd1RweVpGRWNEUXdXQzRlQThuQVhKVEF4LTRodjZxbmdDRFcyclNleFo0cXBPck1vSkJzRkI0YTQwcTUzQ0JLWmtuUnZRb0R3MkIyZmZ5NnZ6dmR6NUJ5QkYtOHA3NUVEekM0SklLdGU5MGJvTjZJa2l3TVQ2ZWlscG0zSmN3NXdnSmZ5eE9qWGI1NXJ6TmFmQlkxd1dmUGtoSUt2RjJraXlURng5cEJTbzJyUFAwUVgwcnNfT0tnejNWbkhtdEhnOGlFUDB1S3E2cUhQa056OVE?oc=5",
-   "quelle": "24/7 Wall St.",
-   "zeit": "2026-12-16T20:40:00Z",
-   "via": null,
-   "via_name": null,
-   "knoten": [],
-   "stimmung": 0,
-   "wichtigkeit": 1,
-   "zeitraum": "kurzfristig",
-   "kategorie": "Allgemein",
-   "zusammenfassung": "Michael Burry Swapped His Last NVIDIA Puts for Long-Dated Calls. Today NVDA Stock Is Up 4%, Even as Burry Warns of an 'Extended Bear Market'",
-   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
-   "sicherheit": 0.15,
-   "methode": "regel",
-   "gefunden": "2026-12-16T21:03:31Z"
-  },
-  {
-   "key": "0d065ca62c16d5:NVDA",
-   "ticker": "NVDA",
-   "titel": "Rosen Law Firm Encourages SK hynix Inc. Investors to Inquire About Securities Class Action Investigation - SKHY",
-   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPc2JCSWhPRVZCYnBtYmxVek9IczR5R2dxbmtjNWRxLUpPVEFySjVXMDRVc19SdzdVRDljZ2JPcmZHQjJnWjlXYmVjSjZSdUlrdldpTnRlaXo2ektaZzRrbjFkVkNiODhrNmtGNTF1X0hJTWFTN01YQUEtWi16ZHZzQkNGSy1HQ29KZ1ItQzFWbVNWVDN1dV9HcnZTNG9URXl0UDBUUVdUaVl1clZpb1ZCU3FkajlWZnpTUkhVem4xeTBQbGY3VFFSTGxZcWVKZ0lPTEVuTTYwclVXTVBJb1MtUE9BMjNjQnBiby13YS1qWi13QTdpZ2w5T29n?oc=5",
-   "quelle": "PR Newswire",
-   "zeit": "2026-12-16T20:40:00Z",
-   "via": "sk-hynix",
-   "via_name": "SK Hynix",
    "knoten": [
-    "sk-hynix"
+    "iphone",
+    "qualcomm",
+    "zoelle"
    ],
-   "stimmung": -1,
-   "wichtigkeit": 3,
-   "zeitraum": "kurzfristig",
-   "kategorie": "Recht",
-   "zusammenfassung": "Rosen Law Firm Encourages SK hynix Inc. Investors to Inquire About Securities Class Action Investigation - SKHY",
-   "wirkung": "Rechtliche Risiken können Strafen oder Auflagen bedeuten.",
-   "sicherheit": 0.3,
-   "methode": "regel",
-   "gefunden": "2026-12-16T21:03:31Z"
-  },
-  {
-   "key": "dc9987a4d07e83:NVDA",
-   "ticker": "NVDA",
-   "titel": "The unfolding Jensen Huang scandal: a timeline",
-   "link": "https://finance.yahoo.com/technology/ai/articles/nvidia-ceo-jensen-huang-affair-170419585.html?.tsrc=rss",
-   "quelle": "Yahoo Finance",
-   "zeit": "2026-12-16T20:40:00Z",
-   "via": null,
-   "via_name": null,
-   "knoten": [
-    "jensen-huang"
+   "stimmung": 0,
+   "wichtigkeit": 2,
+   "zeitraum": "langfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "Apple kauft für rund 8,5 Milliarden Dollar US-gefertigten Micron-Speicher für eigene 5G-Modems, Lieferung ab 2028 bis nach 2030.",
+   "wirkung": "Sichert Versorgung und unterstützt die eigene Modementwicklung (Ersatz von Qualcomm) sowie US-Fertigung im Zollstreit. Für Apples Größe finanziell überschaubar, kurzfristig kaum kursrelevant.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -1.0,
+    1.0
    ],
-   "stimmung": -1,
-   "wichtigkeit": 4,
-   "zeitraum": "mittelfristig",
-   "kategorie": "Management",
-   "zusammenfassung": "Yahoo Finance aktualisiert eine Chronologie zum Skandal um CEO Jensen Huang, der zurückgetreten und anschließend wieder eingesetzt wurde.",
-   "wirkung": "Turbulenzen an der Unternehmensspitze erhöhen die Unsicherheit und könnten die aktuelle Kursschwäche mit erklären. Die Chronologie selbst bringt womöglich keine neuen Fakten, das Thema bleibt aber ein Risiko.",
-   "sicherheit": 0.5,
    "methode": "ki",
-   "gefunden": "2026-12-16T21:27:36Z"
+   "gefunden": "2026-12-16T21:30:16Z",
+   "reaktion": {
+    "start": 325.64,
+    "seit": 0.29
+   }
   },
   {
-   "key": "5bb1fd4dab36ed:TSLA",
-   "ticker": "TSLA",
-   "titel": "Off-Grid Power System Market Forecast to Grow from $8.06 Billion (2026) to $12.13 Billion by 2032, Profiling Schneider Electric, Tesla, SMA Solar & 21 Other Key Players",
-   "link": "https://finance.yahoo.com/energy/articles/off-grid-power-system-market-203800708.html?.tsrc=rss",
-   "quelle": "Yahoo Finance",
-   "zeit": "2026-12-16T20:38:00Z",
-   "via": null,
-   "via_name": null,
-   "knoten": [],
-   "stimmung": 0,
-   "wichtigkeit": 1,
-   "zeitraum": "kurzfristig",
-   "kategorie": "Allgemein",
-   "zusammenfassung": "Off-Grid Power System Market Forecast to Grow from $8.06 Billion (2026) to $12.13 Billion by 2032, Profiling Schneider Electric, Tesla, SMA Solar & 21 Other Key Players",
-   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
-   "sicherheit": 0.15,
-   "methode": "regel",
-   "gefunden": "2026-12-16T21:03:31Z"
-  },
-  {
-   "key": "38f8772c380c76:NVDA",
-   "ticker": "NVDA",
-   "titel": "Microsoft Was the One Stock Retirees Never Worried About. It Just Fell 23% in Six Weeks",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNT05fMGNlVWNJakVnb2d1RWotbVZIdTM1WnhJRW1kaUFpdFp4TER0NmhNN1dWQUx2a0RhaWk1TlBkdGxVSV9uQlJJRHN0YlhQcjlVU1U1QXp4ZGsyRlB0aUdlZ3Via2RHQnBSdC1JbVQxd3E1R05fVUNfZFhqWGVYNFRRMVZWNHRadlE2dy0wdmg4QnNQUGExZ3RwemRudnVXZ3AwcWNQQ1NzcEF3aTZMdlpleDd6VkNXWk9NRl9iRkRBclZHTllDbg?oc=5",
-   "quelle": "24/7 Wall St.",
-   "zeit": "2026-12-16T20:37:00Z",
-   "via": "microsoft",
-   "via_name": "Microsoft",
+   "key": "4bbcf62ba6e3e0:NBIS",
+   "ticker": "NBIS",
+   "titel": "Irrt Elon Musk bei CoreWeave? 4,3-Mrd.-$-Finanzierung widerlegt Skeptiker der KI-Infrastruktur",
+   "titel_original": "Is Elon Musk Wrong About CoreWeave? $4.3 Billion Financing Deal Challenges AI Infrastructure Skeptics",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORVdodFRndkgtXzZFNUFmamU3UHdOWWh2YkdVTnVVbDFDc1MweGdQVk1KdjJhbENCVmNnNEZiRG1tWTBOb0Y1aEF0UHhQX2FIajNydnQ0N2swMERqRGFjNGpFM3RzMG52Y3Y1RzN2ZGtzalRDQWFMNjdJVVpabEowSkV6enFBLVdlUmJ1czJ4RjZnM2xpUEozRGRfa1ZnRXVGYnFPQ195MFllOWxrU2c4Q2ZEejFJcmhZaS1WVWw1dndfaUhZVzNjSjAzQkNmZw?oc=5",
+   "quelle": "Rebellion Research",
+   "zeit": "2026-12-16T20:43:43Z",
+   "via": "coreweave",
+   "via_name": "CoreWeave",
    "knoten": [
-    "microsoft"
+    "coreweave",
+    "finanzierung",
+    "ki-boom"
    ],
-   "stimmung": 0,
-   "wichtigkeit": 1,
+   "stimmung": 1,
+   "wichtigkeit": 2,
    "zeitraum": "kurzfristig",
-   "kategorie": "Allgemein",
-   "zusammenfassung": "Microsoft Was the One Stock Retirees Never Worried About. It Just Fell 23% in Six Weeks",
-   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
-   "sicherheit": 0.15,
-   "methode": "regel",
-   "gefunden": "2026-12-16T21:03:31Z"
+   "kategorie": "Konkurrenz",
+   "zusammenfassung": "Kommentar zur 4,3-Mrd.-$-Finanzierung von CoreWeave als Gegenargument zu Skeptikern der KI-Infrastruktur.",
+   "wirkung": "Wiederholt die Kreditnachricht; stützt die Branchenstimmung, aber ohne neue Information. Kaum zusätzlicher Effekt.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-16T21:32:27Z",
+   "reaktion": {
+    "start": 93.0,
+    "seit": 0.43
+   }
   },
   {
    "key": "38f8772c380c76:SAP.DE",
    "ticker": "SAP.DE",
-   "titel": "Microsoft Was the One Stock Retirees Never Worried About. It Just Fell 23% in Six Weeks",
+   "titel": "Microsoft galt als sichere Aktie für Rentner – nun fiel sie in sechs Wochen um 23 %",
+   "titel_original": "Microsoft Was the One Stock Retirees Never Worried About. It Just Fell 23% in Six Weeks",
    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNT05fMGNlVWNJakVnb2d1RWotbVZIdTM1WnhJRW1kaUFpdFp4TER0NmhNN1dWQUx2a0RhaWk1TlBkdGxVSV9uQlJJRHN0YlhQcjlVU1U1QXp4ZGsyRlB0aUdlZ3Via2RHQnBSdC1JbVQxd3E1R05fVUNfZFhqWGVYNFRRMVZWNHRadlE2dy0wdmg4QnNQUGExZ3RwemRudnVXZ3AwcWNQQ1NzcEF3aTZMdlpleDd6VkNXWk9NRl9iRkRBclZHTllDbg?oc=5",
    "quelle": "24/7 Wall St.",
    "zeit": "2026-12-16T20:37:00Z",
    "via": "microsoft",
    "via_name": "Microsoft",
    "knoten": [
+    "ki-boom",
     "microsoft"
    ],
-   "stimmung": 0,
-   "wichtigkeit": 1,
+   "stimmung": -1,
+   "wichtigkeit": 2,
    "zeitraum": "kurzfristig",
-   "kategorie": "Allgemein",
-   "zusammenfassung": "Microsoft Was the One Stock Retirees Never Worried About. It Just Fell 23% in Six Weeks",
-   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
-   "sicherheit": 0.15,
-   "methode": "regel",
-   "gefunden": "2026-12-16T21:03:31Z"
+   "kategorie": "Markt",
+   "zusammenfassung": "Die Microsoft-Aktie ist innerhalb von sechs Wochen um 23 % gefallen.",
+   "wirkung": "Ein so starker Rückgang bei Microsoft deutet auf eine breitere Schwäche bei Software- und KI-Werten hin, die auch die Bewertung von SAP belasten kann. Der Zusammenhang ist indirekt und vermutlich schon teilweise eingepreist.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -1.5,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-16T21:31:06Z",
+   "reaktion": {
+    "start": 179.08,
+    "seit": 0.0
+   }
   },
   {
    "key": "f0214065c37057:TSLA",
    "ticker": "TSLA",
-   "titel": "'Says a Lot About Tesla's Confidence in FSD,' Futurum's Shay Boloor Says of Its Driverless Robotaxi Bid in California. The Stock Is Down 18% This Year",
+   "titel": "'Sagt viel über Teslas Vertrauen in FSD aus', meint Futurums Shay Boloor zum Antrag für fahrerlose Robotaxis in Kalifornien. Die Aktie liegt 18 % im Jahresminus",
+   "titel_original": "'Says a Lot About Tesla's Confidence in FSD,' Futurum's Shay Boloor Says of Its Driverless Robotaxi Bid in California. The Stock Is Down 18% This Year",
    "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPa3RtWjZyR1VFdHBtYmpldVlRempQaGx2MVBqbGFFX2NSNUJVOFZVN3o1SEFNNUs4TC1ia0lfTTZtbTI4Nmh1T0NnandxaGhsTm16d0VjNFFISllPMDBwajZFTWZ6cWFUaDZ3SW9lcXBYQjNpb3RleU55aVpwTGVaVzhMNnZpMWhvLXRNSDdqd0FUbHhieXByOF9TNEt4N3Zpaksydk1ZSUdTd3A3akFMbWJ0OVNGR1B0Zy1Nc0UwekhPX2FHQkV4b2l4MWZKMGdXU1VON0dNZ2xEcWpCbVZDLXpjVkQxemU3MkpxY2RVYVBsTkRWMzFkS01DOEZRcVl3TXkxV0ZGdVpFNUZhSFdBWm1FcWhuQQ?oc=5",
    "quelle": "24/7 Wall St.",
    "zeit": "2026-12-16T20:37:00Z",
    "via": null,
    "via_name": null,
    "knoten": [
-    "fsd"
+    "fsd",
+    "waymo"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "Tesla bemüht sich um eine Genehmigung für fahrerlose Robotaxis in Kalifornien; ein Analyst wertet das als Zeichen des Vertrauens in FSD.",
+   "wirkung": "Eine Genehmigung in Kalifornien wäre ein wichtiger Schritt im Wettbewerb mit Waymo; der Antrag selbst ist aber nur ein Zwischenschritt und teils bekannt.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    2.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-16T21:31:59Z",
+   "reaktion": {
+    "start": 364.92,
+    "seit": -0.37
+   }
+  },
+  {
+   "key": "38f8772c380c76:NBIS",
+   "ticker": "NBIS",
+   "titel": "Microsoft galt als sorgenfreie Rentner-Aktie – nun fiel sie in sechs Wochen um 23 %",
+   "titel_original": "Microsoft Was the One Stock Retirees Never Worried About. It Just Fell 23% in Six Weeks",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNT05fMGNlVWNJakVnb2d1RWotbVZIdTM1WnhJRW1kaUFpdFp4TER0NmhNN1dWQUx2a0RhaWk1TlBkdGxVSV9uQlJJRHN0YlhQcjlVU1U1QXp4ZGsyRlB0aUdlZ3Via2RHQnBSdC1JbVQxd3E1R05fVUNfZFhqWGVYNFRRMVZWNHRadlE2dy0wdmg4QnNQUGExZ3RwemRudnVXZ3AwcWNQQ1NzcEF3aTZMdlpleDd6VkNXWk9NRl9iRkRBclZHTllDbg?oc=5",
+   "quelle": "24/7 Wall St.",
+   "zeit": "2026-12-16T20:37:00Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "ki-boom",
+    "microsoft"
    ],
    "stimmung": 0,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Die Microsoft-Aktie hat in sechs Wochen rund 23 % verloren.",
+   "wirkung": "Ein starker Kursrückgang beim Großkunden könnte Fragen zu dessen KI-Investitionsbereitschaft aufwerfen; ein Risiko für den Nebius-Vertrag ist daraus aber nicht direkt ableitbar. Unklarer, eher geringer Effekt.",
+   "sicherheit": 0.45,
+   "erwartung": [
+    -1.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-16T21:32:27Z",
+   "reaktion": {
+    "start": 93.0,
+    "seit": 0.43
+   }
+  },
+  {
+   "key": "d7d990d237f979:NBIS",
+   "ticker": "NBIS",
+   "titel": "Warum steigt die CoreWeave-Aktie heute?",
+   "titel_original": "Why Is CoreWeave Stock Up Today?",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMTZKbENvb29DSmsta2wyZVJDZEs0VE1qMDBaZUVzOTE2RGR4X2JaeUhQb3llb3VZS1JxanN2bnNHa3o3cVNTZnFfQzNtMFA4WDYyWWZONlA5ZndiakZMYXBDQWFnQmg4Y21QWm5QTjZ0ejZxS2dRRXNydVVIaGlOWmxqTExEWktkcTVpZVZsU3ZVUTJvNktPdkNUYmZGeGo0b3pPQnNzTWpKclVYZTEtNGZR?oc=5",
+   "quelle": "Around Prague",
+   "zeit": "2026-12-16T20:34:20Z",
+   "via": "coreweave",
+   "via_name": "CoreWeave",
+   "knoten": [
+    "coreweave"
+   ],
+   "stimmung": 1,
    "wichtigkeit": 1,
    "zeitraum": "kurzfristig",
-   "kategorie": "Allgemein",
-   "zusammenfassung": "'Says a Lot About Tesla's Confidence in FSD,' Futurum's Shay Boloor Says of Its Driverless Robotaxi Bid in California. The Stock Is Down 18% This Year",
-   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
-   "sicherheit": 0.15,
-   "methode": "regel",
-   "gefunden": "2026-12-16T21:03:31Z"
+   "kategorie": "Konkurrenz",
+   "zusammenfassung": "Bericht über den Kursanstieg von CoreWeave, vermutlich wegen der Kreditfinanzierung.",
+   "wirkung": "Wiederholung der bereits bekannten Sektornachricht, kein eigener Effekt auf Nebius.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-16T21:32:27Z",
+   "reaktion": {
+    "start": 93.0,
+    "seit": 0.43
+   }
   },
   {
    "key": "ad0b272a339188:AAPL",
    "ticker": "AAPL",
-   "titel": "‘Lock In Committed Supply of a Critical Component,’ Says Dan Ives. Micron Just Jumped 8% on an $8.5 Billion Memory Deal With Apple",
+   "titel": "„Feste Versorgung mit einer kritischen Komponente sichern“, sagt Dan Ives – Micron springt nach 8,5-Milliarden-Deal mit Apple um 8 %",
+   "titel_original": "‘Lock In Committed Supply of a Critical Component,’ Says Dan Ives. Micron Just Jumped 8% on an $8.5 Billion Memory Deal With Apple",
    "link": "https://247wallst.com/investing/2026/12/16/lock-in-committed-supply-of-a-critical-component-says-dan-ives-micron-just-jumped-8-on-an-8-5-billion-memory-deal-with-apple/?.tsrc=rss",
    "quelle": "Yahoo Finance",
    "zeit": "2026-12-16T20:33:26Z",
@@ -632,171 +937,63 @@
    "knoten": [
     "iphone"
    ],
-   "stimmung": 1,
-   "wichtigkeit": 2,
-   "zeitraum": "kurzfristig",
-   "kategorie": "Kurs",
-   "zusammenfassung": "‘Lock In Committed Supply of a Critical Component,’ Says Dan Ives. Micron Just Jumped 8% on an $8.5 Billion Memory Deal With Apple",
-   "wirkung": "Bericht über eine Kursbewegung, eher Folge als Ursache.",
-   "sicherheit": 0.3,
-   "methode": "regel",
-   "gefunden": "2026-12-16T21:03:31Z"
-  },
-  {
-   "key": "f7022c7892bdf8:NVDA",
-   "ticker": "NVDA",
-   "titel": "Use this promo code to get Microsoft Office for life for $17",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOaUJHOUZzYmdSd18tN3dLcE5nMV9yU1UwQmJFNldrRk5INVpQTk4xM0NGSGUzU1F6TFpQaEw1Z2Vob0E5M0w3WVJBc0dpN3JjakFTZTU5RmJkSkdEN09iUTYxRE85alZCTWFObGtJQlZFYnQwRm1lRDhJVWdwTHRYaW5OYW81Y21xTUkzVjBNRHRkdjQ?oc=5",
-   "quelle": "Mashable",
-   "zeit": "2026-12-16T20:32:04Z",
-   "via": "microsoft",
-   "via_name": "Microsoft",
-   "knoten": [
-    "microsoft"
-   ],
-   "stimmung": 0,
-   "wichtigkeit": 1,
-   "zeitraum": "kurzfristig",
-   "kategorie": "Allgemein",
-   "zusammenfassung": "Use this promo code to get Microsoft Office for life for $17",
-   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
-   "sicherheit": 0.15,
-   "methode": "regel",
-   "gefunden": "2026-12-16T21:03:31Z"
-  },
-  {
-   "key": "f7022c7892bdf8:SAP.DE",
-   "ticker": "SAP.DE",
-   "titel": "Use this promo code to get Microsoft Office for life for $17",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOaUJHOUZzYmdSd18tN3dLcE5nMV9yU1UwQmJFNldrRk5INVpQTk4xM0NGSGUzU1F6TFpQaEw1Z2Vob0E5M0w3WVJBc0dpN3JjakFTZTU5RmJkSkdEN09iUTYxRE85alZCTWFObGtJQlZFYnQwRm1lRDhJVWdwTHRYaW5OYW81Y21xTUkzVjBNRHRkdjQ?oc=5",
-   "quelle": "Mashable",
-   "zeit": "2026-12-16T20:32:04Z",
-   "via": "microsoft",
-   "via_name": "Microsoft",
-   "knoten": [
-    "microsoft"
-   ],
-   "stimmung": 0,
-   "wichtigkeit": 1,
-   "zeitraum": "kurzfristig",
-   "kategorie": "Allgemein",
-   "zusammenfassung": "Use this promo code to get Microsoft Office for life for $17",
-   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
-   "sicherheit": 0.15,
-   "methode": "regel",
-   "gefunden": "2026-12-16T21:03:31Z"
-  },
-  {
-   "key": "c27568a2efca51:NVDA",
-   "ticker": "NVDA",
-   "titel": "Nvidia: When You Can Own The Best, No Need To Look Elsewhere (NASDAQ:NVDA)",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPY2JMOUkzSnI0ZTNpOTJSMEo4SC1uaUE0NzdMcy1jNTJQdlh2VndOZUJEOTJfaEdpaXkxUTN5M2pxdUJCbC0yNFEyLUpBZTR3WDNvX1FLLTFpUmpPdVZVR21hcjB3ZlJwVDJ4Z09jenNMYjVLU0pqVlpVZ3VMR09WNWd1aDdyUGFXV0huMnNYRjZzem9fRGtnMDJqUVd0MEZy?oc=5",
-   "quelle": "Seeking Alpha",
-   "zeit": "2026-12-16T20:26:34Z",
-   "via": null,
-   "via_name": null,
-   "knoten": [
-    "cuda",
-    "nvidia-datacenter"
-   ],
    "stimmung": 0,
    "wichtigkeit": 1,
    "zeitraum": "langfristig",
-   "kategorie": "Meinung",
-   "zusammenfassung": "Ein Seeking-Alpha-Autor sieht Nvidia als bestes Unternehmen der Branche.",
-   "wirkung": "Es handelt sich um eine positive Einzelmeinung ohne neue Fakten und mit kaum Kurswirkung.",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "Der Deal betrifft eine einzelne Micron-Fabrik, Lieferung erst ab 2028 und nicht den Hauptspeicher des iPhones.",
+   "wirkung": "Wiederholung des Deals mit Einordnung; kein zusätzlicher Kurseffekt für Apple zu erwarten.",
    "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
    "methode": "ki",
-   "gefunden": "2026-12-16T21:27:36Z"
+   "gefunden": "2026-12-16T21:30:16Z",
+   "reaktion": {
+    "start": 325.64,
+    "1h": null,
+    "seit": 0.29
+   }
   },
   {
    "key": "91c24f79bd4b76:TSLA",
    "ticker": "TSLA",
    "titel": "Tesla Aktie: Goldman sieht Europa als neue Umsatzquelle",
+   "titel_original": "Tesla Aktie: Goldman sieht Europa als neue Umsatzquelle",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRnJzXzJ0WVVlWUZpdFJiYXAtdDdxZFFtRTRuWVc2TGJHQWhSMFh1a05YM2hta0RKTmUzSFJ1TTNaZWJJSk1FTDI5S3VqR2J2WGR6ZWQyaFREMmNYeEwwMkRjNU02LWxka0NJZmh2MUJSOFBKV0xYazc0UlRQUEZVRk5PcDU0SzZIbDh6eVlrNFVzZw?oc=5",
    "quelle": "Finanztrends",
    "zeit": "2026-12-16T20:24:33Z",
    "via": null,
    "via_name": null,
-   "knoten": [],
-   "stimmung": 0,
-   "wichtigkeit": 1,
-   "zeitraum": "kurzfristig",
-   "kategorie": "Allgemein",
-   "zusammenfassung": "Tesla Aktie: Goldman sieht Europa als neue Umsatzquelle",
-   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
-   "sicherheit": 0.15,
-   "methode": "regel",
-   "gefunden": "2026-12-16T21:03:31Z"
-  },
-  {
-   "key": "b940255544e95b:NVDA",
-   "ticker": "NVDA",
-   "titel": "KI-Regulierung: Burnham will globale Regeln, die USA setzen auf wenig Aufsicht – was heißt das für Nvidia Aktie und KI-Aktien? Kommt der Manchester-Pakt?",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdkx3QlVlQzBGQXV0TW9vOHBFVUNzbURvUnZUNUUzYjh4by1oOXBZa0JMbUxhbW44RUZod1RNZ0VUN2RlYk94OHpEZVJrTEkzdHAxX0R0elNKN2stQXNhbVpEWXhLdU96RmQzdUcwQ1VmdEVobGxwZ041TnQ2YWZYZzE3MkthZmE0RXdKUDlWaEo3WklYeWc?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-16T20:23:26Z",
-   "via": null,
-   "via_name": null,
-   "knoten": [],
-   "stimmung": 0,
-   "wichtigkeit": 1,
-   "zeitraum": "kurzfristig",
-   "kategorie": "Allgemein",
-   "zusammenfassung": "KI-Regulierung: Burnham will globale Regeln, die USA setzen auf wenig Aufsicht – was heißt das für Nvidia Aktie und KI-Aktien? Kommt der Manchester-Pakt?",
-   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
-   "sicherheit": 0.15,
-   "methode": "regel",
-   "gefunden": "2026-12-16T21:03:31Z"
-  },
-  {
-   "key": "99b78b70354319:NVDA",
-   "ticker": "NVDA",
-   "titel": "Microsoft's Grok Setting Defaults to On Jan. 21. Admins, Decide Now",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE00QmxjVGVqaWRzU09uMzJoQXpodHIya2hnUDg2MWlfcG0xNWdlZ3lrQXgtcHFwbG9jaHNkb1V6MG9IS2htWmIzNVhwM0E5dEdrZnJXZUJuN3NnYmFFMWVEVHRuNllzMHdhd1NaN040U1l6VzFLMERpRTJvSnNTUQ?oc=5",
-   "quelle": "UC Today",
-   "zeit": "2026-12-16T20:20:06Z",
-   "via": "microsoft",
-   "via_name": "Microsoft",
    "knoten": [
-    "microsoft"
+    "fsd",
+    "tesla-autos"
    ],
-   "stimmung": 0,
-   "wichtigkeit": 1,
-   "zeitraum": "kurzfristig",
-   "kategorie": "Allgemein",
-   "zusammenfassung": "Microsoft's Grok Setting Defaults to On Jan. 21. Admins, Decide Now",
-   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
-   "sicherheit": 0.15,
-   "methode": "regel",
-   "gefunden": "2026-12-16T21:03:31Z"
-  },
-  {
-   "key": "99b78b70354319:SAP.DE",
-   "ticker": "SAP.DE",
-   "titel": "Microsoft's Grok Setting Defaults to On Jan. 21. Admins, Decide Now",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE00QmxjVGVqaWRzU09uMzJoQXpodHIya2hnUDg2MWlfcG0xNWdlZ3lrQXgtcHFwbG9jaHNkb1V6MG9IS2htWmIzNVhwM0E5dEdrZnJXZUJuN3NnYmFFMWVEVHRuNllzMHdhd1NaN040U1l6VzFLMERpRTJvSnNTUQ?oc=5",
-   "quelle": "UC Today",
-   "zeit": "2026-12-16T20:20:06Z",
-   "via": "microsoft",
-   "via_name": "Microsoft",
-   "knoten": [
-    "microsoft"
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Goldman Sachs sieht in Europa, vermutlich durch FSD-Zulassung, eine neue Umsatzquelle für Tesla.",
+   "wirkung": "Positive Analystenstimme kann leicht stützen; ohne Kursziel- oder Ratingänderung bleibt der Effekt begrenzt.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    1.5
    ],
-   "stimmung": 0,
-   "wichtigkeit": 1,
-   "zeitraum": "kurzfristig",
-   "kategorie": "Allgemein",
-   "zusammenfassung": "Microsoft's Grok Setting Defaults to On Jan. 21. Admins, Decide Now",
-   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
-   "sicherheit": 0.15,
-   "methode": "regel",
-   "gefunden": "2026-12-16T21:03:31Z"
+   "methode": "ki",
+   "gefunden": "2026-12-16T21:31:59Z",
+   "reaktion": {
+    "start": 367.035,
+    "1h": null,
+    "seit": -0.95
+   }
   },
   {
    "key": "681838db0d1861:AAPL",
    "ticker": "AAPL",
    "titel": "Micron jubelt, Apple nicht: Warum die Aktie trotz Chip-Deal nachgibt",
+   "titel_original": "Micron jubelt, Apple nicht: Warum die Aktie trotz Chip-Deal nachgibt",
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQTRlSWhucksxTTdocmczSDlsSkZSOGVoVF9kUVNGd3lNY2EzemNtV2YyUFJSU2FzUEkxSkRhUEFyNmNYSXc1QWhDSUx6TXAyUTNxOWhtSmY5RzF6Y1JxVFhnNHBfb0pCR2lmY0hrVzVVdHB3SThfTGt1OU92dzlWVTVPNkhVQ25pUDhySlloOU9kVTd0S0d1Nk9uU1JMTnh4?oc=5",
    "quelle": "AktienCheck.de",
    "zeit": "2026-12-16T20:19:53Z",
@@ -806,39 +1003,27 @@
    "stimmung": 0,
    "wichtigkeit": 1,
    "zeitraum": "kurzfristig",
-   "kategorie": "Allgemein",
-   "zusammenfassung": "Micron jubelt, Apple nicht: Warum die Aktie trotz Chip-Deal nachgibt",
-   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
-   "sicherheit": 0.15,
-   "methode": "regel",
-   "gefunden": "2026-12-16T21:03:31Z"
-  },
-  {
-   "key": "6ed5500494caed:NVDA",
-   "ticker": "NVDA",
-   "titel": "Jensen Huang’s alleged affair count rises, Nvidia stock falls",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAxaWdOQU9tZG85cWhUcXZCSkdoOGpUZERUX1ZqaWJvZk4zSjlMVjJ2YXNjY3cxM2FtWENaTk5FOHVIN1JIWTU5T3F4eXkybDNGU0ZEZUtCQ0RISkJUckZDZU83amwtdVU5M1NYb2kzemRnbGVabldSZ3ln?oc=5",
-   "quelle": "Mashable",
-   "zeit": "2026-12-16T20:17:57Z",
-   "via": null,
-   "via_name": null,
-   "knoten": [
-    "jensen-huang"
+   "kategorie": "Markt",
+   "zusammenfassung": "Apple-Aktie gab trotz des Micron-Deals leicht nach.",
+   "wirkung": "Beschreibt die bereits erfolgte Kursreaktion; ohne Inhalt keine neue Information.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    0.0
    ],
-   "stimmung": 0,
-   "wichtigkeit": 1,
-   "zeitraum": "kurzfristig",
-   "kategorie": "Allgemein",
-   "zusammenfassung": "Jensen Huang’s alleged affair count rises, Nvidia stock falls",
-   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
-   "sicherheit": 0.15,
-   "methode": "regel",
-   "gefunden": "2026-12-16T21:03:31Z"
+   "methode": "ki",
+   "gefunden": "2026-12-16T21:30:16Z",
+   "reaktion": {
+    "start": 326.58,
+    "1h": null,
+    "seit": -0.0
+   }
   },
   {
    "key": "1c282074ab6341:TSLA",
    "ticker": "TSLA",
-   "titel": "Tesla Is Down 19% This Year Even as Its Chair Kept Every Share From Her Final Option Exercise. What Will It Take to Get TSLA Stock Back to $475?",
+   "titel": "Tesla liegt 19 % im Jahresminus, obwohl die Verwaltungsratschefin alle Aktien aus ihrer letzten Optionsausübung behielt. Was braucht es für eine Rückkehr auf 475 Dollar?",
+   "titel_original": "Tesla Is Down 19% This Year Even as Its Chair Kept Every Share From Her Final Option Exercise. What Will It Take to Get TSLA Stock Back to $475?",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZGFnU3ZJTzZnLWhqT3paZzRuanRFcjkxUzZNMGVNb1RZVVFWU0phemRHU2V6U2lEQUJ0WHhVZ19JOEhibXlXS29yX3d2cFZMQWFYbUEzd1JVUjhxX0tqY21TaG9vd0UtQU5xdUU4c0duTE41Zk9FdGJFZm1xZ1FHXzJsRzluZmVZZTdYTnNPdS0ydkE?oc=5",
    "quelle": "Yahoo Finance",
    "zeit": "2026-12-16T20:17:47Z",
@@ -848,17 +1033,27 @@
    "stimmung": 0,
    "wichtigkeit": 1,
    "zeitraum": "kurzfristig",
-   "kategorie": "Allgemein",
-   "zusammenfassung": "Tesla Is Down 19% This Year Even as Its Chair Kept Every Share From Her Final Option Exercise. What Will It Take to Get TSLA Stock Back to $475?",
-   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
-   "sicherheit": 0.15,
-   "methode": "regel",
-   "gefunden": "2026-12-16T21:03:31Z"
+   "kategorie": "Management",
+   "zusammenfassung": "Kommentar über die Kursentwicklung und die Tatsache, dass Verwaltungsratschefin Robyn Denholm ihre Aktien aus einer Optionsausübung behielt.",
+   "wirkung": "Das Halten der Aktien ist ein leicht positives Signal, aber bereits bekannt und ohne neue Fakten; kaum Kurswirkung.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-16T21:31:59Z",
+   "reaktion": {
+    "start": 367.035,
+    "1h": null,
+    "seit": -0.95
+   }
   },
   {
    "key": "d1dc60b6da9218:AAPL",
    "ticker": "AAPL",
-   "titel": "/C O R R E C T I O N - LG Electronics USA/",
+   "titel": "Korrektur – LG Electronics USA: Preise für Smart-Home-Zubehör der Apple Home Collection",
+   "titel_original": "/C O R R E C T I O N - LG Electronics USA/",
    "link": "https://finance.yahoo.com/technology/articles/c-o-r-r-e-201600081.html?.tsrc=rss",
    "quelle": "Yahoo Finance",
    "zeit": "2026-12-16T20:16:00Z",
@@ -867,129 +1062,62 @@
    "knoten": [],
    "stimmung": 0,
    "wichtigkeit": 1,
-   "zeitraum": "kurzfristig",
-   "kategorie": "Allgemein",
-   "zusammenfassung": "/C O R R E C T I O N - LG Electronics USA/",
-   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
-   "sicherheit": 0.15,
-   "methode": "regel",
-   "gefunden": "2026-12-16T21:03:31Z"
-  },
-  {
-   "key": "ce11d33b248567:NVDA",
-   "ticker": "NVDA",
-   "titel": "Nvidia shareholders face their next big test on Dec. 17",
-   "link": "https://www.thestreet.com/investing/stocks/nvidia-shareholders-face-their-next-big-test-on-dec-17?.tsrc=rss",
-   "quelle": "Yahoo Finance",
-   "zeit": "2026-12-16T20:13:00Z",
-   "via": null,
-   "via_name": null,
-   "knoten": [],
-   "stimmung": 0,
-   "wichtigkeit": 1,
-   "zeitraum": "kurzfristig",
-   "kategorie": "Allgemein",
-   "zusammenfassung": "Nvidia shareholders face their next big test on Dec. 17",
-   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
-   "sicherheit": 0.15,
-   "methode": "regel",
-   "gefunden": "2026-12-16T21:03:31Z"
-  },
-  {
-   "key": "18aa6bd9b13cf4:NVDA",
-   "ticker": "NVDA",
-   "titel": "SK hynix Keeps Sliding: Why J.P. Morgan Sees 37% Upside Even If Memory Prices Fall in 2028",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVmw2MHNKeTd2TXdrSC1YUmI0UXFYa3gyQmY0REJnd0VXd3c0U284Y1FtNmVaSUR4ck5YWjZjRGdSWEUwM0VTUnBWV1oydG5kc1lCYm1lV2EtTzYxcUhaRTZPYTNNZEdrZklxTkgzY3Z5aFk0VWpsMXc4WTVEWlJoQXIyM3UzRlJVbktSY21lYmI0aXAyUnlzWlpkMEthcE1fcUVfbEpIVGRtR2pTRC1MRVZmMFg?oc=5",
-   "quelle": "TIKR.com",
-   "zeit": "2026-12-16T20:12:01Z",
-   "via": "sk-hynix",
-   "via_name": "SK Hynix",
-   "knoten": [
-    "sk-hynix"
+   "zeitraum": "mittelfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "LG nennt US-Preise für Kameras und Schlösser, die mit Apple für die Apple Home Collection entwickelt wurden und auf Apple.com verkauft werden.",
+   "wirkung": "Kleines Zubehörgeschäft, für Apples Umsatz unbedeutend.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    0.0
    ],
-   "stimmung": 0,
-   "wichtigkeit": 1,
-   "zeitraum": "kurzfristig",
-   "kategorie": "Allgemein",
-   "zusammenfassung": "SK hynix Keeps Sliding: Why J.P. Morgan Sees 37% Upside Even If Memory Prices Fall in 2028",
-   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
-   "sicherheit": 0.15,
-   "methode": "regel",
-   "gefunden": "2026-12-16T21:03:31Z"
-  },
-  {
-   "key": "7b8f71d6781455:NVDA",
-   "ticker": "NVDA",
-   "titel": "Jim Cramer Just Called Nvidia and Micron “Bears Disguised as Bulls.” Their Dirt-Cheap Valuations Are the Tell.",
-   "link": "https://247wallst.com/investing/2026/12/16/jim-cramer-just-called-nvidia-and-micron-bears-disguised-as-bulls-their-dirt-cheap-valuations-are-the-tell/?.tsrc=rss",
-   "quelle": "Yahoo Finance",
-   "zeit": "2026-12-16T20:10:56Z",
-   "via": null,
-   "via_name": null,
-   "knoten": [
-    "micron"
-   ],
-   "stimmung": 0,
-   "wichtigkeit": 3,
-   "zeitraum": "kurzfristig",
-   "kategorie": "Zahlen",
-   "zusammenfassung": "Jim Cramer Just Called Nvidia and Micron “Bears Disguised as Bulls.” Their Dirt-Cheap Valuations Are the Tell.",
-   "wirkung": "Quartalszahlen im Vergleich zu den Erwartungen der Analysten bestimmen die Kursreaktion.",
-   "sicherheit": 0.3,
-   "methode": "regel",
-   "gefunden": "2026-12-16T21:03:31Z"
+   "methode": "ki",
+   "gefunden": "2026-12-16T21:30:16Z",
+   "reaktion": {
+    "start": 326.58,
+    "1h": null,
+    "seit": -0.0
+   }
   },
   {
    "key": "cc8b676ca1337f:SAP.DE",
    "ticker": "SAP.DE",
-   "titel": "Microsoft's Satya Nadella Just Poked a Hole in Wall Street's Trillion-Dollar AI Spending Spree",
+   "titel": "Satya Nadella von Microsoft stellt die billionenschweren KI-Ausgaben der Wall Street infrage",
+   "titel_original": "Microsoft's Satya Nadella Just Poked a Hole in Wall Street's Trillion-Dollar AI Spending Spree",
    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVFlSc3ZhQXNGZ0VnanB5a0dFWjJuWl9TQ19SeDhLMFhfQkM1b2hfWWhDX1g5TXFENGtUSGdGVkhYR2d4VGlTbVZvTFZqQXJoM1hTcmo0VVo4b2NzMmJNS1lQdy1vZWhWbjNyNjlvRzczWkI2QXNBMGx3dEF2ZFA5SlBLQS1mbTVybl9IVTZINzlqTGVvMHFCNHc4c3h4WHVBdG5PSHZXMnJNcDlUOU1aX2YtbzJ5T3N0c0N2OVBla19QZDg1MmZRaTBOWGVsTjZIVUE?oc=5",
    "quelle": "24/7 Wall St.",
    "zeit": "2026-12-16T20:10:00Z",
    "via": "microsoft",
    "via_name": "Microsoft",
    "knoten": [
+    "joule",
     "ki-boom",
     "microsoft"
    ],
-   "stimmung": 0,
-   "wichtigkeit": 1,
-   "zeitraum": "kurzfristig",
-   "kategorie": "Allgemein",
-   "zusammenfassung": "Microsoft's Satya Nadella Just Poked a Hole in Wall Street's Trillion-Dollar AI Spending Spree",
-   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
-   "sicherheit": 0.15,
-   "methode": "regel",
-   "gefunden": "2026-12-16T21:03:31Z"
-  },
-  {
-   "key": "cc8b676ca1337f:NVDA",
-   "ticker": "NVDA",
-   "titel": "Microsoft's Satya Nadella Just Poked a Hole in Wall Street's Trillion-Dollar AI Spending Spree",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVFlSc3ZhQXNGZ0VnanB5a0dFWjJuWl9TQ19SeDhLMFhfQkM1b2hfWWhDX1g5TXFENGtUSGdGVkhYR2d4VGlTbVZvTFZqQXJoM1hTcmo0VVo4b2NzMmJNS1lQdy1vZWhWbjNyNjlvRzczWkI2QXNBMGx3dEF2ZFA5SlBLQS1mbTVybl9IVTZINzlqTGVvMHFCNHc4c3h4WHVBdG5PSHZXMnJNcDlUOU1aX2YtbzJ5T3N0c0N2OVBla19QZDg1MmZRaTBOWGVsTjZIVUE?oc=5",
-   "quelle": "24/7 Wall St.",
-   "zeit": "2026-12-16T20:10:00Z",
-   "via": "microsoft",
-   "via_name": "Microsoft",
-   "knoten": [
-    "ki-boom",
-    "microsoft",
-    "nvidia-datacenter"
-   ],
    "stimmung": -1,
-   "wichtigkeit": 3,
+   "wichtigkeit": 2,
    "zeitraum": "mittelfristig",
-   "kategorie": "Kunde/KI-Investitionen",
-   "zusammenfassung": "Microsoft-Chef Nadella äußerte sich offenbar skeptisch zu den enormen KI-Ausgaben der Branche.",
-   "wirkung": "Microsoft ist einer der größten GPU-Käufer; Zweifel an der Investitionsdynamik könnten Sorgen über Nvidias Nachfrage schüren. Ohne Details ist unklar, ob Microsoft tatsächlich weniger ausgibt.",
-   "sicherheit": 0.45,
+   "kategorie": "Markt",
+   "zusammenfassung": "Microsoft-Chef Nadella äußerte sich offenbar skeptisch zur Höhe der KI-Investitionen in der Branche.",
+   "wirkung": "Zweifel am KI-Boom können die Stimmung für Software-Aktien mit KI-Fantasie, auch SAP mit Joule, dämpfen. Andererseits ist SAP weniger von Rechenzentrumsausgaben abhängig; die Wirkung ist unsicher.",
+   "sicherheit": 0.4,
+   "erwartung": [
+    -1.0,
+    0.5
+   ],
    "methode": "ki",
-   "gefunden": "2026-12-16T21:12:58Z"
+   "gefunden": "2026-12-16T21:31:06Z",
+   "reaktion": {
+    "start": 179.08,
+    "1h": null,
+    "seit": 0.0
+   }
   },
   {
    "key": "1bfdf9a3dadde1:TSLA",
    "ticker": "TSLA",
-   "titel": "Australia's Cheapest New Car Is Petrol Again as BYD Atto 1's $19,990 Deal Ends",
+   "titel": "Australiens günstigstes Neuwagen ist wieder ein Benziner, da das 19.990-Dollar-Angebot für den BYD Atto 1 endet",
+   "titel_original": "Australia's Cheapest New Car Is Petrol Again as BYD Atto 1's $19,990 Deal Ends",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1HcXpWbWJsUXZaUUVlVEdzd2tYN1lLTWxIbllzQ1AybGMxUEh4UEdKaURieTJ5aENNcXhuOXRBalhUNHE3a3Z6c1pid05hQzBYN0J0UnQxZm9YWjJ4VFpmTnFVSU94TUtfb1NYSXNnLWcwLXYxMnZhWnNENjU3UnM?oc=5",
    "quelle": "CarSauce",
    "zeit": "2026-12-16T20:07:32Z",
@@ -1001,17 +1129,27 @@
    "stimmung": 0,
    "wichtigkeit": 1,
    "zeitraum": "kurzfristig",
-   "kategorie": "Allgemein",
-   "zusammenfassung": "Australia's Cheapest New Car Is Petrol Again as BYD Atto 1's $19,990 Deal Ends",
-   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
-   "sicherheit": 0.15,
-   "methode": "regel",
-   "gefunden": "2026-12-16T21:03:31Z"
+   "kategorie": "Konkurrenz",
+   "zusammenfassung": "Ein Aktionspreis für BYDs Kleinwagen Atto 1 in Australien ist ausgelaufen.",
+   "wirkung": "Lokale Preisaktion eines Konkurrenten in einem kleinen Markt; für Tesla praktisch ohne Bedeutung.",
+   "sicherheit": 0.8,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-16T21:31:59Z",
+   "reaktion": {
+    "start": 367.56,
+    "1h": null,
+    "seit": -1.09
+   }
   },
   {
    "key": "f7c8ad5a62b1c3:AAPL",
    "ticker": "AAPL",
-   "titel": "TSMC Stock Gains 3.65% as Texas Campus and Goldman Target Draw Attention",
+   "titel": "TSMC-Aktie steigt um 3,65 % wegen Texas-Campus und Goldman-Kursziel",
+   "titel_original": "TSMC Stock Gains 3.65% as Texas Campus and Goldman Target Draw Attention",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdjdjQUdIUXIxeC1tWjZ1ZHNuZlV1WHd0MzF2VTZXdE9mT0hUa1lnQkRXb1VOS3NudE13NEZkblVtTHZIQlNNNWMxbDZocDBwa3hQNHhQYTFkWVM2RFlvOVFXcHlNYUlhSzlMdVpkM1JBUDhXX3NxOTZiYUQ0NElGQkp0cmRoQmsza3M1azg4UVBhdUxKSkVUTFBFRWxtdw?oc=5",
    "quelle": "FinanceFeeds",
    "zeit": "2026-12-16T20:06:59Z",
@@ -1023,39 +1161,27 @@
    "stimmung": 0,
    "wichtigkeit": 1,
    "zeitraum": "kurzfristig",
-   "kategorie": "Allgemein",
-   "zusammenfassung": "TSMC Stock Gains 3.65% as Texas Campus and Goldman Target Draw Attention",
-   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
-   "sicherheit": 0.15,
-   "methode": "regel",
-   "gefunden": "2026-12-16T21:03:31Z"
-  },
-  {
-   "key": "e1c3b70379fb5c:SAP.DE",
-   "ticker": "SAP.DE",
-   "titel": "Microsoft will drop the AppNexus Prebid adapter in March 2027",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVW9BbUhfRzJZNkhVa01Da2w3ajJ4ellxOTRNbTgyZG04a3dISU1GOGd2Vzhna3ZpcVlKemljeHlQTFJSVkFENnhHd3VaWUZZcGZaWGIyLTc4Ry1SQTY1YTlXYThWRXdvajc2ZmE1VWNuTzlGdVgwLVRZdGVWcHItWm9yUGtZZw?oc=5",
-   "quelle": "PPC Land",
-   "zeit": "2026-12-16T20:05:04Z",
-   "via": "microsoft",
-   "via_name": "Microsoft",
-   "knoten": [
-    "microsoft"
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "TSMC-Aktie legt nach Texas-Plänen und einem Goldman-Kursziel zu.",
+   "wirkung": "Kursbewegung beim Zulieferer, kein direkter Effekt auf Apple.",
+   "sicherheit": 0.65,
+   "erwartung": [
+    0.0,
+    0.0
    ],
-   "stimmung": 0,
-   "wichtigkeit": 1,
-   "zeitraum": "kurzfristig",
-   "kategorie": "Allgemein",
-   "zusammenfassung": "Microsoft will drop the AppNexus Prebid adapter in March 2027",
-   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
-   "sicherheit": 0.15,
-   "methode": "regel",
-   "gefunden": "2026-12-16T21:03:31Z"
+   "methode": "ki",
+   "gefunden": "2026-12-16T21:30:16Z",
+   "reaktion": {
+    "start": 326.68,
+    "1h": null,
+    "seit": -0.03
+   }
   },
   {
    "key": "ea59e98c04e8e2:AAPL",
    "ticker": "AAPL",
-   "titel": "Micron heads into earnings after $8.5 billion Apple memory deal lifts shares",
+   "titel": "Micron geht nach 8,5-Milliarden-Dollar-Speicherdeal mit Apple in die Quartalszahlen",
+   "titel_original": "Micron heads into earnings after $8.5 billion Apple memory deal lifts shares",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE01cWRrWV9zSWprQTllWmVJdEplckg5RVdUdEQ1WDNmVVdlMVdUYjBRaERGSnhCU3RCS2ZrQ0sxdDBWSEZJRVdwY2otNk1WaDZ4d215TGhITDlRM21fUHRDTVlfZmgtMm4yM1k2d1ZR?oc=5",
    "quelle": "Crypto Briefing",
    "zeit": "2026-12-16T20:03:17Z",
@@ -1063,297 +1189,164 @@
    "via_name": null,
    "knoten": [],
    "stimmung": 0,
-   "wichtigkeit": 3,
-   "zeitraum": "kurzfristig",
-   "kategorie": "Zahlen",
-   "zusammenfassung": "Micron heads into earnings after $8.5 billion Apple memory deal lifts shares",
-   "wirkung": "Quartalszahlen im Vergleich zu den Erwartungen der Analysten bestimmen die Kursreaktion.",
-   "sicherheit": 0.3,
-   "methode": "regel",
-   "gefunden": "2026-12-16T21:03:31Z"
-  },
-  {
-   "key": "634551898b4c6e:NVDA",
-   "ticker": "NVDA",
-   "titel": "SK hynix Soars 9% as Trump, Xi Agree to “Cooperate in the Chip Sector”",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNNzE3Z3NnRTV3XzlVMUhNV25QMl80VTZoVGEtRlprbDFPbnRIUkh4TUhvVTVfZ1FGLXJKTUdHZkVoZXh0cElCVXdmLUhod2U1bndnZVJ6VnpYaFRRUlI5N3o2RFRUdmpYX1ViVGZ0MXBHenpyZU1nOGxzc0YyQTMxa0pLT2gwUjJyREI3UHV4SXJteGViMDlLcEpJRXBjb0pIS1RTMEVYRHAyc2F6UmVEVktBMV9oRWpZMjZjNUFBcXJ6akdheWFnQ3JET1R1dw?oc=5",
-   "quelle": "TIKR.com",
-   "zeit": "2026-12-16T20:00:50Z",
-   "via": "sk-hynix",
-   "via_name": "SK Hynix",
-   "knoten": [
-    "china",
-    "exportverbot",
-    "sk-hynix"
-   ],
-   "stimmung": 1,
-   "wichtigkeit": 2,
-   "zeitraum": "kurzfristig",
-   "kategorie": "Zulieferer/Politik",
-   "zusammenfassung": "SK Hynix steigt um 9 %, nachdem Trump und Xi Zusammenarbeit im Chipsektor vereinbart haben sollen.",
-   "wirkung": "Bestätigt die breite Erholung im Sektor durch Handelsentspannung, die auch Nvidia stützt. Eigenständige Zusatzwirkung gering.",
-   "sicherheit": 0.6,
-   "methode": "ki",
-   "gefunden": "2026-12-16T21:12:58Z"
-  },
-  {
-   "key": "a79bc2d66e6d1b:TSLA",
-   "ticker": "TSLA",
-   "titel": "BYD strikes back with new legal action in ‘copycat’ court battle with Jaguar Land Rover",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMFkxYXpqT0hONWxneHJkM0tmOTQtQ2g3R3RBV3lxWlViaDJ6cThUaTI5ZDhzbk92UFFrQk5FMGlfVVFfRWR2RjUzcWJlSmUxeC1OdWNmdlZVVnhkV25qaU8tMGV5R0tOaEFCR2E2Ry0zQzk4UUw1S3JwaGVLM3d5MEp0bWJocjcyd0N3aFhfZGE0TDJGTFF1V1pWZzlRekNZZ20wVmJ3?oc=5",
-   "quelle": "WhichCar",
-   "zeit": "2026-12-16T19:54:18Z",
-   "via": "byd",
-   "via_name": "BYD",
-   "knoten": [
-    "byd"
-   ],
-   "stimmung": -1,
-   "wichtigkeit": 3,
+   "wichtigkeit": 1,
    "zeitraum": "kurzfristig",
    "kategorie": "Lieferkette",
-   "zusammenfassung": "BYD strikes back with new legal action in ‘copycat’ court battle with Jaguar Land Rover",
-   "wirkung": "Lieferprobleme können Produktion und Umsatz bremsen.",
-   "sicherheit": 0.3,
-   "methode": "regel",
-   "gefunden": "2026-12-16T21:03:31Z"
+   "zusammenfassung": "Micron-Aktie steigt vor den Quartalszahlen nach dem Apple-Deal.",
+   "wirkung": "Betrifft Micron; für Apple keine neue Information.",
+   "sicherheit": 0.65,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-16T21:30:16Z",
+   "reaktion": {
+    "start": 326.68,
+    "1h": null,
+    "seit": -0.03
+   }
   },
   {
    "key": "848fc821f81d74:AAPL",
    "ticker": "AAPL",
-   "titel": "Dan Ives Says Apple-Micron Deal Shows Multi-Year Supply Management, Not A Near-Term Fix: ‘What We Want To See…’",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTmlPbDYxSjQtUlN1TE5qNElTa0dpQ0l2YVFzQzRPdlVmck9lYUZNczZ5MGJnVlVqcy1VLVdxajc0NmpzYmlPczFYTUl3WHhpQ3RuSmZUQVhmR2VrTWI4RjNVVzM0X29NNTVadWV1YzcxX2xxZnEwVTVXeVdjcnBMMHdBekNWZTF2bEZpN01Zc28wWGNKSVE?oc=5",
+   "titel": "Dan Ives: Apple-Micron-Deal zeigt mehrjähriges Lieferkettenmanagement, keine kurzfristige Lösung",
+   "titel_original": "Dan Ives Says Apple-Micron Deal Shows Multi-Year Supply Management, Not A Near-Term Fix: ‘What We Want To See…’",
+   "link": "https://stocktwits.com/news-articles/markets/equity/dan-ives-says-apple-micron-deal-shows-multi-year-supply-management-not-a-near-term-fix-what-we-want-to-see/cNdGkRORacG?.tsrc=rss",
    "quelle": "Yahoo Finance",
    "zeit": "2026-12-16T19:48:03Z",
    "via": null,
    "via_name": null,
-   "knoten": [],
+   "knoten": [
+    "qualcomm"
+   ],
    "stimmung": 0,
    "wichtigkeit": 1,
-   "zeitraum": "kurzfristig",
-   "kategorie": "Allgemein",
-   "zusammenfassung": "Dan Ives Says Apple-Micron Deal Shows Multi-Year Supply Management, Not A Near-Term Fix: ‘What We Want To See…’",
-   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
-   "sicherheit": 0.15,
-   "methode": "regel",
-   "gefunden": "2026-12-16T21:03:31Z"
-  },
-  {
-   "key": "64806783afbdfe:NVDA",
-   "ticker": "NVDA",
-   "titel": "Michael Burry Finds a 'Contrarian Value Play' in Cheap Nvidia Calls",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONmI5ekdoYnhFeDZGWlQtX2NMaWswUHF6Y0hlRzdPU0hQcDZjNzlOamxvWV9IaU5xQ1lhT25zTXVoa21rQlNNSVAyekl0cXp4UmcySFNLcFFHdngzZV9HSlJmQUllSU5QWTM0RGJPNGtwUU1fTlhJbGhpNU9aelplSlJ0SmpRblQzX21IZGVmWmhrLU1zd05nb1FySlpaSkctbV80SWd6Z0Fidzh0UXQ5TTdXR2MtVTlCWEZRcHlCVDEzTVRs?oc=5",
-   "quelle": "Benzinga",
-   "zeit": "2026-12-16T19:46:52Z",
-   "via": null,
-   "via_name": null,
-   "knoten": [],
-   "stimmung": 1,
-   "wichtigkeit": 1,
-   "zeitraum": "kurzfristig",
-   "kategorie": "Anlegerstimmung",
-   "zusammenfassung": "Michael Burry sieht günstige Nvidia-Call-Optionen als konträre Gelegenheit.",
-   "wirkung": "Prominente Meinung mit begrenztem fundamentalen Gehalt, eher Sentiment-Rauschen.",
-   "sicherheit": 0.5,
+   "zeitraum": "langfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Analyst Dan Ives sieht den Deal als weiteren Baustein, mit dem Apple mehr Kontrolle über Chips und Lieferkette gewinnt.",
+   "wirkung": "Wohlwollende, aber erwartbare Einordnung; kurzfristig kaum kursbewegend.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
    "methode": "ki",
-   "gefunden": "2026-12-16T21:12:58Z"
+   "gefunden": "2026-12-16T21:30:16Z",
+   "reaktion": {
+    "start": 327.475,
+    "1h": -0.28,
+    "seit": -0.28
+   }
   },
   {
    "key": "951ac75439d9ee:TSLA",
    "ticker": "TSLA",
-   "titel": "Tesla (NASDAQ:TSLA) Stock in Focus as EU Backs Full Self-Driving: Can It Revive EV Sales Across Europe?",
+   "titel": "Tesla-Aktie im Fokus, da die EU Full Self-Driving unterstützt: Kann das den E-Auto-Absatz in Europa beleben?",
+   "titel_original": "Tesla (NASDAQ:TSLA) Stock in Focus as EU Backs Full Self-Driving: Can It Revive EV Sales Across Europe?",
    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE94SXh5YlVMLU5LZmwtay15STRGUmhxeFpkTkdrWVpGQVpHSkdJSE42MGVEU2tuczJZWS11RnQtNlJfVVI2S2VOQzQ5WGV3aEtnZlF6V0xENVdLNXVXand5SEJvaFUxNXBYd2ZDY09oVEU4Yk5iaVZpTDRlcw?oc=5",
    "quelle": "Stocks Down Under",
    "zeit": "2026-12-16T19:46:43Z",
    "via": null,
    "via_name": null,
    "knoten": [
-    "fsd"
-   ],
-   "stimmung": 0,
-   "wichtigkeit": 1,
-   "zeitraum": "kurzfristig",
-   "kategorie": "Allgemein",
-   "zusammenfassung": "Tesla (NASDAQ:TSLA) Stock in Focus as EU Backs Full Self-Driving: Can It Revive EV Sales Across Europe?",
-   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
-   "sicherheit": 0.15,
-   "methode": "regel",
-   "gefunden": "2026-12-16T21:03:31Z"
-  },
-  {
-   "key": "26014f79ab7b34:AAPL",
-   "ticker": "AAPL",
-   "titel": "This might be your last chance to buy a Vision Pro — one of Apple's biggest flops",
-   "link": "https://finance.yahoo.com/technology/article/this-might-be-your-last-chance-to-buy-a-vision-pro--one-of-apples-biggest-flops-194554208.html?.tsrc=rss",
-   "quelle": "Yahoo Finance",
-   "zeit": "2026-12-16T19:45:54Z",
-   "via": null,
-   "via_name": null,
-   "knoten": [],
-   "stimmung": 0,
-   "wichtigkeit": 1,
-   "zeitraum": "kurzfristig",
-   "kategorie": "Allgemein",
-   "zusammenfassung": "This might be your last chance to buy a Vision Pro — one of Apple's biggest flops",
-   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
-   "sicherheit": 0.15,
-   "methode": "regel",
-   "gefunden": "2026-12-16T21:03:31Z"
-  },
-  {
-   "key": "93089284a9a3e1:AAPL",
-   "ticker": "AAPL",
-   "titel": "Apple Aktie: Modemspeicher kommen künftig aus den USA",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNWVuVEdsLS1LODVYZkJEZWo4dWJpX1ZWUGloUVJTTkxLNkNITlZoWU40dUw4a1pRNlk1SlpvU1BIZk9VR2wzT2NaUTUybHpXWXVNdDFUaHA5Y0R5TlUwWXY1ajByaTkxZGh4Qy1BTlp5QmdTcVRRNklBczVNdGRldW5RUWlydThnUzZZ?oc=5",
-   "quelle": "Finanztrends",
-   "zeit": "2026-12-16T19:44:31Z",
-   "via": null,
-   "via_name": null,
-   "knoten": [],
-   "stimmung": 0,
-   "wichtigkeit": 1,
-   "zeitraum": "kurzfristig",
-   "kategorie": "Allgemein",
-   "zusammenfassung": "Apple Aktie: Modemspeicher kommen künftig aus den USA",
-   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
-   "sicherheit": 0.15,
-   "methode": "regel",
-   "gefunden": "2026-12-16T21:03:31Z"
-  },
-  {
-   "key": "ccd60cab6bad8b:NVDA",
-   "ticker": "NVDA",
-   "titel": "Nvidia-Aktie: Jetzt ermittelt auch New York – Wie tief reicht die Vertrauenskrise?",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNT0UyV1Q0aDJqb21qOUFQNGtMNXk2a3kzN1JEVU9UQXZuWHRKNUlFazlpLU5CWHZmY3lPWTNETGMtdmxFbElDNGlZSjFNMU5Lb1JLNWpuX0xBeG9rSlZPMGUtSkNlMkl0M0Zhb0NNVENZT0xfMGkxX2FzdTJWaVVwZ1ZrMUQ3cnEtYmxWM0hsMjM3dkRfd0k2SXZodFRQakJFSE5iZmpkU1ZuVU9LUkE?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-16T19:42:39Z",
-   "via": null,
-   "via_name": null,
-   "knoten": [],
-   "stimmung": -1,
-   "wichtigkeit": 3,
-   "zeitraum": "mittelfristig",
-   "kategorie": "Recht/Regulierung",
-   "zusammenfassung": "Laut Bericht ermitteln nun auch New Yorker Behörden gegen bzw. im Umfeld von Nvidia, von einer Vertrauenskrise ist die Rede.",
-   "wirkung": "Weitere Ermittlungen erhöhen rechtliche und Reputationsrisiken und können den Kurs belasten. Ohne Details zu Umfang und Gegenstand ist die Tragweite unsicher.",
-   "sicherheit": 0.4,
-   "methode": "ki",
-   "gefunden": "2026-12-16T21:12:58Z"
-  },
-  {
-   "key": "310f12332c41ed:SAP.DE",
-   "ticker": "SAP.DE",
-   "titel": "Texas OKs Chevron gas plant for Microsoft data center",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9Sa2FTVi1ybWk3dnNFLU5kX3BnUWpTWGQ2enhKQ2h4VC1GNGJXQU5xanJsUUtLNXpVQm9kRy1FZEFRbUtwSGF2UG5ENk4xRzlIX1lpSFFFRnBXbGNxZHkwRXRYekdUbUp2eW1OOFViWjFLbWM?oc=5",
-   "quelle": "Transport Topics",
-   "zeit": "2026-12-16T19:40:00Z",
-   "via": "microsoft",
-   "via_name": "Microsoft",
-   "knoten": [
-    "ki-boom",
-    "microsoft"
-   ],
-   "stimmung": 0,
-   "wichtigkeit": 1,
-   "zeitraum": "kurzfristig",
-   "kategorie": "Allgemein",
-   "zusammenfassung": "Texas OKs Chevron gas plant for Microsoft data center",
-   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
-   "sicherheit": 0.15,
-   "methode": "regel",
-   "gefunden": "2026-12-16T21:03:31Z"
-  },
-  {
-   "key": "310f12332c41ed:NVDA",
-   "ticker": "NVDA",
-   "titel": "Texas OKs Chevron gas plant for Microsoft data center",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9Sa2FTVi1ybWk3dnNFLU5kX3BnUWpTWGQ2enhKQ2h4VC1GNGJXQU5xanJsUUtLNXpVQm9kRy1FZEFRbUtwSGF2UG5ENk4xRzlIX1lpSFFFRnBXbGNxZHkwRXRYekdUbUp2eW1OOFViWjFLbWM?oc=5",
-   "quelle": "Transport Topics",
-   "zeit": "2026-12-16T19:40:00Z",
-   "via": "microsoft",
-   "via_name": "Microsoft",
-   "knoten": [
-    "ki-boom",
-    "microsoft"
+    "fsd",
+    "tesla-autos"
    ],
    "stimmung": 1,
+   "wichtigkeit": 3,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Politik",
+   "zusammenfassung": "Die EU signalisiert Unterstützung für Teslas FSD, was die Einführung in Europa ermöglichen könnte.",
+   "wirkung": "Eine europäische FSD-Freigabe könnte Softwareumsätze und Autoverkäufe in Europa stützen. Wie konkret und verbindlich die Zustimmung ist, bleibt unklar, und die Nachricht dürfte teils eingepreist sein.",
+   "sicherheit": 0.45,
+   "erwartung": [
+    0.0,
+    3.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-16T21:31:59Z",
+   "reaktion": {
+    "start": 366.9,
+    "1h": -0.91,
+    "seit": -0.91
+   }
+  },
+  {
+   "key": "5a37758b9eac27:IONQ",
+   "ticker": "IONQ",
+   "titel": "Quantencomputing 2027: 4 Trends, die Gewinner vom Rest trennen könnten",
+   "titel_original": "Quantum Computing in 2027: 4 Trends That Could Separate the Winners From the Rest",
+   "link": "https://www.marketbeat.com/articles/quantum-computing-in-2027-4-trends-that-could-separate-the-winners-from-the-rest/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-16T19:45:00Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "ibm",
+    "pqc",
+    "quanten-thema",
+    "quantinuum",
+    "skywater"
+   ],
+   "stimmung": 0,
    "wichtigkeit": 1,
    "zeitraum": "langfristig",
-   "kategorie": "Kunde/Infrastruktur",
-   "zusammenfassung": "Texas genehmigt ein Chevron-Gaskraftwerk für ein Microsoft-Rechenzentrum.",
-   "wirkung": "Energieversorgung für neue Rechenzentren ist Voraussetzung für weitere GPU-Käufe, Effekt für Nvidia aber indirekt und klein.",
-   "sicherheit": 0.6,
-   "methode": "ki",
-   "gefunden": "2026-12-16T21:12:58Z"
-  },
-  {
-   "key": "e40aa72dffa041:AAPL",
-   "ticker": "AAPL",
-   "titel": "Apple Stocks Move Lower as First Houston-Built Mac Minis Ship to Customers",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPRERWN3M3X2dtS3E1THhydl9rdFBMNVp6bUZvekxqN0kxMXZqcVBSYmZCa2VWcVZnaDBGUlBkR0FQcTZob21FaVpCQ2VNVHlYa3hVcVNaVXJBdlFqOXVhbmNhakU0TWNWNkwzamVaeWlVb1NobVkwNFBEWWx6OFlZWW9GdXNISFdHS01od1lkV3JWMGlNNjZ0bzhGMUk5NTdpck9TOU91MzZhdE1nSmFrMUVSeVAyNVJtc1E1SmRwbTdCMG5uTmViRk1OY2JLTE0?oc=5",
-   "quelle": "TradingView",
-   "zeit": "2026-12-16T19:39:59Z",
-   "via": null,
-   "via_name": null,
-   "knoten": [
-    "mac"
-   ],
-   "stimmung": 0,
-   "wichtigkeit": 1,
-   "zeitraum": "kurzfristig",
-   "kategorie": "Allgemein",
-   "zusammenfassung": "Apple Stocks Move Lower as First Houston-Built Mac Minis Ship to Customers",
-   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
-   "sicherheit": 0.15,
-   "methode": "regel",
-   "gefunden": "2026-12-16T21:03:31Z"
-  },
-  {
-   "key": "a8390cfb06e985:NVDA",
-   "ticker": "NVDA",
-   "titel": "Nvidia-Aktie: 100 Dollar weniger, trotzdem ein Kauf",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOT0xLdVJqMkJZcXlfT284SHRiMVZreVVpUUswRXFadXVqVGNmcnRfU0lwVXNMbVdTeVFBYktlc2JRTktrRWdCeHZhbUNyMWg3WktuLWszV0RQdXFHMkxTLXlwdnJkQzJsSVdXV25IeHNtX1ZSTzRpZE5SQlpjMTUtTk5UZmdMWldxU3lWTmtTVnItUS1CNWFqUTFOenR3dHJjazVEMEpHY09hZw?oc=5",
-   "quelle": "Der Aktionär",
-   "zeit": "2026-12-16T19:36:04Z",
-   "via": null,
-   "via_name": null,
-   "knoten": [],
-   "stimmung": 0,
-   "wichtigkeit": 1,
-   "zeitraum": "kurzfristig",
-   "kategorie": "Meinung",
-   "zusammenfassung": "Der Aktionär hält Nvidia trotz deutlichem Kursrückgang weiter für kaufenswert.",
-   "wirkung": "Meinungsbeitrag ohne neue Fakten, kaum Kurswirkung; der erwähnte Rückgang zeigt die zuletzt schwache Entwicklung.",
-   "sicherheit": 0.6,
-   "methode": "ki",
-   "gefunden": "2026-12-16T21:12:58Z"
-  },
-  {
-   "key": "436d4409dbadb3:NVDA",
-   "ticker": "NVDA",
-   "titel": "SK hynix Stocks Rise 1.82% in Seoul as 20 Trillion Won Buyback Nears Completion",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOWlpRVkhRQk5lWkF6bTRtZjBTSmtNYXB6d1hRMWpHdjN5Ujh0alo3OHpRTUM1R3pFME5fZW93S2kweFd3M2RGcWlMWGFDLTVOMXRSOExrcUI0TEFtdnpHVkkyR0ZrLU5VLUQtSHVJcjQ1NEx6RFVRUnlubDR3NzdXakZJTFI1Z2lNdUpWV0Q4N1VpMnBGajQ3V2lvVVhXczlqM1dPZFVocUU5R2dONHBUeU5lNUdyN3ZjSVlWUmhLRUVlZXlUZGlzT2JXRlY3bDR5VjVfYg?oc=5",
-   "quelle": "TradingView",
-   "zeit": "2026-12-16T19:35:30Z",
-   "via": "sk-hynix",
-   "via_name": "SK Hynix",
-   "knoten": [
-    "sk-hynix"
-   ],
-   "stimmung": 0,
-   "wichtigkeit": 1,
-   "zeitraum": "kurzfristig",
-   "kategorie": "Zulieferer",
-   "zusammenfassung": "Die SK-Hynix-Aktie steigt um 1,8 %, da ein Aktienrückkauf über 20 Billionen Won kurz vor dem Abschluss steht.",
-   "wirkung": "Der Rückkauf ist eine Kapitalmaßnahme beim Zulieferer und ändert nichts an der HBM-Versorgung von Nvidia. Für Nvidia ist die Meldung praktisch irrelevant.",
+   "kategorie": "Markt",
+   "zusammenfassung": "Ein Überblicksartikel nennt hybride Systeme, Kryptografie, Fertigungskapazität und Unternehmensnutzung als Trends für 2027 und vergleicht IonQ, Rigetti, IBM und Quantinuum.",
+   "wirkung": "Meinungsbeitrag ohne neue Fakten, kaum Kurswirkung. Die erwähnte eigene Chipfertigung über SkyWater wird als möglicher Vorteil gesehen.",
    "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
    "methode": "ki",
-   "gefunden": "2026-12-16T21:27:36Z"
+   "gefunden": "2026-12-16T21:32:51Z",
+   "reaktion": {
+    "start": 29.99,
+    "1h": -0.07,
+    "seit": -0.07
+   }
+  },
+  {
+   "key": "5a37758b9eac27:RGTI",
+   "ticker": "RGTI",
+   "titel": "Quantencomputing 2027: 4 Trends, die Gewinner vom Rest trennen könnten",
+   "titel_original": "Quantum Computing in 2027: 4 Trends That Could Separate the Winners From the Rest",
+   "link": "https://www.marketbeat.com/articles/quantum-computing-in-2027-4-trends-that-could-separate-the-winners-from-the-rest/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-16T19:45:00Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "ibm",
+    "pqc",
+    "quanten-thema"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "langfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Überblicksartikel zu Trends 2027 wie hybride Systeme, Kryptografie, Fertigungskapazität und Unternehmensnutzung, mit Rigetti, IonQ, IBM und Quantinuum im Vergleich.",
+   "wirkung": "Allgemeiner Meinungsartikel ohne neue Fakten, kaum Kurswirkung zu erwarten.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-16T21:33:39Z",
+   "reaktion": {
+    "start": 10.5,
+    "1h": -0.76,
+    "seit": -0.76
+   }
   },
   {
    "key": "ad46f8ed6beb38:SAP.DE",
    "ticker": "SAP.DE",
-   "titel": "Texas Approves Chevron Power Plant for Microsoft Data Center",
+   "titel": "Texas genehmigt Chevron-Kraftwerk für Microsoft-Rechenzentrum",
+   "titel_original": "Texas Approves Chevron Power Plant for Microsoft Data Center",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVTdBSjZLS3Y0c0Q2UzJYUEcyLXNwcW5Vbk96aFRGRDJPNFdLaWZBcThxY0c5UFkzcVY2S3IxZTRBN09jWW1LdkZlQXY0M0pxVU5fMGNyRVVYSGlUNnh0dWF6ZmRKY3kwY2tkTF9VUGc2MzdkT180eVlGSUZPWHpleGtGZ1hFbE0tTXNWNEtkNV91LWVTemNUUC05emwxZVhSSXpVQ2R4ZmM3V0x2Si1wQg?oc=5",
    "quelle": "Bloomberg.com",
    "zeit": "2026-12-16T19:33:49Z",
@@ -1364,105 +1357,29 @@
     "microsoft"
    ],
    "stimmung": 0,
-   "wichtigkeit": 1,
-   "zeitraum": "kurzfristig",
-   "kategorie": "Allgemein",
-   "zusammenfassung": "Texas Approves Chevron Power Plant for Microsoft Data Center",
-   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
-   "sicherheit": 0.15,
-   "methode": "regel",
-   "gefunden": "2026-12-16T21:03:31Z"
-  },
-  {
-   "key": "ad46f8ed6beb38:NVDA",
-   "ticker": "NVDA",
-   "titel": "Texas Approves Chevron Power Plant for Microsoft Data Center",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVTdBSjZLS3Y0c0Q2UzJYUEcyLXNwcW5Vbk96aFRGRDJPNFdLaWZBcThxY0c5UFkzcVY2S3IxZTRBN09jWW1LdkZlQXY0M0pxVU5fMGNyRVVYSGlUNnh0dWF6ZmRKY3kwY2tkTF9VUGc2MzdkT180eVlGSUZPWHpleGtGZ1hFbE0tTXNWNEtkNV91LWVTemNUUC05emwxZVhSSXpVQ2R4ZmM3V0x2Si1wQg?oc=5",
-   "quelle": "Bloomberg.com",
-   "zeit": "2026-12-16T19:33:49Z",
-   "via": "microsoft",
-   "via_name": "Microsoft",
-   "knoten": [
-    "ki-boom",
-    "microsoft",
-    "nvidia-datacenter"
-   ],
-   "stimmung": 1,
    "wichtigkeit": 1,
    "zeitraum": "langfristig",
-   "kategorie": "Kunde",
-   "zusammenfassung": "Texas genehmigt ein Chevron-Kraftwerk, das ein Microsoft-Rechenzentrum mit Strom versorgen soll.",
-   "wirkung": "Gesicherte Stromversorgung ermöglicht weiteren Rechenzentrumsausbau bei Microsoft und damit potenziell GPU-Nachfrage. Das stützt das KI-Investitionsthema leicht, der direkte Kurseffekt auf Nvidia ist aber gering.",
-   "sicherheit": 0.5,
-   "methode": "ki",
-   "gefunden": "2026-12-16T21:27:36Z"
-  },
-  {
-   "key": "a74145f16810bb:SAP.DE",
-   "ticker": "SAP.DE",
-   "titel": "Microsoft Entra ID Introduces MFA Anti-Bot Verification",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdTRPTGw0Q1JwOVVjb3NxX2ZNck9NSFM4VmJJeXhjZ09rbGxUMVdfN3I1cTkySGZGVDN0X2M2dUYwRkRMOEhLUjRsV3R6bTM5c2lvNkdKbmV1d2dPRHZlSktZd0J2YThOVGl1N2hDZkZyaWp6LWt1d09RN2RuZ0Jhd0VaNFh6RGg0RDdWazRTUFl6blZUeW5R?oc=5",
-   "quelle": "LinkedIn",
-   "zeit": "2026-12-16T19:30:05Z",
-   "via": "microsoft",
-   "via_name": "Microsoft",
-   "knoten": [
-    "microsoft"
+   "kategorie": "Markt",
+   "zusammenfassung": "Texas hat ein Chevron-Kraftwerk zur Versorgung eines Microsoft-Rechenzentrums genehmigt.",
+   "wirkung": "Zeigt anhaltenden Ausbau der Cloud-Kapazitäten, von denen SAP als Azure-Partner nur sehr indirekt profitiert. Keine messbare Kurswirkung zu erwarten.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    0.0
    ],
-   "stimmung": 0,
-   "wichtigkeit": 1,
-   "zeitraum": "kurzfristig",
-   "kategorie": "Allgemein",
-   "zusammenfassung": "Microsoft Entra ID Introduces MFA Anti-Bot Verification",
-   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
-   "sicherheit": 0.15,
-   "methode": "regel",
-   "gefunden": "2026-12-16T21:03:31Z"
-  },
-  {
-   "key": "d1f99f604e00b3:AAPL",
-   "ticker": "AAPL",
-   "titel": "Apple Vision Pro Sales Scaled Back as Stores Cut Stock",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWm9VT0YyQWlEYUJiZy1ON3o0R25XTkYzaEJ0eUpIQjRJNkhrNjZINVVyLW91SkpDTVlnWUY0a0w3bGNPc3dzNE5KOThWbEFibk9CbjdSajIyaDByVGVOVWE2Q2E4RXk4dTNBMW1mYVhsejMxTWZnVDhhWS1kQVRsdmlHZkpuem9jd2hCbkhGclo2Mmc?oc=5",
-   "quelle": "https://virtual.reality.news/",
-   "zeit": "2026-12-16T19:27:38Z",
-   "via": null,
-   "via_name": null,
-   "knoten": [],
-   "stimmung": 0,
-   "wichtigkeit": 1,
-   "zeitraum": "kurzfristig",
-   "kategorie": "Allgemein",
-   "zusammenfassung": "Apple Vision Pro Sales Scaled Back as Stores Cut Stock",
-   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
-   "sicherheit": 0.15,
-   "methode": "regel",
-   "gefunden": "2026-12-16T21:03:31Z"
-  },
-  {
-   "key": "b1a73b15c158a1:TSLA",
-   "ticker": "TSLA",
-   "titel": "Tesla Aktie News: Tesla am Abend gefragt",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZ2p4RnlGa3pJRVFKWDhpM09MMkpKNXZaUC1ORDhrODBEelV4NWp4M1laVzV0cDhwXzF6Q2dmMTY1ZFdzbzVWdkJjLUpId2NfcXJoWmZ5eTZDMC01a21MUkxINW1Md1lZMFkxVC1ybmpSdTAzQmxJMFN6RHJzczBVRGtRUG4ySnJZbXNrTlVFM1U0NE0?oc=5",
-   "quelle": "finanzen.ch",
-   "zeit": "2026-12-16T19:27:13Z",
-   "via": null,
-   "via_name": null,
-   "knoten": [],
-   "stimmung": 0,
-   "wichtigkeit": 1,
-   "zeitraum": "kurzfristig",
-   "kategorie": "Allgemein",
-   "zusammenfassung": "Tesla Aktie News: Tesla am Abend gefragt",
-   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
-   "sicherheit": 0.15,
-   "methode": "regel",
-   "gefunden": "2026-12-16T21:03:31Z"
+   "methode": "ki",
+   "gefunden": "2026-12-16T21:31:06Z",
+   "reaktion": {
+    "start": 179.08,
+    "1h": null,
+    "seit": 0.0
+   }
   },
   {
    "key": "3e7fdd8974eb3c:RHM.DE",
    "ticker": "RHM.DE",
    "titel": "Warum stürzt die Rheinmetall-Aktie heute ab? Vier Gründe",
+   "titel_original": "Warum stürzt die Rheinmetall-Aktie heute ab? Vier Gründe",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcU0zN2VxcXhfcWFSUlIxNDRvYXlvYXZxRDB2RkI1WkJzQS1KU2ZrNWM4b1ExU2prMzhpeFhOaTJ5MGY5Snp0NXNMMmduWjNhVmIwakdmSTBUT29hMndzRjdMX0lMdHpzU1N5LTI0YS1sWm1Ub1lGd3FxZDJ1WlgwZS1ZMXlUQUNKaW4yVmxhMG5QQ3ZPSGVrdjRwQVU2Q2kyV2pN?oc=5",
    "quelle": "AktienCheck.de",
    "zeit": "2026-12-16T19:23:22Z",
@@ -1470,752 +1387,326 @@
    "via_name": null,
    "knoten": [],
    "stimmung": -1,
-   "wichtigkeit": 2,
-   "zeitraum": "kurzfristig",
-   "kategorie": "Kurs",
-   "zusammenfassung": "Warum stürzt die Rheinmetall-Aktie heute ab? Vier Gründe",
-   "wirkung": "Bericht über eine Kursbewegung, eher Folge als Ursache.",
-   "sicherheit": 0.3,
-   "methode": "regel",
-   "gefunden": "2026-12-16T21:03:31Z"
-  },
-  {
-   "key": "ef9b3f93ee5a0b:AAPL",
-   "ticker": "AAPL",
-   "titel": "TSMC Picks Brazos County, Texas for $22.6B Chip Plant",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZnQtMG5La0tOb01vMDJxZDhyX09NUmN1aVhhZFdVS1VOSFVmbFJseDlnRDJYQnZhc0lGMzZaUG1sYjJYMmc5R2FLZjlRdV92YW9SbzUwX1N2akRJZXJPQlNMRlU0M1hYY09lRVVWejNoTFFkcUtmajNmWkRXZmlDVzNuY004U0JDZERGTU0tcThMaVFTT2tEMklpXzNtMFJ4bWhMazZCTllPZw?oc=5",
-   "quelle": "Hoodline",
-   "zeit": "2026-12-16T19:16:24Z",
-   "via": "tsmc",
-   "via_name": "TSMC",
-   "knoten": [
-    "tsmc",
-    "zoelle"
-   ],
-   "stimmung": 0,
    "wichtigkeit": 1,
-   "zeitraum": "langfristig",
-   "kategorie": "Zulieferer",
-   "zusammenfassung": "TSMC wählt Brazos County in Texas für ein Chipwerk über 22,6 Mrd. Dollar.",
-   "wirkung": "Das Werk stärkt die US-Lieferkette für Apple-Chips langfristig, was das Zoll- und Geopolitikrisiko leicht mindert. Kurzfristig dürfte Apples Kurs davon kaum beeinflusst werden.",
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Ein Börsenportal erklärt den heutigen Kursrückgang mit vier Gründen, ohne dass ein Text vorliegt.",
+   "wirkung": "Reiner Rückblick auf die Kursbewegung ohne neue Information. Kaum eigener Einfluss auf den Kurs.",
    "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
    "methode": "ki",
-   "gefunden": "2026-12-16T21:12:36Z"
+   "gefunden": "2026-12-16T21:31:31Z",
+   "reaktion": {
+    "start": 790.8,
+    "1h": null,
+    "seit": 0.0
+   }
   },
   {
    "key": "f4603dc4fd0af8:TSLA",
    "ticker": "TSLA",
-   "titel": "Musk: EVs Win on Efficiency “Even if the Whole Grid Is Powered by Hydrocarbons.” Bad News for Exxon and Chevron",
+   "titel": "Musk: E-Autos sind effizienter, 'selbst wenn das ganze Netz mit fossilen Brennstoffen betrieben wird'. Schlechte Nachricht für Exxon und Chevron",
+   "titel_original": "Musk: EVs Win on Efficiency “Even if the Whole Grid Is Powered by Hydrocarbons.” Bad News for Exxon and Chevron",
    "link": "https://www.tikr.com/blog/musk-evs-win-on-efficiency-even-if-the-whole-grid-is-powered-by-hydrocarbons-bad-news-for-exxon-and-chevron?ref=yahoofinance&tlnk=yf-261216-fhp4f65m&.tsrc=rss",
    "quelle": "Yahoo Finance",
    "zeit": "2026-12-16T19:15:14Z",
    "via": null,
    "via_name": null,
    "knoten": [
-    "elon-musk"
+    "elon-musk",
+    "tesla-autos"
    ],
    "stimmung": 0,
    "wichtigkeit": 1,
    "zeitraum": "kurzfristig",
-   "kategorie": "Allgemein",
-   "zusammenfassung": "Musk: EVs Win on Efficiency “Even if the Whole Grid Is Powered by Hydrocarbons.” Bad News for Exxon and Chevron",
-   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
-   "sicherheit": 0.15,
-   "methode": "regel",
-   "gefunden": "2026-12-16T21:03:31Z"
+   "kategorie": "Management",
+   "zusammenfassung": "Musk betonte, dass E-Autos auch bei fossil erzeugtem Strom weniger Energie verbrauchen als Verbrenner.",
+   "wirkung": "Bekannte Aussage ohne neue Geschäftsinformation; keine messbare Kurswirkung.",
+   "sicherheit": 0.85,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-16T21:31:59Z",
+   "reaktion": {
+    "start": 367.605,
+    "1h": -0.73,
+    "seit": -1.1
+   }
   },
   {
-   "key": "bca39ba69255c8:TSLA",
-   "ticker": "TSLA",
-   "titel": "BYD goes to court to cancel Land Rover’s Defender design rights",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSGlIeFF6TzBWLWdRaFVEMXBmQjlJZGVOTzVFMFVZcnJGbUpDSC1TUmdzb0JfYlJudEFXRC1wdzhTN1pSelpPaXVtNnNibUdNMUdTaTJoNzg0MHh2dmtzM2RVXzFOanVqWlFsbklrTUN2ZWpTYzZ1bE9XVXFoUFpRX1oyLTQ4dDQ?oc=5",
-   "quelle": "Auto Trader NZ",
-   "zeit": "2026-12-16T19:10:29Z",
-   "via": "byd",
-   "via_name": "BYD",
+   "key": "3109b6bbf9bb0c:QBTS",
+   "ticker": "QBTS",
+   "titel": "IBM Aktie: Göppinger warnt vor Diebstahl auf Vorrat",
+   "titel_original": "IBM Aktie: Göppinger warnt vor Diebstahl auf Vorrat",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcnoySVJzNHhxRHM5LW15WGxoVWFDY3p5aF81R3BoTWphTHo0Ui14WVFRcmN2cDhWRlJrYzUwMFhhWG81NC01SVdIM1M1YzZINElYNXotSHI5dzZpZDlCQng3Y0FBR1Y0NUQyeGFHSzVsVHE2QXhNVFdJazc4T0UtbURJZmVsU3dpT1d6UzluOGxTYktlUjUzRTJndEJxV00wb3RRNDhB?oc=5",
+   "quelle": "Börse Express",
+   "zeit": "2026-12-16T19:09:08Z",
+   "via": "ibm",
+   "via_name": "IBM",
    "knoten": [
-    "byd"
+    "ibm",
+    "pqc"
    ],
    "stimmung": 0,
    "wichtigkeit": 1,
-   "zeitraum": "kurzfristig",
-   "kategorie": "Allgemein",
-   "zusammenfassung": "BYD goes to court to cancel Land Rover’s Defender design rights",
-   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
-   "sicherheit": 0.15,
-   "methode": "regel",
-   "gefunden": "2026-12-16T21:03:31Z"
-  },
-  {
-   "key": "2d116c10c22db1:SAP.DE",
-   "ticker": "SAP.DE",
-   "titel": "Microsoft-Aktie bei 395,80 Euro – 0,29 % gefallen",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNR09LNDZhUUVyZlpJSjc4bkRnTVNpZUZsUnFpajlFeFU0WklIRnZ5RFdvM0ljNExvaFcyUjJDOGhLbDM4Q1VPQzI1OFJzV1Q1LVc5NEVxRG1xeXh2N0wtaEtsVURmNXZ4NmQzRnktSEFZV01vMUh0NmJHTE5mbFp5N2cxenRxLUJ4?oc=5",
-   "quelle": "IT Journal",
-   "zeit": "2026-12-16T19:08:26Z",
-   "via": "microsoft",
-   "via_name": "Microsoft",
-   "knoten": [
-    "microsoft"
+   "zeitraum": "langfristig",
+   "kategorie": "Konkurrenz",
+   "zusammenfassung": "Es wird vor dem Prinzip gewarnt, verschlüsselte Daten heute zu stehlen, um sie später mit Quantencomputern zu entschlüsseln.",
+   "wirkung": "Hält das Thema Verschlüsselungsrisiko durch Quantencomputer im Gespräch, direkte Wirkung auf D-Wave ist kaum messbar.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
    ],
-   "stimmung": 0,
-   "wichtigkeit": 1,
-   "zeitraum": "kurzfristig",
-   "kategorie": "Allgemein",
-   "zusammenfassung": "Microsoft-Aktie bei 395,80 Euro – 0,29 % gefallen",
-   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
-   "sicherheit": 0.15,
-   "methode": "regel",
-   "gefunden": "2026-12-16T21:03:31Z"
-  },
-  {
-   "key": "9a99bacf8b4c6a:TSLA",
-   "ticker": "TSLA",
-   "titel": "BYD asks UK court to cancel Land Rover Defender design rights in Ti7 dispute",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTTM3TE9UMDNoZ1k1RjZqRHlLX0RsMmQyS1M1NXcyU1hzOHFmUk0wRmpDcmtlMkpKc0taQ3picVQ3MW1OT0dVcG5KbXBsbTJNai1sUHZqZjEwV0lXSEpnQW4xSy1GbG5nUVRRY2kxYng0RFM2MDJtYzF6YVlkaFJfOXNtYjA?oc=5",
-   "quelle": "EVs & Beyond",
-   "zeit": "2026-12-16T19:04:23Z",
-   "via": "byd",
-   "via_name": "BYD",
-   "knoten": [
-    "byd"
-   ],
-   "stimmung": 0,
-   "wichtigkeit": 1,
-   "zeitraum": "kurzfristig",
-   "kategorie": "Allgemein",
-   "zusammenfassung": "BYD asks UK court to cancel Land Rover Defender design rights in Ti7 dispute",
-   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
-   "sicherheit": 0.15,
-   "methode": "regel",
-   "gefunden": "2026-12-16T21:03:31Z"
+   "methode": "ki",
+   "gefunden": "2026-12-16T21:33:16Z",
+   "reaktion": {
+    "start": 8.855,
+    "1h": 0.34,
+    "seit": -1.86
+   }
   },
   {
    "key": "bf9cc2395de713:RHM.DE",
    "ticker": "RHM.DE",
-   "titel": "Rheinmetall's 2030 Ambitions Rest on Orders That Haven't Been Signed Yet",
+   "titel": "Rheinmetalls Ziele für 2030 beruhen auf noch nicht unterzeichneten Aufträgen",
+   "titel_original": "Rheinmetall's 2030 Ambitions Rest on Orders That Haven't Been Signed Yet",
    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQYXdXOC1qelRjV1BXRDJ5MVNLOWtGMXFSTHNkOW9zdlQ2WFBCaEJkRnVvQWk3aVc1RDUyS0dQZVpjbUctUWN6d0Ryak9VR1A2YzAxRFdGQXR2SFNPUTRNT0xhSHphVWVXSEM5WlRPNVVhQUNiQzZPaEJ2Z1ZSNGtEdUNrLWJ1TDJkaHRBQ0I2MVZjMC11amhMb25JTGRFV19pVy16M1QwdG1ta0xwU2g0UkRuOWFjRmxGSWNXTkViTktsRGs5aV9tdlNqQkFKaHJOQ0dPUkNPYm1QazdR?oc=5",
    "quelle": "AD HOC NEWS",
    "zeit": "2026-12-16T19:03:22Z",
    "via": null,
    "via_name": null,
-   "knoten": [],
-   "stimmung": 0,
-   "wichtigkeit": 1,
-   "zeitraum": "kurzfristig",
-   "kategorie": "Allgemein",
-   "zusammenfassung": "Rheinmetall's 2030 Ambitions Rest on Orders That Haven't Been Signed Yet",
-   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
-   "sicherheit": 0.15,
-   "methode": "regel",
-   "gefunden": "2026-12-16T21:03:31Z"
-  },
-  {
-   "key": "e1267b567e3ba8:AAPL",
-   "ticker": "AAPL",
-   "titel": "News | Advanced chipmaker TSMC picks Texas for first major US expansion outside of Arizona",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOT0ZkdGYxNFlaWkc4NEZQWU9DOVBVNmtaTmNTSUUwc3ItQXlkTzJpWjhXOEFyYXFmeE5mc2dKM2Z0ajRUVnVCZ3NaeEtTWjdHaDEyUFRtN3pXMWZhMUdiaVJzYWZVdmhjdHZhNlJDSTBucGs0dy0zNG1FSVhwRk5VM0hfQVN6XzBFbXNFYWp4dHZNVmlyQnBsWUJiLVZFdUZjT1ZuS0ZlcFV6RjR6S1ExR1ZiMDc1Y2l2S1FxcnZGeGRTU0k?oc=5",
-   "quelle": "CoStar",
-   "zeit": "2026-12-16T18:59:47Z",
-   "via": "tsmc",
-   "via_name": "TSMC",
    "knoten": [
-    "tsmc"
+    "bundeswehr",
+    "nato"
    ],
-   "stimmung": 0,
-   "wichtigkeit": 1,
-   "zeitraum": "langfristig",
-   "kategorie": "Zulieferer",
-   "zusammenfassung": "TSMC plant in Texas seine erste große US-Expansion außerhalb von Arizona.",
-   "wirkung": "Es handelt sich um dieselbe Nachricht wie zum Texas-Werk. Für Apple ergibt sich daraus nur ein langfristiger Diversifikationsvorteil in der Lieferkette.",
-   "sicherheit": 0.6,
-   "methode": "ki",
-   "gefunden": "2026-12-16T21:12:36Z"
-  },
-  {
-   "key": "f74460988a22a8:SAP.DE",
-   "ticker": "SAP.DE",
-   "titel": "AI Stocks Without Dividends? Direxion’s New Amazon, Apple, Microsoft ETFs Target 20% Income",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZG03bV9VMFdrZWRBMV9VZUxPbzM3X3RuZ0ZfUWdvMXhfNXRMQTVXc0NsZTFVNWhnNHZXWlJneUlXcTRkVlpaeTRRVGszVDdqRzhSYmZWZ1R4YkZQODhRT2FQUnZBdzZ6TlpkMXhLaV9tSGQ5NUVxeGpkblFRVk5YYlBTUmgxRlFVbmR0WllJMDVmQXBJazh1ZFVBdVZGNHRBZ2dGUU5nWUl2NW9YU1ZOY2NtN0lVeHZIYjFBVVNsN2p4S2lNUzZQR09UMnlqcXloZUFROTFZbjRQYVkzaG44?oc=5",
-   "quelle": "TradingView",
-   "zeit": "2026-12-16T18:58:22Z",
-   "via": "microsoft",
-   "via_name": "Microsoft",
-   "knoten": [
-    "amazon",
-    "microsoft"
-   ],
-   "stimmung": 0,
-   "wichtigkeit": 1,
-   "zeitraum": "kurzfristig",
-   "kategorie": "Allgemein",
-   "zusammenfassung": "AI Stocks Without Dividends? Direxion’s New Amazon, Apple, Microsoft ETFs Target 20% Income",
-   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
-   "sicherheit": 0.15,
-   "methode": "regel",
-   "gefunden": "2026-12-16T21:03:31Z"
-  },
-  {
-   "key": "f046dd0c076d49:AAPL",
-   "ticker": "AAPL",
-   "titel": "Apple Aktie: 8,5-Milliarden-Dollar-Deal mit Micron für US-Speicherchips",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQi03eHJYSnFrd2E4SmZ5eFRxSGlHN09XUHg4andkVW1vbXR0VV9yejc3ckUyN3pHd3V4dHBvRm56VXZYc3hRQ0tFY2loQlhpMlJSbm5IcGNqQ2VQSWxzaFU0eXdiRmJXYXk0TGFTd3hiWW8yLTdUNmFMSkNqUUNDSkc2TXBoZnVKZXZsRU45RklfdGlUUUZ1bEE0MkkzbmliTi0w?oc=5",
-   "quelle": "Goldesel.de",
-   "zeit": "2026-12-16T18:58:22Z",
-   "via": null,
-   "via_name": null,
-   "knoten": [
-    "iphone",
-    "mac",
-    "zoelle"
-   ],
-   "stimmung": 1,
+   "stimmung": -1,
    "wichtigkeit": 2,
    "zeitraum": "mittelfristig",
-   "kategorie": "Lieferkette",
-   "zusammenfassung": "Apple schließt laut Bericht einen Vertrag über 8,5 Mrd. Dollar mit Micron über Speicherchips aus US-Fertigung.",
-   "wirkung": "Der Deal sichert Apple Speicherversorgung und passt zu den US-Investitionszusagen, die Zollrisiken mindern können. Die Kosten und Konditionen sind unklar, und die Quelle ist eher dünn.",
-   "sicherheit": 0.45,
-   "methode": "ki",
-   "gefunden": "2026-12-16T21:12:36Z"
-  },
-  {
-   "key": "8e91f709cf1a48:AAPL",
-   "ticker": "AAPL",
-   "titel": "Apple Vision Pro reportedly out of stock for pickup at 99% of US Apple Stores",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVThrbnRERkE1bmZ2WGc3U09CeEhSbGFjSmVXTGhXRUZkZXhQSGVqQXAzanBPY2NHNDBwanFNTUUzUnhGU1Zsem5zS280VVpnWUd4MmdCck14Qi1hUnp4UnZ5YmFhWHFZR3cxdXRycWx6b2Z4MWFza1NhR3lrUzhSRkNTMzk5M1MzSjlKNVNWZ21Xc20wR1VaQ0w0Z1ZfRzc2MnhjcDFwZTJiVWJxZFhKTnFxZW5UaXZObEh6eTBGS23SAcYBQVVfeXFMT3lhZUZWd21kaTB2OTlyTE93TmhXdmh0eW5BXzdiemVaamUydGJGVnY1LXRHdG16WTFJWXpaZ2NkUFhFWWFNMEpnMy1xQU5mRGhYNzBXeXhQRTFXRE91Q2U2ekI2dGRmeFY4SHdWOFJ5Q1NUSlljOFJSaGl4bVdqeFJ3dF81VnBmazJSZ0Myc2NwQ0h6M1J3clZOZi1NQmNfTU5tenhqbG1nTnppbXRtWlJ4M3psZlhnTTBrV240Z1RnWGozdjR3?oc=5",
-   "quelle": "The Apple Post",
-   "zeit": "2026-12-16T18:57:21Z",
-   "via": null,
-   "via_name": null,
-   "knoten": [],
-   "stimmung": 0,
-   "wichtigkeit": 1,
-   "zeitraum": "kurzfristig",
-   "kategorie": "Produkt",
-   "zusammenfassung": "Die Vision Pro ist laut Bericht in fast allen US-Apple-Stores nicht zur Abholung verfügbar.",
-   "wirkung": "Das kann hohe Nachfrage bedeuten, aber ebenso ein Auslaufen oder knappe Produktion. Wegen des geringen Umsatzanteils ist die Kursrelevanz gering.",
+   "kategorie": "Prognose",
+   "zusammenfassung": "Ein Kommentar weist darauf hin, dass die Mittelfristziele bis 2030 auf Aufträgen beruhen, die noch nicht fest vergeben sind.",
+   "wirkung": "Betont das Umsetzungsrisiko der ambitionierten Planung und kann die Skepsis der Anleger verstärken. Neue Fakten sind nicht erkennbar.",
    "sicherheit": 0.5,
+   "erwartung": [
+    -1.0,
+    0.0
+   ],
    "methode": "ki",
-   "gefunden": "2026-12-16T21:12:36Z"
+   "gefunden": "2026-12-16T21:31:31Z",
+   "reaktion": {
+    "start": 790.8,
+    "1h": null,
+    "seit": 0.0
+   }
   },
   {
-   "key": "3e71dec73cfeb3:SAP.DE",
-   "ticker": "SAP.DE",
-   "titel": "CTERA brings enterprise file data to Microsoft 365 Copilot",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbGJqQzVTdzVkWEdtcS0waXdWOGMxcDMzQTJleVZUalhEcjRLWG9iX0lTaDBaQklyaFFVV1k3bEJ0b0xzbkJSQ2tfbGJfdGQ0bjRIRDhWbmFydDJWQVVCZF9jN1pxZ3ZKUUd2WDhpb1J1ZzlTTGRxVnJNVmk1UEJLLXBtMEdXek9OejZseEpEcGhxU2YtaXdpUzlidHh1RXBG?oc=5",
-   "quelle": "Technology Record",
-   "zeit": "2026-12-16T18:56:15Z",
-   "via": "microsoft",
-   "via_name": "Microsoft",
+   "key": "61acf4f4593843:IONQ",
+   "ticker": "IONQ",
+   "titel": "IBM peilt bis 2030 Milliardenumsätze mit Quantengeschäft an",
+   "titel_original": "IBM peilt bis 2030 Milliardenumsätze mit Quantengeschäft an - Nachrichten und Statistiken",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSjl1SUV3d3BDUEdUTHA2aVpYZnRyQmR1LVdGZE03ZW5sN1pIOEJTcjZzcjd3SG5rSjN4SkhXNlBSU3Q2UUV1TGdxbzlGcktJSzRLRktxYlFUTXV1OWYyRGxHV3pLblVobGRQY1NaT3kzaXFmby1tOEVGTy16SXVHajQ2Y0p5S0UzZXNNM0IyRnZWMVU?oc=5",
+   "quelle": "IndexBox",
+   "zeit": "2026-12-16T18:35:43Z",
+   "via": "ibm",
+   "via_name": "IBM",
    "knoten": [
-    "microsoft"
+    "ibm",
+    "quanten-thema"
    ],
    "stimmung": 0,
-   "wichtigkeit": 1,
-   "zeitraum": "kurzfristig",
-   "kategorie": "Allgemein",
-   "zusammenfassung": "CTERA brings enterprise file data to Microsoft 365 Copilot",
-   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
-   "sicherheit": 0.15,
-   "methode": "regel",
-   "gefunden": "2026-12-16T21:03:31Z"
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Konkurrenz",
+   "zusammenfassung": "IBM stellt in Aussicht, mit Quantencomputing bis 2030 Umsätze in Milliardenhöhe zu erzielen.",
+   "wirkung": "Stützt einerseits das Vertrauen in den Gesamtmarkt und damit das Quanten-Thema, unterstreicht andererseits die Stärke des Konkurrenten IBM. Nettoeffekt für IonQ unklar, leicht stimmungsstützend möglich.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -1.0,
+    2.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-16T21:32:51Z",
+   "reaktion": {
+    "start": 29.3901,
+    "1h": 2.04,
+    "seit": 1.97
+   }
   },
   {
-   "key": "3ee39b3157d9fd:TSLA",
-   "ticker": "TSLA",
-   "titel": "Musk Says FSD Is “Probably Approved in the UK” by Early March. Tesla’s Software Revenue Could Get a New Market",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNSHc4RzNtcXAtcHNCaG9PSGVXalFnb1VROWtYYUFaZFdDcUtvM21jUU12TlF5T0tFaW0tOEk4LTF5cXlmalVFcTF1djZxck5QWnQtLS1PaDVkVFNhb2RVdTJud0hyS3hsVDA5bG9KMEREVHN1SnVuc0R6cFVQaXFSTGtjM2Jkc3dGM2tOYkNpSkNjX0c4MzZBdVRHc0tycGNsbUVNaVJLSzBNc2tTemx0enhrVFBWbzdOSVBFYzc2SGlsV3FLRW82VTlRa3BsZTI3WkFjdUdxbFdzZE9iV3c?oc=5",
-   "quelle": "TIKR.com",
-   "zeit": "2026-12-16T18:56:15Z",
-   "via": null,
-   "via_name": null,
+   "key": "61acf4f4593843:QBTS",
+   "ticker": "QBTS",
+   "titel": "IBM peilt bis 2030 Milliardenumsätze mit Quantengeschäft an",
+   "titel_original": "IBM peilt bis 2030 Milliardenumsätze mit Quantengeschäft an - Nachrichten und Statistiken",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSjl1SUV3d3BDUEdUTHA2aVpYZnRyQmR1LVdGZE03ZW5sN1pIOEJTcjZzcjd3SG5rSjN4SkhXNlBSU3Q2UUV1TGdxbzlGcktJSzRLRktxYlFUTXV1OWYyRGxHV3pLblVobGRQY1NaT3kzaXFmby1tOEVGTy16SXVHajQ2Y0p5S0UzZXNNM0IyRnZWMVU?oc=5",
+   "quelle": "IndexBox",
+   "zeit": "2026-12-16T18:35:43Z",
+   "via": "ibm",
+   "via_name": "IBM",
    "knoten": [
-    "elon-musk",
-    "fsd"
+    "dwave-gate",
+    "ibm",
+    "quanten-thema"
    ],
    "stimmung": 1,
    "wichtigkeit": 2,
    "zeitraum": "mittelfristig",
-   "kategorie": "Produkt/Regulierung",
-   "zusammenfassung": "Musk erwartet eine FSD-Zulassung in Großbritannien voraussichtlich bis Anfang März.",
-   "wirkung": "Ein neuer Markt für Software-Umsätze wäre leicht positiv. Musks Zeitangaben haben sich jedoch oft verzögert, daher ist die Aussage unsicher.",
-   "sicherheit": 0.55,
+   "kategorie": "Konkurrenz",
+   "zusammenfassung": "IBM strebt bis 2030 Umsätze in Milliardenhöhe mit Quantencomputing an.",
+   "wirkung": "Ambitionierte Ziele des großen Konkurrenten stützen die Erzählung vom wachsenden Quantenmarkt, was auch D-Wave helfen kann. Gleichzeitig steigt der Wettbewerbsdruck im Gate-Modell.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -1.0,
+    2.0
+   ],
    "methode": "ki",
-   "gefunden": "2026-12-16T21:13:57Z"
+   "gefunden": "2026-12-16T21:33:16Z",
+   "reaktion": {
+    "start": 8.745,
+    "1h": 1.89,
+    "seit": -0.63
+   }
   },
   {
-   "key": "6a30b14a331f6b:SAP.DE",
-   "ticker": "SAP.DE",
-   "titel": "Microsoft Aktie: OpenAI wiegt schwer im Auftragsbestand",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOLThFVXJ0R2prVmk3TUZ2NVZBM0tpdnZmbVVxTHM2WUo3MTBiTlVwLVZsWXZQTm5Ddm9rdU1SUGYyOXFJNHhTbVRjWmI2ZGgtMWVYQmN2UWhkcnhkX1k2TnlRa3UzY24yeS1UY3VnQlQ2RnhKN181SXNkaGVkazJhYm1RTEdxM1E3RW95SVlqd05ndw?oc=5",
+   "key": "61acf4f4593843:RGTI",
+   "ticker": "RGTI",
+   "titel": "IBM peilt bis 2030 Milliardenumsätze mit Quantengeschäft an",
+   "titel_original": "IBM peilt bis 2030 Milliardenumsätze mit Quantengeschäft an - Nachrichten und Statistiken",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSjl1SUV3d3BDUEdUTHA2aVpYZnRyQmR1LVdGZE03ZW5sN1pIOEJTcjZzcjd3SG5rSjN4SkhXNlBSU3Q2UUV1TGdxbzlGcktJSzRLRktxYlFUTXV1OWYyRGxHV3pLblVobGRQY1NaT3kzaXFmby1tOEVGTy16SXVHajQ2Y0p5S0UzZXNNM0IyRnZWMVU?oc=5",
+   "quelle": "IndexBox",
+   "zeit": "2026-12-16T18:35:43Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm",
+    "quanten-thema"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 2,
+   "zeitraum": "langfristig",
+   "kategorie": "Konkurrenz",
+   "zusammenfassung": "IBM stellt in Aussicht, mit Quantencomputing bis 2030 Umsätze in Milliardenhöhe zu erzielen.",
+   "wirkung": "Stützt die Erzählung eines wachsenden Quantenmarkts, was dem Sektor Rückenwind geben kann; zugleich unterstreicht es IBMs Vorsprung als großer Konkurrent. Netto eher neutral.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -1.0,
+    2.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-16T21:33:39Z",
+   "reaktion": {
+    "start": 10.27,
+    "1h": 2.24,
+    "seit": 1.46
+   }
+  },
+  {
+   "key": "f8c5330d8ae91d:QBTS",
+   "ticker": "QBTS",
+   "titel": "D-Wave Quantum Aktie: Kunde aus dem eigenen Umfeld",
+   "titel_original": "D-Wave Quantum Aktie: Kunde aus dem eigenen Umfeld",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPamd3WG1rUkdPeERCbW1rbjI5dWlxZTNtQWtvWG5leGZubGppSy0zQXJpeXdKNmYxSlZ1bEtndjVfaDZxQkhIeXk1VHJTeF9Xd3B2Z1QxZTFDdmVIQ0VQbkJ1VV9maFhSUldzRjRVRkhMSTk1ZXNVdGdMVmhRMW9iUHdUZVlBZw?oc=5",
    "quelle": "Finanztrends",
-   "zeit": "2026-12-16T18:55:06Z",
-   "via": "microsoft",
-   "via_name": "Microsoft",
-   "knoten": [
-    "ki-boom",
-    "microsoft"
-   ],
-   "stimmung": 0,
-   "wichtigkeit": 1,
-   "zeitraum": "mittelfristig",
-   "kategorie": "Partner",
-   "zusammenfassung": "Laut dem Artikel macht OpenAI einen großen Teil von Microsofts Auftragsbestand aus.",
-   "wirkung": "Der Artikel thematisiert das Klumpenrisiko in den KI-Cloud-Aufträgen von Microsoft. Für SAP berührt das höchstens die allgemeine Stimmung zu KI-Investitionen, ein direkter Effekt ist unwahrscheinlich.",
-   "sicherheit": 0.6,
-   "methode": "ki",
-   "gefunden": "2026-12-16T21:13:17Z"
-  },
-  {
-   "key": "2eaa707525b8df:AAPL",
-   "ticker": "AAPL",
-   "titel": "TSMC Stocks Climb 3.79% After Texas Confirms $22.6 Billion Brazos County Chip Campus",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxON3YxMkVseXp5U0dMMGZxdWFlWTBUeHRKeWJiVWNxb0htZV80N2UzTnVQQkF2SjdyYmN6alRHalVnTTZtODVXOEZZV0dqVUlvLTk4SHNsLUZncFUwa1lLbXIzcloyR2ZHekI0WFRUUzNuMksyenF0QzZMRTIweTlNbEZGSzRYdGFJZGl1dkhnU3dQMTFpTjI3NDl1bGgxX3VuTXJnMUtTQmRjaGc0dG5xZUtZbFdpS0JIblJfRlY0TkhCb2xHdGxGSmNvSnJqcHpwcnhoX3FRWHFBdw?oc=5",
-   "quelle": "TradingView",
-   "zeit": "2026-12-16T18:53:10Z",
-   "via": "tsmc",
-   "via_name": "TSMC",
-   "knoten": [
-    "tsmc"
-   ],
-   "stimmung": 0,
-   "wichtigkeit": 1,
-   "zeitraum": "kurzfristig",
-   "kategorie": "Zulieferer",
-   "zusammenfassung": "Die TSMC-Aktie steigt um 3,8 % nach der Bestätigung des Texas-Campus.",
-   "wirkung": "Das betrifft vor allem TSMC. Für Apple ist es allenfalls ein indirekter Lieferkettenaspekt.",
-   "sicherheit": 0.6,
-   "methode": "ki",
-   "gefunden": "2026-12-16T21:12:36Z"
-  },
-  {
-   "key": "32689f8ba4975e:TSLA",
-   "ticker": "TSLA",
-   "titel": "Tesla Applies For California Robotaxi Permit. The EV Giant Will Have To Do This.",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOb3laODdKNWJPeDk4ellRcm56c3MyWFhGZWdhQmNHenVmNFkyaFQ3Z3Bvc3NmanFjdlRoMlVsZm82cFc3NFhhOXgwaFlLM2xINWdfcTNfYWZwVGZYTWNDQ1ZjVUdRZVoyYWtXaUpWUjJPX3lwOHhKRmowUXJXZVdGTU9iUFZSOGt3WUhQX3poRW15Z0pPTkFmZ3A3QkV5X0NUc29vLVRZM3NYbXc2eEExTA?oc=5",
-   "quelle": "Investor's Business Daily",
-   "zeit": "2026-12-16T18:49:00Z",
+   "zeit": "2026-12-16T18:24:09Z",
    "via": null,
    "via_name": null,
    "knoten": [
-    "fsd",
-    "waymo"
-   ],
-   "stimmung": 1,
-   "wichtigkeit": 3,
-   "zeitraum": "mittelfristig",
-   "kategorie": "Robotaxi/Regulierung",
-   "zusammenfassung": "Tesla hat in Kalifornien eine Genehmigung für Robotaxis beantragt und muss dafür weitere Auflagen erfüllen.",
-   "wirkung": "Das ist ein Schritt in Richtung kommerzielles Robotaxi in einem wichtigen Markt, was die Bewertungsstory stützt. Die Genehmigung ist allerdings ungewiss und dürfte Zeit brauchen.",
-   "sicherheit": 0.55,
-   "methode": "ki",
-   "gefunden": "2026-12-16T21:13:57Z"
-  },
-  {
-   "key": "afd97a384e6fe1:AAPL",
-   "ticker": "AAPL",
-   "titel": "TSMC Aktie: Texas wird zweites Standbein",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSm5qMENSaG1UbHhVcUlmYzZBOXJhaFpjWmRqRGpfMVhXYnd6dGVPcEZKWWk3VktxR2lRaHlsSERlLWNiWlc4UDgzSU5YMTFpdkduVXBkYkZCV1VhUHR1dm1JWjVsaXMzajE1ZEFpSWUwODNfYU0zWmNnTWN5M0xiZFZB?oc=5",
-   "quelle": "Kapitalmarktexperten",
-   "zeit": "2026-12-16T18:45:47Z",
-   "via": "tsmc",
-   "via_name": "TSMC",
-   "knoten": [
-    "tsmc"
+    "dwave-gate",
+    "quanten-thema"
    ],
    "stimmung": 0,
-   "wichtigkeit": 1,
-   "zeitraum": "langfristig",
-   "kategorie": "Zulieferer",
-   "zusammenfassung": "Texas soll für TSMC ein zweites US-Standbein werden.",
-   "wirkung": "Die Meldung wiederholt die Texas-Nachricht. Für Apple ergibt sich ein geringer, langfristiger Effekt auf die Lieferkettensicherheit.",
-   "sicherheit": 0.6,
-   "methode": "ki",
-   "gefunden": "2026-12-16T21:12:36Z"
-  },
-  {
-   "key": "e385acff4e1442:AAPL",
-   "ticker": "AAPL",
-   "titel": "TSMC to Build $22.6B Fab in Texas",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1zWDl5QW96NDVtUmFOVFYxdkVjVllWOExSdVJhRm02WDVVQVI1dXQ4S1pMOWJZZUUxSXRXTm1LcVc0UDBtczdSR0dadTJyNllScW9hZEVVa0lYQS1Lb0Y5VUhkX3hpLUta?oc=5",
-   "quelle": "EE Times",
-   "zeit": "2026-12-16T18:39:19Z",
-   "via": "tsmc",
-   "via_name": "TSMC",
-   "knoten": [
-    "tsmc"
-   ],
-   "stimmung": 0,
-   "wichtigkeit": 1,
-   "zeitraum": "langfristig",
-   "kategorie": "Zulieferer",
-   "zusammenfassung": "TSMC baut eine Fab für 22,6 Mrd. Dollar in Texas.",
-   "wirkung": "Das ist ein Duplikat der Texas-Meldung. Kurzfristig ist kaum Wirkung auf Apple zu erwarten.",
-   "sicherheit": 0.6,
-   "methode": "ki",
-   "gefunden": "2026-12-16T21:12:36Z"
-  },
-  {
-   "key": "417fe3d4107a12:TSLA",
-   "ticker": "TSLA",
-   "titel": "Elon Musk Once Laughed At BYD. Now It Could Outsell Tesla 2-To-1 This Quarter",
-   "link": "https://www.benzinga.com/markets/prediction-markets/26/12/64221301/byd-tesla-sales-this-quarter?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
-   "quelle": "Yahoo Finance",
-   "zeit": "2026-12-16T18:35:50Z",
-   "via": null,
-   "via_name": null,
-   "knoten": [
-    "byd",
-    "china",
-    "elon-musk",
-    "tesla-autos"
-   ],
-   "stimmung": -1,
    "wichtigkeit": 2,
    "zeitraum": "kurzfristig",
-   "kategorie": "Konkurrenz",
-   "zusammenfassung": "BYD könnte im laufenden Quartal fast doppelt so viele reine E-Autos verkaufen wie Tesla, obwohl Tesla auf ein Rekordjahr bei den Auslieferungen zusteuern könnte.",
-   "wirkung": "Das unterstreicht den Wettbewerbsdruck aus China, der allerdings bekannt ist. Die Kurswirkung dürfte gering bleiben.",
-   "sicherheit": 0.6,
+   "kategorie": "Auftrag",
+   "zusammenfassung": "Der Artikel deutet an, dass der neue Großkunde dem Unternehmen nahesteht.",
+   "wirkung": "Falls der Kunde verbunden ist, könnte der Auftrag kritischer bewertet werden und die Euphorie dämpfen. Details sind unklar.",
+   "sicherheit": 0.4,
+   "erwartung": [
+    -3.0,
+    1.0
+   ],
    "methode": "ki",
-   "gefunden": "2026-12-16T21:13:57Z"
+   "gefunden": "2026-12-16T21:33:16Z",
+   "reaktion": {
+    "start": 8.62,
+    "1h": 2.44,
+    "seit": 0.81
+   }
   },
   {
-   "key": "fa75c327ca3d67:SAP.DE",
-   "ticker": "SAP.DE",
-   "titel": "Oizn Systems Launches Ask Tut, an AI Assistant for Microsoft Dynamics 365, on Microsoft Marketplace",
-   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOdS1lNnd1dFA0d284WEg0aVJOeHJyZjdMd3RNWl9CQ0xCUU5LWXZkaW9UY1BLR1BQV2k4OF9Nd3dfYTlvS0NkN3d0bHZIQ0hwR2hoNVRYcmg1emROX19OUFdIcHY4VzlhMjlxODRmeU50TFhtd3BJcEZxVFJ3Nkl4QzRhTW5nVkdIVmVQbmUxWi1iQmxnZ0ttLU53VHRaTzEyV1NPaC1hbWlXdnliUVFFMl9kcDZzSS1hSjF2Slc5OWc4dnlqZFFkOHVvdGMtMEtaUE5BUVd2dFNodHZMTUNXYnVBSG1FNk56dFNZMU9ObVY?oc=5",
-   "quelle": "The Des Moines Register",
-   "zeit": "2026-12-16T18:32:14Z",
-   "via": "microsoft",
-   "via_name": "Microsoft",
+   "key": "c162726ea8bb75:RGTI",
+   "ticker": "RGTI",
+   "titel": "Rigetti Computing (RGTI) könnte nach 7%-Erholung um 4% unterbewertet sein",
+   "titel_original": "Rigetti Computing (RGTI) Could Be 4% Undervalued After Its 7% Rebound",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPdmRiTlM5eXlQVWEzUUV1cjlocDVhMTdqMEdQNUs3VUZtaEd2ZjVPc1JRMk1tOXJPa0l6NDZZNzZOZHQtVi1IWTJXRGJjV3VtS3dWN1RMbzZra0xIbmpBQW5NVm9HYnpLWUstNkdacGRhQTFKSzBRZUg4cmJjM0U0XzVCNU5aZjRhOXc3TzNOSVh3OWo2LXg2b0lhQnlkblMtVjZFSmU2RFFRZTQyRFpickNTckhnS2RHSElrV2hlSWVLZE4td2lPNEhQOGU4M25FWnd0T19MTElLd9IB3wFBVV95cUxNRWF1b0NfVVhtT0dzYXRBdERaVHhENFpqMGZ4YndhOFFWeFlpM2FMZ1FtVFdCRVFWdnhoa25qQXVvSVBXbWZpOEQzTUxXMUlCU2dweHIyVkR4RDMyRTJnNkFpNnZCeHJ2cHUxdFJ0dnhjUVg4MHo4eUMxakF4RzlfMVdFWVJhbDJqTXdIenU4S29yV0pObHY5aElmZFpfbjVabGR1ZkY5SFhIUVd2cFc4NzVMUFBBN3RjVnU2YUItUl9tM1UzRzA5ajRYRDZHeDFORHhfblM4bG9JVTBEYW1z?oc=5",
+   "quelle": "Simply Wall St",
+   "zeit": "2026-12-16T18:12:10Z",
+   "via": null,
+   "via_name": null,
    "knoten": [
-    "joule",
-    "microsoft",
-    "s4hana"
+    "quanten-thema"
    ],
    "stimmung": 0,
    "wichtigkeit": 1,
-   "zeitraum": "mittelfristig",
-   "kategorie": "Konkurrenz",
-   "zusammenfassung": "Oizn Systems bringt mit Ask Tut einen KI-Assistenten für Microsoft Dynamics 365 auf den Markt.",
-   "wirkung": "Das Dynamics-Ökosystem konkurriert mit SAP S/4HANA und Joule. Es handelt sich aber um eine kleine Drittanbieter-Lösung, die Wirkung auf SAP dürfte daher vernachlässigbar sein.",
+   "zeitraum": "kurzfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Simply Wall St sieht nach einem Kursanstieg von 7% eine leichte Unterbewertung von rund 4% nach eigenem Modell.",
+   "wirkung": "Automatisierte Bewertungsnotiz ohne neue Information, kaum Kurswirkung.",
    "sicherheit": 0.7,
-   "methode": "ki",
-   "gefunden": "2026-12-16T21:13:17Z"
-  },
-  {
-   "key": "3e27c629abbc07:AAPL",
-   "ticker": "AAPL",
-   "titel": "TSMC Taps Brazos County for $22.6 Billion Texas Fab as U.S. Buildout Widens",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE05WGpPODcxVlhIU3dRRjRFcHl6b0hGTFdiV3pMTzlPVzRhc2dSUlFfMlZBVmQ5d0p2TmxySVl5VXhLUDJHbW5UeEhua1NMd2FXVlEzazNoYl9oQmxpdm80eTRxMHZ4eERnVUF6Q2pLMndOUnlyQ3c?oc=5",
-   "quelle": "BigGo Finance",
-   "zeit": "2026-12-16T18:15:00Z",
-   "via": "tsmc",
-   "via_name": "TSMC",
-   "knoten": [
-    "tsmc"
+   "erwartung": [
+    0.0,
+    0.0
    ],
-   "stimmung": 0,
-   "wichtigkeit": 1,
-   "zeitraum": "langfristig",
-   "kategorie": "Zulieferer",
-   "zusammenfassung": "TSMC wählt Brazos County in Texas für eine Fab über 22,6 Mrd. Dollar.",
-   "wirkung": "Die Meldung wiederholt die TSMC-Investition. Die Wirkung auf Apple ist gering und langfristig.",
-   "sicherheit": 0.6,
    "methode": "ki",
-   "gefunden": "2026-12-16T21:27:13Z"
-  },
-  {
-   "key": "2aebeee1b04440:AAPL",
-   "ticker": "AAPL",
-   "titel": "Billionaire Warren Stephens’ Stephens Inc. Reported a $9.1 Billion 13F Portfolio Across 1,319 Positions, With Apple on Top",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNaXZXYWlmbXlVWkxEeENNdUtqeFpLNDRXMzlkZGNvUXYxbzZzSTE2MEVHeENETVNYX3hPZUstUVZGQV9vQ00yOVlJYU5TeEhGMUk3eFJYX0puZG1JRFdFVFZBUTd0RWk3MEVuOWRnSG5YN0RsVzRkd1ZmRm1aOGhjc0JQd2Q4M1JhME96dXRrb3c5Z2tocFhOT01nRTIwVVhvdVNYbjN5QmU?oc=5",
-   "quelle": "Yahoo Finance",
-   "zeit": "2026-12-16T18:14:56Z",
-   "via": null,
-   "via_name": null,
-   "knoten": [],
-   "stimmung": 0,
-   "wichtigkeit": 1,
-   "zeitraum": "kurzfristig",
-   "kategorie": "Investoren",
-   "zusammenfassung": "Laut 13F-Bericht ist Apple die größte Position im Portfolio von Stephens Inc.",
-   "wirkung": "Das ist eine reine Portfoliomeldung ohne Kursrelevanz.",
-   "sicherheit": 0.8,
-   "methode": "ki",
-   "gefunden": "2026-12-16T21:27:13Z"
-  },
-  {
-   "key": "a4ffe3a3437cbf:TSLA",
-   "ticker": "TSLA",
-   "titel": "Tesla Files for California DMV Permit to Put Self-Driving Robotaxis on Public Roads Without Safety Drivers",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNM0ZhZndMTzhKRnRrc19fTWNXN3FjN3k0bGMwRG04WnpDaFdQMVVUdFk5cFFiT2VjVmNJcmVMRjkybnJnUTN4ZUM2dTdlOEM0MjZuandDaVVWNWUxRktkbEY4a3ZISjFGbF9XdjhBa2dtTGc3N0Y4RjZWTFM3cGZiVDN4T1l6RzVZZkhpbU1aTEZNWmczWEpLal9kZTVNVFRieDVYOEI4ektCeDlRdlh5bzg4aDVEU0V2RUxtRVlrWk1OdWl6eGlRWmIxWnM3WUZxTnc?oc=5",
-   "quelle": "TipRanks",
-   "zeit": "2026-12-16T18:13:22Z",
-   "via": null,
-   "via_name": null,
-   "knoten": [
-    "fsd",
-    "waymo"
-   ],
-   "stimmung": 1,
-   "wichtigkeit": 2,
-   "zeitraum": "mittelfristig",
-   "kategorie": "Robotaxi/Regulierung",
-   "zusammenfassung": "Tesla hat beim kalifornischen DMV eine Genehmigung für fahrerlose Robotaxis ohne Sicherheitsfahrer beantragt.",
-   "wirkung": "Die Meldung betrifft dasselbe Ereignis wie der IBD-Bericht. Sie ist leicht positiv, die Zulassung ist aber offen.",
-   "sicherheit": 0.6,
-   "methode": "ki",
-   "gefunden": "2026-12-16T21:13:57Z"
-  },
-  {
-   "key": "d61c09a75bb286:TSLA",
-   "ticker": "TSLA",
-   "titel": "Jim Cramer: SpaceX Was “Dead Right to Pass.” Starlink Alone Out-Earned All of Tesla More Than 3x in Q3",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPQ3BWWGg0UlFTNGRaa25UYjl3MnkySlFJeVYyTFlXWHQ1aThUM0JYeHZYenozNExWQ3hxOC1hMm0zT2ZMUWxFWXFiTk4ySDkzaWNNcGpPUE9fcWNPRjU2SW10YXlsaVJwZktoT1MyY0x2elJWc1VzaFluQy03djhyTjA5TUdFYkhzLTZvb0hnMkpYQkhQTFJkT1ZSNmxiOV9yN1NfSU9hamRXREQ2bk9UeHZXQ2Vrclk2bmNpSEMtWllWWDV5Q1BMUlNuYkJjZ0NYRkFF?oc=5",
-   "quelle": "TIKR.com",
-   "zeit": "2026-12-16T18:11:15Z",
-   "via": null,
-   "via_name": null,
-   "knoten": [
-    "elon-musk"
-   ],
-   "stimmung": 0,
-   "wichtigkeit": 1,
-   "zeitraum": "kurzfristig",
-   "kategorie": "Meinung",
-   "zusammenfassung": "Jim Cramer kommentiert, dass Starlink im dritten Quartal mehr als dreimal so viel verdient habe wie Tesla insgesamt.",
-   "wirkung": "Es handelt sich um eine Kommentarmeinung ohne neue Fakten zu Tesla. Der Vergleich könnte allenfalls die Bewertungsdebatte anheizen.",
-   "sicherheit": 0.5,
-   "methode": "ki",
-   "gefunden": "2026-12-16T21:13:57Z"
-  },
-  {
-   "key": "874f847919e0f6:SAP.DE",
-   "ticker": "SAP.DE",
-   "titel": "Chevron wins approval from Texas regulator for Microsoft data center power plant (CVX:NYSE)",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPb21JOVVRSWJWWUxnYWd5T1o1T0FmS3N5TTZYZTFJcTRuMmxsQWJMSk5aZzVQbVF0dXVwaW1nZlEyTi1lbFE5VnlHSG5aZXdqZVNiM3lEdm5mX25jRG1Rc3h6Rkk4ZmhsSnJLUUdUMWtSU2JyNklRV2JWdDhYaUhqZDRrS25HNGQyZ2dJRGZULVpWQUF3N2VJU2dfYXpablNrVmlRNFdZRGpxSmN5TE5xRGlWWHNrVl9CRmc?oc=5",
-   "quelle": "Seeking Alpha",
-   "zeit": "2026-12-16T18:10:24Z",
-   "via": "microsoft",
-   "via_name": "Microsoft",
-   "knoten": [
-    "ki-boom",
-    "microsoft"
-   ],
-   "stimmung": 0,
-   "wichtigkeit": 1,
-   "zeitraum": "langfristig",
-   "kategorie": "Infrastruktur/KI",
-   "zusammenfassung": "Chevron erhält in Texas die Genehmigung für ein Kraftwerk zur Versorgung eines Microsoft-Rechenzentrums.",
-   "wirkung": "Zeigt den anhaltenden Ausbau von KI-Rechenzentren, was den KI-Boom bestätigt, auf dem auch SAP mit Joule aufsetzt. Der Bezug zu SAP ist jedoch sehr indirekt.",
-   "sicherheit": 0.6,
-   "methode": "ki",
-   "gefunden": "2026-12-16T21:27:54Z"
-  },
-  {
-   "key": "bd99cb021bc259:TSLA",
-   "ticker": "TSLA",
-   "titel": "Tesla’s US Sales Set To Fall 10% In 2026, Toyota To Close Gap On GM, Cox Automotive Says",
-   "link": "https://stocktwits.com/news-articles/markets/equity/tesla-s-us-sales-set-to-fall-10-in-2026-toyota-to-close-gap-on-gm-cox-automotive-says/cNdGKLyRaTM?.tsrc=rss",
-   "quelle": "Yahoo Finance",
-   "zeit": "2026-12-16T18:09:54Z",
-   "via": null,
-   "via_name": null,
-   "knoten": [
-    "ev-foerderung",
-    "tesla-autos"
-   ],
-   "stimmung": -1,
-   "wichtigkeit": 2,
-   "zeitraum": "kurzfristig",
-   "kategorie": "Absatz",
-   "zusammenfassung": "Cox Automotive erwartet für 2026 einen Rückgang von Teslas US-Absatz um 10 % und einen Marktanteil von 3,3 % nach 3,6 %.",
-   "wirkung": "Schwächere US-Verkäufe belasten das Autogeschäft, vermutlich auch wegen weggefallener Förderung. Der Markt dürfte das teilweise eingepreist haben.",
-   "sicherheit": 0.6,
-   "methode": "ki",
-   "gefunden": "2026-12-16T21:13:57Z"
+   "gefunden": "2026-12-16T21:33:39Z",
+   "reaktion": {
+    "start": 10.2,
+    "1h": 1.42,
+    "seit": 2.16
+   }
   },
   {
    "key": "70cdf1224e9af9:RHM.DE",
    "ticker": "RHM.DE",
    "titel": "Rheinmetall Aktie: Citi warnt vor weniger Munitionslieferungen",
+   "titel_original": "Rheinmetall Aktie: Citi warnt vor weniger Munitionslieferungen",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOejUzVVFjbEdMdDUxZnJ0WE1fZHlBZFhZMTZRdFBSMW9KWDRYSTBmNnltUnJLWkpfZ0N3ZXAzRmZkMi0tbDdVU1I0a2VyZi01NDh0WjFGaExSRWl0U2R0b0hHNzlCX2RGUk9xaWNZX1kyMEttQzM0QTYzN2JCbV9GN0ttd3A0cTlfc0NscWNaZjlGYjFHLWltcE1Ecw?oc=5",
    "quelle": "Finanztrends",
    "zeit": "2026-12-16T18:08:09Z",
    "via": null,
    "via_name": null,
-   "knoten": [],
-   "stimmung": 0,
-   "wichtigkeit": 1,
-   "zeitraum": "kurzfristig",
-   "kategorie": "Allgemein",
-   "zusammenfassung": "Rheinmetall Aktie: Citi warnt vor weniger Munitionslieferungen",
-   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
-   "sicherheit": 0.15,
-   "methode": "regel",
-   "gefunden": "2026-12-16T21:03:31Z"
-  },
-  {
-   "key": "58750d763addf6:AAPL",
-   "ticker": "AAPL",
-   "titel": "Micron Stock Soars After Apple Deal Promises Billions in Memory Chip Orders",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbnpFSXJOMUNkeWRWUFNuT1BVbnE5OWQ4TFRFLU5tVkpucjN5TjhZUWNLZW9waFNjaFE3djdMY1FLNldVYXhNdnpkd25KdHEtWG9pSTB4Y1FfSlRUMlEtSXZKN1czaTRsUFQtanp4UkN1aTk2MWpGakxMTnVoOURzbW5fR09peEZVY3hvLXJRcVVzUFZjZ2tsQmtQSU9kZVBPUURCdmR5NnlfWmdUazFCSmRWbFJhazhUOEEyMGUwdHpWSzlpSlladVl5TmdEeWdk?oc=5",
-   "quelle": "TradingView",
-   "zeit": "2026-12-16T18:08:04Z",
-   "via": null,
-   "via_name": null,
    "knoten": [
-    "iphone",
-    "mac",
-    "zoelle"
+    "rhm-munition",
+    "ukraine"
    ],
-   "stimmung": 1,
-   "wichtigkeit": 2,
-   "zeitraum": "mittelfristig",
-   "kategorie": "Lieferkette",
-   "zusammenfassung": "Die Micron-Aktie steigt kräftig, nachdem Apple Speicherchip-Bestellungen in Milliardenhöhe zugesagt hat.",
-   "wirkung": "Für Apple sichert der Deal Speicherversorgung in Zeiten knapper Speicher und stärkt die Position im Zollstreit. Höhere Speicherkosten könnten jedoch die Marge drücken. Insgesamt ist die Wirkung leicht positiv, aber unsicher.",
-   "sicherheit": 0.5,
-   "methode": "ki",
-   "gefunden": "2026-12-16T21:27:13Z"
-  },
-  {
-   "key": "290957b8b9c20d:SAP.DE",
-   "ticker": "SAP.DE",
-   "titel": "Microsoft NemesIIS vulnerability exploited to target US Justice Department and other agencies: Report",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxObzdkMnhDY2dfT3ItSmkyVXdiYTJYWnM4VDc1c1lNV1NFZDVfZl9jTm9Rd2s4eGlCaEtfSFVSM3NPMnBVMUN3RWZpazlVYVNOTXQxbC04R0hnRlEyOVlKYmpLRlVEbG1ONHdadnk5REllWFNlOUw1NEppeTFFT3ExSXN1dWRoWDBIYUttRXZtMHo1dG16d3lubXhiZjlnRi1sRVJCZmZsS2s0cUcxMGd3UU40dFF2bWx0QldULUo4U1R5d1JuQTd5YWp4WHpHUHdvVnNFVnZoSzI5UGwyZUHSAeMBQVVfeXFMTjB5dWJaVms1Q3l3QTFSVG53cnM0ZW5wVUNfbkNjVk9KcTB5YzE3TWNENGV2TXdOVzNlWWtSVjJET1hnSFJyNFQ2TFZtbVBoRW9oXzN1OTZCSTUwX2dIU0IzRVJ0YnFodWl0S3VjeVRCenJsRlBZMUEyVDF0cGtxU3VlV0lLb3o3MzdoVmVLVDNPZ2ZyN1lreDd6YkxWUWRiR3FMS1FVU3c1TFo1dTB1NkJUQ1A4SUlVMndYdEZlUkdieXg0SlBNWUVFMmJUNmlMMDVENzlOUkRQZVZ0LU82NWNHU2M?oc=5",
-   "quelle": "Firstpost",
-   "zeit": "2026-12-16T18:07:29Z",
-   "via": "microsoft",
-   "via_name": "Microsoft",
-   "knoten": [
-    "microsoft"
-   ],
-   "stimmung": 0,
-   "wichtigkeit": 1,
-   "zeitraum": "kurzfristig",
-   "kategorie": "Cybersicherheit",
-   "zusammenfassung": "Eine IIS-Sicherheitslücke von Microsoft wurde laut Bericht für Angriffe auf das US-Justizministerium und andere Behörden ausgenutzt.",
-   "wirkung": "Belastet vor allem Microsofts Reputation; für SAP höchstens indirekt über Debatten zur Cloud-Sicherheit relevant. Kurswirkung auf SAP unwahrscheinlich.",
-   "sicherheit": 0.6,
-   "methode": "ki",
-   "gefunden": "2026-12-16T21:27:54Z"
-  },
-  {
-   "key": "37400ca963a367:AAPL",
-   "ticker": "AAPL",
-   "titel": "Micron stock surges on expanded deal with Apple ahead of highly anticipated earnings",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPUFpDZVJ1NkIzaEduR3lReUpxWndLZXQwNi01NWlGRHJSZkJZNHFaQlhUdFBwRUYtVlFNSm8zV3RRNktBSmFoLS0wR1lpRWpfU3JpOUl3MFVFTFlWSzZ6RlpwNy1pT3NOM3dxdXRCZ3pLdnFhNDFMbHotMHNYSTRSdXdmcS1HQlpkcm5vS1dvRHMyU1NrX043akdWdEdSeVhmb3FpMXJrZk5VRDFKS09laWpSNC1tVUdudU4wRVJYOXR0azlTMklBQXN2Tm9VU1puLUFqNDhWcjlFNHNfRmhZRkFn?oc=5",
-   "quelle": "Yahoo Finance",
-   "zeit": "2026-12-16T18:06:52Z",
-   "via": null,
-   "via_name": null,
-   "knoten": [
-    "iphone"
-   ],
-   "stimmung": 1,
-   "wichtigkeit": 1,
-   "zeitraum": "mittelfristig",
-   "kategorie": "Lieferkette",
-   "zusammenfassung": "Micron legt nach dem erweiterten Apple-Deal vor seinen Quartalszahlen zu.",
-   "wirkung": "Die Meldung wiederholt den Micron-Deal. Ein zusätzlicher Effekt für Apple ist gering.",
-   "sicherheit": 0.55,
-   "methode": "ki",
-   "gefunden": "2026-12-16T21:27:13Z"
-  },
-  {
-   "key": "f71de9e0f36913:AAPL",
-   "ticker": "AAPL",
-   "titel": "TSMC Chooses Brazos County For $22.6B Campus",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOQ0NhbXpLNGJrZHhKS296TUpORGlVTno0dWFJcTZoN3BxbXl1b3FSWDNsQ0k2blEwN2pEa2xhWkdZcnhmVFNkcDJua01XNjdWMlByd2E5SERyZkdWY3BrblJkV3V3eV9mUHltRE85ZVB5bHY2RWFxT3ZUdllCcXBiTEswQjZsdmI3azY4WnMyaWlIZ2IzaUlQUkxnVGU3R3BlWDlWRUNuZEVnSktDZHRjVnNBcDE4dVRXZW8zNHI5YjFEX1FxblU3Tm9fNA?oc=5",
-   "quelle": "Bisnow",
-   "zeit": "2026-12-16T18:04:59Z",
-   "via": "tsmc",
-   "via_name": "TSMC",
-   "knoten": [
-    "tsmc"
-   ],
-   "stimmung": 0,
-   "wichtigkeit": 1,
-   "zeitraum": "langfristig",
-   "kategorie": "Zulieferer",
-   "zusammenfassung": "TSMC wählt Brazos County für einen Campus über 22,6 Mrd. Dollar.",
-   "wirkung": "Die Meldung wiederholt die TSMC-Investition. Die Wirkung auf Apple ist gering.",
-   "sicherheit": 0.6,
-   "methode": "ki",
-   "gefunden": "2026-12-16T21:27:13Z"
-  },
-  {
-   "key": "aac2cf8850bf5c:AAPL",
-   "ticker": "AAPL",
-   "titel": "Apple, Micron join hands in $8.5 billion deal to make advanced memory chips in US amid Trump's manufacturing push",
-   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNWDNqUXJZdk1ZTkp1LXNqc0xJRDk0dFpQeTNEczNjMjZ2bFRkNFFyN1BUVy1jYlZZRUZ5Um42Zlc4YlNfd1BGZWxMSmpLdFNyMEtUMXgtZHFkYU1zMFdQYmI2S09yaGZLblFlTHJuN1JRUEY0enljME9MdVBJN2ZZVzZ3cGZTdHNJaDdiOU10U1FBWTkyRUxaQXFRbkE0NnhZUDVJcDFHQ2NFb1FZWWprYTQ4MGdwUFh6a0NoZElhc0tvVHlLTXB0UUV2WjR4c0xTS0ZCWGJab2pDU0tvYXMzZTVlWEQ2dlZ6aWFCYloxdkc4NmY4bk5wXzhReWRKTG_SAYQCQVVfeXFMTzJPSUhHNEhGakI5OWl4SEViWXVmSFZaVFplb3dyWERyb0RxRmVaVWFqUjMzWjFoazlKUGt2Z2c3QjlkMkdlanlRcElUZmc1dTQzTWhPTXhDRm5QQVF0TGhJODVfVThoblg5bUxPVTV2a2QwLXVUY0IyTmJ2MnVyZkpVNnRTS0hUclFiYnl2d2VBbWtxM0w3b3hxZlNUc2JKQ0F3MkhkUzV3VlZycFdTMjBUMHdnU3hPanhlZWJPMUE2ajZRQzhCZzExazdzTGY0V0xRNXFjZFRHWnRfQ2NmdjFTYjJScE5wX2hidU9FNDhQdWNBdFBGQ1dPMGZEVjdXa3owVEU?oc=5",
-   "quelle": "Livemint",
-   "zeit": "2026-12-16T18:04:44Z",
-   "via": null,
-   "via_name": null,
-   "knoten": [
-    "iphone",
-    "mac",
-    "zoelle"
-   ],
-   "stimmung": 1,
-   "wichtigkeit": 2,
-   "zeitraum": "mittelfristig",
-   "kategorie": "Lieferkette",
-   "zusammenfassung": "Apple und Micron schließen einen Deal über 8,5 Mrd. Dollar zur Fertigung moderner Speicherchips in den USA, vor dem Hintergrund von Trumps Industriepolitik.",
-   "wirkung": "Die US-Fertigung kann das Verhältnis zur US-Regierung verbessern und das Zollrisiko senken. Zugleich sichert sie Speicher für iPhone und Mac. Die Kosten und der Umfang der Verpflichtungen sind unklar, die Kurswirkung dürfte moderat bleiben.",
-   "sicherheit": 0.55,
-   "methode": "ki",
-   "gefunden": "2026-12-16T21:27:13Z"
-  },
-  {
-   "key": "90adc120633380:AAPL",
-   "ticker": "AAPL",
-   "titel": "Stock Market Today: Micron Jumps on Apple Deal as S&P 500 Fights to Stay Green for 2026",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNOGFpdWx3SWdzejc2cm5jYnhTZktmT3JvZ053dHRSOVVvTDhXSXBmOGRDMzZnOWc4QUZ5MjhlRlpDbTdBTnRfQ290S1Z2bnVmWmNHdWw4YU9wSi1DQ0R6WDI0N0ZtS05ZNEZBYnVPNEFKS3NMTXkwWDZaalhRZDBHOEtLN3l6N0RUcFk4Y1JTLWFreU9QRFBDcHJ5akJ3bjd5UjJVQ3lVQ0xpUklLOS0ybWFMUGx0emNZS2taanVyQklWMWVfMDV3Rw?oc=5",
-   "quelle": "Benzinga",
-   "zeit": "2026-12-16T18:00:49Z",
-   "via": null,
-   "via_name": null,
-   "knoten": [],
-   "stimmung": 0,
-   "wichtigkeit": 1,
-   "zeitraum": "kurzfristig",
-   "kategorie": "Markt",
-   "zusammenfassung": "In einem Marktbericht steigt Micron dank des Apple-Deals, während der S&P 500 um ein positives Jahr 2026 kämpft.",
-   "wirkung": "Es handelt sich um einen allgemeinen Marktüberblick ohne neue Information für Apple.",
-   "sicherheit": 0.65,
-   "methode": "ki",
-   "gefunden": "2026-12-16T21:27:13Z"
-  },
-  {
-   "key": "94d43dd847d8f4:TSLA",
-   "ticker": "TSLA",
-   "titel": "Why is Tesla stock falling today, and could things get worse?",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSWFFbHU0RUNTTzZ0aEUtR2RXWHhZc1hXNXZKeGE3Y1NWZk5nQVR3U3pSRWx6MGw0Q0xjc0MwR3ZrWjNRS0d3aFFwWDJyb25nd2ZFZkxHSS1BcHlJRTFZc1c0am5yRmlJb2dRanlaaWtfeW5DZ3dxbGxiY211eTFnSXdBbERfdHdKNlFfbGJFSTdaaXdFMmFJb3ZfN3ZvZFU?oc=5",
-   "quelle": "Invezz",
-   "zeit": "2026-12-16T18:00:06Z",
-   "via": null,
-   "via_name": null,
-   "knoten": [],
    "stimmung": -1,
-   "wichtigkeit": 1,
+   "wichtigkeit": 3,
    "zeitraum": "kurzfristig",
-   "kategorie": "Kursbericht",
-   "zusammenfassung": "Der Artikel erklärt einen Kursrückgang der Tesla-Aktie am Tag.",
-   "wirkung": "Der Bericht bringt keine erkennbaren neuen Fakten und hat kaum eigenständige Wirkung.",
-   "sicherheit": 0.4,
+   "kategorie": "Analysten",
+   "zusammenfassung": "Die Bank Citi warnt laut Bericht vor geringeren Munitionslieferungen bei Rheinmetall.",
+   "wirkung": "Munition ist ein wichtiges, margenstarkes Geschäftsfeld, daher kann die Warnung ein Grund für den heutigen Kursrückgang sein. Details zur Höhe und zu einer möglichen Kursziel-Änderung fehlen.",
+   "sicherheit": 0.55,
+   "erwartung": [
+    -4.0,
+    -1.0
+   ],
    "methode": "ki",
-   "gefunden": "2026-12-16T21:13:57Z"
+   "gefunden": "2026-12-16T21:31:31Z",
+   "reaktion": {
+    "start": 790.8,
+    "1h": null,
+    "seit": 0.0
+   }
   },
   {
    "key": "960d05f287469f:RHM.DE",
    "ticker": "RHM.DE",
    "titel": "Der Halbierungs-Club: Nvidia, Rheinmetall, Bitcoin – diese Stars haben die Hälfte verloren. So viel müssen sie jetzt steigen",
+   "titel_original": "Der Halbierungs-Club: Nvidia, Rheinmetall, Bitcoin – diese Stars haben die Hälfte verloren. So viel müssen sie jetzt steigen",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNX3AycEJlVkJXQWhURklwbHYzbUNic2RkXy1YZnMxTXMweC1wOG0zbnFBSHlsSDNBTGtuRHJMTGpnNmpJVVZTdldGSzFhOGFyc1FqWGZIVV9ObVo5aWczbkQ2Q3gzekZGcy1Cb1ZoMVdsbllFWmVKdjJrN0VLN0dDZGVWVkRRWEw1WVBrc2tmZlNVZHNJQnllUzNjVXpqWlY2NGRGQzhObEtJbC1I?oc=5",
    "quelle": "AktienCheck.de",
    "zeit": "2026-12-16T17:44:46Z",
@@ -2225,186 +1716,195 @@
    "stimmung": 0,
    "wichtigkeit": 1,
    "zeitraum": "kurzfristig",
-   "kategorie": "Allgemein",
-   "zusammenfassung": "Der Halbierungs-Club: Nvidia, Rheinmetall, Bitcoin – diese Stars haben die Hälfte verloren. So viel müssen sie jetzt steigen",
-   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
-   "sicherheit": 0.15,
-   "methode": "regel",
-   "gefunden": "2026-12-16T21:03:31Z"
-  },
-  {
-   "key": "b3e8afeb8b12c1:RHM.DE",
-   "ticker": "RHM.DE",
-   "titel": "Rheinmetall-Aktie stürzt 5,2 % ab: Panikverkauf oder Jahrhundert-Chance?",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNeDBEdkM4UTRoRDBvSEJhdXE3alMwRUtuTGswX0ZxLVBTMkluOE1YNHE0U1pNTzJxb2hkTjBrS3Y4RWZRRDhoUHdNODllXzIyVHg5S3ZPM2ZlZzVzMGxRdVRtbngzWG9zU19BZXp2aThPbW9lZ2ktZVNKZ05Qc1pDM2tXb1BLUUI1Q3g0c3NuQUtxNnRZZm5HelVZTEI3dktE?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-16T17:35:01Z",
-   "via": null,
-   "via_name": null,
-   "knoten": [],
-   "stimmung": -1,
-   "wichtigkeit": 2,
-   "zeitraum": "kurzfristig",
-   "kategorie": "Kurs",
-   "zusammenfassung": "Rheinmetall-Aktie stürzt 5,2 % ab: Panikverkauf oder Jahrhundert-Chance?",
-   "wirkung": "Bericht über eine Kursbewegung, eher Folge als Ursache.",
-   "sicherheit": 0.3,
-   "methode": "regel",
-   "gefunden": "2026-12-16T21:03:31Z"
-  },
-  {
-   "key": "6aa97b746749df:TSLA",
-   "ticker": "TSLA",
-   "titel": "BYD Aktie: Warnung vor britischen Zusatzzöllen",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPLUdTaWFDXzJQZVRLRnJVLXU2eGpvOTJrbW9XMGxWU3VKWDJQaWUyNmRDNlprTTJ5dWQzellYbW4yWXVxV01ZY0MtZlQ5NXp5UFlJWUlXWndkODNjMTBaWFdVcnppVEVfRnptVy1MMVljdkdSNGE5aDNUNDI3VU94cjZjUQ?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-16T17:28:06Z",
-   "via": "byd",
-   "via_name": "BYD",
-   "knoten": [
-    "byd",
-    "china",
-    "zoelle"
+   "kategorie": "Markt",
+   "zusammenfassung": "Ein Artikel listet Werte auf, die vom Hoch die Hälfte verloren haben, darunter Rheinmetall.",
+   "wirkung": "Bestandsaufnahme ohne neue Information, kein eigener Kurseffekt.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    0.0
    ],
-   "stimmung": 0,
-   "wichtigkeit": 2,
-   "zeitraum": "mittelfristig",
-   "kategorie": "Zölle",
-   "zusammenfassung": "Es wird vor möglichen britischen Zusatzzöllen auf chinesische E-Autos wie die von BYD gewarnt.",
-   "wirkung": "Zölle auf BYD könnten den Wettbewerbsdruck für Tesla in Großbritannien etwas mindern. Allerdings könnten auch Teslas in Shanghai gebaute Fahrzeuge betroffen sein. Die Wirkung ist unklar und dürfte gering sein.",
-   "sicherheit": 0.5,
    "methode": "ki",
-   "gefunden": "2026-12-16T21:28:35Z"
+   "gefunden": "2026-12-16T21:31:31Z",
+   "reaktion": {
+    "start": 790.8,
+    "1h": null,
+    "seit": 0.0
+   }
   },
   {
    "key": "c61c525db1162f:RHM.DE",
    "ticker": "RHM.DE",
-   "titel": "Rheinmetall's Growth Story Now Hinges on Mix, Not Just Volume",
+   "titel": "Rheinmetalls Wachstumsgeschichte hängt nun vom Produktmix ab, nicht nur vom Volumen",
+   "titel_original": "Rheinmetall's Growth Story Now Hinges on Mix, Not Just Volume",
    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOZDctY3ViREFyaHRmOEhWU3Vma0RNOHE2TUlCUEJnMWM4enV4T0dQaVdIOXVmYnNsN0FkVFdSRGpmSi1OQmF4OG4zdWRzSk9xYmctSkRFQm5zbmszWjF3OG1kNEdzSnhNRWdmS1FqNGNIS3lyVGl2SUxfNkRxc21sZEotV1YzZF9qUW9HWUsxcDNIRkJ1S1BiTmthU0tSN2hoX1R3VFpCeDJoQmdTYmhUMzNUMm9ZWFloR0Y3cWNvdFJjVzJJYXpMM3Q4WW0?oc=5",
    "quelle": "AD HOC NEWS",
    "zeit": "2026-12-16T17:23:20Z",
    "via": null,
    "via_name": null,
-   "knoten": [],
+   "knoten": [
+    "rhm-fahrzeuge",
+    "rhm-munition"
+   ],
    "stimmung": 0,
    "wichtigkeit": 1,
-   "zeitraum": "kurzfristig",
-   "kategorie": "Allgemein",
-   "zusammenfassung": "Rheinmetall's Growth Story Now Hinges on Mix, Not Just Volume",
-   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
-   "sicherheit": 0.15,
-   "methode": "regel",
-   "gefunden": "2026-12-16T21:03:31Z"
+   "zeitraum": "mittelfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Ein Kommentar argumentiert, dass für Rheinmetall künftig die Zusammensetzung der Umsätze wichtiger wird als das reine Wachstum.",
+   "wirkung": "Einordnender Beitrag ohne neue Fakten, kaum Kurswirkung.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-16T21:31:31Z",
+   "reaktion": {
+    "start": 790.8,
+    "1h": null,
+    "seit": 0.0
+   }
   },
   {
    "key": "d6d6897f63277e:RHM.DE",
    "ticker": "RHM.DE",
-   "titel": "Rheinmetall wins air defense order from new international customer (RNMBF)",
+   "titel": "Rheinmetall erhält Flugabwehrauftrag von neuem internationalen Kunden",
+   "titel_original": "Rheinmetall wins air defense order from new international customer (RNMBF)",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWXB3U0stQmprbXpic21zLWFWMGdCUXZlYjFvTnFoclhpTHJlQlJZS0tvRzNiSWNaYnJKZEw5LWY2OEpPT0x1Z3pxdXJTbkE1QVpqelY2Wm1RR1ZzOXJhOW1PZFpCN3k0X1llSjNBM0Jib0kxeE9jWFNsTE51alV4WDdMdnIwOWpoM0FkNjN0Vml2Mmdqblk1SzFhWEV2ejZBVkw0NEpaOA?oc=5",
    "quelle": "Seeking Alpha",
    "zeit": "2026-12-16T17:22:16Z",
    "via": null,
    "via_name": null,
-   "knoten": [],
-   "stimmung": 0,
-   "wichtigkeit": 1,
-   "zeitraum": "kurzfristig",
-   "kategorie": "Allgemein",
-   "zusammenfassung": "Rheinmetall wins air defense order from new international customer (RNMBF)",
-   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
-   "sicherheit": 0.15,
-   "methode": "regel",
-   "gefunden": "2026-12-16T21:03:31Z"
-  },
-  {
-   "key": "b76e903b1f62ef:TSLA",
-   "ticker": "TSLA",
-   "titel": "Tesla Seeks California’s Approval To Test Fully Driverless Robotaxis: Willing To Face Same ‘Public Scrutiny’ As Waymo, Says Analyst",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQT3h3WU1XNF9FdmVEN1lsTWtrMjRjWTgwSlUwU2F3Q0RtV0gzcnpDbXY0akpDZC1xMDdxZmp0ZUZmdkVySWxSMTFvcy1vczBXaEhzYUdsVTJnc0I3OHowRndNaktGWG9ZcGhsOTdURGxZRnNkOF9YakhFVm9Jcl9xei1NZ3UxRDFzTFNiUWRhZTd1X2ZtUXdVWnFsdVk1QQ?oc=5",
-   "quelle": "Yahoo Finance",
-   "zeit": "2026-12-16T17:06:56Z",
-   "via": null,
-   "via_name": null,
    "knoten": [
-    "fsd",
-    "waymo"
+    "nato",
+    "rhm-flugabwehr"
    ],
    "stimmung": 1,
-   "wichtigkeit": 3,
-   "zeitraum": "mittelfristig",
-   "kategorie": "Robotaxi",
-   "zusammenfassung": "Tesla beantragt in Kalifornien die Genehmigung für Tests vollständig fahrerloser Robotaxis. Ein Analyst sieht darin die Bereitschaft, sich derselben öffentlichen Prüfung wie Waymo zu stellen.",
-   "wirkung": "Der Antrag ist ein Schritt Richtung Robotaxi-Ausbau im wichtigen kalifornischen Markt. Das stützt die zentrale Bewertungsfantasie der Aktie. Die Genehmigung ist allerdings offen, und der Abstand zu Waymo bleibt bestehen.",
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Auftrag",
+   "zusammenfassung": "Rheinmetall hat einen Flugabwehrauftrag von einem neuen internationalen Kunden erhalten, offenbar zum Skyranger 35.",
+   "wirkung": "Positiv für das Flugabwehrgeschäft und die Kundenbasis, der Auftrag liegt aber nur im Millionenbereich. Der Kurs fiel trotzdem, die Wirkung ist gering.",
    "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
    "methode": "ki",
-   "gefunden": "2026-12-16T21:28:35Z"
+   "gefunden": "2026-12-16T21:31:31Z",
+   "reaktion": {
+    "start": 790.8,
+    "1h": null,
+    "seit": 0.0
+   }
   },
   {
-   "key": "280701ac19b5c6:RHM.DE",
-   "ticker": "RHM.DE",
-   "titel": "Rheinmetall-Aktie: Jetzt kommt alles ans Tageslicht!",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPb09nSnllOExlWkZTcE9ianZzQ2xTc3NXQ0VBQVhEeWVFYXZfMTJYUlZiQzhDSC1jY0FjUjZpeUNQUWgxeldPNm5NSldaV2Ryb3VqWGRkRlAtLTZVSXVkRVY1QUlqR0x4d24tR2taR3dPOHluZ21xOE4wYXJqaVBzSkJPYkNkeHVsdVdaS3FMaTNXUDZzOE9nNUw2ODBNNXcwZ1lBNQ?oc=5",
-   "quelle": "Börse Express",
-   "zeit": "2026-12-16T17:04:57Z",
-   "via": null,
-   "via_name": null,
-   "knoten": [],
-   "stimmung": 0,
-   "wichtigkeit": 1,
-   "zeitraum": "kurzfristig",
-   "kategorie": "Allgemein",
-   "zusammenfassung": "Rheinmetall-Aktie: Jetzt kommt alles ans Tageslicht!",
-   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
-   "sicherheit": 0.15,
-   "methode": "regel",
-   "gefunden": "2026-12-16T21:03:31Z"
-  },
-  {
-   "key": "e75b8c46da3448:RHM.DE",
-   "ticker": "RHM.DE",
-   "titel": "Rheinmetall Aktie DAX Verlierer: Minus 5,2 % nach +4,1 % am Vortag – ist die Erholung schon vorbei?",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOU04tWjg5NXBhdFNjWW5sa1MtT2Y1eUdUNmY2Sk1QQjBpTlJVMG9CZUxLVlZJVEJtRW5LU0JPTGtXMENnekpqWDBjbDR6NlAtMmFaNHZqdHZGZmJMLUlTRFc2Z25rU3BwSGNGSnVCVzExUjhtMWc2eUl0bVhmNzd2TDVEUnpQMGZrWnhoQ2FsSXlOS2tjUTRDSjhORGNnWXdweENxQ1BscEE1QQ?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-16T17:01:50Z",
-   "via": null,
-   "via_name": null,
-   "knoten": [],
-   "stimmung": 0,
-   "wichtigkeit": 1,
-   "zeitraum": "kurzfristig",
-   "kategorie": "Allgemein",
-   "zusammenfassung": "Rheinmetall Aktie DAX Verlierer: Minus 5,2 % nach +4,1 % am Vortag – ist die Erholung schon vorbei?",
-   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
-   "sicherheit": 0.15,
-   "methode": "regel",
-   "gefunden": "2026-12-16T21:03:31Z"
-  },
-  {
-   "key": "ae28b329fffee4:TSLA",
-   "ticker": "TSLA",
-   "titel": "Tesla Aktie: Kalifornien als nächste Hürde",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5IT2liR29UNU10TVRZUVl4ZU9SS21ia0l3Q2pHTTBseFpqS0EzN0pKY3B1SkwtNmF4VTF6Y3JESzBONEZtZUpLaFZCRVhqVmMtNG9xRC1ZVWh2ZFpzbnR2dmJnMDd1TlE3enV3dXo3QmdsY2w2MEdDS1dlNVBfb3c?oc=5",
-   "quelle": "AktienCheck.de",
-   "zeit": "2026-12-16T16:59:06Z",
-   "via": null,
-   "via_name": null,
+   "key": "0fc406269f6ef2:IONQ",
+   "ticker": "IONQ",
+   "titel": "Neues Quantenzentrum von University of Dayton und IBM soll Lösungen für Air Force und Luftfahrt liefern",
+   "titel_original": "New University of Dayton, IBM quantum computing center to drive Air Force, aerospace solutions",
+   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPZ3hJYXBrN1l5SmR6T3o5WFYtVjYxNE9OZC1GQm85RzBsbkszWmJOVGR5RDV1R0ZKb0czdy0yNFI1ZTh0d3dzWFNQd1luT3BNN3FzRllRZVNvTHdMSW42dDgyOHBEdE5RLXVGZ3BveFR1NXhHeU94MzRXWXd5Vkg4MzRXNFR6UGtxclRSYUdzR1JCVS1URHItUVYyb0FvRmUtbFFCZTRPazlyYmNRZkROMlpXbzRXN0hpS3BId1h5TXRHZmplR2plWENkcGs3WU9GZV82RF9zODh5SzdXcEprcmk1VWpCajlRTnR3enczZ0hFYmYyNzcteWhNN3hpSDJuVlAwRmk4TFYzaFFV?oc=5",
+   "quelle": "Dayton Daily News",
+   "zeit": "2026-12-16T17:07:40Z",
+   "via": "ibm",
+   "via_name": "IBM",
    "knoten": [
-    "fsd"
+    "ibm",
+    "quanten-thema",
+    "staatsfoerderung"
    ],
    "stimmung": 0,
-   "wichtigkeit": 2,
+   "wichtigkeit": 1,
    "zeitraum": "mittelfristig",
-   "kategorie": "Robotaxi",
-   "zusammenfassung": "Der Artikel beschreibt Kalifornien als nächste regulatorische Hürde für Teslas fahrerlose Pläne.",
-   "wirkung": "Das Thema überschneidet sich mit dem Genehmigungsantrag und bringt kaum neue Information. Der Ausgang bleibt unsicher.",
-   "sicherheit": 0.5,
+   "kategorie": "Konkurrenz",
+   "zusammenfassung": "IBM und die University of Dayton eröffnen ein Quantenzentrum mit Fokus auf Luftwaffe und Luftfahrt.",
+   "wirkung": "IBM gewinnt Präsenz im militärnahen Forschungsumfeld, in dem auch IonQ um staatliche Gelder konkurriert. Einzeln kaum kursrelevant.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
    "methode": "ki",
-   "gefunden": "2026-12-16T21:28:35Z"
+   "gefunden": "2026-12-16T21:32:51Z",
+   "reaktion": {
+    "start": 29.295,
+    "1h": -0.43,
+    "seit": 2.3
+   }
+  },
+  {
+   "key": "0fc406269f6ef2:QBTS",
+   "ticker": "QBTS",
+   "titel": "Neues Quantencomputing-Zentrum von University of Dayton und IBM soll Lösungen für Air Force und Luftfahrt liefern",
+   "titel_original": "New University of Dayton, IBM quantum computing center to drive Air Force, aerospace solutions",
+   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPZ3hJYXBrN1l5SmR6T3o5WFYtVjYxNE9OZC1GQm85RzBsbkszWmJOVGR5RDV1R0ZKb0czdy0yNFI1ZTh0d3dzWFNQd1luT3BNN3FzRllRZVNvTHdMSW42dDgyOHBEdE5RLXVGZ3BveFR1NXhHeU94MzRXWXd5Vkg4MzRXNFR6UGtxclRSYUdzR1JCVS1URHItUVYyb0FvRmUtbFFCZTRPazlyYmNRZkROMlpXbzRXN0hpS3BId1h5TXRHZmplR2plWENkcGs3WU9GZV82RF9zODh5SzdXcEprcmk1VWpCajlRTnR3enczZ0hFYmYyNzcteWhNN3hpSDJuVlAwRmk4TFYzaFFV?oc=5",
+   "quelle": "Dayton Daily News",
+   "zeit": "2026-12-16T17:07:40Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm",
+    "quanten-thema",
+    "staatsfoerderung"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Konkurrenz",
+   "zusammenfassung": "IBM und die University of Dayton eröffnen ein Quantenzentrum mit Fokus auf Luftwaffe und Luftfahrt.",
+   "wirkung": "Zeigt staatliches Interesse am Quantencomputing, aber der Auftrag geht an einen Konkurrenten. Netto kaum Wirkung.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-16T21:33:16Z",
+   "reaktion": {
+    "start": 8.635,
+    "1h": -0.17,
+    "seit": 0.64
+   }
+  },
+  {
+   "key": "0fc406269f6ef2:RGTI",
+   "ticker": "RGTI",
+   "titel": "Neues Quantencomputing-Zentrum von University of Dayton und IBM soll Air Force und Luftfahrt unterstützen",
+   "titel_original": "New University of Dayton, IBM quantum computing center to drive Air Force, aerospace solutions",
+   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPZ3hJYXBrN1l5SmR6T3o5WFYtVjYxNE9OZC1GQm85RzBsbkszWmJOVGR5RDV1R0ZKb0czdy0yNFI1ZTh0d3dzWFNQd1luT3BNN3FzRllRZVNvTHdMSW42dDgyOHBEdE5RLXVGZ3BveFR1NXhHeU94MzRXWXd5Vkg4MzRXNFR6UGtxclRSYUdzR1JCVS1URHItUVYyb0FvRmUtbFFCZTRPazlyYmNRZkROMlpXbzRXN0hpS3BId1h5TXRHZmplR2plWENkcGs3WU9GZV82RF9zODh5SzdXcEprcmk1VWpCajlRTnR3enczZ0hFYmYyNzcteWhNN3hpSDJuVlAwRmk4TFYzaFFV?oc=5",
+   "quelle": "Dayton Daily News",
+   "zeit": "2026-12-16T17:07:40Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm",
+    "quanten-thema",
+    "staatsfoerderung"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Konkurrenz",
+   "zusammenfassung": "IBM und die University of Dayton eröffnen ein Quantenzentrum mit Fokus auf Militär- und Luftfahrtanwendungen.",
+   "wirkung": "Zeigt staatliches Interesse an Quantentechnik, IBM gewinnt aber einen Partner im Verteidigungsumfeld, in dem auch Rigetti aktiv ist. Geringe Wirkung.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-16T21:33:39Z",
+   "reaktion": {
+    "start": 10.255,
+    "1h": -0.59,
+    "seit": 1.61
+   }
   },
   {
    "key": "06499ec226af20:RHM.DE",
    "ticker": "RHM.DE",
    "titel": "Rheinmetall-Aktie schwächer: Konzern meldet weiteren Millionen-Auftrag für Flugabwehrsystem Skyranger 35",
+   "titel_original": "Rheinmetall-Aktie schwächer: Konzern meldet weiteren Millionen-Auftrag für Flugabwehrsystem Skyranger 35",
    "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPcHp1R2dGWWR4VHVNRnd5cGZWN3laVGZ0TmhuMWNnR1pNUldmcHI2eC02LVhFYXNfOUVXSF9GeEt3LWhvLXZrcGZoMXFMeTJXMExkQTFTN3lKdFBmeENiSmhrNTZqSmp2OGdHam5wM2FCT1VNNVZnUm03TTFpVmdwWmhCUDIxU2c4ZTJEZURWN0tfMFlPbXBpNC00X2N2NktQaXQ5NFZsZFg4SVFnc1BkVk9abnp2RWNjbGM0VzFHT1RpSEdmNURHb3JPWmoyYTVMNFllWkt4ZWVKb0loZWk1aE1QeWptSWlVSW5CXzBsZw?oc=5",
    "quelle": "finanzen.ch",
    "zeit": "2026-12-16T16:52:00Z",
@@ -2413,241 +1913,199 @@
    "knoten": [
     "rhm-flugabwehr"
    ],
-   "stimmung": 0,
-   "wichtigkeit": 1,
-   "zeitraum": "kurzfristig",
-   "kategorie": "Allgemein",
-   "zusammenfassung": "Rheinmetall-Aktie schwächer: Konzern meldet weiteren Millionen-Auftrag für Flugabwehrsystem Skyranger 35",
-   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
-   "sicherheit": 0.15,
-   "methode": "regel",
-   "gefunden": "2026-12-16T21:03:31Z"
-  },
-  {
-   "key": "110ca5acab0c7a:RHM.DE",
-   "ticker": "RHM.DE",
-   "titel": "Rheinmetall-Aktie tiefer: Konzern erhält weiteren Millionen-Auftrag für Flugabwehrsystem Skyranger 35",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQTUQ5blNrcjZmQlRaa19tSEFJQ3Z1Vl9EWFcwaktSMnh0S252bWp4Q0NWU0lxazdyNXB0cUZTRlpYVTFwSzlNY0NXc0tsZ2ZHUEJaTlRWS1paT3JPQktJTmpQREdEUnNEaktzQ2xweHdrR21ucjFQN09USDh1bTJVTHhEaFZBQ1NDc3NOME4za040QVZaVjBXd3lNbWh4cUpUbFZEekRfVWV6NjZ4bnNkblJud2l6TXNrTEdlU083MmszV2dTT1FaVzdxSlhBWnZrUm4yT0hIYmY3TExsczBiOEN6d1JIZERTdVdF?oc=5",
-   "quelle": "finanzen.at",
-   "zeit": "2026-12-16T16:52:00Z",
-   "via": null,
-   "via_name": null,
-   "knoten": [
-    "rhm-flugabwehr"
-   ],
-   "stimmung": 0,
-   "wichtigkeit": 1,
-   "zeitraum": "kurzfristig",
-   "kategorie": "Allgemein",
-   "zusammenfassung": "Rheinmetall-Aktie tiefer: Konzern erhält weiteren Millionen-Auftrag für Flugabwehrsystem Skyranger 35",
-   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
-   "sicherheit": 0.15,
-   "methode": "regel",
-   "gefunden": "2026-12-16T21:03:31Z"
-  },
-  {
-   "key": "ef1016a1c849a1:TSLA",
-   "ticker": "TSLA",
-   "titel": "BYD Aktie: Leerverkäufer wetten deutlich stärker dagegen",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUVlnTWFFZk9GZlhMM1AxMWRfRnV3eUVFTjdsNjJtazF1QjFtWXpqaC0yV0RrVDRoal9uZmRvSXpPLWtyaEhvWUlrbDVnTVFXdEowMTVNbml4VTNrVWNuUnhIQXlpVmRaczhsWktHdUowTnZnMFZjNkdJc1BFbS1veFVPdWliSFV1NDFBdlZPQVBQMGl4U0E?oc=5",
-   "quelle": "Finanztrends",
-   "zeit": "2026-12-16T16:51:06Z",
-   "via": "byd",
-   "via_name": "BYD",
-   "knoten": [
-    "byd"
-   ],
-   "stimmung": 0,
-   "wichtigkeit": 1,
-   "zeitraum": "kurzfristig",
-   "kategorie": "Konkurrenz",
-   "zusammenfassung": "Leerverkäufer haben ihre Positionen gegen die BYD-Aktie deutlich ausgeweitet.",
-   "wirkung": "Das deutet auf Skepsis gegenüber dem Hauptkonkurrenten hin. Ein direkter Effekt auf Tesla ist allenfalls gering.",
-   "sicherheit": 0.6,
-   "methode": "ki",
-   "gefunden": "2026-12-16T21:28:35Z"
-  },
-  {
-   "key": "fb0d7b785d3d02:TSLA",
-   "ticker": "TSLA",
-   "titel": "Elon Musk Says ‘Yeah, That's Real’ After Texts Resurface Showing Bill Gates Held a $500 Million Bet Again",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTFJIUFBRTkd6TmVBWklHZjVmdU5TSnhyWFNUeldaOEpPaVByMm00X0tzRDVOeXRuZ2Q5eDdpTTRFYUVyWGJZMmUwV3p6a0xkdVlXU0xfSFBMajc2ZTZmTWFwQl85Z0MxSUU1RnVuSWkwLXRwRWVYMGxkeE5JRWdYNGxLNURDZkdzelNoUjd5QU5rX0M0SGNxSzhLckxSUmU3UWc?oc=5",
-   "quelle": "Benzinga",
-   "zeit": "2026-12-16T16:48:05Z",
-   "via": null,
-   "via_name": null,
-   "knoten": [
-    "elon-musk"
-   ],
-   "stimmung": 0,
-   "wichtigkeit": 1,
-   "zeitraum": "kurzfristig",
-   "kategorie": "Management",
-   "zusammenfassung": "Musk bestätigt alte Nachrichten, wonach Bill Gates eine Short-Wette von rund 500 Mio. USD gegen Tesla hielt.",
-   "wirkung": "Es handelt sich um eine alte Geschichte mit Unterhaltungswert und ohne fundamentale Bedeutung.",
-   "sicherheit": 0.8,
-   "methode": "ki",
-   "gefunden": "2026-12-16T21:28:35Z"
-  },
-  {
-   "key": "0b364ba14301ad:TSLA",
-   "ticker": "TSLA",
-   "titel": "Tesla Stocks Edge Lower as EU Assisted-Driving Approval Awaits Final Publication",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxORVJROUtzVzZtWTNLeDM4OXRDTUh5TzA1LTFfWU9UXy1QOXZ0REVtZkRkNHFJbld5eWI5NG42TkJsR0s1ZGdGX0VQblN6RFVFUnMxbl9UNGZVMmh6MW9oOGlKT3lORHg0YjJzX25udGVYRjJRaFg2Rml3dFJyTU1jM3dBWDZ0M2h6SUpFcC1nVHBsdUZmYmtaMnBFd2V6a0IzQ3psNGhseXItQXVuSUFwYlJ1eVB3NndlR3ZBWW13OEJvNUFjaVhrVThpWVNDV2hWOFhNWXczNA?oc=5",
-   "quelle": "TradingView",
-   "zeit": "2026-12-16T16:42:35Z",
-   "via": null,
-   "via_name": null,
-   "knoten": [
-    "fsd"
-   ],
    "stimmung": 1,
    "wichtigkeit": 2,
-   "zeitraum": "mittelfristig",
-   "kategorie": "Regulierung",
-   "zusammenfassung": "Die Tesla-Aktie gibt leicht nach, während die EU-Zulassung für assistiertes Fahren noch auf ihre finale Veröffentlichung wartet.",
-   "wirkung": "Eine EU-Freigabe für FSD-Funktionen wäre positiv für Software-Erlöse in Europa. Sie scheint aber weitgehend erwartet, deshalb dürfte die Wirkung begrenzt sein.",
-   "sicherheit": 0.5,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Auftrag",
+   "zusammenfassung": "Rheinmetall hat einen weiteren Auftrag im Millionenbereich für den Skyranger 35 erhalten.",
+   "wirkung": "Stärkt das Flugabwehrgeschäft, ist aber im Verhältnis zum Konzernumsatz klein. Konnte den Kursrückgang nicht aufhalten.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
    "methode": "ki",
-   "gefunden": "2026-12-16T21:28:35Z"
+   "gefunden": "2026-12-16T21:31:31Z",
+   "reaktion": {
+    "start": 790.8,
+    "1h": null,
+    "seit": 0.0
+   }
   },
   {
-   "key": "1c713042d31a1c:TSLA",
-   "ticker": "TSLA",
-   "titel": "Gentari and BYD make flash charging a five-minute pit stop",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPOTBVQXNxekpMSzlXaks2LWt6dUVCc3diWFVPZksyQWZSeFdlV1ZmNmxJSzk1ZXFfRU5QN1lyS19RODNhU0hmM0lGV3pWWkdCRzBvQ0RMU3U2d05sWlZ4ZktKTUZsTFpLVnV0Y3FKS0NfQ085UXdWOFBxdkl3d2FQUFlVaXI2enBRcVRaZno0YnE4RllGbk1mQg?oc=5",
-   "quelle": "Mobility Plaza",
-   "zeit": "2026-12-16T16:40:39Z",
-   "via": "byd",
-   "via_name": "BYD",
+   "key": "f785082b98caa5:QBTS",
+   "ticker": "QBTS",
+   "titel": "D-Wave sichert sich 15-Millionen-Dollar-Auftrag vom ersten Gate-Modell-Kunden",
+   "titel_original": "D-Wave Secures $15 Million Deal From First Gate-Model Quantum Customer",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZ2Q4aWZOdFVMYTZ4RnJwNHNFemY1MDdFRkNBUXY2XzZPYXlGcVRPSzA4UVFuT19rUU1WUVZqV3FSa2ZZSnBUVUtqMjJncGE2cV9Dak0yRHpSNWhxbV9UQlUyUnhnX3dhSU1GZGZZcDBqY0t5M3FKSnFLX2daTVZWQm1QTHNpX25UZ2NqdWVGUGQyMEFQLUlQRF80bmpReDFzZVBGRFVGN1M4THMxRG9TRHNSVHpWb1FWcFREVXAxUQ?oc=5",
+   "quelle": "Benzinga",
+   "zeit": "2026-12-16T16:44:59Z",
+   "via": null,
+   "via_name": null,
    "knoten": [
-    "byd"
+    "dwave-gate",
+    "quanten-thema"
+   ],
+   "stimmung": 2,
+   "wichtigkeit": 4,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Auftrag",
+   "zusammenfassung": "D-Wave hat einen Auftrag über 15 Mio. $ vom ersten Kunden für sein Gate-Modell-System erhalten.",
+   "wirkung": "Der erste Gate-Modell-Kunde bestätigt die Strategie jenseits des Annealings und ist im Verhältnis zum Umsatz groß. Die volatile Aktie reagierte bereits positiv, weitere Bewegung hängt von Details zum Kunden ab.",
+   "sicherheit": 0.65,
+   "erwartung": [
+    3.0,
+    12.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-16T21:33:16Z",
+   "reaktion": {
+    "start": 8.63,
+    "1h": -0.06,
+    "seit": 0.7
+   }
+  },
+  {
+   "key": "e49d355163d612:IONQ",
+   "ticker": "IONQ",
+   "titel": "IBM erklärt, wie Quantencomputing bis 2030 Milliarden einbringen soll",
+   "titel_original": "IBM Explains How Quantum Will Make Billions by 2030",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRjR3RXo4cnhVbVJHOHZWQ1BudFFxcFhkeVV1Wk9BVUNRa1U3VjRhY19odkpmM3YyeXpuQWJMa3hQclh4Q3UtNUFWZS1LU0lyQmpaYkxzTFZLdGhhVGJSVUI5NDRqSFdOckRMRUxVRjd4emFucmxoR1NEaXM1SDRNQV9n?oc=5",
+   "quelle": "EE Times",
+   "zeit": "2026-12-16T16:43:15Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm",
+    "quanten-thema"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Konkurrenz",
+   "zusammenfassung": "Hintergrundbericht zu IBMs Plänen, mit Quantencomputing bis 2030 Milliardenumsätze zu erzielen.",
+   "wirkung": "Ergänzt die IBM-Ankündigung, kaum zusätzliche Wirkung für IonQ.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-16T21:32:51Z",
+   "reaktion": {
+    "start": 29.2699,
+    "1h": -0.34,
+    "seit": 2.39
+   }
+  },
+  {
+   "key": "e49d355163d612:QBTS",
+   "ticker": "QBTS",
+   "titel": "IBM erklärt, wie Quantencomputing bis 2030 Milliarden einbringen soll",
+   "titel_original": "IBM Explains How Quantum Will Make Billions by 2030",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRjR3RXo4cnhVbVJHOHZWQ1BudFFxcFhkeVV1Wk9BVUNRa1U3VjRhY19odkpmM3YyeXpuQWJMa3hQclh4Q3UtNUFWZS1LU0lyQmpaYkxzTFZLdGhhVGJSVUI5NDRqSFdOckRMRUxVRjd4emFucmxoR1NEaXM1SDRNQV9n?oc=5",
+   "quelle": "EE Times",
+   "zeit": "2026-12-16T16:43:15Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm",
+    "quanten-thema"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 1,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Konkurrenz",
+   "zusammenfassung": "IBM erläutert seinen Weg zu Milliardenumsätzen mit Quantencomputing bis 2030.",
+   "wirkung": "Ergänzt die IBM-Ziele, stützt das Branchenthema leicht, aber kaum eigene Kurswirkung für D-Wave.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-16T21:33:16Z",
+   "reaktion": {
+    "start": 8.63,
+    "1h": -0.06,
+    "seit": 0.7
+   }
+  },
+  {
+   "key": "e49d355163d612:RGTI",
+   "ticker": "RGTI",
+   "titel": "IBM erklärt, wie Quantencomputing bis 2030 Milliarden einbringen soll",
+   "titel_original": "IBM Explains How Quantum Will Make Billions by 2030",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRjR3RXo4cnhVbVJHOHZWQ1BudFFxcFhkeVV1Wk9BVUNRa1U3VjRhY19odkpmM3YyeXpuQWJMa3hQclh4Q3UtNUFWZS1LU0lyQmpaYkxzTFZLdGhhVGJSVUI5NDRqSFdOckRMRUxVRjd4emFucmxoR1NEaXM1SDRNQV9n?oc=5",
+   "quelle": "EE Times",
+   "zeit": "2026-12-16T16:43:15Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm",
+    "quanten-thema"
    ],
    "stimmung": 0,
    "wichtigkeit": 1,
    "zeitraum": "langfristig",
    "kategorie": "Konkurrenz",
-   "zusammenfassung": "Gentari und BYD bauen Schnellladen mit rund fünf Minuten Ladezeit aus.",
-   "wirkung": "Das stärkt die technologische Position von BYD beim Laden und setzt Tesla langfristig leicht unter Druck. Kurzfristig ist die Meldung kaum kursrelevant.",
-   "sicherheit": 0.6,
+   "zusammenfassung": "Hintergrundbericht zu IBMs Umsatzplänen im Quantengeschäft bis 2030.",
+   "wirkung": "Wiederholung der IBM-Ambitionen; stützt das Sektorthema leicht, ohne direkte Folgen für Rigetti.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
    "methode": "ki",
-   "gefunden": "2026-12-16T21:28:35Z"
+   "gefunden": "2026-12-16T21:33:39Z",
+   "reaktion": {
+    "start": 10.2399,
+    "1h": -0.38,
+    "seit": 1.76
+   }
   },
   {
-   "key": "acf790c0718f6e:TSLA",
-   "ticker": "TSLA",
-   "titel": "Tesla applies for driverless testing permit in California",
-   "link": "https://finance.yahoo.com/technology/ai/articles/tesla-applies-driverless-testing-permit-161736925.html?.tsrc=rss",
-   "quelle": "Yahoo Finance",
-   "zeit": "2026-12-16T16:17:36Z",
+   "key": "806a1886211672:IONQ",
+   "ticker": "IONQ",
+   "titel": "IonQ Aktie: Absichtserklärung für Quantenzentrum in Indien",
+   "titel_original": "IonQ Aktie: Absichtserklärung für Quantenzentrum in Indien",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNHJfelByLWtFdEtsakNjbERCLVNLR0hoMDF6WXBDdWxCUWVpTk5fRXRXQS04REhEY0RJQWxnNzdSRGxrOTEtZlZHWDBjYzRpRWJMblpuaGd3UFJpLXE0cXczQzA3cDFRcVJicFV2VHBubFVkQUxvLVBIRExTc3pyNzAwVkhLRzl2VUVlNGtaZUFkRWdSdmh6QVFuNUR6RDBUOVNDQk91YWRxQnVUbGlVNg?oc=5",
+   "quelle": "Börse Express",
+   "zeit": "2026-12-16T16:25:05Z",
    "via": null,
    "via_name": null,
    "knoten": [
-    "fsd",
-    "waymo"
+    "ionen-fallen",
+    "quanten-thema",
+    "staatsfoerderung"
    ],
    "stimmung": 1,
-   "wichtigkeit": 3,
+   "wichtigkeit": 2,
    "zeitraum": "mittelfristig",
-   "kategorie": "Robotaxi",
-   "zusammenfassung": "Laut Bloomberg hat Tesla beim kalifornischen DMV eine Genehmigung für Tests fahrerloser Fahrzeuge beantragt. Die Behörde prüft den Antrag.",
-   "wirkung": "Der Antrag ist ein konkreter Fortschritt für das Robotaxi-Narrativ, das einen großen Teil der Bewertung trägt. Bis zu einer Genehmigung und zum kommerziellen Betrieb ist es aber noch ein weiter Weg.",
-   "sicherheit": 0.65,
+   "kategorie": "Auftrag",
+   "zusammenfassung": "IonQ hat eine Absichtserklärung zum Aufbau eines Quantenzentrums in Indien unterzeichnet.",
+   "wirkung": "Zeigt internationale Expansion und mögliche staatlich geförderte Projekte, ist aber unverbindlich und ohne genannten Umfang. Leicht positiv, Umsatzwirkung unsicher.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    3.0
+   ],
    "methode": "ki",
-   "gefunden": "2026-12-16T21:28:35Z"
+   "gefunden": "2026-12-16T21:32:51Z",
+   "reaktion": {
+    "start": 29.05,
+    "1h": 0.86,
+    "seit": 3.17
+   }
   },
   {
    "key": "247e1153b8858a:RHM.DE",
    "ticker": "RHM.DE",
    "titel": "Rheinmetall-Aktie: 22,7 Mrd. Euro für die Bundeswehr – Warum fällt der Kurs trotzdem?",
+   "titel_original": "Rheinmetall-Aktie: 22,7 Mrd. Euro für die Bundeswehr – Warum fällt der Kurs trotzdem?",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUDl0d0R2bUpWakxEcWNBRjlRbHFrR0tSLXNTcTJIV1ZtUGRBaGRyUzRRczNoSDhmTDhsbDFUaU9qRzdDeUh2SkNwcElWUk1wbGhIbWxpNEtHOVU3SzJoaTFsUVdhazNueFdJRGRtZmdUMUFWMlNlcjB0b3pMQTdvQXMxMXVEWHNXdTlJd3hHa1VLR3BoOEVBajRRUWN1WVZqZlYxZWlB?oc=5",
    "quelle": "AktienCheck.de",
    "zeit": "2026-12-16T15:53:54Z",
-   "via": null,
-   "via_name": null,
-   "knoten": [
-    "bundeswehr"
-   ],
-   "stimmung": 0,
-   "wichtigkeit": 1,
-   "zeitraum": "kurzfristig",
-   "kategorie": "Allgemein",
-   "zusammenfassung": "Rheinmetall-Aktie: 22,7 Mrd. Euro für die Bundeswehr – Warum fällt der Kurs trotzdem?",
-   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
-   "sicherheit": 0.15,
-   "methode": "regel",
-   "gefunden": "2026-12-16T21:03:31Z"
-  },
-  {
-   "key": "dc0ecfe7bbc14c:RHM.DE",
-   "ticker": "RHM.DE",
-   "titel": "Rheinmetall's Order Pipeline Is Full of Promise. The Contracts Are Another Matter.",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOT1d1c3VsMWdMV3h4a1hYdWRXSkJZcmEwZkpaSVpJazhhcTdoekNGUTVfTXBiRFNkeWRqWmE1VVI4SGhxUFhPendDZ3lQTnRIVkdiMF9MT3NoOG1kY2dHbU1NRzZObHgzaXoyMTJTdm84YlhNay1lWEpoNUN2YU95dHY2N2hzNzZaT2hFUmNMU2Z3VS1MT3BKbnN5UjBVOWVmZXBYQzkxd0h6M3JBZjVjVXk2OVZscnJ3cldZdnIwNzZaZDhMLWQtQ2x3dHlBVzRFaTVIQXM5bnF4U0tudWZySXB2RHdFRnc?oc=5",
-   "quelle": "AD HOC NEWS",
-   "zeit": "2026-12-16T15:53:09Z",
-   "via": null,
-   "via_name": null,
-   "knoten": [
-    "bundeswehr",
-    "nato"
-   ],
-   "stimmung": 0,
-   "wichtigkeit": 2,
-   "zeitraum": "mittelfristig",
-   "kategorie": "Analyse/Kommentar",
-   "zusammenfassung": "Kommentar: Die Auftragspipeline von Rheinmetall ist vielversprechend, unterschriebene Verträge stehen aber teils noch aus.",
-   "wirkung": "Weist auf Verzögerungsrisiko zwischen erwarteten und tatsächlich gebuchten Aufträgen hin; kann Skepsis verstärken. Ohne Details ist die Wirkung begrenzt.",
-   "sicherheit": 0.5,
-   "methode": "ki",
-   "gefunden": "2026-12-16T21:13:37Z"
-  },
-  {
-   "key": "4145640ca27be2:RHM.DE",
-   "ticker": "RHM.DE",
-   "titel": "Rheinmetall-Aktie: Der nächste Knall!",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQkRoM09DclJ4TzY0UUd0SmtXRXZ1bF9LRTVTSFZyWF9LblRldnEzdXA0M2FRbjVIUkxNMEN4aXlqYU92ZTBYak1fcWl2c0M2SzB0a2xYbjhabFBLYzVWVGkwejY2V09QZUhxdEpReTlUaHZvR1hpODlna2QxZ1doeUpjVUNqNnlxTVpRTFNUSzNzQQ?oc=5",
-   "quelle": "Börse Express",
-   "zeit": "2026-12-16T15:45:17Z",
-   "via": null,
-   "via_name": null,
-   "knoten": [],
-   "stimmung": 0,
-   "wichtigkeit": 1,
-   "zeitraum": "kurzfristig",
-   "kategorie": "Kommentar",
-   "zusammenfassung": "Reißerische Überschrift eines Börsenbriefs ohne erkennbaren Inhalt.",
-   "wirkung": "Kaum Informationsgehalt, keine eigenständige Kurswirkung zu erwarten.",
-   "sicherheit": 0.6,
-   "methode": "ki",
-   "gefunden": "2026-12-16T21:13:37Z"
-  },
-  {
-   "key": "bf694fd1568845:RHM.DE",
-   "ticker": "RHM.DE",
-   "titel": "Rheinmetall Aktie News: Rheinmetall am Nachmittag im Minus",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSEpwd1N6Nl9OTlh5OWloRTBPUW9UWlVDOUdlYTVPelhXejVVdTRPRHd4WElBOU9IMnNCa2NaN0NSSjFHbTcxZF9FWXJwZ2l5QkJYUVpKcVpvSXhFUnBLYkd0ejVwRktLM3F1T0l4S2NPQmxjbTBNUVBTLUtUcVF5VVBSVkJzdzZOMzhmLUxqX25iUkNvSlB2R1Bvaw?oc=5",
-   "quelle": "finanzen.ch",
-   "zeit": "2026-12-16T15:29:00Z",
-   "via": null,
-   "via_name": null,
-   "knoten": [],
-   "stimmung": -1,
-   "wichtigkeit": 1,
-   "zeitraum": "kurzfristig",
-   "kategorie": "Kursbericht",
-   "zusammenfassung": "Die Rheinmetall-Aktie notierte am Nachmittag im Minus.",
-   "wirkung": "Beschreibt nur die Kursbewegung, liefert keinen neuen Impuls.",
-   "sicherheit": 0.8,
-   "methode": "ki",
-   "gefunden": "2026-12-16T21:13:37Z"
-  },
-  {
-   "key": "3131b8a1376167:RHM.DE",
-   "ticker": "RHM.DE",
-   "titel": "Rheinmetall Aktie: Berlin entscheidet über Milliardenaufträge",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNY1VCT3NLMzA5d1dLUzhlWjAwWVI2SUp5cHNYSzdaUXFsNVNnNld2SWNhak5HVVJ4Q0szRDZvQzAzc0JfTGVZdFcwOXdCV181T3BGdlhtdVdRUHB4U080SnlFeVlBUVlkT29TRjdTdmRGMW5IdWc4b1pLLXlNQk16RDM2MEFrQzJpNlhfckI3UkpuTUh6dFZRN1cyVDhyNXc?oc=5",
-   "quelle": "Börse Global",
-   "zeit": "2026-12-16T14:56:23Z",
    "via": null,
    "via_name": null,
    "knoten": [
@@ -2655,234 +2113,57 @@
     "rhm-fahrzeuge",
     "rhm-munition"
    ],
-   "stimmung": 1,
-   "wichtigkeit": 3,
-   "zeitraum": "mittelfristig",
-   "kategorie": "Aufträge/Politik",
-   "zusammenfassung": "In Berlin stehen Entscheidungen über Rüstungsaufträge in Milliardenhöhe an, von denen Rheinmetall profitieren könnte.",
-   "wirkung": "Freigaben durch den Haushaltsausschuss könnten den Auftragsbestand deutlich erhöhen; ob und wann sie kommen, ist unsicher und teils schon eingepreist.",
-   "sicherheit": 0.5,
-   "methode": "ki",
-   "gefunden": "2026-12-16T21:13:37Z"
-  },
-  {
-   "key": "4296add22e712e:RHM.DE",
-   "ticker": "RHM.DE",
-   "titel": "Rheinmetall fällt - trotz neuem Flugabwehrauftrag",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQb0YwaFNuTWdtaWYtZThkbkpUTk5SX1hRZ2c4QWkyTEc1SG1UaEVCcVZKcGwxX1NpUDlmOUV6dGdKVjZjdmdnLVA4cS1iMWJWMWFBSElqTl9QcklreEhzMDVqclNtTzl4RmtCVzBGVFZLMkRvWTRZM3ZEem9leWszR0ZXLUhrcjZqdGFmVkpjVFh0VXhHSWhNbG54aDRQLU1mQ0JDSlJTa25ZTXhH?oc=5",
-   "quelle": "Onvista",
-   "zeit": "2026-12-16T14:49:30Z",
-   "via": null,
-   "via_name": null,
-   "knoten": [
-    "rhm-flugabwehr"
-   ],
-   "stimmung": 0,
-   "wichtigkeit": 2,
-   "zeitraum": "kurzfristig",
-   "kategorie": "Auftrag",
-   "zusammenfassung": "Rheinmetall erhielt einen neuen Flugabwehrauftrag, die Aktie fiel dennoch.",
-   "wirkung": "Der Auftrag stärkt das Flugabwehrgeschäft, wird vom Markt aber offenbar als erwartet gewertet; kurzfristig überwiegt die allgemeine Stimmung.",
-   "sicherheit": 0.6,
-   "methode": "ki",
-   "gefunden": "2026-12-16T21:13:37Z"
-  },
-  {
-   "key": "f94f8c02af9ca5:RHM.DE",
-   "ticker": "RHM.DE",
-   "titel": "Rheinmetall-Aktie sackt ab: Zündet die 22-Milliarden-Hoffnung?",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNT1FVSnpWbEhXVnlyWGg5clNLbFdDNXc2alZXUGFfMXVUcDJvUWd5SzZELVBWSkswYk1CcVFiOWZZLWl4TTRrdXVNSTMxc3lINGJaWUZGczIyQkM0eVdYdzhub3d4cTZoM0tPZDRzLWs0Tjg5eWtxd1BjWV81ejJBLW1ONHduMmRfRVlqU0s4cGpzTWs5b0xfVS1CLXJDZTB0SUJPeldCLVFYNjB6LUpaRlBiVTJtRG0xeTF5RmdkMi1yeWhxVHZHcHJVNjNWQW5qa3Z1OFBZcUZCckN5d0FFSw?oc=5",
-   "quelle": "Investor-Verlag",
-   "zeit": "2026-12-16T14:48:19Z",
-   "via": null,
-   "via_name": null,
-   "knoten": [
-    "bundeswehr",
-    "rhm-fahrzeuge"
-   ],
    "stimmung": 0,
    "wichtigkeit": 2,
    "zeitraum": "mittelfristig",
-   "kategorie": "Aufträge/Kommentar",
-   "zusammenfassung": "Die Aktie gibt nach; der Bericht verweist auf eine mögliche Auftragswelle von rund 22 Milliarden Euro.",
-   "wirkung": "Ein solches Volumen wäre bedeutend, ist aber noch nicht vergeben. Kurzfristig dominiert die Schwäche, mittelfristig hängt viel an der Vergabe.",
-   "sicherheit": 0.45,
-   "methode": "ki",
-   "gefunden": "2026-12-16T21:13:37Z"
-  },
-  {
-   "key": "3b3aacf19bb929:RHM.DE",
-   "ticker": "RHM.DE",
-   "titel": "Rheinmetall-Aktie: Neuer Auftrag und trotzdem Kursrückgang",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVHFXTnlTQWx1azRjaFJWSmhUaXpQZ19IWUFsSHVKMzV1VVNlU0lQbkpoZ3Z4WDBCZ1lzTG1OSGxHaGFmSFEzbXVOLWlkM0djcjJSRlQxZUpPclVKUWpzYnhTcnpLalNIdHhoSkF2ZXdndUM4Sl9zR0VGRGhKbWwyU2RqbzdnT0hzS0ZJem9WTi1qYTJUR3lqXw?oc=5",
-   "quelle": "sharedeals.de",
-   "zeit": "2026-12-16T14:30:13Z",
-   "via": null,
-   "via_name": null,
-   "knoten": [
-    "rhm-flugabwehr"
-   ],
-   "stimmung": 0,
-   "wichtigkeit": 1,
-   "zeitraum": "kurzfristig",
-   "kategorie": "Kursbericht",
-   "zusammenfassung": "Trotz neuen Auftrags gab die Aktie nach.",
-   "wirkung": "Wiederholt die Flugabwehr-Meldung, kein zusätzlicher Impuls.",
-   "sicherheit": 0.6,
-   "methode": "ki",
-   "gefunden": "2026-12-16T21:13:37Z"
-  },
-  {
-   "key": "100f07a963cb64:RHM.DE",
-   "ticker": "RHM.DE",
-   "titel": "Rheinmetall-Aktie: Es geht wieder stark bergab",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObjEzV01lRk9TSksycGR3bDN3RGlZVjQwejdMNkxZNVZ3MDNwOERfYlhkb3Q1SHJCdmFEWklmOGNZd3dMd09DRkRlNGNJUkRmWGxSdHFycTFWdHNMRTNtNlRZVlMxMjVPUWJmZjRtaVhwTVViTUJrWkQySWg4RHNRWTVhVXBjN0lGOUY0TG1GY1VGTEFSbVVxTmJmeE1nQzV2bFJ2TWVPNXJ5eTBub0NqVmx4Q3VXLUpleHc?oc=5",
-   "quelle": "WELT",
-   "zeit": "2026-12-16T14:28:47Z",
-   "via": null,
-   "via_name": null,
-   "knoten": [],
-   "stimmung": -1,
-   "wichtigkeit": 1,
-   "zeitraum": "kurzfristig",
-   "kategorie": "Kursbericht",
-   "zusammenfassung": "Die Rheinmetall-Aktie fällt erneut deutlich.",
-   "wirkung": "Beschreibt die Kursschwäche, ohne neue fundamentale Information; kann negative Stimmung kurzfristig verstärken.",
-   "sicherheit": 0.6,
-   "methode": "ki",
-   "gefunden": "2026-12-16T21:13:37Z"
-  },
-  {
-   "key": "58ea8e6fcec3b9:RHM.DE",
-   "ticker": "RHM.DE",
-   "titel": "Rheinmetall und Hensoldt: Der nächste KI-Boom? Europas Rüstungskonzerne entdecken einen Milliardenmarkt",
-   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxONUxaVHJqRDNSaFdoWnBHNTh0U2pWVDE0QTkxbXphbkgzRnlyUGtTZUZlNDBoRTQ2LXg0d2pOUDZ1SENSclhzcFBmZXJsYl9mMC15WVRlRTJWQWJqakg2eHRwWTFKclJsSk0zUEFDQlZEalVTY2tPQXpOZU1JczJ3TzdWS3RubXRsdERpTzhCMTRQTENVT1ppc3p3SkV4NjdFT1ZqYmM3VVFETF9YNE9ZWWY1MzdGVnJTVEl3V2JETVBCcEdHWWZFSFM0VzdIZlF5dmhzbWx0aHpBUlFrV2Juclc5WmRxN0xPaEJ3bl9VeW9MakoxOHhlb0dnLXpJNGkwRTB3?oc=5",
-   "quelle": "FinanzNachrichten.de",
-   "zeit": "2026-12-16T14:23:00Z",
-   "via": null,
-   "via_name": null,
-   "knoten": [
-    "nato"
-   ],
-   "stimmung": 1,
-   "wichtigkeit": 1,
-   "zeitraum": "langfristig",
-   "kategorie": "Branche/Thema",
-   "zusammenfassung": "Bericht über KI als möglichen Wachstumsmarkt für europäische Rüstungskonzerne wie Rheinmetall und Hensoldt.",
-   "wirkung": "Langfristiges Themenstück ohne konkrete Zahlen; kaum direkte Kurswirkung.",
-   "sicherheit": 0.5,
-   "methode": "ki",
-   "gefunden": "2026-12-16T21:13:37Z"
-  },
-  {
-   "key": "30ee8237f746c3:RHM.DE",
-   "ticker": "RHM.DE",
-   "titel": "Rheinmetall's Skyranger 35 Deal Lifts the Order Book, but the Boxer Payday Is Still a Year Away",
-   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPUkhNMmNqcjJ1SnhMRFNaRE8tVGVsNGxPbk5UT0J6TS1QaDdxaEVaYWFGMU1MUmhQVFExR0xMTHZNRjFRaVZpck54WkNkeXQta01pZWdMbDRVYWlaVk5DOS1rVG8tNTMzS3BLSE43QXN1S1UtU2JnT1ZZUGZpRHpPZ3RCSDVJOHdMUTgzMnY3ZFJGX3QxMTJ2eVBZUEhHR1l2MXlkNzBSaktqWmFzdXBJZV8yV05PRGVGOVA1T3FiQUJzN1IySEh4NXlaYmdjT1V5bTB5N3puaHdmdkV2VVljYWFndk1JaDdIMkxCQ0RGSmRsZF9QRGZZdU1R?oc=5",
-   "quelle": "AD HOC NEWS",
-   "zeit": "2026-12-16T14:12:56Z",
-   "via": null,
-   "via_name": null,
-   "knoten": [
-    "bundeswehr",
-    "knds",
-    "rhm-fahrzeuge",
-    "rhm-flugabwehr"
-   ],
-   "stimmung": 1,
-   "wichtigkeit": 2,
-   "zeitraum": "mittelfristig",
-   "kategorie": "Auftrag",
-   "zusammenfassung": "Ein Skyranger-35-Auftrag erhöht den Auftragsbestand, der große Boxer-Auftrag wird jedoch erst in etwa einem Jahr umsatzwirksam erwartet.",
-   "wirkung": "Positiv für das Flugabwehrsegment; die zeitliche Verschiebung beim Boxer (mit KNDS) dämpft kurzfristige Erwartungen.",
-   "sicherheit": 0.55,
-   "methode": "ki",
-   "gefunden": "2026-12-16T21:13:37Z"
-  },
-  {
-   "key": "9d936993c1be8d:RHM.DE",
-   "ticker": "RHM.DE",
-   "titel": "Rheinmetall Aktie: Arminius steht nicht auf der Tagesordnung",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQ0hTbEFuMG9wUVRXelVocnF1RWluUkVpWm9XZm1SbkU0SE1aMFV0TU9rYk9pSjBMT3JNMGdtUnpVUVh2SUg1SVQ4c05BellWV3ZmQjNhQncxMkhzMnhSdkRPTjh4bTY3UF8zOUpvLUZXcVh3STFVdUlvbmxJbjU5UFF3Q0xGNV9yWUczdUdHbDNIUDdXUFV3MmdfU3lDMTBQd1VpZVU1VmRNTVRmZjE1dA?oc=5",
-   "quelle": "Börse Express",
-   "zeit": "2026-12-16T13:55:08Z",
-   "via": null,
-   "via_name": null,
-   "knoten": [],
-   "stimmung": 0,
-   "wichtigkeit": 1,
-   "zeitraum": "kurzfristig",
-   "kategorie": "Kommentar",
-   "zusammenfassung": "Kommentar von Börse Express zu einem Projekt namens Arminius. Ein Inhalt liegt nicht vor.",
-   "wirkung": "Ohne Text ist die Meldung nicht bewertbar. Vermutlich handelt es sich um Rauschen.",
+   "kategorie": "Politik",
+   "zusammenfassung": "Ein Artikel thematisiert Bundeswehr-Ausgaben bzw. -Bestellungen über 22,7 Milliarden Euro und fragt, warum der Kurs dennoch fällt.",
+   "wirkung": "Hohe Bundeswehr-Budgets sind grundsätzlich positiv, scheinen aber eingepreist zu sein. Unklar ist, welcher Anteil auf Rheinmetall entfällt.",
    "sicherheit": 0.4,
+   "erwartung": [
+    -1.0,
+    1.0
+   ],
    "methode": "ki",
-   "gefunden": "2026-12-16T21:28:13Z"
+   "gefunden": "2026-12-16T21:31:31Z",
+   "reaktion": {
+    "start": 792.8,
+    "1h": null,
+    "seit": -0.25
+   }
   },
   {
-   "key": "a93932e9c12d04:RHM.DE",
-   "ticker": "RHM.DE",
-   "titel": "Verändert das Wachstum im Bereich der gerichteten Energie die Investitionsaussichten für die Rheinmetall-Aktie?",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZmRQS2tvZjcxVUlPSEQwOGxXV1JKQ3dGRkJMQUdYdjhRQlpzWmd3ejJHSUVMc0JfM3NkYmRqU0VCaWl0WENnX2JRSVM2OGEtVFN1cVAyU1NpTFpob2tJenFyZm5WTGV0MS1sYjJaTF9sMUpkdWZaOEw5c3FKVEprb2Z1LWpjVkxpQjBnMEtWNGdfeG9fOWJodExVQ0wyaTZkSm5tN09hbXM1NzQ3SlJLV3JnSHBOSExsQWU1YkR2Q0liaUtJMnltTWRXaGFWTlNiRm04LUlXRWfSAd4BQVVfeXFMT0FFWFFXandKbS1wZ044LXFLb1gtNTByaWdzTG05WDhhdlUtQWgzd0FfcjdUV3I0ZDcySlBid1k2dFFONTdZaEc3MmZnSE9GSzFwOC10bmJ2N1djTDZ6WTNhTlB6eUhIRVZXMTF5T0MtRkMwcklzejlWbnRjV1pSZEM3ZGx6RzVxX09lTHdEWnpDVUotaGZ5a2lhMHdicWl6ekNGb1R3RjhReFRJZFZ2cWlWdTdLWU9kaVpvV3BvVjVYSXdEdVBhcHg5dEpBNkRmQTRkYXctdVphZFpwUk9n?oc=5",
-   "quelle": "Simply Wall St",
-   "zeit": "2026-12-16T13:12:40Z",
-   "via": null,
-   "via_name": null,
+   "key": "a5b12c3ddc87c2:RGTI",
+   "ticker": "RGTI",
+   "titel": "Quantencomputing mit KI-Turbo: Wie IBM, Nvidia und Co. die Zukunft bauen",
+   "titel_original": "Quantencomputing mit KI-Turbo: Wie IBM, Nvidia und Co. die Zukunft bauen",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQV0hvTUdtejhOQ2ctd0tLVkZuLUxxSjdJbWRpajlvdGY1bzhBS2dDZVB5TDJ0cnpzZlJhVTNmcjR1WU1DYW1YOHVmcnRPMXFMc3haYmxnTC1IeUsxRFBvNmlxSEh3ZFdCck13MlU1R1lyWjJjUm1QcmRyN0xRVUFxOWxUMUhIcVlxWkZCQ1IwS0JzN0plYzhWWFNYd25HUVlEcWNfLWhvUFN3VFZJSllvb2dzZFFSX2hsRlhfUmZJaw?oc=5",
+   "quelle": "Onvista",
+   "zeit": "2026-12-16T15:43:35Z",
+   "via": "ibm",
+   "via_name": "IBM",
    "knoten": [
-    "rhm-flugabwehr"
+    "ibm",
+    "quanten-thema"
    ],
    "stimmung": 0,
    "wichtigkeit": 1,
    "zeitraum": "langfristig",
-   "kategorie": "Analyse",
-   "zusammenfassung": "Simply-Wall-St-Artikel über Wachstum bei Waffen mit gerichteter Energie (Laser) und die Folgen für die Investmentthese.",
-   "wirkung": "Die Einordnung ist allgemein und bringt wohl keine neuen Fakten. Die Kurswirkung dürfte gering sein.",
-   "sicherheit": 0.5,
-   "methode": "ki",
-   "gefunden": "2026-12-16T21:28:13Z"
-  },
-  {
-   "key": "f3b79306e262e2:RHM.DE",
-   "ticker": "RHM.DE",
-   "titel": "Rheinmetall Aktie: Niedriges KGV allein reicht nicht",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0tMndkMW1qVUV4UUlvSDEtaEl2RFJGVlAzUy1weVNoR2VvdTJQcUV2N0l2bjJsZFRRcWxwZy1oeW93cDFZWG5hZV9xRGQ3WnBENEx3dUl5V2p3WE8zWUl2NklENEVyZ0ZpUGx3MThqbVA0RWF3Nko5eUFvcEE?oc=5",
-   "quelle": "4investors.de",
-   "zeit": "2026-12-16T12:56:39Z",
-   "via": null,
-   "via_name": null,
-   "knoten": [],
-   "stimmung": 0,
-   "wichtigkeit": 1,
-   "zeitraum": "mittelfristig",
-   "kategorie": "Bewertung",
-   "zusammenfassung": "Kommentar, wonach ein niedriges KGV allein kein ausreichendes Argument für die Aktie sei.",
-   "wirkung": "Das ist eine Meinungsäußerung ohne neue Fakten. Eine Kurswirkung ist kaum zu erwarten.",
-   "sicherheit": 0.5,
-   "methode": "ki",
-   "gefunden": "2026-12-16T21:28:13Z"
-  },
-  {
-   "key": "f7a9bdffd63db9:RHM.DE",
-   "ticker": "RHM.DE",
-   "titel": "Rheinmetall Books Skyranger 35 Order for an Unnamed Buyer as Berenberg Trims Forecasts",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQVEpSaDNDckZ1UEtBNFhVN0RFZER2T01OdTdiVTJyOU5MbHpDRlJsbDJocHJNVktaSGhpSWJ3NVg0Z1ZXTGJ2c0Q2N2pvX0xUQklWNnlHOXlCRnhMWW1vZ3VlaXpqV2plc1lDSUM2Z3FzMVZGN05wRGdkZnNTOWVyb1M3YXczeURKdmxtLWVZNzItemJjcW0yVHloUlFDU2tzNjhhaXJLQlJuV3NpWFZEWlRKeWY2TmhYNUlaTWIwdFRwcUMzTmp4Y3dZbjJvcXptRWk3UEVvWHhKT2I4VzdTQnptYVIxeFIwNVZQMER5WQ?oc=5",
-   "quelle": "AD HOC NEWS",
-   "zeit": "2026-12-16T12:43:26Z",
-   "via": null,
-   "via_name": null,
-   "knoten": [
-    "nato",
-    "rhm-flugabwehr"
+   "kategorie": "Markt",
+   "zusammenfassung": "Überblicksartikel zur Verbindung von KI und Quantencomputing bei großen Tech-Konzernen.",
+   "wirkung": "Hält das Quantenthema im Gespräch, liefert aber keine neuen Fakten zu Rigetti.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
    ],
-   "stimmung": 0,
-   "wichtigkeit": 3,
-   "zeitraum": "mittelfristig",
-   "kategorie": "Auftrag/Analysten",
-   "zusammenfassung": "Rheinmetall hat einen Auftrag über das Flugabwehrsystem Skyranger 35 von einem ungenannten Kunden erhalten. Gleichzeitig hat Berenberg seine Prognosen für das Unternehmen gesenkt.",
-   "wirkung": "Der Auftrag stützt das Flugabwehrgeschäft, Volumen und Kunde sind jedoch unklar. Die gesenkten Analystenschätzungen könnten kurzfristig belasten. Insgesamt ist die Wirkung gemischt und die Größenordnung offen.",
-   "sicherheit": 0.55,
    "methode": "ki",
-   "gefunden": "2026-12-16T21:28:13Z"
+   "gefunden": "2026-12-16T21:33:39Z",
+   "reaktion": {
+    "start": 10.265,
+    "1h": 0.44,
+    "seit": 1.51
+   }
   }
  ]
 }
