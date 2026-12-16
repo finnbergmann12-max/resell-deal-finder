@@ -1,0 +1,16 @@
+name: Test-Push
+on: workflow_dispatch
+jobs:
+  push:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Test-Nachricht senden
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          REPO: ${{ github.repository }}
+        run: |
+          if [ -z "$NTFY_TOPIC" ]; then echo "NTFY_TOPIC fehlt"; exit 1; fi
+          OWNER=$(echo "$REPO" | cut -d/ -f1 | tr A-Z a-z); NAME=$(echo "$REPO" | cut -d/ -f2)
+          APP="https://$OWNER.github.io/$NAME/"
+          curl -sf -H "Content-Type: application/json" -d "{\"topic\":\"$NTFY_TOPIC\",\"title\":\"Deal-Finder ist verbunden ✅\",\"message\":\"So sieht ein Deal-Alarm aus. Tippen öffnet die App.\",\"click\":\"$APP\",\"tags\":[\"moneybag\"],\"priority\":4,\"actions\":[{\"action\":\"view\",\"label\":\"App öffnen\",\"url\":\"$APP\"}]}" https://ntfy.sh && echo " gesendet"
+          echo "App-Seite:"; curl -s -o /dev/null -w '%{http_code}\n' "$APP"; curl -s "${APP}data/deals.json" | head -c 200
