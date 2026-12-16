@@ -213,9 +213,15 @@ def run(offline: bool = False) -> None:
 
     # 4) Push für wichtige, frische Meldungen (nicht beim allerersten Lauf, sonst Flut)
     if not first_run and not offline:
-        for it in sorted(new_items, key=lambda i: -i["wichtigkeit"])[:5]:
+        pushed: set[tuple] = set()
+        for it in sorted(new_items, key=lambda i: -i["wichtigkeit"]):
+            # dieselbe Nachricht kommt oft aus mehreren Quellen: pro Aktie und Thema nur ein Push
+            topic = (it["ticker"], it["kategorie"].lower(), it["stimmung"])
+            if len(pushed) >= 5 or topic in pushed:
+                continue
             if it["wichtigkeit"] >= push_min and parse_iso(it["zeit"]) >= fresh_cutoff:
                 push(it, by_ticker[it["ticker"]])
+                pushed.add(topic)
 
     # 5) zusammenführen und speichern
     merged = {i["key"]: i for i in old_news if i["ticker"] in by_ticker and parse_iso(i["zeit"]) >= cutoff}
