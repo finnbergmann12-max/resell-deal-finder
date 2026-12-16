@@ -136,6 +136,9 @@ table.st{width:100%;border-collapse:collapse;font-size:13.5px;background:var(--c
 .pgrid div b{font-variant-numeric:tabular-nums}
 .pgrid .risk{display:inline-block;font-size:12px;color:inherit}
 .pgrid .risk.r0{color:var(--green)}.pgrid .risk.r1{color:var(--yellow)}.pgrid .risk.r2,.pgrid .risk.r3{color:var(--red)}
+#toast{position:fixed;left:50%;bottom:calc(env(safe-area-inset-bottom) + 18px);transform:translate(-50%,150%);background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px 10px 16px;box-shadow:0 10px 30px rgba(0,0,0,.3);display:flex;gap:10px;align-items:center;transition:transform .25s;z-index:20;font-size:14px;white-space:nowrap}
+#toast.on{transform:translate(-50%,0)}
+.stock .rm{font-size:20px;padding:0 4px;margin-left:4px;vertical-align:-2px}
 dialog{border:1px solid var(--line);border-radius:16px;background:var(--card);color:var(--text);padding:18px;width:min(420px,92vw)}
 dialog::backdrop{background:rgba(0,0,0,.5)}
 dialog input{width:100%;font:inherit;padding:9px 10px;border-radius:10px;border:1px solid var(--line);background:var(--card2);color:var(--text);margin:6px 0 10px}
@@ -216,13 +219,14 @@ dialog input{width:100%;font:inherit;padding:9px 10px;border-radius:10px;border:
   <div class="disclaimer">Automatische Einschätzungen aus öffentlichen Meldungen. Keine Anlageberatung, keine Kurs-Vorhersage.</div>
 </main>
 
+<div id="toast"></div>
 <dialog id="addDlg">
-  <h3 style="margin:0 0 6px">Watchlist ändern</h3>
+  <h3 style="margin:0 0 6px">Aktie hinzufügen</h3>
   <div class="sub">Yahoo-Finance-Kürzel, z. B. <b>AMD</b>, <b>ASML.AS</b> oder <b>ALV.DE</b>. Es öffnet sich GitHub, dort nur noch auf „Create“ tippen. Nach etwa einer Minute ist die Aktie im Radar, mit Zusammenhängen von der KI.</div>
   <input id="tickerIn" placeholder="Ticker" autocapitalize="characters" autocomplete="off">
+  <div id="hiddenList" style="margin-bottom:10px"></div>
   <div style="display:flex;gap:8px;justify-content:flex-end;flex-wrap:wrap">
     <button class="btn" id="dlgCancel">Abbrechen</button>
-    <button class="btn" id="dlgRemove">Entfernen</button>
     <button class="btn primary" id="dlgAdd">Hinzufügen</button>
   </div>
 </dialog>
@@ -259,14 +263,59 @@ function stats(list){
   return {n:list.length, avg: s / w / 2, imp: list.filter(n => n.wichtigkeit >= 4).length};
 }
 
+/* ---------- Ausblenden (sofort, nur auf diesem Gerät) ---------- */
+const HID_KEY = 'radar-ausgeblendet';
+let RAW = null, RAW_NEWS = [];
+const getHidden = () => { try { return JSON.parse(localStorage.getItem(HID_KEY)) || []; } catch(e){ return []; } };
+function applyHidden(){
+  const h = new Set(getHidden());
+  R = {...RAW, aktien: RAW.aktien.filter(a => !h.has(a.ticker))};
+  const edges = RAW.grafik.kanten.filter(e => !h.has(e.von) && !h.has(e.zu));
+  const used = new Set(edges.flatMap(e => [e.von, e.zu]));
+  R.grafik = {kanten: edges, knoten: RAW.grafik.knoten.filter(n => n.typ === 'aktie' ? !h.has(n.id) : used.has(n.id))};
+  NEWS = RAW_NEWS.filter(n => !h.has(n.ticker));
+}
+function rerenderAll(){
+  if (state.stock && getHidden().includes(state.stock)) state.stock = null;
+  if (state.gstock && getHidden().includes(state.gstock)) state.gstock = null;
+  renderCards(); renderNewsChips(); renderNews(); renderGraphChips(); renderStats(); renderPositions();
+  if (state.view === 'graph') drawGraph();
+}
+let toastTimer;
+function toast(html, undo){
+  const t = document.getElementById('toast');
+  t.innerHTML = html + (undo ? ' <button class="btn" id="undoBtn">Rückgängig</button>' : '');
+  t.classList.add('on');
+  if (undo) document.getElementById('undoBtn').onclick = () => { undo(); t.classList.remove('on'); };
+  clearTimeout(toastTimer); toastTimer = setTimeout(() => t.classList.remove('on'), 6000);
+}
+function hideStock(t){
+  const h = getHidden(); if (!h.includes(t)) h.push(t);
+  localStorage.setItem(HID_KEY, JSON.stringify(h));
+  const name = (RAW.aktien.find(a => a.ticker === t) || {}).name || t;
+  applyHidden(); rerenderAll();
+  toast(`<b>${esc(name)}</b> entfernt.`, () => showStock(t));
+}
+function showStock(t){
+  localStorage.setItem(HID_KEY, JSON.stringify(getHidden().filter(x => x !== t)));
+  applyHidden(); rerenderAll(); renderHiddenList();
+}
+function renderHiddenList(){
+  const el = document.getElementById('hiddenList'); if (!el || !RAW) return;
+  const h = getHidden();
+  el.innerHTML = h.length ? '<div class="sub" style="margin:4px 0 6px">Entfernte Aktien:</div>' + h.map(t => `<button class="chip" data-show="${esc(t)}">+ ${esc((RAW.aktien.find(a => a.ticker === t) || {}).name || t)}</button>`).join(' ') : '';
+  el.querySelectorAll('[data-show]').forEach(b => b.onclick = () => showStock(b.dataset.show));
+}
+
 async function load(){
   const bust = '?t=' + Date.now();
   try {
-    [R, NEWS] = await Promise.all([
+    [RAW, RAW_NEWS] = await Promise.all([
       fetch('data/radar.json' + bust).then(r => r.json()),
       fetch('data/news.json' + bust).then(r => r.json()).then(d => d.meldungen || [])
     ]);
   } catch(e){ document.getElementById('stand').textContent = 'Daten konnten nicht geladen werden.'; return; }
+  applyHidden();
   const m = document.getElementById('method');
   m.textContent = R.methode === 'ki' ? 'KI' : 'Regel-Schätzung';
   m.className = 'badge' + (R.methode === 'ki' ? ' ki' : '');
@@ -315,7 +364,7 @@ function renderCards(){
     const m30 = k.verlauf && k.verlauf.length > 1 ? (k.verlauf.at(-1)[1] / k.verlauf[Math.max(0, k.verlauf.length - 31)][1] - 1) * 100 : null;
     const depLine = myPos.length ? `<div class="dep">💼 Im Depot${pv.length ? ' · ' + pv.map(v => `<span class="${pcCls(v.pnl)}">${pc(v.pnl)}${v.eur != null ? ' (' + (v.eur > 0 ? '+' : '') + v.eur.toLocaleString('de-DE', {maximumFractionDigits: 0}) + ' €)' : ''}</span>`).join(', ') : ''}</div>` : '';
     return `<div class="stock ${myPos.length ? 'depot' : ''}" data-t="${esc(a.ticker)}">
-      <div class="row"><div><span class="nm">${esc(a.name)}</span><span class="tk">${esc(a.ticker)}</span><button class="rm" data-rm="${esc(a.ticker)}" title="Aus der Watchlist entfernen">×</button></div>
+      <div class="row"><div><span class="nm">${esc(a.name)}</span><span class="tk">${esc(a.ticker)}</span><button class="rm" data-rm="${esc(a.ticker)}" title="Entfernen (sofort, rückgängig möglich)">×</button></div>
         <div class="px pxbox">${fmtPx(k.preis, k.waehrung)}<span class="${ch > 0 ? 'up' : ch < 0 ? 'down' : 'flat'}">${ch == null ? '' : (ch > 0 ? '+' : '') + ch.toFixed(2).replace('.', ',') + ' %'}</span></div></div>
       ${depLine}
       ${spark(k.verlauf)}
@@ -327,7 +376,7 @@ function renderCards(){
       ${top.length ? `<ul class="toplist">${top.map(n => `<li><span class="sent ${n.stimmung > 0 ? 'up' : n.stimmung < 0 ? 'down' : 'flat'}">${n.stimmung > 0 ? '▲' : n.stimmung < 0 ? '▼' : '●'}</span><span>${esc(n.zusammenfassung || n.titel)}</span></li>`).join('')}</ul>` : ''}
     </div>`;
   }).join('') || '<div class="empty">Noch keine Aktien in der Watchlist.</div>';
-  el.querySelectorAll('[data-rm]').forEach(b => b.onclick = e => { e.stopPropagation(); askRemove(b.dataset.rm); });
+  el.querySelectorAll('[data-rm]').forEach(b => b.onclick = e => { e.stopPropagation(); hideStock(b.dataset.rm); });
   el.querySelectorAll('.stock').forEach(c => c.onclick = () => { state.stock = c.dataset.t; state.node = null; renderNewsChips(); renderNews(); show('news'); });
 }
 
@@ -653,7 +702,7 @@ function show(v){
 }
 document.querySelectorAll('nav button').forEach(b => b.onclick = () => show(b.dataset.v));
 const dlg = document.getElementById('addDlg');
-document.getElementById('addBtn').onclick = () => { document.getElementById('tickerIn').value = ''; dlg.showModal(); };
+document.getElementById('addBtn').onclick = () => { document.getElementById('tickerIn').value = ''; renderHiddenList(); dlg.showModal(); };
 document.getElementById('dlgCancel').onclick = () => dlg.close();
 function issue(kind){
   const t = document.getElementById('tickerIn').value.trim().toUpperCase();
@@ -663,8 +712,7 @@ function issue(kind){
   dlg.close();
 }
 document.getElementById('dlgAdd').onclick = () => issue('add');
-function askRemove(t){ document.getElementById('tickerIn').value = t; dlg.showModal(); document.getElementById('dlgRemove').focus(); }
-document.getElementById('dlgRemove').onclick = () => issue('remove');
+
 let rt; addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(() => state.view === 'graph' && drawGraph(), 250); });
 document.addEventListener('visibilitychange', () => { if (!document.hidden) load(); });
 load();
