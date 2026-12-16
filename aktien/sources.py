@@ -17,16 +17,28 @@ _session = requests.Session()
 _session.headers.update({"User-Agent": UA, "Accept": "application/rss+xml, application/xml;q=0.9, */*;q=0.5"})
 
 
+_last = 0.0
+PAUSE = 1.2  # Sekunden zwischen Abrufen, damit Google News nicht drosselt (HTTP 429)
+
+
 def _get(url: str, timeout: int = 20) -> str | None:
-    for attempt in range(2):
+    global _last
+    for attempt in range(3):
+        wait = PAUSE - (time.time() - _last)
+        if wait > 0:
+            time.sleep(wait)
+        _last = time.time()
         try:
             r = _session.get(url, timeout=timeout)
             if r.status_code == 200:
                 return r.text
             print(f"  ! {url[:90]} -> HTTP {r.status_code}")
+            if r.status_code == 429:
+                time.sleep(8 * (attempt + 1))
+                continue
         except requests.RequestException as e:
             print(f"  ! {url[:90]}: {e}")
-        time.sleep(1.5 * (attempt + 1))
+        time.sleep(2 * (attempt + 1))
     return None
 
 
