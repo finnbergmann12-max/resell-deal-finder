@@ -38,6 +38,8 @@ einstellungen:
   ki_modell: claude-opus-5-5
   # Push nur bei Meldungen ab dieser Wichtigkeit (1 bis 5)
   push_ab_wichtigkeit: 4
+  # Für Aktien in deinem Depot (Repo-Variable FOKUS_AKTIEN) schon ab dieser Wichtigkeit
+  push_ab_wichtigkeit_depot: 3
   # Wie viele Tage Meldungen in der App bleiben
   tage_behalten: 21
   # Höchstens so viele neue Meldungen pro Aktie und Lauf an die KI

@@ -48,6 +48,8 @@ main{padding:14px 16px calc(env(safe-area-inset-bottom) + 30px)}
 /* Übersicht */
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:10px}
 .stock{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:12px 14px;cursor:pointer;display:flex;flex-direction:column;gap:8px}
+.stock.depot{border-color:color-mix(in srgb,var(--accent) 65%,var(--line));box-shadow:0 0 0 1px color-mix(in srgb,var(--accent) 35%,transparent)}
+.dep{font-size:11.5px;font-weight:700;color:var(--accent);margin-top:-4px}
 .stock:hover{border-color:color-mix(in srgb,var(--accent) 50%,var(--line))}
 .stock .row{display:flex;justify-content:space-between;align-items:flex-start;gap:8px}
 .stock .pxbox{text-align:right;white-space:nowrap;line-height:1.25}
@@ -161,7 +163,7 @@ dialog input{width:100%;font:inherit;padding:9px 10px;border-radius:10px;border:
   </div>
 </header>
 <main class="wrap">
-  <section id="overview" class="view on"><div class="grid" id="cards"></div></section>
+  <section id="overview" class="view on"><div class="kpis" id="depotKpis"></div><div class="grid" id="cards"></div></section>
 
   <section id="news" class="view">
     <div class="chips" id="newsStocks"></div>
@@ -270,6 +272,7 @@ async function load(){
   m.className = 'badge' + (R.methode === 'ki' ? ' ki' : '');
   m.title = R.methode === 'ki' ? 'Einschätzung durch ' + R.modell : 'Ohne KI-Schlüssel: einfache Schlagwort-Schätzung';
   document.getElementById('stand').textContent = `Stand ${new Date(R.stand).toLocaleString('de-DE', {dateStyle:'short', timeStyle:'short'})} · ${NEWS.length} Meldungen · scannt alle 15 Min`;
+  importFromHash();
   renderCards(); renderNewsChips(); renderNews(); renderGraphChips(); renderStats(); renderPositions();
   if (state.view === 'graph') drawGraph();
 }
@@ -282,17 +285,39 @@ function spark(series){
   const col = v[v.length-1] >= v[0] ? css('--green') : css('--red');
   return `<svg class="spark" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none"><polyline points="${pts}" fill="none" stroke="${col}" stroke-width="2" vector-effect="non-scaling-stroke"/></svg>`;
 }
+const depotSet = () => new Set(getPos().map(p => p.ticker));
+function posValue(p){
+  const a = R.aktien.find(x => x.ticker === p.ticker), px = a && a.kurs && a.kurs.preis;
+  if (!px) return null;
+  const pnl = (px / p.entry - 1) * (p.dir === 'short' ? -1 : 1) * Math.max(1, p.lev);
+  return {pnl: pnl * 100, eur: p.amt ? p.amt * pnl : null};
+}
+function renderDepot(){
+  const ps = getPos(), el = document.getElementById('depotKpis');
+  if (!ps.length){ el.innerHTML = ''; return; }
+  const inv = ps.reduce((a, p) => a + (p.amt || 0), 0), win = ps.reduce((a, p) => a + ((posValue(p) || {}).eur || 0), 0);
+  const alerts = recent(2).filter(n => depotSet().has(n.ticker) && n.wichtigkeit >= 3).length;
+  el.innerHTML = `<div class="kpi"><span>💼 Depot</span><b>${ps.length} Position${ps.length > 1 ? 'en' : ''}</b></div>
+    ${inv ? `<div class="kpi"><span>Eingesetzt</span><b>${inv.toLocaleString('de-DE')} €</b></div>
+    <div class="kpi"><span>Gewinn/Verlust</span><b class="${pcCls(win)}">${(win > 0 ? '+' : '') + win.toLocaleString('de-DE', {maximumFractionDigits: 0})} € · ${pc(win / inv * 100)}</b></div>` : ''}
+    <div class="kpi"><span>Wichtige News 48 Std</span><b style="color:${alerts ? 'var(--yellow)' : 'inherit'}">${alerts}</b></div>`;
+}
 function renderCards(){
-  const el = document.getElementById('cards');
-  el.innerHTML = R.aktien.map(a => {
+  renderDepot();
+  const el = document.getElementById('cards'), dep = depotSet();
+  const order = R.aktien.slice().sort((x, y) => dep.has(y.ticker) - dep.has(x.ticker));
+  el.innerHTML = order.map(a => {
+    const myPos = getPos().filter(p => p.ticker === a.ticker), pv = myPos.map(posValue).filter(Boolean);
     const k = a.kurs || {}, ch = k.veraenderung;
     const mine = recent().filter(n => n.ticker === a.ticker), st = stats(mine);
     const pct = Math.abs(st.avg) * 50, left = st.avg >= 0 ? 50 : 50 - pct;
     const top = NEWS.filter(n => n.ticker === a.ticker).sort((x, y) => (y.wichtigkeit - x.wichtigkeit) || y.zeit.localeCompare(x.zeit)).slice(0, 3);
     const m30 = k.verlauf && k.verlauf.length > 1 ? (k.verlauf.at(-1)[1] / k.verlauf[Math.max(0, k.verlauf.length - 31)][1] - 1) * 100 : null;
-    return `<div class="stock" data-t="${esc(a.ticker)}">
+    const depLine = myPos.length ? `<div class="dep">💼 Im Depot${pv.length ? ' · ' + pv.map(v => `<span class="${pcCls(v.pnl)}">${pc(v.pnl)}${v.eur != null ? ' (' + (v.eur > 0 ? '+' : '') + v.eur.toLocaleString('de-DE', {maximumFractionDigits: 0}) + ' €)' : ''}</span>`).join(', ') : ''}</div>` : '';
+    return `<div class="stock ${myPos.length ? 'depot' : ''}" data-t="${esc(a.ticker)}">
       <div class="row"><div><span class="nm">${esc(a.name)}</span><span class="tk">${esc(a.ticker)}</span><button class="rm" data-rm="${esc(a.ticker)}" title="Aus der Watchlist entfernen">×</button></div>
         <div class="px pxbox">${fmtPx(k.preis, k.waehrung)}<span class="${ch > 0 ? 'up' : ch < 0 ? 'down' : 'flat'}">${ch == null ? '' : (ch > 0 ? '+' : '') + ch.toFixed(2).replace('.', ',') + ' %'}</span></div></div>
+      ${depLine}
       ${spark(k.verlauf)}
       <div class="mini"><span>30 Tage ${m30 == null ? '–' : '<b class="' + (m30 >= 0 ? 'up' : 'down') + '">' + (m30 > 0 ? '+' : '') + m30.toFixed(1).replace('.', ',') + ' %</b>'}</span><span>${st.n} News in 7 Tagen${st.imp ? ` · <b style="color:var(--yellow)">${st.imp} wichtig</b>` : ''}</span></div>
       <div title="Gewichtete Stimmung der News der letzten 7 Tage">
@@ -309,8 +334,10 @@ function renderCards(){
 /* ---------- News ---------- */
 function renderNewsChips(){
   const el = document.getElementById('newsStocks');
+  const dep = depotSet();
   el.innerHTML = [`<button class="chip ${!state.stock ? 'on' : ''}" data-t="">Alle</button>`]
-    .concat(R.aktien.map(a => `<button class="chip ${state.stock === a.ticker ? 'on' : ''}" data-t="${esc(a.ticker)}">${esc(a.name)}</button>`)).join('');
+    .concat(dep.size ? [`<button class="chip ${state.stock === '@depot' ? 'on' : ''}" data-t="@depot">💼 Mein Depot</button>`] : [])
+    .concat(R.aktien.slice().sort((x, y) => dep.has(y.ticker) - dep.has(x.ticker)).map(a => `<button class="chip ${state.stock === a.ticker ? 'on' : ''}" data-t="${esc(a.ticker)}">${esc(a.name)}</button>`)).join('');
   el.querySelectorAll('.chip').forEach(b => b.onclick = () => { state.stock = b.dataset.t || null; renderNewsChips(); renderNews(); });
 }
 document.querySelectorAll('[data-f]').forEach(b => b.onclick = () => {
@@ -321,7 +348,8 @@ document.querySelectorAll('[data-f]').forEach(b => b.onclick = () => {
 });
 function renderNews(){
   let list = NEWS.slice();
-  if (state.stock) list = list.filter(n => n.ticker === state.stock);
+  if (state.stock === '@depot'){ const d = depotSet(); list = list.filter(n => d.has(n.ticker)); }
+  else if (state.stock) list = list.filter(n => n.ticker === state.stock);
   if (state.node) list = list.filter(n => (n.knoten || []).includes(state.node) || n.ticker === state.node);
   if (state.f.has('imp')) list = list.filter(n => n.wichtigkeit >= 3);
   if (state.f.has('pos')) list = list.filter(n => n.stimmung > 0);
@@ -332,10 +360,20 @@ function renderNews(){
   if (state.node) document.getElementById('clrNode').onclick = () => { state.node = null; renderNews(); };
   const el = document.getElementById('newsList');
   if (!list.length){ el.innerHTML = `<div class="empty">${NEWS.length ? 'Keine Meldungen für diesen Filter.' : 'Noch keine Meldungen. Der erste Scan läuft automatisch, danach alle 15 Minuten.'}</div>`; return; }
-  el.innerHTML = list.slice(0, 150).map(n => `
+  // Wichtiges für dein Depot oben anheften
+  let pinned = [];
+  if (!state.stock && !state.node && !state.f.size){
+    const d = depotSet();
+    pinned = list.filter(n => d.has(n.ticker) && n.wichtigkeit >= 3 && Date.now() - new Date(n.zeit) < 2 * 864e5).slice(0, 4);
+    list = list.filter(n => !pinned.includes(n));
+  }
+  el.innerHTML = (pinned.length ? '<h3 class="section" style="margin-top:0">💼 Wichtig für dein Depot</h3>' + pinned.map(newsCard).join('') + '<h3 class="section">Alle Meldungen</h3>' : '') + list.slice(0, 150).map(newsCard).join('');
+  bindNews(el);
+}
+function newsCard(n){ return `
     <article class="item ${sentCls(n.stimmung)}">
       <div class="meta">
-        <button class="tag stockt" data-t="${esc(n.ticker)}">${esc(stockName(n.ticker))}</button>
+        <button class="tag stockt" data-t="${esc(n.ticker)}">${depotSet().has(n.ticker) ? '💼 ' : ''}${esc(stockName(n.ticker))}</button>
         ${n.via ? `<button class="tag" data-n="${esc(n.via)}">über ${esc(n.via_name)}</button>` : ''}
         <span>${esc(n.kategorie)}</span>·<span>${ago(n.zeit)}</span>·<span>${esc(n.quelle)}</span>
       </div>
@@ -350,7 +388,8 @@ function renderNews(){
         ${n.methode !== 'ki' ? '<span class="badge">Regel</span>' : ''}
       </div>
       ${(n.knoten || []).length ? `<div class="nodechips" style="margin-top:8px">${n.knoten.map(k => nodeById(k) ? `<button class="tag" data-n="${esc(k)}" style="color:${css('--t-' + nodeById(k).typ)}">${esc(nodeById(k).name)}</button>` : '').join('')}</div>` : ''}
-    </article>`).join('');
+    </article>`; }
+function bindNews(el){
   el.querySelectorAll('[data-t]').forEach(b => b.onclick = () => { state.stock = b.dataset.t; renderNewsChips(); renderNews(); });
   el.querySelectorAll('[data-n]').forEach(b => b.onclick = () => { state.gstock = null; renderGraphChips(); show('graph'); selectNode(b.dataset.n); });
 }
@@ -582,15 +621,27 @@ function renderPositions(){
       <div class="react">News 7 Tage: <b class="up">${pro.length} für</b><span>·</span><b class="down">${against.length} gegen</b> deine Position${against[0] ? `<span>·</span>zuletzt dagegen: ${esc(against[0].zusammenfassung || against[0].titel)}` : ''}</div>
     </article>`;
   }).join('');
-  el.querySelectorAll('[data-del]').forEach(b => b.onclick = () => { const l = getPos(); l.splice(+b.dataset.del, 1); setPos(l); renderPositions(); });
+  el.querySelectorAll('[data-del]').forEach(b => b.onclick = () => { const l = getPos(); l.splice(+b.dataset.del, 1); setPos(l); renderPositions(); renderCards(); renderNewsChips(); renderNews(); });
 }
 document.getElementById('pStock').onchange = () => { const a = R && R.aktien.find(x => x.ticker === document.getElementById('pStock').value); if (a && a.kurs) document.getElementById('pEntry').value = a.kurs.preis; };
 document.getElementById('pAdd').onclick = () => {
   const entry = parseFloat(document.getElementById('pEntry').value), lev = parseFloat(document.getElementById('pLev').value) || 1;
   if (!(entry > 0)) { document.getElementById('pEntry').focus(); return; }
   const l = getPos(); l.push({ticker: document.getElementById('pStock').value, dir: document.getElementById('pDir').value, entry, lev: Math.max(1, lev), amt: parseFloat(document.getElementById('pAmt').value) || null});
-  setPos(l); renderPositions();
+  setPos(l); renderPositions(); renderCards(); renderNewsChips(); renderNews();
 };
+
+// Positionen per Link übernehmen: #pos=IONQ:long:29.97:1:500;QBTS:long:8.69:1:500
+function importFromHash(){
+  const m = location.hash.match(/pos=([^&]+)/); if (!m) return;
+  const l = getPos();
+  for (const part of decodeURIComponent(m[1]).split(';')){
+    const [t, dir, entry, lev, amt] = part.split(':');
+    if (!t || !(+entry > 0) || l.some(p => p.ticker === t && p.entry === +entry)) continue;
+    l.push({ticker: t.toUpperCase(), dir: dir === 'short' ? 'short' : 'long', entry: +entry, lev: Math.max(1, +lev || 1), amt: +amt || null});
+  }
+  setPos(l); history.replaceState(null, '', location.pathname);
+}
 
 /* ---------- Navigation & Watchlist ---------- */
 function show(v){

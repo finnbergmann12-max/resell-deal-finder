@@ -34,6 +34,7 @@ jobs:
         env:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          FOKUS_AKTIEN: ${{ vars.FOKUS_AKTIEN }}
         run: python -m aktien.run
       - name: Ergebnisse speichern
         run: |
