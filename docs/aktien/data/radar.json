@@ -1,0 +1,953 @@
+{
+ "stand": "2026-12-16T20:57:02Z",
+ "methode": "regel",
+ "modell": null,
+ "aktien": [
+  {
+   "ticker": "AAPL",
+   "name": "Apple",
+   "kurs": null
+  },
+  {
+   "ticker": "NVDA",
+   "name": "Nvidia",
+   "kurs": null
+  },
+  {
+   "ticker": "SAP.DE",
+   "name": "SAP",
+   "kurs": null
+  },
+  {
+   "ticker": "RHM.DE",
+   "name": "Rheinmetall",
+   "kurs": null
+  },
+  {
+   "ticker": "TSLA",
+   "name": "Tesla",
+   "kurs": null
+  }
+ ],
+ "grafik": {
+  "knoten": [
+   {
+    "id": "AAPL",
+    "name": "Apple",
+    "typ": "aktie"
+   },
+   {
+    "id": "NVDA",
+    "name": "Nvidia",
+    "typ": "aktie"
+   },
+   {
+    "id": "SAP.DE",
+    "name": "SAP",
+    "typ": "aktie"
+   },
+   {
+    "id": "RHM.DE",
+    "name": "Rheinmetall",
+    "typ": "aktie"
+   },
+   {
+    "id": "TSLA",
+    "name": "Tesla",
+    "typ": "aktie"
+   },
+   {
+    "id": "alphabet",
+    "name": "Alphabet (Google)",
+    "typ": "firma",
+    "info": "Zahlt Apple Milliarden für die Standard-Suche, baut eigene KI-Chips."
+   },
+   {
+    "id": "amazon",
+    "name": "Amazon (AWS)",
+    "typ": "firma",
+    "info": ""
+   },
+   {
+    "id": "amd",
+    "name": "AMD",
+    "typ": "firma",
+    "info": ""
+   },
+   {
+    "id": "apple-intelligence",
+    "name": "Apple Intelligence",
+    "typ": "produkt",
+    "info": ""
+   },
+   {
+    "id": "apple-services",
+    "name": "Services (App Store, iCloud)",
+    "typ": "produkt",
+    "info": "Wachsender Bereich mit hoher Marge."
+   },
+   {
+    "id": "apple-wearables",
+    "name": "Watch & AirPods",
+    "typ": "produkt",
+    "info": ""
+   },
+   {
+    "id": "bae",
+    "name": "BAE Systems",
+    "typ": "firma",
+    "info": ""
+   },
+   {
+    "id": "broadcom",
+    "name": "Broadcom",
+    "typ": "firma",
+    "info": ""
+   },
+   {
+    "id": "bundeswehr",
+    "name": "Bundeswehr",
+    "typ": "markt",
+    "info": ""
+   },
+   {
+    "id": "byd",
+    "name": "BYD",
+    "typ": "firma",
+    "info": "Größter Konkurrent von Tesla bei E-Autos weltweit."
+   },
+   {
+    "id": "catl",
+    "name": "CATL",
+    "typ": "firma",
+    "info": ""
+   },
+   {
+    "id": "china",
+    "name": "China",
+    "typ": "markt",
+    "info": "Wichtiger Absatzmarkt und Produktionsstandort."
+   },
+   {
+    "id": "christian-klein",
+    "name": "Christian Klein",
+    "typ": "person",
+    "info": ""
+   },
+   {
+    "id": "cuda",
+    "name": "CUDA-Software",
+    "typ": "produkt",
+    "info": "Software-Ökosystem, das Kunden an Nvidia bindet."
+   },
+   {
+    "id": "ecc-2027",
+    "name": "Wartungsende ECC 2027",
+    "typ": "thema",
+    "info": ""
+   },
+   {
+    "id": "elon-musk",
+    "name": "Elon Musk",
+    "typ": "person",
+    "info": "Aussagen und Politik von Musk bewegen die Tesla-Aktie oft stark."
+   },
+   {
+    "id": "ev-foerderung",
+    "name": "E-Auto-Förderung",
+    "typ": "thema",
+    "info": ""
+   },
+   {
+    "id": "exportverbot",
+    "name": "Chip-Exportregeln",
+    "typ": "thema",
+    "info": "US-Regeln, welche KI-Chips nach China dürfen."
+   },
+   {
+    "id": "foxconn",
+    "name": "Foxconn",
+    "typ": "firma",
+    "info": "Baut einen Großteil der iPhones zusammen."
+   },
+   {
+    "id": "fsd",
+    "name": "FSD & Robotaxi",
+    "typ": "produkt",
+    "info": "Ein großer Teil der Bewertung hängt an Erwartungen zum autonomen Fahren."
+   },
+   {
+    "id": "geforce",
+    "name": "GeForce (Gaming)",
+    "typ": "produkt",
+    "info": ""
+   },
+   {
+    "id": "intel",
+    "name": "Intel",
+    "typ": "firma",
+    "info": ""
+   },
+   {
+    "id": "ipad",
+    "name": "iPad",
+    "typ": "produkt",
+    "info": ""
+   },
+   {
+    "id": "iphone",
+    "name": "iPhone",
+    "typ": "produkt",
+    "info": "Größte Umsatzquelle von Apple, rund die Hälfte des Umsatzes."
+   },
+   {
+    "id": "jensen-huang",
+    "name": "Jensen Huang",
+    "typ": "person",
+    "info": ""
+   },
+   {
+    "id": "joule",
+    "name": "Business AI (Joule)",
+    "typ": "produkt",
+    "info": ""
+   },
+   {
+    "id": "ki-boom",
+    "name": "KI-Investitionen",
+    "typ": "thema",
+    "info": "Wie viel die großen Tech-Firmen in KI-Rechenzentren stecken."
+   },
+   {
+    "id": "knds",
+    "name": "KNDS",
+    "typ": "firma",
+    "info": ""
+   },
+   {
+    "id": "lges",
+    "name": "LG Energy Solution",
+    "typ": "firma",
+    "info": ""
+   },
+   {
+    "id": "lockheed",
+    "name": "Lockheed Martin",
+    "typ": "firma",
+    "info": ""
+   },
+   {
+    "id": "mac",
+    "name": "Mac",
+    "typ": "produkt",
+    "info": "Computer mit eigenen M-Chips."
+   },
+   {
+    "id": "megapack",
+    "name": "Energiespeicher (Megapack)",
+    "typ": "produkt",
+    "info": ""
+   },
+   {
+    "id": "meta",
+    "name": "Meta",
+    "typ": "firma",
+    "info": ""
+   },
+   {
+    "id": "micron",
+    "name": "Micron",
+    "typ": "firma",
+    "info": ""
+   },
+   {
+    "id": "microsoft",
+    "name": "Microsoft",
+    "typ": "firma",
+    "info": "Größter KI-Investor, Nvidia-Kunde und SAP-Partner (Azure)."
+   },
+   {
+    "id": "nato",
+    "name": "NATO-Staaten",
+    "typ": "markt",
+    "info": ""
+   },
+   {
+    "id": "nvidia-auto",
+    "name": "Drive (Auto)",
+    "typ": "produkt",
+    "info": ""
+   },
+   {
+    "id": "nvidia-datacenter",
+    "name": "Rechenzentrum-GPUs",
+    "typ": "produkt",
+    "info": "KI-Chips, mit Abstand der größte Umsatzanteil von Nvidia."
+   },
+   {
+    "id": "optimus",
+    "name": "Optimus-Roboter",
+    "typ": "produkt",
+    "info": ""
+   },
+   {
+    "id": "oracle",
+    "name": "Oracle",
+    "typ": "firma",
+    "info": ""
+   },
+   {
+    "id": "panasonic",
+    "name": "Panasonic",
+    "typ": "firma",
+    "info": ""
+   },
+   {
+    "id": "papperger",
+    "name": "Armin Papperger",
+    "typ": "person",
+    "info": ""
+   },
+   {
+    "id": "qualcomm",
+    "name": "Qualcomm",
+    "typ": "firma",
+    "info": ""
+   },
+   {
+    "id": "regulierung-eu",
+    "name": "EU-Regulierung (DMA)",
+    "typ": "thema",
+    "info": ""
+   },
+   {
+    "id": "rhm-f35",
+    "name": "F-35-Rumpfteile",
+    "typ": "produkt",
+    "info": ""
+   },
+   {
+    "id": "rhm-fahrzeuge",
+    "name": "Panzer & Fahrzeuge",
+    "typ": "produkt",
+    "info": ""
+   },
+   {
+    "id": "rhm-flugabwehr",
+    "name": "Flugabwehr",
+    "typ": "produkt",
+    "info": ""
+   },
+   {
+    "id": "rhm-munition",
+    "name": "Munition",
+    "typ": "produkt",
+    "info": "Größter Wachstumstreiber von Rheinmetall."
+   },
+   {
+    "id": "s4hana",
+    "name": "Cloud ERP (S/4HANA)",
+    "typ": "produkt",
+    "info": "Kernprodukt von SAP. Die Wartung des alten ECC endet 2027, das treibt Cloud-Umstiege."
+   },
+   {
+    "id": "salesforce",
+    "name": "Salesforce",
+    "typ": "firma",
+    "info": ""
+   },
+   {
+    "id": "samsung",
+    "name": "Samsung",
+    "typ": "firma",
+    "info": "Konkurrent bei Smartphones, Zulieferer bei Displays und Speicher."
+   },
+   {
+    "id": "sap-btp",
+    "name": "Business Technology Platform",
+    "typ": "produkt",
+    "info": ""
+   },
+   {
+    "id": "sk-hynix",
+    "name": "SK Hynix",
+    "typ": "firma",
+    "info": "Hauptlieferant für HBM-Speicher auf Nvidia-KI-Chips."
+   },
+   {
+    "id": "tesla-autos",
+    "name": "Model 3 / Y",
+    "typ": "produkt",
+    "info": "Größter Umsatzanteil von Tesla. Quartalsauslieferungen bewegen den Kurs."
+   },
+   {
+    "id": "tim-cook",
+    "name": "Tim Cook",
+    "typ": "person",
+    "info": ""
+   },
+   {
+    "id": "tsmc",
+    "name": "TSMC",
+    "typ": "firma",
+    "info": "Fertigt die Chips für Apple und Nvidia. Probleme dort treffen beide."
+   },
+   {
+    "id": "ukraine",
+    "name": "Ukraine",
+    "typ": "markt",
+    "info": "Kunde von Rheinmetall. Ein Waffenstillstand kann die Aktie kurzfristig belasten."
+   },
+   {
+    "id": "volkswagen",
+    "name": "Volkswagen",
+    "typ": "firma",
+    "info": ""
+   },
+   {
+    "id": "waymo",
+    "name": "Waymo",
+    "typ": "firma",
+    "info": ""
+   },
+   {
+    "id": "workday",
+    "name": "Workday",
+    "typ": "firma",
+    "info": ""
+   },
+   {
+    "id": "zinsen",
+    "name": "Zinsen & Fed",
+    "typ": "thema",
+    "info": ""
+   },
+   {
+    "id": "zoelle",
+    "name": "Zölle & Handelsstreit",
+    "typ": "thema",
+    "info": ""
+   }
+  ],
+  "kanten": [
+   {
+    "von": "AAPL",
+    "zu": "iphone",
+    "typ": "produkt",
+    "gewicht": "hoch",
+    "text": ""
+   },
+   {
+    "von": "AAPL",
+    "zu": "apple-services",
+    "typ": "produkt",
+    "gewicht": "hoch",
+    "text": ""
+   },
+   {
+    "von": "AAPL",
+    "zu": "mac",
+    "typ": "produkt",
+    "gewicht": "mittel",
+    "text": ""
+   },
+   {
+    "von": "AAPL",
+    "zu": "ipad",
+    "typ": "produkt",
+    "gewicht": "niedrig",
+    "text": ""
+   },
+   {
+    "von": "AAPL",
+    "zu": "apple-wearables",
+    "typ": "produkt",
+    "gewicht": "niedrig",
+    "text": ""
+   },
+   {
+    "von": "AAPL",
+    "zu": "apple-intelligence",
+    "typ": "produkt",
+    "gewicht": "mittel",
+    "text": ""
+   },
+   {
+    "von": "AAPL",
+    "zu": "tsmc",
+    "typ": "zulieferer",
+    "gewicht": "hoch",
+    "text": "fertigt alle A- und M-Chips"
+   },
+   {
+    "von": "AAPL",
+    "zu": "foxconn",
+    "typ": "zulieferer",
+    "gewicht": "hoch",
+    "text": "montiert iPhones, viel in China und Indien"
+   },
+   {
+    "von": "AAPL",
+    "zu": "samsung",
+    "typ": "konkurrent",
+    "gewicht": "mittel",
+    "text": "Smartphone-Konkurrent und Display-Lieferant"
+   },
+   {
+    "von": "AAPL",
+    "zu": "qualcomm",
+    "typ": "zulieferer",
+    "gewicht": "niedrig",
+    "text": "Modems, Apple ersetzt sie durch eigene"
+   },
+   {
+    "von": "AAPL",
+    "zu": "alphabet",
+    "typ": "partner",
+    "gewicht": "mittel",
+    "text": "zahlt für Google als Standard-Suche"
+   },
+   {
+    "von": "AAPL",
+    "zu": "china",
+    "typ": "markt",
+    "gewicht": "hoch",
+    "text": "Absatzmarkt und Produktion"
+   },
+   {
+    "von": "AAPL",
+    "zu": "zoelle",
+    "typ": "thema",
+    "gewicht": "hoch",
+    "text": ""
+   },
+   {
+    "von": "AAPL",
+    "zu": "regulierung-eu",
+    "typ": "thema",
+    "gewicht": "mittel",
+    "text": ""
+   },
+   {
+    "von": "AAPL",
+    "zu": "tim-cook",
+    "typ": "person",
+    "gewicht": "niedrig",
+    "text": ""
+   },
+   {
+    "von": "NVDA",
+    "zu": "nvidia-datacenter",
+    "typ": "produkt",
+    "gewicht": "hoch",
+    "text": ""
+   },
+   {
+    "von": "NVDA",
+    "zu": "geforce",
+    "typ": "produkt",
+    "gewicht": "niedrig",
+    "text": ""
+   },
+   {
+    "von": "NVDA",
+    "zu": "cuda",
+    "typ": "produkt",
+    "gewicht": "mittel",
+    "text": ""
+   },
+   {
+    "von": "NVDA",
+    "zu": "nvidia-auto",
+    "typ": "produkt",
+    "gewicht": "niedrig",
+    "text": ""
+   },
+   {
+    "von": "NVDA",
+    "zu": "tsmc",
+    "typ": "zulieferer",
+    "gewicht": "hoch",
+    "text": "fertigt alle Nvidia-GPUs"
+   },
+   {
+    "von": "NVDA",
+    "zu": "sk-hynix",
+    "typ": "zulieferer",
+    "gewicht": "hoch",
+    "text": "HBM-Speicher"
+   },
+   {
+    "von": "NVDA",
+    "zu": "micron",
+    "typ": "zulieferer",
+    "gewicht": "mittel",
+    "text": "HBM-Speicher"
+   },
+   {
+    "von": "NVDA",
+    "zu": "samsung",
+    "typ": "zulieferer",
+    "gewicht": "niedrig",
+    "text": "Speicher"
+   },
+   {
+    "von": "NVDA",
+    "zu": "microsoft",
+    "typ": "kunde",
+    "gewicht": "hoch",
+    "text": "einer der größten GPU-Käufer"
+   },
+   {
+    "von": "NVDA",
+    "zu": "meta",
+    "typ": "kunde",
+    "gewicht": "hoch",
+    "text": ""
+   },
+   {
+    "von": "NVDA",
+    "zu": "amazon",
+    "typ": "kunde",
+    "gewicht": "hoch",
+    "text": "Kunde, baut aber eigene Chips"
+   },
+   {
+    "von": "NVDA",
+    "zu": "alphabet",
+    "typ": "kunde",
+    "gewicht": "mittel",
+    "text": "Kunde, baut aber eigene TPU-Chips"
+   },
+   {
+    "von": "NVDA",
+    "zu": "oracle",
+    "typ": "kunde",
+    "gewicht": "mittel",
+    "text": ""
+   },
+   {
+    "von": "NVDA",
+    "zu": "amd",
+    "typ": "konkurrent",
+    "gewicht": "mittel",
+    "text": ""
+   },
+   {
+    "von": "NVDA",
+    "zu": "intel",
+    "typ": "konkurrent",
+    "gewicht": "niedrig",
+    "text": ""
+   },
+   {
+    "von": "NVDA",
+    "zu": "broadcom",
+    "typ": "konkurrent",
+    "gewicht": "mittel",
+    "text": "baut Spezialchips für Google und andere"
+   },
+   {
+    "von": "NVDA",
+    "zu": "ki-boom",
+    "typ": "thema",
+    "gewicht": "hoch",
+    "text": ""
+   },
+   {
+    "von": "NVDA",
+    "zu": "exportverbot",
+    "typ": "thema",
+    "gewicht": "hoch",
+    "text": ""
+   },
+   {
+    "von": "NVDA",
+    "zu": "china",
+    "typ": "markt",
+    "gewicht": "mittel",
+    "text": ""
+   },
+   {
+    "von": "NVDA",
+    "zu": "jensen-huang",
+    "typ": "person",
+    "gewicht": "niedrig",
+    "text": ""
+   },
+   {
+    "von": "SAP.DE",
+    "zu": "s4hana",
+    "typ": "produkt",
+    "gewicht": "hoch",
+    "text": ""
+   },
+   {
+    "von": "SAP.DE",
+    "zu": "sap-btp",
+    "typ": "produkt",
+    "gewicht": "mittel",
+    "text": ""
+   },
+   {
+    "von": "SAP.DE",
+    "zu": "joule",
+    "typ": "produkt",
+    "gewicht": "mittel",
+    "text": ""
+   },
+   {
+    "von": "SAP.DE",
+    "zu": "microsoft",
+    "typ": "partner",
+    "gewicht": "mittel",
+    "text": "Cloud-Partner (Azure) und mit Dynamics auch Konkurrent"
+   },
+   {
+    "von": "SAP.DE",
+    "zu": "amazon",
+    "typ": "partner",
+    "gewicht": "niedrig",
+    "text": "Cloud-Hosting"
+   },
+   {
+    "von": "SAP.DE",
+    "zu": "alphabet",
+    "typ": "partner",
+    "gewicht": "niedrig",
+    "text": "Cloud-Hosting"
+   },
+   {
+    "von": "SAP.DE",
+    "zu": "oracle",
+    "typ": "konkurrent",
+    "gewicht": "mittel",
+    "text": ""
+   },
+   {
+    "von": "SAP.DE",
+    "zu": "salesforce",
+    "typ": "konkurrent",
+    "gewicht": "mittel",
+    "text": ""
+   },
+   {
+    "von": "SAP.DE",
+    "zu": "workday",
+    "typ": "konkurrent",
+    "gewicht": "mittel",
+    "text": ""
+   },
+   {
+    "von": "SAP.DE",
+    "zu": "ecc-2027",
+    "typ": "thema",
+    "gewicht": "mittel",
+    "text": ""
+   },
+   {
+    "von": "SAP.DE",
+    "zu": "ki-boom",
+    "typ": "thema",
+    "gewicht": "mittel",
+    "text": ""
+   },
+   {
+    "von": "SAP.DE",
+    "zu": "zoelle",
+    "typ": "thema",
+    "gewicht": "niedrig",
+    "text": ""
+   },
+   {
+    "von": "SAP.DE",
+    "zu": "christian-klein",
+    "typ": "person",
+    "gewicht": "niedrig",
+    "text": ""
+   },
+   {
+    "von": "RHM.DE",
+    "zu": "rhm-munition",
+    "typ": "produkt",
+    "gewicht": "hoch",
+    "text": ""
+   },
+   {
+    "von": "RHM.DE",
+    "zu": "rhm-fahrzeuge",
+    "typ": "produkt",
+    "gewicht": "hoch",
+    "text": ""
+   },
+   {
+    "von": "RHM.DE",
+    "zu": "rhm-flugabwehr",
+    "typ": "produkt",
+    "gewicht": "mittel",
+    "text": ""
+   },
+   {
+    "von": "RHM.DE",
+    "zu": "rhm-f35",
+    "typ": "produkt",
+    "gewicht": "niedrig",
+    "text": ""
+   },
+   {
+    "von": "RHM.DE",
+    "zu": "bundeswehr",
+    "typ": "kunde",
+    "gewicht": "hoch",
+    "text": ""
+   },
+   {
+    "von": "RHM.DE",
+    "zu": "ukraine",
+    "typ": "kunde",
+    "gewicht": "hoch",
+    "text": ""
+   },
+   {
+    "von": "RHM.DE",
+    "zu": "nato",
+    "typ": "markt",
+    "gewicht": "hoch",
+    "text": ""
+   },
+   {
+    "von": "RHM.DE",
+    "zu": "knds",
+    "typ": "partner",
+    "gewicht": "mittel",
+    "text": "gemeinsam beim Boxer, sonst Konkurrent"
+   },
+   {
+    "von": "RHM.DE",
+    "zu": "lockheed",
+    "typ": "partner",
+    "gewicht": "niedrig",
+    "text": "F-35-Rumpfteile"
+   },
+   {
+    "von": "RHM.DE",
+    "zu": "bae",
+    "typ": "konkurrent",
+    "gewicht": "niedrig",
+    "text": ""
+   },
+   {
+    "von": "RHM.DE",
+    "zu": "papperger",
+    "typ": "person",
+    "gewicht": "niedrig",
+    "text": ""
+   },
+   {
+    "von": "TSLA",
+    "zu": "tesla-autos",
+    "typ": "produkt",
+    "gewicht": "hoch",
+    "text": ""
+   },
+   {
+    "von": "TSLA",
+    "zu": "fsd",
+    "typ": "produkt",
+    "gewicht": "hoch",
+    "text": ""
+   },
+   {
+    "von": "TSLA",
+    "zu": "megapack",
+    "typ": "produkt",
+    "gewicht": "mittel",
+    "text": ""
+   },
+   {
+    "von": "TSLA",
+    "zu": "optimus",
+    "typ": "produkt",
+    "gewicht": "mittel",
+    "text": ""
+   },
+   {
+    "von": "TSLA",
+    "zu": "panasonic",
+    "typ": "zulieferer",
+    "gewicht": "mittel",
+    "text": "Batteriezellen"
+   },
+   {
+    "von": "TSLA",
+    "zu": "catl",
+    "typ": "zulieferer",
+    "gewicht": "mittel",
+    "text": "Batteriezellen"
+   },
+   {
+    "von": "TSLA",
+    "zu": "lges",
+    "typ": "zulieferer",
+    "gewicht": "niedrig",
+    "text": "Batteriezellen"
+   },
+   {
+    "von": "TSLA",
+    "zu": "byd",
+    "typ": "konkurrent",
+    "gewicht": "hoch",
+    "text": ""
+   },
+   {
+    "von": "TSLA",
+    "zu": "volkswagen",
+    "typ": "konkurrent",
+    "gewicht": "niedrig",
+    "text": ""
+   },
+   {
+    "von": "TSLA",
+    "zu": "waymo",
+    "typ": "konkurrent",
+    "gewicht": "mittel",
+    "text": "Robotaxi-Konkurrent"
+   },
+   {
+    "von": "TSLA",
+    "zu": "china",
+    "typ": "markt",
+    "gewicht": "hoch",
+    "text": "Gigafactory Shanghai und Absatzmarkt"
+   },
+   {
+    "von": "TSLA",
+    "zu": "ev-foerderung",
+    "typ": "thema",
+    "gewicht": "mittel",
+    "text": ""
+   },
+   {
+    "von": "TSLA",
+    "zu": "zoelle",
+    "typ": "thema",
+    "gewicht": "mittel",
+    "text": ""
+   },
+   {
+    "von": "TSLA",
+    "zu": "zinsen",
+    "typ": "thema",
+    "gewicht": "niedrig",
+    "text": ""
+   },
+   {
+    "von": "TSLA",
+    "zu": "elon-musk",
+    "typ": "person",
+    "gewicht": "hoch",
+    "text": ""
+   }
+  ]
+ }
+}

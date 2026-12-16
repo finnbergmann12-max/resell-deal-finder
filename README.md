@@ -38,3 +38,19 @@ Alles in [`config.yaml`](config.yaml): Mindestgewinn, Mindestrendite, maximales 
 - Kaufen, Zahlungsdaten und Checkout bleiben immer bei dir.
 - Shops stornieren Preisfehler manchmal; das Risiko wird angezeigt und aus deinen Stornos gelernt.
 - LEGO und Pokémon dürfen Neu-Händler auf Amazon oft nicht verkaufen, daher wird Amazon dort nicht gerechnet.
+
+---
+
+# Aktien-Radar
+
+Zweite App im selben Repo: **https://finnbergmann12-max.github.io/resell-deal-finder/aktien/**
+
+- **24/7-Scan:** alle 15 Minuten Google News (Deutsch und Englisch) und Yahoo Finance zu jeder Aktie der Watchlist, dazu News über eng verbundene Firmen (z. B. TSMC, Foxconn, SK Hynix, BYD).
+- **Einschätzung:** Claude liest jede neue Meldung im Zusammenhang mit dem Firmenprofil und schätzt Richtung (stark negativ bis stark positiv), Wichtigkeit (1–5), Zeitraum und erklärt in 1–3 Sätzen, wie sie den Kurs beeinflussen kann. Ohne Schlüssel läuft eine einfache Schlagwort-Schätzung.
+- **Zusammenhänge:** interaktive Grafik mit Produkten, Zulieferern, Kunden, Konkurrenten, Märkten, Themen und Personen. Gemeinsame Knoten verbinden die Aktien (TSMC beliefert Apple und Nvidia). Farbige Ringe zeigen, wo gerade News sind.
+- **Push** über dasselbe ntfy-Thema, nur bei Wichtigkeit ab 4.
+- **Watchlist:** in der App „+ Aktie“ (öffnet ein vorausgefülltes Issue) oder direkt in [`aktien.yaml`](aktien.yaml). Zusammenhänge stehen in [`aktien/relations.yaml`](aktien/relations.yaml), für neue Aktien erzeugt die KI sie automatisch.
+
+**Einrichtung:** API-Schlüssel auf https://platform.claude.com erstellen und als Secret `ANTHROPIC_API_KEY` speichern. Modell und Push-Schwelle in `aktien.yaml`.
+
+**Grenzen:** Die App sagt keine Kurse vorher und gibt keine Kauf- oder Verkaufsempfehlungen. Schlagzeilen-Feeds liefern nur Titel und Anriss, nicht den ganzen Artikel.
