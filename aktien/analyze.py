@@ -25,6 +25,9 @@ Regeln:
   Quartalszahlen weit neben den Erwartungen, Großauftrag, Übernahme, Exportverbot).
 - Bei Meldungen über verbundene Firmen (Zulieferer, Kunden, Konkurrenten) erkläre die Kette:
   was passiert dort und warum das bei der Aktie ankommt.
+- Alles, was du schreibst, ist auf Deutsch, auch wenn die Meldung englisch ist. Kein Englisch.
+- titel_de: die Überschrift auf Deutsch (übersetzt, wenn sie englisch ist; Firmen- und Produktnamen bleiben).
+- kategorie: ein deutsches Wort, z. B. Zahlen, Prognose, Auftrag, Übernahme, Analysten, Recht, Politik, Lieferkette, Produkt, Kapital, Management, Konkurrenz, Markt.
 - zusammenfassung: 1 bis 2 Sätze auf Deutsch, was passiert ist.
 - wirkung: 1 bis 3 Sätze auf Deutsch, wie sich das auf den Kurs auswirken kann und warum. Bleib vorsichtig,
   nenne Unsicherheit. Keine Kauf- oder Verkaufsempfehlung.
@@ -42,6 +45,7 @@ SCHEMA = {
                 "properties": {
                     "id": {"type": "string"},
                     "relevant": {"type": "boolean"},
+                    "titel_de": {"type": "string"},
                     "stimmung": {"type": "integer"},
                     "wichtigkeit": {"type": "integer"},
                     "zeitraum": {"type": "string", "enum": ["kurzfristig", "mittelfristig", "langfristig"]},
@@ -51,7 +55,7 @@ SCHEMA = {
                     "betroffen": {"type": "array", "items": {"type": "string"}},
                     "sicherheit": {"type": "number"},
                 },
-                "required": ["id", "relevant", "stimmung", "wichtigkeit", "zeitraum", "kategorie",
+                "required": ["id", "relevant", "titel_de", "stimmung", "wichtigkeit", "zeitraum", "kategorie",
                              "zusammenfassung", "wirkung", "betroffen", "sicherheit"],
                 "additionalProperties": False,
             },
@@ -110,7 +114,7 @@ def _call(model: str, system: str, user: str, schema: dict, effort: str = "low")
 def _profile(stock: dict, links: list[dict], nodes: dict) -> str:
     lines = [f"Aktie: {stock['name']} ({stock['ticker']})", "Zusammenhänge (Knoten-ID: Name, Art, Gewicht):"]
     for l in links:
-        n = nodes.get(l["ziel"], {})
+        n = nodes.get(l["ziel"]) or {"name": l["ziel"] + " (Aktie)"}
         extra = f" - {l['text']}" if l.get("text") else ""
         lines.append(f"- {l['ziel']}: {n.get('name', l['ziel'])}, {l['typ']}, {l.get('gewicht', 'mittel')}{extra}")
     return "\n".join(lines)
@@ -131,6 +135,7 @@ def assess(stock: dict, articles: list[dict], links: list[dict], nodes: dict, mo
         for m in (data or {}).get("meldungen", []):
             result[m["id"]] = {
                 "relevant": bool(m["relevant"]),
+                "titel_de": m["titel_de"].strip(),
                 "stimmung": max(-2, min(2, int(m["stimmung"]))),
                 "wichtigkeit": max(1, min(5, int(m["wichtigkeit"]))),
                 "zeitraum": m["zeitraum"],

@@ -48,8 +48,16 @@ def test_assess_uses_ai_result(monkeypatch):
     monkeypatch.setattr(analyze, "_call", lambda *a, **k: {"meldungen": [
         {"id": "a1", "relevant": True, "stimmung": 5, "wichtigkeit": 9, "zeitraum": "kurzfristig",
          "kategorie": "Lieferkette", "zusammenfassung": "s", "wirkung": "w",
-         "betroffen": ["tsmc", "erfunden"], "sicherheit": 1.4}]})
+         "betroffen": ["tsmc", "erfunden"], "sicherheit": 1.4, "titel_de": "TSMC auf Deutsch"}]})
     art = {"id": "a1", "titel": "TSMC", "text": "", "quelle": "q", "zeit": "2026-12-16T10:00:00Z"}
     v = analyze.assess(watchlist[1], [art], links["NVDA"], nodes, "claude-opus-5-5")["a1"]
     assert (v["stimmung"], v["wichtigkeit"], v["sicherheit"]) == (2, 5, 1.0)
     assert v["betroffen"] == ["tsmc"] and v["methode"] == "ki"
+
+
+def test_stock_to_stock_links():
+    watchlist, _, nodes, links = load_config()
+    g = build_graph(watchlist, nodes, links)
+    assert any(e["von"] == "NBIS" and e["zu"] == "NVDA" for e in g["kanten"])
+    ids = {n["id"] for n in g["knoten"]}
+    assert all(e["zu"] in ids for e in g["kanten"])

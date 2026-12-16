@@ -397,8 +397,10 @@ function selectNode(id){
     }
   }
   const edges = R.grafik.kanten.filter(e => e.von === id || e.zu === id);
+  const incoming = n.typ === 'aktie' ? edges.filter(e => e.zu === id) : [];
+  const inHtml = incoming.length ? `<h4>Andere Aktien</h4><ul>${incoming.map(e => `<li><b>${REL_PHRASE[e.typ] || e.typ} <button class="tag stockt" data-n="${esc(e.von)}">${esc(stockName(e.von))}</button></b> ${e.text ? '<span class="sub">' + esc(e.text) + '</span>' : ''}</li>`).join('')}</ul>` : '';
   const rel = n.typ === 'aktie'
-    ? Object.entries(edges.reduce((a, e) => ((a[e.typ] = a[e.typ] || []).push(e), a), {})).map(([t, es]) =>
+    ? inHtml + Object.entries(edges.filter(e => e.von === id).reduce((a, e) => ((a[e.typ] = a[e.typ] || []).push(e), a), {})).map(([t, es]) =>
         `<h4>${REL[t] || t}</h4><ul>${es.map(e => `<li><button class="tag" data-n="${esc(e.zu)}" style="color:${css('--t-' + (nodeById(e.zu) || {}).typ)}">${esc((nodeById(e.zu) || {}).name)}</button> ${e.text ? '<span class="sub">' + esc(e.text) + '</span>' : ''}${e.gewicht === 'hoch' ? ' <span class="badge">wichtig</span>' : ''}</li>`).join('')}</ul>`).join('')
     : `<h4>Verbunden mit</h4><ul>${edges.map(e => `<li><b>${REL_PHRASE[e.typ] || e.typ} <button class="tag stockt" data-n="${esc(e.von)}">${esc(stockName(e.von))}</button></b> ${e.text ? '<span class="sub">' + esc(e.text) + '</span>' : ''}${e.gewicht === 'hoch' ? ' <span class="badge">wichtig</span>' : ''}</li>`).join('')}</ul>`
       + (edges.length > 1 ? `<div class="sub">Betrifft ${edges.length} deiner Aktien gleichzeitig.</div>` : '');

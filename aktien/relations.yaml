@@ -81,6 +81,33 @@ knoten:
   papperger: {name: "Armin Papperger", typ: person, suche: [Papperger]}
   elon-musk: {name: "Elon Musk", typ: person, suche: ["Elon Musk", Musk], info: "Aussagen und Politik von Musk bewegen die Tesla-Aktie oft stark."}
 
+  # --- Nebius ---
+  nebius-cloud: {name: "KI-Cloud (GPU-Miete)", typ: produkt, suche: ["AI cloud", "GPU cloud", neocloud, "Token Factory"], info: "Nebius vermietet Rechenleistung auf Nvidia-GPUs. Das ist fast der ganze Umsatz."}
+  avride: {name: "Avride (Robotaxis, Lieferroboter)", typ: produkt, suche: [Avride]}
+  tripleten: {name: "TripleTen (Coding-Schule)", typ: produkt, suche: [TripleTen]}
+  databricks: {name: Databricks, typ: firma, suche: [Databricks]}
+  coreweave: {name: CoreWeave, typ: firma, suche: [CoreWeave], scan: true, info: "Größter Neocloud-Konkurrent. Seine Nachrichten bewegen oft die ganze Gruppe."}
+  iren: {name: IREN, typ: firma, suche: [IREN]}
+  bloom-energy: {name: "Bloom Energy", typ: firma, suche: ["Bloom Energy"], info: "Liefert Brennstoffzellen für das Nebius-Rechenzentrum in New Jersey."}
+  rz-ausbau: {name: "Rechenzentrums-Ausbau", typ: thema, suche: ["data center delay", "behind schedule", Rechenzentrum, colocation, capex], info: "Verzögerungen bei neuen Rechenzentren haben Nebius im November stark belastet."}
+  finanzierung: {name: "Schulden & Kapitalerhöhungen", typ: thema, suche: ["convertible notes", Wandelanleihe, "equity offering", Kapitalerhöhung, "share offering", dilution]}
+  volozh: {name: "Arkady Volozh", typ: person, suche: ["Arkady Volozh", Volozh]}
+
+  # --- Quantencomputer ---
+  quanten-thema: {name: "Quantencomputing-Hype", typ: thema, suche: [quantum, Quanten, Quantencomputer, "quantum computing"], info: "Die reinen Quanten-Aktien bewegen sich oft gemeinsam, unabhängig von eigenen Nachrichten."}
+  pqc: {name: "Verschlüsselungs-Risiko (Krypto)", typ: thema, suche: ["post-quantum", "Post-Quanten", encryption, Verschlüsselung, "Q-Day"], info: "Angst, dass Quantencomputer Verschlüsselung knacken, hat die Aktien im Dezember 2026 steigen lassen."}
+  staatsfoerderung: {name: "Staatsförderung (DARPA, CHIPS)", typ: thema, suche: [DARPA, "CHIPS Act", "Department of Commerce", "Department of Energy", Förderung]}
+  insider: {name: "Insiderverkäufe", typ: thema, suche: ["insider selling", "insider sales", Insiderverkäufe, "sold shares"]}
+  ionen-fallen: {name: "Ionenfallen-Quantencomputer", typ: produkt, suche: [Tempo, Forte, "trapped ion", "trapped-ion"]}
+  ionq-netz: {name: "Quanten-Netzwerke", typ: produkt, suche: ["quantum network", "quantum networking"]}
+  skywater: {name: SkyWater, typ: firma, suche: [SkyWater], info: "Chipfabrik, die IonQ übernommen hat."}
+  annealing: {name: "Annealing-Systeme (Advantage)", typ: produkt, suche: [Advantage2, Advantage, annealing], info: "Spezialrechner für Optimierungsprobleme, das Hauptprodukt von D-Wave."}
+  dwave-gate: {name: "Gate-Modell (Quantum Circuits)", typ: produkt, suche: ["Quantum Circuits", "gate-model"]}
+  rigetti-chips: {name: "Supraleitende Quantenchips", typ: produkt, suche: [Ankaa, Cepheus, superconducting]}
+  cdac: {name: "C-DAC (Indien)", typ: firma, suche: [C-DAC, CDAC]}
+  ibm: {name: IBM, typ: firma, suche: [IBM], scan: true, info: "Großer Konkurrent bei Quantencomputern. Plant bis 2029 einen fehlertoleranten Rechner (Starling)."}
+  quantinuum: {name: "Quantinuum (Honeywell)", typ: firma, suche: [Quantinuum]}
+
 verbindungen:
   AAPL:
     - {ziel: iphone, typ: produkt, gewicht: hoch}
@@ -161,3 +188,54 @@ verbindungen:
     - {ziel: zoelle, typ: thema, gewicht: mittel}
     - {ziel: zinsen, typ: thema, gewicht: niedrig}
     - {ziel: elon-musk, typ: person, gewicht: hoch}
+  NBIS:
+    - {ziel: nebius-cloud, typ: produkt, gewicht: hoch}
+    - {ziel: avride, typ: produkt, gewicht: niedrig}
+    - {ziel: tripleten, typ: produkt, gewicht: niedrig}
+    - {ziel: NVDA, typ: zulieferer, gewicht: hoch, text: "liefert alle GPUs und ist Aktionär von Nebius"}
+    - {ziel: microsoft, typ: kunde, gewicht: hoch, text: "Vertrag über ca. 17,4 Mrd. $ bis 2031 (Rechenzentrum New Jersey)"}
+    - {ziel: meta, typ: kunde, gewicht: hoch, text: "Verträge über bis zu 27 Mrd. $ plus 3 Mrd. $"}
+    - {ziel: databricks, typ: kunde, gewicht: mittel, text: "erster mehrjähriger Vertrag"}
+    - {ziel: coreweave, typ: konkurrent, gewicht: hoch}
+    - {ziel: oracle, typ: konkurrent, gewicht: mittel, text: "Oracles Zahlen bewegen den ganzen Sektor"}
+    - {ziel: iren, typ: konkurrent, gewicht: niedrig}
+    - {ziel: amazon, typ: konkurrent, gewicht: niedrig}
+    - {ziel: bloom-energy, typ: zulieferer, gewicht: niedrig, text: "Strom für das Rechenzentrum New Jersey"}
+    - {ziel: ki-boom, typ: thema, gewicht: hoch}
+    - {ziel: rz-ausbau, typ: thema, gewicht: hoch}
+    - {ziel: finanzierung, typ: thema, gewicht: mittel}
+    - {ziel: zinsen, typ: thema, gewicht: mittel}
+    - {ziel: volozh, typ: person, gewicht: niedrig}
+  IONQ:
+    - {ziel: ionen-fallen, typ: produkt, gewicht: hoch}
+    - {ziel: ionq-netz, typ: produkt, gewicht: mittel}
+    - {ziel: skywater, typ: partner, gewicht: mittel, text: "übernommene Chipfabrik"}
+    - {ziel: NVDA, typ: partner, gewicht: mittel, text: "IonQ-System im Nvidia-Forschungszentrum"}
+    - {ziel: ibm, typ: konkurrent, gewicht: mittel}
+    - {ziel: alphabet, typ: konkurrent, gewicht: mittel, text: "Willow-Chip"}
+    - {ziel: quantinuum, typ: konkurrent, gewicht: mittel}
+    - {ziel: quanten-thema, typ: thema, gewicht: hoch}
+    - {ziel: pqc, typ: thema, gewicht: mittel}
+    - {ziel: staatsfoerderung, typ: thema, gewicht: hoch, text: "DARPA-Programm (bis 300 Mio. $)"}
+    - {ziel: insider, typ: thema, gewicht: niedrig}
+    - {ziel: finanzierung, typ: thema, gewicht: mittel}
+  QBTS:
+    - {ziel: annealing, typ: produkt, gewicht: hoch}
+    - {ziel: dwave-gate, typ: produkt, gewicht: mittel}
+    - {ziel: ibm, typ: konkurrent, gewicht: mittel}
+    - {ziel: alphabet, typ: konkurrent, gewicht: niedrig}
+    - {ziel: quanten-thema, typ: thema, gewicht: hoch}
+    - {ziel: pqc, typ: thema, gewicht: mittel}
+    - {ziel: staatsfoerderung, typ: thema, gewicht: mittel, text: "CHIPS-Förderung bis 100 Mio. $"}
+    - {ziel: insider, typ: thema, gewicht: niedrig}
+    - {ziel: finanzierung, typ: thema, gewicht: mittel}
+  RGTI:
+    - {ziel: rigetti-chips, typ: produkt, gewicht: hoch}
+    - {ziel: cdac, typ: kunde, gewicht: mittel, text: "Systemverkauf nach Indien"}
+    - {ziel: ibm, typ: konkurrent, gewicht: mittel}
+    - {ziel: alphabet, typ: konkurrent, gewicht: mittel}
+    - {ziel: quanten-thema, typ: thema, gewicht: hoch}
+    - {ziel: pqc, typ: thema, gewicht: mittel}
+    - {ziel: staatsfoerderung, typ: thema, gewicht: mittel, text: "CHIPS-Förderung bis 100 Mio. $, Staat wird Minderheitsaktionär"}
+    - {ziel: insider, typ: thema, gewicht: niedrig}
+    - {ziel: finanzierung, typ: thema, gewicht: mittel}

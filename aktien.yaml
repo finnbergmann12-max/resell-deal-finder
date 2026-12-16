@@ -19,6 +19,18 @@ watchlist:
   - ticker: TSLA
     name: Tesla
     suche: [Tesla, TSLA, "Elon Musk", Cybertruck, Robotaxi]
+  - ticker: NBIS
+    name: Nebius
+    suche: [Nebius, NBIS, "Arkady Volozh"]
+  - ticker: IONQ
+    name: IonQ
+    suche: [IonQ, IONQ]
+  - ticker: QBTS
+    name: D-Wave
+    suche: ["D-Wave", QBTS]
+  - ticker: RGTI
+    name: Rigetti
+    suche: [Rigetti, RGTI]
 
 einstellungen:
   # Modell für die KI-Einschätzung (braucht Repo-Secret ANTHROPIC_API_KEY).

@@ -69,10 +69,15 @@ def app_url() -> str:
 
 def build_graph(watchlist, nodes, links) -> dict:
     g_nodes, g_edges, used = [], [], set()
+    tickers = {s["ticker"] for s in watchlist}
     for s in watchlist:
         g_nodes.append({"id": s["ticker"], "name": s["name"], "typ": "aktie"})
         for l in links.get(s["ticker"], []):
             nid = l["ziel"]
+            if nid in tickers:  # Verbindung zwischen zwei Aktien der Watchlist
+                g_edges.append({"von": s["ticker"], "zu": nid, "typ": l["typ"],
+                                "gewicht": l.get("gewicht", "mittel"), "text": l.get("text", "")})
+                continue
             if nid not in nodes:
                 continue
             used.add(nid)
@@ -110,6 +115,11 @@ def run(offline: bool = False) -> None:
     seen: dict[str, str] = load_json(STATE, {})
     first_run = not seen
     old_news: list[dict] = load_json(OUT / "news.json", {}).get("meldungen", [])
+    if analyze.available():
+        # Meldungen aus der Regel-Schätzung (oft englisch) noch einmal von der KI auf Deutsch einschätzen lassen
+        redo = {i["key"] for i in old_news if i.get("methode") != "ki" or "titel_original" not in i}
+        old_news = [i for i in old_news if i["key"] not in redo]
+        seen = {k: v for k, v in seen.items() if k not in redo}
     by_ticker = {s["ticker"]: s for s in watchlist}
 
     print(f"Aktien-Radar: {len(watchlist)} Aktien, KI {'an (' + model + ')' if analyze.available() else 'aus (Regel-Schätzung)'}")
@@ -157,7 +167,7 @@ def run(offline: bool = False) -> None:
         fresh = sorted(uniq.values(), key=lambda a: a["zeit"], reverse=True)[:max_new]
         if not fresh:
             continue
-        stock_links = [l for l in links.get(t, []) if l["ziel"] in nodes]
+        stock_links = [l for l in links.get(t, []) if l["ziel"] in nodes or l["ziel"] in by_ticker]
         allowed = {l["ziel"] for l in stock_links}
         verdicts = analyze.assess(stock, fresh, stock_links, nodes, model)
         for a in fresh:
@@ -169,7 +179,9 @@ def run(offline: bool = False) -> None:
             knoten = set(v.pop("betroffen", [])) | set(matching.match_nodes(a, nodes, allowed))
             if a.get("via"):
                 knoten.add(a["via"])
-            item = {"key": key, "ticker": t, **{k: a[k] for k in ("titel", "link", "quelle", "zeit")},
+            titel_de = v.pop("titel_de", "") or a["titel"]
+            item = {"key": key, "ticker": t, "titel": titel_de, "titel_original": a["titel"],
+                    **{k: a[k] for k in ("link", "quelle", "zeit")},
                     "via": a.get("via"), "via_name": a.get("via_name"), "knoten": sorted(knoten), **v,
                     "gefunden": iso(now())}
             new_items.append(item)
