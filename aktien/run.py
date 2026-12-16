@@ -144,11 +144,6 @@ def run(offline: bool = False) -> None:
     seen: dict[str, str] = load_json(STATE, {})
     first_run = not seen
     old_news: list[dict] = load_json(OUT / "news.json", {}).get("meldungen", [])
-    if analyze.available():
-        # Meldungen aus der Regel-Schätzung (oft englisch) noch einmal von der KI auf Deutsch einschätzen lassen
-        redo = {i["key"] for i in old_news if i.get("methode") != "ki" or "titel_original" not in i}
-        old_news = [i for i in old_news if i["key"] not in redo]
-        seen = {k: v for k, v in seen.items() if k not in redo}
     by_ticker = {s["ticker"]: s for s in watchlist}
 
     print(f"Aktien-Radar: {len(watchlist)} Aktien, KI {'an (' + model + ')' if analyze.available() else 'aus (Regel-Schätzung)'}")
