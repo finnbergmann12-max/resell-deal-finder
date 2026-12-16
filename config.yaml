@@ -46,10 +46,10 @@ categories:
     ebay_category: 19006      # LEGO Bausteine & Bauspielzeug
   pokemon:
     label: Pokémon TCG
-    mydealz_groups: [pokemon, sammelkarten]
+    mydealz_groups: [pokemon]
     keywords: [pokemon, pokémon]
     require_any: [display, booster, top-trainer, top trainer, elite trainer, etb, kollektion, collection, tin, bundle, box]
-    exclude: [plüsch, pluesch, spiel für, switch, nintendo, figur, rucksack, tasse, karte schutzhüllen]
+    exclude: [palworld, optik, plüsch, pluesch, spiel für, switch, nintendo, figur, rucksack, tasse, karte schutzhüllen]
     min_price_eur: 10
     volatility_prior: 0.45
     ebay_category: 183456     # Pokémon TCG versiegelte Produkte
