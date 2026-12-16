@@ -85,11 +85,14 @@ def _call(model: str, system: str, user: str, schema: dict, effort: str = "low")
     client = _client()
     kwargs = dict(
         model=model,
-        max_tokens=16000,
+        max_tokens=4000,
         system=system,
         messages=[{"role": "user", "content": user}],
         output_config={"effort": effort, "format": {"type": "json_schema", "schema": schema}},
     )
+    if model.startswith("claude-haiku-5") and effort in ("low", "medium", "high"):
+        # Für kurze Einordnungen reicht es ohne Nachdenk-Schritt: spart die meisten Tokens.
+        kwargs["thinking"] = {"type": "disabled"}
     try:
         if model in _FALLBACK_MODELS:
             resp = client.beta.messages.create(

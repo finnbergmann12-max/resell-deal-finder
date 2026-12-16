@@ -27,9 +27,10 @@ watchlist:
   suche: [MP Materials, Mountain Pass]
 
 einstellungen:
-  ki_modell: claude-opus-5-5
+  # claude-haiku-5-5 kostet etwa 1/40 von claude-opus-5-5 und reicht für Einordnung und Übersetzung.
+  ki_modell: claude-haiku-5-5
   push_ab_wichtigkeit: 4
   push_ab_wichtigkeit_depot: 3
   tage_behalten: 21
-  max_neu_pro_aktie: 12
+  max_neu_pro_aktie: 8
   verbundene_scannen: true
