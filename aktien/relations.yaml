@@ -108,6 +108,17 @@ knoten:
   ibm: {name: IBM, typ: firma, suche: [IBM], scan: true, info: "Großer Konkurrent bei Quantencomputern. Plant bis 2029 einen fehlertoleranten Rechner (Starling)."}
   quantinuum: {name: "Quantinuum (Honeywell)", typ: firma, suche: [Quantinuum]}
 
+  # --- MP Materials ---
+  ndpr: {name: "Seltene Erden (NdPr)", typ: produkt, suche: [NdPr, "rare earth oxide", "seltene Erden", "rare earths"], info: "Abbau und Verarbeitung in Mountain Pass, Kalifornien, der einzigen großen US-Mine für Seltene Erden."}
+  mp-magnete: {name: "Magnete (Texas, 10X-Werk)", typ: produkt, suche: [magnet, magnets, Magnete, "10X"], info: "Dauermagnete für E-Autos, Rüstung und Elektronik. Das Werk in Texas produziert seit Dezember 2025."}
+  mp-recycling: {name: "Magnet-Recycling", typ: produkt, suche: [recycling, Recycling]}
+  pentagon: {name: "US-Verteidigungsministerium", typ: markt, suche: [Pentagon, "Department of Defense", "Department of War", DoD, Verteidigungsministerium], info: "Großaktionär von MP, garantiert 110 $/kg Mindestpreis für NdPr und kauft 10 Jahre lang alle Magnete aus dem 10X-Werk."}
+  gm: {name: "General Motors", typ: firma, suche: ["General Motors", GM]}
+  lynas: {name: "Lynas", typ: firma, suche: [Lynas]}
+  usa-rare-earth: {name: "USA Rare Earth", typ: firma, suche: ["USA Rare Earth", USAR]}
+  china-se: {name: "Chinas Seltene-Erden-Exporte", typ: thema, suche: ["export controls on rare earths", "rare earth export", Exportkontrollen, Exportstopp, "Northern Rare Earth"], info: "China beherrscht den Weltmarkt. Neue Exportbeschränkungen treiben MP meist nach oben, Lockerungen drücken den Kurs."}
+  pentagon-ausnahmen: {name: "Ausnahmen für chinesische Rohstoffe", typ: thema, suche: [waiver, waivers, Ausnahmegenehmigung], info: "Im Dezember 2026 hat das Pentagon weitere Ausnahmen erlaubt. Danach fiel MP um 5 %."}
+
 verbindungen:
   AAPL:
     - {ziel: iphone, typ: produkt, gewicht: hoch}
@@ -239,3 +250,17 @@ verbindungen:
     - {ziel: staatsfoerderung, typ: thema, gewicht: mittel, text: "CHIPS-Förderung bis 100 Mio. $, Staat wird Minderheitsaktionär"}
     - {ziel: insider, typ: thema, gewicht: niedrig}
     - {ziel: finanzierung, typ: thema, gewicht: mittel}
+  MP:
+    - {ziel: ndpr, typ: produkt, gewicht: hoch}
+    - {ziel: mp-magnete, typ: produkt, gewicht: hoch}
+    - {ziel: mp-recycling, typ: produkt, gewicht: niedrig}
+    - {ziel: pentagon, typ: kunde, gewicht: hoch, text: "Großaktionär, Mindestpreis 110 $/kg, Abnahme aller 10X-Magnete"}
+    - {ziel: AAPL, typ: kunde, gewicht: mittel, text: "500 Mio. $ für Magnete aus recyceltem Material"}
+    - {ziel: gm, typ: kunde, gewicht: mittel, text: "Magnete für E-Autos"}
+    - {ziel: lynas, typ: konkurrent, gewicht: mittel}
+    - {ziel: usa-rare-earth, typ: konkurrent, gewicht: mittel}
+    - {ziel: china-se, typ: thema, gewicht: hoch}
+    - {ziel: china, typ: markt, gewicht: hoch, text: "größter Konkurrent und Rohstoffmacht"}
+    - {ziel: pentagon-ausnahmen, typ: thema, gewicht: mittel}
+    - {ziel: zoelle, typ: thema, gewicht: mittel}
+    - {ziel: staatsfoerderung, typ: thema, gewicht: mittel}
