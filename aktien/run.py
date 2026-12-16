@@ -118,6 +118,8 @@ def push(item: dict, stock: dict) -> None:
     arrow = {2: "▲▲", 1: "▲", 0: "●", -1: "▼", -2: "▼▼"}[item["stimmung"]]
     via = f" (über {item['via_name']})" if item.get("via") else ""
     title = f"{arrow} {stock['name']}{via}: {item['kategorie']}"
+    if item.get("depot"):
+        title = "💼 " + title
     msg = f"{item['zusammenfassung']}\n\nMögliche Wirkung: {item['wirkung']}"
     tags = ["chart_with_upwards_trend"] if item["stimmung"] > 0 else (["chart_with_downwards_trend"] if item["stimmung"] < 0 else ["newspaper"])
     url = app_url()
@@ -133,6 +135,9 @@ def run(offline: bool = False) -> None:
     keep_days = int(settings.get("tage_behalten", 21))
     max_new = int(settings.get("max_neu_pro_aktie", 12))
     push_min = int(settings.get("push_ab_wichtigkeit", 4))
+    # Aktien im Depot (privat als Repo-Variable FOKUS_AKTIEN, z. B. "IONQ,QBTS"): mehr Meldungen, früherer Push
+    fokus = {t.strip().upper() for t in os.environ.get("FOKUS_AKTIEN", "").split(",") if t.strip()}
+    push_min_fokus = int(settings.get("push_ab_wichtigkeit_depot", 3))
     cutoff = now() - timedelta(days=keep_days)
     fresh_cutoff = now() - timedelta(days=2)
 
@@ -188,7 +193,8 @@ def run(offline: bool = False) -> None:
             if key in seen or parse_iso(a["zeit"]) < cutoff:
                 continue
             uniq.setdefault(key, a)
-        fresh = sorted(uniq.values(), key=lambda a: a["zeit"], reverse=True)[:max_new]
+        limit = max_new * 2 if t.upper() in fokus else max_new
+        fresh = sorted(uniq.values(), key=lambda a: a["zeit"], reverse=True)[:limit]
         if not fresh:
             continue
         stock_links = [l for l in links.get(t, []) if l["ziel"] in nodes or l["ziel"] in by_ticker]
@@ -214,13 +220,14 @@ def run(offline: bool = False) -> None:
     # 4) Push für wichtige, frische Meldungen (nicht beim allerersten Lauf, sonst Flut)
     if not first_run and not offline:
         pushed: set[tuple] = set()
-        for it in sorted(new_items, key=lambda i: -i["wichtigkeit"]):
+        for it in sorted(new_items, key=lambda i: (i["ticker"].upper() not in fokus, -i["wichtigkeit"])):
             # dieselbe Nachricht kommt oft aus mehreren Quellen: pro Aktie und Thema nur ein Push
             topic = (it["ticker"], it["kategorie"].lower(), it["stimmung"])
             if len(pushed) >= 5 or topic in pushed:
                 continue
-            if it["wichtigkeit"] >= push_min and parse_iso(it["zeit"]) >= fresh_cutoff:
-                push(it, by_ticker[it["ticker"]])
+            need = push_min_fokus if it["ticker"].upper() in fokus else push_min
+            if it["wichtigkeit"] >= need and parse_iso(it["zeit"]) >= fresh_cutoff:
+                push({**it, "depot": it["ticker"].upper() in fokus}, by_ticker[it["ticker"]])
                 pushed.add(topic)
 
     # 5) zusammenführen und speichern
