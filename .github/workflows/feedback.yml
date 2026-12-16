@@ -1,0 +1,49 @@
+name: Rückmeldung verarbeiten
+
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: data-write
+  cancel-in-progress: false
+
+jobs:
+  feedback:
+    if: github.event.issue.user.login == github.repository_owner && startsWith(github.event.issue.title, '[Deal]')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Verarbeiten
+        id: fb
+        env:
+          ISSUE_BODY: ${{ github.event.issue.body }}
+          ISSUE_AUTHOR: ${{ github.event.issue.user.login }}
+          REPO_OWNER: ${{ github.repository_owner }}
+        run: python -m finder.feedback
+      - name: Speichern
+        run: |
+          git config user.name "deal-finder-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data docs/data
+          git diff --cached --quiet || git commit -m "Rückmeldung #${{ github.event.issue.number }}"
+          git pull --rebase || true
+          git push
+      - name: Issue schließen
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          MSG: ${{ steps.fb.outputs.message }}
+          OUTCOME: ${{ steps.fb.outcome }}
+        run: |
+          if [ "$OUTCOME" = "success" ]; then BODY="✅ ${MSG}. Das Modell hat daraus gelernt."; else BODY="❌ Konnte nicht verarbeitet werden, siehe Actions-Log."; fi
+          gh issue comment ${{ github.event.issue.number }} --repo ${{ github.repository }} --body "$BODY"
+          gh issue close ${{ github.event.issue.number }} --repo ${{ github.repository }}

@@ -1,0 +1,69 @@
+# Deal-Finder Konfiguration
+# Alle Werte kannst du direkt hier auf GitHub ändern (Stift-Symbol), der nächste Scan nutzt sie.
+
+# Steuer: true = Kleinunternehmer (§19 UStG, keine Umsatzsteuer).
+# false = Regelbesteuerung: Gewinn wird netto (ohne 19 % USt) gerechnet.
+kleinunternehmer: true
+
+# Ab wann ein Deal eine Push-Nachricht auslöst
+alert:
+  min_profit_eur: 15        # Mindestgewinn netto nach allen Gebühren
+  min_roi_pct: 15           # Mindest-Rendite auf den Einkaufspreis
+  max_risk: 60              # Risiko 0 (sicher) bis 100 (riskant)
+  min_confidence: 0.45      # Wie sicher der Marktwert ist (0 bis 1)
+
+# Verkaufskanäle mit Gebühren
+channels:
+  ebay:
+    label: eBay (gewerblich)
+    fee_pct: 11.0            # Verkaufsprovision inkl. Versandanteil
+    fee_fixed_eur: 0.35      # pro Bestellung
+    price_factor: 1.00       # Anteil des eBay-Marktpreises, den du realistisch erzielst
+    packaging_eur: 1.50
+  kleinanzeigen:
+    label: Kleinanzeigen
+    fee_pct: 0.0
+    fee_fixed_eur: 0.0
+    price_factor: 0.93       # Käufer verhandeln, Preise liegen etwas unter eBay
+    packaging_eur: 0.0       # meist Abholung
+  amazon:
+    label: Amazon (FBM)
+    fee_pct: 15.0
+    fee_fixed_eur: 0.0
+    price_factor: 1.03
+    packaging_eur: 1.50
+    only_categories: [apple]  # Lego und Pokémon sind für Neu-Händler auf Amazon oft gesperrt
+
+# Produktkategorien
+categories:
+  lego:
+    label: LEGO
+    mydealz_groups: [lego]
+    keywords: [lego]
+    exclude: [duplo-tisch, gutschein, adventskalender, make & take, gratis, flyer]
+    min_price_eur: 15
+    volatility_prior: 0.25    # Grundrisiko der Kategorie (0 bis 1)
+    ebay_category: 19006      # LEGO Bausteine & Bauspielzeug
+  pokemon:
+    label: Pokémon TCG
+    mydealz_groups: [pokemon, sammelkarten]
+    keywords: [pokemon, pokémon]
+    require_any: [display, booster, top-trainer, top trainer, elite trainer, etb, kollektion, collection, tin, bundle, box]
+    exclude: [plüsch, pluesch, spiel für, switch, nintendo, figur, rucksack, tasse, karte schutzhüllen]
+    min_price_eur: 10
+    volatility_prior: 0.45
+    ebay_category: 183456     # Pokémon TCG versiegelte Produkte
+  apple:
+    label: Apple
+    mydealz_groups: [apple, airpods, ipad, apple-watch]
+    keywords: [airpods, ipad, apple watch, macbook, iphone, airtag, apple pencil]
+    exclude: [hülle, case, cover, panzerglas, displayschutz, kabel, adapter, armband, refurbished, generalüberholt, gebraucht, vertrag, tarif]
+    min_price_eur: 25
+    volatility_prior: 0.20
+    ebay_category: 0
+
+# Netzwerk
+http:
+  delay_seconds: 2.0          # Pause zwischen Anfragen, damit wir höflich bleiben
+  max_deals_per_run: 40
+  ebay_lookback_days: 60

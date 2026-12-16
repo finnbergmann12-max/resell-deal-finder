@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Deal-Finder</title>
+<meta name="theme-color" content="#0f1115">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Deals">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-180.png">
+<style>
+:root{
+  --bg:#0f1115;--card:#171a21;--card2:#1e222b;--line:#2a2f3a;--text:#e8eaef;--muted:#8b93a3;
+  --green:#3ecf8e;--yellow:#f5c84c;--red:#f06a6a;--accent:#6aa8ff;--radius:14px;
+}
+@media (prefers-color-scheme: light){
+  :root{--bg:#f4f5f8;--card:#fff;--card2:#f0f2f6;--line:#e1e4ea;--text:#151821;--muted:#626b7c;--green:#14965f;--yellow:#b78400;--red:#d23c3c;--accent:#2f6fde}
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:15px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,sans-serif;-webkit-font-smoothing:antialiased}
+header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(12px);padding:calc(env(safe-area-inset-top) + 10px) 16px 0;border-bottom:1px solid var(--line)}
+.wrap{max-width:980px;margin:0 auto}
+.top{display:flex;align-items:baseline;justify-content:space-between;gap:8px}
+h1{font-size:20px;margin:0;letter-spacing:-.01em}
+.sub{color:var(--muted);font-size:12.5px}
+nav{display:flex;gap:4px;margin-top:10px}
+nav button{flex:1;background:none;border:0;color:var(--muted);font:inherit;font-weight:600;padding:9px 0 11px;border-bottom:2px solid transparent;cursor:pointer}
+nav button.on{color:var(--text);border-color:var(--accent)}
+main{padding:14px 16px calc(env(safe-area-inset-bottom) + 30px)}
+.chips{display:flex;gap:6px;overflow-x:auto;padding-bottom:4px;margin-bottom:10px;scrollbar-width:none}
+.chip{white-space:nowrap;border:1px solid var(--line);background:var(--card);color:var(--text);border-radius:99px;padding:6px 12px;font:inherit;font-size:13px;cursor:pointer}
+.chip.on{background:var(--accent);border-color:var(--accent);color:#fff}
+select.chip{appearance:none;padding-right:12px}
+.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:12px}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:10px 12px}
+.kpi b{display:block;font-size:20px;font-variant-numeric:tabular-nums}
+.kpi span{font-size:12px;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column}
+.card.hot{border-color:color-mix(in srgb,var(--green) 60%,var(--line))}
+.card.stale{opacity:.7}
+.chead{display:flex;gap:12px;padding:12px}
+.thumb{width:68px;height:68px;border-radius:10px;background:#fff center/contain no-repeat;flex:none}
+.ttl{font-weight:600;font-size:14.5px;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.meta{color:var(--muted);font-size:12.5px;margin-top:3px}
+.price{font-variant-numeric:tabular-nums}
+.price s{color:var(--muted);margin-left:4px}
+.nums{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.nums div{padding:9px 12px}
+.nums div+div{border-left:1px solid var(--line)}
+.nums b{display:block;font-size:17px;font-variant-numeric:tabular-nums}
+.nums span{font-size:11.5px;color:var(--muted)}
+.pos{color:var(--green)}.neg{color:var(--red)}
+.badge{display:inline-flex;align-items:center;gap:5px;border-radius:99px;padding:2px 9px;font-size:12px;font-weight:600}
+.r-niedrig{background:color-mix(in srgb,var(--green) 18%,transparent);color:var(--green)}
+.r-mittel{background:color-mix(in srgb,var(--yellow) 20%,transparent);color:var(--yellow)}
+.r-hoch{background:color-mix(in srgb,var(--red) 18%,transparent);color:var(--red)}
+.cfoot{padding:10px 12px;display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:auto}
+.btn{border:0;border-radius:10px;padding:9px 13px;font:inherit;font-weight:600;font-size:13.5px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:6px}
+.btn.primary{background:var(--accent);color:#fff}
+.btn.ghost{background:var(--card2);color:var(--text)}
+.more{border-top:1px solid var(--line);padding:10px 12px;display:none;font-size:13px}
+.card.open .more{display:block}
+.more h4{margin:10px 0 6px;font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}
+.more h4:first-child{margin-top:0}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+td,th{padding:4px 0;text-align:right;font-size:13px}
+td:first-child,th:first-child{text-align:left}
+th{color:var(--muted);font-weight:500}
+.bar{height:6px;border-radius:3px;background:var(--card2);overflow:hidden;margin:3px 0 7px}
+.bar i{display:block;height:100%}
+.rrow{display:grid;grid-template-columns:90px 1fr 34px;gap:8px;align-items:center;font-size:12.5px}
+ul.reasons{margin:4px 0 0;padding-left:18px;color:var(--muted)}
+.sales a{color:var(--text);text-decoration:none}
+.sales div{display:flex;justify-content:space-between;gap:8px;padding:3px 0;border-bottom:1px dashed var(--line)}
+.sales div span:first-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.empty{color:var(--muted);text-align:center;padding:50px 10px}
+.note{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:12px 14px;margin-bottom:12px;font-size:13.5px}
+.note b{display:block;margin-bottom:3px}
+dialog{border:1px solid var(--line);border-radius:16px;background:var(--card);color:var(--text);padding:18px;width:min(420px,92vw)}
+dialog::backdrop{background:#0008}
+dialog label{display:block;font-size:13px;color:var(--muted);margin:10px 0 4px}
+dialog input,dialog select{width:100%;padding:10px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--text);font:inherit}
+.row{display:flex;gap:8px;margin-top:16px;justify-content:flex-end}
+svg.spark{width:100%;height:46px}
+.hide{display:none!important}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <div class="top"><h1>Deal-Finder</h1><span class="sub" id="updated">lädt …</span></div>
+  <nav>
+    <button data-tab="deals" class="on">Deals</button>
+    <button data-tab="mine">Meine Käufe</button>
+    <button data-tab="learn">Lernstand</button>
+  </nav>
+</div></header>
+
+<main class="wrap">
+  <section id="tab-deals">
+    <div class="chips" id="cats"></div>
+    <div class="chips">
+      <button class="chip on" id="onlyGood">Nur lohnende</button>
+      <select class="chip" id="sort">
+        <option value="exp">Sortieren: erwarteter Gewinn</option>
+        <option value="profit">Sortieren: Gewinn</option>
+        <option value="roi">Sortieren: Rendite</option>
+        <option value="risk">Sortieren: niedrigstes Risiko</option>
+        <option value="new">Sortieren: neueste</option>
+      </select>
+    </div>
+    <div class="kpis" id="kpis"></div>
+    <div class="grid" id="list"></div>
+  </section>
+
+  <section id="tab-mine" class="hide">
+    <div class="kpis" id="mineKpis"></div>
+    <div class="grid" id="mineList"></div>
+  </section>
+
+  <section id="tab-learn" class="hide"><div id="learn"></div></section>
+</main>
+
+<dialog id="dlg"><form method="dialog" id="dlgForm"></form></dialog>
+
+<script>
+const $ = s => document.querySelector(s);
+const eur = v => v == null ? "–" : v.toLocaleString("de-DE", {style: "currency", currency: "EUR", maximumFractionDigits: v >= 100 ? 0 : 2});
+const pct = v => v == null ? "–" : `${v.toLocaleString("de-DE", {maximumFractionDigits: 0})} %`;
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[c]));
+const REPO = (() => {
+  const owner = location.hostname.split(".")[0];
+  const name = location.pathname.split("/").filter(Boolean)[0] || "resell-deal-finder";
+  return `${owner}/${name}`;
+})();
+let DATA = {deals: []}, OUT = [], cat = "alle", onlyGood = true;
+
+async function load() {
+  const bust = `?t=${Date.now()}`;
+  try {
+    DATA = await (await fetch(`data/deals.json${bust}`)).json();
+  } catch { DATA = {deals: []}; }
+  try { OUT = await (await fetch(`data/outcomes.json${bust}`)).json(); } catch { OUT = []; }
+  const ago = DATA.updated ? Math.round((Date.now() - new Date(DATA.updated)) / 60000) : null;
+  $("#updated").textContent = ago == null ? "noch kein Scan" : `Scan vor ${ago < 60 ? ago + " Min." : Math.round(ago / 60) + " Std."} · ${DATA.runs} Scans`;
+  renderCats(); renderDeals(); renderMine(); renderLearn();
+  if (location.hash.startsWith("#deal-")) {
+    const el = document.getElementById(location.hash.slice(1));
+    if (el) { el.classList.add("open"); el.scrollIntoView({block: "center"}); }
+  }
+}
+
+function renderCats() {
+  const cats = {alle: "Alle", ...(DATA.settings?.categories || {})};
+  $("#cats").innerHTML = Object.entries(cats).map(([k, v]) => `<button class="chip ${k === cat ? "on" : ""}" data-cat="${k}">${esc(v)}</button>`).join("");
+}
+
+function best(d) { return d.channels?.[d.best_channel]; }
+
+function spark(h) {
+  if (!h || h.length < 2) return "";
+  const v = h.map(x => x[1]), mn = Math.min(...v), mx = Math.max(...v), r = mx - mn || 1;
+  const pts = v.map((y, i) => `${(i / (v.length - 1)) * 100},${40 - ((y - mn) / r) * 34}`).join(" ");
+  return `<h4>Marktwert-Verlauf (${h.length} Tage, ${eur(mn)} – ${eur(mx)})</h4><svg class="spark" viewBox="0 0 100 44" preserveAspectRatio="none"><polyline fill="none" stroke="var(--accent)" stroke-width="1.5" vector-effect="non-scaling-stroke" points="${pts}"/></svg>`;
+}
+
+const RLABEL = {daten: "Datenlage", streuung: "Preisstreuung", liquiditaet: "Verkaufsdauer", puffer: "Gewinnpuffer", storno: "Storno", markt: "Markt/Trend"};
+
+function card(d) {
+  const b = best(d), v = d.valuation || {};
+  const ok = d.status === "ok";
+  const link = d.checkout || {url: d.shop_url, label: "Zum Angebot", type: "product"};
+  const channels = ok ? Object.values(d.channels).map(c => `<tr><td>${esc(c.label)}</td><td>${eur(c.sale)}</td><td>${eur(c.fees)}</td><td class="${c.profit >= 0 ? "pos" : "neg"}">${eur(c.profit)}</td><td>${pct(c.roi_pct)}</td></tr>`).join("") : "";
+  const rparts = ok ? Object.entries(d.risk.parts).map(([k, x]) => `<div class="rrow"><span>${RLABEL[k] || k}</span><div class="bar"><i style="width:${x * 100}%;background:${x < .35 ? "var(--green)" : x < .6 ? "var(--yellow)" : "var(--red)"}"></i></div><span>${Math.round(x * 100)}</span></div>`).join("") : "";
+  const sales = (v.samples || []).map(s => `<div><span><a href="${esc(s.u)}" target="_blank" rel="noopener">${esc(s.t)}</a></span><span>${eur(s.p)} · ${s.d ? new Date(s.d).toLocaleDateString("de-DE", {day: "2-digit", month: "2-digit"}) : ""}</span></div>`).join("");
+  return `<article class="card ${d.qualifies ? "hot" : ""} ${d.stale ? "stale" : ""}" id="deal-${d.id}">
+    <div class="chead" data-toggle>
+      <div class="thumb" style="${d.image ? `background-image:url('${esc(d.image)}')` : ""}"></div>
+      <div style="min-width:0">
+        <div class="ttl">${esc(d.title)}</div>
+        <div class="meta"><span class="price"><b>${eur(d.price)}</b>${d.list_price ? `<s>${eur(d.list_price)}</s>` : ""}</span> · ${esc(d.merchant || "Shop")} · ${esc(d.category_label)}</div>
+        <div class="meta">${ok ? `<span class="badge r-${d.risk.label}">Risiko ${d.risk.score} · ${d.risk.label}</span>` : `<span class="badge r-mittel">kein sicherer Marktwert</span>`}${d.qualifies ? ` <span class="badge r-niedrig">lohnt sich</span>` : ""}</div>
+      </div>
+    </div>
+    ${ok ? `<div class="nums">
+      <div><b class="${b.profit >= 0 ? "pos" : "neg"}">${eur(b.profit)}</b><span>Gewinn (${esc(b.label.split(" ")[0])})</span></div>
+      <div><b>${pct(b.roi_pct)}</b><span>Rendite</span></div>
+      <div><b>~${Math.round(d.days_to_sell)} T.</b><span>bis Verkauf</span></div>
+    </div>` : ""}
+    <div class="more">
+      ${ok ? `<h4>Marktwert</h4>
+      <div>${eur(d.resale)} <span class="sub">(typisch ${eur(d.resale_range[0])} – ${eur(d.resale_range[1])})</span></div>
+      <div class="sub">Aus ${v.n} passenden eBay-Verkäufen (neu) der letzten 60 Tage, gewichtet nach Aktualität · ${v.sold_per_30d} Verkäufe/30 Tage · ${v.active ?? "?"} aktive Angebote · Datensicherheit ${Math.round(v.confidence * 100)} %${d.calibration.price_factor !== 1 ? ` · Lernkorrektur ×${d.calibration.price_factor}` : ""}</div>
+      <h4>Gewinn je Kanal</h4>
+      <table><tr><th>Kanal</th><th>Erlös</th><th>Gebühren</th><th>Gewinn</th><th>Rendite</th></tr>${channels}</table>
+      <h4>Risiko ${d.risk.score}/100 · Erfolgschance ${Math.round(d.success_p * 100)} % (${esc(d.success_source)})</h4>
+      ${rparts}
+      ${d.risk.reasons.length ? `<ul class="reasons">${d.risk.reasons.map(r => `<li>${esc(r)}</li>`).join("")}</ul>` : ""}
+      ${spark(d.history)}
+      <h4>Vergleichsverkäufe</h4><div class="sales">${sales || "<span class='sub'>keine</span>"}</div>` :
+      `<div class="sub">Zu wenige passende eBay-Verkäufe (${v.n || 0}), um einen fundierten Wert zu nennen. Lieber manuell prüfen.</div>`}
+    </div>
+    <div class="cfoot">
+      <a class="btn primary" href="${esc(link.url)}" target="_blank" rel="noopener">${link.type === "cart" ? "🛒 In den Warenkorb" : "Zum Angebot"}</a>
+      ${v.search_url ? `<a class="btn ghost" href="${esc(v.search_url)}" target="_blank" rel="noopener">eBay</a>` : ""}
+      <a class="btn ghost" href="${esc(d.deal_url)}" target="_blank" rel="noopener">mydealz</a>
+      ${ok ? `<button class="btn ghost" data-buy="${d.id}">Gekauft</button>` : ""}
+    </div>
+  </article>`;
+}
+
+function renderDeals() {
+  let ds = DATA.deals.filter(d => cat === "alle" || d.category === cat);
+  if (onlyGood) ds = ds.filter(d => d.status === "ok" && best(d).profit > 0);
+  const s = $("#sort").value;
+  const key = {exp: d => -(d.expected_profit ?? -1e9), profit: d => -(best(d)?.profit ?? -1e9), roi: d => -(best(d)?.roi_pct ?? -1e9),
+               risk: d => d.risk?.score ?? 999, new: d => -(d.published || 0)}[s];
+  ds.sort((a, b) => (b.qualifies - a.qualifies) || key(a) - key(b));
+  const good = DATA.deals.filter(d => d.qualifies);
+  $("#kpis").innerHTML = `<div class="kpi"><b>${good.length}</b><span>lohnende Deals</span></div>
+    <div class="kpi"><b class="pos">${eur(good.reduce((a, d) => a + best(d).profit, 0))}</b><span>Gewinnpotenzial</span></div>
+    <div class="kpi"><b>${DATA.deals.length}</b><span>Deals geprüft</span></div>`;
+  $("#list").innerHTML = ds.length ? ds.map(card).join("") : `<div class="empty">Gerade nichts${onlyGood ? " mit Gewinn" : ""}. Der nächste Scan läuft in spätestens 30 Minuten.</div>`;
+}
+
+function renderMine() {
+  const open = OUT.filter(o => o.status === "gekauft"), sold = OUT.filter(o => o.status === "verkauft");
+  const inv = open.reduce((a, o) => a + o.buy_price * (o.qty || 1), 0);
+  const prof = sold.reduce((a, o) => a + (o.profit || 0), 0);
+  $("#mineKpis").innerHTML = `<div class="kpi"><b>${eur(inv)}</b><span>im Lager gebunden</span></div>
+    <div class="kpi"><b class="${prof >= 0 ? "pos" : "neg"}">${eur(prof)}</b><span>realisierter Gewinn</span></div>
+    <div class="kpi"><b>${sold.length}</b><span>verkauft</span></div>`;
+  $("#mineList").innerHTML = OUT.length ? OUT.slice().reverse().map(o => `<article class="card"><div class="chead"><div style="min-width:0">
+      <div class="ttl">${esc(o.title)}</div>
+      <div class="meta">${eur(o.buy_price)} bei ${esc(o.merchant)} · ${o.bought_at} · erwartet ${eur(o.predicted_resale)}</div>
+      <div class="meta">${o.status === "verkauft" ? `<span class="badge ${o.profit >= 0 ? "r-niedrig" : "r-hoch"}">verkauft für ${eur(o.sale_price)} · ${eur(o.profit)} in ${o.days} T.</span>` : o.status === "storniert" ? `<span class="badge r-hoch">storniert</span>` : `<span class="badge r-mittel">im Lager</span>`}</div>
+    </div></div>
+    ${o.status === "gekauft" ? `<div class="cfoot"><button class="btn primary" data-sold="${o.deal_id}">Verkauft</button><button class="btn ghost" data-cancel="${o.deal_id}">Storniert</button></div>` : ""}
+  </article>`).join("") : `<div class="empty">Noch keine Käufe. Tippe bei einem Deal auf „Gekauft“, dann lernt das Modell aus deinen echten Ergebnissen.</div>`;
+}
+
+function renderLearn() {
+  const L = DATA.learning || {};
+  const cats = DATA.settings?.categories || {};
+  const rows = Object.keys(cats).map(k => `<tr><td>${esc(cats[k])}</td><td>×${(L.price_factors?.[k] ?? 1).toFixed(3)}</td><td>×${(L.days_factors?.[k] ?? 1).toFixed(2)}</td></tr>`).join("");
+  const merch = Object.entries(L.merchants || {}).map(([k, m]) => `<tr><td>${esc(k)}</td><td>${m.orders}</td><td>${m.cancelled}</td><td>${Math.round(m.rate * 100)} %</td></tr>`).join("");
+  const a = DATA.settings?.alert || {};
+  $("#learn").innerHTML = `
+    <div class="kpis">
+      <div class="kpi"><b>${L.auto_checks ?? 0}</b><span>Selbstkontrollen</span></div>
+      <div class="kpi"><b>${L.user_outcomes ?? 0}</b><span>deine Verkäufe</span></div>
+      <div class="kpi"><b>${L.mean_abs_error_pct == null ? "–" : L.mean_abs_error_pct + " %"}</b><span>Ø Prognosefehler</span></div>
+    </div>
+    <div class="note"><b>So lernt das Modell</b>
+      1. Jede Push-Prognose wird nach 21 Tagen mit dem dann echten eBay-Marktpreis verglichen. Liegt es systematisch daneben, korrigiert es die Kategorie (Faktor unten).<br>
+      2. Deine echten Verkäufe zählen mehr als Marktdaten: erzielter Preis, Dauer bis Verkauf und Stornos je Händler.<br>
+      3. Ab 10 abgeschlossenen Verkäufen schätzt ein Erfolgsmodell, welche Deals bei dir wirklich Gewinn bringen. Status: <b style="display:inline">${L.success_model_active ? "aktiv" : "sammelt noch Daten"}</b>.
+    </div>
+    <div class="note"><b>Korrekturfaktoren je Kategorie</b>
+      <table><tr><th>Kategorie</th><th>Preis</th><th>Verkaufsdauer</th></tr>${rows}</table></div>
+    ${merch ? `<div class="note"><b>Händler-Stornoquote (aus deinen Käufen)</b><table><tr><th>Händler</th><th>Käufe</th><th>Storno</th><th>Quote</th></tr>${merch}</table></div>` : ""}
+    <div class="note"><b>Push-Regeln</b>Gewinn ab ${eur(a.min_profit_eur)}, Rendite ab ${a.min_roi_pct} %, Risiko bis ${a.max_risk}, Datensicherheit ab ${Math.round((a.min_confidence || 0) * 100)} %. Steuer: ${DATA.settings?.kleinunternehmer ? "Kleinunternehmer (ohne USt)" : "Regelbesteuerung (netto)"}.
+      <div style="margin-top:6px"><a class="btn ghost" href="https://github.com/${REPO}/edit/main/config.yaml" target="_blank">Regeln ändern</a></div></div>`;
+}
+
+// ---------- Rückmeldungen als vorausgefülltes GitHub-Issue
+function issue(title, payload) {
+  const body = "Automatische Rückmeldung aus der Deal-Finder-App. Einfach auf „Create“ tippen.\n\n```json\n" + JSON.stringify(payload, null, 1) + "\n```";
+  window.open(`https://github.com/${REPO}/issues/new?title=${encodeURIComponent("[Deal] " + title)}&body=${encodeURIComponent(body)}`, "_blank");
+}
+
+function dialog(html, onOk) {
+  const f = $("#dlgForm");
+  f.innerHTML = html + `<div class="row"><button class="btn ghost" value="cancel">Abbrechen</button><button class="btn primary" value="ok">Speichern</button></div>`;
+  const d = $("#dlg");
+  d.onclose = () => { if (d.returnValue === "ok") onOk(new FormData(f)); };
+  d.showModal();
+}
+
+const today = () => new Date().toISOString().slice(0, 10);
+
+document.addEventListener("click", e => {
+  const t = e.target.closest("[data-tab],[data-cat],[data-toggle],[data-buy],[data-sold],[data-cancel],#onlyGood");
+  if (!t) return;
+  if (t.dataset.tab) {
+    document.querySelectorAll("nav button").forEach(b => b.classList.toggle("on", b === t));
+    ["deals", "mine", "learn"].forEach(x => $("#tab-" + x).classList.toggle("hide", x !== t.dataset.tab));
+  } else if (t.dataset.cat) { cat = t.dataset.cat; renderCats(); renderDeals(); }
+  else if (t.id === "onlyGood") { onlyGood = !onlyGood; t.classList.toggle("on", onlyGood); renderDeals(); }
+  else if (t.dataset.toggle !== undefined) t.closest(".card").classList.toggle("open");
+  else if (t.dataset.buy) {
+    const d = DATA.deals.find(x => x.id === t.dataset.buy), b = best(d);
+    dialog(`<h3 style="margin:0 0 4px">Gekauft</h3><div class="sub">${esc(d.title)}</div>
+      <label>Bezahlter Preis pro Stück (€)</label><input name="price" type="number" step="0.01" value="${d.price}" required>
+      <label>Menge</label><input name="qty" type="number" min="1" value="1">`, fd => issue(`gekauft: ${d.title.slice(0, 60)}`, {
+        type: "gekauft", deal_id: d.id, title: d.title, category: d.category, merchant: d.merchant,
+        buy_price: +fd.get("price"), qty: +fd.get("qty"), predicted_resale: d.resale, raw_median: d.valuation.median,
+        predicted_days: d.days_to_sell, risk: d.risk.score, roi_pct: b.roi_pct, confidence: d.valuation.confidence,
+        best_channel: d.best_channel, date: today()}));
+  } else if (t.dataset.sold) {
+    const o = OUT.find(x => x.deal_id === t.dataset.sold);
+    dialog(`<h3 style="margin:0 0 4px">Verkauft</h3><div class="sub">${esc(o.title)}</div>
+      <label>Verkaufspreis (was der Käufer gezahlt hat, €)</label><input name="price" type="number" step="0.01" value="${o.predicted_resale}" required>
+      <label>Kanal</label><select name="ch"><option value="ebay">eBay</option><option value="kleinanzeigen">Kleinanzeigen</option><option value="amazon">Amazon</option></select>
+      <label>Verkauft am</label><input name="date" type="date" value="${today()}">`, fd => issue(`verkauft: ${o.title.slice(0, 60)}`, {
+        type: "verkauft", deal_id: o.deal_id, sale_price: +fd.get("price"), channel: fd.get("ch"), date: fd.get("date")}));
+  } else if (t.dataset.cancel) {
+    const o = OUT.find(x => x.deal_id === t.dataset.cancel);
+    issue(`storniert: ${o.title.slice(0, 60)}`, {type: "storniert", deal_id: o.deal_id});
+  }
+});
+$("#sort").onchange = renderDeals;
+document.addEventListener("visibilitychange", () => { if (!document.hidden) load(); });
+if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js");
+load();
+setInterval(load, 5 * 60 * 1000);
+</script>
+</body>
+</html>
