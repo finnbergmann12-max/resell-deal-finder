@@ -34,8 +34,9 @@ h1{font-size:20px;margin:0;letter-spacing:-.01em}
 .badge.ki{background:color-mix(in srgb,var(--accent) 18%,transparent);color:var(--accent)}
 .btn{white-space:nowrap;border:1px solid var(--line);background:var(--card);color:var(--text);border-radius:10px;padding:7px 12px;font:inherit;font-size:13.5px;font-weight:600;cursor:pointer}
 .btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
-nav{display:flex;gap:4px;margin-top:8px}
-nav button{flex:1;background:none;border:0;color:var(--muted);font:inherit;font-weight:600;padding:9px 0 11px;border-bottom:2px solid transparent;cursor:pointer}
+nav{display:flex;gap:4px;margin-top:8px;overflow-x:auto;scrollbar-width:none}
+nav::-webkit-scrollbar{display:none}
+nav button{flex:1;white-space:nowrap;padding-left:8px!important;padding-right:8px!important;background:none;border:0;color:var(--muted);font:inherit;font-weight:600;padding:9px 0 11px;border-bottom:2px solid transparent;cursor:pointer}
 nav button.on{color:var(--text);border-color:var(--accent)}
 main{padding:14px 16px calc(env(safe-area-inset-bottom) + 30px)}
 .chips{display:flex;gap:6px;overflow-x:auto;padding-bottom:4px;margin-bottom:10px;scrollbar-width:none}
@@ -105,6 +106,34 @@ main{padding:14px 16px calc(env(safe-area-inset-bottom) + 30px)}
 .dim{opacity:.12}
 .hint{font-size:12.5px;color:var(--muted);margin:8px 2px 0}
 
+.react{display:flex;flex-wrap:wrap;gap:4px 12px;margin-top:8px;font-size:12.5px;color:var(--muted)}
+.react b{font-variant-numeric:tabular-nums}
+.hit{font-weight:800}.hit.ok{color:var(--green)}.hit.no{color:var(--red)}
+.rm{background:none;border:0;color:var(--muted);font-size:16px;cursor:pointer;padding:0 0 0 6px;line-height:1}
+.rm:hover{color:var(--red)}
+table.st{width:100%;border-collapse:collapse;font-size:13.5px;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.st th,.st td{padding:9px 10px;text-align:right;border-bottom:1px solid var(--line);white-space:nowrap}
+.st th:first-child,.st td:first-child{text-align:left}
+.st th{font-size:11.5px;text-transform:uppercase;letter-spacing:.03em;color:var(--muted);font-weight:700}
+.st tr:last-child td{border-bottom:0}
+.tablewrap{overflow-x:auto;border-radius:var(--radius)}
+.section{margin:18px 0 8px;font-size:15px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:8px;margin-bottom:12px}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:10px 12px}
+.kpi b{display:block;font-size:20px;font-variant-numeric:tabular-nums}
+.kpi span{font-size:12px;color:var(--muted)}
+.posform{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:8px;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:12px;margin-bottom:12px;align-items:end}
+.posform label{font-size:12px;color:var(--muted);display:flex;flex-direction:column;gap:3px}
+.posform input,.posform select{font:inherit;padding:8px 9px;border-radius:9px;border:1px solid var(--line);background:var(--card2);color:var(--text);width:100%}
+.risk{font-weight:800;padding:2px 8px;border-radius:99px;font-size:12px}
+.risk.r0{background:color-mix(in srgb,var(--green) 18%,transparent);color:var(--green)}
+.risk.r1{background:color-mix(in srgb,var(--yellow) 20%,transparent);color:var(--yellow)}
+.risk.r2,.risk.r3{background:color-mix(in srgb,var(--red) 18%,transparent);color:var(--red)}
+.pgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:6px 14px;margin-top:8px;font-size:13px}
+.pgrid div span{display:block;font-size:11.5px;color:var(--muted)}
+.pgrid div b{font-variant-numeric:tabular-nums}
+.pgrid .risk{display:inline-block;font-size:12px;color:inherit}
+.pgrid .risk.r0{color:var(--green)}.pgrid .risk.r1{color:var(--yellow)}.pgrid .risk.r2,.pgrid .risk.r3{color:var(--red)}
 dialog{border:1px solid var(--line);border-radius:16px;background:var(--card);color:var(--text);padding:18px;width:min(420px,92vw)}
 dialog::backdrop{background:rgba(0,0,0,.5)}
 dialog input{width:100%;font:inherit;padding:9px 10px;border-radius:10px;border:1px solid var(--line);background:var(--card2);color:var(--text);margin:6px 0 10px}
@@ -126,6 +155,8 @@ dialog input{width:100%;font:inherit;padding:9px 10px;border-radius:10px;border:
       <button data-v="overview" class="on">Übersicht</button>
       <button data-v="news">News</button>
       <button data-v="graph">Zusammenhänge</button>
+      <button data-v="stats">Long/Short</button>
+      <button data-v="pos">Positionen</button>
     </nav>
   </div>
 </header>
@@ -153,6 +184,31 @@ dialog input{width:100%;font:inherit;padding:9px 10px;border-radius:10px;border:
       <div id="panel"><button class="x" id="pclose">×</button><div id="pbody"></div></div>
     </div>
     <div class="hint">Tippe auf einen Punkt für Details. Ein farbiger Ring zeigt News der letzten 7 Tage: grün eher positiv, rot eher negativ. Gemeinsame Zulieferer und Kunden verbinden deine Aktien miteinander.</div>
+  </section>
+
+  <section id="stats" class="view">
+    <div class="kpis" id="statKpis"></div>
+    <div class="sub" style="margin-bottom:10px">Long-Signal = Meldung, die die KI als positiv einschätzt. Short-Signal = negativ. „Treffer“ heißt: Der Kurs hat sich einen Tag nach der Meldung in die erwartete Richtung bewegt. Darin steckt auch die allgemeine Marktbewegung, die Zahlen werden mit der Zeit aussagekräftiger.</div>
+    <div class="tablewrap"><table class="st" id="statTable"></table></div>
+    <h3 class="section">Leerverkäufe (Short Interest, US-Aktien)</h3>
+    <div class="sub" style="margin-bottom:8px">Wie viele Aktien leerverkauft sind, laut Börsenmeldung zweimal im Monat. Steigende Zahlen heißen: mehr Marktteilnehmer setzen auf fallende Kurse. „Tage zum Eindecken“ = wie viele Handelstage die Leerverkäufer bräuchten, um ihre Position zurückzukaufen.</div>
+    <div class="tablewrap"><table class="st" id="shortTable"></table></div>
+    <h3 class="section">Hebel-Check je Aktie</h3>
+    <div class="sub" style="margin-bottom:8px">Aus der Schwankung der letzten 60 Handelstage: wie stark sich eine gehebelte Position typischerweise pro Tag bewegt und ab welchem Hebel ein Knock-out in 30 Tagen wahrscheinlicher als 10 % wird.</div>
+    <div class="tablewrap"><table class="st" id="levTable"></table></div>
+  </section>
+
+  <section id="pos" class="view">
+    <div class="sub" style="margin-bottom:8px">Deine Positionen werden nur auf diesem Gerät gespeichert, nicht im öffentlichen Repo.</div>
+    <div class="posform">
+      <label>Aktie<select id="pStock"></select></label>
+      <label>Richtung<select id="pDir"><option value="long">Long</option><option value="short">Short</option></select></label>
+      <label>Einstiegskurs<input id="pEntry" type="number" step="any" inputmode="decimal"></label>
+      <label>Hebel<input id="pLev" type="number" step="0.1" min="1" value="1" inputmode="decimal"></label>
+      <label>Einsatz (optional)<input id="pAmt" type="number" step="any" inputmode="decimal" placeholder="€"></label>
+      <button class="btn primary" id="pAdd">Position speichern</button>
+    </div>
+    <div class="news" id="posList"></div>
   </section>
 
   <div class="disclaimer">Automatische Einschätzungen aus öffentlichen Meldungen. Keine Anlageberatung, keine Kurs-Vorhersage.</div>
@@ -214,7 +270,7 @@ async function load(){
   m.className = 'badge' + (R.methode === 'ki' ? ' ki' : '');
   m.title = R.methode === 'ki' ? 'Einschätzung durch ' + R.modell : 'Ohne KI-Schlüssel: einfache Schlagwort-Schätzung';
   document.getElementById('stand').textContent = `Stand ${new Date(R.stand).toLocaleString('de-DE', {dateStyle:'short', timeStyle:'short'})} · ${NEWS.length} Meldungen · scannt alle 15 Min`;
-  renderCards(); renderNewsChips(); renderNews(); renderGraphChips();
+  renderCards(); renderNewsChips(); renderNews(); renderGraphChips(); renderStats(); renderPositions();
   if (state.view === 'graph') drawGraph();
 }
 
@@ -235,7 +291,7 @@ function renderCards(){
     const top = NEWS.filter(n => n.ticker === a.ticker).sort((x, y) => (y.wichtigkeit - x.wichtigkeit) || y.zeit.localeCompare(x.zeit)).slice(0, 3);
     const m30 = k.verlauf && k.verlauf.length > 1 ? (k.verlauf.at(-1)[1] / k.verlauf[Math.max(0, k.verlauf.length - 31)][1] - 1) * 100 : null;
     return `<div class="stock" data-t="${esc(a.ticker)}">
-      <div class="row"><div><span class="nm">${esc(a.name)}</span><span class="tk">${esc(a.ticker)}</span></div>
+      <div class="row"><div><span class="nm">${esc(a.name)}</span><span class="tk">${esc(a.ticker)}</span><button class="rm" data-rm="${esc(a.ticker)}" title="Aus der Watchlist entfernen">×</button></div>
         <div class="px pxbox">${fmtPx(k.preis, k.waehrung)}<span class="${ch > 0 ? 'up' : ch < 0 ? 'down' : 'flat'}">${ch == null ? '' : (ch > 0 ? '+' : '') + ch.toFixed(2).replace('.', ',') + ' %'}</span></div></div>
       ${spark(k.verlauf)}
       <div class="mini"><span>30 Tage ${m30 == null ? '–' : '<b class="' + (m30 >= 0 ? 'up' : 'down') + '">' + (m30 > 0 ? '+' : '') + m30.toFixed(1).replace('.', ',') + ' %</b>'}</span><span>${st.n} News in 7 Tagen${st.imp ? ` · <b style="color:var(--yellow)">${st.imp} wichtig</b>` : ''}</span></div>
@@ -246,6 +302,7 @@ function renderCards(){
       ${top.length ? `<ul class="toplist">${top.map(n => `<li><span class="sent ${n.stimmung > 0 ? 'up' : n.stimmung < 0 ? 'down' : 'flat'}">${n.stimmung > 0 ? '▲' : n.stimmung < 0 ? '▼' : '●'}</span><span>${esc(n.zusammenfassung || n.titel)}</span></li>`).join('')}</ul>` : ''}
     </div>`;
   }).join('') || '<div class="empty">Noch keine Aktien in der Watchlist.</div>';
+  el.querySelectorAll('[data-rm]').forEach(b => b.onclick = e => { e.stopPropagation(); askRemove(b.dataset.rm); });
   el.querySelectorAll('.stock').forEach(c => c.onclick = () => { state.stock = c.dataset.t; state.node = null; renderNewsChips(); renderNews(); show('news'); });
 }
 
@@ -285,6 +342,7 @@ function renderNews(){
       <h3><a href="${esc(n.link)}" target="_blank" rel="noopener">${esc(n.titel)}</a></h3>
       ${n.methode === 'ki' && n.zusammenfassung !== n.titel ? `<p>${esc(n.zusammenfassung)}</p>` : ''}
       <div class="wirkung"><b>Mögliche Kurswirkung · ${esc(n.zeitraum)}</b>${esc(n.wirkung)}</div>
+      ${reactHtml(n)}
       <div class="foot">
         <span class="sent ${n.stimmung > 0 ? 'up' : n.stimmung < 0 ? 'down' : 'flat'}">${sentTxt(n.stimmung)}</span>
         <span title="Wichtigkeit">Wichtigkeit <span class="dots">${dots(n.wichtigkeit)}</span></span>
@@ -419,6 +477,121 @@ function selectNode(id){
 }
 document.getElementById('pclose').onclick = clearSel;
 
+/* ---------- Kursreaktion ---------- */
+const pc = v => v == null ? '–' : (v > 0 ? '+' : '') + v.toFixed(1).replace('.', ',') + ' %';
+const pcCls = v => v == null ? 'flat' : v > 0 ? 'up' : v < 0 ? 'down' : 'flat';
+function hitOf(n){
+  const r = n.reaktion || {}, v = r['1d'] ?? null;
+  if (v == null || !n.stimmung) return null;
+  return Math.sign(v) === Math.sign(n.stimmung);
+}
+function reactHtml(n){
+  const e = n.erwartung, r = n.reaktion || {};
+  const parts = [];
+  if (e && (e[0] || e[1])) parts.push(`Erwartet: <b class="${pcCls((e[0] + e[1]) / 2)}">${e[0] === e[1] ? pc(e[0]) : pc(e[0]).replace(' %', '') + ' bis ' + pc(e[1])}</b>`);
+  if (r['1h'] != null) parts.push(`nach 1 Std: <b class="${pcCls(r['1h'])}">${pc(r['1h'])}</b>`);
+  if (r['1d'] != null) parts.push(`nach 1 Tag: <b class="${pcCls(r['1d'])}">${pc(r['1d'])}</b>`);
+  if (r.seit != null) parts.push(`seit Meldung: <b class="${pcCls(r.seit)}">${pc(r.seit)}</b>`);
+  const h = hitOf(n);
+  if (h != null) parts.push(`<span class="hit ${h ? 'ok' : 'no'}">${h ? '✓ Richtung getroffen' : '✗ Richtung verfehlt'}</span>`);
+  if (!parts.length) return '';
+  return `<div class="react">${parts.join('<span>·</span>')}</div>`;
+}
+
+/* ---------- Statistik ---------- */
+function sigma(series){
+  const v = (series || []).slice(-61).map(p => p[1]);
+  if (v.length < 15) return null;
+  const r = []; for (let i = 1; i < v.length; i++) r.push(Math.log(v[i] / v[i - 1]));
+  const m = r.reduce((a, b) => a + b, 0) / r.length;
+  return Math.sqrt(r.reduce((a, b) => a + (b - m) ** 2, 0) / (r.length - 1));
+}
+function Phi(x){ const t = 1 / (1 + .2316419 * Math.abs(x)), d = .3989423 * Math.exp(-x * x / 2);
+  const p = d * t * (.3193815 + t * (-.3565638 + t * (1.781478 + t * (-1.821256 + t * 1.330274)))); return x > 0 ? 1 - p : p; }
+// Wahrscheinlichkeit, dass der Kurs eine Schwelle im Abstand b (log) innerhalb von t Handelstagen berührt
+const hitProb = (b, s, t) => b <= 0 ? 1 : Math.min(1, 2 * (1 - Phi(b / (s * Math.sqrt(t)))));
+const koDist = lev => Math.abs(Math.log(1 - 1 / lev));  // Abstand zum Knock-out bei Einstieg (Long)
+function maxLev(s, t = 30, p = .10){ let best = 1; for (let L = 1; L <= 50; L += .5){ if (hitProb(koDist(L), s, t) <= p) best = L; else break; } return best; }
+const riskOf = p => p < .1 ? ['niedrig', 0] : p < .3 ? ['mittel', 1] : p < .6 ? ['hoch', 2] : ['sehr hoch', 3];
+const fmtN = v => v == null ? '–' : v >= 1e9 ? (v / 1e9).toFixed(2).replace('.', ',') + ' Mrd.' : v >= 1e6 ? (v / 1e6).toFixed(1).replace('.', ',') + ' Mio.' : Math.round(v).toLocaleString('de-DE');
+
+function renderStats(){
+  const all = NEWS.filter(n => n.methode === 'ki');
+  const longs = all.filter(n => n.stimmung > 0), shorts = all.filter(n => n.stimmung < 0);
+  const rate = l => { const h = l.map(hitOf).filter(x => x != null); return h.length ? [h.filter(Boolean).length / h.length, h.length] : [null, 0]; };
+  const avg = l => { const v = l.map(n => (n.reaktion || {})['1d']).filter(x => x != null); return v.length ? v.reduce((a, b) => a + b, 0) / v.length : null; };
+  const [lr, ln] = rate(longs), [sr, sn] = rate(shorts);
+  const pr = x => x == null ? '–' : Math.round(x * 100) + ' %';
+  document.getElementById('statKpis').innerHTML = `
+    <div class="kpi"><span>Long-Signale (21 Tage)</span><b class="up">${longs.length}</b></div>
+    <div class="kpi"><span>Short-Signale (21 Tage)</span><b class="down">${shorts.length}</b></div>
+    <div class="kpi"><span>Trefferquote Long</span><b>${pr(lr)}</b><span>${ln} ausgewertet</span></div>
+    <div class="kpi"><span>Trefferquote Short</span><b>${pr(sr)}</b><span>${sn} ausgewertet</span></div>`;
+  document.getElementById('statTable').innerHTML = '<tr><th>Aktie</th><th>Long</th><th>Short</th><th>Verhältnis</th><th>Ø 1 Tag nach Long</th><th>Ø 1 Tag nach Short</th><th>Treffer</th></tr>' +
+    R.aktien.map(a => {
+      const mine = all.filter(n => n.ticker === a.ticker), L = mine.filter(n => n.stimmung > 0), S = mine.filter(n => n.stimmung < 0);
+      const tot = L.length + S.length, [hr, hn] = rate(mine), aL = avg(L), aS = avg(S);
+      const bar = tot ? `<div class="meter" style="width:90px;display:inline-block;vertical-align:middle"><i style="left:0;width:${L.length / tot * 100}%;background:var(--green)"></i><i style="left:${L.length / tot * 100}%;right:0;background:var(--red)"></i></div>` : '–';
+      return `<tr><td><b>${esc(a.name)}</b></td><td class="up">${L.length}</td><td class="down">${S.length}</td><td>${bar}</td><td class="${pcCls(aL)}">${pc(aL)}</td><td class="${pcCls(aS)}">${pc(aS)}</td><td>${hn ? pr(hr) + ` <span class="sub">(${hn})</span>` : '–'}</td></tr>`;
+    }).join('');
+  const us = R.aktien.filter(a => !a.ticker.includes('.'));
+  document.getElementById('shortTable').innerHTML = '<tr><th>Aktie</th><th>Leerverkauft</th><th>Änderung</th><th>Tage zum Eindecken</th><th>Stand</th></tr>' +
+    us.map(a => { const s = a.leerverkauf || {}; return `<tr><td><b>${esc(a.name)}</b></td><td>${fmtN(s.aktien)} Aktien</td><td class="${s.veraenderung > 0 ? 'down' : s.veraenderung < 0 ? 'up' : 'flat'}">${pc(s.veraenderung)}</td><td>${s.tage_eindecken == null ? '–' : s.tage_eindecken.toFixed(1).replace('.', ',')}</td><td class="sub">${esc(s.datum || 'noch keine Daten')}</td></tr>`; }).join('');
+  document.getElementById('levTable').innerHTML = '<tr><th>Aktie</th><th>Schwankung / Tag</th><th>bei Hebel 2</th><th>bei Hebel 5</th><th>bei Hebel 10</th><th>KO-Risiko 30 T. bei Hebel 5</th><th>Hebel bis 10 % KO-Risiko</th></tr>' +
+    R.aktien.map(a => {
+      const s = sigma((a.kurs || {}).verlauf); if (!s) return `<tr><td><b>${esc(a.name)}</b></td><td colspan="6" class="sub">noch zu wenig Kursdaten</td></tr>`;
+      const p5 = hitProb(koDist(5), s, 30), [rl, rc] = riskOf(p5), d = x => '±' + (s * x * 100).toFixed(1).replace('.', ',') + ' %';
+      return `<tr><td><b>${esc(a.name)}</b></td><td>${d(1)}</td><td>${d(2)}</td><td>${d(5)}</td><td>${d(10)}</td><td><span class="risk r${rc}">${Math.round(p5 * 100)} % · ${rl}</span></td><td>bis ${maxLev(s).toString().replace('.', ',')}×</td></tr>`;
+    }).join('');
+}
+
+/* ---------- Positionen (nur lokal gespeichert) ---------- */
+const POS_KEY = 'radar-positionen';
+const getPos = () => { try { return JSON.parse(localStorage.getItem(POS_KEY)) || []; } catch(e){ return []; } };
+const setPos = p => localStorage.setItem(POS_KEY, JSON.stringify(p));
+function renderPositions(){
+  const sel = document.getElementById('pStock'), keep = sel.value;
+  sel.innerHTML = R.aktien.map(a => `<option value="${esc(a.ticker)}">${esc(a.name)}</option>`).join('');
+  if (keep) sel.value = keep;
+  const list = getPos(), el = document.getElementById('posList');
+  if (!list.length){ el.innerHTML = '<div class="empty">Noch keine Positionen. Trag oben eine ein, dann siehst du Gewinn, Knock-out-Abstand und das Risiko deines Hebels.</div>'; return; }
+  el.innerHTML = list.map((p, i) => {
+    const a = R.aktien.find(x => x.ticker === p.ticker) || {name: p.ticker}, k = a.kurs || {}, px = k.preis, s = sigma(k.verlauf);
+    const dir = p.dir === 'short' ? -1 : 1, L = Math.max(1, p.lev);
+    const move = px ? (px / p.entry - 1) * dir : null, pnl = move == null ? null : move * L * 100;
+    const ko = L > 1 ? p.entry * (1 - dir / L) : null;
+    const dist = ko && px ? (dir === 1 ? Math.log(px / ko) : Math.log(ko / px)) : null;
+    const out = dist != null && dist <= 0;
+    const p5 = s && dist != null ? hitProb(dist, s, 5) : null, p30 = s && dist != null ? hitProb(dist, s, 30) : null;
+    const [rl, rc] = p30 == null ? (L === 1 ? ['ohne Hebel', 0] : ['–', 1]) : riskOf(p30);
+    const against = recent().filter(n => n.ticker === p.ticker && Math.sign(n.stimmung) === -dir && n.wichtigkeit >= 3);
+    const pro = recent().filter(n => n.ticker === p.ticker && Math.sign(n.stimmung) === dir && n.wichtigkeit >= 3);
+    return `<article class="item ${pnl > 0 ? 'pos' : pnl < 0 ? 'neg' : ''}">
+      <div class="meta"><span class="tag stockt">${esc(a.name)}</span><b>${p.dir === 'short' ? 'Short' : 'Long'} · Hebel ${String(L).replace('.', ',')}×</b><span>Einstieg ${fmtPx(p.entry, k.waehrung)}</span>
+        <button class="rm" data-del="${i}" title="Position löschen" style="margin-left:auto">×</button></div>
+      <div class="pgrid">
+        <div><span>Aktueller Kurs</span><b>${fmtPx(px, k.waehrung)}</b></div>
+        <div><span>Gewinn/Verlust</span><b class="${pcCls(pnl)}">${pc(pnl)}${p.amt && pnl != null ? ' · ' + (p.amt * pnl / 100).toLocaleString('de-DE', {maximumFractionDigits: 0}) + ' €' : ''}</b></div>
+        <div><span>Knock-out ca.</span><b>${ko ? fmtPx(ko, k.waehrung) : 'keiner'}</b></div>
+        <div><span>Abstand zum KO</span><b>${out ? 'erreicht' : dist == null ? '–' : ((Math.exp(dist) - 1) * 100).toFixed(1).replace('.', ',') + ' %'}</b></div>
+        <div><span>Schwankung / Tag gehebelt</span><b>${s ? '±' + (s * L * 100).toFixed(1).replace('.', ',') + ' %' : '–'}</b></div>
+        <div><span>KO-Risiko 5 / 30 Tage</span><b>${p5 == null ? '–' : Math.round(p5 * 100) + ' % / ' + Math.round(p30 * 100) + ' %'}</b></div>
+        <div><span>Hebel-Risiko</span><b><span class="risk r${rc}">${out ? 'ausgeknockt' : rl}</span></b></div>
+        <div><span>Hebel bis 10 % KO-Risiko</span><b>${s ? 'bis ' + String(maxLev(s)).replace('.', ',') + '×' : '–'}</b></div>
+      </div>
+      <div class="react">News 7 Tage: <b class="up">${pro.length} für</b><span>·</span><b class="down">${against.length} gegen</b> deine Position${against[0] ? `<span>·</span>zuletzt dagegen: ${esc(against[0].zusammenfassung || against[0].titel)}` : ''}</div>
+    </article>`;
+  }).join('');
+  el.querySelectorAll('[data-del]').forEach(b => b.onclick = () => { const l = getPos(); l.splice(+b.dataset.del, 1); setPos(l); renderPositions(); });
+}
+document.getElementById('pStock').onchange = () => { const a = R && R.aktien.find(x => x.ticker === document.getElementById('pStock').value); if (a && a.kurs) document.getElementById('pEntry').value = a.kurs.preis; };
+document.getElementById('pAdd').onclick = () => {
+  const entry = parseFloat(document.getElementById('pEntry').value), lev = parseFloat(document.getElementById('pLev').value) || 1;
+  if (!(entry > 0)) { document.getElementById('pEntry').focus(); return; }
+  const l = getPos(); l.push({ticker: document.getElementById('pStock').value, dir: document.getElementById('pDir').value, entry, lev: Math.max(1, lev), amt: parseFloat(document.getElementById('pAmt').value) || null});
+  setPos(l); renderPositions();
+};
+
 /* ---------- Navigation & Watchlist ---------- */
 function show(v){
   state.view = v;
@@ -439,6 +612,7 @@ function issue(kind){
   dlg.close();
 }
 document.getElementById('dlgAdd').onclick = () => issue('add');
+function askRemove(t){ document.getElementById('tickerIn').value = t; dlg.showModal(); document.getElementById('dlgRemove').focus(); }
 document.getElementById('dlgRemove').onclick = () => issue('remove');
 let rt; addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(() => state.view === 'graph' && drawGraph(), 250); });
 document.addEventListener('visibilitychange', () => { if (!document.hidden) load(); });

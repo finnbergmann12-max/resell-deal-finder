@@ -14,7 +14,7 @@ from pathlib import Path
 
 import yaml
 
-from . import analyze, matching, prices, sources
+from . import analyze, matching, prices, shorts, sources
 
 ROOT = Path(__file__).resolve().parent.parent
 CONFIG = ROOT / "aktien.yaml"
@@ -87,6 +87,30 @@ def build_graph(watchlist, nodes, links) -> dict:
         n = nodes[nid]
         g_nodes.append({"id": nid, "name": n.get("name", nid), "typ": n.get("typ", "thema"), "info": n.get("info", "")})
     return {"knoten": g_nodes, "kanten": g_edges}
+
+
+def _pct(a: float | None, b: float | None) -> float | None:
+    return round((b / a - 1) * 100, 2) if a and b else None
+
+
+def add_reaction(item: dict, quote: dict | None) -> None:
+    """Misst, wie sich der Kurs nach der Meldung tatsächlich bewegt hat."""
+    if not quote:
+        return
+    intra = quote.get("intraday") or []
+    ts = int(parse_iso(item["zeit"]).timestamp())
+    r = dict(item.get("reaktion") or {})
+    if r.get("start") is None and intra and ts >= intra[0][0]:
+        r["start"] = prices.price_before(intra, ts)
+    start = r.get("start")
+    if start:
+        now_ts = int(now().timestamp())
+        for key, delta in (("1h", 3600), ("1d", 86400)):
+            if r.get(key) is None and now_ts >= ts + delta and intra:
+                r[key] = _pct(start, prices.price_after(intra, ts + delta))
+        r["seit"] = _pct(start, quote.get("preis"))
+    if r:
+        item["reaktion"] = r
 
 
 def push(item: dict, stock: dict) -> None:
@@ -201,11 +225,25 @@ def run(offline: bool = False) -> None:
     seen = {k: v for k, v in seen.items() if parse_iso(v) >= cutoff - timedelta(days=3)}
 
     old_radar = load_json(OUT / "radar.json", {})
-    old_quotes = {a["ticker"]: a.get("kurs") for a in old_radar.get("aktien", [])}
+    old_by = {a["ticker"]: a for a in old_radar.get("aktien", [])}
     aktien = []
     for s in watchlist:
         q = None if offline else prices.quote(s["ticker"])
-        aktien.append({"ticker": s["ticker"], "name": s["name"], "kurs": q or old_quotes.get(s["ticker"])})
+        q = q or (old_by.get(s["ticker"]) or {}).get("kurs")
+        short = (old_by.get(s["ticker"]) or {}).get("leerverkauf")
+        if not offline and (not short or short.get("geholt", "") < iso(now() - timedelta(hours=20))):
+            fresh_short = shorts.short_interest(s["ticker"])
+            if fresh_short:
+                short = {**fresh_short, "geholt": iso(now())}
+        aktien.append({"ticker": s["ticker"], "name": s["name"], "kurs": q, "leerverkauf": short})
+
+    # 6) tatsächliche Kursreaktion je Meldung (vor der Meldung -> 1 Std, 1 Tag, heute)
+    quotes = {a["ticker"]: a["kurs"] for a in aktien if a["kurs"]}
+    for it in news:
+        add_reaction(it, quotes.get(it["ticker"]))
+    for a in aktien:  # Intraday-Kurse nur zum Rechnen, nicht für die App speichern
+        if a["kurs"]:
+            a["kurs"] = {k: v for k, v in a["kurs"].items() if k != "intraday"}
 
     radar = {
         "stand": iso(now()),

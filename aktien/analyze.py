@@ -33,6 +33,9 @@ Regeln:
   nenne Unsicherheit. Keine Kauf- oder Verkaufsempfehlung.
 - betroffen: IDs aus der Knotenliste, die die Meldung betrifft (Produkte, Firmen, Themen). Nur IDs aus der Liste.
 - sicherheit: 0 bis 1, wie sicher du dir bei der Einschätzung bist.
+- erwartung_min / erwartung_max: grobe Spanne in Prozent, wie sich der Kurs wegen dieser Meldung im genannten
+  Zeitraum bewegen könnte (z. B. -3 und -1). Berücksichtige, wie stark die Aktie üblicherweise schwankt und ob
+  die Nachricht schon bekannt oder eingepreist ist. Bei unwichtigen Meldungen 0 und 0.
 - Sei kalibriert: die meisten Meldungen haben wichtigkeit 1 bis 2."""
 
 SCHEMA = {
@@ -54,9 +57,11 @@ SCHEMA = {
                     "wirkung": {"type": "string"},
                     "betroffen": {"type": "array", "items": {"type": "string"}},
                     "sicherheit": {"type": "number"},
+                    "erwartung_min": {"type": "number"},
+                    "erwartung_max": {"type": "number"},
                 },
                 "required": ["id", "relevant", "titel_de", "stimmung", "wichtigkeit", "zeitraum", "kategorie",
-                             "zusammenfassung", "wirkung", "betroffen", "sicherheit"],
+                             "zusammenfassung", "wirkung", "betroffen", "sicherheit", "erwartung_min", "erwartung_max"],
                 "additionalProperties": False,
             },
         }
@@ -144,6 +149,8 @@ def assess(stock: dict, articles: list[dict], links: list[dict], nodes: dict, mo
                 "wirkung": m["wirkung"],
                 "betroffen": [n for n in m["betroffen"] if n in valid_nodes],
                 "sicherheit": round(max(0.0, min(1.0, float(m["sicherheit"]))), 2),
+                "erwartung": sorted([round(max(-50.0, min(50.0, float(m["erwartung_min"]))), 1),
+                                     round(max(-50.0, min(50.0, float(m["erwartung_max"]))), 1)]),
                 "methode": "ki",
             }
     for a in articles:

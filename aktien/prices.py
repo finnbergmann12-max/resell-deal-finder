@@ -9,33 +9,61 @@ URL = "https://query1.finance.yahoo.com/v8/finance/chart/{ticker}"
 HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; aktien-radar/1.0)"}
 
 
-def quote(ticker: str) -> dict | None:
+def _chart(ticker: str, rng: str, interval: str) -> dict | None:
     try:
-        r = requests.get(URL.format(ticker=ticker), params={"range": "3mo", "interval": "1d"},
+        r = requests.get(URL.format(ticker=ticker), params={"range": rng, "interval": interval},
                          headers=HEADERS, timeout=20)
         if r.status_code != 200:
-            print(f"  ! Kurs {ticker}: HTTP {r.status_code}")
+            print(f"  ! Kurs {ticker} ({interval}): HTTP {r.status_code}")
             return None
-        res = r.json()["chart"]["result"][0]
+        return r.json()["chart"]["result"][0]
     except (requests.RequestException, KeyError, IndexError, TypeError, ValueError) as e:
         print(f"  ! Kurs {ticker}: {e}")
         return None
-    meta = res.get("meta", {})
+
+
+def _series(res: dict) -> list[tuple[int, float]]:
     closes = (res.get("indicators", {}).get("quote") or [{}])[0].get("close") or []
-    stamps = res.get("timestamp") or []
-    series = [
-        [datetime.fromtimestamp(t, timezone.utc).strftime("%Y-%m-%d"), round(c, 2)]
-        for t, c in zip(stamps, closes) if c is not None
-    ]
+    return [(int(t), float(c)) for t, c in zip(res.get("timestamp") or [], closes) if c is not None]
+
+
+def quote(ticker: str) -> dict | None:
+    res = _chart(ticker, "6mo", "1d")
+    if not res:
+        return None
+    meta = res.get("meta", {})
+    daily = _series(res)
+    series = [[datetime.fromtimestamp(t, timezone.utc).strftime("%Y-%m-%d"), round(c, 2)] for t, c in daily]
     price = meta.get("regularMarketPrice")
     prev = meta.get("chartPreviousClose") if len(series) < 2 else series[-2][1]
     if price is None and series:
         price = series[-1][1]
     change = round((price - prev) / prev * 100, 2) if price and prev else None
+    intra = _chart(ticker, "5d", "15m")
     return {
         "preis": price,
         "waehrung": meta.get("currency", ""),
         "veraenderung": change,
         "verlauf": series,
+        "intraday": [[t, round(c, 4)] for t, c in _series(intra)] if intra else [],
         "stand": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
     }
+
+
+def price_before(series: list, ts: int) -> float | None:
+    """Letzter Kurs vor oder zum Zeitpunkt ts (Kurs vor der Meldung)."""
+    best = None
+    for t, c in series:
+        if t <= ts:
+            best = c
+        else:
+            break
+    return best
+
+
+def price_after(series: list, ts: int, max_gap: int = 4 * 86400) -> float | None:
+    """Erster Kurs ab ts (innerhalb weniger Tage, über Wochenenden hinweg)."""
+    for t, c in series:
+        if ts <= t <= ts + max_gap:
+            return c
+    return None
