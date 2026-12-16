@@ -1,0 +1,163 @@
+# Zusammenhänge für die Grafik in der App.
+# knoten: alles, was mit deinen Aktien zusammenhängt (Produkte, Firmen, Märkte, Themen, Personen).
+#   suche: Begriffe, an denen eine Meldung diesem Knoten zugeordnet wird
+#   scan:  true = auch eigene News-Suche für diesen Knoten (nur für wichtige Zulieferer/Kunden)
+# verbindungen: pro Aktie, wie sie mit den Knoten zusammenhängt.
+#   typ: produkt | zulieferer | kunde | konkurrent | partner | markt | thema | person
+#   gewicht: hoch | mittel | niedrig  (wie stark es den Kurs typischerweise bewegt)
+# Neue Aktien ergänzt der Workflow "Aktie hinzufügen" automatisch per KI.
+
+knoten:
+  # --- Produkte ---
+  iphone: {name: iPhone, typ: produkt, info: "Größte Umsatzquelle von Apple, rund die Hälfte des Umsatzes."}
+  mac: {name: Mac, typ: produkt, info: "Computer mit eigenen M-Chips."}
+  ipad: {name: iPad, typ: produkt}
+  apple-wearables: {name: "Watch & AirPods", typ: produkt, suche: ["Apple Watch", AirPods]}
+  apple-services: {name: "Services (App Store, iCloud)", typ: produkt, suche: ["App Store", iCloud, "Apple Music", "Apple TV+"], info: "Wachsender Bereich mit hoher Marge."}
+  apple-intelligence: {name: "Apple Intelligence", typ: produkt, suche: ["Apple Intelligence", Siri]}
+  nvidia-datacenter: {name: "Rechenzentrum-GPUs", typ: produkt, suche: [Blackwell, Hopper, "H100", "H200", "B200", "GB200", Rubin], info: "KI-Chips, mit Abstand der größte Umsatzanteil von Nvidia."}
+  geforce: {name: "GeForce (Gaming)", typ: produkt, suche: [GeForce, RTX]}
+  cuda: {name: "CUDA-Software", typ: produkt, suche: [CUDA], info: "Software-Ökosystem, das Kunden an Nvidia bindet."}
+  nvidia-auto: {name: "Drive (Auto)", typ: produkt, suche: ["Nvidia Drive"]}
+  s4hana: {name: "Cloud ERP (S/4HANA)", typ: produkt, suche: [S/4HANA, "RISE with SAP", "Cloud ERP"], info: "Kernprodukt von SAP. Die Wartung des alten ECC endet 2027, das treibt Cloud-Umstiege."}
+  sap-btp: {name: "Business Technology Platform", typ: produkt, suche: ["SAP BTP", "Business Technology Platform"]}
+  joule: {name: "Business AI (Joule)", typ: produkt, suche: [Joule, "SAP Business AI"]}
+  rhm-munition: {name: Munition, typ: produkt, suche: [Munition, "155mm", "155-Millimeter", Artilleriegranaten], info: "Größter Wachstumstreiber von Rheinmetall."}
+  rhm-fahrzeuge: {name: "Panzer & Fahrzeuge", typ: produkt, suche: [Lynx, Boxer, Panther, Puma]}
+  rhm-flugabwehr: {name: Flugabwehr, typ: produkt, suche: [Skynex, Skyranger, Flugabwehr]}
+  rhm-f35: {name: "F-35-Rumpfteile", typ: produkt, suche: ["F-35"]}
+  tesla-autos: {name: "Model 3 / Y", typ: produkt, suche: ["Model Y", "Model 3", Auslieferungen, deliveries], info: "Größter Umsatzanteil von Tesla. Quartalsauslieferungen bewegen den Kurs."}
+  megapack: {name: "Energiespeicher (Megapack)", typ: produkt, suche: [Megapack, Powerwall]}
+  fsd: {name: "FSD & Robotaxi", typ: produkt, suche: [FSD, "Full Self-Driving", Robotaxi, Cybercab], info: "Ein großer Teil der Bewertung hängt an Erwartungen zum autonomen Fahren."}
+  optimus: {name: "Optimus-Roboter", typ: produkt, suche: [Optimus]}
+
+  # --- Firmen ---
+  tsmc: {name: TSMC, typ: firma, suche: [TSMC, "Taiwan Semiconductor"], scan: true, info: "Fertigt die Chips für Apple und Nvidia. Probleme dort treffen beide."}
+  foxconn: {name: Foxconn, typ: firma, suche: [Foxconn, "Hon Hai"], scan: true, info: "Baut einen Großteil der iPhones zusammen."}
+  samsung: {name: Samsung, typ: firma, suche: [Samsung], info: "Konkurrent bei Smartphones, Zulieferer bei Displays und Speicher."}
+  qualcomm: {name: Qualcomm, typ: firma, suche: [Qualcomm]}
+  sk-hynix: {name: "SK Hynix", typ: firma, suche: ["SK Hynix", "SK hynix"], scan: true, info: "Hauptlieferant für HBM-Speicher auf Nvidia-KI-Chips."}
+  micron: {name: Micron, typ: firma, suche: [Micron]}
+  amd: {name: AMD, typ: firma, suche: [AMD, "Lisa Su"]}
+  intel: {name: Intel, typ: firma, suche: [Intel]}
+  broadcom: {name: Broadcom, typ: firma, suche: [Broadcom]}
+  microsoft: {name: Microsoft, typ: firma, suche: [Microsoft, Azure], scan: true, info: "Größter KI-Investor, Nvidia-Kunde und SAP-Partner (Azure)."}
+  meta: {name: Meta, typ: firma, suche: [Meta Platforms, "Meta's", Zuckerberg]}
+  amazon: {name: "Amazon (AWS)", typ: firma, suche: [Amazon, AWS]}
+  alphabet: {name: "Alphabet (Google)", typ: firma, suche: [Alphabet, Google], info: "Zahlt Apple Milliarden für die Standard-Suche, baut eigene KI-Chips."}
+  oracle: {name: Oracle, typ: firma, suche: [Oracle]}
+  salesforce: {name: Salesforce, typ: firma, suche: [Salesforce]}
+  workday: {name: Workday, typ: firma, suche: [Workday]}
+  knds: {name: KNDS, typ: firma, suche: [KNDS, "Krauss-Maffei Wegmann"]}
+  bae: {name: "BAE Systems", typ: firma, suche: ["BAE Systems"]}
+  lockheed: {name: "Lockheed Martin", typ: firma, suche: ["Lockheed Martin", Lockheed]}
+  byd: {name: BYD, typ: firma, suche: [BYD], scan: true, info: "Größter Konkurrent von Tesla bei E-Autos weltweit."}
+  volkswagen: {name: Volkswagen, typ: firma, suche: [Volkswagen, VW]}
+  panasonic: {name: Panasonic, typ: firma, suche: [Panasonic]}
+  catl: {name: CATL, typ: firma, suche: [CATL]}
+  lges: {name: "LG Energy Solution", typ: firma, suche: ["LG Energy"]}
+  waymo: {name: Waymo, typ: firma, suche: [Waymo]}
+
+  # --- Märkte & Kunden ---
+  china: {name: China, typ: markt, suche: [China, Chinese, chinesisch, Peking, Beijing], info: "Wichtiger Absatzmarkt und Produktionsstandort."}
+  usa-markt: {name: USA, typ: markt}
+  bundeswehr: {name: Bundeswehr, typ: markt, suche: [Bundeswehr, Bundesregierung, Pistorius]}
+  ukraine: {name: Ukraine, typ: markt, suche: [Ukraine, Ukrainian, ukrainisch, Waffenstillstand, ceasefire], info: "Kunde von Rheinmetall. Ein Waffenstillstand kann die Aktie kurzfristig belasten."}
+  nato: {name: "NATO-Staaten", typ: markt, suche: [NATO, Verteidigungsausgaben, "defense spending", Rüstungsausgaben]}
+
+  # --- Themen ---
+  ki-boom: {name: "KI-Investitionen", typ: thema, suche: ["KI-Investitionen", "AI spending", capex, "AI capex", Rechenzentren, "data center"], info: "Wie viel die großen Tech-Firmen in KI-Rechenzentren stecken."}
+  zoelle: {name: "Zölle & Handelsstreit", typ: thema, suche: [Zoll, Zölle, tariff, tariffs, Handelsstreit, "trade war"]}
+  exportverbot: {name: "Chip-Exportregeln", typ: thema, suche: ["export control", "export restrictions", Exportbeschränkung, Exportkontrolle, "H20"], info: "US-Regeln, welche KI-Chips nach China dürfen."}
+  regulierung-eu: {name: "EU-Regulierung (DMA)", typ: thema, suche: ["Digital Markets Act", DMA, EU-Kommission, "European Commission", Kartell, antitrust]}
+  zinsen: {name: "Zinsen & Fed", typ: thema, suche: [Fed, Zinsen, "interest rate", Leitzins, EZB]}
+  ev-foerderung: {name: "E-Auto-Förderung", typ: thema, suche: ["EV tax credit", "E-Auto-Prämie", "EV subsidies", "E-Auto-Förderung"]}
+  ecc-2027: {name: "Wartungsende ECC 2027", typ: thema, suche: ["ECC 6.0", "SAP ECC"]}
+
+  # --- Personen ---
+  tim-cook: {name: "Tim Cook", typ: person, suche: ["Tim Cook"]}
+  jensen-huang: {name: "Jensen Huang", typ: person, suche: ["Jensen Huang"]}
+  christian-klein: {name: "Christian Klein", typ: person, suche: ["Christian Klein"]}
+  papperger: {name: "Armin Papperger", typ: person, suche: [Papperger]}
+  elon-musk: {name: "Elon Musk", typ: person, suche: ["Elon Musk", Musk], info: "Aussagen und Politik von Musk bewegen die Tesla-Aktie oft stark."}
+
+verbindungen:
+  AAPL:
+    - {ziel: iphone, typ: produkt, gewicht: hoch}
+    - {ziel: apple-services, typ: produkt, gewicht: hoch}
+    - {ziel: mac, typ: produkt, gewicht: mittel}
+    - {ziel: ipad, typ: produkt, gewicht: niedrig}
+    - {ziel: apple-wearables, typ: produkt, gewicht: niedrig}
+    - {ziel: apple-intelligence, typ: produkt, gewicht: mittel}
+    - {ziel: tsmc, typ: zulieferer, gewicht: hoch, text: "fertigt alle A- und M-Chips"}
+    - {ziel: foxconn, typ: zulieferer, gewicht: hoch, text: "montiert iPhones, viel in China und Indien"}
+    - {ziel: samsung, typ: konkurrent, gewicht: mittel, text: "Smartphone-Konkurrent und Display-Lieferant"}
+    - {ziel: qualcomm, typ: zulieferer, gewicht: niedrig, text: "Modems, Apple ersetzt sie durch eigene"}
+    - {ziel: alphabet, typ: partner, gewicht: mittel, text: "zahlt für Google als Standard-Suche"}
+    - {ziel: china, typ: markt, gewicht: hoch, text: "Absatzmarkt und Produktion"}
+    - {ziel: zoelle, typ: thema, gewicht: hoch}
+    - {ziel: regulierung-eu, typ: thema, gewicht: mittel}
+    - {ziel: tim-cook, typ: person, gewicht: niedrig}
+  NVDA:
+    - {ziel: nvidia-datacenter, typ: produkt, gewicht: hoch}
+    - {ziel: geforce, typ: produkt, gewicht: niedrig}
+    - {ziel: cuda, typ: produkt, gewicht: mittel}
+    - {ziel: nvidia-auto, typ: produkt, gewicht: niedrig}
+    - {ziel: tsmc, typ: zulieferer, gewicht: hoch, text: "fertigt alle Nvidia-GPUs"}
+    - {ziel: sk-hynix, typ: zulieferer, gewicht: hoch, text: "HBM-Speicher"}
+    - {ziel: micron, typ: zulieferer, gewicht: mittel, text: "HBM-Speicher"}
+    - {ziel: samsung, typ: zulieferer, gewicht: niedrig, text: "Speicher"}
+    - {ziel: microsoft, typ: kunde, gewicht: hoch, text: "einer der größten GPU-Käufer"}
+    - {ziel: meta, typ: kunde, gewicht: hoch}
+    - {ziel: amazon, typ: kunde, gewicht: hoch, text: "Kunde, baut aber eigene Chips"}
+    - {ziel: alphabet, typ: kunde, gewicht: mittel, text: "Kunde, baut aber eigene TPU-Chips"}
+    - {ziel: oracle, typ: kunde, gewicht: mittel}
+    - {ziel: amd, typ: konkurrent, gewicht: mittel}
+    - {ziel: intel, typ: konkurrent, gewicht: niedrig}
+    - {ziel: broadcom, typ: konkurrent, gewicht: mittel, text: "baut Spezialchips für Google und andere"}
+    - {ziel: ki-boom, typ: thema, gewicht: hoch}
+    - {ziel: exportverbot, typ: thema, gewicht: hoch}
+    - {ziel: china, typ: markt, gewicht: mittel}
+    - {ziel: jensen-huang, typ: person, gewicht: niedrig}
+  SAP.DE:
+    - {ziel: s4hana, typ: produkt, gewicht: hoch}
+    - {ziel: sap-btp, typ: produkt, gewicht: mittel}
+    - {ziel: joule, typ: produkt, gewicht: mittel}
+    - {ziel: microsoft, typ: partner, gewicht: mittel, text: "Cloud-Partner (Azure) und mit Dynamics auch Konkurrent"}
+    - {ziel: amazon, typ: partner, gewicht: niedrig, text: "Cloud-Hosting"}
+    - {ziel: alphabet, typ: partner, gewicht: niedrig, text: "Cloud-Hosting"}
+    - {ziel: oracle, typ: konkurrent, gewicht: mittel}
+    - {ziel: salesforce, typ: konkurrent, gewicht: mittel}
+    - {ziel: workday, typ: konkurrent, gewicht: mittel}
+    - {ziel: ecc-2027, typ: thema, gewicht: mittel}
+    - {ziel: ki-boom, typ: thema, gewicht: mittel}
+    - {ziel: zoelle, typ: thema, gewicht: niedrig}
+    - {ziel: christian-klein, typ: person, gewicht: niedrig}
+  RHM.DE:
+    - {ziel: rhm-munition, typ: produkt, gewicht: hoch}
+    - {ziel: rhm-fahrzeuge, typ: produkt, gewicht: hoch}
+    - {ziel: rhm-flugabwehr, typ: produkt, gewicht: mittel}
+    - {ziel: rhm-f35, typ: produkt, gewicht: niedrig}
+    - {ziel: bundeswehr, typ: kunde, gewicht: hoch}
+    - {ziel: ukraine, typ: kunde, gewicht: hoch}
+    - {ziel: nato, typ: markt, gewicht: hoch}
+    - {ziel: knds, typ: partner, gewicht: mittel, text: "gemeinsam beim Boxer, sonst Konkurrent"}
+    - {ziel: lockheed, typ: partner, gewicht: niedrig, text: "F-35-Rumpfteile"}
+    - {ziel: bae, typ: konkurrent, gewicht: niedrig}
+    - {ziel: papperger, typ: person, gewicht: niedrig}
+  TSLA:
+    - {ziel: tesla-autos, typ: produkt, gewicht: hoch}
+    - {ziel: fsd, typ: produkt, gewicht: hoch}
+    - {ziel: megapack, typ: produkt, gewicht: mittel}
+    - {ziel: optimus, typ: produkt, gewicht: mittel}
+    - {ziel: panasonic, typ: zulieferer, gewicht: mittel, text: "Batteriezellen"}
+    - {ziel: catl, typ: zulieferer, gewicht: mittel, text: "Batteriezellen"}
+    - {ziel: lges, typ: zulieferer, gewicht: niedrig, text: "Batteriezellen"}
+    - {ziel: byd, typ: konkurrent, gewicht: hoch}
+    - {ziel: volkswagen, typ: konkurrent, gewicht: niedrig}
+    - {ziel: waymo, typ: konkurrent, gewicht: mittel, text: "Robotaxi-Konkurrent"}
+    - {ziel: china, typ: markt, gewicht: hoch, text: "Gigafactory Shanghai und Absatzmarkt"}
+    - {ziel: ev-foerderung, typ: thema, gewicht: mittel}
+    - {ziel: zoelle, typ: thema, gewicht: mittel}
+    - {ziel: zinsen, typ: thema, gewicht: niedrig}
+    - {ziel: elon-musk, typ: person, gewicht: hoch}

@@ -1,0 +1,34 @@
+# Aktien-Radar: deine Watchlist und Einstellungen.
+# Neue Aktie: unten einen Eintrag ergänzen oder in der App auf "+ Aktie" tippen.
+# ticker  = Yahoo-Finance-Kürzel (US: AAPL, Xetra: SAP.DE, RHM.DE)
+# suche   = Begriffe, an denen eine Meldung der Aktie zugeordnet wird
+
+watchlist:
+  - ticker: AAPL
+    name: Apple
+    suche: [Apple, iPhone, "Tim Cook", AAPL]
+  - ticker: NVDA
+    name: Nvidia
+    suche: [Nvidia, NVDA, "Jensen Huang", Blackwell]
+  - ticker: SAP.DE
+    name: SAP
+    suche: ["SAP SE", "SAP-Aktie", "SAP Aktie", "Christian Klein", S/4HANA]
+  - ticker: RHM.DE
+    name: Rheinmetall
+    suche: [Rheinmetall, "Armin Papperger"]
+  - ticker: TSLA
+    name: Tesla
+    suche: [Tesla, TSLA, "Elon Musk", Cybertruck, Robotaxi]
+
+einstellungen:
+  # Modell für die KI-Einschätzung (braucht Repo-Secret ANTHROPIC_API_KEY).
+  # Ohne Schlüssel läuft eine einfachere Regel-Schätzung.
+  ki_modell: claude-opus-5-5
+  # Push nur bei Meldungen ab dieser Wichtigkeit (1 bis 5)
+  push_ab_wichtigkeit: 4
+  # Wie viele Tage Meldungen in der App bleiben
+  tage_behalten: 21
+  # Höchstens so viele neue Meldungen pro Aktie und Lauf an die KI
+  max_neu_pro_aktie: 12
+  # Auch News über eng verbundene Firmen suchen (Zulieferer, Großkunden)
+  verbundene_scannen: true
