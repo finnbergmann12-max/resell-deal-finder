@@ -13,7 +13,7 @@ STOP = {
     "rabatt", "gutschein", "code", "coupon", "abholung", "filiale", "marktabholung",
 }
 
-LEGO_SET = re.compile(r"(?<![\d.,])(\d{5,6}|\d{4})(?![\d.,€%]|\s?(?:€|eur|teile|pcs|teilig|stück|stk))", re.I)
+LEGO_SET = re.compile(r"(?<![\d.,])(\d{5,6}|\d{4})(?![\d€%]|[.,]\d|\s?(?:€|eur|teile|pcs|teilig|stück|stk))", re.I)
 
 
 def norm(s: str) -> str:

@@ -215,7 +215,16 @@ def main() -> int:
             continue
         cands.append((d, cat))
     cands.sort(key=lambda x: -x[0].published)
-    cands = cands[: cfg["http"]["max_deals_per_run"]]
+    # Kategorien abwechselnd, damit das KI-Tageslimit nicht nur bei einer Kategorie landet
+    by_cat: dict[str, list] = {}
+    for c in cands:
+        by_cat.setdefault(c[1], []).append(c)
+    mixed = []
+    while any(by_cat.values()):
+        for lst in by_cat.values():
+            if lst:
+                mixed.append(lst.pop(0))
+    cands = mixed[: cfg["http"]["max_deals_per_run"]]
     print(f"   {len(raw)} Deals gefunden, {len(cands)} passen in deine Kategorien")
 
     print("2) Marktwerte von eBay und Bewertung")

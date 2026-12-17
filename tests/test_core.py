@@ -102,3 +102,8 @@ def test_ki_to_valuation():
     assert v["median"] == 450 and v["confidence"] == 0.8 and v["days_to_sell"] == 3.0
     assert len(v["samples"]) == 1 and v["source"] == "ki"
     assert ki.to_valuation({"marktwert_eur": 100, "sicherheit": 0.1}, "u")["median"] is None
+
+
+def test_lego_set_with_comma():
+    assert matching.lego_set_number("LEGO Bluey: Blueys Familie (11217, 466 Teile) für 37,79€") == "11217"
+    assert matching.lego_set_number("LEGO Technic für 39,99 Euro") is None
