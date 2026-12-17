@@ -1,6 +1,400 @@
 {
- "stand": "2026-12-17T13:57:55Z",
+ "stand": "2026-12-17T14:13:06Z",
  "meldungen": [
+  {
+   "key": "9231c75fddb196:NVDA",
+   "ticker": "NVDA",
+   "titel": "Chinesische KI-Firmen wollen Speicherchip-Bestellungen bei Samsung und SK Hynix kürzen",
+   "titel_original": "Chinese AI companies seek to cut memory chip orders from Samsung, SK Hynix: report (BABA)",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWm51M05HS3k3V1g4RExCb3FVNTAyVk05WFJ0cVBsc0sxVTFXUlBoa0gyVlJNcTctZm9KNTAyV2JVV1FJb3pBaUVHaEt5OU1IQm1STXhleE15MUU2REs1eHVBdzdycy16OXNJemRmdnczRElMN1k2Zl9DNFJ5Y2xySjRQWFd6OEQ3ekJJRjNHeTVUYXZfZjh5M0xyVVF1MzcxbmJGZ3JBRlVvLVJlWnNmTkxlZHcxYTlzMUE?oc=5",
+   "quelle": "Seeking Alpha",
+   "zeit": "2026-12-17T14:08:34Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "china",
+    "nvidia-datacenter",
+    "samsung",
+    "sk-hynix"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "Laut Bericht wollen Alibaba, ByteDance und Tencent mehrjährige Verträge für DRAM- und NAND-Speicher bei Samsung und SK Hynix verkleinern. Die Meldung stammt aus einer Quelle mit Verweis auf BABA.",
+   "wirkung": "Weniger Nachfrage nach Speicher aus China könnte die Auslastung und Preise bei SK Hynix und Samsung belasten. Für Nvidia ist der Effekt indirekt, da HBM-Speicher für Rechenzentrum-GPUs von SK Hynix kommt; eine Verschiebung im Speichermarkt kann aber Kapazitäten und Preise beeinflussen. Die Tragweite ist unklar.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -1.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T14:12:07Z",
+   "reaktion": {
+    "start": 123.28,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "16754c0e4aedde:NBIS",
+   "ticker": "NBIS",
+   "titel": "CoreWeave steigt um 14,4 % auf Optimismus bei KI-Infrastruktur",
+   "titel_original": "CoreWeave Surges 14.4% on AI Infrastructure Optimism",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOeEprbTlvUkJMa05zU19vWFRPSDQ2U0hWc2IyM0ZERnNldUs2WVpqZFd1QTFjcHAzelBQZFphaV9wNFhDQmhfNTExTUp2TFc2ajhNUnJSOWlvME9YcU1YMEtCMzRYWk94b1hnMlpZQVNNUGdCVFh2SjBHMlQwVF9sVW5QZjVhVTl5OFBuazBmMlFtSFk2ZFBZ?oc=5",
+   "quelle": "TradingPedia",
+   "zeit": "2026-12-17T14:02:31Z",
+   "via": "coreweave",
+   "via_name": "CoreWeave",
+   "knoten": [
+    "coreweave",
+    "ki-boom",
+    "nebius-cloud"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Konkurrenz",
+   "zusammenfassung": "Der direkte Wettbewerber CoreWeave hat deutlich zugelegt, getragen von Optimismus rund um KI-Infrastruktur. Das zeigt eine positive Stimmung im Sektor der GPU-Clouds.",
+   "wirkung": "Steigende Konkurrenzkurse deuten meist auf eine freundliche Stimmung für KI-Cloud-Anbieter hin, das kann Nebius mitziehen. Gleichzeitig kann ein Sprung beim Konkurrenten auch Bewertungsvergleiche verschieben. Der Effekt ist vermutlich kurzlebig.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    2.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T14:12:18Z",
+   "reaktion": {
+    "start": 93.4,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "c630b44f4c32d5:IONQ",
+   "ticker": "IONQ",
+   "titel": "Quantum Machines wird erster Steuerungsanbieter für den IBM Quantum Falcon Chip im geplanten Elevate Quantum Testbed",
+   "titel_original": "Quantum Machines to be first control provider for IBM Quantum Falcon chip in planned Elevate Quantum open testbed",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPYjhESzVQYVR0ZEdYcFZtenQ4THJSc2RoYlN2aHBrTllzbnR6NldlN0M3d3JyS1FULXRoQ0hPYnVYUFo3Rm9Uenc0V3R4dHlKX0g5X3dqaHhEOERfMmRoUWlURl83R2JpZmNKUWs2aFByNS1YZ0pMRzdwLXNmWFNQRWlrb2pPY3VxT2FycXQzYTdWMnRxS3dJZm1CVFp3eHZ5WDd2MDcxc3dfT1gxbk1rQnBlZkR1MWhCMGdRSHJUMHgzRzJOcUZodVZMSVpodTB2T3BYR2lMR2hmRnAxclllSkNvZjBvWGZjd2I4?oc=5",
+   "quelle": "EIN News",
+   "zeit": "2026-12-17T14:00:00Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm",
+    "quanten-thema"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Konkurrenz",
+   "zusammenfassung": "Der Steuerungsspezialist Quantum Machines wird Teil eines offenen Quanten-Testbeds rund um IBMs Falcon-Chip. Es geht um Infrastruktur für Quantenhardware im Ökosystem.",
+   "wirkung": "Stärkt IBMs Position im Quanten-Ökosystem, was den Wettbewerbsdruck auf IonQ leicht erhöhen kann. Direkte Auswirkungen auf den IonQ-Kurs sind gering und die Wirkung ist ungewiss.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -0.5,
+    0.5
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T14:12:27Z",
+   "reaktion": {
+    "start": 29.97,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "c630b44f4c32d5:QBTS",
+   "ticker": "QBTS",
+   "titel": "Quantum Machines wird erster Steuerungsanbieter für IBM-Quantenchip Falcon im geplanten Elevate-Quantum-Testbed",
+   "titel_original": "Quantum Machines to be first control provider for IBM Quantum Falcon chip in planned Elevate Quantum open testbed",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPYjhESzVQYVR0ZEdYcFZtenQ4THJSc2RoYlN2aHBrTllzbnR6NldlN0M3d3JyS1FULXRoQ0hPYnVYUFo3Rm9Uenc0V3R4dHlKX0g5X3dqaHhEOERfMmRoUWlURl83R2JpZmNKUWs2aFByNS1YZ0pMRzdwLXNmWFNQRWlrb2pPY3VxT2FycXQzYTdWMnRxS3dJZm1CVFp3eHZ5WDd2MDcxc3dfT1gxbk1rQnBlZkR1MWhCMGdRSHJUMHgzRzJOcUZodVZMSVpodTB2T3BYR2lMR2hmRnAxclllSkNvZjBvWGZjd2I4?oc=5",
+   "quelle": "EIN News",
+   "zeit": "2026-12-17T14:00:00Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm",
+    "quanten-thema"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Konkurrenz",
+   "zusammenfassung": "Quantum Machines, ein Zulieferer für Quantenhardware-Steuerung, wird Partner beim IBM-Chip Falcon in einem geplanten offenen Testbed. Es geht um Infrastruktur im Umfeld von IBM.",
+   "wirkung": "Die Meldung stärkt das Ökosystem von IBM als Konkurrent im Quantencomputing und betrifft D-Wave nur indirekt über den Wettbewerb um Aufmerksamkeit und Fördermittel. Ein direkter Kursimpuls ist kaum zu erwarten, die Wirkung bleibt unsicher.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -0.5,
+    0.5
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T14:12:35Z",
+   "reaktion": {
+    "start": 8.69,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "c630b44f4c32d5:RGTI",
+   "ticker": "RGTI",
+   "titel": "Quantum Machines wird erster Steuerungsanbieter für IBM-Quantenchip Falcon im geplanten Elevate-Quantum-Testbed",
+   "titel_original": "Quantum Machines to be first control provider for IBM Quantum Falcon chip in planned Elevate Quantum open testbed",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPYjhESzVQYVR0ZEdYcFZtenQ4THJSc2RoYlN2aHBrTllzbnR6NldlN0M3d3JyS1FULXRoQ0hPYnVYUFo3Rm9Uenc0V3R4dHlKX0g5X3dqaHhEOERfMmRoUWlURl83R2JpZmNKUWs2aFByNS1YZ0pMRzdwLXNmWFNQRWlrb2pPY3VxT2FycXQzYTdWMnRxS3dJZm1CVFp3eHZ5WDd2MDcxc3dfT1gxbk1rQnBlZkR1MWhCMGdRSHJUMHgzRzJOcUZodVZMSVpodTB2T3BYR2lMR2hmRnAxclllSkNvZjBvWGZjd2I4?oc=5",
+   "quelle": "EIN News",
+   "zeit": "2026-12-17T14:00:00Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm",
+    "quanten-thema",
+    "rigetti-chips"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Konkurrenz",
+   "zusammenfassung": "IBM ist an einem offenen Testbed für Quantencomputing beteiligt, für das ein Zulieferer die Steuerungstechnik liefert. Es handelt sich um eine Projektankündigung ohne Finanzdaten.",
+   "wirkung": "Für Rigetti ist das eine Nachricht über einen Konkurrenten, die den Quantencomputing-Hype stützt und Aufmerksamkeit für den Sektor bringt. Ein direkter Umsatzeffekt ist nicht erkennbar, die Wirkung auf den Kurs dürfte gering und unsicher sein.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -1.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T14:12:44Z",
+   "reaktion": {
+    "start": 10.42,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "9effee1fda9ee0:AAPL",
+   "ticker": "AAPL",
+   "titel": "Apple Aktie: Strategischer Coup mit Micron – ab 2028 könnten sich die Milliarden auszahlen",
+   "titel_original": "Apple Aktie: Strategischer Coup mit Micron – ab 2028 könnten sich die Milliarden auszahlen",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaTN2dzZhX0JXSGUxXzloekdjWGlWSWJMOFA0anM2MnNKblh4OV8wY1g5N0pEcDlReG01UVRrNm9aNUtsMDFkdkRveVR1YkhCTzc3OGdReFNPR3VoNWM1TVRTR29lMExYZ0lNT2RacEc1WHNyZXRheWt6blROWWxQSm5iZTdGakM2RDB1ZWJ1MWcxTHE3NkVOSEFMSFRMRzVDaGlQNk9IbDNUcEFqbGc?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-17T13:59:11Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "apple-intelligence",
+    "iphone",
+    "mac"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "langfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "Ein Beitrag eines Finanzportals beschreibt Apples Milliardeninvestitionen in eine strategische Partnerschaft mit Micron, deren Nutzen laut Artikel ab 2028 eintreten soll. Der Text selbst liefert kaum belastbare Details.",
+   "wirkung": "Eine längerfristige Absicherung der Speicherversorgung könnte die Lieferkette stabilisieren und Margen schützen. Der Effekt ist aber spekulativ, da die konkreten Zahlen und Zeitpläne nicht verifiziert sind und Investitionen auch Kapital binden.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T14:11:56Z",
+   "reaktion": {
+    "start": 326.57,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "a38a159ec1550a:NVDA",
+   "ticker": "NVDA",
+   "titel": "Microsoft-Rechenzentrum: Schliengen und Neuenburg schließen sich kurzfristig der Klage an",
+   "titel_original": "Microsoft-Rechenzentrum: Schliengen und Neuenburg schließen sich der Klage kurzfristig an",
+   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOeUM4NkhOQy1YSVRDb2NTWTNxZV9IcUEwUUhfWEJRMG1Td011LU1VX2FfS2s3NVZuaEpLZzJERlktWmh5RGRQU1VXci0xeVZwcV9PR2lzUFRKREZyQkdnOUt0RER5eDd4bU4tVG5rajlRRnRrTDZJZVozZEk1MVJ5R0JYWVNIcmh3bmZsUFhyc3VyWVo5dWZ2T3NHRUItZTBtVWRiYlIyWW10VlFrbjNDVEZVcGF3TTlXdVotSUdUTDJISXdnRFRBMWtpRzZCY3dTQUJGUTdGRWVqNGJnWDRLSXluRnFBQzlFMTlqc3NRNlJfUHVrdFQxaTNFN28?oc=5",
+   "quelle": "Schwarzwälder Bote",
+   "zeit": "2026-12-17T13:58:38Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Recht",
+   "zusammenfassung": "Zwei Gemeinden im Schwarzwald schließen sich einer Klage gegen ein Microsoft-Rechenzentrum an. Es geht um ein lokales Bauprojekt.",
+   "wirkung": "Lokale Streitigkeiten um ein einzelnes Rechenzentrum haben nach allgemeiner Einschätzung nur geringen Einfluss auf den Kurs von Nvidia. Relevant wären allenfalls größere Verzögerungen bei Microsofts KI-Infrastruktur, was hier nicht erkennbar ist.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T14:12:07Z",
+   "reaktion": {
+    "start": 123.28,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "a38a159ec1550a:NBIS",
+   "ticker": "NBIS",
+   "titel": "Microsoft-Rechenzentrum: Schliengen und Neuenburg schließen sich der Klage kurzfristig an",
+   "titel_original": "Microsoft-Rechenzentrum: Schliengen und Neuenburg schließen sich der Klage kurzfristig an",
+   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOeUM4NkhOQy1YSVRDb2NTWTNxZV9IcUEwUUhfWEJRMG1Td011LU1VX2FfS2s3NVZuaEpLZzJERlktWmh5RGRQU1VXci0xeVZwcV9PR2lzUFRKREZyQkdnOUt0RER5eDd4bU4tVG5rajlRRnRrTDZJZVozZEk1MVJ5R0JYWVNIcmh3bmZsUFhyc3VyWVo5dWZ2T3NHRUItZTBtVWRiYlIyWW10VlFrbjNDVEZVcGF3TTlXdVotSUdUTDJISXdnRFRBMWtpRzZCY3dTQUJGUTdGRWVqNGJnWDRLSXluRnFBQzlFMTlqc3NRNlJfUHVrdFQxaTNFN28?oc=5",
+   "quelle": "Schwarzwälder Bote",
+   "zeit": "2026-12-17T13:58:38Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft",
+    "rz-ausbau"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Recht",
+   "zusammenfassung": "Kommunen im Umfeld eines Microsoft-Rechenzentrums schließen sich einer Klage an. Es geht um Rechenzentrumsprojekte in der Region.",
+   "wirkung": "Das Rechenzentrum gehört zu Microsoft, nicht direkt zu Nebius. Ein Rechtsstreit könnte Bauprojekte verzögern, was indirekt den Rechenzentrums-Ausbau der Kundenseite berührt. Die Auswirkung auf Nebius ist gering und unsicher.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -1.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T14:12:18Z",
+   "reaktion": {
+    "start": 93.4,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "d1a00947f168be:NVDA",
+   "ticker": "NVDA",
+   "titel": "Alibaba, ByteDance und Tencent drängen auf kürzere DRAM- und NAND-Verträge mit Samsung und SK Hynix",
+   "titel_original": "Information: Alibaba, ByteDance and Tencent Push to Shrink Multiyear DRAM, NAND Contracts With Samsung and SK Hynix",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNmRnWkh4Uk1EUHd3QmNUUml0RTR1SVhqcTREalJWUjRJSGNTamhzMHgtbUtDLWJXSG9xZ29ZZGthb1E3NGVscENmRW1mTVFUYmVGZlJDb3RZdWZnZlNMOEZMS0pIZHlYSXgwUWJKd3Q0N1BCZWEtbzF6X0k2bUY5bFF6RDZybTUzbXhwQjRmQmdqNk9sZlRNeHZlQUV6NDUxcEJfVGZn?oc=5",
+   "quelle": "AI Weekly",
+   "zeit": "2026-12-17T13:57:53Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "china",
+    "nvidia-datacenter",
+    "samsung",
+    "sk-hynix"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "Mehrere chinesische Technologiekonzerne wollen mehrjährige Speicherverträge bei Samsung und SK Hynix verkleinern. Die Quelle ist ein Newsletter ohne Primärnachweis.",
+   "wirkung": "Sollte sich das bestätigen, könnte der Speicherabsatz von SK Hynix und Samsung sinken, was Preise und Margen unter Druck setzt. Für Nvidia ist der Effekt mittelbar über die HBM-Versorgung. Die Glaubwürdigkeit der Quelle ist begrenzt, daher bleibt die Einschätzung unsicher.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -1.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T14:12:07Z",
+   "reaktion": {
+    "start": 123.28,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "9a8f0ce4293441:NBIS",
+   "ticker": "NBIS",
+   "titel": "Nebius vs. IREN: Ein 65-prozentiger KI-Cloud-Absturz zeigt, wer die Rechenengpass-Phase tatsächlich übersteht",
+   "titel_original": "Nebius vs. IREN: A 65% AI-Cloud Wipeout Exposes Who Actually Survives the Compute Crunch",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRWNGV2c1cHh5NFNielEwVWwxNDk4VFU1QTZ5TG9HQnNrS0lWTDZ2bWp0UDVkdV94T0NwTk1rMnB2OTNWdkY5c1BWbVVWWXM2aS1YbEsteVptTG40S2tlVVlyS1I3TG44OHFDeEw0eEVIM3ZKcjlnN044QnF0N05aOTBfT2haTEpRUmVrWmtibTdBbkZNUlQwSlBiel9HZlFIZFVXQ3ZQQjRielVwWEZGaHo1dUVEc0FRUkZnend5aFlPaVlCSW9XWA?oc=5",
+   "quelle": "24/7 Wall St.",
+   "zeit": "2026-12-17T13:57:00Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "iren",
+    "ki-boom",
+    "nebius-cloud"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 3,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Konkurrenz",
+   "zusammenfassung": "Ein Vergleichsartikel beschreibt einen Kurseinbruch von 65 % bei KI-Cloud-Anbietern und stellt Nebius und IREN gegenüber. Die Frage ist, welche Firmen den Rechenengpass überstehen.",
+   "wirkung": "Ein Vergleich mit einem starken Kursrückgang im Sektor kann Anleger verunsichern und Bewertungen unter Druck setzen. Ob Nebius besser oder schlechter dasteht, lässt der Artikel offen. Die Aussagekraft ist begrenzt, da der Titel eher meinungsbetont ist.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -4.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T14:12:18Z",
+   "reaktion": {
+    "start": 93.4,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "3e5092478f2f31:AAPL",
+   "ticker": "AAPL",
+   "titel": "Foxconn entlässt Mitarbeiter einer Tochtergesellschaft, da Nvidia-Chip-Schmuggelskandal sich ausweitet",
+   "titel_original": "Foxconn Fires Subsidiary Staff as Nvidia China Chip Smuggling Scandal Widens",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5xVENDN1V6VmJxUUNFcmwzMDdWWTU1WG1BMkl2WGRuMnM3V0xzV2lsTmhrc3JzT1dXMDQ2S1BuRmpRWTV5OGhYc0x3ZXRzN1RHUmo1Yng2M1BxbkItcTEwb2U1dTNFeXZ1a2tBX3NxMUNMQjhGekE?oc=5",
+   "quelle": "BigGo Finance",
+   "zeit": "2026-12-17T13:55:00Z",
+   "via": "foxconn",
+   "via_name": "Foxconn",
+   "knoten": [
+    "china",
+    "foxconn",
+    "iphone"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Zulieferer",
+   "zusammenfassung": "Im Zusammenhang mit einem Schmuggelskandal um Nvidia-Chips in China entlässt Foxconn Mitarbeiter einer Tochtergesellschaft. Der Skandal weitet sich laut Meldung aus.",
+   "wirkung": "Als wichtigster iPhone-Montagepartner könnte Foxconn durch Ermittlungen, Reputationsschäden oder verschärfte Exportkontrollen in Mitleidenschaft gezogen werden, was Lieferungen verzögern kann. Direkte Verbindungen zu Apple sind nicht erkennbar, die Unsicherheit bleibt aber hoch.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -2.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T14:11:56Z",
+   "reaktion": {
+    "start": 326.57,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "6252dae5a540f3:NVDA",
+   "ticker": "NVDA",
+   "titel": "NVIDIA-Aktie: Trump stellt China-Verkäufe weniger leistungsstarker Chips in Aussicht",
+   "titel_original": "NVIDIA Aktie: Trump stellt China-Verkäufe weniger leistungsstarker Chips in Aussicht",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQ01tb0tlalV2UnR0Y0Y1eWFBandtUFJTVy1pSEhQMFF4eGRQN01RUGpDRzBpa2p2X0ZoUlBZY1E4WWEzS1I1NXhKWkhPcFRaUnA1RHh5UEswNWlKeThhc2Y0eG1GYU5ZdmExbXB2WDQyenl3VGhZbl8zZW5leG1KTWdMVzMzcFdWYUZjbkszblJLRllhQ2IxZGRPUlhaRWhGemlPZTY5eXFDTjJNbFRhNTZRUXhNZw?oc=5",
+   "quelle": "Goldesel.de",
+   "zeit": "2026-12-17T13:54:15Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "china",
+    "exportverbot",
+    "geforce",
+    "nvidia-datacenter"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 4,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Politik",
+   "zusammenfassung": "US-Präsident Trump deutet an, dass Nvidia weniger leistungsstarke Chips nach China verkaufen dürfen könnte. Eine verbindliche Regelung liegt laut Meldung noch nicht vor.",
+   "wirkung": "Ein gelockerter Exportkurs würde den Zugang zum chinesischen Markt verbessern und Umsatzpotenzial eröffnen, was den Kurs stützen kann. Da es sich um eine Ankündigung handelt, ist die Umsetzung unsicher und die Erwartung könnte schnell wieder verfliegen.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    2.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T14:12:07Z",
+   "reaktion": {
+    "start": 123.28,
+    "seit": 0.0
+   }
+  },
   {
    "key": "92be82ebe53551:NVDA",
    "ticker": "NVDA",
@@ -62,6 +456,39 @@
    "gefunden": "2026-12-17T13:56:56Z",
    "reaktion": {
     "start": 123.28,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "e14f87cfe94f9a:AAPL",
+   "ticker": "AAPL",
+   "titel": "Nvidia-Chips aus einer Foxconn-Fabrik gestohlen? Mitarbeiter entlassen, Polizei greift ein",
+   "titel_original": "Nvidia Chips Stolen From A Foxconn Factory? Staff Sacked As Police Step In",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONDNPUGlNaGFkbW5nRXNsYjhvSDVKV0pqaUR2bFdtQ1JBLU9ZX0d4Um52dFhMLUZTVVhYMEJVVUxDdGY0SHlpcXlCOEtNU0dIcUxCT0NQSXVSRFZkSDhBUTIyRzhyVVB0QjRQQjh6N1E4UUZVSl85dlpHRGF4bDI3QUc0YlgzOUZRSVFmV0ZwV1BpZUwyTjI4WEozanEzYW1hb2MxdHFRWDZ4MG9Jal81dC1BOWN5UQ?oc=5",
+   "quelle": "NDTV Profit",
+   "zeit": "2026-12-17T13:46:57Z",
+   "via": "foxconn",
+   "via_name": "Foxconn",
+   "knoten": [
+    "china",
+    "foxconn",
+    "iphone"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Zulieferer",
+   "zusammenfassung": "Berichte legen nahe, dass Nvidia-Chips aus einer Foxconn-Fabrik entwendet wurden; Mitarbeiter wurden entlassen und die Polizei ist eingeschaltet. Es handelt sich um dieselbe Affäre wie in der Parallelmeldung.",
+   "wirkung": "Ein Diebstahl- oder Sicherheitsproblem in einem Foxconn-Werk kann Produktionsabläufe und das Vertrauen in den Montagepartner belasten. Für Apple dürfte der direkte Effekt gering sein, sofern die Produktion nicht unterbrochen wird.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -2.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T14:11:56Z",
+   "reaktion": {
+    "start": 326.57,
     "seit": 0.0
    }
   },
@@ -1222,7 +1649,8 @@
    "gefunden": "2026-12-17T13:26:52Z",
    "reaktion": {
     "start": 326.57,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -1253,7 +1681,8 @@
    "gefunden": "2026-12-17T13:26:52Z",
    "reaktion": {
     "start": 326.57,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -1286,6 +1715,41 @@
    "gefunden": "2026-12-17T13:27:23Z",
    "reaktion": {
     "start": 29.97,
+    "seit": 0.0,
+    "1h": null
+   }
+  },
+  {
+   "key": "6c9902cf5fadcc:AAPL",
+   "ticker": "AAPL",
+   "titel": "TSMC bestätigt 2-nm-Fabrik in Texas für 22,6 Mrd. USD, doch eigene Unterlagen nennen erste Chips erst 2031",
+   "titel_original": "TSMC Confirms a $22.6 Billion 2nm Fab in Texas, but Its Own Filing Puts First Chips in 2031",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUUMyUHh3dUotX0NZU1JHc21oTEMta2hPWlpwLVpXUm4ySzMyR1k5dkVYcmJtV0tJNGd5YUliYXd2ZGdJcnFLWkNVZ3pJQVRmOEhiTkEtektHNkltcmhiOEE2X0Y2WjJyN3lzTHhuaWozTGhRcWU5VVRFNzc2d0FwalN3UzIwclp3c0NqN2ZxQ1AyT0lJYWk3WDhWZmtPWFJKVGh2eGFPZEcwNE51dm16MFpZcUJLR0pu?oc=5",
+   "quelle": "Hardware Busters",
+   "zeit": "2026-12-17T13:09:13Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "iphone",
+    "mac",
+    "tsmc"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 2,
+   "zeitraum": "langfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "TSMC bestätigt eine Investition von 22,6 Milliarden Dollar in eine 2-nm-Fabrik in Texas. Laut Einreichungen des Unternehmens könnten die ersten Chips aber erst 2031 produziert werden.",
+   "wirkung": "Die US-Fertigung moderner Chips stärkt langfristig die Unabhängigkeit von Apples Hauptzulieferer, hat aber für die kommenden Jahre kaum Einfluss auf die Versorgung. Der späte Zeitplan macht den Nutzen für die Aktie gering und unsicher.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T14:11:56Z",
+   "reaktion": {
+    "start": 326.57,
+    "1h": null,
     "seit": 0.0
    }
   },
@@ -1318,7 +1782,8 @@
    "gefunden": "2026-12-17T13:27:04Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -1350,7 +1815,8 @@
    "gefunden": "2026-12-17T13:27:15Z",
    "reaktion": {
     "start": 93.4,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -1382,7 +1848,8 @@
    "gefunden": "2026-12-17T13:27:04Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -1415,7 +1882,8 @@
    "gefunden": "2026-12-17T13:13:07Z",
    "reaktion": {
     "start": 93.4,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -1446,7 +1914,8 @@
    "gefunden": "2026-12-17T13:12:44Z",
    "reaktion": {
     "start": 326.57,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -1478,7 +1947,8 @@
    "gefunden": "2026-12-17T13:12:44Z",
    "reaktion": {
     "start": 326.57,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -1509,7 +1979,8 @@
    "gefunden": "2026-12-17T13:13:07Z",
    "reaktion": {
     "start": 93.4,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -1542,7 +2013,8 @@
    "gefunden": "2026-12-17T13:13:17Z",
    "reaktion": {
     "start": 29.97,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -1573,7 +2045,8 @@
    "gefunden": "2026-12-17T13:12:56Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -1604,7 +2077,8 @@
    "gefunden": "2026-12-17T13:12:56Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -1637,7 +2111,8 @@
    "gefunden": "2026-12-17T13:27:04Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -1669,7 +2144,8 @@
    "gefunden": "2026-12-17T13:27:04Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -1701,7 +2177,8 @@
    "gefunden": "2026-12-17T13:27:15Z",
    "reaktion": {
     "start": 93.4,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -2537,6 +3014,38 @@
     "start": 123.28,
     "seit": 0.0,
     "1h": null
+   }
+  },
+  {
+   "key": "12d229085ad43f:NBIS",
+   "ticker": "NBIS",
+   "titel": "Microsoft-365-Ausfall lässt Nutzer bei der Anmeldung scheitern",
+   "titel_original": "Microsoft 365 outage leaves users struggling to sign in",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9OSUVSYm1kV1lqeUk1cHZYTjJmbE85M0JmVHBZZWNwNkhXVG51U3ZpZmQ1bGswdHJhYUJYalBuSkwwQ0pmazNhcDBBNzVkN0VOZ0FYcThlQWlKWWlESk1ma0JyemJQdTgtc3dmcHVXVy1pWEplcWZXVHlROHU?oc=5",
+   "quelle": "Kursiv Media Узбекистан",
+   "zeit": "2026-12-17T12:29:29Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "Ein Störfall bei Microsoft 365 verhindert Anmeldungen für Nutzer. Es handelt sich um eine Betriebsstörung.",
+   "wirkung": "Ein kurzer Dienstausfall bei Microsoft hat für Nebius kaum Relevanz. Nur bei längeren Ausfällen oder Reputationsschäden wäre ein indirekter Effekt denkbar.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T14:12:18Z",
+   "reaktion": {
+    "start": 93.4,
+    "1h": null,
+    "seit": 0.0
    }
   },
   {
@@ -3949,6 +4458,38 @@
     "start": 8.69,
     "seit": 0.0,
     "1h": null
+   }
+  },
+  {
+   "key": "8970464011b4d6:NBIS",
+   "ticker": "NBIS",
+   "titel": "Microsoft untersucht Anmeldeprobleme bei Microsoft-365-Anwendungen",
+   "titel_original": "Microsoft untersucht Probleme bei der Anmeldung, die Microsoft-365-Anwendungen betreffen",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOYldKZk9fZVlGRHRyaEhjSlNqYVd1XzBvZWdOYXVkTkdDeHUzcWRpTkVWT0owcHE1bHBUR09NZjhqek5uYTRzekVDN2N0R0pIWk5teGhmNUdpZEl3dUROeFNqS3VsZjFCS0hQMXZxRDJQbU1fNjlpLXA1bHpzcDNEODJjd09xS1ZseU5ROW9nS21LZURsM1ZhRENpMm5oTVZhZk03N2lnYjNVclJVS0Q3VWJ2MHg0c2JwTjJSa0tjanI2ZDZhNDBRbUJwV2w3TU9FWnlhMXA1TlhlZ2xINnJLZGRyWWV3TU1X?oc=5",
+   "quelle": "MarketScreener Schweiz",
+   "zeit": "2026-12-17T11:27:35Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "Microsoft untersucht Probleme bei der Anmeldung in Microsoft-365-Anwendungen. Es ist dieselbe Störung wie in der parallelen Meldung.",
+   "wirkung": "Wie beim Ausfall bleibt die Wirkung auf Nebius gering, solange das Problem kurz ist. Das Kundenverhältnis zu Microsoft bleibt davon unberührt.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T14:12:18Z",
+   "reaktion": {
+    "start": 93.4,
+    "1h": null,
+    "seit": 0.0
    }
   },
   {
@@ -6617,6 +7158,40 @@
    }
   },
   {
+   "key": "f1af00d71b59a2:AAPL",
+   "ticker": "AAPL",
+   "titel": "Warum die TSMC-Aktie heute deutlich zulegt",
+   "titel_original": "Warum die TSMC-Aktie heute deutlich zulegt",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObjhFWTcyQ3F1RWpuYUxvTGtHV09OQzBKY1dEUVc0Ykw0ZTRzNnNhYmEyYTdCNE5yejBUNGRPbnk3QUxmdXlNTzhwbkpGeU5ZTmhwckRDQ3c2dmk5S2lFc0l3OERzWFJoUGx1ajdWdWxZMEFvLU83blFlWlhKWGpZbm55dG9sNFlkOXNCU1hzSm12c282R2VKY2Q2V01zZXItNFhwUA?oc=5",
+   "quelle": "Investing.com Deutsch",
+   "zeit": "2026-12-17T06:51:00Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "iphone",
+    "mac",
+    "tsmc"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Die TSMC-Aktie legt am Tag der Meldung deutlich zu. Die Meldung erklärt den Anstieg mit Entwicklungen rund um Chipnachfrage.",
+   "wirkung": "Ein stärkerer TSMC-Kurs spiegelt meist eine gute Nachfrageerwartung nach Chips wider, was Apples Fertigungspartner stützt. Für Apple selbst ist der Effekt indirekt und begrenzt.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T14:11:56Z",
+   "reaktion": {
+    "start": 326.57,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
    "key": "16aefe37eb288f:IONQ",
    "ticker": "IONQ",
    "titel": "IBM entlässt 230 Mitarbeiter in 10-Minuten-Meeting, Arbeit soll nach Indien wandern",
@@ -6644,6 +7219,40 @@
    "gefunden": "2026-12-17T08:12:06Z",
    "reaktion": {
     "start": 29.97,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "59c14ae10c8ff1:AAPL",
+   "ticker": "AAPL",
+   "titel": "Nvidia-Chip-Deal: Profiteure sind TSMC, SK Hynix und Speicherlieferanten",
+   "titel_original": "Nvidia chip deal beneficiaries: TSMC, SK Hynix and memory suppliers",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcDJQa3hZMFRYbXVPS3VtSDh4VkxpWWkxZmh5ZGIwc1VLb05tbDhhTHF6VXVYQkFBSXVFTmhnUHdvUjlXVkxCQ1NuQmFSRlRUbHpOSFRYcm9BTWVEV2tZUnMwcURQb3FSR2V3OHZVWmNNMmxnd09WQmVtakRnU0g5YURIUHZWTS1zN1ZDMXZrS1Bjc0FTZFVfZVNxV0doampfcVZ2dnZFUjVCU1p3SjIzQWNSTGIzaWRvZjZFaTNpVkExb3YwMlE?oc=5",
+   "quelle": "Investing.com",
+   "zeit": "2026-12-17T06:46:10Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "iphone",
+    "mac",
+    "tsmc"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Ein Nvidia-Geschäft wird als Gewinn für TSMC, SK Hynix und Speicherhersteller eingeschätzt. Die Meldung betrifft die Zulieferkette der KI-Chips.",
+   "wirkung": "Eine hohe Nachfrage nach KI-Chips kann Kapazitäten bei TSMC und Speicherpreise beeinflussen, was Apple als Abnehmer je nach Verträgen indirekt betrifft. Der Effekt auf Apple bleibt unsicher und eher gering.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T14:11:56Z",
+   "reaktion": {
+    "start": 326.57,
     "1h": null,
     "seit": 0.0
    }
@@ -6744,6 +7353,40 @@
    "gefunden": "2026-12-17T12:42:12Z",
    "reaktion": {
     "start": 8.69,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "b442da3cf252e4:AAPL",
+   "ticker": "AAPL",
+   "titel": "Micron Technology Aktie: Neue Apple-Verträge, Werk wird ausgebaut",
+   "titel_original": "Micron Technology Aktie: Neue Apple-Verträge, Werk wird ausgebaut",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNV0NzX0hmS2J2TDQ4aXJZcTFzcE50bnI2XzZIRmVBUzlvZ2ZvOUZoYmExeXBfeG9tdnlOTFRSNzV3OVJ0YnhWRjJlTWxpOWhsd0lZemR4MW5vbkM2R3JtYjNqQ3J4aURkSVBsSjlrVGtYcGtCZVFydnd1dkZvWDBObHExcVpXNEFDRXZPUWRvaVNaMVZBc1c3TDlGV2g3Um94b00yU2Z3SVcyZjFkR0t6SUxEM3pSOEk?oc=5",
+   "quelle": "Börse Express",
+   "zeit": "2026-12-17T06:32:08Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "apple-intelligence",
+    "iphone",
+    "mac"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 3,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Auftrag",
+   "zusammenfassung": "Micron meldet neue Verträge mit Apple und den Ausbau eines Werks. Die Meldung deutet auf eine engere Lieferbeziehung bei Speicherchips hin.",
+   "wirkung": "Neue Verträge und mehr Fertigungskapazität bei einem Speicherlieferanten können die Versorgung sichern und die Kosten für Apple planbarer machen, was die Margen stützen kann. Konkrete Volumina und Preise sind unbekannt, daher bleibt der Effekt unsicher.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    2.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T14:11:56Z",
+   "reaktion": {
+    "start": 326.57,
     "1h": null,
     "seit": 0.0
    }
@@ -11565,6 +12208,39 @@
    }
   },
   {
+   "key": "b66b6ba493f9ef:RGTI",
+   "ticker": "RGTI",
+   "titel": "B. Riley bestätigt Kaufempfehlung für Rigetti und senkt Kursziel auf 25 $",
+   "titel_original": "B. Riley maintains Buy on Rigetti, lowers price target to $25",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUm1obHo3NG03TjN3U0hzaXVIVHZNWEx1OVg2UmVJYy13UHJDZFA1UU5ra283cWNiQjVJd3dnWWtiX0R0QS1LZjRDUmNzdGdkYWhyMXVRUno0ck9QOTV5VWN2UWpMOUF4c0hVa1cyNjRrNEVrTU5uMlZmcm1ScVNmQ2dra01XUTRZV3dmaWlHNkZKc01JcVVPVFYwRXNSbkhERVJWYWtUZWprQTRvSlE?oc=5",
+   "quelle": "scanx.trade",
+   "zeit": "2026-12-16T16:03:41Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "quanten-thema",
+    "rigetti-chips"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Die Analysten von B. Riley behalten ihre Kaufempfehlung bei, reduzieren aber das Kursziel auf 25 Dollar. Die Senkung signalisiert, dass die Erwartungen an die Aktie gedämpft wurden.",
+   "wirkung": "Eine Kaufempfehlung stützt das Vertrauen, die Kurszielsenkung wirkt dagegen belastend, sodass die Nettowirkung unklar ist. Ob das neue Ziel über oder unter dem aktuellen Kurs liegt, ist aus der Meldung nicht erkennbar. Die Reaktion dürfte moderat ausfallen.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -4.0,
+    2.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T14:12:44Z",
+   "reaktion": {
+    "start": 10.155,
+    "1h": 0.54,
+    "seit": 2.61
+   }
+  },
+  {
    "key": "a5b12c3ddc87c2:RGTI",
    "ticker": "RGTI",
    "titel": "Quantencomputing mit KI-Turbo: Wie IBM, Nvidia und Co. die Zukunft bauen",
@@ -12022,7 +12698,8 @@
    "reaktion": {
     "start": 29.775,
     "1h": -0.42,
-    "seit": 0.65
+    "seit": 0.65,
+    "1d": null
    }
   },
   {
