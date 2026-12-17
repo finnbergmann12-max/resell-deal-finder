@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-17T12:13:23+00:00",
- "runs": 4,
+ "updated": "2026-12-17T12:17:55+00:00",
+ "runs": 5,
  "deals": [
   {
    "id": "2896792",
@@ -25,78 +25,419 @@
     "name": "LEGO 75406"
    },
    "valuation": {
+    "source": "ki",
+    "basis": "KI-Schätzung mit Websuche",
     "n": 0,
-    "median": null,
-    "confidence": 0.0,
-    "note": "eBay-API-Zugang fehlt (Secrets EBAY_CLIENT_ID/SECRET)",
+    "median": 85.0,
+    "p25": 70.0,
+    "p75": 100.0,
+    "lowest": null,
+    "cv": 0.131,
+    "trend": 0.0,
+    "sold_total": null,
+    "sold_per_30d": 0.0,
+    "days_to_sell": 120.0,
+    "confidence": 0.2,
+    "active": null,
+    "reason": "Die Websuche war nicht verfügbar, daher gibt es keine verifizierten eBay- oder Preisvergleichsdaten; der Wert ist eine grobe Schätzung aus dem früheren UVP des Sets 75406 (ca. 100 €) abzüglich Abschlag für Neuware und Bundle-Preis. Vor einem Kauf bitte aktuelle eBay-Verkäufe (Neu, verkauft) prüfen.",
+    "product_name": "LEGO Star Wars Bundle: Kylo Rens Kommandoshuttle (75406) + BrickHeadz Luke Skywalker (40795)",
+    "samples": [],
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+75406&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006"
    },
-   "seen_at": 1797509592,
-   "status": "kein_marktwert"
+   "seen_at": 1797509619,
+   "resale": 85.0,
+   "resale_range": [
+    70.0,
+    100.0
+   ],
+   "days_to_sell": 120.0,
+   "calibration": {
+    "price_factor": 1.0,
+    "days_factor": 1.0
+   },
+   "channels": {
+    "ebay": {
+     "label": "eBay (gewerblich)",
+     "sale": 85.0,
+     "fees": 9.7,
+     "profit": 15.72,
+     "roi_pct": 27.1
+    },
+    "kleinanzeigen": {
+     "label": "Kleinanzeigen",
+     "sale": 79.05,
+     "fees": 0.0,
+     "profit": 20.97,
+     "roi_pct": 36.1
+    }
+   },
+   "best_channel": "kleinanzeigen",
+   "risk": {
+    "score": 63,
+    "label": "hoch",
+    "parts": {
+     "daten": 0.8,
+     "streuung": 0.37,
+     "liquiditaet": 1,
+     "puffer": 0.18,
+     "storno": 0.0,
+     "markt": 0.25
+    },
+    "reasons": [
+     "wenig Vergleichsdaten (0 passende Verkäufe)",
+     "Verkauf dauert eher lange (~120 Tage)",
+     "Marktwert ist eine KI-Schätzung, kurz die eBay-Verkäufe prüfen"
+    ],
+    "storno_p": 0.0
+   },
+   "success_p": 0.56,
+   "success_source": "Schätzung aus Risiko",
+   "expected_profit": 11.72,
+   "qualifies": false,
+   "status": "ok",
+   "shop_url_resolved": "https://www.lego.com/de-de/product/kylo-rens-command-shuttle-75406?CMP=AFC-AffiliateDE-KQ6bJ8shQ6c-3192821-1536590-10",
+   "checkout": {
+    "url": "https://www.lego.com/de-de/product/kylo-rens-command-shuttle-75406?CMP=AFC-AffiliateDE-KQ6bJ8shQ6c-3192821-1536590-10",
+    "type": "product",
+    "label": "Zum Angebot im Shop"
+   },
+   "alerted": false,
+   "history": [
+    [
+     "2026-12-17",
+     85.0,
+     0
+    ]
+   ]
   },
   {
-   "id": "2896726",
-   "title": "LEGO Creator 3-in-1 - Ritterburg im Mittelalter (31168) für 76,49 Euro [Amazon/myMediaMarkt oder mySaturn-Clubmitgliedschaft]",
+   "id": "2896411",
+   "title": "Otto (UP+) Lego Botanicals Dunkles Blumengesteck 11513",
    "category": "lego",
    "category_label": "LEGO",
-   "merchant": "Amazon",
-   "price": 76.49,
+   "merchant": "OTTO",
+   "price": 35.99,
    "list_price": null,
-   "deal_url": "https://www.mydealz.de/deals/lego-creator-3-in-1-ritterburg-im-mittelalter-31168-fur-7649-euro-amazonmymediamarkt-oder-mysaturn-clubmitgliedschaft-2896726?utm_source=rss&utm_medium=rss&utm_campaign=group-lego&utm_content=lego-creator-3-in-1-ritterburg-im-mittelalter-31168-fur-7649-euro-amazonmymediamarkt-oder-mysaturn-clubmitgliedschaft-2896726",
-   "shop_url": "https://www.mydealz.de/visit/threadmain/2896726",
+   "deal_url": "https://www.mydealz.de/deals/otto-up-lego-botanicals-dunkles-blumengesteck-11513-2896411?utm_source=rss&utm_medium=rss&utm_campaign=group-lego&utm_content=otto-up-lego-botanicals-dunkles-blumengesteck-11513-2896411",
+   "shop_url": "https://www.mydealz.de/visit/threadmain/2896411",
    "image": "",
    "temperature": 0.0,
    "published": 0,
    "product": {
-    "key": "lego-31168",
-    "query": "lego 31168",
+    "key": "lego-11513",
+    "query": "lego 11513",
     "core": [
-     "31168"
+     "11513"
     ],
     "strict": true,
-    "name": "LEGO 31168"
+    "name": "LEGO 11513"
    },
    "valuation": {
-    "n": 0,
-    "median": null,
-    "confidence": 0.0,
-    "note": "eBay-API-Zugang fehlt (Secrets EBAY_CLIENT_ID/SECRET)",
-    "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+31168&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006"
+    "source": "ki",
+    "basis": "KI-Schätzung mit Websuche",
+    "n": 2,
+    "median": 52.0,
+    "p25": 45.0,
+    "p75": 60.0,
+    "lowest": null,
+    "cv": 0.107,
+    "trend": 0.0,
+    "sold_total": null,
+    "sold_per_30d": 20.0,
+    "days_to_sell": 4.5,
+    "confidence": 0.35,
+    "active": null,
+    "reason": "Ein gewerblicher eBay.de-Neuangebot verlangt 59,80 € inkl. MwSt. bei 29 bereits verkauften Exemplaren, und Brickowl listet das Set ab etwa 54 USD (gebraucht/komplett). Der Marktwert von 52 € ist eine Schätzung unter dem eBay-Angebotspreis, da ich keinen aktuellen Handelspreis und keine bestätigten Verkaufspreise für Neuware gefunden habe, und der Deal-Preis von 35,99 € liegt deutlich darunter.",
+    "product_name": "LEGO Botanicals 11513 Dunkles Blumengesteck (Dark Flower Arrangement, 562 Teile, Neuheit 2026)",
+    "samples": [
+     {
+      "t": "https://www.ebay.de/itm/336723798576",
+      "u": "https://www.ebay.de/itm/336723798576"
+     },
+     {
+      "t": "https://www.brickowl.com/catalog/lego-dark-flower-arrangement-set-11513",
+      "u": "https://www.brickowl.com/catalog/lego-dark-flower-arrangement-set-11513"
+     }
+    ],
+    "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+11513&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006"
    },
-   "seen_at": 1797509592,
-   "status": "kein_marktwert"
+   "seen_at": 1797509619,
+   "resale": 52.0,
+   "resale_range": [
+    45.0,
+    60.0
+   ],
+   "days_to_sell": 4.5,
+   "calibration": {
+    "price_factor": 1.0,
+    "days_factor": 1.0
+   },
+   "channels": {
+    "ebay": {
+     "label": "eBay (gewerblich)",
+     "sale": 52.0,
+     "fees": 6.07,
+     "profit": 8.44,
+     "roi_pct": 23.5
+    },
+    "kleinanzeigen": {
+     "label": "Kleinanzeigen",
+     "sale": 48.36,
+     "fees": 0.0,
+     "profit": 12.37,
+     "roi_pct": 34.4
+    }
+   },
+   "best_channel": "kleinanzeigen",
+   "risk": {
+    "score": 35,
+    "label": "mittel",
+    "parts": {
+     "daten": 0.65,
+     "streuung": 0.31,
+     "liquiditaet": 0.05,
+     "puffer": 0.21,
+     "storno": 0.0,
+     "markt": 0.25
+    },
+    "reasons": [
+     "wenig Vergleichsdaten (2 passende Verkäufe)",
+     "Marktwert ist eine KI-Schätzung, kurz die eBay-Verkäufe prüfen"
+    ],
+    "storno_p": 0.0
+   },
+   "success_p": 0.76,
+   "success_source": "Schätzung aus Risiko",
+   "expected_profit": 9.34,
+   "qualifies": false,
+   "status": "ok",
+   "shop_url_resolved": "https://www.otto.de/p/dunkles-blumengesteck-11513-lego-botanicals-konstruktionsspielsteine-562-st-made-in-europe-C2079370132/#ech=29956871",
+   "checkout": {
+    "url": "https://www.otto.de/p/dunkles-blumengesteck-11513-lego-botanicals-konstruktionsspielsteine-562-st-made-in-europe-C2079370132/#ech=29956871",
+    "type": "product",
+    "label": "Zum Angebot im Shop"
+   },
+   "alerted": false,
+   "history": [
+    [
+     "2026-12-17",
+     52.0,
+     2
+    ]
+   ]
   },
   {
-   "id": "2896721",
-   "title": "LEGO Creator 3-in-1 - Legendäres Piratenschiff (31387) für 59,49 Euro [Amazon/myMediaMarkt oder mySaturn-Clubmitgliedschaft]",
+   "id": "2896584",
+   "title": "LEGO City 60505 Kombinationsset (Flugzeug, Wartungsfahrzeug & Luftkissenboot, 990 Teile) für 42,63€ Amazon Prime",
    "category": "lego",
    "category_label": "LEGO",
    "merchant": "Amazon",
-   "price": 59.49,
+   "price": 42.63,
    "list_price": null,
-   "deal_url": "https://www.mydealz.de/deals/lego-creator-3-in-1-legendares-piratenschiff-31387-fur-5949-euro-amazonmymediamarkt-oder-mysaturn-clubmitgliedschaft-2896721?utm_source=rss&utm_medium=rss&utm_campaign=group-lego&utm_content=lego-creator-3-in-1-legendares-piratenschiff-31387-fur-5949-euro-amazonmymediamarkt-oder-mysaturn-clubmitgliedschaft-2896721",
-   "shop_url": "https://www.mydealz.de/visit/threadmain/2896721",
+   "deal_url": "https://www.mydealz.de/deals/lego-city-60505-kombinationsset-flugzeug-wartungsfahrzeug-luftkissenboot-990-teile-fur-4263eur-amazon-prime-2896584?utm_source=rss&utm_medium=rss&utm_campaign=group-lego&utm_content=lego-city-60505-kombinationsset-flugzeug-wartungsfahrzeug-luftkissenboot-990-teile-fur-4263eur-amazon-prime-2896584",
+   "shop_url": "https://www.mydealz.de/visit/threadmain/2896584",
    "image": "",
    "temperature": 0.0,
    "published": 0,
    "product": {
-    "key": "lego-31387",
-    "query": "lego 31387",
+    "key": "lego-60505",
+    "query": "lego 60505",
     "core": [
-     "31387"
+     "60505"
     ],
     "strict": true,
-    "name": "LEGO 31387"
+    "name": "LEGO 60505"
    },
    "valuation": {
+    "source": "ki",
+    "basis": "KI-Schätzung mit Websuche",
     "n": 0,
-    "median": null,
-    "confidence": 0.0,
-    "note": "eBay-API-Zugang fehlt (Secrets EBAY_CLIENT_ID/SECRET)",
-    "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+31387&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006"
+    "median": 45.0,
+    "p25": 38.0,
+    "p75": 55.0,
+    "lowest": null,
+    "cv": 0.14,
+    "trend": 0.0,
+    "sold_total": null,
+    "sold_per_30d": 0.0,
+    "days_to_sell": 120.0,
+    "confidence": 0.2,
+    "active": null,
+    "reason": "Die Websuche war durch das Nutzungslimit blockiert, daher liegen keine verifizierten eBay-Verkaufspreise oder aktuellen Handelspreise vor. Der Wert von 45 € ist nur eine grobe Orientierung am Deal-Preis von 42,63 € und einer vorsichtigen Annahme, bitte vor dem Ankauf auf eBay.de (verkauft, Neu) prüfen.",
+    "product_name": "LEGO City 60505 Kombinationsset (Flugzeug, Wartungsfahrzeug & Luftkissenboot, 990 Teile)",
+    "samples": [],
+    "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+60505&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006"
    },
-   "seen_at": 1797509592,
-   "status": "kein_marktwert"
+   "seen_at": 1797509619,
+   "resale": 45.0,
+   "resale_range": [
+    38.0,
+    55.0
+   ],
+   "days_to_sell": 120.0,
+   "calibration": {
+    "price_factor": 1.0,
+    "days_factor": 1.0
+   },
+   "channels": {
+    "ebay": {
+     "label": "eBay (gewerblich)",
+     "sale": 45.0,
+     "fees": 5.3,
+     "profit": -4.43,
+     "roi_pct": -10.4
+    },
+    "kleinanzeigen": {
+     "label": "Kleinanzeigen",
+     "sale": 41.85,
+     "fees": 0.0,
+     "profit": -0.78,
+     "roi_pct": -1.8
+    }
+   },
+   "best_channel": "kleinanzeigen",
+   "risk": {
+    "score": 80,
+    "label": "hoch",
+    "parts": {
+     "daten": 0.8,
+     "streuung": 0.4,
+     "liquiditaet": 1,
+     "puffer": 1.0,
+     "storno": 0.0,
+     "markt": 0.25
+    },
+    "reasons": [
+     "wenig Vergleichsdaten (0 passende Verkäufe)",
+     "Verkauf dauert eher lange (~120 Tage)",
+     "kleiner Puffer: Marktpreis darf nur 0 % fallen",
+     "Marktwert ist eine KI-Schätzung, kurz die eBay-Verkäufe prüfen"
+    ],
+    "storno_p": 0.0
+   },
+   "success_p": 0.44,
+   "success_source": "Schätzung aus Risiko",
+   "expected_profit": -0.34,
+   "qualifies": false,
+   "status": "ok",
+   "history": [
+    [
+     "2026-12-17",
+     45.0,
+     0
+    ]
+   ]
+  },
+  {
+   "id": "2896374",
+   "title": "LEGO Jurassic World 77985 Dinosaurier-Fossilien: Triceratops (1.154 Teile) für 65,69€ (OTTO UP Basic)",
+   "category": "lego",
+   "category_label": "LEGO",
+   "merchant": "OTTO",
+   "price": 65.69,
+   "list_price": null,
+   "deal_url": "https://www.mydealz.de/deals/lego-jurassic-world-77985-dinosaurier-fossilien-triceratops-1154-teile-fur-6299eur-otto-2896374?utm_source=rss&utm_medium=rss&utm_campaign=group-lego&utm_content=lego-jurassic-world-77985-dinosaurier-fossilien-triceratops-1154-teile-fur-6299eur-otto-2896374",
+   "shop_url": "https://www.mydealz.de/visit/threadmain/2896374",
+   "image": "",
+   "temperature": 0.0,
+   "published": 0,
+   "product": {
+    "key": "lego-77985",
+    "query": "lego 77985",
+    "core": [
+     "77985"
+    ],
+    "strict": true,
+    "name": "LEGO 77985"
+   },
+   "valuation": {
+    "source": "ki",
+    "basis": "KI-Schätzung mit Websuche",
+    "n": 2,
+    "median": 68.0,
+    "p25": 62.0,
+    "p75": 75.0,
+    "lowest": null,
+    "cv": 0.071,
+    "trend": -0.1,
+    "sold_total": null,
+    "sold_per_30d": 0.0,
+    "days_to_sell": 120.0,
+    "confidence": 0.5,
+    "active": null,
+    "reason": "Geizhals listet den Neupreis ab 69,99 € (52 Angebote, teils bis 104,95 €), der günstigste Handelspreis ist also die Obergrenze für schnelle Verkäufe, und der Deal-Preis von 65,69 € liegt darunter. Der eBay-Treffer ist ein gebrauchtes US-Exemplar für 84,99 USD und nur eingeschränkt vergleichbar; verlässliche Zahlen zu verkauften Neuware-Angeboten auf eBay.de habe ich nicht gefunden, daher bleibt di",
+    "product_name": "LEGO Jurassic World 77985 Dinosaurier-Fossilien: Triceratops (1.154 Teile), neu und originalverpackt",
+    "samples": [
+     {
+      "t": "https://geizhals.de/lego-jurassic-world-dinosaurier-fossilien-triceratops-77985-a3780434.html",
+      "u": "https://geizhals.de/lego-jurassic-world-dinosaurier-fossilien-triceratops-77985-a3780434.html"
+     },
+     {
+      "t": "https://www.ebay.com/itm/298610280320",
+      "u": "https://www.ebay.com/itm/298610280320"
+     }
+    ],
+    "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+77985&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006"
+   },
+   "seen_at": 1797509619,
+   "resale": 68.0,
+   "resale_range": [
+    62.0,
+    75.0
+   ],
+   "days_to_sell": 120.0,
+   "calibration": {
+    "price_factor": 1.0,
+    "days_factor": 1.0
+   },
+   "channels": {
+    "ebay": {
+     "label": "eBay (gewerblich)",
+     "sale": 68.0,
+     "fees": 7.83,
+     "profit": -7.02,
+     "roi_pct": -10.7
+    },
+    "kleinanzeigen": {
+     "label": "Kleinanzeigen",
+     "sale": 63.24,
+     "fees": 0.0,
+     "profit": -2.45,
+     "roi_pct": -3.7
+    }
+   },
+   "best_channel": "kleinanzeigen",
+   "risk": {
+    "score": 73,
+    "label": "hoch",
+    "parts": {
+     "daten": 0.5,
+     "streuung": 0.2,
+     "liquiditaet": 1,
+     "puffer": 1.0,
+     "storno": 0.0,
+     "markt": 0.45
+    },
+    "reasons": [
+     "Verkauf dauert eher lange (~120 Tage)",
+     "kleiner Puffer: Marktpreis darf nur 0 % fallen",
+     "Preise fallen gerade (-10 % in 3 Wochen)",
+     "Marktwert ist eine KI-Schätzung, kurz die eBay-Verkäufe prüfen"
+    ],
+    "storno_p": 0.0
+   },
+   "success_p": 0.49,
+   "success_source": "Schätzung aus Risiko",
+   "expected_profit": -1.2,
+   "qualifies": false,
+   "status": "ok",
+   "history": [
+    [
+     "2026-12-17",
+     68.0,
+     2
+    ]
+   ]
   },
   {
    "id": "2896693",
@@ -121,14 +462,411 @@
     "name": "LEGO 40820"
    },
    "valuation": {
+    "source": "ki",
+    "basis": "KI-Schätzung mit Websuche",
     "n": 0,
-    "median": null,
-    "confidence": 0.0,
-    "note": "eBay-API-Zugang fehlt (Secrets EBAY_CLIENT_ID/SECRET)",
+    "median": 35.0,
+    "p25": 28.0,
+    "p75": 45.0,
+    "lowest": null,
+    "cv": 0.18,
+    "trend": 0.0,
+    "sold_total": null,
+    "sold_per_30d": 0.0,
+    "days_to_sell": 120.0,
+    "confidence": 0.2,
+    "active": null,
+    "reason": "Die Websuche war während der Recherche nicht mehr verfügbar, daher liegen keine geprüften eBay-Verkaufspreise oder aktuellen Händlerpreise vor; der Wert von 35 € ist eine vorsichtige Schätzung nahe am Deal-Preis von 36,54 € und sollte vor einem Ankauf auf eBay (verkauft, Neu) überprüft werden.",
+    "product_name": "LEGO 40820 Große Weihnachtsmann-Minifigur",
+    "samples": [],
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+40820&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006"
    },
-   "seen_at": 1797509592,
-   "status": "kein_marktwert"
+   "seen_at": 1797509619,
+   "resale": 35.0,
+   "resale_range": [
+    28.0,
+    45.0
+   ],
+   "days_to_sell": 120.0,
+   "calibration": {
+    "price_factor": 1.0,
+    "days_factor": 1.0
+   },
+   "channels": {
+    "ebay": {
+     "label": "eBay (gewerblich)",
+     "sale": 35.0,
+     "fees": 4.2,
+     "profit": -7.24,
+     "roi_pct": -19.8
+    },
+    "kleinanzeigen": {
+     "label": "Kleinanzeigen",
+     "sale": 32.55,
+     "fees": 0.0,
+     "profit": -3.99,
+     "roi_pct": -10.9
+    }
+   },
+   "best_channel": "kleinanzeigen",
+   "risk": {
+    "score": 81,
+    "label": "hoch",
+    "parts": {
+     "daten": 0.8,
+     "streuung": 0.51,
+     "liquiditaet": 1,
+     "puffer": 1.0,
+     "storno": 0.0,
+     "markt": 0.25
+    },
+    "reasons": [
+     "wenig Vergleichsdaten (0 passende Verkäufe)",
+     "Verkauf dauert eher lange (~120 Tage)",
+     "kleiner Puffer: Marktpreis darf nur 0 % fallen",
+     "Marktwert ist eine KI-Schätzung, kurz die eBay-Verkäufe prüfen"
+    ],
+    "storno_p": 0.0
+   },
+   "success_p": 0.43,
+   "success_source": "Schätzung aus Risiko",
+   "expected_profit": -1.73,
+   "qualifies": false,
+   "status": "ok",
+   "history": [
+    [
+     "2026-12-17",
+     35.0,
+     0
+    ]
+   ]
+  },
+  {
+   "id": "2896726",
+   "title": "LEGO Creator 3-in-1 - Ritterburg im Mittelalter (31168) für 76,49 Euro [Amazon/myMediaMarkt oder mySaturn-Clubmitgliedschaft]",
+   "category": "lego",
+   "category_label": "LEGO",
+   "merchant": "Amazon",
+   "price": 76.49,
+   "list_price": null,
+   "deal_url": "https://www.mydealz.de/deals/lego-creator-3-in-1-ritterburg-im-mittelalter-31168-fur-7649-euro-amazonmymediamarkt-oder-mysaturn-clubmitgliedschaft-2896726?utm_source=rss&utm_medium=rss&utm_campaign=group-lego&utm_content=lego-creator-3-in-1-ritterburg-im-mittelalter-31168-fur-7649-euro-amazonmymediamarkt-oder-mysaturn-clubmitgliedschaft-2896726",
+   "shop_url": "https://www.mydealz.de/visit/threadmain/2896726",
+   "image": "",
+   "temperature": 0.0,
+   "published": 0,
+   "product": {
+    "key": "lego-31168",
+    "query": "lego 31168",
+    "core": [
+     "31168"
+    ],
+    "strict": true,
+    "name": "LEGO 31168"
+   },
+   "valuation": {
+    "source": "ki",
+    "basis": "KI-Schätzung mit Websuche",
+    "n": 2,
+    "median": 78.0,
+    "p25": 72.0,
+    "p75": 85.0,
+    "lowest": null,
+    "cv": 0.062,
+    "trend": 0.0,
+    "sold_total": null,
+    "sold_per_30d": 0.0,
+    "days_to_sell": 120.0,
+    "confidence": 0.5,
+    "active": null,
+    "reason": "Ein eBay.de-Verkauf neuer, originalverpackter Ware lag bei 80,99 EUR inkl. MwSt., der Geizhals-Preisvergleich zeigt den Einstiegspreis bei ca. 88,87 EUR (Österreich, Stand 21.02.2026). Der Schätzwert liegt knapp unter dem eBay-Verkauf, da der Deal-Preis von 76,49 EUR die Handelsuntergrenze markiert, die Verkaufszahlen pro Monat sind aber nicht belegt.",
+    "product_name": "LEGO Creator 3-in-1 Ritterburg im Mittelalter (31168)",
+    "samples": [
+     {
+      "t": "https://www.ebay.de/itm/278124134035",
+      "u": "https://www.ebay.de/itm/278124134035"
+     },
+     {
+      "t": "https://geizhals.at/lego-creator-3in1-ritterburg-im-mittelalter-31168-a3487848.html?hloc=at",
+      "u": "https://geizhals.at/lego-creator-3in1-ritterburg-im-mittelalter-31168-a3487848.html?hloc=at"
+     }
+    ],
+    "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+31168&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006"
+   },
+   "seen_at": 1797509619,
+   "resale": 78.0,
+   "resale_range": [
+    72.0,
+    85.0
+   ],
+   "days_to_sell": 120.0,
+   "calibration": {
+    "price_factor": 1.0,
+    "days_factor": 1.0
+   },
+   "channels": {
+    "ebay": {
+     "label": "eBay (gewerblich)",
+     "sale": 78.0,
+     "fees": 8.93,
+     "profit": -8.92,
+     "roi_pct": -11.7
+    },
+    "kleinanzeigen": {
+     "label": "Kleinanzeigen",
+     "sale": 72.54,
+     "fees": 0.0,
+     "profit": -3.95,
+     "roi_pct": -5.2
+    }
+   },
+   "best_channel": "kleinanzeigen",
+   "risk": {
+    "score": 70,
+    "label": "hoch",
+    "parts": {
+     "daten": 0.5,
+     "streuung": 0.18,
+     "liquiditaet": 1,
+     "puffer": 1.0,
+     "storno": 0.0,
+     "markt": 0.25
+    },
+    "reasons": [
+     "Verkauf dauert eher lange (~120 Tage)",
+     "kleiner Puffer: Marktpreis darf nur 0 % fallen",
+     "Marktwert ist eine KI-Schätzung, kurz die eBay-Verkäufe prüfen"
+    ],
+    "storno_p": 0.0
+   },
+   "success_p": 0.51,
+   "success_source": "Schätzung aus Risiko",
+   "expected_profit": -2.01,
+   "qualifies": false,
+   "status": "ok",
+   "history": [
+    [
+     "2026-12-17",
+     78.0,
+     2
+    ]
+   ]
+  },
+  {
+   "id": "2896721",
+   "title": "LEGO Creator 3-in-1 - Legendäres Piratenschiff (31387) für 59,49 Euro [Amazon/myMediaMarkt oder mySaturn-Clubmitgliedschaft]",
+   "category": "lego",
+   "category_label": "LEGO",
+   "merchant": "Amazon",
+   "price": 59.49,
+   "list_price": null,
+   "deal_url": "https://www.mydealz.de/deals/lego-creator-3-in-1-legendares-piratenschiff-31387-fur-5949-euro-amazonmymediamarkt-oder-mysaturn-clubmitgliedschaft-2896721?utm_source=rss&utm_medium=rss&utm_campaign=group-lego&utm_content=lego-creator-3-in-1-legendares-piratenschiff-31387-fur-5949-euro-amazonmymediamarkt-oder-mysaturn-clubmitgliedschaft-2896721",
+   "shop_url": "https://www.mydealz.de/visit/threadmain/2896721",
+   "image": "",
+   "temperature": 0.0,
+   "published": 0,
+   "product": {
+    "key": "lego-31387",
+    "query": "lego 31387",
+    "core": [
+     "31387"
+    ],
+    "strict": true,
+    "name": "LEGO 31387"
+   },
+   "valuation": {
+    "source": "ki",
+    "basis": "KI-Schätzung mit Websuche",
+    "n": 0,
+    "median": 55.0,
+    "p25": 50.0,
+    "p75": 62.0,
+    "lowest": null,
+    "cv": 0.081,
+    "trend": 0.0,
+    "sold_total": null,
+    "sold_per_30d": 0.0,
+    "days_to_sell": 120.0,
+    "confidence": 0.2,
+    "active": null,
+    "reason": "Die Websuche war nicht verfügbar (Nutzungslimit erreicht), daher liegen keine verifizierten eBay-Verkaufspreise oder aktuellen Preisvergleiche vor. Der Schätzwert orientiert sich grob am Deal-Preis von 59,49 € als Obergrenze für Neuware und berücksichtigt, dass Wiederverkäufer meist etwas darunter verkaufen.",
+    "product_name": "LEGO Creator 3-in-1 Legendäres Piratenschiff (31387)",
+    "samples": [],
+    "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+31387&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006"
+   },
+   "seen_at": 1797509619,
+   "resale": 55.0,
+   "resale_range": [
+    50.0,
+    62.0
+   ],
+   "days_to_sell": 120.0,
+   "calibration": {
+    "price_factor": 1.0,
+    "days_factor": 1.0
+   },
+   "channels": {
+    "ebay": {
+     "label": "eBay (gewerblich)",
+     "sale": 55.0,
+     "fees": 6.4,
+     "profit": -12.39,
+     "roi_pct": -20.8
+    },
+    "kleinanzeigen": {
+     "label": "Kleinanzeigen",
+     "sale": 51.15,
+     "fees": 0.0,
+     "profit": -8.34,
+     "roi_pct": -14.0
+    }
+   },
+   "best_channel": "kleinanzeigen",
+   "risk": {
+    "score": 77,
+    "label": "hoch",
+    "parts": {
+     "daten": 0.8,
+     "streuung": 0.23,
+     "liquiditaet": 1,
+     "puffer": 1.0,
+     "storno": 0.0,
+     "markt": 0.25
+    },
+    "reasons": [
+     "wenig Vergleichsdaten (0 passende Verkäufe)",
+     "Verkauf dauert eher lange (~120 Tage)",
+     "kleiner Puffer: Marktpreis darf nur 0 % fallen",
+     "Marktwert ist eine KI-Schätzung, kurz die eBay-Verkäufe prüfen"
+    ],
+    "storno_p": 0.0
+   },
+   "success_p": 0.46,
+   "success_source": "Schätzung aus Risiko",
+   "expected_profit": -3.84,
+   "qualifies": false,
+   "status": "ok",
+   "history": [
+    [
+     "2026-12-17",
+     55.0,
+     0
+    ]
+   ]
+  },
+  {
+   "id": "2896382",
+   "title": "LEGO Star Wars 75442 N-1 Starfighter des Mandalorianers - inkl. 2 Figuren, eine exklusiv",
+   "category": "lego",
+   "category_label": "LEGO",
+   "merchant": "Smyths Toys",
+   "price": 199.99,
+   "list_price": null,
+   "deal_url": "https://www.mydealz.de/deals/lego-star-wars-75442-n-1-starfighter-des-mandalorianers-inkl-2-figuren-eine-exklusiv-aktueller-bestpreis-2896382?utm_source=rss&utm_medium=rss&utm_campaign=group-lego&utm_content=lego-star-wars-75442-n-1-starfighter-des-mandalorianers-inkl-2-figuren-eine-exklusiv-aktueller-bestpreis-2896382",
+   "shop_url": "https://www.mydealz.de/visit/threadmain/2896382",
+   "image": "",
+   "temperature": 0.0,
+   "published": 0,
+   "product": {
+    "key": "lego-75442",
+    "query": "lego 75442",
+    "core": [
+     "75442"
+    ],
+    "strict": true,
+    "name": "LEGO 75442"
+   },
+   "valuation": {
+    "source": "ki",
+    "basis": "KI-Schätzung mit Websuche",
+    "n": 3,
+    "median": 200.0,
+    "p25": 185.0,
+    "p75": 225.0,
+    "lowest": null,
+    "cv": 0.074,
+    "trend": -0.1,
+    "sold_total": null,
+    "sold_per_30d": 0.0,
+    "days_to_sell": 120.0,
+    "confidence": 0.5,
+    "active": null,
+    "reason": "Der günstigste Neupreis in Deutschland liegt laut mydealz bei 199,99 € (Smyths Toys) und laut Geizhals bei rund 201 €, und diese Handelspreise begrenzen den schnellen Wiederverkauf nach oben; die UVP beträgt 249,99 €. Die gefundenen eBay-Verkäufe sind überwiegend US-Angebote (ca. 220 USD) bzw. deutsche Neuangebote um 225–300 €, echte deutsche eBay-Verkaufsdaten habe ich nicht gefunden, weshalb die",
+    "product_name": "LEGO Star Wars 75442 N-1 Starfighter des Mandalorianers (UCS, 1809 Teile, inkl. 2 Figuren, eine exklusiv)",
+    "samples": [
+     {
+      "t": "https://www.mydealz.de/deals/lego-star-wars-75442-n-1-starfighter-des-mandalorianers-inkl-2-figuren-eine-exklusiv-aktueller-bestpreis-2896382",
+      "u": "https://www.mydealz.de/deals/lego-star-wars-75442-n-1-starfighter-des-mandalorianers-inkl-2-figuren-eine-exklusiv-aktueller-bestpreis-2896382"
+     },
+     {
+      "t": "https://geizhals.de/lego-star-wars-n-1-starfighter-des-mandalorianers-75442-a3797503.html?hloc=at&hloc=de",
+      "u": "https://geizhals.de/lego-star-wars-n-1-starfighter-des-mandalorianers-75442-a3797503.html?hloc=at&hloc=de"
+     },
+     {
+      "t": "https://www.ebay.com/itm/178448866709",
+      "u": "https://www.ebay.com/itm/178448866709"
+     }
+    ],
+    "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+75442&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006"
+   },
+   "seen_at": 1797509619,
+   "resale": 200.0,
+   "resale_range": [
+    185.0,
+    225.0
+   ],
+   "days_to_sell": 120.0,
+   "calibration": {
+    "price_factor": 1.0,
+    "days_factor": 1.0
+   },
+   "channels": {
+    "ebay": {
+     "label": "eBay (gewerblich)",
+     "sale": 200.0,
+     "fees": 22.35,
+     "profit": -23.84,
+     "roi_pct": -11.9
+    },
+    "kleinanzeigen": {
+     "label": "Kleinanzeigen",
+     "sale": 186.0,
+     "fees": 0.0,
+     "profit": -13.99,
+     "roi_pct": -7.0
+    }
+   },
+   "best_channel": "kleinanzeigen",
+   "risk": {
+    "score": 73,
+    "label": "hoch",
+    "parts": {
+     "daten": 0.5,
+     "streuung": 0.21,
+     "liquiditaet": 1,
+     "puffer": 1.0,
+     "storno": 0.0,
+     "markt": 0.45
+    },
+    "reasons": [
+     "Verkauf dauert eher lange (~120 Tage)",
+     "kleiner Puffer: Marktpreis darf nur 0 % fallen",
+     "Preise fallen gerade (-10 % in 3 Wochen)",
+     "Marktwert ist eine KI-Schätzung, kurz die eBay-Verkäufe prüfen"
+    ],
+    "storno_p": 0.0
+   },
+   "success_p": 0.49,
+   "success_source": "Schätzung aus Risiko",
+   "expected_profit": -6.84,
+   "qualifies": false,
+   "status": "ok",
+   "history": [
+    [
+     "2026-12-17",
+     200.0,
+     3
+    ]
+   ]
   },
   {
    "id": "2896684",
@@ -153,14 +891,201 @@
     "name": "LEGO 77984"
    },
    "valuation": {
+    "source": "ki",
+    "basis": "KI-Schätzung mit Websuche",
     "n": 0,
-    "median": null,
-    "confidence": 0.0,
-    "note": "eBay-API-Zugang fehlt (Secrets EBAY_CLIENT_ID/SECRET)",
+    "median": 105.0,
+    "p25": 90.0,
+    "p75": 120.0,
+    "lowest": null,
+    "cv": 0.106,
+    "trend": -0.1,
+    "sold_total": null,
+    "sold_per_30d": 0.0,
+    "days_to_sell": 120.0,
+    "confidence": 0.2,
+    "active": null,
+    "reason": "Die Websuche ist ausgefallen (Limit erreicht), daher liegen keine verifizierten eBay-Verkaufsdaten oder aktuellen Idealo-Preise vor. Der Schätzwert orientiert sich grob am Deal-Preis von 118,99 € als Handelsobergrenze und an der Annahme, dass Neuheiten mit Rabatten eher fallen; bitte vor einem Ankauf auf eBay.de (verkauft, Neu) prüfen.",
+    "product_name": "LEGO Jurassic World 77984 Jurassic Park Jeep Wrangler",
+    "samples": [],
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+77984&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006"
    },
-   "seen_at": 1797509592,
-   "status": "kein_marktwert"
+   "seen_at": 1797509619,
+   "resale": 105.0,
+   "resale_range": [
+    90.0,
+    120.0
+   ],
+   "days_to_sell": 120.0,
+   "calibration": {
+    "price_factor": 1.0,
+    "days_factor": 1.0
+   },
+   "channels": {
+    "ebay": {
+     "label": "eBay (gewerblich)",
+     "sale": 105.0,
+     "fees": 11.9,
+     "profit": -27.39,
+     "roi_pct": -23.0
+    },
+    "kleinanzeigen": {
+     "label": "Kleinanzeigen",
+     "sale": 97.65,
+     "fees": 0.0,
+     "profit": -21.34,
+     "roi_pct": -17.9
+    }
+   },
+   "best_channel": "kleinanzeigen",
+   "risk": {
+    "score": 80,
+    "label": "hoch",
+    "parts": {
+     "daten": 0.8,
+     "streuung": 0.3,
+     "liquiditaet": 1,
+     "puffer": 1.0,
+     "storno": 0.0,
+     "markt": 0.45
+    },
+    "reasons": [
+     "wenig Vergleichsdaten (0 passende Verkäufe)",
+     "Verkauf dauert eher lange (~120 Tage)",
+     "kleiner Puffer: Marktpreis darf nur 0 % fallen",
+     "Preise fallen gerade (-10 % in 3 Wochen)",
+     "Marktwert ist eine KI-Schätzung, kurz die eBay-Verkäufe prüfen"
+    ],
+    "storno_p": 0.0
+   },
+   "success_p": 0.44,
+   "success_source": "Schätzung aus Risiko",
+   "expected_profit": -9.39,
+   "qualifies": false,
+   "status": "ok",
+   "history": [
+    [
+     "2026-12-17",
+     105.0,
+     0
+    ]
+   ]
+  },
+  {
+   "id": "2896151",
+   "title": "LEGO 11374 Flipperautomat, Exklusiv Set, 164€ mit CB",
+   "category": "lego",
+   "category_label": "LEGO",
+   "merchant": "LEGO",
+   "price": 179.99,
+   "list_price": null,
+   "deal_url": "https://www.mydealz.de/deals/lego-11374-flipperautomat-exklusiv-set-164eur-mit-cb-2896151?utm_source=rss&utm_medium=rss&utm_campaign=group-lego&utm_content=lego-11374-flipperautomat-exklusiv-set-164eur-mit-cb-2896151",
+   "shop_url": "https://www.mydealz.de/visit/threadmain/2896151",
+   "image": "",
+   "temperature": 0.0,
+   "published": 0,
+   "product": {
+    "key": "lego-11374",
+    "query": "lego 11374",
+    "core": [
+     "11374"
+    ],
+    "strict": true,
+    "name": "LEGO 11374"
+   },
+   "valuation": {
+    "source": "ki",
+    "basis": "KI-Schätzung mit Websuche",
+    "n": 3,
+    "median": 170.0,
+    "p25": 160.0,
+    "p75": 190.0,
+    "lowest": null,
+    "cv": 0.065,
+    "trend": -0.1,
+    "sold_total": null,
+    "sold_per_30d": 0.0,
+    "days_to_sell": 120.0,
+    "confidence": 0.4,
+    "active": null,
+    "reason": "Der Wert orientiert sich an aktuellen Neupreisen im deutschen Handel (ca. 166 € bei baby-nord, LEGO-Deal 179,99 € bzw. ca. 164 € mit Cashback, UVP 209,99 €), die als Obergrenze für schnelle Verkäufe gelten. Echte eBay-Verkaufszahlen habe ich nicht gefunden, daher ist die Sicherheit moderat und die Verkaufszahl unbekannt (0).",
+    "product_name": "LEGO Icons 11374 Flipperautomat (Exklusiv-Set, neu, versiegelt)",
+    "samples": [
+     {
+      "t": "https://www.baby-nord.com/LEGO-Icons-Flipperautomat-11374-Bauset-fuer-Erwachsene/BN1741534",
+      "u": "https://www.baby-nord.com/LEGO-Icons-Flipperautomat-11374-Bauset-fuer-Erwachsene/BN1741534"
+     },
+     {
+      "t": "https://www.mydealz.de/deals/lego-11374-flipperautomat-exklusiv-set-164eur-mit-cb-2896151",
+      "u": "https://www.mydealz.de/deals/lego-11374-flipperautomat-exklusiv-set-164eur-mit-cb-2896151"
+     },
+     {
+      "t": "https://www.lego.com/de-de/product/arcade-pinball-machine-11374",
+      "u": "https://www.lego.com/de-de/product/arcade-pinball-machine-11374"
+     }
+    ],
+    "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+11374&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006"
+   },
+   "seen_at": 1797509619,
+   "resale": 170.0,
+   "resale_range": [
+    160.0,
+    190.0
+   ],
+   "days_to_sell": 120.0,
+   "calibration": {
+    "price_factor": 1.0,
+    "days_factor": 1.0
+   },
+   "channels": {
+    "ebay": {
+     "label": "eBay (gewerblich)",
+     "sale": 170.0,
+     "fees": 19.05,
+     "profit": -30.54,
+     "roi_pct": -17.0
+    },
+    "kleinanzeigen": {
+     "label": "Kleinanzeigen",
+     "sale": 158.1,
+     "fees": 0.0,
+     "profit": -21.89,
+     "roi_pct": -12.2
+    }
+   },
+   "best_channel": "kleinanzeigen",
+   "risk": {
+    "score": 74,
+    "label": "hoch",
+    "parts": {
+     "daten": 0.6,
+     "streuung": 0.19,
+     "liquiditaet": 1,
+     "puffer": 1.0,
+     "storno": 0.0,
+     "markt": 0.45
+    },
+    "reasons": [
+     "wenig Vergleichsdaten (3 passende Verkäufe)",
+     "Verkauf dauert eher lange (~120 Tage)",
+     "kleiner Puffer: Marktpreis darf nur 0 % fallen",
+     "Preise fallen gerade (-10 % in 3 Wochen)",
+     "Marktwert ist eine KI-Schätzung, kurz die eBay-Verkäufe prüfen"
+    ],
+    "storno_p": 0.0
+   },
+   "success_p": 0.48,
+   "success_source": "Schätzung aus Risiko",
+   "expected_profit": -10.55,
+   "qualifies": false,
+   "status": "ok",
+   "history": [
+    [
+     "2026-12-17",
+     170.0,
+     3
+    ]
+   ]
   },
   {
    "id": "2896654",
@@ -188,42 +1113,11 @@
     "n": 0,
     "median": null,
     "confidence": 0.0,
-    "note": "eBay-API-Zugang fehlt (Secrets EBAY_CLIENT_ID/SECRET)",
-    "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+72051&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006"
+    "source": "ki",
+    "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+72051&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
+    "note": "KI hat keinen belastbaren Marktwert gefunden: Die Websuche nach verkauften eBay-Angeboten und aktuellen Preisen lieferte keine Treffer, und ich konnte die Set-Nummer 72051 nicht eindeutig als dieses Produkt bestätigen, daher nenne ich keinen Wert"
    },
-   "seen_at": 1797509592,
-   "status": "kein_marktwert"
-  },
-  {
-   "id": "2896584",
-   "title": "LEGO City 60505 Kombinationsset (Flugzeug, Wartungsfahrzeug & Luftkissenboot, 990 Teile) für 42,63€ Amazon Prime",
-   "category": "lego",
-   "category_label": "LEGO",
-   "merchant": "Amazon",
-   "price": 42.63,
-   "list_price": null,
-   "deal_url": "https://www.mydealz.de/deals/lego-city-60505-kombinationsset-flugzeug-wartungsfahrzeug-luftkissenboot-990-teile-fur-4263eur-amazon-prime-2896584?utm_source=rss&utm_medium=rss&utm_campaign=group-lego&utm_content=lego-city-60505-kombinationsset-flugzeug-wartungsfahrzeug-luftkissenboot-990-teile-fur-4263eur-amazon-prime-2896584",
-   "shop_url": "https://www.mydealz.de/visit/threadmain/2896584",
-   "image": "",
-   "temperature": 0.0,
-   "published": 0,
-   "product": {
-    "key": "lego-60505",
-    "query": "lego 60505",
-    "core": [
-     "60505"
-    ],
-    "strict": true,
-    "name": "LEGO 60505"
-   },
-   "valuation": {
-    "n": 0,
-    "median": null,
-    "confidence": 0.0,
-    "note": "eBay-API-Zugang fehlt (Secrets EBAY_CLIENT_ID/SECRET)",
-    "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+60505&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006"
-   },
-   "seen_at": 1797509592,
+   "seen_at": 1797509619,
    "status": "kein_marktwert"
   },
   {
@@ -252,106 +1146,11 @@
     "n": 0,
     "median": null,
     "confidence": 0.0,
-    "note": "eBay-API-Zugang fehlt (Secrets EBAY_CLIENT_ID/SECRET)",
-    "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+42241&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006"
+    "source": "ki",
+    "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+42241&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
+    "note": "KI hat keinen belastbaren Marktwert gefunden: Die Websuche lieferte keine verwertbaren Ergebnisse, daher gibt es keinen belegten Verkaufspreis; die Werte 0 bedeuten 'unbekannt', nicht einen tatsächlichen Wert. Der Deal-Preis von 44,50 € wirkt für"
    },
-   "seen_at": 1797509592,
-   "status": "kein_marktwert"
-  },
-  {
-   "id": "2896411",
-   "title": "Otto (UP+) Lego Botanicals Dunkles Blumengesteck 11513",
-   "category": "lego",
-   "category_label": "LEGO",
-   "merchant": "OTTO",
-   "price": 35.99,
-   "list_price": null,
-   "deal_url": "https://www.mydealz.de/deals/otto-up-lego-botanicals-dunkles-blumengesteck-11513-2896411?utm_source=rss&utm_medium=rss&utm_campaign=group-lego&utm_content=otto-up-lego-botanicals-dunkles-blumengesteck-11513-2896411",
-   "shop_url": "https://www.mydealz.de/visit/threadmain/2896411",
-   "image": "",
-   "temperature": 0.0,
-   "published": 0,
-   "product": {
-    "key": "lego-11513",
-    "query": "lego 11513",
-    "core": [
-     "11513"
-    ],
-    "strict": true,
-    "name": "LEGO 11513"
-   },
-   "valuation": {
-    "n": 0,
-    "median": null,
-    "confidence": 0.0,
-    "note": "eBay-API-Zugang fehlt (Secrets EBAY_CLIENT_ID/SECRET)",
-    "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+11513&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006"
-   },
-   "seen_at": 1797509592,
-   "status": "kein_marktwert"
-  },
-  {
-   "id": "2896382",
-   "title": "LEGO Star Wars 75442 N-1 Starfighter des Mandalorianers - inkl. 2 Figuren, eine exklusiv",
-   "category": "lego",
-   "category_label": "LEGO",
-   "merchant": "Smyths Toys",
-   "price": 199.99,
-   "list_price": null,
-   "deal_url": "https://www.mydealz.de/deals/lego-star-wars-75442-n-1-starfighter-des-mandalorianers-inkl-2-figuren-eine-exklusiv-aktueller-bestpreis-2896382?utm_source=rss&utm_medium=rss&utm_campaign=group-lego&utm_content=lego-star-wars-75442-n-1-starfighter-des-mandalorianers-inkl-2-figuren-eine-exklusiv-aktueller-bestpreis-2896382",
-   "shop_url": "https://www.mydealz.de/visit/threadmain/2896382",
-   "image": "",
-   "temperature": 0.0,
-   "published": 0,
-   "product": {
-    "key": "lego-75442",
-    "query": "lego 75442",
-    "core": [
-     "75442"
-    ],
-    "strict": true,
-    "name": "LEGO 75442"
-   },
-   "valuation": {
-    "n": 0,
-    "median": null,
-    "confidence": 0.0,
-    "note": "eBay-API-Zugang fehlt (Secrets EBAY_CLIENT_ID/SECRET)",
-    "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+75442&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006"
-   },
-   "seen_at": 1797509592,
-   "status": "kein_marktwert"
-  },
-  {
-   "id": "2896374",
-   "title": "LEGO Jurassic World 77985 Dinosaurier-Fossilien: Triceratops (1.154 Teile) für 65,69€ (OTTO UP Basic)",
-   "category": "lego",
-   "category_label": "LEGO",
-   "merchant": "OTTO",
-   "price": 65.69,
-   "list_price": null,
-   "deal_url": "https://www.mydealz.de/deals/lego-jurassic-world-77985-dinosaurier-fossilien-triceratops-1154-teile-fur-6299eur-otto-2896374?utm_source=rss&utm_medium=rss&utm_campaign=group-lego&utm_content=lego-jurassic-world-77985-dinosaurier-fossilien-triceratops-1154-teile-fur-6299eur-otto-2896374",
-   "shop_url": "https://www.mydealz.de/visit/threadmain/2896374",
-   "image": "",
-   "temperature": 0.0,
-   "published": 0,
-   "product": {
-    "key": "lego-77985",
-    "query": "lego 77985",
-    "core": [
-     "77985"
-    ],
-    "strict": true,
-    "name": "LEGO 77985"
-   },
-   "valuation": {
-    "n": 0,
-    "median": null,
-    "confidence": 0.0,
-    "note": "eBay-API-Zugang fehlt (Secrets EBAY_CLIENT_ID/SECRET)",
-    "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+77985&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006"
-   },
-   "seen_at": 1797509592,
+   "seen_at": 1797509619,
    "status": "kein_marktwert"
   },
   {
@@ -386,10 +1185,11 @@
     "n": 0,
     "median": null,
     "confidence": 0.0,
-    "note": "eBay-API-Zugang fehlt (Secrets EBAY_CLIENT_ID/SECRET)",
-    "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+bluey+blueys+familie+aus+lego+steinen&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006"
+    "source": "ki",
+    "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+bluey+blueys+familie+aus+lego+steinen&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
+    "note": "KI hat keinen belastbaren Marktwert gefunden: Die Websuche war nicht verfügbar (Nutzungslimit beim Tool erreicht), daher liegen keine verkauften eBay- oder aktuellen Preisdaten vor und es wurde kein Wert geschätzt; bitte den Wert manuell über eBa"
    },
-   "seen_at": 1797509592,
+   "seen_at": 1797509619,
    "status": "kein_marktwert"
   },
   {
@@ -418,42 +1218,11 @@
     "n": 0,
     "median": null,
     "confidence": 0.0,
-    "note": "eBay-API-Zugang fehlt (Secrets EBAY_CLIENT_ID/SECRET)",
-    "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+21369&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006"
+    "source": "ki",
+    "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+21369&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
+    "note": "KI hat keinen belastbaren Marktwert gefunden: Die beiden Websuchen (eBay-verkauft-Preise und aktuelle Preisvergleiche) lieferten keine verwertbaren Treffer, daher konnte kein belastbarer Neuware-Verkaufspreis ermittelt werden. Bitte den aktuellen"
    },
-   "seen_at": 1797509592,
-   "status": "kein_marktwert"
-  },
-  {
-   "id": "2896151",
-   "title": "LEGO 11374 Flipperautomat, Exklusiv Set, 164€ mit CB",
-   "category": "lego",
-   "category_label": "LEGO",
-   "merchant": "LEGO",
-   "price": 179.99,
-   "list_price": null,
-   "deal_url": "https://www.mydealz.de/deals/lego-11374-flipperautomat-exklusiv-set-164eur-mit-cb-2896151?utm_source=rss&utm_medium=rss&utm_campaign=group-lego&utm_content=lego-11374-flipperautomat-exklusiv-set-164eur-mit-cb-2896151",
-   "shop_url": "https://www.mydealz.de/visit/threadmain/2896151",
-   "image": "",
-   "temperature": 0.0,
-   "published": 0,
-   "product": {
-    "key": "lego-11374",
-    "query": "lego 11374",
-    "core": [
-     "11374"
-    ],
-    "strict": true,
-    "name": "LEGO 11374"
-   },
-   "valuation": {
-    "n": 0,
-    "median": null,
-    "confidence": 0.0,
-    "note": "eBay-API-Zugang fehlt (Secrets EBAY_CLIENT_ID/SECRET)",
-    "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+11374&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006"
-   },
-   "seen_at": 1797509592,
+   "seen_at": 1797509619,
    "status": "kein_marktwert"
   },
   {
@@ -482,10 +1251,11 @@
     "n": 0,
     "median": null,
     "confidence": 0.0,
-    "note": "eBay-API-Zugang fehlt (Secrets EBAY_CLIENT_ID/SECRET)",
-    "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+11511&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006"
+    "source": "ki",
+    "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+11511&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
+    "note": "KI hat keinen belastbaren Marktwert gefunden: Die Websuche nach 'LEGO 11511 Seerosen' (eBay verkauft, idealo/brickeconomy) lieferte keine Ergebnisse, daher lässt sich weder Produkt noch Verkaufspreis belegen. Bitte Set-Nummer und Produktnamen prü"
    },
-   "seen_at": 1797509592,
+   "seen_at": 1797509619,
    "status": "kein_marktwert"
   },
   {
@@ -514,10 +1284,10 @@
     "n": 0,
     "median": null,
     "confidence": 0.0,
-    "note": "eBay-API-Zugang fehlt (Secrets EBAY_CLIENT_ID/SECRET)",
-    "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+75426&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006"
+    "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+75426&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
+    "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1797509592,
+   "seen_at": 1797509619,
    "status": "kein_marktwert"
   },
   {
@@ -546,10 +1316,10 @@
     "n": 0,
     "median": null,
     "confidence": 0.0,
-    "note": "eBay-API-Zugang fehlt (Secrets EBAY_CLIENT_ID/SECRET)",
-    "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+42226&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006"
+    "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+42226&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
+    "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1797509592,
+   "seen_at": 1797509619,
    "status": "kein_marktwert"
   },
   {
@@ -578,10 +1348,10 @@
     "n": 0,
     "median": null,
     "confidence": 0.0,
-    "note": "eBay-API-Zugang fehlt (Secrets EBAY_CLIENT_ID/SECRET)",
-    "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+21356&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006"
+    "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+21356&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
+    "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1797509592,
+   "seen_at": 1797509619,
    "status": "kein_marktwert"
   },
   {
@@ -610,10 +1380,10 @@
     "n": 0,
     "median": null,
     "confidence": 0.0,
-    "note": "eBay-API-Zugang fehlt (Secrets EBAY_CLIENT_ID/SECRET)",
-    "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+11502&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006"
+    "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+11502&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
+    "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1797509592,
+   "seen_at": 1797509619,
    "status": "kein_marktwert"
   },
   {
@@ -642,10 +1412,10 @@
     "n": 0,
     "median": null,
     "confidence": 0.0,
-    "note": "eBay-API-Zugang fehlt (Secrets EBAY_CLIENT_ID/SECRET)",
-    "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+77093&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006"
+    "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+77093&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
+    "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1797509592,
+   "seen_at": 1797509619,
    "status": "kein_marktwert"
   },
   {
@@ -674,10 +1444,10 @@
     "n": 0,
     "median": null,
     "confidence": 0.0,
-    "note": "eBay-API-Zugang fehlt (Secrets EBAY_CLIENT_ID/SECRET)",
-    "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+71043&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006"
+    "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+71043&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
+    "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1797509592,
+   "seen_at": 1797509619,
    "status": "kein_marktwert"
   },
   {
@@ -706,10 +1476,10 @@
     "n": 0,
     "median": null,
     "confidence": 0.0,
-    "note": "eBay-API-Zugang fehlt (Secrets EBAY_CLIENT_ID/SECRET)",
-    "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+43299&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006"
+    "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+43299&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
+    "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1797509592,
+   "seen_at": 1797509619,
    "status": "kein_marktwert"
   },
   {
@@ -738,10 +1508,10 @@
     "n": 0,
     "median": null,
     "confidence": 0.0,
-    "note": "eBay-API-Zugang fehlt (Secrets EBAY_CLIENT_ID/SECRET)",
-    "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+42222&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006"
+    "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+42222&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
+    "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1797509592,
+   "seen_at": 1797509619,
    "status": "kein_marktwert"
   },
   {
@@ -770,10 +1540,10 @@
     "n": 0,
     "median": null,
     "confidence": 0.0,
-    "note": "eBay-API-Zugang fehlt (Secrets EBAY_CLIENT_ID/SECRET)",
-    "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+43019&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006"
+    "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+43019&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
+    "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1797509592,
+   "seen_at": 1797509619,
    "status": "kein_marktwert"
   },
   {
@@ -802,10 +1572,10 @@
     "n": 0,
     "median": null,
     "confidence": 0.0,
-    "note": "eBay-API-Zugang fehlt (Secrets EBAY_CLIENT_ID/SECRET)",
-    "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+10473&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006"
+    "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+10473&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
+    "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1797509592,
+   "seen_at": 1797509619,
    "status": "kein_marktwert"
   },
   {
@@ -840,10 +1610,10 @@
     "n": 0,
     "median": null,
     "confidence": 0.0,
-    "note": "eBay-API-Zugang fehlt (Secrets EBAY_CLIENT_ID/SECRET)",
-    "search_url": "https://www.ebay.de/sch/i.html?_nkw=pokemon+ordner+kollektion+30+jahre+ohne&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=183456"
+    "search_url": "https://www.ebay.de/sch/i.html?_nkw=pokemon+ordner+kollektion+30+jahre+ohne&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=183456",
+    "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1797509592,
+   "seen_at": 1797509619,
    "status": "kein_marktwert"
   },
   {
@@ -877,10 +1647,10 @@
     "n": 0,
     "median": null,
     "confidence": 0.0,
-    "note": "eBay-API-Zugang fehlt (Secrets EBAY_CLIENT_ID/SECRET)",
-    "search_url": "https://www.ebay.de/sch/i.html?_nkw=pokemon+30+jahre+ordner-kollektion+deutsch&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=183456"
+    "search_url": "https://www.ebay.de/sch/i.html?_nkw=pokemon+30+jahre+ordner-kollektion+deutsch&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=183456",
+    "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1797509592,
+   "seen_at": 1797509619,
    "status": "kein_marktwert"
   },
   {
@@ -915,10 +1685,10 @@
     "n": 0,
     "median": null,
     "confidence": 0.0,
-    "note": "eBay-API-Zugang fehlt (Secrets EBAY_CLIENT_ID/SECRET)",
-    "search_url": "https://www.ebay.de/sch/i.html?_nkw=pokemon+center+flinke+fauste+booster+bundle&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=183456"
+    "search_url": "https://www.ebay.de/sch/i.html?_nkw=pokemon+center+flinke+fauste+booster+bundle&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=183456",
+    "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1797509592,
+   "seen_at": 1797509619,
    "status": "kein_marktwert"
   },
   {
@@ -953,10 +1723,10 @@
     "n": 0,
     "median": null,
     "confidence": 0.0,
-    "note": "eBay-API-Zugang fehlt (Secrets EBAY_CLIENT_ID/SECRET)",
-    "search_url": "https://www.ebay.de/sch/i.html?_nkw=pokemon+30+jahre+ordner+kollektion+hagen-hohenlimburg&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=183456"
+    "search_url": "https://www.ebay.de/sch/i.html?_nkw=pokemon+30+jahre+ordner+kollektion+hagen-hohenlimburg&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=183456",
+    "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1797509592,
+   "seen_at": 1797509619,
    "status": "kein_marktwert"
   },
   {
@@ -991,10 +1761,10 @@
     "n": 0,
     "median": null,
     "confidence": 0.0,
-    "note": "eBay-API-Zugang fehlt (Secrets EBAY_CLIENT_ID/SECRET)",
-    "search_url": "https://www.ebay.de/sch/i.html?_nkw=pokemon+oldenburg+wardenburg+30+jahre+jubilaum&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=183456"
+    "search_url": "https://www.ebay.de/sch/i.html?_nkw=pokemon+oldenburg+wardenburg+30+jahre+jubilaum&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=183456",
+    "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1797509592,
+   "seen_at": 1797509619,
    "status": "kein_marktwert"
   },
   {
@@ -1029,10 +1799,10 @@
     "n": 0,
     "median": null,
     "confidence": 0.0,
-    "note": "eBay-API-Zugang fehlt (Secrets EBAY_CLIENT_ID/SECRET)",
-    "search_url": "https://www.ebay.de/sch/i.html?_nkw=pokemon+sammeldeal+mehrere+angebote+koreanisch+englisch&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=183456"
+    "search_url": "https://www.ebay.de/sch/i.html?_nkw=pokemon+sammeldeal+mehrere+angebote+koreanisch+englisch&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=183456",
+    "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1797509592,
+   "seen_at": 1797509619,
    "status": "kein_marktwert"
   },
   {
@@ -1067,10 +1837,10 @@
     "n": 0,
     "median": null,
     "confidence": 0.0,
-    "note": "eBay-API-Zugang fehlt (Secrets EBAY_CLIENT_ID/SECRET)",
-    "search_url": "https://www.ebay.de/sch/i.html?_nkw=pokemon+pokemon-sammelkartenspiel+premium-kollektion+30+jahre+ditto&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=183456"
+    "search_url": "https://www.ebay.de/sch/i.html?_nkw=pokemon+pokemon-sammelkartenspiel+premium-kollektion+30+jahre+ditto&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=183456",
+    "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1797509592,
+   "seen_at": 1797509619,
    "status": "kein_marktwert"
   },
   {
@@ -1105,10 +1875,10 @@
     "n": 0,
     "median": null,
     "confidence": 0.0,
-    "note": "eBay-API-Zugang fehlt (Secrets EBAY_CLIENT_ID/SECRET)",
-    "search_url": "https://www.ebay.de/sch/i.html?_nkw=pokemon+pokemon-sammelkartenspiel+ultra-premium-kollektion+30+jahre+tag&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=183456"
+    "search_url": "https://www.ebay.de/sch/i.html?_nkw=pokemon+pokemon-sammelkartenspiel+ultra-premium-kollektion+30+jahre+tag&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=183456",
+    "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1797509592,
+   "seen_at": 1797509619,
    "status": "kein_marktwert"
   },
   {
@@ -1143,10 +1913,10 @@
     "n": 0,
     "median": null,
     "confidence": 0.0,
-    "note": "eBay-API-Zugang fehlt (Secrets EBAY_CLIENT_ID/SECRET)",
-    "search_url": "https://www.ebay.de/sch/i.html?_nkw=pokemon+kartenspiel+karmesin+purpur+maskerade+zwielicht&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=183456"
+    "search_url": "https://www.ebay.de/sch/i.html?_nkw=pokemon+kartenspiel+karmesin+purpur+maskerade+zwielicht&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=183456",
+    "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1797509592,
+   "seen_at": 1797509619,
    "status": "kein_marktwert"
   },
   {
@@ -1181,10 +1951,10 @@
     "n": 0,
     "median": null,
     "confidence": 0.0,
-    "note": "eBay-API-Zugang fehlt (Secrets EBAY_CLIENT_ID/SECRET)",
-    "search_url": "https://www.ebay.de/sch/i.html?_nkw=pokemon+penny+17+12+karmesin+purpur&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=183456"
+    "search_url": "https://www.ebay.de/sch/i.html?_nkw=pokemon+penny+17+12+karmesin+purpur&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=183456",
+    "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1797509592,
+   "seen_at": 1797509619,
    "status": "kein_marktwert"
   },
   {
@@ -1219,10 +1989,10 @@
     "n": 0,
     "median": null,
     "confidence": 0.0,
-    "note": "eBay-API-Zugang fehlt (Secrets EBAY_CLIENT_ID/SECRET)",
-    "search_url": "https://www.ebay.de/sch/i.html?_nkw=pokemon+upc+30+jahre+box+tag&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=183456"
+    "search_url": "https://www.ebay.de/sch/i.html?_nkw=pokemon+upc+30+jahre+box+tag&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=183456",
+    "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1797509592,
+   "seen_at": 1797509619,
    "status": "kein_marktwert"
   },
   {
@@ -1257,10 +2027,10 @@
     "n": 0,
     "median": null,
     "confidence": 0.0,
-    "note": "eBay-API-Zugang fehlt (Secrets EBAY_CLIENT_ID/SECRET)",
-    "search_url": "https://www.ebay.de/sch/i.html?_nkw=pokemon+top+trainer+box+30+jahre&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=183456"
+    "search_url": "https://www.ebay.de/sch/i.html?_nkw=pokemon+top+trainer+box+30+jahre&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=183456",
+    "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1797509592,
+   "seen_at": 1797509619,
    "status": "kein_marktwert"
   },
   {
@@ -1295,10 +2065,10 @@
     "n": 0,
     "median": null,
     "confidence": 0.0,
-    "note": "eBay-API-Zugang fehlt (Secrets EBAY_CLIENT_ID/SECRET)",
-    "search_url": "https://www.ebay.de/sch/i.html?_nkw=pokemon+pokemon-sammelkartenspiel+ultra-premium-kollektion+30+jahre+tag&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=183456"
+    "search_url": "https://www.ebay.de/sch/i.html?_nkw=pokemon+pokemon-sammelkartenspiel+ultra-premium-kollektion+30+jahre+tag&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=183456",
+    "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1797509592,
+   "seen_at": 1797509619,
    "status": "kein_marktwert"
   },
   {
@@ -1327,10 +2097,10 @@
     "n": 0,
     "median": null,
     "confidence": 0.0,
-    "note": "eBay-API-Zugang fehlt (Secrets EBAY_CLIENT_ID/SECRET)",
-    "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+72151&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006"
+    "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+72151&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
+    "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1797509592,
+   "seen_at": 1797509619,
    "status": "kein_marktwert"
   },
   {
@@ -1364,10 +2134,10 @@
     "n": 0,
     "median": null,
     "confidence": 0.0,
-    "note": "eBay-API-Zugang fehlt (Secrets EBAY_CLIENT_ID/SECRET)",
-    "search_url": "https://www.ebay.de/sch/i.html?_nkw=pokemon+30+jahre+ordner+kollektion&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=183456"
+    "search_url": "https://www.ebay.de/sch/i.html?_nkw=pokemon+30+jahre+ordner+kollektion&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=183456",
+    "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1797509592,
+   "seen_at": 1797509619,
    "status": "kein_marktwert"
   },
   {
@@ -1486,10 +2256,20 @@
   "auto_checks": 0,
   "user_outcomes": 0,
   "mean_abs_error_pct": null,
-  "price_factors": {},
-  "days_factors": {},
+  "price_factors": {
+   "lego": 1.0
+  },
+  "days_factors": {
+   "lego": 1.0
+  },
   "success_model_active": false,
   "merchants": {}
+ },
+ "ki": {
+  "date": "2026-12-17",
+  "count": 15,
+  "cost_usd": 0.3215,
+  "total_usd": 0.3215
  },
  "settings": {
   "alert": {
