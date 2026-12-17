@@ -1,6 +1,136 @@
 {
- "stand": "2026-12-17T23:32:31Z",
+ "stand": "2026-12-17T23:46:22Z",
  "meldungen": [
+  {
+   "key": "9772c8963bc0a7:NVDA",
+   "ticker": "NVDA",
+   "titel": "Apollo-Aktie und die KI-Finanzierungswelle: Was als Nächstes kommt",
+   "titel_original": "Apollo Stock And The AI Financing Wave What Comes Next",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/apollo-stock-ai-financing-wave-231928391.html?.tsrc=rss",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-17T23:19:28Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "ki-boom",
+    "nvidia-datacenter"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Kapital",
+   "zusammenfassung": "Apollo Global Management unterstützt Finanzierungen von Milliardenbeträgen für Anthropics Nvidia-Chipkäufe und weitere große KI- und Energieinfrastrukturprojekte.",
+   "wirkung": "Großvolumige Finanzierung von Chipkäufen durch Dritte stützt indirekt die Nachfrage nach Nvidia-GPUs. Der Effekt auf den Nvidia-Kurs ist aber mittelbar und schwer zu quantifizieren, zudem ist die Nachricht eher Apollo-zentriert.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T23:43:41Z",
+   "reaktion": {
+    "start": 137.77,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "6b026eef4c6212:AAPL",
+   "ticker": "AAPL",
+   "titel": "Wie Anleger auf Apples (AAPL) 8,5-Milliarden-Dollar-Chip-Partnerschaft reagieren",
+   "titel_original": "How Investors Are Reacting To Apple (AAPL) $8.5 Billion Chip Partnership",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/investors-reacting-apple-aapl-8-231925046.html?.tsrc=rss",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-17T23:19:25Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "apple-wearables",
+    "iphone",
+    "qualcomm"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 3,
+   "zeitraum": "langfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "Micron Technology erweitert die Partnerschaft mit Apple: Ab 2028 soll in Virginia LPDDR5X-Speicher für Apples eigene 5G-Modems produziert werden, gestützt durch Abnahmezusagen von rund 8,5 Milliarden Dollar.",
+   "wirkung": "Die Zusage sichert Apple Speicherkapazitäten und stärkt die Unabhängigkeit bei eigenen Modems, was langfristig Kosten und Lieferrisiken begrenzen kann. Der Effekt auf den Kurs ist wegen des späten Starttermins 2028 und der noch unklaren Margenwirkung eher gering bis moderat.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T23:43:32Z",
+   "reaktion": {
+    "start": 328.73,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "675da87c69a5ed:NVDA",
+   "ticker": "NVDA",
+   "titel": "Nvidia-Rally rückt drei KI-Chipaktien wieder in den Fokus",
+   "titel_original": "Nvidia Stock Rally Puts These 3 AI Chip Shares Back On The Radar",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-rally-puts-3-231723333.html?.tsrc=rss",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-17T23:17:23Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "ki-boom",
+    "nvidia-datacenter"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Nach einem berichteten Plan von Anthropic, Chips für 17 Mrd. US-Dollar zu kaufen, stieg Nvidia zweistellig und der Nasdaq deutlich. Der Artikel behandelt drei weitere Chipwerte.",
+   "wirkung": "Der Kurssprung ist bereits passiert und stark stimmungsgetrieben. Ein Teil der Anthropic-Nachricht dürfte eingepreist sein, Nachkorrekturen sind möglich.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -2.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T23:43:41Z",
+   "reaktion": {
+    "start": 137.77,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "298c9dbf9b3289:NVDA",
+   "ticker": "NVDA",
+   "titel": "Nvidia-Manager sieht Robotik-Trainingsbudgets bis zu zehnfach steigen",
+   "titel_original": "NVIDIA Executive Sees Robotics Training Budgets Rising as Much as 10-Fold in a Year",
+   "link": "https://www.marketbeat.com/instant-alerts/event-nvidia-executive-sees-robotics-training-budgets-rising-as-much-as-10-fold-in-a-year-2026-12-17/?utm_source=yahoofinance&utm_medium=yahoofinance&.tsrc=rss",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-17T23:14:18Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "cuda",
+    "ki-boom",
+    "nvidia-auto"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 1,
+   "zeitraum": "langfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "Ein Nvidia-Manager sieht kurzfristige KI-Chancen bei autonomen Fahrzeugen, mobilen Robotern und Industrieaufgaben, allgemeine Roboter bleiben Forschungsthema.",
+   "wirkung": "Langfristig positiver Ausblick für KI-Software und Hardware, kurzfristig kaum kursrelevant. Es handelt sich um eine Aussage ohne konkrete Zahlen zu Umsatz.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T23:43:41Z",
+   "reaktion": {
+    "start": 137.77,
+    "seit": 0.0
+   }
+  },
   {
    "key": "dd4b522b491e1a:AAPL",
    "ticker": "AAPL",
@@ -455,6 +585,39 @@
    }
   },
   {
+   "key": "22d36b6d7af00d:NVDA",
+   "ticker": "NVDA",
+   "titel": "Nvidia-Aktie verzeichnet größten Gewinn seit Jensen Huangs Rückkehr als CEO",
+   "titel_original": "Nvidia stock posted its biggest gain since Jensen Huang returned as CEO",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5XRUtWTGx2N1dZMVJlRTVyOEVtdHVna3FiWFBmQkF5TmZ3dkl4RmpFMGVZc0pWNWVvNFBUX1ZHeHBjUWpVV0tJcmkyY1RWQ2pmZlBqUjI3d09UcmM4Y0ZoV2kxbGFkcTNZb2ZpVE5GREJuX29y?oc=5",
+   "quelle": "Quartz",
+   "zeit": "2026-12-17T22:45:35Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "jensen-huang",
+    "nvidia-datacenter"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Die Nvidia-Aktie legte deutlich zu, den Titel liefert nur die Quelle Quartz ohne weiteren Text.",
+   "wirkung": "Kursgewinne dieser Größenordnung spiegeln vermutlich die Anthropic-Nachricht wider. Wegen der dünnen Datenlage ist die Einschätzung unsicher.",
+   "sicherheit": 0.4,
+   "erwartung": [
+    -2.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T23:43:41Z",
+   "reaktion": {
+    "start": 137.77,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
    "key": "ae2e53e6cb0fae:QBTS",
    "ticker": "QBTS",
    "titel": "D-Wave Quantum (NASDAQ:QBTS): Aktie steigt um 7,2 % – Das ist passiert",
@@ -482,7 +645,8 @@
    "gefunden": "2026-12-17T22:58:52Z",
    "reaktion": {
     "start": 9.32,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -515,7 +679,8 @@
    "gefunden": "2026-12-17T23:13:40Z",
    "reaktion": {
     "start": 137.77,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -546,7 +711,8 @@
    "gefunden": "2026-12-17T22:58:49Z",
    "reaktion": {
     "start": 102.34,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -580,7 +746,8 @@
    "gefunden": "2026-12-17T22:58:37Z",
    "reaktion": {
     "start": 137.77,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -614,7 +781,8 @@
    "gefunden": "2026-12-17T22:58:37Z",
    "reaktion": {
     "start": 137.77,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -9863,6 +10031,39 @@
    }
   },
   {
+   "key": "bd43df72b25e9a:NBIS",
+   "ticker": "NBIS",
+   "titel": "Microsoft-Aktie steigt um 3,9 %: Fokus auf 460 US-Dollar",
+   "titel_original": "Microsoft-Aktie steigt um 3,9 %: Fokus auf 460 US-Dollar",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTzhpLUVsbGdUNlRLbDBnaUdaMmpBaE50cVlwR1ZCLUhHWHZGODhHcmc0a2U1ZlEtOFdTbUxFcUFRMzRkU2N2MXJZckR5RUp2TWFZck9qbF83bnp1a2tHMHlnWmJiZlFMeUhXMVJwTktfTlI3clNQRjZtWlBNblp4TS0tOVBGTDJSajFsRmp4YzF3UQ?oc=5",
+   "quelle": "Traders Union",
+   "zeit": "2026-12-17T16:48:25Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft",
+    "nebius-cloud"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Die Microsoft-Aktie legt deutlich zu, der Kurs richtet sich auf die Marke von 460 US-Dollar aus. Der Text der Meldung ist knapp und enthält keine Ursachen.",
+   "wirkung": "Ein stärkeres Microsoft-Umfeld kann die Stimmung für KI-Infrastruktur-Werte wie Nebius leicht stützen, da Microsoft ein großer Kunde ist. Der direkte Effekt auf Nebius ist aber gering und unsicher, die Ursache des Anstiegs ist unbekannt.",
+   "sicherheit": 0.4,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T23:43:52Z",
+   "reaktion": {
+    "start": 103.22,
+    "1h": -1.52,
+    "seit": -0.85
+   }
+  },
+  {
    "key": "d29e72e22f77dc:NVDA",
    "ticker": "NVDA",
    "titel": "OpenAI nutzt KI, um einen eigenen Nvidia-Konkurrenten zu bauen",
@@ -11945,6 +12146,38 @@
    ],
    "methode": "ki",
    "gefunden": "2026-12-17T23:29:52Z",
+   "reaktion": {
+    "start": 134.145,
+    "1h": 1.16,
+    "seit": 2.7
+   }
+  },
+  {
+   "key": "1c2db92f68f106:NVDA",
+   "ticker": "NVDA",
+   "titel": "Handelsminister Lutnick bestreitet Kenntnis von Trump-Handel mit Nvidia-Aktien",
+   "titel_original": "Commerce Secy. Lutnick Denies Knowledge of President Trump Trading in NVIDIA Stock",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPeXdobHB3YXFpZm9NejRaMVF6WVB6QTVKWjJpQUk1WHJ2RWxFT01jOHNJMW55cHZpNmVhejV2WkZna294WHJtTzFXN0kwN3BxWUdpdmxjaS12alpNUEE0eVEwcm10b2NZT1VpZXFaUGRYY2hiRjVUQV9TWEtuYld3UldPTnd5bXBBZ0kybmNGcnhIMnRxU25UU1BEMHJWbEY0blNnbW1XWDJvMUthUzJpWldwZXp3QzFqbVpVOHptT05rYVd3UTlSX3hJQS1ZYk0?oc=5",
+   "quelle": "C-SPAN",
+   "zeit": "2026-12-17T15:55:23Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "exportverbot"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Politik",
+   "zusammenfassung": "Handelsminister Lutnick sagt, er wisse nichts von Aktiengeschäften Präsident Trumps mit Nvidia.",
+   "wirkung": "Politische Verstrickung um Nvidia kann Schlagzeilen und Unsicherheit erzeugen, eine direkte Geschäftswirkung ist aber unwahrscheinlich.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -1.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T23:43:41Z",
    "reaktion": {
     "start": 134.145,
     "1h": 1.16,
@@ -34279,6 +34512,41 @@
    }
   },
   {
+   "key": "5f6f3ed5e4cbd4:NBIS",
+   "ticker": "NBIS",
+   "titel": "CoreWeave Aktie News: Hausse bei CoreWeave am Mittwochnachmittag",
+   "titel_original": "CoreWeave Aktie News: Hausse bei CoreWeave am Mittwochnachmittag",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWWhHM2MtWThTRGxKdTd5enlFbm5uUTY5SVByRDFqYWhRdjZObzk4clh0a29lZW1hN21ncURLeHJUWm1kN3czNFlrR3E3TDZFMDBfbm1xR2JSTVZPeUxqU1N5TktDYmhLV3ptMndMOXQ5SzR5QVctV2VDMFNzNnZ4YlMzT0xQU05YOExpbnR5aEZ6TmNyVkk1ZA?oc=5",
+   "quelle": "finanzen.ch",
+   "zeit": "2026-12-16T15:29:00Z",
+   "via": "coreweave",
+   "via_name": "CoreWeave",
+   "knoten": [
+    "coreweave",
+    "ki-boom",
+    "nebius-cloud"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Konkurrenz",
+   "zusammenfassung": "Die CoreWeave-Aktie steigt am Mittwochnachmittag deutlich. Die Ursache wird in der Kurzmeldung nicht genannt.",
+   "wirkung": "CoreWeave ist der direkteste Konkurrent, ein Kurssprung dort zeigt oft eine positive Stimmung für GPU-Cloud-Anbieter insgesamt und kann Nebius mitziehen. Da die Ursache unbekannt ist, bleibt der Effekt unsicher.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    2.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T23:43:52Z",
+   "reaktion": {
+    "start": 88.08,
+    "1h": -1.18,
+    "1d": 16.56,
+    "seit": 16.19
+   }
+  },
+  {
    "key": "08f1d6532368c0:AAPL",
    "ticker": "AAPL",
    "titel": "Apple ist 18 % im Jahresvergleich gestiegen, Citi sieht weitere 22 %",
@@ -34523,6 +34791,42 @@
    }
   },
   {
+   "key": "817d11b7f19b8e:NBIS",
+   "ticker": "NBIS",
+   "titel": "Nebius Group (NBIS) erhält Genehmigungen für 50-MW-KI-Rechenzentrum in Spartanburg",
+   "titel_original": "Nebius Group (NBIS) Secures Permits For 50 MW Spartanburg AI Data Center",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdFNkZEpxRDhOZ09QNkdVemZKMUZzMjJfdXd4YlNxX3duZFBLWWtXMWxhZFFLWEFPV21zZ2Rsd2VfcmxHd01nY2JiRVFENXRPbDFBU1dqNS11ZXIzT1hnOTBzN1FrT1g3TVFJTlNaVUxDMjhPbHlUOHY5OEhacGRkdnJZT3dOSlFfQi1QVF95czFqZnRTV1hJc0oxWjF6Zw?oc=5",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-16T15:13:19Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "finanzierung",
+    "ki-boom",
+    "nebius-cloud",
+    "rz-ausbau"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "Nebius hat die Genehmigungen für ein 50-MW-KI-Rechenzentrum in Spartanburg erhalten. Damit kann der Rechenzentrums-Ausbau weitergehen.",
+   "wirkung": "Mehr genehmigte Kapazität ist ein positiver Schritt für das Wachstum der KI-Cloud, wirkt sich aber erst mit Inbetriebnahme und Auslastung spürbar aus. Ob die Kapazität zügig vermietet wird und wie stark die Finanzierung belastet, bleibt offen.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    3.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T23:43:52Z",
+   "reaktion": {
+    "start": 88.8035,
+    "1h": -3.16,
+    "1d": 15.37,
+    "seit": 15.24
+   }
+  },
+  {
    "key": "8ca5686d8fcf03:QBTS",
    "ticker": "QBTS",
    "titel": "D-Wave Quantum verkauft erstes Gate-Modell-System seit Quantum-Circuits-Übernahme",
@@ -34554,6 +34858,41 @@
     "1h": -3.27,
     "seit": 5.44,
     "1d": 6.06
+   }
+  },
+  {
+   "key": "fca9e0d793985d:NBIS",
+   "ticker": "NBIS",
+   "titel": "CoreWeave steigt um 13 % nach positiver Einschätzung von Baird",
+   "titel_original": "CoreWeave Rises 13% on Baird’s Favorable View",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5aNVFibkxLSWdvTDRpMGtaZEh3ZXpoM2JFMEk0bUdLOHZMTnBmYXp4SUNjMlF5bnYzTm1ySmdybDBjSGpvWk50NDlZY2FZdnNmbGtVTmpJUFZUOEhVYUE1MGd4MEdmRDhieFBUSENzMlRvdzQw?oc=5",
+   "quelle": "StocksToTrade",
+   "zeit": "2026-12-16T15:10:00Z",
+   "via": "coreweave",
+   "via_name": "CoreWeave",
+   "knoten": [
+    "coreweave",
+    "ki-boom",
+    "nebius-cloud"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Die Aktie von CoreWeave steigt um 13 %, ausgelöst durch eine positive Einschätzung der Bank Baird. Analystenlob dieser Art wirkt auf den ganzen Sektor.",
+   "wirkung": "Eine positive Analystenstimme zum direkten Konkurrenten kann die Bewertung der GPU-Cloud-Anbieter insgesamt anheben und Nebius mitziehen. Der Effekt ist meist kurzlebig und hängt davon ab, ob Nebius eigene Impulse hat.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    3.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T23:43:52Z",
+   "reaktion": {
+    "start": 88.8035,
+    "1h": -3.16,
+    "1d": 15.37,
+    "seit": 15.24
    }
   },
   {
@@ -39287,6 +39626,39 @@
    ],
    "methode": "ki",
    "gefunden": "2026-12-17T21:43:03Z",
+   "reaktion": {
+    "start": 327.63,
+    "1h": -0.73,
+    "1d": -0.35,
+    "seit": 0.34
+   }
+  },
+  {
+   "key": "590dca63b0c711:AAPL",
+   "ticker": "AAPL",
+   "titel": "Apple-Aktie 2026 um 22 % gestiegen trotz KI-Ausverkauf: Was kommt als Nächstes für AAPL?",
+   "titel_original": "Apple Stock Is Up 22% in 2026 Despite the AI Selloff: What's Next for AAPL?",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNlV3dGppQlE4Z0tfYmZiNFlVOGZWWXJEclpsWUlSN3FGS3lMNFd5aDFkRjdLdk5TNFhGakNnTTFZR1BRNjg0Skk3UGxmTFF1dy1Za195UFpFTlRNQzMwWV9QeTl6ekVYMzhWTUR1TEZQY0d0YU8tSElQdHV0Vm1yUHAzMFhXX2RxX29OYUxydThGaGp0RTZlNWlPMWc4aVBnd1E?oc=5",
+   "quelle": "Coinpaper",
+   "zeit": "2026-12-16T01:36:29Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "apple-intelligence"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Ein Artikel beschreibt, dass die Apple-Aktie im Jahr 2026 um etwa 22 Prozent zugelegt hat, obwohl es im KI-Sektor zu einem Ausverkauf kam. Es handelt sich um eine Marktbetrachtung ohne neue Unternehmensdaten.",
+   "wirkung": "Die Meldung beschreibt bereits eingetretene Kursentwicklungen und enthält keine neue fundamentale Information. Sie kann Stimmung erzeugen, dürfte den Kurs aber kaum eigenständig bewegen.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T23:43:32Z",
    "reaktion": {
     "start": 327.63,
     "1h": -0.73,
