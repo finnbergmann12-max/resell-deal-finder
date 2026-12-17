@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-17T22:31:27Z",
+ "stand": "2026-12-17T22:46:18Z",
  "meldungen": [
   {
    "key": "962cfb2d2d6c65:NBIS",
@@ -93,6 +93,37 @@
    "gefunden": "2026-12-17T22:28:58Z",
    "reaktion": {
     "start": 33.05,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "d1852dbb7ae5aa:NVDA",
+   "ticker": "NVDA",
+   "titel": "Nvidia-Aktie +12 % an einem Tag: Krise endgültig vorbei?",
+   "titel_original": "Nvidia-Aktie +12 % an einem Tag: Krise endgültig vorbei?",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVkRXd3FtUHR3YVBIMFUyb0Z3R2h0dVh0UWUtRU1GdVlpU1F1NTluMHNua19RLU5qSmM1SFFhQldRRTZUWE9zc3ZOM0JOaUtsa1NYaGQ4emk4alBUTjEyaTB2bHBpSVNDV0ZGYVdKOFEtM2d1N2lsMGhRYVZMVWRyWThSQUJrUXIyWHYtY2xkcHAtdw?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-17T22:24:35Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "nvidia-datacenter"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Die Nvidia-Aktie ist an einem Tag um rund 12 Prozent gestiegen. Der Artikel stellt die Frage, ob die vorherige Krise damit beendet ist.",
+   "wirkung": "Ein starker Tagesgewinn kann Momentum erzeugen, sagt aber wenig über die fundamentale Lage aus. Ob die Erholung anhält, hängt von künftigen Zahlen und Nachrichten ab; kurzfristige Rücksetzer sind nach so starken Bewegungen wahrscheinlich.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -3.0,
+    3.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T22:43:32Z",
+   "reaktion": {
+    "start": 137.77,
     "seit": 0.0
    }
   },
@@ -195,6 +226,40 @@
    }
   },
   {
+   "key": "d3a8896daaaaae:NVDA",
+   "ticker": "NVDA",
+   "titel": "Dell Technologies (DELL) Senate-Aussage enthüllt KI-Server-Exportwege und drohende Anklagen",
+   "titel_original": "Dell Technologies (DELL) Senate Testimony Exposed AI Server Export Channels And Looming Indictments",
+   "link": "https://finance.yahoo.com/technology/ai/articles/dell-technologies-dell-senate-testimony-221307684.html?.tsrc=rss",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-17T22:13:07Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "china",
+    "exportverbot",
+    "ki-boom",
+    "nvidia-datacenter"
+   ],
+   "stimmung": -2,
+   "wichtigkeit": 4,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Recht",
+   "zusammenfassung": "In einer Senatsanhörung wurde Dell mit Nvidia-KI-Chip-Exporten an ausländische Käufer in Verbindung gebracht. Bundesstaatsanwälte sollen Anklagen wegen Umgehung von Exportkontrollen vorbereiten.",
+   "wirkung": "Mögliche Exportverbote oder Strafen könnten Nvidias Umsatz in Märkten wie China und über Server-Partner direkt belasten. Zudem drohen Reputationsschäden und strengere Regeln für den Vertrieb; das Ausmaß ist derzeit unklar.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -6.0,
+    -1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T22:43:32Z",
+   "reaktion": {
+    "start": 137.77,
+    "seit": 0.0
+   }
+  },
+  {
    "key": "5c1dadf4ac7c3d:NVDA",
    "ticker": "NVDA",
    "titel": "TSMC-Aktie: Rücksetzer als Einstiegschance?",
@@ -293,6 +358,38 @@
    }
   },
   {
+   "key": "43c8ed4394c428:NVDA",
+   "ticker": "NVDA",
+   "titel": "Lee: Rückgewinnung von Samsung ₩180.000 und SK Hynix ₩1,2 Mio. könnte 30 Jahre dauern",
+   "titel_original": "Lee Says Reclaiming Samsung's ₩180,000, SK Hynix's ₩1.2 Million May Take 30 Years",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBCSzZtU1ktT1h4YzQ4V0tOY1gydDBOaU5QaDFFRFczNmRHTlFMOFRXMlM0OWlyQTBNMjlvVVZJUElXMTRRV0dweTNDemwxRUhUTDlPUnJNb2E?oc=5",
+   "quelle": "파이낸셜뉴스",
+   "zeit": "2026-12-17T22:03:35Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "samsung",
+    "sk-hynix"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 1,
+   "zeitraum": "langfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Ein koreanischer Politiker äußert sich zu den historischen Kurshöchstständen von Samsung und SK Hynix. Es geht um die lange Dauer, bis deren Aktienkurse wieder dieses Niveau erreichen könnten.",
+   "wirkung": "Die Aussage betrifft vor allem den koreanischen Markt und hat für Nvidia nur indirekten Bezug über den Speicherlieferanten SK Hynix. Eine nennenswerte Kursauswirkung auf Nvidia ist unwahrscheinlich.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T22:43:32Z",
+   "reaktion": {
+    "start": 137.77,
+    "seit": 0.0
+   }
+  },
+  {
    "key": "82cc549831548d:AAPL",
    "ticker": "AAPL",
    "titel": "iOS 27.4 Änderungen, Vision Pro Aktie schwindet, Apple Home Collection im Test",
@@ -322,6 +419,37 @@
    "gefunden": "2026-12-17T22:28:34Z",
    "reaktion": {
     "start": 328.73,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "24b99becec6051:NVDA",
+   "ticker": "NVDA",
+   "titel": "SK Hynix-Aktienrückkauf endet und lässt KOSPI ohne Stütze",
+   "titel_original": "SK hynix Buyback Ends, Leaving KOSPI Without Its Shield",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQLWdmbEFsQk5kRUxFQzUzSjl0eWt5UEltSVJka0N1d21IaTFnTVcza083VlhqYmtKd1lkSzJlLUItenFZTTFoN3FMVU9ZbGk4d2NJaVdKeVVVNHBaN05HQmpqMUtwM0xUSnJEVVVvTEhyNTJMdzZyY0dCOVZSQ1o4dV8zVXNoRnc1LVppSlQwOVpKamtrOE1DNllzQQ?oc=5",
+   "quelle": "Seoul Economic Daily",
+   "zeit": "2026-12-17T22:00:27Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "sk-hynix"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Kapital",
+   "zusammenfassung": "Der Aktienrückkauf von SK Hynix ist beendet, der die Kurse bisher gestützt hatte. Damit fällt eine Kaufunterstützung am koreanischen Markt weg.",
+   "wirkung": "Für SK Hynix, einen wichtigen HBM-Speicherlieferanten von Nvidia, kann der Wegfall der Stütze den Kurs belasten. Auf Nvidia wirkt sich das nur indirekt aus, etwa über mögliche Lieferkettenbedenken.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -2.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T22:43:32Z",
+   "reaktion": {
+    "start": 137.77,
     "seit": 0.0
    }
   },
@@ -455,6 +583,38 @@
    }
   },
   {
+   "key": "af410bf7157744:NVDA",
+   "ticker": "NVDA",
+   "titel": "Kongressabgeordneter verkaufte Nvidia-Aktien einen Tag nach Jensen Huangs Rücktritt als CEO",
+   "titel_original": "Congressman Sold Nvidia Stock the Day After Jensen Huang Resigned as CEO",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxObmxrRHR3elVOeEVLSzhTNkczdVdLY1ZENkJqYlo3NzRiYmlyT3dIaFFCelNzYXZNemRpTGh2M084VWhBX1IzUDB4VThuQWY0cUNtOFlPUXM2M2JSZlY2NUQxMDhoazlFR1RoNDIwb090cXNQbGlGQmtZa3VZb0R6bElyMVZ5Rmo1WjdrMXhLVTN6UE9XRmZSbXFQNWZHRjZ1NVpiNFAwdGRBdk5veUpHT19SM2FsYk1pMXZTQWRmN2g1clNY?oc=5",
+   "quelle": "Benzinga",
+   "zeit": "2026-12-17T21:52:29Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "jensen-huang",
+    "nvidia-datacenter"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Management",
+   "zusammenfassung": "Ein Kongressabgeordneter hat Nvidia-Aktien verkauft, einen Tag nachdem Jensen Huang als CEO zurückgetreten sein soll. Der Verkauf wirft Fragen zu Insiderwissen auf.",
+   "wirkung": "Ein Rücktritt des CEO wäre für Nvidia ein relevantes Führungsthema und könnte Unsicherheit schaffen. Die Meldung selbst ist allerdings ein Politikerhandel und hat wohl nur begrenzten direkten Einfluss; die Richtigkeit des Rücktritts ist aus dem Text nicht eindeutig klar.",
+   "sicherheit": 0.4,
+   "erwartung": [
+    -2.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T22:43:32Z",
+   "reaktion": {
+    "start": 137.77,
+    "seit": 0.0
+   }
+  },
+  {
    "key": "a3425525cb2177:NVDA",
    "ticker": "NVDA",
    "titel": "Börsentag, 17. Dez.: Nvidia springt auf erneute KI-Chip-Nachfrage vor Micron-Zahlen",
@@ -488,6 +648,39 @@
    }
   },
   {
+   "key": "16e1f5d49a71df:NVDA",
+   "ticker": "NVDA",
+   "titel": "Nvidias Aktie verzeichnet größten Gewinn seit dem Tag von Jensen Huangs Rückkehr als CEO",
+   "titel_original": "Nvidia’s stock books its biggest gain since the day of Jensen Huang’s return as CEO",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSm1HaW5GRVNtS25BckNKdG5zRk1xU1hwMzEtYlRlUjc1Qm9Bb2czTEI3WTFTWV9yY3lxQlNLbTA1UzluUURBa1BWTHJHS0Rzb084VXNUVHVHUWFsNDZjLTFPbG9XaTJQbU5lb081NFZuSmtVLTJON25TNWpwQWZCNl9jMkctSS04VDl2ODdFMjV4TGd5bElvY3pGTnVXUDdHcmNVSVRjSzBBdDRKRHVWdm55dlFLZXNtREZUNWtsU2xsUUQ1aHc?oc=5",
+   "quelle": "MarketWatch",
+   "zeit": "2026-12-17T21:44:00Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "jensen-huang",
+    "nvidia-datacenter"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Die Nvidia-Aktie hat ihren größten Tagesgewinn seit der Rückkehr von Jensen Huang als CEO verzeichnet. Die Bewegung ist deutlich, ohne eine klar benannte neue Grundsatznachricht.",
+   "wirkung": "Ein starker Kursanstieg kann Anleger-Stimmung verbessern, kurzfristig aber auch für Schwankungen sorgen. Die Nachhaltigkeit ist ungewiss.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -2.0,
+    2.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T22:43:32Z",
+   "reaktion": {
+    "start": 137.77,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
    "key": "291c4a6ee6c645:NVDA",
    "ticker": "NVDA",
    "titel": "Technologie-Rally hebt Aktienmärkte nach KI-Turbulenzen",
@@ -517,7 +710,8 @@
    "gefunden": "2026-12-17T21:58:25Z",
    "reaktion": {
     "start": 137.77,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -549,7 +743,8 @@
    "gefunden": "2026-12-17T21:58:25Z",
    "reaktion": {
     "start": 137.77,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -581,7 +776,8 @@
    "gefunden": "2026-12-17T21:43:27Z",
    "reaktion": {
     "start": 33.05,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -613,7 +809,8 @@
    "gefunden": "2026-12-17T21:58:25Z",
    "reaktion": {
     "start": 137.77,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -645,7 +842,8 @@
    "gefunden": "2026-12-17T21:58:40Z",
    "reaktion": {
     "start": 33.05,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -677,7 +875,8 @@
    "gefunden": "2026-12-17T21:58:44Z",
    "reaktion": {
     "start": 9.32,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -708,7 +907,8 @@
    "gefunden": "2026-12-17T21:58:48Z",
    "reaktion": {
     "start": 11.25,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -974,6 +1174,39 @@
     "start": 9.32,
     "seit": 0.0,
     "1h": null
+   }
+  },
+  {
+   "key": "903ffd7fa3d079:NVDA",
+   "ticker": "NVDA",
+   "titel": "Zu früh für Nvidia-Aktie? Anleger wetten auf einen weiteren Rücktritt von Jensen Huang",
+   "titel_original": "Too Soon to Buy Nvidia Stock? Investors Bet On Another Jensen Huang CEO Exit",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBNbFZOUEVNSmxVU3dad05FaERqMXhzNnJ4SmJWazFIN3pvTnE1NkVDamJnUU5sdldXN3F2RU50S2VLVVdUMklaaHVKYzlFdEJrRThSUnJDajdNYzAtNzR6T0E2VGVQMGhYTFZV?oc=5",
+   "quelle": "BeInCrypto",
+   "zeit": "2026-12-17T21:13:33Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "jensen-huang",
+    "nvidia-datacenter"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Management",
+   "zusammenfassung": "Anleger setzen offenbar auf einen erneuten Abgang von CEO Jensen Huang. Der Artikel rät zur Vorsicht beim Kauf der Nvidia-Aktie.",
+   "wirkung": "Spekulationen über eine Führungswechsel können Unsicherheit und Kursschwankungen auslösen. Ohne offizielle Bestätigung bleibt die Wirkung begrenzt und vor allem stimmungsbezogen.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -3.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T22:43:32Z",
+   "reaktion": {
+    "start": 137.77,
+    "1h": null,
+    "seit": 0.0
    }
   },
   {
@@ -3153,6 +3386,39 @@
    }
   },
   {
+   "key": "699987eea4df01:NBIS",
+   "ticker": "NBIS",
+   "titel": "Nebius Group (NASDAQ:NBIS) steigt heute um 11 %, da die Erholung der KI-Infrastruktur anhält",
+   "titel_original": "Nebius Group (NASDAQ:NBIS) Stock Jumps 11% Today as AI Infrastructure Rebound Extends",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQT1hkM3NwWW5QbzRxb3hrYWZ2ZGRVLXBtSzgtQ2tybDZDV1ZZMC16TmpObXBDWm40UGFtWFdQUkdEWHQwdU1ncHhkYmpJRFVoQUJIMkZFOEVmU2lWSW1iR0tSRVVsckJRQ2djRnR3N2liTGpWMndrTGRRRmZSSkNCZFFzcDU2aWdSLVExU3doVlpRd0VFOHV6NEY1aWdwYkRDRmxDckVBaEIxZ2VSOE5Oams3am1LWDdDSWRmWHdPUkVVUnY3X2RZYzl3?oc=5",
+   "quelle": "kalkine.com",
+   "zeit": "2026-12-17T19:35:00Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "ki-boom",
+    "nebius-cloud"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Die Nebius-Aktie legte am Tag um rund 11 % zu. Als Grund wird eine anhaltende Erholung der KI-Infrastruktur-Werte genannt.",
+   "wirkung": "Der Kursanstieg spiegelt eher Sektorstimmung als eine neue Unternehmensnachricht wider. Kurzfristig kann sich das nach Tagesgewinnen schnell wieder umkehren, zumal die Bewegung stark schwankungsanfällig ist.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    -4.0,
+    3.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T22:43:44Z",
+   "reaktion": {
+    "start": 102.55,
+    "1h": -0.24,
+    "seit": -0.2
+   }
+  },
+  {
    "key": "e37803b0a260b4:NVDA",
    "ticker": "NVDA",
    "titel": "Lutnick habe sich in Aussage der Verantwortung entzogen, sagt Panetta",
@@ -3584,6 +3850,40 @@
     "start": 137.6301,
     "seit": 0.1,
     "1h": 0.46
+   }
+  },
+  {
+   "key": "4ebee64a3eefed:NBIS",
+   "ticker": "NBIS",
+   "titel": "Nebius-Aktie abgestuft wegen möglicher Finanzierungsprobleme für Pläne 2027 – Baird senkt Kursziel um 45 %",
+   "titel_original": "Nebius Stock Downgraded On Potential Funding Challenge That Could Impact 2027 Plans – Baird Slashes Price Target By 45%",
+   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPcm1UOG53VHVZdVhHd2pmY0ZucEt0LUZLd2ItLTJ0US1qU2dLLVM3NFdfeWU3TjkweVdINGZjLUNPXzRpRTFZejY5QUl1S290QVMxOUhTQnBia0JPOHhmMDh6QXR3NHdJd2YwbUo4V19uVW5BS2lwQUxRQkNBX2VmRFNlY0cweTl6d1g0T0UyWFZTZXUxNk5UR1ZMTFlhR0haRDhXMHpRdkp5bkxZcU5zZXJRa3Zya09BSkNta2tIdzNFQ3hreVdvR2VCTkdIZDNnWDQ1SGZPMEhnM3k0cFBXaGF6U2xlSTExVWNzZ2hpbnRwbWtGRDdseF9iYUN3T1JqR0NGRS1kWmZaaDZH?oc=5",
+   "quelle": "Stocktwits",
+   "zeit": "2026-12-17T19:20:57Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "finanzierung",
+    "nebius-cloud",
+    "rz-ausbau"
+   ],
+   "stimmung": -2,
+   "wichtigkeit": 4,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Baird hat die Einstufung der Nebius-Aktie gesenkt und das Kursziel um 45 % reduziert. Begründet wird das mit möglichen Schwierigkeiten bei der Finanzierung der Ausbaupläne für 2027.",
+   "wirkung": "Eine deutliche Kürzung des Kursziels durch einen Analysten belastet die Stimmung und kann Verkäufe auslösen. Da der Ausbau stark auf Fremd- und Eigenkapital angewiesen ist, ist die Finanzierungsfrage zentral und der Kursdruck kann anhalten.",
+   "sicherheit": 0.75,
+   "erwartung": [
+    -12.0,
+    -4.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T22:43:44Z",
+   "reaktion": {
+    "start": 102.1699,
+    "1h": 0.32,
+    "seit": 0.17
    }
   },
   {
@@ -12559,6 +12859,39 @@
    }
   },
   {
+   "key": "8bf7fdf0638f41:AAPL",
+   "ticker": "AAPL",
+   "titel": "Dell-Aktie steigt um mehr als 7 % nach Foxconn-KI-Cluster-Auftrag",
+   "titel_original": "Dell Technologies shares gain more than 7% after securing Foxconn AI cluster deal",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdlhZZFdjM1FyTzQxbjB0TXRqam1jWXFBUTYwVWt3b1RCSEtfU1B3ZUlXVmMxZGJvUUhwWVIzdU9RbmlMN2t4LTdVQThLOFRYZlo5ZEpyVnVOSDZ3aWJyREpvU1JvejlEemJ2aDNfRVJnTzNHRVdUdHdsMkJQbDh2a0dwOEVlbnhEdkFkOEs5OU9Qb2d6RmZaWA?oc=5",
+   "quelle": "Traders Union",
+   "zeit": "2026-12-17T14:44:36Z",
+   "via": "foxconn",
+   "via_name": "Foxconn",
+   "knoten": [
+    "foxconn",
+    "iphone"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Auftrag",
+   "zusammenfassung": "Dell hat laut Meldung einen Auftrag für einen KI-Cluster von Foxconn gesichert, was den Kurs von Dell nach oben trieb. Die Meldung betrifft Apple nur indirekt über Foxconn als Apple-Zulieferer.",
+   "wirkung": "Foxconn ist als Montagepartner für iPhones wichtig, doch ein KI-Serverauftrag an Dell hat für Apples Produktion kaum direkte Bedeutung. Die Nachricht zeigt eher, dass Foxconn Kapazitäten auch in KI-Hardware einsetzt. Auswirkungen auf den Apple-Kurs sind daher gering und unsicher.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T22:43:21Z",
+   "reaktion": {
+    "start": 326.47,
+    "1h": 0.03,
+    "seit": 0.69
+   }
+  },
+  {
    "key": "af9e72870efe54:NVDA",
    "ticker": "NVDA",
    "titel": "Lutnick gibt Eröffnungsstatement vor dem Bankenausschuss des Senats ab",
@@ -20876,6 +21209,102 @@
    }
   },
   {
+   "key": "544efc277b3415:IONQ",
+   "ticker": "IONQ",
+   "titel": "Ein 10-minütiger Teams-Call, dann Entlassungen: Wie 230 IBM-Mitarbeiter ihre Stelle verloren",
+   "titel_original": "A 10-minute Teams call, then layoffs: How IBM's 230 employees lost their jobs",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWlhxLUVjaFFsbkxwNjJfT1hPaS1NYk5UWnNhYThFYi1KdlR3VUdIaERYSjY3MUdaUEkyY20xZEJENXJmVXIxMDNDaGxvYmVwNU0zY2RtalJvSGpoR2pZTnZNSVRaX2djRDZ6Y2FYMnRCTkhQYWpqLUpyZ1dDbXdvdVZOZDI1SWNCMWFOSzd3d0tlaXJFajhRSGlGbUhwRzBPeFZEbzVKTUpiaTNFd1h4a0VycGh2VW15WXhIYkhEblVabDU2elA4dUhIaDBMb0g1VmM3R1Vn0gHWAUFVX3lxTFBaWHEtRWNoUWxuTHA2Ml9PWE9pLU1iTlRac2FhOEViLUp2VHdVR0hoRFhKNjcxR1pQSTJjbTFkQkQ1cmZVcjEwM0NobG9iZXA1TTNjZG1qUm9IamhHallOdk1JVFpfZ2NENnpjYVgydEJOSFBhamotSnJnV0Ntd291Vk5kMjVJY0IxYU5LN3d3S2VpckVqOFFIaUZtSHBHME94VkRvNUpNSmJpM0V3WHhrRXJwaHZVbXlZeEhiSERuVVpsNTZ6UDh1SEhoMExvSDVWYzdHVWc?oc=5",
+   "quelle": "India Today",
+   "zeit": "2026-12-17T08:50:45Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Management",
+   "zusammenfassung": "IBM hat etwa 230 Mitarbeiter in einem kurzen Online-Termin entlassen. Es handelt sich um Stellenabbau bei einem Konkurrenten im Quantenumfeld.",
+   "wirkung": "Stellenabbau bei IBM kann als Zeichen von Kostendruck im Konzern gelesen werden, was den Wettbewerb im Quantenbereich indirekt betreffen könnte. Auf IonQ selbst hat die Meldung voraussichtlich nur geringen, schwer einschätzbaren Einfluss. Die Auswirkung bleibt unsicher.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T22:43:49Z",
+   "reaktion": {
+    "start": 29.97,
+    "1h": 7.57,
+    "seit": 10.28
+   }
+  },
+  {
+   "key": "544efc277b3415:QBTS",
+   "ticker": "QBTS",
+   "titel": "Ein 10-minütiger Teams-Call, dann Entlassungen: Wie 230 IBM-Mitarbeiter ihre Stelle verloren",
+   "titel_original": "A 10-minute Teams call, then layoffs: How IBM's 230 employees lost their jobs",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWlhxLUVjaFFsbkxwNjJfT1hPaS1NYk5UWnNhYThFYi1KdlR3VUdIaERYSjY3MUdaUEkyY20xZEJENXJmVXIxMDNDaGxvYmVwNU0zY2RtalJvSGpoR2pZTnZNSVRaX2djRDZ6Y2FYMnRCTkhQYWpqLUpyZ1dDbXdvdVZOZDI1SWNCMWFOSzd3d0tlaXJFajhRSGlGbUhwRzBPeFZEbzVKTUpiaTNFd1h4a0VycGh2VW15WXhIYkhEblVabDU2elA4dUhIaDBMb0g1VmM3R1Vn0gHWAUFVX3lxTFBaWHEtRWNoUWxuTHA2Ml9PWE9pLU1iTlRac2FhOEViLUp2VHdVR0hoRFhKNjcxR1pQSTJjbTFkQkQ1cmZVcjEwM0NobG9iZXA1TTNjZG1qUm9IamhHallOdk1JVFpfZ2NENnpjYVgydEJOSFBhamotSnJnV0Ntd291Vk5kMjVJY0IxYU5LN3d3S2VpckVqOFFIaUZtSHBHME94VkRvNUpNSmJpM0V3WHhrRXJwaHZVbXlZeEhiSERuVVpsNTZ6UDh1SEhoMExvSDVWYzdHVWc?oc=5",
+   "quelle": "India Today",
+   "zeit": "2026-12-17T08:50:45Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Konkurrenz",
+   "zusammenfassung": "Bei IBM wurden rund 230 Mitarbeiter in einem kurzen Online-Termin entlassen. Es handelt sich um Personalabbau bei einem Konkurrenten im Quantencomputing-Umfeld.",
+   "wirkung": "Der Stellenabbau bei IBM deutet eher auf Restrukturierung hin und hat wahrscheinlich nur geringe direkte Auswirkungen auf D-Wave. Denkbar ist eine leichte Verschiebung der Wettbewerbswahrnehmung, die Auswirkung auf den Kurs bleibt aber unsicher.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -1.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T22:43:52Z",
+   "reaktion": {
+    "start": 8.69,
+    "1h": 7.36,
+    "seit": 7.25
+   }
+  },
+  {
+   "key": "544efc277b3415:RGTI",
+   "ticker": "RGTI",
+   "titel": "Ein 10-minütiger Teams-Call, dann Entlassungen: Wie 230 IBM-Mitarbeiter ihren Job verloren",
+   "titel_original": "A 10-minute Teams call, then layoffs: How IBM's 230 employees lost their jobs",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWlhxLUVjaFFsbkxwNjJfT1hPaS1NYk5UWnNhYThFYi1KdlR3VUdIaERYSjY3MUdaUEkyY20xZEJENXJmVXIxMDNDaGxvYmVwNU0zY2RtalJvSGpoR2pZTnZNSVRaX2djRDZ6Y2FYMnRCTkhQYWpqLUpyZ1dDbXdvdVZOZDI1SWNCMWFOSzd3d0tlaXJFajhRSGlGbUhwRzBPeFZEbzVKTUpiaTNFd1h4a0VycGh2VW15WXhIYkhEblVabDU2elA4dUhIaDBMb0g1VmM3R1Vn0gHWAUFVX3lxTFBaWHEtRWNoUWxuTHA2Ml9PWE9pLU1iTlRac2FhOEViLUp2VHdVR0hoRFhKNjcxR1pQSTJjbTFkQkQ1cmZVcjEwM0NobG9iZXA1TTNjZG1qUm9IamhHallOdk1JVFpfZ2NENnpjYVgydEJOSFBhamotSnJnV0Ntd291Vk5kMjVJY0IxYU5LN3d3S2VpckVqOFFIaUZtSHBHME94VkRvNUpNSmJpM0V3WHhrRXJwaHZVbXlZeEhiSERuVVpsNTZ6UDh1SEhoMExvSDVWYzdHVWc?oc=5",
+   "quelle": "India Today",
+   "zeit": "2026-12-17T08:50:45Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Management",
+   "zusammenfassung": "Bei IBM wurden 230 Mitarbeiter in einem kurzen Videocall entlassen. Es handelt sich um einen Personalabbau bei einem Konkurrenten im Quantencomputing-Umfeld.",
+   "wirkung": "Ein Stellenabbau bei IBM kann als Zeichen für Kostendruck oder Umstrukturierung im Konkurrenzumfeld gelesen werden, hat aber für Rigetti selbst kaum direkte Auswirkungen. Möglich ist eine leicht negative Stimmung im Sektor, der Effekt auf den Kurs dürfte gering und schwer messbar sein.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -1.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T22:43:56Z",
+   "reaktion": {
+    "start": 10.42,
+    "1h": 7.53,
+    "seit": 7.97
+   }
+  },
+  {
    "key": "2b8fbc7096bde6:AAPL",
    "ticker": "AAPL",
    "titel": "Apple droht 2027 die schlechteste Aktie der Magnificent Seven zu werden",
@@ -26123,6 +26552,40 @@
    }
   },
   {
+   "key": "92207f3d223aa5:NBIS",
+   "ticker": "NBIS",
+   "titel": "Nebius Group (NASDAQ: NBIS) vor 45-Mrd.-$-Ausgabentest – Baird halbiert Kursziel wegen Finanzierungszweifeln",
+   "titel_original": "Nebius Group (NASDAQ: NBIS) Faces $45B Spending Test As Baird Cuts Price Target In Half On Financing Doubts",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxORU9zQng3NGlOMWZiaV9fOHl4LWdhRU5uc0F5aEZ4Z2FEMzRPRW1DcThlOU1tdWRzSi1mTmFRTUh3X2o0d3F2aWZlenZSd3JvR0tDZGVTRTFhakwxdXJlVUN3UEFQNlJZWFA4MDR4bmYxRGxKZ29pRldaN0NxQl9rMjhWNlMyQjZWRXgyTldvZ0V3MDFKbE9JbWZxRWpXbWxTV1poajhaVnYxR0JENnBxVnRJR1hkTllidVBGNWtub25rQzQxWk9FRHhua1pBRzFBellrNmJOZFYxaFdKU1Fta202U1RNbDA?oc=5",
+   "quelle": "Foreign Policy Journal",
+   "zeit": "2026-12-16T23:23:00Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "finanzierung",
+    "ki-boom",
+    "rz-ausbau"
+   ],
+   "stimmung": -2,
+   "wichtigkeit": 4,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Baird halbiert das Kursziel für Nebius wegen Zweifeln an der Finanzierung eines geplanten Ausgabenvolumens von rund 45 Mrd. $. Die Meldung wiederholt die Analystenabstufung in ausführlicherer Form.",
+   "wirkung": "Die Zweifel an der Finanzierbarkeit des großen Ausbauprogramms belasten das Vertrauen der Anleger. Sollte sich die Finanzierung verzögern oder teurer werden, drückt das auf Kurs und Verwässerungsrisiko.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    -12.0,
+    -4.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T22:43:44Z",
+   "reaktion": {
+    "start": 93.38,
+    "1h": 11.06,
+    "seit": 9.6
+   }
+  },
+  {
    "key": "4f22af79c9ea83:AAPL",
    "ticker": "AAPL",
    "titel": "TSMC wählt Brazos County, Texas, für 22,6-Mrd.-USD-Halbleitercampus vorbehaltlich Steuergenehmigungen",
@@ -26189,6 +26652,39 @@
    }
   },
   {
+   "key": "87dc4f1d746e53:NBIS",
+   "ticker": "NBIS",
+   "titel": "CoreWeave wurde aus dem Nasdaq-100 entfernt – ist der Absturz vorbei?",
+   "titel_original": "CoreWeave has been removed from the Nasdaq-100. Has the dive... - Futubull Community",
+   "link": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxPS0pNRWpLeDBUVWpleFdTYWhPeTUwcXU3TGVDUmZ1QThvOXJ3aUtXbGNZaVhMSDdpdnV3NUNUWk53S2pNbmg0dzlRSkVkWVhNSmFMQVg5RVVUalROUmM0c1V6cUVFb3BETmRXc0dhX0pFcGZBdE04aTR2eHNiVm1DUXBsNDAyMmNRWlRfMlJpUVRUM1d2TnQxdnJDTVVHeE1ZWVphWVFoZXdQc1NmQmdfLXZTLXV3QTRaQ0p6UXhwUkdQVllZQVFrX20zVkl6TmJQV2tQZndHdEdaQzZhMnpySVREcWliU3dKaXQ5Njlfbk5EUnRGME9uR3NTTnI2ay03a24xSmpSN0hwZEdrZDIxZ29MS1dPeWMyTnFSa3dVckM0MjRKVXl3V0I0UDBrR3VDQUtTeWdGQ2ZsOG9sMjJyUDlIM2Y5QTRMdlhIU3g4RzNuNWRWZldmdA?oc=5",
+   "quelle": "富途牛牛",
+   "zeit": "2026-12-16T22:59:45Z",
+   "via": "coreweave",
+   "via_name": "CoreWeave",
+   "knoten": [
+    "coreweave",
+    "ki-boom"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Konkurrenz",
+   "zusammenfassung": "CoreWeave wurde aus dem Nasdaq-100 entfernt, was in der Community als Kursabsturz diskutiert wird. Die Meldung betrifft direkt den größten Wettbewerber.",
+   "wirkung": "Die Schwäche bei CoreWeave kann auf den ganzen Sektor abfärben, zeigt aber auch Druck auf KI-Cloud-Anbieter. Für Nebius ist das eher ein Stimmungssignal als ein eigener Geschäftsfaktor.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -4.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T22:43:44Z",
+   "reaktion": {
+    "start": 93.38,
+    "1h": 11.06,
+    "seit": 9.6
+   }
+  },
+  {
    "key": "da93c4f848524a:AAPL",
    "ticker": "AAPL",
    "titel": "Samsung und TSMC kündigen Investitionen in Chipfabriken in Texas an",
@@ -26251,7 +26747,42 @@
    "reaktion": {
     "start": 326.49,
     "1h": -0.01,
-    "seit": 0.69
+    "seit": 0.69,
+    "1d": null
+   }
+  },
+  {
+   "key": "dd90b70996fd47:NBIS",
+   "ticker": "NBIS",
+   "titel": "Nebius Group (NASDAQ:NBIS) Aktie steigt um 9,2 % – das steckt dahinter",
+   "titel_original": "Nebius Group (NASDAQ:NBIS) Shares Climb 9.2% - Here's Why",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSjdSTy04bFpFXzlHN19uVm9MYy16VHp5YzhMVXVKVVJ0WHMxa0YzT203YW1ReHFIWjBBLTFvdjM3MWhRWDZ2bk4wMTFnWVp0WW1peElCZTFyalNNNXlnck5qa3owNEpCMzJzYm1KY3lIYjl2YlFRT2hSZ09qbXJCMXFuQ283RzZWanQ2ZGNhS2lKelN0UENlUjZHTVE4Y2hCa0Mzb0wwVVhyZEQzejNJ?oc=5",
+   "quelle": "MarketBeat",
+   "zeit": "2026-12-16T22:32:21Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "ki-boom",
+    "nebius-cloud"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Die Nebius-Aktie legte um rund 9,2 % zu. Die Meldung nennt keine neue Unternehmensnachricht, sondern beschreibt nur die Kursbewegung.",
+   "wirkung": "Der Kursgewinn ist vermutlich eine kurzfristige Gegenbewegung nach den Verlusten durch die Abstufung. Ohne neue Fundamentaldaten ist eine Fortsetzung unsicher.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -4.0,
+    3.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T22:43:44Z",
+   "reaktion": {
+    "start": 93.38,
+    "1h": 11.06,
+    "1d": null,
+    "seit": 9.6
    }
   },
   {
@@ -36026,6 +36557,42 @@
    }
   },
   {
+   "key": "3c5a5b97ce9207:AAPL",
+   "ticker": "AAPL",
+   "titel": "Gouverneur Abbott: TSMC wählt Brazos County für neuen Campus, kündigt Fördergelder an",
+   "titel_original": "Gov. Abbott says TSMC has selected Brazos County for new campus, announces grant money",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSm01SFpjbkc5UUhuS29nNG9kb0NvMHJCUS1zNEkwV2pIQ1BNWklSTmlyNVRjQjNoa1lRZm0xMHhzbk9PcGw0RHFnS3dCNVRxaDlrUlh0NnZERW41UDFUV1FaSXVnMnVJc0dfR3BXOG5BWEx1bV9mTmZNc2l2UzNUWWdET1BualE4cm1rOC1PLTQ5WDV2aGJOdkV0c3ZERTNPRERyNWEtb1VkV2dZank5aldvSmtXUjY4NjVIc1FRTQ?oc=5",
+   "quelle": "kcentv.com",
+   "zeit": "2026-12-16T04:36:40Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "apple-intelligence",
+    "iphone",
+    "mac",
+    "tsmc"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "langfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "Der Gouverneur von Texas teilt mit, dass TSMC den Standort Brazos County für einen neuen Campus gewählt hat und staatliche Fördermittel fließen. Es handelt sich um eine Ankündigung über zukünftige Fertigungskapazität.",
+   "wirkung": "TSMC fertigt alle A- und M-Chips für Apple, daher ist der Ausbau der US-Kapazitäten grundsätzlich positiv für die Versorgungssicherheit. Der Effekt auf Umsatz und Kurs ist aber erst langfristig spürbar und die Details zum Zeitplan sind unklar.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T22:43:21Z",
+   "reaktion": {
+    "start": 327.63,
+    "1h": -0.73,
+    "1d": -0.35,
+    "seit": 0.34
+   }
+  },
+  {
    "key": "aeb065ed76669c:QBTS",
    "ticker": "QBTS",
    "titel": "Wachstumschampions 2027? Renk, D-Wave, RE Royalties Aktie",
@@ -36508,6 +37075,42 @@
     "1h": 0.09,
     "1d": 5.38,
     "seit": 5.29
+   }
+  },
+  {
+   "key": "824325dac1c583:AAPL",
+   "ticker": "AAPL",
+   "titel": "TSMC investiert 22,6 Mrd. US-Dollar in Chip-Campus in Texas über Arizona hinaus",
+   "titel_original": "TSMC bets $22.6B on Texas chip campus beyond Arizona",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNV2pCcUhmSGhWUVJRaU9FRVBCdHpwbmpSeUN6ZlF3VFc1OUR0ZFk3TkdkRTk0MDFCeHhzOEdJQmZXeVdqekhvMWlDampVRVpUcTN0RVdBelEwSnEwS0hiQnhOZWZmOTg2RllPZ21yQTRHYTNvYjA0dlpzano2MnJ3NV9JbUx6NGhyLWhMbGp3?oc=5",
+   "quelle": "Dealroom",
+   "zeit": "2026-12-16T01:26:57Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "iphone",
+    "mac",
+    "tsmc",
+    "zoelle"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "langfristig",
+   "kategorie": "Investition",
+   "zusammenfassung": "TSMC plant laut Meldung Investitionen von 22,6 Milliarden US-Dollar in einen Chip-Standort in Texas, zusätzlich zu den Werken in Arizona. Die Investition dient dem Ausbau der US-Fertigung.",
+   "wirkung": "Eine Diversifizierung der Fertigung in den USA kann Lieferrisiken für Apple verringern, etwa im Zusammenhang mit Zöllen oder Spannungen mit China. Der Kurseffekt ist voraussichtlich gering und langfristig, da die Kapazitäten erst später verfügbar werden.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T22:43:21Z",
+   "reaktion": {
+    "start": 327.63,
+    "1h": -0.73,
+    "1d": -0.35,
+    "seit": 0.34
    }
   },
   {
