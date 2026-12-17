@@ -92,3 +92,13 @@ def test_mydealz_parser():
     html = f"<div data-vue3='{json.dumps({'name': 'ThreadMainListItemNormalizer', 'props': {'thread': t}})}'></div>"
     deals = mydealz.parse_group_html(html)
     assert len(deals) == 1 and deals[0].price == 299.99 and deals[0].merchant == "Amazon"
+
+
+def test_ki_to_valuation():
+    from finder import ki
+    v = ki.to_valuation({"produkt": "LEGO 10316", "marktwert_eur": 450, "spanne_min": 420, "spanne_max": 480,
+                         "verkaeufe_pro_monat": 30, "trend": "steigend", "sicherheit": 0.9,
+                         "quellen": ["https://www.ebay.de/sch/x", "nope"], "begruendung": "x"}, "u")
+    assert v["median"] == 450 and v["confidence"] == 0.8 and v["days_to_sell"] == 3.0
+    assert len(v["samples"]) == 1 and v["source"] == "ki"
+    assert ki.to_valuation({"marktwert_eur": 100, "sicherheit": 0.1}, "u")["median"] is None

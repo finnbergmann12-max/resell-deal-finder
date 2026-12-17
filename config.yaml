@@ -66,3 +66,13 @@ categories:
 http:
   delay_seconds: 2.0          # Pause zwischen Anfragen, damit wir höflich bleiben
   max_deals_per_run: 40
+
+# KI-Marktwert (Claude mit Websuche), solange kein eBay-Zugang da ist.
+# Kosten: pro Produkt etwa 1 bis 3 Cent (2 Websuchen + Haiku). Ergebnis wird 7 Tage wiederverwendet.
+ki:
+  aktiv: true
+  modell: claude-haiku-5-5
+  max_suchen: 2               # Websuchen pro Produkt
+  max_produkte_pro_tag: 15    # neue Produkte pro Tag
+  max_usd_pro_tag: 0.30       # harte Kostengrenze pro Tag (US-Dollar)
+  cache_tage: 7

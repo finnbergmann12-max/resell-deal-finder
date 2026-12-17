@@ -175,14 +175,14 @@ function card(d) {
   const link = d.checkout || {url: d.shop_url, label: "Zum Angebot", type: "product"};
   const channels = ok ? Object.values(d.channels).map(c => `<tr><td>${esc(c.label)}</td><td>${eur(c.sale)}</td><td>${eur(c.fees)}</td><td class="${c.profit >= 0 ? "pos" : "neg"}">${eur(c.profit)}</td><td>${pct(c.roi_pct)}</td></tr>`).join("") : "";
   const rparts = ok ? Object.entries(d.risk.parts).map(([k, x]) => `<div class="rrow"><span>${RLABEL[k] || k}</span><div class="bar"><i style="width:${x * 100}%;background:${x < .35 ? "var(--green)" : x < .6 ? "var(--yellow)" : "var(--red)"}"></i></div><span>${Math.round(x * 100)}</span></div>`).join("") : "";
-  const sales = (v.samples || []).map(s => `<div><span><a href="${esc(s.u)}" target="_blank" rel="noopener">${esc(s.t)}</a></span><span>${eur(s.p)}${s.s != null ? ` · ${s.s}× verkauft in ${s.a} T.` : ""}</span></div>`).join("");
+  const sales = (v.samples || []).map(s => v.source === "ki" ? `<div><span><a href="${esc(s.u)}" target="_blank" rel="noopener">${esc(new URL(s.u).hostname.replace("www.", ""))}</a></span><span>${esc(s.u.split("/").slice(3).join("/").slice(0, 40))}</span></div>` : `<div><span><a href="${esc(s.u)}" target="_blank" rel="noopener">${esc(s.t)}</a></span><span>${eur(s.p)}${s.s != null ? ` · ${s.s}× verkauft in ${s.a} T.` : ""}</span></div>`).join("");
   return `<article class="card ${d.qualifies ? "hot" : ""} ${d.stale ? "stale" : ""}" id="deal-${d.id}">
     <div class="chead" data-toggle>
       <div class="thumb" style="${d.image ? `background-image:url('${esc(d.image)}')` : ""}"></div>
       <div style="min-width:0">
         <div class="ttl">${esc(d.title)}</div>
         <div class="meta"><span class="price"><b>${eur(d.price)}</b>${d.list_price ? `<s>${eur(d.list_price)}</s>` : ""}</span> · ${esc(d.merchant || "Shop")} · ${esc(d.category_label)}</div>
-        <div class="meta">${ok ? `<span class="badge r-${d.risk.label}">Risiko ${d.risk.score} · ${d.risk.label}</span>` : `<span class="badge r-mittel">kein sicherer Marktwert</span>`}${d.qualifies ? ` <span class="badge r-niedrig">lohnt sich</span>` : ""}</div>
+        <div class="meta">${ok ? `<span class="badge r-${d.risk.label}">Risiko ${d.risk.score} · ${d.risk.label}</span>` : `<span class="badge r-mittel">kein sicherer Marktwert</span>`}${d.qualifies ? ` <span class="badge r-niedrig">lohnt sich</span>` : ""}${v.source === "ki" ? ` <span class="badge r-mittel">KI</span>` : ""}</div>
       </div>
     </div>
     ${ok ? `<div class="nums">
@@ -193,14 +193,15 @@ function card(d) {
     <div class="more">
       ${ok ? `<h4>Marktwert</h4>
       <div>${eur(d.resale)} <span class="sub">(typisch ${eur(d.resale_range[0])} – ${eur(d.resale_range[1])})</span></div>
-      <div class="sub">Aus ${v.n} passenden eBay-Angeboten (neu, Deutschland) mit zusammen ${v.sold_total} Verkäufen, ${esc(v.basis)} · günstigstes Angebot ${eur(v.lowest)} · ca. ${v.sold_per_30d} Verkäufe/30 Tage · ${v.active ?? "?"} Angebote insgesamt · Datensicherheit ${Math.round(v.confidence * 100)} %${d.calibration.price_factor !== 1 ? ` · Lernkorrektur ×${d.calibration.price_factor}` : ""}</div>
+      ${v.source === "ki" ? `<div class="sub">🤖 KI-Schätzung mit Websuche (Claude) · ca. ${v.sold_per_30d} Verkäufe/Monat · Sicherheit ${Math.round(v.confidence * 100)} %</div>
+      <div style="margin-top:4px">${esc(v.reason)}</div>` : `<div class="sub">Aus ${v.n} passenden eBay-Angeboten (neu, Deutschland) mit zusammen ${v.sold_total} Verkäufen, ${esc(v.basis)} · günstigstes Angebot ${eur(v.lowest)} · ca. ${v.sold_per_30d} Verkäufe/30 Tage · ${v.active ?? "?"} Angebote insgesamt · Datensicherheit ${Math.round(v.confidence * 100)} %${d.calibration.price_factor !== 1 ? ` · Lernkorrektur ×${d.calibration.price_factor}` : ""}</div>`}
       <h4>Gewinn je Kanal</h4>
       <table><tr><th>Kanal</th><th>Erlös</th><th>Gebühren</th><th>Gewinn</th><th>Rendite</th></tr>${channels}</table>
       <h4>Risiko ${d.risk.score}/100 · Erfolgschance ${Math.round(d.success_p * 100)} % (${esc(d.success_source)})</h4>
       ${rparts}
       ${d.risk.reasons.length ? `<ul class="reasons">${d.risk.reasons.map(r => `<li>${esc(r)}</li>`).join("")}</ul>` : ""}
       ${spark(d.history)}
-      <h4>Vergleichsangebote auf eBay</h4><div class="sales">${sales || "<span class='sub'>keine</span>"}</div>` :
+      <h4>${v.source === "ki" ? "Quellen der KI" : "Vergleichsangebote auf eBay"}</h4><div class="sales">${sales || "<span class='sub'>keine</span>"}</div>` :
       `<div class="sub">${esc(v.note || `Zu wenige passende eBay-Angebote (${v.n || 0}), um einen fundierten Wert zu nennen. Lieber manuell prüfen.`)}</div>`}
     </div>
     <div class="cfoot">
@@ -259,6 +260,7 @@ function renderLearn() {
       2. Deine echten Verkäufe zählen mehr als Marktdaten: erzielter Preis, Dauer bis Verkauf und Stornos je Händler.<br>
       3. Ab 10 abgeschlossenen Verkäufen schätzt ein Erfolgsmodell, welche Deals bei dir wirklich Gewinn bringen. Status: <b style="display:inline">${L.success_model_active ? "aktiv" : "sammelt noch Daten"}</b>.
     </div>
+    ${DATA.ki?.date ? `<div class="note"><b>KI-Marktwert (solange eBay fehlt)</b>Heute ${DATA.ki.count} Produkte geschätzt, ca. ${(DATA.ki.cost_usd * 100).toFixed(1)} US-Cent · insgesamt ${(DATA.ki.total_usd).toFixed(2)} $. Limits in config.yaml unter „ki“.</div>` : ""}
     <div class="note"><b>Korrekturfaktoren je Kategorie</b>
       <table><tr><th>Kategorie</th><th>Preis</th><th>Verkaufsdauer</th></tr>${rows}</table></div>
     ${merch ? `<div class="note"><b>Händler-Stornoquote (aus deinen Käufen)</b><table><tr><th>Händler</th><th>Käufe</th><th>Storno</th><th>Quote</th></tr>${merch}</table></div>` : ""}

@@ -10,7 +10,7 @@ from pathlib import Path
 
 import yaml
 
-from . import cart, http, learning, matching, notify, scoring
+from . import cart, http, ki, learning, matching, notify, scoring
 from .sources import ebay_api, mydealz
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -52,14 +52,44 @@ def market_value(prod: dict, cat_cfg: dict, enrich_top: int = 12) -> dict:
     return val
 
 
-def get_valuation(prod: dict, cat_cfg: dict, cfg: dict, cache: dict, now: float, history: dict) -> dict:
-    if not ebay_api.enabled():
-        return {"n": 0, "median": None, "confidence": 0.0, "note": "eBay-API-Zugang fehlt (Secrets EBAY_CLIENT_ID/SECRET)",
-                "search_url": ebay_api.human_search_url(prod["query"], cat_cfg.get("ebay_category", 0))}
+def ki_budget(state: dict, cfg: dict) -> dict:
+    today = date.today().isoformat()
+    k = state.setdefault("ki", {})
+    if k.get("date") != today:
+        k.update(date=today, count=0, cost_usd=0.0)
+    k.setdefault("total_usd", 0.0)
+    return k
+
+
+def get_valuation(deal, prod: dict, cat_cfg: dict, cfg: dict, cache: dict, now: float, history: dict,
+                  state: dict) -> dict:
+    search_url = ebay_api.human_search_url(prod["query"], cat_cfg.get("ebay_category", 0))
     c = cache.get(prod["key"])
-    if c and now - c["ts"] < VAL_CACHE_HOURS * 3600:
-        return c["val"]
-    val = market_value(prod, cat_cfg)
+    if ebay_api.enabled():
+        if c and c["val"].get("source") != "ki" and now - c["ts"] < VAL_CACHE_HOURS * 3600:
+            return c["val"]
+        val = market_value(prod, cat_cfg)
+    else:
+        kcfg = cfg.get("ki", {})
+        if c and c["val"].get("source") == "ki" and now - c["ts"] < kcfg.get("cache_tage", 7) * 86400:
+            return c["val"]
+        if not (kcfg.get("aktiv", True) and ki.available()):
+            return {"n": 0, "median": None, "confidence": 0.0, "search_url": search_url,
+                    "note": "Noch kein Marktwert: eBay-Zugang fehlt und die KI-Schätzung ist aus."}
+        budget = ki_budget(state, cfg)
+        if budget["count"] >= kcfg.get("max_produkte_pro_tag", 15) or budget["cost_usd"] >= kcfg.get("max_usd_pro_tag", 0.30):
+            return {"n": 0, "median": None, "confidence": 0.0, "search_url": search_url,
+                    "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."}
+        est, cost = ki.estimate(deal.title, cat_cfg["label"], deal.price, deal.list_price,
+                                kcfg.get("modell", "claude-haiku-5-5"), kcfg.get("max_suchen", 2))
+        budget["count"] += 1
+        budget["cost_usd"] = round(budget["cost_usd"] + cost, 4)
+        budget["total_usd"] = round(budget["total_usd"] + cost, 4)
+        if est is None:
+            return {"n": 0, "median": None, "confidence": 0.0, "search_url": search_url,
+                    "note": "KI-Schätzung fehlgeschlagen, nächster Versuch beim nächsten Scan."}
+        val = ki.to_valuation(est, search_url)
+        print(f"  KI: {prod['key']} → {val.get('median')} € (Sicherheit {val.get('confidence')}, {cost * 100:.2f} ct)")
     # Trend: heutiger Wert gegen den Wert vor ca. 3 Wochen aus dem eigenen Verlauf
     h = history.get(prod["key"], [])
     if val.get("median") and h:
@@ -71,10 +101,10 @@ def get_valuation(prod: dict, cat_cfg: dict, cfg: dict, cache: dict, now: float,
     return val
 
 
-def evaluate(deal, cat: str, cfg: dict, model: dict, cache: dict, now: float, history: dict) -> dict | None:
+def evaluate(deal, cat: str, cfg: dict, model: dict, cache: dict, now: float, history: dict, state: dict) -> dict | None:
     cat_cfg = cfg["categories"][cat]
     prod = matching.product(deal.title, cat)
-    val = get_valuation(prod, cat_cfg, cfg, cache, now, history)
+    val = get_valuation(deal, prod, cat_cfg, cfg, cache, now, history, state)
     out = {
         "id": deal.id, "title": deal.title, "category": cat, "category_label": cat_cfg["label"],
         "merchant": deal.merchant, "price": deal.price, "list_price": deal.list_price,
@@ -108,6 +138,11 @@ def evaluate(deal, cat: str, cfg: dict, model: dict, cache: dict, now: float, hi
     val_for_risk = {**val, "days_to_sell": days, "median": resale}
     r = scoring.risk(val_for_risk, deal.price, bp["profit"], cat_cfg.get("volatility_prior", 0.3),
                      learning.merchant_cancel_rate(model, deal.merchant), deal.list_price)
+    if val.get("source") == "ki":
+        # Ohne harte Verkaufsdaten bleibt ein Rest-Risiko: KI-Werte vor dem Kauf kurz gegenprüfen
+        r["score"] = min(100, r["score"] + 10)
+        r["label"] = "niedrig" if r["score"] < 35 else ("mittel" if r["score"] < 60 else "hoch")
+        r["reasons"].append("Marktwert ist eine KI-Schätzung, kurz die eBay-Verkäufe prüfen")
     out["risk"] = r
     x = learning.features(bp["roi_pct"], r["score"], val["confidence"], days)
     p_learned = learning.success_probability(model, x)
@@ -141,8 +176,10 @@ def backtest(predictions: list, cfg: dict, model: dict, now: float, limit: int =
 def push(d: dict, link: dict, dash: str) -> None:
     bp = d["channels"][d["best_channel"]]
     title = f"{d['category_label']}: +{bp['profit']:.0f} € ({bp['roi_pct']:.0f} %) · Risiko {d['risk']['label']}"
-    msg = (f"{d['title'][:90]}\n{d['price']:.2f} € bei {d['merchant'] or 'Shop'} → Marktwert {d['resale']:.0f} €"
-           f" ({d['valuation'].get('sold_total', 0)} eBay-Verkäufe)\nVerkauf über {bp['label']}, ~{d['days_to_sell']:.0f} Tage")
+    v = d["valuation"]
+    src = " (KI-Schätzung)" if v.get("source") == "ki" else f" ({v.get('sold_total', 0)} eBay-Verkäufe)"
+    msg = (f"{d['title'][:90]}\n{d['price']:.2f} € bei {d['merchant'] or 'Shop'} → Marktwert {d['resale']:.0f} €{src}"
+           f"\nVerkauf über {bp['label']}, ~{d['days_to_sell']:.0f} Tage")
     actions = [{"action": "view", "label": "Warenkorb" if link["type"] == "cart" else "Zum Shop", "url": link["url"]}]
     if dash:
         actions.append({"action": "view", "label": "Details", "url": f"{dash}#deal-{d['id']}"})
@@ -185,7 +222,7 @@ def main() -> int:
     results = {}
     for d, cat in cands:
         try:
-            r = evaluate(d, cat, cfg, model, cache, now, history)
+            r = evaluate(d, cat, cfg, model, cache, now, history, state)
         except Exception as e:  # ein kaputter Deal soll den Scan nicht stoppen
             print(f"  ! {d.title[:60]}: {e}")
             continue
@@ -235,11 +272,11 @@ def main() -> int:
     state["runs"] += 1
     state["alerted"] = {k: v for k, v in state["alerted"].items() if v > now - 30 * 86400}
     state["last_run"] = datetime.now(timezone.utc).isoformat(timespec="seconds")
-    cache = {k: v for k, v in cache.items() if now - v["ts"] < 7 * 86400}
+    cache = {k: v for k, v in cache.items() if now - v["ts"] < 8 * 86400}
     predictions = [p for p in predictions if now - p["at"] < 120 * 86400]
 
     jsave(PUBLIC / "deals.json", {"updated": state["last_run"], "runs": state["runs"], "deals": deals,
-                                   "learning": learning.summary(model),
+                                   "learning": learning.summary(model), "ki": state.get("ki", {}),
                                    "settings": {"alert": cfg["alert"], "kleinunternehmer": cfg["kleinunternehmer"],
                                                 "categories": {k: v["label"] for k, v in cfg["categories"].items()}}})
     jsave(DATA / "state.json", state)
