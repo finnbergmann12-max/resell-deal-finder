@@ -1,6 +1,394 @@
 {
- "stand": "2026-12-17T12:42:43Z",
+ "stand": "2026-12-17T12:57:57Z",
  "meldungen": [
+  {
+   "key": "781e89d5af5fe7:AAPL",
+   "ticker": "AAPL",
+   "titel": "Foxconn entlässt Personal nach mutmaßlichem Diebstahl von fast 100 Nvidia-Chips",
+   "titel_original": "Foxconn fires staff over reported theft of nearly 100 Nvidia chips",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQ0wyRXk5SktBTXFCbXlubF9uekZKLVR6b3RIYlVLU1VuUWVLMURXbFdZUTZ0ZWpnX0lfMEt4dENvd2UxNVlYQmUtUS1MVGxvSDZkZVNnaTBEQ3RSR1M5ZUJZaHd4cVhrWUxYN2s3NnNQLXRXY09zdnh6aUk5TnNmSWw3N05uZEI1RFpGT3B6Wm4?oc=5",
+   "quelle": "MLQ.ai",
+   "zeit": "2026-12-17T12:54:06Z",
+   "via": "foxconn",
+   "via_name": "Foxconn",
+   "knoten": [
+    "foxconn",
+    "iphone"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "Foxconn soll Mitarbeiter entlassen haben, nachdem nahezu 100 Nvidia-Chips aus einem Werk verschwunden sein sollen. Die Vorwürfe sind bisher nicht abschließend geklärt.",
+   "wirkung": "Foxconn montiert iPhones, daher könnte ein Vertrauens- oder Sicherheitsproblem bei der Fertigung entstehen. Direkte Auswirkungen auf Apple-Produktion sind bisher nicht erkennbar, der Vorfall betrifft vor allem Nvidia-Ware. Die Wirkung auf den Apple-Kurs dürfte gering bleiben.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -0.5,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T12:56:46Z",
+   "reaktion": {
+    "start": 326.57,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "6ed33936d5ef33:NVDA",
+   "ticker": "NVDA",
+   "titel": "Amazon und Microsoft treten Trumps freiwilligem KI-Sicherheitsabkommen im Weißen Haus bei",
+   "titel_original": "Amazon and Microsoft join Trump's voluntary White House AI safety accord",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1FZktXTHdWb1M2M0U2QVBxX1BLZTBmLThYQWg2dTNqVjJnYVoxM1JEU01pNEdFQmNWX3BhZl8tcWdYYXYtSWp3VGNyQkdmRGFqSFIwYVlCZ1pUWTZPOVFHOEVGckstZWlmY0pWMXh1Z0NaTy1KLTFvb0JzSmk?oc=5",
+   "quelle": "Quartz",
+   "zeit": "2026-12-17T12:52:42Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "amazon",
+    "ki-boom",
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Politik",
+   "zusammenfassung": "Amazon und Microsoft haben sich einem freiwilligen Abkommen des Weißen Hauses zur KI-Sicherheit angeschlossen. Es handelt sich um eine Selbstverpflichtung ohne bindende Regeln.",
+   "wirkung": "Freiwillige Sicherheitszusagen großer Kunden ändern kurzfristig wenig an der Nachfrage nach Nvidia-GPUs. Mittelfristig könnten strengere KI-Regeln jedoch Investitionen bremsen, das bleibt unsicher.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -0.5,
+    0.5
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T12:56:57Z",
+   "reaktion": {
+    "start": 123.28,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "6ed33936d5ef33:NBIS",
+   "ticker": "NBIS",
+   "titel": "Amazon und Microsoft treten Trumps freiwilligem KI-Sicherheitsabkommen im Weißen Haus bei",
+   "titel_original": "Amazon and Microsoft join Trump's voluntary White House AI safety accord",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1FZktXTHdWb1M2M0U2QVBxX1BLZTBmLThYQWg2dTNqVjJnYVoxM1JEU01pNEdFQmNWX3BhZl8tcWdYYXYtSWp3VGNyQkdmRGFqSFIwYVlCZ1pUWTZPOVFHOEVGckstZWlmY0pWMXh1Z0NaTy1KLTFvb0JzSmk?oc=5",
+   "quelle": "Quartz",
+   "zeit": "2026-12-17T12:52:42Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "amazon",
+    "ki-boom",
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Politik",
+   "zusammenfassung": "Amazon und Microsoft haben sich einer freiwilligen Vereinbarung des Weißen Hauses zur KI-Sicherheit angeschlossen. Es handelt sich um eine unverbindliche Selbstverpflichtung.",
+   "wirkung": "Für Nebius als KI-Infrastrukturanbieter ist das eher ein Signal für Regulierungsklarheit als ein direkter Kursfaktor. Strengere Auflagen in der Zukunft bleiben eine Unsicherheit, Microsoft als großer Kunde wird dadurch nicht belastet.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -0.5,
+    0.5
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T12:57:06Z",
+   "reaktion": {
+    "start": 93.4,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "bd104fb4f4bfce:NVDA",
+   "ticker": "NVDA",
+   "titel": "Nvidia-Aktie erreicht neues Tief. Wo steht das Kursziel?",
+   "titel_original": "Nvidia Stock Hits a New Low. Where Does The Price Target Stand?",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNzVDN2NvaFFMc21JYTZnRjBtU19jYjFBbmxtczdLZEdMTGxfamtKeGsxUFNqemlJaVV3Y0NqcTZ5Ti1qQ1EtbFF3YldDN0pSNW1NRVZwTkJjX1Ezay1ocXQ2d2FmeHBVbFdlWUNvLXdkTFo1SWJlQ195SHg3aUdTRVBaamxDRWFhRGRjSTdFVEVTdXgzYmE0dEw2VXA4djZUSjFnbEh2c1Q?oc=5",
+   "quelle": "24/7 Wall St.",
+   "zeit": "2026-12-17T12:47:00Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "nvidia-datacenter"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Die Nvidia-Aktie hat ein neues Tief markiert, und ein Artikel fragt nach dem aktuellen Kursziel. Die Meldung beschreibt die Lage, nennt aber laut Titel keine neue Analystenänderung.",
+   "wirkung": "Ein neues Tief signalisiert kurzfristig Verkaufsdruck oder Unsicherheit am Markt. Ob sich daraus ein Trend ergibt, ist offen, da die Ursache im Titel nicht genannt wird.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -3.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T12:56:57Z",
+   "reaktion": {
+    "start": 123.28,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "cf3ecb9aa9fcef:NVDA",
+   "ticker": "NVDA",
+   "titel": "Nvidia und Anthropic: Das unwahrscheinliche Dream-Team, das den Aktienmarkt rettet",
+   "titel_original": "Nvidia and Anthropic: The Unlikely Dream Team Saving the Stock Market",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQY2VTaU9sMEZqSW4tTTBkdmJtYmtoc0xxMmtXQVVoX2xNT2tJTjhFRUZuLU12LUttMnN3aFZHVlZ5dnNLekZ3UDRCU1dhT0xkRk5jdzJSVHg2dEFFNEp2Rm9yTTNURUNrY2NwckphWlVTWkM0d2h1Q0Y1R01MM1pKNw?oc=5",
+   "quelle": "Barron's",
+   "zeit": "2026-12-17T12:46:00Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "ki-boom",
+    "nvidia-datacenter"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Kunden",
+   "zusammenfassung": "Ein Artikel beschreibt die Partnerschaft zwischen Nvidia und dem KI-Unternehmen Anthropic als stützend für den Aktienmarkt. Details zur Partnerschaft gehen aus dem Titel nicht hervor.",
+   "wirkung": "Eine engere Zusammenarbeit mit einem großen KI-Entwickler kann die Nachfrage nach Rechenzentrum-GPUs stützen. Der Effekt hängt davon ab, wie groß das Auftragsvolumen tatsächlich ist.",
+   "sicherheit": 0.45,
+   "erwartung": [
+    0.0,
+    2.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T12:56:57Z",
+   "reaktion": {
+    "start": 123.28,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "95e57884e85866:NVDA",
+   "ticker": "NVDA",
+   "titel": "Nvidia-Aktie springt an: Was die Rallye trotz US-Krise treibt",
+   "titel_original": "Nvidia-Aktie springt an: Was die Rallye trotz US-Krise treibt",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSFpkd01KVVFEbVRod2pGNG52TE5Ld0JWdEFwTWVrc0g1SkxHVjBvWVprMVhaWWJIRUFfZzhZeGc3ajBiYVZ0NU5oQUFIcjFsNmxBRXdKdDJpVkxoYm1ob0gtclJNR2M4Y0MxVXZzUW5pWGJvcGRBejdiTXh4d1RtZTExVUd5ekprSzFiSWlZSmtENGc1eGU3am5DV2JSU3VZSW5fb3Z1bDN2N3lsYndkcW85NzFEMkZ0MnlLSUJucEdCV0FKR0RtUC1HMzVidw?oc=5",
+   "quelle": "Investor-Verlag",
+   "zeit": "2026-12-17T12:45:59Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "nvidia-datacenter"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Die Nvidia-Aktie steigt, obwohl es in den USA eine Krise gibt. Der Artikel führt die Kursbewegung auf nicht näher genannte Treiber zurück.",
+   "wirkung": "Ein kurzfristiger Kursanstieg gegen den Markttrend kann Momentum-Käufer anziehen, ist aber oft schnell wieder abgebaut. Die Dauerhaftigkeit ist unsicher.",
+   "sicherheit": 0.45,
+   "erwartung": [
+    -2.0,
+    2.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T12:56:57Z",
+   "reaktion": {
+    "start": 123.28,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "3f8de6b388a235:AAPL",
+   "ticker": "AAPL",
+   "titel": "Nvidia-Chips sollen aus Foxconn-Werk in Taiwan gestohlen worden sein",
+   "titel_original": "Nvidia Chips Reportedly Stolen From Foxconn Unit in Taiwan",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNb1A2Uzhhaks3T0NuVEljbWRXQ2FNT3UwT1NPaVlDUWdnQzJEQ3ZCRmI0TmttYnVxcjUwX25yeHE5SGhCSkVIdEg5T0JEbGQydHI2RldyOXpSUzVWTVlnVC02d2Q2RTlsZWNKaC14WGRWSUJuay0wM2l6R1g1UjY1UlNHQkN3NXdYMEtRNVZmSjlyMEVRMl8zN1U1ellDbE8zR0h5QlVoak1tdno4RnBHSA?oc=5",
+   "quelle": "marketscreener.com",
+   "zeit": "2026-12-17T12:44:34Z",
+   "via": "foxconn",
+   "via_name": "Foxconn",
+   "knoten": [
+    "foxconn",
+    "iphone"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "Berichten zufolge wurden Nvidia-Chips aus einer Foxconn-Einheit in Taiwan entwendet. Es handelt sich um eine Meldung über einen Vorfall, dessen Umfang noch unklar ist.",
+   "wirkung": "Ein Sicherheitsvorfall bei einem zentralen Apple-Zulieferer kann Fragen zur Lieferkettenkontrolle aufwerfen. Solange keine Auswirkungen auf Apple-Produkte bekannt sind, ist der Effekt auf den Kurs wahrscheinlich begrenzt.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -0.5,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T12:56:46Z",
+   "reaktion": {
+    "start": 326.57,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "2952fddcb74ca4:AAPL",
+   "ticker": "AAPL",
+   "titel": "Nvidia-Chips Berichten zufolge aus Foxconn-Werk in Taiwan gestohlen",
+   "titel_original": "Nvidia-Chips Berichten zufolge aus Foxconn-Werk in Taiwan gestohlen",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQXk4aENBenAwM25SVFJoRlV4MzB6dmNYUWh0YVllVzJvMlpMbENYOGlzRGk4LWhuVThvZlJFU05feGF6cG5Jc0JCZHB3cWQzVDEtUVVjWENXSDJZSFhqUlBzUFZmRDJfR1lHdjRyVzl3b1ZGREFKcmI4c3pnSFZMdWxlMzBUNVA1T2cwbzVicTk4ZnB2cHF0N1NTRXBHOTRoMWhUUjNpZ0xIbHk0Q0hQLVp4TER0c2llc3RRYk1pYTg1TERwMXNmSUVQX1ZMZw?oc=5",
+   "quelle": "MarketScreener Schweiz",
+   "zeit": "2026-12-17T12:44:34Z",
+   "via": "foxconn",
+   "via_name": "Foxconn",
+   "knoten": [
+    "foxconn",
+    "iphone"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "Berichten zufolge wurden Nvidia-Chips aus einem Foxconn-Werk in Taiwan gestohlen. Dies ist dieselbe Nachricht wie die englische Fassung aus anderer Quelle.",
+   "wirkung": "Gleiche Einschätzung wie bei der englischen Fassung desselben Vorfalls: mögliches Vertrauensthema bei Foxconn, aber keine klare direkte Belastung für Apple. Kein eigenständiger Zusatzeffekt.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T12:56:46Z",
+   "reaktion": {
+    "start": 326.57,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "5a816dbecda1ef:NVDA",
+   "ticker": "NVDA",
+   "titel": "Microsoft-Rechenzentren in New Jersey und Frankreich werden verklagt",
+   "titel_original": "Microsoft data centers in New Jersey and France face lawsuits",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUWFhMjk0YnUyN1dCMHk2VnBRdzdYS1hIU0lUTkRFQVFKVGYxQ29ZQUYyZnpZRGg1aks3OVVLVW56NXItTkdrMzBnNzhJNTFFNmNUVUVmTml3SG5QQzJONTVEdXpwT1cyVDlsSjgwNzNUdTVzLTVKeVQ5QnlOazl3ZzRnXy1rb0RQeXNhcmU4NkpsRU1hSW1GWThLSWwwQzZWWm12X19iWFM?oc=5",
+   "quelle": "Data Center Dynamics",
+   "zeit": "2026-12-17T12:43:55Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "ki-boom",
+    "microsoft",
+    "nvidia-datacenter"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Recht",
+   "zusammenfassung": "Gegen Microsoft-Rechenzentren in New Jersey und Frankreich wurden Klagen eingereicht. Es geht um Standortfragen, die genaue Art der Klagen ist im Titel nicht genannt.",
+   "wirkung": "Klagen gegen einzelne Rechenzentren bremsen den Ausbau bei einem großen Nvidia-Kunden nur geringfügig. Bei stärkerer Ausweitung könnte die GPU-Nachfrage leicht betroffen sein.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -0.5,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T12:56:57Z",
+   "reaktion": {
+    "start": 123.28,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "5a816dbecda1ef:NBIS",
+   "ticker": "NBIS",
+   "titel": "Microsoft-Rechenzentren in New Jersey und Frankreich von Klagen betroffen",
+   "titel_original": "Microsoft data centers in New Jersey and France face lawsuits",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUWFhMjk0YnUyN1dCMHk2VnBRdzdYS1hIU0lUTkRFQVFKVGYxQ29ZQUYyZnpZRGg1aks3OVVLVW56NXItTkdrMzBnNzhJNTFFNmNUVUVmTml3SG5QQzJONTVEdXpwT1cyVDlsSjgwNzNUdTVzLTVKeVQ5QnlOazl3ZzRnXy1rb0RQeXNhcmU4NkpsRU1hSW1GWThLSWwwQzZWWm12X19iWFM?oc=5",
+   "quelle": "Data Center Dynamics",
+   "zeit": "2026-12-17T12:43:55Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "ki-boom",
+    "microsoft",
+    "nebius-cloud",
+    "rz-ausbau"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Recht",
+   "zusammenfassung": "Gegen Microsoft-Rechenzentren in New Jersey und Frankreich wurden Klagen eingereicht. Details zu Anlass und Umfang nennt die Meldung nicht.",
+   "wirkung": "New Jersey ist der Standort des Microsoft-Vertrags mit Nebius. Verzögerungen oder Auflagen dort könnten den Ausbau und damit die Vertragsabwicklung belasten, das Ausmaß ist aber unklar.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -2.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T12:57:06Z",
+   "reaktion": {
+    "start": 93.4,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "d55a809f856bc1:NVDA",
+   "ticker": "NVDA",
+   "titel": "SK Hynix: Der Speicher-Superzyklus ist noch nicht vorbei",
+   "titel_original": "SK Hynix: It's Too Soon To Write Off The Memory Supercycle (NASDAQ:SKHY)",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPOGhoUHQ2OTZrQUpZTmY1ZkNuTlU5Y29qdm1ScEtDUHd6bE10UkE1cERJcndtVXZHdG96Ujl0MzBnR2FfOU1WREZUd09IZlpabVExNnBmVV9lUjRDbFRrSmx3TzRzTW1SSGU2R3dYYjNZUU9oRzVRM1BFM1VSejU1b0pkaF9HM3hQeDhqUVU0ejdZVWN2OUxwdTlfdmZjQQ?oc=5",
+   "quelle": "Seeking Alpha",
+   "zeit": "2026-12-17T12:42:32Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "nvidia-datacenter",
+    "sk-hynix"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "Ein Analyst hält den Aufschwungszyklus bei Speicherchips für noch nicht beendet. SK Hynix ist HBM-Zulieferer von Nvidia.",
+   "wirkung": "Ein anhaltender Speicherboom spricht für eine stabile HBM-Versorgung und Kosten, die Nvidia weiter bedienen kann. Gleichzeitig würden hohe Speicherpreise die Margen von Nvidia belasten.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -0.5,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T12:56:57Z",
+   "reaktion": {
+    "start": 123.28,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "fb41710d1e2279:NBIS",
+   "ticker": "NBIS",
+   "titel": "CoreWeave-Aktie im Aufwind: Starke Jabil-Prognose und Milliardenfinanzierung treiben Erholung an",
+   "titel_original": "CoreWeave-Aktie im Aufwind: Starke Jabil-Prognose und Milliardenfinanzierung treiben Erholung an",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQUmp0UEMwWTJ5ekdNNm5WQzhPd2ppWEt3S1ZpbjdyZlhDZWJHd2RaLUgtdmxWaG9BZVoxREFRU001SUxrY2xlVzNxTlp0UHBaSnl4ZFFMNU1uQ0JzY3JfTC1icWVQOW1ob3lKR0F2cjcwZEM4YzA4cGxvaWtOYTlfc2ZNVXhVVFRiZmNUYmtmTTNNQWhxRmpTNVZRajlud2txOWptOTBMMk83SXUwMDItVUJ3ZURkTllmVjdzUU5LZy1URDdsS0ZDMUdhRGw0S1BNV0hwMERDSmhPNkdsWWxWUzAyT3JMYWRlOFE?oc=5",
+   "quelle": "Investing.com Deutsch",
+   "zeit": "2026-12-17T12:39:00Z",
+   "via": "coreweave",
+   "via_name": "CoreWeave",
+   "knoten": [
+    "coreweave",
+    "finanzierung",
+    "ki-boom"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Konkurrenz",
+   "zusammenfassung": "Die Aktie des Konkurrenten CoreWeave steigt nach einer starken Prognose des Zulieferers Jabil und einer Milliardenfinanzierung. Beides stärkt das Vertrauen in den Sektor der KI-Cloud-Anbieter.",
+   "wirkung": "Ein erholter Sektor kann Nebius mitziehen, da beide um dieselben Kunden und GPU-Kapazitäten konkurrieren. Gleichzeitig zeigt die Finanzierung, dass Kapital für den Ausbau verfügbar ist, was auch den Wettbewerb verschärfen kann.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    2.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T12:57:06Z",
+   "reaktion": {
+    "start": 93.4,
+    "seit": 0.0
+   }
+  },
   {
    "key": "e06da50cce121d:IONQ",
    "ticker": "IONQ",
@@ -92,6 +480,37 @@
    "gefunden": "2026-12-17T12:41:40Z",
    "reaktion": {
     "start": 123.28,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "bb3dfe3ad09795:AAPL",
+   "ticker": "AAPL",
+   "titel": "Foxconn entlässt Ingrasys-Mitarbeiter wegen mutmaßlichen Nvidia-Chip-Diebstahls",
+   "titel_original": "Foxconn Fires Ingrasys Staff Over Alleged Nvidia Chip Theft",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQc0djY0syMWM1bXZjMVRkQl9mQXhhVGxaTTFDalVVSlZqcGx5emNiV2RIYjI5YTduQy1vWnlLUWI3X3p5Sy1BUUJZc2ZmQXlURVZqSXhpQ3FhOFRuTEZ0MDl4ZWlXd0t4Q0pKclJ6eEhLSzh6ekYzUkFELTB5MFFTdHZZNWFWSklrd2Iwa2NDTQ?oc=5",
+   "quelle": "AI Weekly",
+   "zeit": "2026-12-17T12:29:12Z",
+   "via": "foxconn",
+   "via_name": "Foxconn",
+   "knoten": [
+    "foxconn"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "Die Foxconn-Tochter Ingrasys soll Mitarbeiter wegen des mutmaßlichen Diebstahls von Nvidia-Chips entlassen haben. Es handelt sich um eine Personalmaßnahme im Zusammenhang mit dem bekannten Vorfall.",
+   "wirkung": "Die Personalkonsequenz zeigt, dass der Vorfall intern verfolgt wird, was Risiken eher begrenzt. Für den Apple-Kurs hat die Meldung nur geringe Relevanz.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T12:56:46Z",
+   "reaktion": {
+    "start": 326.57,
     "seit": 0.0
    }
   },
@@ -477,6 +896,37 @@
    }
   },
   {
+   "key": "30cb6f2a194195:AAPL",
+   "ticker": "AAPL",
+   "titel": "Foxconn arbeitet nach mutmaßlichem Nvidia-Chip-Diebstahl in Taiwan mit Polizei zusammen",
+   "titel_original": "Foxconn cooperating with police after reported Nvidia chip theft in Taiwan By Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOUWRlbnRWLWxJbER2WUdDOUVfZDFydTdBV2hZc2Y4MzRSLXVZN21aMXhRQTY5cUFzckpDSTZKSy1pVURDZHBRSjRtcEJaSGhGWFQ5ZEpfTXk5dTlFV0NsN29TYzhNZi1GR2JzdGt1a1FtMnV2cWUxWFc0bnVCTDVNWnZMZlVaMHNFRnVxaHpYTWwwVjY0NjhxNXZuNGMtVE9UMGNyWmJoX1RnVko5RUc5RTMzMl9ZZEF4UFpSZG41MlphYWJHNDZqNnkyWQ?oc=5",
+   "quelle": "Investing.com",
+   "zeit": "2026-12-17T12:11:15Z",
+   "via": "foxconn",
+   "via_name": "Foxconn",
+   "knoten": [
+    "foxconn"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "Foxconn kooperiert laut Reuters mit der Polizei in Taiwan im Zusammenhang mit dem mutmaßlichen Diebstahl von Nvidia-Chips. Das deutet auf eine behördliche Aufarbeitung hin.",
+   "wirkung": "Die Kooperation mit den Behörden ist eher neutral und zeigt keine Produktionsausfälle an. Der Einfluss auf den Apple-Kurs bleibt sehr gering.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T12:56:46Z",
+   "reaktion": {
+    "start": 326.57,
+    "seit": 0.0
+   }
+  },
+  {
    "key": "7b24935de8973a:NVDA",
    "ticker": "NVDA",
    "titel": "Stratege, der Nvidia-Aktien kauft, warnt vor 5-jährigem Bärenmarkt",
@@ -828,7 +1278,8 @@
    "gefunden": "2026-12-17T12:11:46Z",
    "reaktion": {
     "start": 326.57,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -863,7 +1314,8 @@
    "gefunden": "2026-12-17T12:11:57Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -896,7 +1348,8 @@
    "gefunden": "2026-12-17T12:41:40Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -927,7 +1380,8 @@
    "gefunden": "2026-12-17T12:11:46Z",
    "reaktion": {
     "start": 326.57,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -960,7 +1414,8 @@
    "gefunden": "2026-12-17T12:12:16Z",
    "reaktion": {
     "start": 29.97,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -993,7 +1448,8 @@
    "gefunden": "2026-12-17T12:12:26Z",
    "reaktion": {
     "start": 8.69,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -1024,7 +1480,8 @@
    "gefunden": "2026-12-17T12:27:08Z",
    "reaktion": {
     "start": 93.4,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -1056,7 +1513,8 @@
    "gefunden": "2026-12-17T12:11:46Z",
    "reaktion": {
     "start": 326.57,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -1089,7 +1547,8 @@
    "gefunden": "2026-12-17T12:26:48Z",
    "reaktion": {
     "start": 326.57,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -1120,7 +1579,8 @@
    "gefunden": "2026-12-17T12:11:46Z",
    "reaktion": {
     "start": 326.57,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -1151,7 +1611,8 @@
    "gefunden": "2026-12-17T12:11:46Z",
    "reaktion": {
     "start": 326.57,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -1409,6 +1870,73 @@
     "start": 8.69,
     "seit": 0.0,
     "1h": null
+   }
+  },
+  {
+   "key": "5545e222b2b425:IONQ",
+   "ticker": "IONQ",
+   "titel": "MothGo startet kostenloses quantengestütztes Go auf Hardware von Quantinuum und IBM",
+   "titel_original": "MothGo startet kostenloses quantengestütztes Go auf Hardware von Quantinuum und IBM",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZXEtSGhxcDlzQjM4ckUtNlAxSUxkbXRfT3IxVEtmLW13bkNmbDNSaDl0bmN2Zno1SkhzS242aWVjYWJrSmNGQjMyeWNGV21YTlk0Q3ZpWW51QlA2cUo4Ukx4THE2RW1xV2ExOFJza3BIQUV0bFhvWm16VjJGN3NmT2NrWDUyaUpkTVNqcVF1UktqY2pZTkY1MGdCUy1vN3hpRjZnT1pPWEh2VkpqZzZRZUdlcVRLUQ?oc=5",
+   "quelle": "news.lavx.hu",
+   "zeit": "2026-12-17T11:15:45Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm",
+    "quanten-thema",
+    "quantinuum"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "Das Startup MothGo bietet ein kostenloses Go-Spiel an, das auf Quantenhardware von Quantinuum und IBM läuft. Es handelt sich um einen Marketing- bzw. Demonstrationsfall ohne direkte Geschäftsbedeutung.",
+   "wirkung": "Für IonQ ergibt sich aus dieser Meldung kaum eine direkte Kursrelevanz, da IonQ nicht beteiligt ist. Indirekt zeigt sie die wachsende Nutzung konkurrierender Quantenplattformen, was als leicht negatives Signal im Wettbewerb gelesen werden könnte, ist aber sehr schwach.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T12:57:17Z",
+   "reaktion": {
+    "start": 29.97,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "5545e222b2b425:RGTI",
+   "ticker": "RGTI",
+   "titel": "MothGo startet kostenloses quantengestütztes Go auf Hardware von Quantinuum und IBM",
+   "titel_original": "MothGo startet kostenloses quantengestütztes Go auf Hardware von Quantinuum und IBM",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZXEtSGhxcDlzQjM4ckUtNlAxSUxkbXRfT3IxVEtmLW13bkNmbDNSaDl0bmN2Zno1SkhzS242aWVjYWJrSmNGQjMyeWNGV21YTlk0Q3ZpWW51QlA2cUo4Ukx4THE2RW1xV2ExOFJza3BIQUV0bFhvWm16VjJGN3NmT2NrWDUyaUpkTVNqcVF1UktqY2pZTkY1MGdCUy1vN3hpRjZnT1pPWEh2VkpqZzZRZUdlcVRLUQ?oc=5",
+   "quelle": "news.lavx.hu",
+   "zeit": "2026-12-17T11:15:45Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm",
+    "quanten-thema"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "Die Spieleplattform MothGo bietet ein kostenloses, quantengestütztes Go-Spiel an, das auf Quantenhardware von Quantinuum und IBM läuft. Rigetti wird nicht genannt.",
+   "wirkung": "Eine Marketingmeldung über einen Konkurrenten im Quantenbereich mit geringem Einfluss auf Rigetti. Sie kann das allgemeine Interesse am Quantencomputing kurzfristig leicht stützen, ist aber für den Kurs von RGTI kaum relevant.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T12:57:37Z",
+   "reaktion": {
+    "start": 10.42,
+    "1h": null,
+    "seit": 0.0
    }
   },
   {
@@ -1811,6 +2339,41 @@
    }
   },
   {
+   "key": "5dd64ab7413e65:AAPL",
+   "ticker": "AAPL",
+   "titel": "TSMC investiert 22,6 Mrd. US-Dollar in neues Halbleiterwerk in Texas",
+   "titel_original": "TSMC To Invest $22.6 Bln In New Texas Semiconductor Fabrication Plant",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPN2pvMDc1LXdFVTdLdWE0QmJFVzB2LWRVVExQellBMzE3Z2JjRG1oWXNNUlVlX3AzTHFGUUZiU1F2ZzZDS3cyX2RvNHpDZGR3Wmw5VEVWQWZrQnR3NG8tNERaWU9Qaml0b0FsRTlwcHZJcFQxblZNNHBrQU93UTNpOFo0ak5WOUYtbC1XUHAxcDIzNlVIVkxMdw?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-17T09:56:00Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "apple-intelligence",
+    "iphone",
+    "mac",
+    "tsmc"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Kapital",
+   "zusammenfassung": "TSMC plant Investitionen von 22,6 Milliarden US-Dollar in eine neue Chipfabrik in Texas. Das Werk soll die US-Halbleiterproduktion ausbauen.",
+   "wirkung": "TSMC fertigt alle A- und M-Chips für Apple, daher kann mehr US-Fertigungskapazität die Abhängigkeit von Taiwan verringern und die Lieferkette robuster machen. Die Wirkung auf Apple ist aber langfristig und eher moderat, zumal Kosten und Zeitplan unsicher sind.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T12:56:46Z",
+   "reaktion": {
+    "start": 326.57,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
    "key": "f45426c9ecad72:IONQ",
    "ticker": "IONQ",
    "titel": "IBM-Entlassungen: 230 Mitarbeiter verlieren nach 10-minütigem Meeting ihren Job",
@@ -1903,6 +2466,41 @@
    "gefunden": "2026-12-17T12:27:41Z",
    "reaktion": {
     "start": 10.42,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "7dfcbfd056e638:AAPL",
+   "ticker": "AAPL",
+   "titel": "Apple-Aktie: Ives sieht Speicherchips als Margenbremse",
+   "titel_original": "Apple Aktie: Ives sieht Speicherchips als Margenbremse",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQaG1GUV9LQjk4U2RhRW9TbElZcE91c1d6VXFuSEZVbEVBbFZLUGxaUGhxZWJydzVyWU1XVGlkR29QdjVRWUh1Z3l1Nk93S0J2aVR6cDR6RTd5SmJ4bWExZ3EzRW1ielR1ZWRTZUNaSE54QXoxMmNGUGR5SlJJZkxvWi1UY3ZfaFJGb01mNU52cjc?oc=5",
+   "quelle": "Finanztrends",
+   "zeit": "2026-12-17T09:28:08Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "apple-wearables",
+    "ipad",
+    "iphone",
+    "mac"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 3,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Analyst Dan Ives sieht steigende Speicherchip-Preise als Belastung für die Margen von Apple. Die Aussage bezieht sich auf die Kostenseite der Hardware-Produkte.",
+   "wirkung": "Höhere Speicherkosten können die Bruttomarge bei iPhone und Mac drücken, falls Apple sie nicht weitergeben kann. Die Einschätzung ist eine Meinung eines Analysten und keine bestätigte Zahl, daher bleibt die Unsicherheit hoch.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -3.0,
+    -0.5
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T12:56:46Z",
+   "reaktion": {
+    "start": 326.57,
     "1h": null,
     "seit": 0.0
    }
@@ -2160,6 +2758,36 @@
    "gefunden": "2026-12-17T12:27:41Z",
    "reaktion": {
     "start": 10.42,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "1b696d5436f02d:AAPL",
+   "ticker": "AAPL",
+   "titel": "So sehe ich die Apple-Aktie für 2027",
+   "titel_original": "Here's What I Think of Apple Stock for 2027",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9naFE3LXBiTmhYS201WEREdnVZd1A1ZUh1bURPckZmUWtJX25CbkRyQV9Gb1IzX2RTUGw0MnlJTkRfT19LcVlpdFdiWS15V1dkTndmWEcxalpuRi12UGt4WHZVUHRELWNyUGhqVmxMTVUzenQxclE?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-17T09:01:00Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "langfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Ein Meinungsbeitrag beschreibt die Sicht auf die Apple-Aktie für das Jahr 2027. Es werden keine neuen Fakten zu Zahlen oder Aufträgen genannt.",
+   "wirkung": "Ein allgemeiner Ausblick ohne neue Daten hat kaum Einfluss auf den Kurs. Er kann höchstens die Stimmung unter Anlegern beeinflussen.",
+   "sicherheit": 0.4,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T12:56:46Z",
+   "reaktion": {
+    "start": 326.57,
     "1h": null,
     "seit": 0.0
    }
@@ -3433,6 +4061,103 @@
    ],
    "methode": "ki",
    "gefunden": "2026-12-17T12:42:01Z",
+   "reaktion": {
+    "start": 29.97,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "a3dc8338569d20:IONQ",
+   "ticker": "IONQ",
+   "titel": "IBM-Meeting nimmt unerwartete Wendung, 230 Mitarbeitern werden Entlassungen mitgeteilt",
+   "titel_original": "IBM's 9 am Meeting Takes An Unexpected Turn, 230 Employees Told Of Layoffs",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPeUdiVHhsMUt6MkJFWDZPZWJKTDNfZVdCRXIzSXlVN1ZSeFFzejcwOVhHeDUxYWVlT1RlTHlIWnkzRTktdFNnTHRLbEljMWVPbnVNTWFMbzJyZnEyLWxFbThkZ24xM0RMX05ZakppNzRlUGZGLWhkZF9pQXA2djF3NUZSYU1ZRmpfcEJlelJYQTdWSWN0eWF2ZUxuZWJkd2NUaHNYQmg3bHY2YUNWUnZyWjFRZmw5Z9IBvgFBVV95cUxPSWRfTkF2cU0xUVZuMlhzcmlXaDdIV25RV3hoMVlOeF9FTDFIazNOSUZmTnVpZnZHc1NSZ1ZUd2c1Ym1QaF9PWFNIdXk1Szg5VmswMVFYbDMxZlU3NjFuWTRIa1l5dGtYaV9fWlNNUDRuWjFZYnB5RXJlbTlDSHh1RTdIdkpwamF4c3MzcUFNMTZDLXdmNVZpOVo5eXhrVnJJVE0td18zM25WcmpWa0RRc0RkczhHOEhHU0Nza0J3?oc=5",
+   "quelle": "NDTV",
+   "zeit": "2026-12-17T04:44:24Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Management",
+   "zusammenfassung": "IBM hat rund 230 Mitarbeitern in Costa Rica Entlassungen mitgeteilt. Es geht um einen lokalen Personalabbau bei einem Konkurrenten.",
+   "wirkung": "Ein regionaler Stellenabbau bei IBM hat für IonQ kaum Bedeutung. Er könnte als Hinweis auf Umstrukturierung im Konkurrenzumfeld gelesen werden, ohne den Kurs spürbar zu bewegen.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T12:57:17Z",
+   "reaktion": {
+    "start": 29.97,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "65f882be8bf2dd:IONQ",
+   "ticker": "IONQ",
+   "titel": "IBM entlässt 230 Mitarbeiter in Costa Rica, Information per 10-minütigem Teams-Call",
+   "titel_original": "IBM lays off 230 employees in Costa Rica, informs staff through 10-minute Teams call",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQeEhoRnNjb2QwU3NTcFc1MDZQRW9pZmhzOWV6c3NpSWVBMmVuVTVCdDIwOWt0amEweC1xNVduTXBpWElNbkZsTkhVdHJQUEZQbUtuc2FrZ3Q1WGIxeUNNSVdIM1JhUi1ZeTBrZkVFYkllZVFndklDUUdrdVo1LWxCcnJxcWtIVV9ONFdzU1lsTXV1ZE9IMnJIak4tcWg4ZHRkUWVRaUFyb3NtWmt4ekFzM0hOemtTd3VrRnNSRTRoLU00LWF2Wkpjak9jRzIyN0xxOGc?oc=5",
+   "quelle": "People Matters - HR News",
+   "zeit": "2026-12-17T03:47:51Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Management",
+   "zusammenfassung": "IBM baut in Costa Rica 230 Stellen ab und informiert die Belegschaft über einen kurzen Videocall. Es handelt sich um einen lokal begrenzten Personalabbau.",
+   "wirkung": "Für IonQ hat dieser Stellenabbau bei IBM keine direkte Relevanz. Er zeigt höchstens Umstrukturierung bei einem Wettbewerber, ohne den Quantencomputing-Markt spürbar zu verändern.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T12:57:17Z",
+   "reaktion": {
+    "start": 29.97,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "2766f6870c9177:IONQ",
+   "ticker": "IONQ",
+   "titel": "IonQ Aktie: Indische Forscher greifen über Amazon Braket zu",
+   "titel_original": "IonQ Aktie: Indische Forscher greifen über Amazon Braket zu",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVThYUlpuQkRHM283TU93d1Y5NTRxeDNXckZrUHpoUmpkR1lUbDNvaU5WMzJNWUphc3hocDFuRlNVbkIxc2N6bDJPMy1VQ1JIVWJWNkQ5N3NnM0o2ZGNmeWx0ay1COVVkb2tDX0tCNkUyMF8tZkh6RWd4U1JXWjh4MG1lamNkWGo4Zm1oOWJnaU9RWVNRMnlnVnZWTQ?oc=5",
+   "quelle": "Börse Global",
+   "zeit": "2026-12-17T03:17:21Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "ionen-fallen",
+    "quanten-thema"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "Forscher in Indien nutzen die IonQ-Quantenhardware über den Cloud-Dienst Amazon Braket. Das zeigt wachsende Nachfrage nach IonQ-Systemen in der Forschung.",
+   "wirkung": "Eine steigende Nutzung der Ionenfallen-Hardware über Cloud-Zugänge kann die Sichtbarkeit und Akzeptanz von IonQ stärken. Die Auswirkung auf Umsatz und Kurs ist jedoch klein, da es sich um einzelne Forschungsnutzer handelt und die Meldung kaum neue Geschäftszahlen liefert.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T12:57:17Z",
    "reaktion": {
     "start": 29.97,
     "1h": null,
