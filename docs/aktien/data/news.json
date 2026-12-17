@@ -1,6 +1,718 @@
 {
- "stand": "2026-12-17T08:12:51Z",
+ "stand": "2026-12-17T12:12:55Z",
  "meldungen": [
+  {
+   "key": "a0dab17a05f930:AAPL",
+   "ticker": "AAPL",
+   "titel": "TSMC baut 2-nm-Chipfabrik für 22,6 Milliarden Dollar",
+   "titel_original": "TSMC baut 2-nm-Chipfabrik für 22,6 Milliarden Dollar",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbGk0Z1hmVXU2MXNlRjBpc1B4SDd1OXB3cEpmVzJDN1FVUGFiOU1YN0Nud3JUWlh5QmFqUHFPQXIwdUF6eUJIcDByamtwYjVhbE1IV0Z5aUxmT1oxRHVKU29OdWNRN2ZrbENNSmdhc0JhOTVEOHVleHlMTmlxNG92emlFVUI3MVA5a2RwMnVvWjNaWHpCemFpc1R5dHNPS2QySkJtaTBONlNIX1ppSkFjdGZ1SWVwVnJUQ1E?oc=5",
+   "quelle": "KarloBag.eu",
+   "zeit": "2026-12-17T12:07:54Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "iphone",
+    "mac",
+    "tsmc"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "langfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "TSMC investiert 22,6 Milliarden Dollar in eine neue Fertigung für 2-nm-Chips. TSMC fertigt die A- und M-Chips von Apple, die Meldung stammt von einer kleinen Quelle ohne Details zu Kundenbindung.",
+   "wirkung": "Ein moderner Fertigungsausbau bei TSMC sichert Apple langfristig Kapazitäten und technologischen Vorsprung bei Chips, was leicht positiv wirkt. Auf den Kurs in den nächsten Monaten dürfte es nur geringen Einfluss haben, da Investitionen dieser Art erwartbar sind.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T12:11:46Z",
+   "reaktion": {
+    "start": 326.57,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "a0dab17a05f930:NVDA",
+   "ticker": "NVDA",
+   "titel": "TSMC baut 2-nm-Chipfabrik für 22,6 Milliarden Dollar",
+   "titel_original": "TSMC baut 2-nm-Chipfabrik für 22,6 Milliarden Dollar",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbGk0Z1hmVXU2MXNlRjBpc1B4SDd1OXB3cEpmVzJDN1FVUGFiOU1YN0Nud3JUWlh5QmFqUHFPQXIwdUF6eUJIcDByamtwYjVhbE1IV0Z5aUxmT1oxRHVKU29OdWNRN2ZrbENNSmdhc0JhOTVEOHVleHlMTmlxNG92emlFVUI3MVA5a2RwMnVvWjNaWHpCemFpc1R5dHNPS2QySkJtaTBONlNIX1ppSkFjdGZ1SWVwVnJUQ1E?oc=5",
+   "quelle": "KarloBag.eu",
+   "zeit": "2026-12-17T12:07:54Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "nvidia-datacenter",
+    "tsmc"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 3,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "TSMC investiert 22,6 Milliarden Dollar in eine neue Chipfabrik für 2-Nanometer-Technologie. Die Quelle ist ein wenig bekannter Anbieter, die Angabe sollte daher geprüft werden.",
+   "wirkung": "Ein Ausbau der fortschrittlichsten Fertigungskapazität bei TSMC, dem alleinigen Fertiger der Nvidia-GPUs, stärkt langfristig die Liefersicherheit und könnte Engpässe mindern. Kurzfristig dürfte der Effekt gering sein, da Fabriken erst Jahre später produzieren.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T12:11:57Z",
+   "reaktion": {
+    "start": 123.28,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "a2f50b4ca33850:QBTS",
+   "ticker": "QBTS",
+   "titel": "IBM-Aktie: Stifel hebt Kursziel nach Quantum Day deutlich an",
+   "titel_original": "IBM-Aktie: Stifel hebt Kursziel nach Quantum Day deutlich an",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbW1IRFFZWG5rbm56MV8tX01US1NTWEszWFh2ZHRpbVhIYlIxSGJWUkQzbTNQR0dWYkxyWnFCZU55UThWTFJnTVJOcmNQSkdsVC1ZRWRQbVVFb1FQSWc1NGNkRzJEM3dDUEFXSURlOGNtUE12RFVTcF85SEhKUThMNk50RE01M3dha1k3RXFud0dnbmNlanFYWDh2YnNiMHlUeHFNZEdQNXUybkUxdFdKbDM0Z2R1clh4TzM3M0dQUQ?oc=5",
+   "quelle": "AD HOC NEWS",
+   "zeit": "2026-12-17T12:05:37Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm",
+    "quanten-thema"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Die Investmentbank Stifel hat ihr Kursziel für IBM nach dem Quantum Day deutlich angehoben. Die Meldung bezieht sich auf IBM als Konkurrenten im Quantencomputing.",
+   "wirkung": "Eine positive Analystenstimme zu IBM kann das Sentiment im Quantencomputing-Sektor stützen und indirekt auch D-Wave etwas Rückenwind geben. Der direkte Effekt auf QBTS ist aber gering, da IBM ein breit aufgestellter Konzern mit anderem Gewicht ist.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T12:12:26Z",
+   "reaktion": {
+    "start": 8.69,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "4ab8900480da3c:NVDA",
+   "ticker": "NVDA",
+   "titel": "Was Amazon und Microsoft mit der Unterzeichnung des Weißes-Haus-Superintelligenz-Abkommens übernehmen",
+   "titel_original": "What Amazon and Microsoft Signing the White House Superintelligence Accord Commits Them To",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOSExHNGJWLVgwR2lwY1Z1MjdVQ3dWbzdjQU04YVVrb3lxVmRIQndMVndsREstV2ZxNFBkZmpkTXlWQVUxMHlKaVNkM1NSZGY3bWFyeExjbVNuMnhQV2ttcmljMjlJbnp2Nk9XTTlESEhHSWstMWRNSUJlVXJySEtlMEVRN0MzSm03UGtkSFlqX3U1Nmd5S3lYMXZ0Y2lrdmpOcURzZkMzT2ZBZkZ1Ri1FdEhad3NhNHVLc0IyMFMxZWtwdjZxOEpSUmpBUEU3NFE?oc=5",
+   "quelle": "24/7 Wall St.",
+   "zeit": "2026-12-17T12:04:00Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "amazon",
+    "ki-boom",
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Politik",
+   "zusammenfassung": "Amazon und Microsoft haben sich einem freiwilligen KI-Sicherheitsabkommen des Weißen Hauses angeschlossen. Die genauen Pflichten sind Gegenstand der Analyse.",
+   "wirkung": "Freiwillige KI-Sicherheitsregeln für große Kunden können Entwicklungstempo und Investitionen im KI-Bereich leicht dämpfen, sind aber für Nvidia vorerst wenig konkret. Die Wirkung auf den Kurs dürfte gering und unsicher sein.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -1.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T12:11:57Z",
+   "reaktion": {
+    "start": 123.28,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "6d3efbf945b013:AAPL",
+   "ticker": "AAPL",
+   "titel": "Foxconn entlässt Mitarbeiter und alarmiert Polizei wegen mutmaßlichen Diebstahls von fast 100 Nvidia-Chips",
+   "titel_original": "Foxconn fires staff, alerts police over alleged theft of nearly 100 Nvidia chips",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE00MUpNNDJDWE50TkphcEtWdkZjNVhzWjZBd3RDd0xxMGxHcmxna3hQd1pxdFR6dEd5bzA5eERkUmpteUdJUXBsSEVQaW1ZMHFDRzAxellja1FQMjlwb0o2cndFM0E0Yk9YYXVWVGs4bw?oc=5",
+   "quelle": "Crypto Briefing",
+   "zeit": "2026-12-17T12:02:49Z",
+   "via": "foxconn",
+   "via_name": "Foxconn",
+   "knoten": [
+    "foxconn",
+    "iphone"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "Foxconn hat Mitarbeiter entlassen und die Polizei eingeschaltet, nachdem mutmaßlich fast 100 Nvidia-Chips gestohlen wurden. Der Vorfall betrifft primär Nvidia, nicht Apple.",
+   "wirkung": "Für Apple ist der Vorfall nur indirekt relevant, da Foxconn Apples iPhones montiert. Ein Imageschaden oder Störungen in den Abläufen bei Foxconn könnten kurzfristig Zweifel an der Zuverlässigkeit der Produktion wecken, die Auswirkung auf den Kurs dürfte aber gering bleiben.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    -1.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T12:11:46Z",
+   "reaktion": {
+    "start": 326.57,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "b3a84acececd98:NVDA",
+   "ticker": "NVDA",
+   "titel": "Schirmt Nvidia Führungskräfte mit einmaligen Aktienzuteilungen vor dem jüngsten Kursverfall ab?",
+   "titel_original": "Is Nvidia shielding executives from its recent stock price decline with one-time equity grants?",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNDhfZ2ZnOUo0RXZXWGUwNW02UnFzRzY4bFh2d2JlWlc4VFBYY3RsckpCd09zZ2ZXejhTbVBvVEhMSXFSSDdtcG9ZemdZRTJxODJSLU9YU1NZdjdDRlVGNGU2VmQ3dnBFTE1IQnBicEpPdUdVZTFDekZaanMtc1o5TjExZmtZSWM0UFJMVzhrZGFscVBu?oc=5",
+   "quelle": "Fortune",
+   "zeit": "2026-12-17T12:00:00Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "nvidia-datacenter"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Management",
+   "zusammenfassung": "Nvidia gewährt Führungskräften offenbar einmalige Aktienzuteilungen, nachdem die Aktie stark gefallen ist. Der Artikel hinterfragt, ob dies Anreize schützen oder Vertrauen schwächen soll.",
+   "wirkung": "Solche Zuteilungen können Kritik an der Unternehmensführung und Verwässerung auslösen und das Vertrauen von Anlegern belasten. Die Auswirkung auf den Kurs ist eher gering, die Stimmung könnte aber kurzfristig leiden.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -2.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T12:11:57Z",
+   "reaktion": {
+    "start": 123.28,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "a82cdaac03d3ba:NVDA",
+   "ticker": "NVDA",
+   "titel": "Lutnick-Anhörung live: Handelsminister muss sich vor Senatsausschuss zum Nvidia-Chip-Skandal äußern",
+   "titel_original": "Lutnick hearing live updates: Commerce Secretary to face bipartisan grilling over Nvidia chip scandal",
+   "link": "https://finance.yahoo.com/technology/live/lutnick-hearing-live-updates-commerce-secretary-to-face-bipartisan-grilling-over-nvidia-chip-scandal-120000792.html?.tsrc=rss",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-17T12:00:00Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "china",
+    "exportverbot",
+    "nvidia-datacenter"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 4,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Politik",
+   "zusammenfassung": "US-Handelsminister Lutnick wird im Senat zu einem Nvidia-Chip-Skandal befragt. Die Anhörung findet überparteilich statt und betrifft vermutlich Exportfragen.",
+   "wirkung": "Eine politische Untersuchung zu Chip-Exporten erhöht das Risiko verschärfter Exportregeln, insbesondere für China, dem wichtigen Markt. Dies kann kurzfristig den Kurs belasten, der Ausgang ist aber offen.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    -5.0,
+    -1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T12:11:57Z",
+   "reaktion": {
+    "start": 123.28,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "38288a42b61141:NVDA",
+   "ticker": "NVDA",
+   "titel": "Amazon und Microsoft treten dem freiwilligen KI-Sicherheitsabkommen des Weißen Hauses bei",
+   "titel_original": "Amazon and Microsoft join the White House voluntary AI safety accord",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBUd1dDQ3pLb1JST012RzRadGl4c2NlNl94S2lvUHQ2dl9kTWRpRVE0QjBZQVFHcTZCSFh5d09UOWpKMEhnMDZPZFk1S1VuSF9jYXVHYjJXWXl1OWo4SXl6VlluYkVzenBGQWM5eHFVendqRVdCaXJCaE5vNE1tZkk?oc=5",
+   "quelle": "CASRAI",
+   "zeit": "2026-12-17T11:59:32Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "amazon",
+    "ki-boom",
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Politik",
+   "zusammenfassung": "Amazon und Microsoft haben dem freiwilligen KI-Sicherheitsabkommen des Weißen Hauses zugestimmt. Es handelt sich um eine Selbstverpflichtung großer Kunden.",
+   "wirkung": "Freiwillige Selbstverpflichtungen großer Nvidia-Kunden ändern die Nachfrage nach GPUs kaum unmittelbar. Die Wirkung auf den Kurs ist klein und unsicher.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -1.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T12:11:57Z",
+   "reaktion": {
+    "start": 123.28,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "854e10f2b3ea8c:AAPL",
+   "ticker": "AAPL",
+   "titel": "Apple-Aktie könnte 2027 in ernsthafte Schwierigkeiten geraten, da diese Risiken lauern",
+   "titel_original": "Apple stock could be in serious trouble in 2027 as these risks loom",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTXRoV0d4QTV3OXdtRXJxdUV6RHhqSk5qUDd1UU04ZkhiXy1YUHNpTng3S0VEeFotRm5Zdnp3ZW56WWJNaU1Yb3B6b1VPVlNTMGkyOTM2YUwyalgzNkphQ1cwQWVMdXhzU2UyTnZNUGVHTll2Nk9aTzZ6aDFRUzh5aEVSYmJkUS16dVBlY0NiR3gtMnFDWlktM1ZBcUxFREdjRVN1YjdwRkU3ak5YZnhZM3lzVHdTajhpSXBQb0tRU013dw?oc=5",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-17T11:57:26Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "china",
+    "regulierung-eu",
+    "zoelle"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Yahoo Finance beschreibt mehrere Risiken für Apple im Jahr 2027, ohne neue Fakten zu nennen. Es handelt sich um eine Einschätzung, keine neue Unternehmensnachricht.",
+   "wirkung": "Solche Ausblicke können Anleger vorsichtiger stimmen, sind aber meist bereits bekannte Risiken wie Zölle, China-Abhängigkeit oder Regulierung. Die Wirkung auf den Kurs ist daher gering und unsicher.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -2.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T12:11:46Z",
+   "reaktion": {
+    "start": 326.57,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "da76b975e06bc4:NVDA",
+   "ticker": "NVDA",
+   "titel": "Nvidia hat die Hälfte seines Werts verloren – Wall Street erwartet dennoch 73 % Umsatzwachstum",
+   "titel_original": "Nvidia Has Lost Half Its Value -- Wall Street Still Expects 73% Revenue Growth",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-lost-half-value-wall-115720307.html?.tsrc=rss",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-17T11:57:20Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "amd",
+    "broadcom",
+    "china",
+    "ki-boom",
+    "nvidia-datacenter"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 4,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Die Nvidia-Aktie hat etwa die Hälfte ihres Werts verloren, belastet durch eine China-Untersuchung und KI-Konkurrenz. Analysten erwarten trotzdem stark steigende Umsätze.",
+   "wirkung": "Die starke Kursschwäche spiegelt Sorgen über China und Wettbewerb, während die Umsatzerwartungen hoch bleiben. Ein Wiederanstieg ist möglich, wenn Analysten recht behalten, das Risiko weiterer Abschläge bleibt aber bestehen.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -4.0,
+    6.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T12:11:57Z",
+   "reaktion": {
+    "start": 123.28,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "ae454587183b5c:AAPL",
+   "ticker": "AAPL",
+   "titel": "Foxconn kooperiert nach mutmaßlichem Diebstahl von Nvidia-Chips in Taiwan mit der Polizei",
+   "titel_original": "Foxconn cooperating with police after reported Nvidia chip theft in Taiwan",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOd1RtX1VUZjAzWEJkWXlILUp2RmNzSWFuTllvMVQwRU9FRzE3XzFLVlVWVjNHUWhKY1dDd05QMUdUWDVlOXpoeHpXZ2EzMUJPd1RDcUJDU0xkX3ZteXRjZi1ra2R5ak1icm1uZThtbHR2QkIxU2tPRXdadEFMeXBQVG04bFh1UGpGcUR0SDk3RzV6bGtDOElqVHdsZHpyb21UT083dHdESDdXaGktY3MtWU5qM2RyLUZDcFBsVXE4dzVXakFt?oc=5",
+   "quelle": "Reuters",
+   "zeit": "2026-12-17T11:49:38Z",
+   "via": "foxconn",
+   "via_name": "Foxconn",
+   "knoten": [
+    "foxconn"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "Foxconn arbeitet in Taiwan mit der Polizei zusammen, nachdem Nvidia-Chips verschwunden sein sollen. Die Meldung wiederholt den Vorfall aus einer anderen Perspektive.",
+   "wirkung": "Die Kooperation mit den Behörden begrenzt mögliche Imageschäden. Für Apple ergibt sich daraus kaum eine direkte Kursrelevanz.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T12:11:46Z",
+   "reaktion": {
+    "start": 326.57,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "cacd484d76ddff:IONQ",
+   "ticker": "IONQ",
+   "titel": "Moth führt Quanten-Go auf den fortschrittlichsten Maschinen von Quantinuum und IBM aus",
+   "titel_original": "Moth Runs Quantum Go On Quantinuum And IBM's Most Advanced Machines",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9KSWJLcDZfWW9oaldPUHkzWklMYmtObm9LRE1qd0pnZ0ZfcDdiYW1ZdG5BWTJPc1YzZnR1OExtc2NNblNjd0FFN09NTjNwakI5dkZrZmlqRnhkQklpaFMwRUJLTGc5SUVyNlZzZHhfM055OWIyNmVV?oc=5",
+   "quelle": "Quantum Zeitgeist",
+   "zeit": "2026-12-17T11:48:16Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm",
+    "quanten-thema",
+    "quantinuum"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "Ein Quantenprojekt Moth hat Go-Spiele auf Systemen von Quantinuum und IBM laufen lassen. Die Meldung zeigt Fortschritte bei Konkurrenten.",
+   "wirkung": "Demonstrationen bei Konkurrenten können das Interesse am Quantencomputing-Thema allgemein erhöhen, verschieben aber keine Marktanteile von IonQ. Der Effekt auf den IonQ-Kurs ist gering und unsicher.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T12:12:16Z",
+   "reaktion": {
+    "start": 29.97,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "cacd484d76ddff:QBTS",
+   "ticker": "QBTS",
+   "titel": "Moth führt Quanten-Go auf Quantinuum- und IBM-Maschinen aus",
+   "titel_original": "Moth Runs Quantum Go On Quantinuum And IBM's Most Advanced Machines",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9KSWJLcDZfWW9oaldPUHkzWklMYmtObm9LRE1qd0pnZ0ZfcDdiYW1ZdG5BWTJPc1YzZnR1OExtc2NNblNjd0FFN09NTjNwakI5dkZrZmlqRnhkQklpaFMwRUJLTGc5SUVyNlZzZHhfM055OWIyNmVV?oc=5",
+   "quelle": "Quantum Zeitgeist",
+   "zeit": "2026-12-17T11:48:16Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "dwave-gate",
+    "ibm",
+    "quanten-thema"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "Das Unternehmen Moth hat ein quantenbasiertes Go-Spiel auf den leistungsfähigsten Systemen von Quantinuum und IBM laufen lassen. Es handelt sich um eine Demonstration ohne direkten Bezug zu D-Wave.",
+   "wirkung": "Die Meldung ist eher ein Machbarkeitsbeispiel für Gate-Modell-Hardware der Konkurrenz. Für D-Wave ergibt sich daraus kaum eine unmittelbare Kursrelevanz, allenfalls eine leichte Stimmungswirkung im Quanten-Hype.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T12:12:26Z",
+   "reaktion": {
+    "start": 8.69,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "ade668ecc9fde1:AAPL",
+   "ticker": "AAPL",
+   "titel": "Micron-Aktie schießt nach milliardenschwerem Apple-Deal zweistellig nach oben",
+   "titel_original": "Micron-Aktie schießt nach milliardenschwerem Apple-Deal zweistellig nach oben",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQU9fUFl2d0FXNS1salU5WFpETXU3anN2b2ZFR01ZeUJ4Wmp6NUwyWnlkRDlmNHZCRjh2NDgxWXZFd0EtWGFEUjRkM3ZWUzdTUTM4Y3hpdEg3di1wMzkwY3lZSURCdzlZTzB2dGwwQ1p0VTRkWW0wYVdOcGJ2THVZUjdzODlrYldRVV9ZQUo1WWZiMEFoaHRHWGdYcw?oc=5",
+   "quelle": "Ariva",
+   "zeit": "2026-12-17T11:45:41Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "iphone",
+    "mac"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Auftrag",
+   "zusammenfassung": "Die Micron-Aktie ist nach einem milliardenschweren Deal mit Apple zweistellig gestiegen. Apple scheint damit Speicherchips von Micron zu beziehen.",
+   "wirkung": "Ein großer Liefervertrag sichert Apple Speicherkapazitäten und kann die Kosten oder Lieferfähigkeit positiv beeinflussen. Der Kursanstieg betrifft vor allem Micron, für Apple dürfte die Wirkung moderat bleiben, da Details zum Vertrag fehlen.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T12:11:46Z",
+   "reaktion": {
+    "start": 326.57,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "1a6c90d5438e76:AAPL",
+   "ticker": "AAPL",
+   "titel": "Foxconn kooperiert nach gemeldetem Diebstahl von Nvidia-Chips in Taiwan mit der Polizei",
+   "titel_original": "Foxconn kooperiert nach gemeldetem Diebstahl von Nvidia-Chips in Taiwan mit der Polizei",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPZFVxbUcwWFlDZFNwLVlyNkRfaHIyeGhTWkx4VTd0SUFJVzFRcGdtZVljUzlZeW9rWGFWNjJVV2xfa1lXR3Fib0ZMQnRBNnNPZlcyMm03VXZXQWw5Nk9neGQ1SmRrenNjR2tEaWU3Szk5RjJRY0JkdjdNc2owZWFidW82Mmo0aDRRQmRldWhvMC00VWhTTERHeWRvMmh3eVdoMGdmN3RZNUxFaFNiRDJIa01Bd3BMMGxaa3ZFUEpOdjlXVFN1ZU9ia1ZITmpZSWd1RTZXS1hLa25QMWl2MWhneFBLTTR1UGpZ?oc=5",
+   "quelle": "MarketScreener Schweiz",
+   "zeit": "2026-12-17T11:44:27Z",
+   "via": "foxconn",
+   "via_name": "Foxconn",
+   "knoten": [
+    "foxconn"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "Foxconn arbeitet in Taiwan mit der Polizei zusammen, nachdem ein mutmaßlicher Diebstahl von Nvidia-Chips gemeldet wurde. Es handelt sich um eine Wiederholung derselben Nachricht.",
+   "wirkung": "Da es sich um eine Dublette handelt, ergibt sich keine zusätzliche Kursrelevanz. Die mögliche Wirkung auf Apple bleibt gering.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T12:11:46Z",
+   "reaktion": {
+    "start": 326.57,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "6e2fb04e1eb522:AAPL",
+   "ticker": "AAPL",
+   "titel": "Foxconn kooperiert mit Polizei nach Berichten über Diebstahl von Nvidia-Chips in Taiwan",
+   "titel_original": "Foxconn kooperiert mit Polizei nach Berichten über Diebstahl von Nvidia-Chips in Taiwan",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBIM1lScWc2T2I2U1RCbFJBa09UYkFYeUdveEkwT2IxMDVVUHNlTWxRd0hyT0ZqdGE5bkE3ZldWX2dOSHJwTDBMVTQzTHg0c2p3bE5XLTYxa0hhLTkyTklZS24wVmN6U3hVTGFteXdsWGhuQ1lEV1Q4?oc=5",
+   "quelle": "TradingView",
+   "zeit": "2026-12-17T11:42:46Z",
+   "via": "foxconn",
+   "via_name": "Foxconn",
+   "knoten": [
+    "foxconn"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "Foxconn kooperiert mit der Polizei nach Berichten über den Diebstahl von Nvidia-Chips in Taiwan. Auch dies ist eine Wiederholung derselben Meldung.",
+   "wirkung": "Als Dublette ohne neue Information hat die Meldung keine eigenständige Wirkung auf den Apple-Kurs.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T12:11:46Z",
+   "reaktion": {
+    "start": 326.57,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "297eac1a879b07:QBTS",
+   "ticker": "QBTS",
+   "titel": "IBM entlässt 230 Mitarbeiter in Costa Rica bei kurzer Morgenbesprechung",
+   "titel_original": "IBM lays off 230 employees in Costa Rica during routine morning meeting",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQM0UzQkQxZlAzdDB3SllFMjJlWmZTSGlaSV9pZlZ1cllXWnhicDFGNXdGa3JnVWgySmFwUGRZS281Um94bGtic245eXpPT1ltZDRiQjluaGJhYVpLakFiZzBsaWVhanNvSWtBcU9qR1E4eHNxdEdScGt4NmpVYzdxLTFpQ1dwZHBjZlFkckdlUDRLRVZ3VVR2bXhoMWZxNl9TbFk4?oc=5",
+   "quelle": "HR Katha",
+   "zeit": "2026-12-17T11:30:29Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Management",
+   "zusammenfassung": "IBM soll in Costa Rica 230 Stellen gestrichen haben, berichtet von HR Katha. Die Aufgaben sollen nach Indien verlagert werden.",
+   "wirkung": "Restrukturierungen bei einem Konkurrenten sind für D-Wave kaum kursrelevant. Die Meldung betrifft IBM als Gesamtkonzern, nicht das Quantengeschäft.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T12:12:26Z",
+   "reaktion": {
+    "start": 8.69,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "d8ba210233a690:QBTS",
+   "ticker": "QBTS",
+   "titel": "Nach 10-minütigem Meeting streicht IBM 230 Stellen in Costa Rica, Aufgaben wandern nach Indien",
+   "titel_original": "After 10-minute meeting, IBM cuts 230 jobs in Costa Rica, roles moving to India: Report",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUGRMcGhBZlNHZjJ4SWRFX0ZjUUQxQXg5Zmt1czZqWE9NME5ib2ZzVFlXNGt3MG00WEJTOG1xUFVVd0VfeXNJYzl3ZlpaUlZENExoblQ1eFF1bDc1dVB2OUpBOEdwOW5ZNTlDMjdmYnpKTWczVVkyMVJiTlNNVUhyWEtpa3JNWDRiQjVMM3Zvcw?oc=5",
+   "quelle": "The Federal",
+   "zeit": "2026-12-17T11:26:31Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Management",
+   "zusammenfassung": "Laut Bericht von The Federal hat IBM in Costa Rica 230 Jobs gestrichen, die Aufgaben sollen nach Indien gehen. Die Entscheidung soll in einem sehr kurzen Termin gefallen sein.",
+   "wirkung": "Dieselbe Nachricht wie bei den übrigen Costa-Rica-Meldungen. Für D-Wave besteht praktisch keine Kursrelevanz.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T12:12:26Z",
+   "reaktion": {
+    "start": 8.69,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "9e6a98390f1ae1:QBTS",
+   "ticker": "QBTS",
+   "titel": "IBM-Entlassungsschock: 230 Mitarbeiter angeblich in kurzem Meeting entlassen, Aufgaben nach Indien verlagert",
+   "titel_original": "IBM layoff shock: 230 employees reportedly fired in a brief meeting, roles shifted to India",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNMUIwcjROcmFkcEptckNsb2tGZ3d3SHBRaV9oT1h6TjRuWFliZVk2eDF5RGZ2SUJlendPWXVIdjh0QnNzR3ItRUFlSThyblVEVWR4dFM1NElMWnBxOG5zS1BhWDFDOXZ6bml3U3UxZTJGNklaVUw0bDU4MGVRZ2dWLXBRdWhpYl9teGRCekp1eUpaalBhN01oVmthZk42VTlMRlBENkRuRFplYlVHTnNxaVlzemJrMWtCaEV4ZWdLbDlvYTNyWk1wSE5GV01lbVFP0gHWAUFVX3lxTE5TdXRvanc2cF9xZHpnUlVfWFpCQlQwd3lZUHoxNl8xSDJoSzZYZXZFMElYMUhoT1FLcE9Kb3U5R1lvS3pIMkpaYlQ3cVRDNlJIVlJOQVFvb3VWZkFXbE1sQ1F5RERQOEN3XzZlNEF0VXo2eFZaRGdmUVZtd2lXcEtEN3h3QkNzcTNTUG9rOG5MTDlNLVZmdndiU2tUcFV5RGh4bXNOZ2NGZm9Jb3R1bVU1dGpSTVJFWFdxSzZCMTFFLTR2SmNEQWxnM0tNNzhqeFJ5dFJOX3c?oc=5",
+   "quelle": "DNA India",
+   "zeit": "2026-12-17T11:20:00Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Management",
+   "zusammenfassung": "DNA India berichtet über den Abbau von 230 Stellen bei IBM in Costa Rica mit Verlagerung nach Indien. Es handelt sich um eine Wiederholung derselben Nachricht.",
+   "wirkung": "Ohne Bezug zum Quantengeschäft oder zu D-Wave ist die Meldung kursneutral. Sie wiederholt bereits bekannte Informationen.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T12:12:26Z",
+   "reaktion": {
+    "start": 8.69,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "49789479e40605:IONQ",
+   "ticker": "IONQ",
+   "titel": "Zehn Jahre nach AlphaGo: Moth führt quantengestütztes Go auf den modernsten Maschinen von Quantinuum und IBM aus",
+   "titel_original": "Ten years after AlphaGo, Moth runs quantum-powered Go on Quantinuum's and IBM's most advanced machines",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPRVBCM2tUOEVra1BmekF0a2Z3eXJVbDA4c1lkM1M0bGltU0FMOTIxR29DZ1FhUmhacHBEQllIVi1jbDBJWHVyTFdqX0RfaEhldzhaTGhQZHgtRjZwNnExR0dtUXhHUTNqNFdJbm02QnZxMnVIT2tiUERld2NLSFVxRnFwYmhSdGs2WWlXWmNRWWhNYV93VzVBa2FWV2ZYVEREdFFzdmtQcVRvV3RqVFRidmFkcTVvVFB1OWg2OTExMlUzdUlFMVJGemVOdWZRQzVJZGQybmpwUTJDdzVfYmVxQ0p3QngxVGRnS2VGd294MkhHUQ?oc=5",
+   "quelle": "Morningstar",
+   "zeit": "2026-12-17T11:01:00Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm",
+    "quanten-thema",
+    "quantinuum"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "Wie oben berichtet ein Quanten-Go-Experiment auf Systemen von Quantinuum und IBM, nun mit Hintergrund zu AlphaGo.",
+   "wirkung": "Zusätzliche Aufmerksamkeit für Quantenanwendungen kann das Thema stützen, betrifft IonQ aber nur indirekt. Die Kurswirkung wird als gering eingeschätzt.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T12:12:16Z",
+   "reaktion": {
+    "start": 29.97,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "49789479e40605:QBTS",
+   "ticker": "QBTS",
+   "titel": "Zehn Jahre nach AlphaGo: Moth führt quantengestütztes Go auf den modernsten Maschinen von Quantinuum und IBM aus",
+   "titel_original": "Ten years after AlphaGo, Moth runs quantum-powered Go on Quantinuum's and IBM's most advanced machines",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPRVBCM2tUOEVra1BmekF0a2Z3eXJVbDA4c1lkM1M0bGltU0FMOTIxR29DZ1FhUmhacHBEQllIVi1jbDBJWHVyTFdqX0RfaEhldzhaTGhQZHgtRjZwNnExR0dtUXhHUTNqNFdJbm02QnZxMnVIT2tiUERld2NLSFVxRnFwYmhSdGs2WWlXWmNRWWhNYV93VzVBa2FWV2ZYVEREdFFzdmtQcVRvV3RqVFRidmFkcTVvVFB1OWg2OTExMlUzdUlFMVJGemVOdWZRQzVJZGQybmpwUTJDdzVfYmVxQ0p3QngxVGRnS2VGd294MkhHUQ?oc=5",
+   "quelle": "Morningstar",
+   "zeit": "2026-12-17T11:01:00Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "dwave-gate",
+    "ibm",
+    "quanten-thema"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "Moth hat ein quantenunterstütztes Go-Programm auf Systemen von Quantinuum und IBM demonstriert. Die Meldung ist eine Variante der bereits erfassten Nachricht über Moth.",
+   "wirkung": "Es handelt sich um eine Demonstration bei Wettbewerbern, die für D-Wave kaum direkte Kursrelevanz hat. Allenfalls wirkt sie leicht auf die allgemeine Quanten-Stimmung.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T12:12:26Z",
+   "reaktion": {
+    "start": 8.69,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "efe4dc6a984bf7:QBTS",
+   "ticker": "QBTS",
+   "titel": "D-Wave-Aktie: Wie viel Comeback-Potenzial besteht für 2027?",
+   "titel_original": "D-Wave-Aktie: Wie viel Comeback-Potenzial besteht für 2027?",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNOGw2RjJVQkk1UUdiekVmekF3WENEaUhUdEJkU0hnb1dQUkJDMzRmUU5wellPeEE2RmRtN2xyUmwyZkN1aC15bXhrT3F4M2s0ZXVCdWRLUllXMTBNczUwWS1uRktCOUZMd3hPYXZiTG15MXIySmtYQnd6RnYwd2lFMENUaVNXTVlUNEpJNk9R?oc=5",
+   "quelle": "sharedeals.de",
+   "zeit": "2026-12-17T10:59:59Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "annealing",
+    "quanten-thema"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Ein Anlegermagazin diskutiert das mögliche Erholungspotenzial der D-Wave-Aktie bis 2027. Es handelt sich um eine Spekulation ohne neue Unternehmensdaten.",
+   "wirkung": "Meinungsartikel wie dieser können Kleinanleger-Stimmung beeinflussen, liefern aber keine neuen Fakten. Der Kurs dürfte davon kaum bewegt werden, Unsicherheit bleibt hoch.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -1.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T12:12:26Z",
+   "reaktion": {
+    "start": 8.69,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
   {
    "key": "8f859e9b85fad0:NVDA",
    "ticker": "NVDA",
@@ -30,7 +742,8 @@
    "gefunden": "2026-12-17T08:11:47Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -63,7 +776,8 @@
    "gefunden": "2026-12-17T08:11:47Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -94,7 +808,8 @@
    "gefunden": "2026-12-17T08:11:47Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -127,7 +842,8 @@
    "gefunden": "2026-12-17T08:11:37Z",
    "reaktion": {
     "start": 326.57,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -161,7 +877,8 @@
    "gefunden": "2026-12-17T08:11:47Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -192,7 +909,8 @@
    "gefunden": "2026-12-17T08:11:56Z",
    "reaktion": {
     "start": 93.4,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -221,7 +939,8 @@
    "gefunden": "2026-12-17T08:11:37Z",
    "reaktion": {
     "start": 326.57,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -255,7 +974,8 @@
    "gefunden": "2026-12-17T08:11:37Z",
    "reaktion": {
     "start": 326.57,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -286,7 +1006,8 @@
    "gefunden": "2026-12-17T08:11:37Z",
    "reaktion": {
     "start": 326.57,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -318,7 +1039,8 @@
    "gefunden": "2026-12-17T08:12:06Z",
    "reaktion": {
     "start": 29.97,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -349,7 +1071,8 @@
    "gefunden": "2026-12-17T08:12:26Z",
    "reaktion": {
     "start": 10.42,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -381,7 +1104,8 @@
    "gefunden": "2026-12-17T08:11:37Z",
    "reaktion": {
     "start": 326.57,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -414,7 +1138,8 @@
    "gefunden": "2026-12-17T08:11:37Z",
    "reaktion": {
     "start": 326.57,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -445,7 +1170,8 @@
    "gefunden": "2026-12-17T08:12:26Z",
    "reaktion": {
     "start": 10.42,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -477,7 +1203,8 @@
    "gefunden": "2026-12-17T08:12:16Z",
    "reaktion": {
     "start": 8.69,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -508,7 +1235,8 @@
    "gefunden": "2026-12-17T08:12:06Z",
    "reaktion": {
     "start": 29.97,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -541,7 +1269,8 @@
    "gefunden": "2026-12-17T08:11:37Z",
    "reaktion": {
     "start": 326.57,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -574,7 +1303,8 @@
    "gefunden": "2026-12-17T08:11:37Z",
    "reaktion": {
     "start": 326.57,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -5697,7 +6427,8 @@
    "reaktion": {
     "start": 8.75,
     "1h": 2.41,
-    "seit": -0.69
+    "seit": -0.69,
+    "1d": null
    }
   },
   {
@@ -5730,7 +6461,8 @@
    "reaktion": {
     "start": 8.75,
     "1h": 2.41,
-    "seit": -0.69
+    "seit": -0.69,
+    "1d": null
    }
   },
   {
@@ -5764,7 +6496,8 @@
    "reaktion": {
     "start": 8.75,
     "1h": 2.41,
-    "seit": -0.69
+    "seit": -0.69,
+    "1d": null
    }
   },
   {
@@ -5796,7 +6529,8 @@
    "reaktion": {
     "start": 8.75,
     "1h": 2.41,
-    "seit": -0.69
+    "seit": -0.69,
+    "1d": null
    }
   },
   {
@@ -5828,7 +6562,8 @@
    "reaktion": {
     "start": 33.17,
     "1h": -0.42,
-    "seit": -1.96
+    "seit": -1.96,
+    "1d": null
    }
   },
   {
@@ -5863,7 +6598,8 @@
    "reaktion": {
     "start": 33.17,
     "1h": -0.42,
-    "seit": -1.96
+    "seit": -1.96,
+    "1d": null
    }
   },
   {
@@ -5895,7 +6631,8 @@
    "reaktion": {
     "start": 10.685,
     "1h": 0.09,
-    "seit": -2.48
+    "seit": -2.48,
+    "1d": null
    }
   },
   {
@@ -5929,7 +6666,8 @@
    "reaktion": {
     "start": 29.775,
     "1h": 0.7,
-    "seit": 0.65
+    "seit": 0.65,
+    "1d": null
    }
   },
   {
@@ -5962,7 +6700,8 @@
    "reaktion": {
     "start": 10.685,
     "1h": 0.09,
-    "seit": -2.48
+    "seit": -2.48,
+    "1d": null
    }
   },
   {
@@ -5996,7 +6735,8 @@
    "reaktion": {
     "start": 29.775,
     "1h": 0.7,
-    "seit": 0.65
+    "seit": 0.65,
+    "1d": null
    }
   },
   {
@@ -6029,7 +6769,8 @@
    "reaktion": {
     "start": 29.775,
     "1h": 0.7,
-    "seit": 0.65
+    "seit": 0.65,
+    "1d": null
    }
   },
   {
@@ -6061,7 +6802,8 @@
    "reaktion": {
     "start": 29.775,
     "1h": 0.7,
-    "seit": 0.65
+    "seit": 0.65,
+    "1d": null
    }
   },
   {
@@ -6094,7 +6836,8 @@
    "reaktion": {
     "start": 10.685,
     "1h": 0.09,
-    "seit": -2.48
+    "seit": -2.48,
+    "1d": null
    }
   },
   {
@@ -6127,7 +6870,8 @@
    "reaktion": {
     "start": 29.775,
     "1h": 0.7,
-    "seit": 0.65
+    "seit": 0.65,
+    "1d": null
    }
   },
   {
@@ -6161,7 +6905,8 @@
    "reaktion": {
     "start": 10.685,
     "1h": 0.09,
-    "seit": -2.48
+    "seit": -2.48,
+    "1d": null
    }
   },
   {
