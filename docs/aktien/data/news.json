@@ -1,6 +1,263 @@
 {
- "stand": "2026-12-17T21:16:00Z",
+ "stand": "2026-12-17T21:31:15Z",
  "meldungen": [
+  {
+   "key": "6583a1b5823846:NVDA",
+   "ticker": "NVDA",
+   "titel": "Microsoft Quantum gewährt nordischen Forschern ersten Zugang zu Quanten-Hardware",
+   "titel_original": "Microsoft Quantum Gives Nordic Researchers First Quantum Hardware Access",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTEhVOXNvUHBzaFloWUpGUWVYbC1JdHctc3c1NGJPbzA2ekhCbnNacDUwUkVHWjY0SVIyMzhoUFRJdjhrVGRXYkRhU1dBUl9EMDBYc0djQlloMlFWN3pqcXBzbk9PTUJiaWlWdDF6UnRwVnNUUU5NVjBTUWRoc3JVUw?oc=5",
+   "quelle": "Quantum Zeitgeist",
+   "zeit": "2026-12-17T21:22:17Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "langfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "Microsoft stellt nordischen Forschungseinrichtungen erstmals Zugang zu seiner Quanten-Hardware bereit. Es handelt sich um eine Forschungskooperation ohne unmittelbaren Umsatzeffekt.",
+   "wirkung": "Für Nvidia ist die Meldung praktisch ohne Bedeutung, da Quantencomputing aktuell nicht zum Kerngeschäft gehört. Mögliche indirekte Effekte über Microsoft als Großkunde sind nicht erkennbar.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T21:28:35Z",
+   "reaktion": {
+    "start": 137.77,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "527d4213b8fdca:NVDA",
+   "ticker": "NVDA",
+   "titel": "Microsoft nannte bei den Oktober-Zahlen keine Copilot-Sitzanzahl",
+   "titel_original": "Microsoft Skipped Copilot Seat Count in October Earnings",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZGlISFFIelpTY2pWSXVoZ1ROU3pWcE9NMmpva1NmbUVtb2hiQXBVa29PVUF3UjZVaHlmYVJYcE9DbXNZVGE3OWNQMGNRNERNX2NyUlNOb0RTcXE2WmozZjNEeDlzOFBORGFyRjFFNDRyUW9nQldwMkM4d25NY0E4NE11UG5YcjNpelY0a3NrM19oVU85?oc=5",
+   "quelle": "The Defiant",
+   "zeit": "2026-12-17T21:19:27Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "ki-boom",
+    "microsoft",
+    "nvidia-datacenter"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Zahlen",
+   "zusammenfassung": "Microsoft hat in den Quartalszahlen im Oktober keine Angabe zur Anzahl der Copilot-Lizenzen gemacht. Das wird von Beobachtern als Hinweis auf schwächere Nachfrage gewertet.",
+   "wirkung": "Ein schwächeres Copilot-Wachstum könnte die Erwartung an KI-Investitionen bei Microsoft leicht dämpfen und damit indirekt die Nachfrage nach Nvidia-Rechenzentrumschips. Der Effekt dürfte gering und schon bekannt sein.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -0.5,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T21:28:35Z",
+   "reaktion": {
+    "start": 137.77,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "527d4213b8fdca:NBIS",
+   "ticker": "NBIS",
+   "titel": "Microsoft ließ Copilot-Sitzanzahl in Oktober-Zahlen aus",
+   "titel_original": "Microsoft Skipped Copilot Seat Count in October Earnings",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZGlISFFIelpTY2pWSXVoZ1ROU3pWcE9NMmpva1NmbUVtb2hiQXBVa29PVUF3UjZVaHlmYVJYcE9DbXNZVGE3OWNQMGNRNERNX2NyUlNOb0RTcXE2WmozZjNEeDlzOFBORGFyRjFFNDRyUW9nQldwMkM4d25NY0E4NE11UG5YcjNpelY0a3NrM19oVU85?oc=5",
+   "quelle": "The Defiant",
+   "zeit": "2026-12-17T21:19:27Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "ki-boom",
+    "microsoft"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Zahlen",
+   "zusammenfassung": "Microsoft hat in den Oktober-Quartalszahlen die Anzahl der Copilot-Lizenzen nicht genannt. Das wird von Beobachtern als Zeichen gedeutet, dass das Wachstum dort hinter den Erwartungen zurückbleibt.",
+   "wirkung": "Ein Kunde mit sehr großem Vertrag bei Nebius wirkt weniger dynamisch, was Zweifel an der KI-Nachfrage verstärken kann. Der direkte Effekt auf Nebius ist aber gering, da der Vertrag über Rechenkapazität unabhängig von Copilot-Lizenzen läuft.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -1.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T21:28:45Z",
+   "reaktion": {
+    "start": 102.34,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "a1bf448e077985:MP",
+   "ticker": "MP",
+   "titel": "MP Materials beruft Joseph W. Gorder in den Verwaltungsrat",
+   "titel_original": "MP Materials Elects Joseph W. Gorder to Board",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/mp-materials-elects-joseph-w-211800456.html?.tsrc=rss",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-17T21:18:00Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "mp-magnete",
+    "ndpr"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Management",
+   "zusammenfassung": "MP Materials hat bekannt gegeben, dass Joseph W. Gorder, früherer Chairman und CEO von Valero Energy und heutiger Chairman von PGA TOUR Enterprises, in den Verwaltungsrat gewählt wurde. Er bringt Erfahrung in Industriebetrieb und Unternehmensführung mit.",
+   "wirkung": "Die Berufung eines erfahrenen Industrie- und Führungsmanagers in den Aufsichtsrat kann die Unternehmensführung stärken, dürfte den Kurs aber kaum bewegen. Gorder hat keinen direkten Bezug zur Seltenerd-Produktion, weshalb der Effekt auf das operative Geschäft gering bleibt.",
+   "sicherheit": 0.8,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T21:28:54Z",
+   "reaktion": {
+    "start": 33.2,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "527ef24ab08e45:QBTS",
+   "ticker": "QBTS",
+   "titel": "D-Wave Quantum Aktie: Chefs haben eine Sammelklage am Hals",
+   "titel_original": "D-Wave Quantum Aktie: Chefs haben eine Sammelklage am Hals",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVDlwenlYWGpSbHJfUFhKdnVtVnRDV3p5eFpGSzRpUzNZUmpENk9yVEd4MVRCWGpzOGQyY0t2WVNsMUItQ01DSzNWNnNNTGttZTlZM0I0dTNmdGRrVWRjc1JtVmtzUENkcmF4VTVHVkNFQU1sZmo3RUtQRFFzR0Fnb1VVbFl5VENmZTVFVHFqeFl0MnkycDlsWVpR?oc=5",
+   "quelle": "Kapitalmarktexperten",
+   "zeit": "2026-12-17T21:14:55Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "quanten-thema"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Recht",
+   "zusammenfassung": "Gegen die Führungsspitze von D-Wave Quantum wird offenbar eine Sammelklage von Aktionären vorbereitet oder geführt. Der Text der Meldung ist sehr knapp und enthält kaum Details zu Vorwürfen oder Streitwert.",
+   "wirkung": "Sammelklagen belasten meist das Vertrauen der Anleger und können Rechtskosten sowie Unsicherheit über das Management mit sich bringen. Ob der Kurs dadurch messbar fällt, hängt vom Inhalt der Vorwürfe ab, die aus der Meldung nicht hervorgehen.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -3.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T21:28:49Z",
+   "reaktion": {
+    "start": 9.32,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "f05d13783cff81:NVDA",
+   "ticker": "NVDA",
+   "titel": "Copilot-Abonnentenwachstum von Microsoft verlangsamt sich deutlich im KI-Wettbewerb",
+   "titel_original": "Microsoft Copilot subscriber growth slows sharply amid AI rivalry",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOa2tiX3AtNlR6Y0RkX2E0eEhwS0F1WWxXU19EbU9Vd0luZ2tvRVE3T1RoTldoMGVFeVlaYzZpSnRwSGMzV2pPc3pwTVZfcU5VOGhZOE9Cc2tTT1lueTMycFFKc2hYSi0wSUhUZDNjelYyM0N4RDRLeUl4WmlCRHN5X3FIOFVNQXdMOHJWMl9hdw?oc=5",
+   "quelle": "Latest news from Azerbaijan",
+   "zeit": "2026-12-17T21:13:21Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "ki-boom",
+    "microsoft",
+    "nvidia-datacenter"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Konkurrenz",
+   "zusammenfassung": "Das Wachstum der Copilot-Abonnenten bei Microsoft hat sich laut Bericht stark verlangsamt, während der Wettbewerb im KI-Bereich zunimmt. Die Quelle ist eine allgemeine Nachrichtenseite mit begrenzter Tiefe.",
+   "wirkung": "Ein nachlassender KI-Schwung bei einem großen Kunden könnte mittelfristig die Bestellungen für Rechenzentrums-GPUs bremsen. Gleichzeitig ist unklar, wie stark dieser Einzelfall die Gesamtnachfrage beeinflusst.",
+   "sicherheit": 0.45,
+   "erwartung": [
+    -1.0,
+    0.5
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T21:28:35Z",
+   "reaktion": {
+    "start": 137.77,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "f05d13783cff81:NBIS",
+   "ticker": "NBIS",
+   "titel": "Microsoft-Copilot-Abonnentenwachstum verlangsamt sich deutlich im KI-Wettbewerb",
+   "titel_original": "Microsoft Copilot subscriber growth slows sharply amid AI rivalry",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOa2tiX3AtNlR6Y0RkX2E0eEhwS0F1WWxXU19EbU9Vd0luZ2tvRVE3T1RoTldoMGVFeVlaYzZpSnRwSGMzV2pPc3pwTVZfcU5VOGhZOE9Cc2tTT1lueTMycFFKc2hYSi0wSUhUZDNjelYyM0N4RDRLeUl4WmlCRHN5X3FIOFVNQXdMOHJWMl9hdw?oc=5",
+   "quelle": "Latest news from Azerbaijan",
+   "zeit": "2026-12-17T21:13:21Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "ki-boom",
+    "microsoft",
+    "rz-ausbau"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Das Wachstum der Copilot-Abonnenten bei Microsoft hat sich laut Bericht spürbar verlangsamt. Der Wettbewerb im KI-Markt wird als Grund genannt.",
+   "wirkung": "Eine schwächere Nachfrage nach KI-Diensten bei einem großen Kunden könnte mittelfristig die Auslastung der Rechenzentren und künftige Erweiterungen dämpfen. Kurzfristig dürfte der Effekt auf den Nebius-Kurs begrenzt sein, da die Verträge langfristig laufen.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -1.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T21:28:45Z",
+   "reaktion": {
+    "start": 102.34,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "214a834897895d:NVDA",
+   "ticker": "NVDA",
+   "titel": "Dow steigt um 1.057 Punkte, Nvidia-Aktie schießt hoch: Börse heute",
+   "titel_original": "Dow Gains 1,057 Points as Nvidia Stock Soars: Stock Market Today",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbFI2aHpwS25HeTRjeWw0aE56ZmdtYVZZMUdyVzd0aXo3NWNSc21Ka0ZXWTY4WjljeTd1NXBrMnIxenViQm55QzlNdnBYckctVS1oTXlBSlVTSHBFM1ZlUG5Pdzhxb0I5RUJld1NyNTlXYVBYekRhcnFjQWJtcGhtX3FHc3RpeEFGNGh0ZkdBU0NDS19Na1lxSGs5dzlpSjJzVkY1UzBlTUtHQQ?oc=5",
+   "quelle": "Kiplinger",
+   "zeit": "2026-12-17T21:13:14Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "ki-boom",
+    "nvidia-datacenter"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Der Dow Jones legte deutlich zu, wobei die Nvidia-Aktie besonders stark anstieg. Es handelt sich um eine Tagesbetrachtung ohne neue Unternehmensinformation.",
+   "wirkung": "Der Kursanstieg spiegelt vor allem Marktstimmung und KI-Euphorie wider. Nach starken Tagesgewinnen besteht die Gefahr von Gewinnmitnahmen, daher ist der Kurseffekt ungewiss.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -2.0,
+    2.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T21:28:35Z",
+   "reaktion": {
+    "start": 137.77,
+    "seit": 0.0
+   }
+  },
   {
    "key": "061246a1d58596:NVDA",
    "ticker": "NVDA",
@@ -34,6 +291,102 @@
    }
   },
   {
+   "key": "6a1d715593ced9:NVDA",
+   "ticker": "NVDA",
+   "titel": "Abhängigkeit von Jensen Huang wird für Nvidia zur Belastung",
+   "titel_original": "Nvidia's dependence on Jensen Huang is becoming a liability",
+   "link": "https://www.thestreet.com/investing/nvidia-jensen-huang-succession-risk?.tsrc=rss",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-17T21:07:00Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "jensen-huang"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Management",
+   "zusammenfassung": "Ein Bericht aus der jüngsten Finanzmeldung zeigt, wie stark Nvidia von CEO Jensen Huang abhängt. Die Abhängigkeit wird als Risiko für das Unternehmen dargestellt.",
+   "wirkung": "Eine starke Personenabhängigkeit kann bei Nachfolge- oder Gesundheitsfragen zu Kursabschlägen führen. Konkrete Ereignisse fehlen bisher, daher bleibt der Effekt eher gering und langfristig.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -1.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T21:28:35Z",
+   "reaktion": {
+    "start": 137.77,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "6542147c2f4eaa:NVDA",
+   "ticker": "NVDA",
+   "titel": "NVIDIA-Aktie: Affäre wird zum Justizfall – Anklage gegen Huangs Geliebte erwartet",
+   "titel_original": "NVIDIA-Aktie: Affäre wird zum Justizfall – Anklage gegen Huangs Geliebte erwartet",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQSi1DcktueFVyR3pGc1NpazhkY1pSamdQV0I2d3AzY1J2OVJXTGlybHQwak1lZFp6SC10c1hNZFRMQ3hZRFBVVHR4cWc0YXU4UFQyY0hldHJ3WUpYTjZzN0dldmEyaktEWFdUZDB2aTNyenU2enluM1pZSDZ5MzBhenQ3S3pFTTlXcGNBa3BYNVlRUHp5TUphRmJyTTlDVlAtTEVZeDR5UDZKQjBMUmIyOGlvMW1SRTcwNFd1OW9pV0w1UEdrcXZVYnI0VHg4MHgzRkxJdg?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-17T21:06:50Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "jensen-huang"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Recht",
+   "zusammenfassung": "Eine private Affäre von Jensen Huang entwickelt sich zu einem Justizverfahren, eine Anklage gegen die betreffende Person wird erwartet. Nvidia selbst ist nach den vorliegenden Informationen nicht Partei.",
+   "wirkung": "Der Rechtsfall betrifft primär Privatpersonen, kann aber Reputationsrisiken und Ablenkung der Führung mit sich bringen. Ein messbarer Kursfolgen ist eher unwahrscheinlich, kurzfristig aber möglich.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -1.5,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T21:28:35Z",
+   "reaktion": {
+    "start": 137.77,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "d44ce55b89e3c2:NVDA",
+   "ticker": "NVDA",
+   "titel": "KI-Handel gewinnt wieder an Fahrt, da Lutnick zu Nvidia steht – Aktien stiegen stark",
+   "titel_original": "The AI Trade is Gaining Steam Again as Lutnick Stands by Nvidia. Stocks Soared.",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOR3hhZHhLam4tUjlEeHBRcTZyeHllY0JyZ0FBeWZKVWRSS3FldmZKVlRQNTNBWXQ3WWJKS0FncU51dVZFSzY4OGFHOXBHeGx3UHBlUUJlczdodWZaWXpoMzFpVVFzcGU5Y2pkRC1sSmF1OEFIVGQ4aG9LdWV6OUJNeDNBaDFILUkyVzR6TjNPZ0JDZHFqQlcwVQ?oc=5",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-17T21:05:34Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "china",
+    "exportverbot",
+    "ki-boom",
+    "nvidia-datacenter"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Politik",
+   "zusammenfassung": "US-Handelsminister Lutnick hat sich öffentlich hinter Nvidia gestellt, woraufhin der KI-Handel wieder Schwung aufnahm und Aktien deutlich stiegen. Es geht um politische Rückendeckung in einem Umfeld, in dem Exportregeln für Chips ein Thema sind.",
+   "wirkung": "Politische Unterstützung kann die Sorge vor strengeren Chip-Exportregeln nach China dämpfen, was für Nvidia positiv ist. Die Wirkung hängt aber davon ab, ob sich die Haltung in konkreten Regeln niederschlägt, und ist kurzfristig schwer belastbar einzuschätzen.",
+   "sicherheit": 0.55,
+   "erwartung": [
+    -1.0,
+    2.5
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T21:28:35Z",
+   "reaktion": {
+    "start": 137.77,
+    "seit": 0.0
+   }
+  },
+  {
    "key": "b3447c620d5aef:IONQ",
    "ticker": "IONQ",
    "titel": "IBM streicht 230 Stellen in Costa Rica und Indien",
@@ -61,7 +414,7 @@
    "gefunden": "2026-12-17T21:13:34Z",
    "reaktion": {
     "start": 33.08,
-    "seit": 0.0
+    "seit": -0.09
    }
   },
   {
@@ -380,7 +733,7 @@
    "gefunden": "2026-12-17T20:58:20Z",
    "reaktion": {
     "start": 32.85,
-    "seit": 0.7
+    "seit": 0.61
    }
   },
   {
@@ -516,6 +869,39 @@
    }
   },
   {
+   "key": "33705970c17963:AAPL",
+   "ticker": "AAPL",
+   "titel": "Apple Aktie: Speicherchips aus Virginia ab 2028",
+   "titel_original": "Apple Aktie: Speicherchips aus Virginia ab 2028",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUVVyaUlKLVlPWGZDdHpIYzZWMkZyWVcxUHJpWUFkc1NRSGdfTGRoWUMtb2RtTm5BSTNHcF84QnhsMENYRHpuVEtYU1A5OURUTGRTclhTMmc5WDJRcU5rLVRCWk1YUHhjSDBUdUpxaUY3dVZLOVA4TlQzNWhZU1ZfNTN4UQ?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-17T20:36:43Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "apple-intelligence",
+    "iphone",
+    "zoelle"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "langfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "Laut Meldung sollen Speicherchips für Apple ab 2028 aus Virginia kommen. Der Text ist sehr knapp, Details zu Volumen und Partner fehlen.",
+   "wirkung": "Eine zusätzliche US-Lieferquelle für Speicher kann die Abhängigkeit von Asien verringern und Zoll- sowie Handelsrisiken etwas abfedern. Der Effekt auf den Kurs ist aber langfristig und mit dieser dünnen Datenlage schwer abzuschätzen.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T21:28:23Z",
+   "reaktion": {
+    "start": 327.965,
+    "seit": 0.23
+   }
+  },
+  {
    "key": "8123ed29f14da4:NBIS",
    "ticker": "NBIS",
    "titel": "Nebius Aktie: Baird sieht Risiken beim Ausbau 2027",
@@ -576,7 +962,8 @@
    "gefunden": "2026-12-17T20:43:05Z",
    "reaktion": {
     "start": 137.855,
-    "seit": -0.06
+    "seit": -0.06,
+    "1h": null
    }
   },
   {
@@ -607,7 +994,8 @@
    "gefunden": "2026-12-17T21:13:18Z",
    "reaktion": {
     "start": 138.24,
-    "seit": -0.34
+    "seit": -0.34,
+    "1h": null
    }
   },
   {
@@ -640,7 +1028,8 @@
    "gefunden": "2026-12-17T20:43:05Z",
    "reaktion": {
     "start": 138.24,
-    "seit": -0.34
+    "seit": -0.34,
+    "1h": null
    }
   },
   {
@@ -671,7 +1060,8 @@
    "gefunden": "2026-12-17T20:43:15Z",
    "reaktion": {
     "start": 103.34,
-    "seit": -0.97
+    "seit": -0.97,
+    "1h": null
    }
   },
   {
@@ -702,7 +1092,8 @@
    "gefunden": "2026-12-17T20:43:05Z",
    "reaktion": {
     "start": 138.24,
-    "seit": -0.34
+    "seit": -0.34,
+    "1h": null
    }
   },
   {
@@ -737,7 +1128,8 @@
    "gefunden": "2026-12-17T20:43:05Z",
    "reaktion": {
     "start": 138.24,
-    "seit": -0.34
+    "seit": -0.34,
+    "1h": null
    }
   },
   {
@@ -771,7 +1163,8 @@
    "gefunden": "2026-12-17T20:43:05Z",
    "reaktion": {
     "start": 138.24,
-    "seit": -0.34
+    "seit": -0.34,
+    "1h": null
    }
   },
   {
@@ -804,7 +1197,8 @@
    "gefunden": "2026-12-17T20:58:09Z",
    "reaktion": {
     "start": 138.24,
-    "seit": -0.34
+    "seit": -0.34,
+    "1h": null
    }
   },
   {
@@ -835,7 +1229,8 @@
    "gefunden": "2026-12-17T20:28:43Z",
    "reaktion": {
     "start": 33.26,
-    "seit": -0.54
+    "seit": -0.63,
+    "1h": null
    }
   },
   {
@@ -868,7 +1263,8 @@
    "gefunden": "2026-12-17T20:28:43Z",
    "reaktion": {
     "start": 33.26,
-    "seit": -0.54
+    "seit": -0.63,
+    "1h": null
    }
   },
   {
@@ -900,7 +1296,8 @@
    "gefunden": "2026-12-17T20:28:46Z",
    "reaktion": {
     "start": 9.475,
-    "seit": -1.64
+    "seit": -1.64,
+    "1h": null
    }
   },
   {
@@ -932,7 +1329,8 @@
    "gefunden": "2026-12-17T20:28:49Z",
    "reaktion": {
     "start": 11.365,
-    "seit": -1.01
+    "seit": -1.01,
+    "1h": null
    }
   },
   {
@@ -964,7 +1362,8 @@
    "gefunden": "2026-12-17T20:28:27Z",
    "reaktion": {
     "start": 138.295,
-    "seit": -0.38
+    "seit": -0.38,
+    "1h": null
    }
   },
   {
@@ -1164,7 +1563,7 @@
    "gefunden": "2026-12-17T20:43:17Z",
    "reaktion": {
     "start": 32.8865,
-    "seit": 0.59,
+    "seit": 0.5,
     "1h": null
    }
   },
@@ -1565,7 +1964,7 @@
    "gefunden": "2026-12-17T19:58:20Z",
    "reaktion": {
     "start": 32.445,
-    "seit": 1.96,
+    "seit": 1.86,
     "1h": 1.96
    }
   },
@@ -1944,7 +2343,7 @@
    "gefunden": "2026-12-17T19:58:20Z",
    "reaktion": {
     "start": 32.1918,
-    "seit": 2.76,
+    "seit": 2.67,
     "1h": 2.06
    }
   },
@@ -2073,7 +2472,7 @@
    "gefunden": "2026-12-17T19:28:17Z",
    "reaktion": {
     "start": 32.02,
-    "seit": 3.31,
+    "seit": 3.22,
     "1h": 3.76
    }
   },
@@ -2139,7 +2538,7 @@
    "gefunden": "2026-12-17T20:13:19Z",
    "reaktion": {
     "start": 32.015,
-    "seit": 3.33,
+    "seit": 3.23,
     "1h": 3.78
    }
   },
@@ -3246,7 +3645,7 @@
    "reaktion": {
     "start": 32.15,
     "1h": 1.14,
-    "seit": 2.89
+    "seit": 2.8
    }
   },
   {
@@ -5299,7 +5698,7 @@
    "gefunden": "2026-12-17T17:58:00Z",
    "reaktion": {
     "start": 31.855,
-    "seit": 3.85,
+    "seit": 3.75,
     "1h": 0.83
    }
   },
@@ -6239,7 +6638,7 @@
    "gefunden": "2026-12-17T17:27:54Z",
    "reaktion": {
     "start": 31.63,
-    "seit": 4.58,
+    "seit": 4.49,
     "1h": 1.74
    }
   },
@@ -7180,7 +7579,7 @@
    "gefunden": "2026-12-17T17:13:04Z",
    "reaktion": {
     "start": 31.7793,
-    "seit": 4.09,
+    "seit": 4.0,
     "1h": 0.23
    }
   },
@@ -8091,7 +8490,7 @@
    "gefunden": "2026-12-17T16:27:39Z",
    "reaktion": {
     "start": 31.78,
-    "seit": 4.09,
+    "seit": 4.0,
     "1h": -0.57
    }
   },
@@ -8156,7 +8555,7 @@
    "gefunden": "2026-12-17T16:27:39Z",
    "reaktion": {
     "start": 31.73,
-    "seit": 4.25,
+    "seit": 4.16,
     "1h": -0.43
    }
   },
@@ -10140,6 +10539,39 @@
     "start": 102.42,
     "seit": -0.08,
     "1h": 1.23
+   }
+  },
+  {
+   "key": "1e169ecfc01620:NBIS",
+   "ticker": "NBIS",
+   "titel": "Nebius-Aktie springt 10,5 %: Jabil-Prognose treibt KI-Infrastrukturwerte",
+   "titel_original": "Nebius-Aktie springt 10,5 %: Jabil-Prognose treibt KI-Infrastrukturwerte",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcExSck4wM21HbV9SMnhUaXhTSmg0TFJ3dzVLTHdpNEZ1UC1scjAxQnl4cDE0MGZXZldRSDN1S2dqdTFxXzl1NW5DMURiV2J2bUdLcXJnMng0YVh3dVM5VVRfRnhWVFQtTWhyYnhkQjV3aThadVJNVGxieE5vT0cxX0VGYjgtVjE0bmh5QXN4T1FTYnBVRjRBN0lRRzcxVXZBX196MTZB?oc=5",
+   "quelle": "Investing.com Deutsch",
+   "zeit": "2026-12-17T15:15:00Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "ki-boom",
+    "nebius-cloud"
+   ],
+   "stimmung": 2,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Die Nebius-Aktie ist um 10,5 % gestiegen, nachdem Jabil eine starke Prognose veröffentlicht hat. Die Kursbewegung betraf den gesamten Sektor der KI-Infrastrukturwerte.",
+   "wirkung": "Der Anstieg spiegelt vor allem Stimmung im Sektor wider, nicht eine unternehmensspezifische Nachricht. Solche Sprünge können schnell wieder zurückgehen, wenn die Stimmung kippt.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -3.0,
+    5.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T21:28:45Z",
+   "reaktion": {
+    "start": 102.45,
+    "1h": 1.08,
+    "seit": -0.11
    }
   },
   {
@@ -12357,7 +12789,7 @@
    "gefunden": "2026-12-17T14:12:27Z",
    "reaktion": {
     "start": 29.97,
-    "seit": 10.38,
+    "seit": 10.28,
     "1h": 7.44
    }
   },
@@ -12764,6 +13196,39 @@
    }
   },
   {
+   "key": "63585e7b708de7:AAPL",
+   "ticker": "AAPL",
+   "titel": "Apple Aktie 326,57 $: 7,8 % Verlust in sechs Tagen",
+   "titel_original": "Apple Aktie 326,57 $: 7,8 % Verlust in sechs Tagen",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBMT2pYZi1rdDY2NWRhRlR6SzY0Uk9CV2NDc1htTDRTdUs3YURJN1U2NG9Xb0IzZndkYjNqMDk5RnFMSzJncWtERV81Rng1Vmd4dEMtLUMwaVBVOVU1QlBYQ0lmTEpneVM5QjFGZA?oc=5",
+   "quelle": "FinanceFeeds",
+   "zeit": "2026-12-17T13:50:54Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "china",
+    "zoelle"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Die Apple-Aktie hat in sechs Handelstagen rund 7,8 % verloren und notiert bei 326,57 $. Die Meldung beschreibt den Kursverlauf, nennt aber keinen klaren Einzelgrund.",
+   "wirkung": "Kurzfristige Schwäche kann auf Verkaufsdruck, Marktstimmung oder Sorgen um Zölle und China hindeuten. Ohne neue Fundamentaldaten ist unklar, ob der Rückgang bereits eingepreist ist oder sich fortsetzt.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -3.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T21:28:23Z",
+   "reaktion": {
+    "start": 326.49,
+    "1h": 0.15,
+    "seit": 0.69
+   }
+  },
+  {
    "key": "f4dfebdb6f31c6:AAPL",
    "ticker": "AAPL",
    "titel": "Foxconn unterzeichnet Vertrag für polnische E-Auto-Fabrik mit 400.000 Fahrzeugen",
@@ -12989,7 +13454,7 @@
    "gefunden": "2026-12-17T13:57:15Z",
    "reaktion": {
     "start": 29.97,
-    "seit": 10.38,
+    "seit": 10.28,
     "1h": 8.07
    }
   },
@@ -13224,7 +13689,7 @@
    "gefunden": "2026-12-17T13:42:44Z",
    "reaktion": {
     "start": 29.97,
-    "seit": 10.38,
+    "seit": 10.28,
     "1h": 8.14
    }
   },
@@ -14153,7 +14618,7 @@
    "gefunden": "2026-12-17T13:27:23Z",
    "reaktion": {
     "start": 29.97,
-    "seit": 10.38,
+    "seit": 10.28,
     "1h": 8.24
    }
   },
@@ -14483,7 +14948,7 @@
    "gefunden": "2026-12-17T13:13:17Z",
    "reaktion": {
     "start": 29.97,
-    "seit": 10.38,
+    "seit": 10.28,
     "1h": 8.24
    }
   },
@@ -15451,7 +15916,7 @@
    "gefunden": "2026-12-17T12:42:01Z",
    "reaktion": {
     "start": 29.97,
-    "seit": 10.38,
+    "seit": 10.28,
     "1h": 8.24
    }
   },
@@ -15520,6 +15985,38 @@
     "start": 93.4,
     "1h": 10.63,
     "seit": 9.57
+   }
+  },
+  {
+   "key": "8433f73de4931a:QBTS",
+   "ticker": "QBTS",
+   "titel": "QBTS-Fristerinnerung: Bronstein, Gewirtz & Grossman LLC erinnert",
+   "titel_original": "QBTS DEADLINE REMINDER: Bronstein, Gewirtz & Grossman LLC Reminds",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUUFqVHFaTTk2NTVWUlpweTBqLXRQUThOQjBSR1BKN1FuYkxTMU93SkxQYkxYcUpjeVFHQjJKTFE1MEJyeWhnQlFuX3RpT2tjTHhQb25YMElnNV9GVjBUWmFhWjhFRHMtV1U5d1dPekNGYVNOM0xkd0VGSEN2OUNPTklzX0Mtb3A4Vm5iSFc3cFFOT2JOclRFYkxmc1I0SjJ1V3hyUFF4NWlLeGRUXzhVOFFuM29KbkU?oc=5",
+   "quelle": "The National Law Review",
+   "zeit": "2026-12-17T12:30:02Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "quanten-thema"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Recht",
+   "zusammenfassung": "Eine US-Kanzlei erinnert an eine Fristsetzung im Zusammenhang mit einer Klage gegen D-Wave (Ticker QBTS). Es handelt sich um eine typische Werbemitteilung von Anwaltskanzleien für Anleger, die Schadensersatzansprüche sammeln.",
+   "wirkung": "Solche Erinnerungen sind meist Routinewerbung und haben selbst kaum Einfluss auf den Kurs. Sie deuten lediglich auf eine bestehende rechtliche Auseinandersetzung hin, deren Ausgang unklar ist.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T21:28:49Z",
+   "reaktion": {
+    "start": 8.69,
+    "1h": 7.36,
+    "seit": 7.25
    }
   },
   {
@@ -16103,7 +16600,7 @@
    "gefunden": "2026-12-17T12:42:01Z",
    "reaktion": {
     "start": 29.97,
-    "seit": 10.38,
+    "seit": 10.28,
     "1h": 8.24
    }
   },
@@ -16765,7 +17262,7 @@
    "gefunden": "2026-12-17T12:12:16Z",
    "reaktion": {
     "start": 29.97,
-    "seit": 10.38,
+    "seit": 10.28,
     "1h": 8.24
    }
   },
@@ -17388,7 +17885,7 @@
    "reaktion": {
     "start": 29.97,
     "1h": 8.24,
-    "seit": 10.38
+    "seit": 10.28
    }
   },
   {
@@ -17552,7 +18049,7 @@
    "reaktion": {
     "start": 29.97,
     "1h": 8.24,
-    "seit": 10.38
+    "seit": 10.28
    }
   },
   {
@@ -18206,7 +18703,7 @@
    "reaktion": {
     "start": 29.97,
     "1h": 7.57,
-    "seit": 10.38
+    "seit": 10.28
    }
   },
   {
@@ -18712,7 +19209,7 @@
    "reaktion": {
     "start": 29.97,
     "1h": 8.24,
-    "seit": 10.38
+    "seit": 10.28
    }
   },
   {
@@ -18844,7 +19341,7 @@
    "reaktion": {
     "start": 29.97,
     "1h": 8.24,
-    "seit": 10.38
+    "seit": 10.28
    }
   },
   {
@@ -18940,7 +19437,7 @@
    "reaktion": {
     "start": 29.97,
     "1h": 8.24,
-    "seit": 10.38
+    "seit": 10.28
    }
   },
   {
@@ -19041,7 +19538,7 @@
    "reaktion": {
     "start": 29.97,
     "1h": 8.24,
-    "seit": 10.38
+    "seit": 10.28
    }
   },
   {
@@ -19201,7 +19698,7 @@
    "reaktion": {
     "start": 29.97,
     "1h": 8.24,
-    "seit": 10.38
+    "seit": 10.28
    }
   },
   {
@@ -20100,7 +20597,7 @@
    "reaktion": {
     "start": 29.97,
     "1h": 8.24,
-    "seit": 10.38
+    "seit": 10.28
    }
   },
   {
@@ -20360,7 +20857,7 @@
    "reaktion": {
     "start": 29.97,
     "1h": 8.24,
-    "seit": 10.38
+    "seit": 10.28
    }
   },
   {
@@ -20492,7 +20989,7 @@
    "gefunden": "2026-12-17T08:12:06Z",
    "reaktion": {
     "start": 29.97,
-    "seit": 10.38,
+    "seit": 10.28,
     "1h": 8.24
    }
   },
@@ -20688,7 +21185,7 @@
    "gefunden": "2026-12-17T08:12:06Z",
    "reaktion": {
     "start": 29.97,
-    "seit": 10.38,
+    "seit": 10.28,
     "1h": 8.24
    }
   },
@@ -20721,7 +21218,7 @@
    "reaktion": {
     "start": 29.97,
     "1h": 8.24,
-    "seit": 10.38
+    "seit": 10.28
    }
   },
   {
@@ -21118,7 +21615,7 @@
    "reaktion": {
     "start": 29.97,
     "1h": 8.24,
-    "seit": 10.38
+    "seit": 10.28
    }
   },
   {
@@ -21185,7 +21682,7 @@
    "reaktion": {
     "start": 29.97,
     "1h": 8.24,
-    "seit": 10.38
+    "seit": 10.28
    }
   },
   {
@@ -21318,7 +21815,7 @@
    "reaktion": {
     "start": 29.97,
     "1h": 8.24,
-    "seit": 10.38
+    "seit": 10.28
    }
   },
   {
@@ -21350,7 +21847,7 @@
    "reaktion": {
     "start": 29.97,
     "1h": 8.24,
-    "seit": 10.38
+    "seit": 10.28
    }
   },
   {
@@ -21382,7 +21879,7 @@
    "reaktion": {
     "start": 29.97,
     "1h": 8.24,
-    "seit": 10.38
+    "seit": 10.28
    }
   },
   {
@@ -21514,7 +22011,7 @@
    "reaktion": {
     "start": 29.97,
     "1h": 8.24,
-    "seit": 10.38
+    "seit": 10.28
    }
   },
   {
@@ -21785,6 +22282,39 @@
    }
   },
   {
+   "key": "a10ca6b9e3c71a:AAPL",
+   "ticker": "AAPL",
+   "titel": "Micron-Aktie steigt nach erweitertem Apple-Deal vor Quartalszahlen",
+   "titel_original": "Micron stock surges on expanded Apple deal ahead of earnings",
+   "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPZkY4MXBLVXdtUm5MZ3A1ZTc4WGdZbWVnNEVjXzJoTzZyY1k4ZWtPNHF3Uk5RUVVWcGtYcmlxc0VEajRJcXBVNEE4b29XR25ZVTFkT1B1U1VpSXhLSzY0elZRSDdHUW12c2lManBEclV2NnltRTdsMGxwN1lSeDZEUlNsLUZSell4ekZRLS0wTGNieDEyc3VLOEtublpxYkF0OU1mMWdZTkJJOFoteUJLVUozeXFwbWFHVGJlTVBvUDNfVkpYYUpFQXU2TllRUmNtOUlZUGFmc204THhzZnlBN08wTEx0TkFoaGxVSXBKb0cwektWOUFucDloNlR2d3BVdDlKYTB3bi00NEtWQm5jdWhqN2NqY2JfaWh6UTBLVWdhVWc?oc=5",
+   "quelle": "The Economic Times",
+   "zeit": "2026-12-17T05:15:04Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "iphone",
+    "mac"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Auftrag",
+   "zusammenfassung": "Micron legt vor den Quartalszahlen zu, nachdem ein erweitertes Geschäft mit Apple gemeldet wurde. Apple ist dabei Kunde des Speicherherstellers.",
+   "wirkung": "Ein größerer Liefervertrag mit Micron deutet auf stabile Speichernachfrage bei Apple hin, was die Lieferkette stützt. Die Kursreaktion betrifft vor allem Micron; für Apple selbst ist der Effekt eher gering.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T21:28:23Z",
+   "reaktion": {
+    "start": 326.49,
+    "1h": -0.01,
+    "seit": 0.69
+   }
+  },
+  {
    "key": "14c56c0005a76a:AAPL",
    "ticker": "AAPL",
    "titel": "TSMC bestätigt 22,6-Milliarden-Dollar-Chipfabrik in Texas zur Ausweitung der 2-nm-KI-Chipfertigung in den USA",
@@ -21846,7 +22376,7 @@
    "reaktion": {
     "start": 29.97,
     "1h": 8.24,
-    "seit": 10.38
+    "seit": 10.28
    }
   },
   {
@@ -21878,7 +22408,7 @@
    "reaktion": {
     "start": 29.97,
     "1h": 8.24,
-    "seit": 10.38
+    "seit": 10.28
    }
   },
   {
@@ -22076,7 +22606,7 @@
    "reaktion": {
     "start": 29.97,
     "1h": 8.24,
-    "seit": 10.38
+    "seit": 10.28
    }
   },
   {
@@ -22177,7 +22707,7 @@
    "reaktion": {
     "start": 29.97,
     "1h": 8.24,
-    "seit": 10.38
+    "seit": 10.28
    }
   },
   {
@@ -22245,6 +22775,40 @@
     "start": 326.49,
     "1h": -0.01,
     "seit": 0.69
+   }
+  },
+  {
+   "key": "5b28c345606905:NBIS",
+   "ticker": "NBIS",
+   "titel": "CoreWeave-Aktie: Neue Kredite beruhigen Anleger",
+   "titel_original": "CoreWeave Aktie: Neue Kredite beruhigen die Anleger",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTTBXVnRuUmNmTVdVdHgyeXN0aXdDTmJUcEUydHNfMGNVY3hmTm9MU3NFb1B1V2xSZGlCRGtpV0xaM0laN2t0TFplcW1TN09ycy15RVloQ3p1X1hmNl9JMlVJNlVlMTBsamlQTlJBZndGU2NEb1gxa2V1c19xWmpKLTVNRmt2V1JNZXc?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-17T04:32:55Z",
+   "via": "coreweave",
+   "via_name": "CoreWeave",
+   "knoten": [
+    "coreweave",
+    "finanzierung",
+    "rz-ausbau"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Finanzierung",
+   "zusammenfassung": "CoreWeave hat neue Kredite aufgenommen, was Anleger zu beruhigen scheint. Es geht um die Finanzierung des Ausbaus von Rechenzentren.",
+   "wirkung": "Ein Konkurrent, der sich günstig finanzieren kann, zeigt, dass der Kapitalmarkt den Sektor derzeit trägt. Für Nebius ist das ein positives Signal für die eigene Finanzierung, zugleich steigt aber der Wettbewerb um Kapital und Kunden.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -1.0,
+    2.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T21:28:45Z",
+   "reaktion": {
+    "start": 93.38,
+    "1h": 11.06,
+    "seit": 9.6
    }
   },
   {
@@ -22477,7 +23041,7 @@
    "reaktion": {
     "start": 29.97,
     "1h": 8.24,
-    "seit": 10.38
+    "seit": 10.28
    }
   },
   {
@@ -22639,7 +23203,7 @@
    "reaktion": {
     "start": 29.97,
     "1h": 8.24,
-    "seit": 10.38
+    "seit": 10.28
    }
   },
   {
@@ -24119,7 +24683,7 @@
    "reaktion": {
     "start": 29.97,
     "1h": 8.24,
-    "seit": 10.38
+    "seit": 10.28
    }
   },
   {
@@ -24460,7 +25024,8 @@
    "reaktion": {
     "start": 123.28,
     "seit": 11.75,
-    "1h": 8.43
+    "1h": 8.43,
+    "1d": null
    }
   },
   {
@@ -24494,7 +25059,8 @@
    "reaktion": {
     "start": 326.57,
     "seit": 0.66,
-    "1h": 0.18
+    "1h": 0.18,
+    "1d": null
    }
   },
   {
@@ -24528,7 +25094,8 @@
    "reaktion": {
     "start": 123.28,
     "seit": 11.75,
-    "1h": 8.43
+    "1h": 8.43,
+    "1d": null
    }
   },
   {
@@ -24561,7 +25128,8 @@
    "reaktion": {
     "start": 326.57,
     "seit": 0.66,
-    "1h": 0.18
+    "1h": 0.18,
+    "1d": null
    }
   },
   {
@@ -24594,7 +25162,8 @@
    "reaktion": {
     "start": 326.49,
     "1h": -0.01,
-    "seit": 0.69
+    "seit": 0.69,
+    "1d": null
    }
   },
   {
@@ -24626,7 +25195,8 @@
    "reaktion": {
     "start": 123.28,
     "seit": 11.75,
-    "1h": 8.43
+    "1h": 8.43,
+    "1d": null
    }
   },
   {
@@ -24660,7 +25230,8 @@
    "reaktion": {
     "start": 326.57,
     "seit": 0.66,
-    "1h": 0.18
+    "1h": 0.18,
+    "1d": null
    }
   },
   {
@@ -24694,7 +25265,8 @@
    "reaktion": {
     "start": 123.28,
     "seit": 11.75,
-    "1h": 8.43
+    "1h": 8.43,
+    "1d": null
    }
   },
   {
@@ -24726,7 +25298,8 @@
    "reaktion": {
     "start": 93.4,
     "seit": 9.57,
-    "1h": 10.63
+    "1h": 10.63,
+    "1d": null
    }
   },
   {
@@ -24759,7 +25332,8 @@
    "reaktion": {
     "start": 326.49,
     "1h": -0.01,
-    "seit": 0.69
+    "seit": 0.69,
+    "1d": null
    }
   },
   {
@@ -24789,7 +25363,8 @@
    "reaktion": {
     "start": 123.28,
     "seit": 11.75,
-    "1h": 8.43
+    "1h": 8.43,
+    "1d": null
    }
   },
   {
@@ -24821,7 +25396,8 @@
    "reaktion": {
     "start": 123.28,
     "seit": 11.75,
-    "1h": 8.43
+    "1h": 8.43,
+    "1d": null
    }
   },
   {
@@ -24853,7 +25429,8 @@
    "reaktion": {
     "start": 123.28,
     "seit": 11.75,
-    "1h": 8.43
+    "1h": 8.43,
+    "1d": null
    }
   },
   {
@@ -24886,7 +25463,8 @@
    "reaktion": {
     "start": 326.57,
     "seit": 0.66,
-    "1h": 0.18
+    "1h": 0.18,
+    "1d": null
    }
   },
   {
@@ -24919,7 +25497,8 @@
    "reaktion": {
     "start": 123.28,
     "seit": 11.75,
-    "1h": 8.43
+    "1h": 8.43,
+    "1d": null
    }
   },
   {
@@ -26702,7 +27281,7 @@
    "reaktion": {
     "start": 29.99,
     "1h": -0.07,
-    "seit": 10.3,
+    "seit": 10.2,
     "1d": 7.52
    }
   },
@@ -27450,7 +28029,7 @@
    "reaktion": {
     "start": 29.3901,
     "1h": 2.04,
-    "seit": 12.55,
+    "seit": 12.45,
     "1d": 9.29
    }
   },
@@ -28212,7 +28791,7 @@
    "reaktion": {
     "start": 29.295,
     "1h": -0.43,
-    "seit": 12.92,
+    "seit": 12.82,
     "1d": 7.9
    }
   },
@@ -28419,7 +28998,7 @@
    "reaktion": {
     "start": 29.2699,
     "1h": -0.34,
-    "seit": 13.02,
+    "seit": 12.91,
     "1d": 8.61
    }
   },
@@ -28697,7 +29276,7 @@
    "reaktion": {
     "start": 29.05,
     "1h": 0.86,
-    "seit": 13.87,
+    "seit": 13.77,
     "1d": 9.5
    }
   },
@@ -29141,7 +29720,7 @@
    "reaktion": {
     "start": 29.46,
     "1h": 0.02,
-    "seit": 12.29,
+    "seit": 12.19,
     "1d": 6.94
    }
   },
@@ -29827,7 +30406,7 @@
    "reaktion": {
     "start": 29.44,
     "1h": -1.24,
-    "seit": 12.36,
+    "seit": 12.26,
     "1d": 10.16
    }
   },
@@ -30266,7 +30845,7 @@
    "reaktion": {
     "start": 29.775,
     "1h": -1.06,
-    "seit": 11.1,
+    "seit": 11.0,
     "1d": 8.95
    }
   },
@@ -30505,7 +31084,7 @@
    "reaktion": {
     "start": 29.775,
     "1h": -0.42,
-    "seit": 11.1,
+    "seit": 11.0,
     "1d": 8.95
    }
   },
@@ -30774,7 +31353,7 @@
     "start": 29.775,
     "1h": 0.7,
     "1d": 8.95,
-    "seit": 11.1
+    "seit": 11.0
    }
   },
   {
@@ -30907,7 +31486,7 @@
    "reaktion": {
     "start": 29.775,
     "1h": 0.7,
-    "seit": 11.1,
+    "seit": 11.0,
     "1d": 8.95
    }
   },
@@ -30942,7 +31521,7 @@
    "reaktion": {
     "start": 29.775,
     "1h": 0.7,
-    "seit": 11.1,
+    "seit": 11.0,
     "1d": 8.95
    }
   },
@@ -31186,6 +31765,40 @@
    }
   },
   {
+   "key": "68980e7a356564:AAPL",
+   "ticker": "AAPL",
+   "titel": "Foxconn-Tochter kauft KI-Computing-Cluster und Peripheriegeräte im Wert von 27 Mrd. NT$ bei Dell",
+   "titel_original": "Foxconn-Tochter kauft KI-Computing-Cluster und Peripheriegeräte im Wert von 27 Mrd. NT$ bei Dell",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQLUljSWQtMHVPNC1kVmlnQ0xzck5wdktydUh5SUUweW04RGg0SmxWUk5nc2V6TlpzNFo1aG9sTlpCSkRiQUpvTk9XRG01UkQxUzhzSkw4LVo3MnQ3YXFTLXJ6aW9lMi1nVDZSWjd5NUJBc2t4RG5xMEd0X0FuODBpY0JNWHJQaDBMTkFpTDN2SU9Kd2dqWUpNaFJLYUdBY0FnT0RWcDlQTXUyX25xT2xjNWpFczYtN19iSnlMR2l0S2wtRXNOYkU2cjJuWFJIYUd4bXdnaXh1YjFzbU1QSzAtUFhPZy1uTnl3N1FpZWtxb2F5U28?oc=5",
+   "quelle": "MarketScreener Deutschland",
+   "zeit": "2026-12-16T12:36:36Z",
+   "via": "foxconn",
+   "via_name": "Foxconn",
+   "knoten": [
+    "apple-intelligence",
+    "foxconn"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "Eine Foxconn-Tochter kauft KI-Rechencluster und Peripherie bei Dell im Volumen von 27 Mrd. NT$. Es handelt sich um ein Geschäft außerhalb der iPhone-Produktion.",
+   "wirkung": "Für Apple hat der Auftrag wenig direkten Einfluss, da er keine iPhone-Montage betrifft. Er zeigt aber die starke KI-Investitionstätigkeit im Foxconn-Umfeld, was indirekt wenig Einfluss auf die Apple-Aktie hat.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T21:28:23Z",
+   "reaktion": {
+    "start": 327.63,
+    "1h": -0.73,
+    "1d": -0.35,
+    "seit": 0.34
+   }
+  },
+  {
    "key": "ef6c79ab0f807d:AAPL",
    "ticker": "AAPL",
    "titel": "TSMC: Hauptversammlung der Tochtergesellschaft TSMC Arizona – Beschlüsse",
@@ -31317,7 +31930,7 @@
    "reaktion": {
     "start": 29.775,
     "1h": 0.7,
-    "seit": 11.1,
+    "seit": 11.0,
     "1d": 8.95
    }
   },
@@ -31833,7 +32446,7 @@
    "reaktion": {
     "start": 29.775,
     "1h": 0.7,
-    "seit": 11.1,
+    "seit": 11.0,
     "1d": 8.95
    }
   },
@@ -31969,7 +32582,7 @@
    "reaktion": {
     "start": 29.775,
     "1h": 0.7,
-    "seit": 11.1,
+    "seit": 11.0,
     "1d": 8.95
    }
   },
@@ -32107,7 +32720,7 @@
    "reaktion": {
     "start": 29.775,
     "1h": 0.7,
-    "seit": 11.1,
+    "seit": 11.0,
     "1d": 8.95
    }
   },
@@ -32140,7 +32753,7 @@
    "reaktion": {
     "start": 29.775,
     "1h": 0.7,
-    "seit": 11.1,
+    "seit": 11.0,
     "1d": 8.95
    }
   },
@@ -32208,7 +32821,7 @@
    "reaktion": {
     "start": 29.775,
     "1h": 0.7,
-    "seit": 11.1,
+    "seit": 11.0,
     "1d": 8.95
    }
   },
@@ -32484,7 +33097,7 @@
     "start": 29.775,
     "1h": 0.7,
     "1d": 8.95,
-    "seit": 11.1
+    "seit": 11.0
    }
   },
   {
@@ -32551,7 +33164,7 @@
     "start": 29.775,
     "1h": 0.7,
     "1d": 8.95,
-    "seit": 11.1
+    "seit": 11.0
    }
   },
   {
@@ -32683,7 +33296,7 @@
     "start": 29.775,
     "1h": 0.7,
     "1d": 8.95,
-    "seit": 11.1
+    "seit": 11.0
    }
   },
   {
@@ -32884,7 +33497,7 @@
     "start": 29.775,
     "1h": 0.7,
     "1d": 8.28,
-    "seit": 11.1
+    "seit": 11.0
    }
   },
   {
@@ -32950,7 +33563,7 @@
     "start": 29.775,
     "1h": 0.7,
     "1d": 8.28,
-    "seit": 11.1
+    "seit": 11.0
    }
   },
   {
@@ -33254,7 +33867,7 @@
     "start": 29.775,
     "1h": 0.7,
     "1d": 8.28,
-    "seit": 11.1
+    "seit": 11.0
    }
   },
   {
@@ -33391,7 +34004,7 @@
     "start": 29.775,
     "1h": 0.7,
     "1d": 8.28,
-    "seit": 11.1
+    "seit": 11.0
    }
   },
   {
@@ -33493,7 +34106,7 @@
     "start": 29.775,
     "1h": 0.7,
     "1d": 8.28,
-    "seit": 11.1
+    "seit": 11.0
    }
   },
   {
@@ -33628,7 +34241,7 @@
     "start": 29.775,
     "1h": 0.7,
     "1d": 8.28,
-    "seit": 11.1
+    "seit": 11.0
    }
   },
   {
@@ -33767,6 +34380,78 @@
    }
   },
   {
+   "key": "1bfba1c354d0cc:AAPL",
+   "ticker": "AAPL",
+   "titel": "TSMC wählt Texas für neues Chip-Campus-Projekt im Wert von 22,6 Mrd. USD, sagt Gouverneur",
+   "titel_original": "TSMC wählt Texas für neues Chip-Campus-Projekt im Wert von 22,6 Mrd. USD, sagt Gouverneur",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQcHdIZkU2ZGtVNVB0ZnRpMVV4Q3EwTlJWS3dDVGtjanpTMk5aeWY5dFllLUF5TE1jUEVjYkJ1VkNUTEdKeTBKZ2MyZ040OXRZcnk0b3MtSXpXVnVRUlBxdmlJTHF2X0pGQlo1b3FnMm93Sy1XOFV2OGNRZXRENk1Ia09UNlBxZXlXR1IxV1hxNXBaZVhiLWZkUkl0MV9KbmhmVklmZUU2YjFRQnMzZTc1aGhDb0xNelZiY3BPOHNpN3lJWmo1NkhVcmhvRGhQR25zZXB4SHRVam1ZRUgtREdhQ0YxVQ?oc=5",
+   "quelle": "MarketScreener Schweiz",
+   "zeit": "2026-12-16T03:21:26Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "iphone",
+    "mac",
+    "tsmc",
+    "zoelle"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 3,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "Laut Gouverneur hat sich TSMC für Texas als Standort eines neuen Chip-Campus im Wert von 22,6 Mrd. USD entschieden. TSMC fertigt alle A- und M-Chips für Apple.",
+   "wirkung": "Mehr US-Fertigung bei TSMC kann Apples Abhängigkeit von Taiwan verringern und die Position bei Zöllen und Handelsstreit stärken. Die Kapazität kommt aber erst in einigen Jahren, weshalb der Kurseffekt mittelfristig und unsicher ist.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    2.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T21:28:23Z",
+   "reaktion": {
+    "start": 327.63,
+    "1h": -0.73,
+    "1d": -0.35,
+    "seit": 0.34
+   }
+  },
+  {
+   "key": "a8a3c5cf06b59e:AAPL",
+   "ticker": "AAPL",
+   "titel": "TSMC entscheidet sich für Texas als Standort für neuen 22,6-Milliarden-Dollar-Chip-Campus, sagt Gouverneur",
+   "titel_original": "TSMC entscheidet sich für Texas als Standort für neuen 22,6-Milliarden-Dollar-Chip-Campus, sagt Gouverneur",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5IWHBlTWxkcHg4RklXaGZFbEZqTWZxa3hHNk93WE83MlRuRkxKM1YxMlRFTEhjekkxNlRZMHBaTXJkekhWVzdVcTBGTDN5UzFMd3o0WUxwN2ZpZGNFNDhTNElWa3RqR2VXQjYyNi1aeWI3U3JYVnd2Mg?oc=5",
+   "quelle": "TradingView",
+   "zeit": "2026-12-16T03:21:00Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "iphone",
+    "mac",
+    "tsmc",
+    "zoelle"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 3,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "Dieselbe Nachricht wie zuvor: TSMC wählt Texas für einen 22,6-Milliarden-Dollar-Campus laut Gouverneur. Es handelt sich um eine Doppelmeldung aus einer anderen Quelle.",
+   "wirkung": "Inhaltlich identisch mit der Meldung zu TSMC und Texas; der Einfluss auf Apple ist derselbe, die Nachricht wird nicht zusätzlich gewichtet. Mittelfristig kann mehr US-Fertigung Zollrisiken mindern.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T21:28:23Z",
+   "reaktion": {
+    "start": 327.63,
+    "1h": -0.73,
+    "1d": -0.35,
+    "seit": 0.34
+   }
+  },
+  {
    "key": "f6c26daeabec04:RGTI",
    "ticker": "RGTI",
    "titel": "Rigetti braucht in drei Wochen rund 9 Millionen Dollar. Ein indischer Kunde entscheidet über 2026",
@@ -33802,6 +34487,42 @@
    }
   },
   {
+   "key": "48b09e5f029d9a:AAPL",
+   "ticker": "AAPL",
+   "titel": "TSMC wählt Brazos County in Texas als Standort für Chipfabrik im Wert von 22,6 Milliarden Dollar",
+   "titel_original": "TSMC wählt Brazos County in Texas als Standort für Chipfabrik im Wert von $22,6 Milliarden",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOOElwc1dZRmdyaU9aaDNhV0E2SWRIc0NpdVVHcV8wdS1weWFiNXZheC00T18tS3p5VHBaTTEyVktqV0ZOY0p2M0Z6X0hMOWMySGdYMmdObEk5OUJmMFhTTC04YWN4R2RPR29SaGNUN0tFUlh3al9lM0RJalpLb1VWdzY1emF5RnNJNW5SNzdGdXd3SFlJMmRPSnJNc0c5Z2NPUjZKc2FNN0dqWENhWUY4VWhmdUh1MFN2X2E1RFZxRDNvVDBRS1pfemV5NWo3czlqbkZoYW5SNFNSb2ZGXy1GX0lfTQ?oc=5",
+   "quelle": "Investing.com",
+   "zeit": "2026-12-16T03:03:00Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "iphone",
+    "mac",
+    "tsmc",
+    "zoelle"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 3,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "TSMC wählt laut Bericht Brazos County in Texas als Standort für eine Chipfabrik im Wert von 22,6 Milliarden Dollar. Auch hier geht es um dieselbe Investitionsentscheidung.",
+   "wirkung": "Die Ansiedlung einer Fabrik in den USA stärkt die Lieferkette für Apples Chips mittelfristig und verringert Zollrisiken. Der Kurseffekt bleibt aber indirekt und zeitlich weit entfernt.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T21:28:23Z",
+   "reaktion": {
+    "start": 327.63,
+    "1h": -0.73,
+    "1d": -0.35,
+    "seit": 0.34
+   }
+  },
+  {
    "key": "f8203df5c9bbd2:IONQ",
    "ticker": "IONQ",
    "titel": "IonQ-CEO de Masi gibt 16.448 Aktien zu 29,06 $ ab, um Steuern oder Ausübungspreis zu decken",
@@ -33831,7 +34552,43 @@
     "start": 29.775,
     "1h": 0.7,
     "1d": 8.28,
-    "seit": 11.1
+    "seit": 11.0
+   }
+  },
+  {
+   "key": "a750e4c9521fe6:AAPL",
+   "ticker": "AAPL",
+   "titel": "TSMC wählt Brazos County in Texas für Chip-Standort im Wert von 22,6 Milliarden Dollar",
+   "titel_original": "TSMC wählt Brazos County in Texas für Chip-Standort im Wert von 22.6 Milliarden Dollar",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQaEFFaHpjTlEwMDF2NkV4RmVNWGdKQW1zTHIyY1pkTmh1bVczTXAxeHBWaHN2cFk1NE1KV0dIMHI4amNtd3B3Y3hRVUFpbEFkWktCSzhuNEdjSUpSczRsNm5Bb1FQN2Z5NEYzSVVCMm45QnNQMnkzT0Vqa2ZhdHNGVGZqUUk?oc=5",
+   "quelle": "Cryptopolitan",
+   "zeit": "2026-12-16T02:18:39Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "iphone",
+    "mac",
+    "tsmc",
+    "zoelle"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 3,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "Wieder dieselbe Nachricht: TSMC hat Brazos County in Texas für einen Standort im Wert von 22,6 Milliarden Dollar gewählt. Es ist eine weitere Doppelmeldung.",
+   "wirkung": "Inhaltlich identisch mit den anderen TSMC-Texas-Meldungen; die Einschätzung zu Lieferkette und Zöllen bleibt gleich. Die Bedeutung für den Apple-Kurs ist mittelfristig und unsicher.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T21:28:23Z",
+   "reaktion": {
+    "start": 327.63,
+    "1h": -0.73,
+    "1d": -0.35,
+    "seit": 0.34
    }
   },
   {
@@ -33901,7 +34658,7 @@
     "start": 29.775,
     "1h": 0.7,
     "1d": 8.28,
-    "seit": 11.1
+    "seit": 11.0
    }
   },
   {
@@ -34073,7 +34830,7 @@
     "start": 29.775,
     "1h": 0.7,
     "1d": 8.28,
-    "seit": 11.1
+    "seit": 11.0
    }
   },
   {
@@ -34206,7 +34963,7 @@
     "start": 29.775,
     "1h": 0.7,
     "1d": 8.28,
-    "seit": 11.1
+    "seit": 11.0
    }
   },
   {
@@ -34240,7 +34997,7 @@
     "start": 29.775,
     "1h": 0.7,
     "1d": 8.28,
-    "seit": 11.1
+    "seit": 11.0
    }
   },
   {
@@ -34341,7 +35098,7 @@
     "start": 30.01,
     "1h": -0.08,
     "1d": -0.13,
-    "seit": 10.23
+    "seit": 10.13
    }
   },
   {
@@ -34513,7 +35270,7 @@
     "start": 29.78,
     "1h": 0.69,
     "1d": 0.13,
-    "seit": 11.08
+    "seit": 10.98
    }
   },
   {
@@ -34615,7 +35372,7 @@
     "start": 29.95,
     "1h": 0.2,
     "1d": -0.6,
-    "seit": 10.45
+    "seit": 10.35
    }
   },
   {
@@ -34683,7 +35440,7 @@
     "start": 29.7699,
     "1h": 0.13,
     "1d": 0.0,
-    "seit": 11.12
+    "seit": 11.02
    }
   },
   {
@@ -34817,7 +35574,7 @@
     "start": 29.71,
     "1h": 0.24,
     "1d": 0.4,
-    "seit": 11.34
+    "seit": 11.24
    }
   },
   {
@@ -34890,7 +35647,7 @@
     "start": 29.71,
     "1h": 0.24,
     "1d": 0.4,
-    "seit": 11.34
+    "seit": 11.24
    }
   },
   {
@@ -34995,7 +35752,7 @@
     "start": 30.06,
     "1h": -0.5,
     "1d": -2.23,
-    "seit": 10.05
+    "seit": 9.95
    }
   },
   {
@@ -35063,7 +35820,7 @@
     "start": 30.06,
     "1h": -0.5,
     "1d": -2.23,
-    "seit": 10.05
+    "seit": 9.95
    }
   },
   {
@@ -35198,7 +35955,7 @@
     "start": 30.16,
     "1h": -1.49,
     "1d": -2.85,
-    "seit": 9.68
+    "seit": 9.58
    }
   },
   {
@@ -35399,7 +36156,7 @@
     "start": 30.12,
     "1h": -0.5,
     "1d": -2.74,
-    "seit": 9.83
+    "seit": 9.73
    }
   },
   {
