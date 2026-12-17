@@ -1,6 +1,331 @@
 {
- "stand": "2026-12-17T13:28:00Z",
+ "stand": "2026-12-17T13:43:19Z",
  "meldungen": [
+  {
+   "key": "91ef1289a8b142:NVDA",
+   "ticker": "NVDA",
+   "titel": "Alibaba, ByteDance und Tencent versuchen laut The Information, die vereinbarten Abnahmemengen für Speicherchips von Samsung und SK Hynix zu reduzieren",
+   "titel_original": "Alibaba, ByteDance und Tencent versuchen laut The Information, die vereinbarten Abnahmemengen für Speicherchips von Samsung und SK Hynix zu reduzieren",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQRGRHb2RTOThoclFFOVR6c0dLamlnbGxvMURtRkdMSlBDbkNoV2JMaGVmenUyOERKQVBwX2NqUjFNVlFPTmRUQzJ5U240bE9URHBXV1hFMkpBSDl5bWI1VFEzcmM5SW9xX0l0NzZVOE5QYm9WbUx5a2l3Y2dDR3hVTjRkd29FWWtOTnRGTW8yUE9sR0xIUUt5TzBGbjRHbWR3Y0cwRFVCWk5jeVVUT2NVQktmYWpiVmJyUjZSaEdvOEF3Z25JQjdjN2RKV0dKLS01RlNSLWNSM0RETG1ya193TmhEUDF3TjhpcDcwYklicUowa2N4dUZPSA?oc=5",
+   "quelle": "MarketScreener Schweiz",
+   "zeit": "2026-12-17T13:38:03Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "china",
+    "nvidia-datacenter",
+    "samsung",
+    "sk-hynix"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Kunden",
+   "zusammenfassung": "Chinesische KI-Konzerne wollen laut Bericht die Abnahmemengen für Speicherchips bei Samsung und SK Hynix verringern. Die Meldung betrifft Speicherlieferanten, nicht Nvidia direkt.",
+   "wirkung": "Sinkende Speichernachfrage aus China könnte SK Hynix und Samsung belasten und über die HBM-Lieferkette auf das Umfeld von Nvidia wirken. Für Nvidia selbst ist der direkte Effekt gering, da die Meldung nur indirekt die Lieferkette betrifft. Unsicher ist, wie stark die Reduktion tatsächlich ausfällt.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -0.5,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T13:42:25Z",
+   "reaktion": {
+    "start": 123.28,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "7735a0f23a92e5:NVDA",
+   "ticker": "NVDA",
+   "titel": "SK Hynix Aktie: JPMorgan kappt Ziel auf 175 Dollar",
+   "titel_original": "SK Hynix Aktie: JPMorgan kappt Ziel auf 175 Dollar",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNHZ2cFJPVmJMeEVqVGxGcnpqQVo0TlBmZkV4SUY5UFdNZDFaTnJQcWZONVFVVnZxd0t6NmN5MjM3Z2NXVExpeDUxREFVUm1BOE5zYlA1NjhRd0dNeS1iMXl6X09xUzY0SUxGZ1UxR3cybDNIT2RGc1Q3c1dPOGw4SWlpMzFLNWZpeW94dW5HS0FjLThneEFqSWRUaE5RVTJSeVJV?oc=5",
+   "quelle": "Börse Express",
+   "zeit": "2026-12-17T13:37:23Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "nvidia-datacenter",
+    "sk-hynix"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "JPMorgan hat das Kursziel für SK Hynix auf 175 Dollar gesenkt. Es handelt sich um eine Analystenmeinung zu einem Zulieferer.",
+   "wirkung": "Die Zielkürzung betrifft SK Hynix, dem HBM-Speicher-Zulieferer von Nvidia. Das kann Anleger vorsichtiger stimmen, hat für Nvidia aber nur geringe direkte Wirkung. Ob die Herabstufung auf eigene Fundamentaldaten oder Sektorsorgen beruht, bleibt unklar.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -0.5,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T13:42:25Z",
+   "reaktion": {
+    "start": 123.28,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "fa6fc781099d90:NVDA",
+   "ticker": "NVDA",
+   "titel": "Nvidia und andere Chipwerte legen zu, Anleger schauen auf Lutnick-Anhörung und Micron-Zahlen",
+   "titel_original": "Nvidia and other chipmaker stocks gain as investors eye Lutnick hearing, Micron earnings",
+   "link": "https://finance.yahoo.com/markets/article/nvidia-and-other-chipmaker-stocks-gain-as-investors-eye-lutnick-hearing-micron-earnings-133646597.html?.tsrc=rss",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-17T13:36:46Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "exportverbot",
+    "ki-boom",
+    "micron",
+    "nvidia-datacenter"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Chipwerte, angeführt von Nvidia, sind am Donnerstag gestiegen. Anleger beobachten eine Anhörung von Handelsminister Lutnick und die kommenden Zahlen von Micron.",
+   "wirkung": "Die allgemeine Stimmung im Chipsektor ist positiv, was Nvidia kurzfristig stützen kann. Die Anhörung zu Lutnick könnte Exportthemen berühren und damit Unsicherheit bringen. Die Micron-Zahlen sind ein Stimmungsindikator für HBM-Nachfrage.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T13:42:25Z",
+   "reaktion": {
+    "start": 123.28,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "3bd0cde0c80e38:IONQ",
+   "ticker": "IONQ",
+   "titel": "230 Jobs in 10 Minuten gestrichen: Was geschah im IBM-Büro in Costa Rica?",
+   "titel_original": "230 jobs gone in 10 minutes: What happened at IBM's Costa Rica office?",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQd2N0ZlM2enU2VkQybEZ2NklhRDluV1RyNmhMQTd5QXJvZ2VIZFRVdE9UdC1XVzRZaGxVYjgwcUk1UWJpNmdueWNZSXZJd3I1dTUzS3plczd4Q19DNE91dlNsWElPaDhoOWRXUWhVMGZRLTg4TGRzR0hHU1dNY0xla2NsQ3FoM0pIUjdjQ3NZdVpQalMtYm5HajhQZ0FXTlB2bGdXTTFiYTlZTXIyeVZzUzRHTGt1VFdhYmfSAb8BQVVfeXFMTnVtSjdhZmR4Z0Jpc0RhRlRKTVVpM1VmSURKbEVfYTJrUGpiWVE5QjRCNnk0aGhsN25YcHVaRnpMRV9lMENpZ0JrNjZwdzdreDBjaTVGSkpoc1R0TE1jdlF3WWw1cU5yaU5Lck91c2c1VWxnZEE4R093S29URm5SQ0hURDNXdklwbHhlNUhYakdMSDZBSDhZQy00N0tNNWJvLWdYLWw4bFJIQ2MzX0xpU05zcWFiS1BoTGdSNEFJUjQ?oc=5",
+   "quelle": "Firstpost",
+   "zeit": "2026-12-17T13:36:14Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Management",
+   "zusammenfassung": "Laut Bericht von Firstpost wurden im IBM-Büro in Costa Rica binnen zehn Minuten rund 230 Stellen gestrichen. Die Meldung betrifft einen einzelnen Standort eines Konkurrenten.",
+   "wirkung": "Für IonQ ist das nur indirekt relevant, da es sich um Personalabbau bei einem Wettbewerber handelt. Ein messbarer Effekt auf den IonQ-Kurs ist kaum zu erwarten, höchstens über die allgemeine Stimmung im Technologiesektor.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T13:42:44Z",
+   "reaktion": {
+    "start": 29.97,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "3bd0cde0c80e38:QBTS",
+   "ticker": "QBTS",
+   "titel": "230 Jobs in 10 Minuten gestrichen: Was geschah im IBM-Büro in Costa Rica?",
+   "titel_original": "230 jobs gone in 10 minutes: What happened at IBM's Costa Rica office?",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQd2N0ZlM2enU2VkQybEZ2NklhRDluV1RyNmhMQTd5QXJvZ2VIZFRVdE9UdC1XVzRZaGxVYjgwcUk1UWJpNmdueWNZSXZJd3I1dTUzS3plczd4Q19DNE91dlNsWElPaDhoOWRXUWhVMGZRLTg4TGRzR0hHU1dNY0xla2NsQ3FoM0pIUjdjQ3NZdVpQalMtYm5HajhQZ0FXTlB2bGdXTTFiYTlZTXIyeVZzUzRHTGt1VFdhYmfSAb8BQVVfeXFMTnVtSjdhZmR4Z0Jpc0RhRlRKTVVpM1VmSURKbEVfYTJrUGpiWVE5QjRCNnk0aGhsN25YcHVaRnpMRV9lMENpZ0JrNjZwdzdreDBjaTVGSkpoc1R0TE1jdlF3WWw1cU5yaU5Lck91c2c1VWxnZEE4R093S29URm5SQ0hURDNXdklwbHhlNUhYakdMSDZBSDhZQy00N0tNNWJvLWdYLWw4bFJIQ2MzX0xpU05zcWFiS1BoTGdSNEFJUjQ?oc=5",
+   "quelle": "Firstpost",
+   "zeit": "2026-12-17T13:36:14Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Management",
+   "zusammenfassung": "Berichten zufolge wurden bei IBM in Costa Rica binnen weniger Minuten rund 230 Stellen gestrichen. Die Quelle ist ein Boulevard-artiger Artikel ohne Details zu Hintergründen.",
+   "wirkung": "Für den Kurs von D-Wave ist das nur indirekt relevant, da IBM ein Konkurrent im Quantencomputing ist. Ein Stellenabbau kann auf Restrukturierung hindeuten, was Ressourcen für Quantenforschung betreffen könnte, dies ist aber unklar. Der Effekt dürfte gering sein.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T13:42:52Z",
+   "reaktion": {
+    "start": 8.69,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "3bd0cde0c80e38:RGTI",
+   "ticker": "RGTI",
+   "titel": "230 Stellen in 10 Minuten gestrichen: Was geschah im IBM-Büro in Costa Rica?",
+   "titel_original": "230 jobs gone in 10 minutes: What happened at IBM's Costa Rica office?",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQd2N0ZlM2enU2VkQybEZ2NklhRDluV1RyNmhMQTd5QXJvZ2VIZFRVdE9UdC1XVzRZaGxVYjgwcUk1UWJpNmdueWNZSXZJd3I1dTUzS3plczd4Q19DNE91dlNsWElPaDhoOWRXUWhVMGZRLTg4TGRzR0hHU1dNY0xla2NsQ3FoM0pIUjdjQ3NZdVpQalMtYm5HajhQZ0FXTlB2bGdXTTFiYTlZTXIyeVZzUzRHTGt1VFdhYmfSAb8BQVVfeXFMTnVtSjdhZmR4Z0Jpc0RhRlRKTVVpM1VmSURKbEVfYTJrUGpiWVE5QjRCNnk0aGhsN25YcHVaRnpMRV9lMENpZ0JrNjZwdzdreDBjaTVGSkpoc1R0TE1jdlF3WWw1cU5yaU5Lck91c2c1VWxnZEE4R093S29URm5SQ0hURDNXdklwbHhlNUhYakdMSDZBSDhZQy00N0tNNWJvLWdYLWw4bFJIQ2MzX0xpU05zcWFiS1BoTGdSNEFJUjQ?oc=5",
+   "quelle": "Firstpost",
+   "zeit": "2026-12-17T13:36:14Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm",
+    "quanten-thema"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Management",
+   "zusammenfassung": "Laut Bericht von Firstpost wurden bei IBM in Costa Rica offenbar 230 Stellen innerhalb von zehn Minuten abgebaut. Details zu Hintergrund und Umfang sind aus dem Titel nicht sicher erkennbar.",
+   "wirkung": "Als Konkurrent von Rigetti betrifft der Stellenabbau bei IBM die Aktie nur indirekt, etwa als Signal für Kostendruck im Quantum-Umfeld. Die Auswirkung auf RGTI dürfte gering und kurzlebig sein, da die Nachricht IBM-spezifisch ist.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T13:42:59Z",
+   "reaktion": {
+    "start": 10.42,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "fd91c64b116d65:NVDA",
+   "ticker": "NVDA",
+   "titel": "Microsoft führt Ausfall des Azure-Speichers auf eigenen Sicherheitsscan zurück",
+   "titel_original": "Microsoft Ties Azure Storage Outage to Its Own Security Scan",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE14dFpvY1pkT0E2NnJyeXc4VlNGZThqQ0EyTVg1VjJ0cWlmVHR2QTI0cWI4d1IzYVlua1RyYS1oRzNYX09RVkcyNU84ZzFLSGJ4YjNhZjVZSGh5RWRvSjY0dTZwMlNtVmFGYlpBSERRcC01ZU0?oc=5",
+   "quelle": "UC Today",
+   "zeit": "2026-12-17T13:31:54Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft",
+    "nvidia-datacenter"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "Ein Ausfall des Azure-Speichers wurde laut Microsoft durch den eigenen Sicherheitsscan verursacht. Die Meldung betrifft Microsoft als Cloud-Anbieter.",
+   "wirkung": "Ein Cloud-Ausfall bei einem großen GPU-Kunden hat für Nvidia nur einen geringen, indirekten Effekt. Wichtig wäre nur, wenn daraus eine Verschiebung von Rechenzentrumsinvestitionen folgt, was hier nicht erkennbar ist.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T13:42:25Z",
+   "reaktion": {
+    "start": 123.28,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "fd91c64b116d65:NBIS",
+   "ticker": "NBIS",
+   "titel": "Microsoft führt Azure-Storage-Ausfall auf eigenen Sicherheitsscan zurück",
+   "titel_original": "Microsoft Ties Azure Storage Outage to Its Own Security Scan",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE14dFpvY1pkT0E2NnJyeXc4VlNGZThqQ0EyTVg1VjJ0cWlmVHR2QTI0cWI4d1IzYVlua1RyYS1oRzNYX09RVkcyNU84ZzFLSGJ4YjNhZjVZSGh5RWRvSjY0dTZwMlNtVmFGYlpBSERRcC01ZU0?oc=5",
+   "quelle": "UC Today",
+   "zeit": "2026-12-17T13:31:54Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft",
+    "nebius-cloud"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "Ein Ausfall des Azure Storage Dienstes soll durch einen eigenen Sicherheitsscan von Microsoft ausgelöst worden sein. Die Meldung stammt von einer Fachseite für Unternehmenskommunikation.",
+   "wirkung": "Für Nebius hat das nur indirekte Bedeutung, da Microsoft als Kunde über einen langfristigen Vertrag für Rechenzentrumskapazität bindet. Ein kurzer Störfall bei Microsoft verändert die Vertragslage nicht, kann aber die Wahrnehmung der Cloud-Zuverlässigkeit im Sektor leicht belasten.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T13:42:36Z",
+   "reaktion": {
+    "start": 93.4,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "e23ef08303809a:NVDA",
+   "ticker": "NVDA",
+   "titel": "NVIDIA und Broadcom: zwei KI-Wachstumsaktien im Vergleich",
+   "titel_original": "NVIDIA and Broadcom: two AI growth stocks compared",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-broadcom-two-ai-growth-132912051.html?.tsrc=rss",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-17T13:29:12Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "broadcom",
+    "ki-boom",
+    "nvidia-datacenter"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Ein Vergleichsartikel stellt Nvidia mit maximaler Gewinndynamik und Broadcom mit einem breiteren KI-Infrastrukturmodell gegenüber. Es handelt sich um eine Meinungsübersicht ohne neue Fakten.",
+   "wirkung": "Der Artikel enthält keine neuen Informationen und dürfte den Kurs kaum bewegen. Er zeigt lediglich den Wettbewerb zwischen Nvidia und Broadcom im KI-Umfeld.",
+   "sicherheit": 0.8,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T13:42:25Z",
+   "reaktion": {
+    "start": 123.28,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "9551608651cf20:NVDA",
+   "ticker": "NVDA",
+   "titel": "Chinas KI-Giganten wollen Speicherchip-Deals mit Samsung und SK Hynix verkleinern",
+   "titel_original": "China’s AI Giants Push to Shrink Memory Chip Deals with Samsung, SK Hynix",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPa3M1VFNUbnhzcmllV2NobHRseTkzTVExaGQzQm9XeXRIWU40dXREdmdQZ0pMR2dWNTlnY0wwUlQ1eE1hNXhWenhXZUZ0b2JDc25VX0dNQjJ6NzdPNU9YczZiMTc3QnRsQ1BjZ3RzVXdqQmdicWE0bWdJVWd6VTVIVWQtTXJ6RmdmYU04RUpyS2NQVWpSRkNZbUtjcDJ1T24yU0NtbjZR?oc=5",
+   "quelle": "The Information",
+   "zeit": "2026-12-17T13:27:00Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "china",
+    "nvidia-datacenter",
+    "samsung",
+    "sk-hynix"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Kunden",
+   "zusammenfassung": "Laut The Information wollen chinesische KI-Firmen ihre Speicherchip-Abnahmen bei Samsung und SK Hynix reduzieren. Die Meldung ist inhaltlich fast identisch zur Alibaba-, ByteDance- und Tencent-Meldung.",
+   "wirkung": "Sinkende Speichernachfrage aus China kann die HBM-Lieferkette belasten und damit indirekt die Verfügbarkeit oder Kosten für Nvidia-GPUs beeinflussen. Der direkte Effekt auf Nvidia ist gering, und die Lage bleibt unsicher.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -0.5,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T13:42:25Z",
+   "reaktion": {
+    "start": 123.28,
+    "seit": 0.0
+   }
+  },
   {
    "key": "9d2a8e6d92e306:AAPL",
    "ticker": "AAPL",
@@ -29,6 +354,103 @@
    "gefunden": "2026-12-17T13:26:52Z",
    "reaktion": {
     "start": 326.57,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "408915cfd59392:NBIS",
+   "ticker": "NBIS",
+   "titel": "Sicherheitslücke in Microsoft-Software: niederländische Behörde nimmt AFM-Portal offline",
+   "titel_original": "Vulnerability in Microsoft software prompts Dutch regulator to take AFM Portal offline",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNLUc4VDFLcUc3eVZQVXFpcmN5N1RWVW8xN3RObTJ4akZ3ZGdTR0doMmUza0ZmLVp5UWhRZ2JSZzFpdGpzT3BXOGFvbjRZZ1JQaERkN29CSDhzS2xOU0x3UnZ5dDVSUzYtU19aMkNPMG9PYjRjS3Job1A3RmtfVEhfRGtWNGtLTWJYYThfZEZRbVRhTGJNVmhGMi1BcDJSRDA5dkk1VjNNLUtBd3hOU05Fb19Gc2lLcTBqMHhRai01YWRVNHczR25fb3poTEZrUQ?oc=5",
+   "quelle": "FX News Group",
+   "zeit": "2026-12-17T13:23:31Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Recht",
+   "zusammenfassung": "Wegen einer Schwachstelle in Microsoft-Software hat die niederländische Finanzaufsicht AFM ihr Portal vorübergehend vom Netz genommen. Die Meldung betrifft Microsoft als Softwareanbieter.",
+   "wirkung": "Eine einzelne Sicherheitslücke in fremder Software hat für Nebius kaum direkte Auswirkungen. Relevant wäre sie nur, falls daraus eine breitere Debatte über Cloud-Sicherheit oder Regulierung entsteht, was derzeit nicht absehbar ist.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T13:42:36Z",
+   "reaktion": {
+    "start": 93.4,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "56b96690bf4858:AAPL",
+   "ticker": "AAPL",
+   "titel": "TSMC Aktie: Der Umsatz hat noch einen Gang zugelegt",
+   "titel_original": "TSMC Aktie: Der Umsatz hat noch einen Gang zugelegt",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTXU0eUZaQVJKZzZUM1ZLR2VSOUVHTnk5MnlxNlRSZVVLeHM1a0R6eGhsYlZUNTFaZm1UeHNQMTZXYUhoVGNMSTdKWTRwM0wwdW5yMUF3aWoxNDgzNzg2RDZfcmh4YVNnTllqR2xGR25xRU96Nno4ZjU0VEdFUGF6WmV1dDJVeDlwVkZSLW8wVQ?oc=5",
+   "quelle": "Börse Global",
+   "zeit": "2026-12-17T13:23:21Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "iphone",
+    "mac",
+    "tsmc"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Zahlen",
+   "zusammenfassung": "Die Meldung berichtet über einen zusätzlich gestiegenen Umsatz bei TSMC, dem Hauptfertiger der A- und M-Chips von Apple. Der Text selbst ist knapp und enthält wenig Details.",
+   "wirkung": "Stärkeres TSMC-Geschäft spricht für eine gut laufende Chipnachfrage und sichere Versorgung von Apple mit Prozessoren. Der direkte Effekt auf den Apple-Kurs dürfte gering sein, da der Umsatz bei TSMC und nicht bei Apple entsteht.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    0.5
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T13:42:13Z",
+   "reaktion": {
+    "start": 326.57,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "56b96690bf4858:NVDA",
+   "ticker": "NVDA",
+   "titel": "TSMC Aktie: Der Umsatz hat noch einen Gang zugelegt",
+   "titel_original": "TSMC Aktie: Der Umsatz hat noch einen Gang zugelegt",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTXU0eUZaQVJKZzZUM1ZLR2VSOUVHTnk5MnlxNlRSZVVLeHM1a0R6eGhsYlZUNTFaZm1UeHNQMTZXYUhoVGNMSTdKWTRwM0wwdW5yMUF3aWoxNDgzNzg2RDZfcmh4YVNnTllqR2xGR25xRU96Nno4ZjU0VEdFUGF6WmV1dDJVeDlwVkZSLW8wVQ?oc=5",
+   "quelle": "Börse Global",
+   "zeit": "2026-12-17T13:23:21Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "ki-boom",
+    "nvidia-datacenter",
+    "tsmc"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Zahlen",
+   "zusammenfassung": "Der Umsatz von TSMC hat laut Meldung noch einmal stark zugelegt. TSMC fertigt alle Nvidia-GPUs.",
+   "wirkung": "Steigende TSMC-Umsätze deuten auf eine hohe Chipnachfrage und stabile Fertigungskapazität hin, was Nvidia als Kunden positiv betrifft. Die Aussage ist allerdings knapp, Details zu Margen und Ausblick fehlen.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T13:42:25Z",
+   "reaktion": {
+    "start": 123.28,
     "seit": 0.0
    }
   },
@@ -1413,7 +1835,8 @@
    "gefunden": "2026-12-17T12:56:57Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -1445,7 +1868,8 @@
    "gefunden": "2026-12-17T13:13:07Z",
    "reaktion": {
     "start": 93.4,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -1477,7 +1901,8 @@
    "gefunden": "2026-12-17T13:12:56Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -1511,7 +1936,8 @@
    "gefunden": "2026-12-17T13:27:04Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -1544,7 +1970,8 @@
    "gefunden": "2026-12-17T12:57:06Z",
    "reaktion": {
     "start": 93.4,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -1575,7 +2002,8 @@
    "gefunden": "2026-12-17T12:42:01Z",
    "reaktion": {
     "start": 29.97,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -1607,7 +2035,8 @@
    "gefunden": "2026-12-17T12:41:50Z",
    "reaktion": {
     "start": 93.4,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -1638,7 +2067,8 @@
    "gefunden": "2026-12-17T12:41:40Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -1669,7 +2099,8 @@
    "gefunden": "2026-12-17T12:56:46Z",
    "reaktion": {
     "start": 326.57,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -1701,6 +2132,41 @@
    "gefunden": "2026-12-17T12:41:50Z",
    "reaktion": {
     "start": 93.4,
+    "seit": 0.0,
+    "1h": null
+   }
+  },
+  {
+   "key": "4bc03bac79ad78:NBIS",
+   "ticker": "NBIS",
+   "titel": "Trump: Amazon und Microsoft können Abkommen zur \"Super-Intelligenz\" im Weißen Haus unterzeichnen",
+   "titel_original": "Trump says Amazon, Microsoft can sign White House 'Super Intelligence' accord",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMDhmaGhCZk9PZjUzQlpVc3dFWFRHQlgzMVJ4QnBXa0huWmlSOEpnRmVleUJDdmJYUGZKYzBzc29lU2drTVpYRUhWb04zOTE3dWx0d2Fod1ItclZZY0xIZU55Rl9zUFVHQmRJc2M1YUN0RkF3dmc3d1BaZmFZS3RXemtKblJDZWVKN1d1em9RSFR0LVlmeHFKR2RCdmlmakNabEx0aGtQeTVhX1lxTzdPOWJ30gG3AUFVX3lxTFAyR2l6WmhQc1duaTFrVTE1bFM2ZWY5X2hkeFZzZktwUmNidl9zeEo0cFJkb2xINHk2VkY5aGl6WXZLSjluS1lBcDB1eHlNZ1ctUEpvMGo1MXlwRy16dk9DVmFKRTZKUHVrREJqMFQ1S1kxOUxQbXpjTnVfRGhjSzllRUc0RmpKa0hSTmpSZzNKUUItRW5zcVdDNnpzSmNWdFlUeEE4TmNud0VNdkQ1eXp0R3lfYXBHMA?oc=5",
+   "quelle": "Fox Business",
+   "zeit": "2026-12-17T12:28:00Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "amazon",
+    "ki-boom",
+    "microsoft"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Politik",
+   "zusammenfassung": "Der US-Präsident hat erklärt, Amazon und Microsoft könnten ein Abkommen zur sogenannten \"Super-Intelligenz\" im Weißen Haus unterzeichnen. Details zum Inhalt fehlen in der Meldung.",
+   "wirkung": "Ein staatlich begleitetes KI-Abkommen mit großen Cloud-Anbietern könnte die Nachfrage nach KI-Rechenkapazität im Sektor stützen und positiv auf Anbieter wie Nebius wirken. Da die Aussage vage ist und Nebius nicht genannt wird, bleibt der Effekt unsicher und eher indirekt.",
+   "sicherheit": 0.4,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T13:42:36Z",
+   "reaktion": {
+    "start": 93.4,
+    "1h": null,
     "seit": 0.0
    }
   },
@@ -1868,6 +2334,38 @@
     "start": 326.57,
     "seit": 0.0,
     "1h": null
+   }
+  },
+  {
+   "key": "6b5317318fb2b0:NBIS",
+   "ticker": "NBIS",
+   "titel": "Microsoft ändert Softwarepreise: höhere Kosten für IT-Verantwortliche",
+   "titel_original": "Tech Bytes: Microsoft software pricing shift means higher costs for CIOs",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNVZMV3FyWG50cmZnaVAyVkphaVVkWk03VDZLNG85Rjlmalh3QUljZGphV291aU5ONXlkUFdkYWxDb1NBbEMtb1VnY2ptRDNVeFF2N2dSdGNxbUhtNndxS214NlJCeUNEaTJYLWowSk5ITDdUQVhOV2dabFdPME5jNTBFTmFrbllpUU1xWHRVWnp6ekJENXFGNlZITE1Mdw?oc=5",
+   "quelle": "CIO Dive",
+   "zeit": "2026-12-17T12:20:13Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Microsoft passt seine Softwarepreise an, wodurch Unternehmen für ihre IT höhere Kosten erwarten. Die Meldung betrifft vor allem Lizenzmodelle für Firmenkunden.",
+   "wirkung": "Die Preisänderung betrifft Software-Lizenzen und nicht die GPU-Miete von Nebius. Ein indirekter Effekt wäre nur, wenn Kunden wegen steigender IT-Kosten ihre Cloud-Budgets neu verteilen, was als sehr unsicher gilt.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T13:42:36Z",
+   "reaktion": {
+    "start": 93.4,
+    "1h": null,
+    "seit": 0.0
    }
   },
   {
@@ -2226,6 +2724,38 @@
     "start": 123.28,
     "seit": 0.0,
     "1h": null
+   }
+  },
+  {
+   "key": "a370d981fac1e6:NBIS",
+   "ticker": "NBIS",
+   "titel": "Microsoft-365-Ausfall verursacht wiederholte Anmeldeaufforderungen und HTTP-503-Fehler",
+   "titel_original": "Microsoft 365 Outage Triggers Repeated Login Prompts and HTTP 503 Errors",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcld0QmE2dXM2RlVoQ0h3TWFDYXNnS0daeWpxSFZJbTEzbmpQM1REcHJCTVN1TzNqV2JXb2ZGeFFFZjIzWGxCcV9Cak4xVzdYU3RIMGFIejhBOHRWaDhJcUEzalhTaFdMVmpOZGpZQmdpZ1VXb013cC1pNGQ3cTI2UTdNWjZZNjM5TTh1MXJYUFpyQ0dpakZXM1dFSdIBoAFBVV95cUxPa0VTeUhOVjBYbVBXUWlsY1RXVTFjMjlkSTZaSnpTc2RkeG14SWpxNWtfZUo1YlZLOGNxeFN0NkhiV2JRUFFad2h4T0FkYUJ5OEtreC1SbTh1Y0FPd3ZReFczem5Qek5IQlhFbUtkWG9CX3NNZmdiRnY2YmI5ZFpEQWtyNUxaWWltZkFVRXlxVFV1Ny1ROXBlUVJRcmJZSk11?oc=5",
+   "quelle": "GBHackers News",
+   "zeit": "2026-12-17T12:05:44Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "Ein Ausfall bei Microsoft 365 führte zu wiederholten Login-Abfragen und Serverfehlern. Die Störung betraf Endnutzer des Office-Dienstes.",
+   "wirkung": "Ein Office-Ausfall betrifft nicht die Rechenzentrumsinfrastruktur von Nebius. Ein Kurseinfluss ist nicht erkennbar, auch wenn Störungen bei Microsoft die Wahrnehmung der Cloud-Zuverlässigkeit allgemein beeinflussen könnten.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T13:42:36Z",
+   "reaktion": {
+    "start": 93.4,
+    "1h": null,
+    "seit": 0.0
    }
   },
   {
@@ -3586,6 +4116,39 @@
    }
   },
   {
+   "key": "1afc3faad18f27:AAPL",
+   "ticker": "AAPL",
+   "titel": "Warum steigt die TSMC-Aktie heute?",
+   "titel_original": "Why is TSMC stock surging today?",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWDliaHpoMHRKczd4UEhncHN5Ym1aNXlwMzhUTkh4V3g4ampvVkdRNFlzVGliM0NQN0lOS1lUMF9SWDFpY1RYdlFDYUVleXV1NGRRb3NMalJGckdUUkstMEV6TklkcmFGdVZnWlY0TkNaYnE2dDVVQmJBWHFPaTNIOUo1TWw0WjczR09FeWFvbUpNUEhFOGJycQ?oc=5",
+   "quelle": "Investing.com",
+   "zeit": "2026-12-17T10:15:47Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "iphone",
+    "tsmc"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Die TSMC-Aktie legt heute deutlich zu, die Ursache wird in der Meldung gesucht. Konkrete Auslöser sind dem Titel nach nicht klar benannt.",
+   "wirkung": "Ein Kursanstieg bei TSMC signalisiert allgemein starke Erwartungen an die Chipbranche und Apples wichtigsten Zulieferer. Für Apple selbst ist das eher ein indirekter, schwacher Hinweis auf Versorgungssicherheit.",
+   "sicherheit": 0.4,
+   "erwartung": [
+    0.0,
+    0.5
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T13:42:13Z",
+   "reaktion": {
+    "start": 326.57,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
    "key": "3540337585c8c1:AAPL",
    "ticker": "AAPL",
    "titel": "TSMC baut 22,6-Mrd.-Dollar-Werk in Texas",
@@ -4400,6 +4963,208 @@
    ],
    "methode": "ki",
    "gefunden": "2026-12-17T13:26:52Z",
+   "reaktion": {
+    "start": 326.57,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "6962f3defc84b8:AAPL",
+   "ticker": "AAPL",
+   "titel": "Micron-Aktie steigt, Apple sichert sich Speicherchips in 8,5-Milliarden-Deal",
+   "titel_original": "Micron-Aktie steigt, Apple sichert sich Speicherchips in 8,5-Milliarden-Deal",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWVRndHRNVG9fTUpvZ0hBSFhEbElBS3UzX2ltQkR2a0ZBeWN2VjZLZl9nNHRxVGxWbm91SGRQUXg3WUk4QURMR2ZYdk8zdGZWaFpuU2d4dkJmb2ZJVDhMNHN1Q0J5RlZkaVJVN3NLOFg1b0QzMUZrbWtGQmFXRFNCc0h0TlJ2QjNWNlpJUDNvMUVaeEZnTEtDSkdIRi1pUHM?oc=5",
+   "quelle": "aktien.news",
+   "zeit": "2026-12-17T08:46:25Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "apple-services",
+    "iphone"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 3,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Auftrag",
+   "zusammenfassung": "Apple hat mit Micron einen Liefervertrag über Speicherchips im Volumen von 8,5 Milliarden Dollar geschlossen. Die Chips sollen für in den USA gefertigte iPhones verwendet werden.",
+   "wirkung": "Der langfristige Liefervertrag sichert Apple Speicherchips und stärkt die Lieferkette, was positiv bewertet wird. Der Umfang ist groß, die genaue Wirkung auf Marge und Kosten bleibt aber unklar.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.5,
+    2.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T13:42:13Z",
+   "reaktion": {
+    "start": 326.57,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "319cec63a04ca0:AAPL",
+   "ticker": "AAPL",
+   "titel": "Samsung setzt in seinem Taylor-Werk auf 'All-in-One' und jagt TSMC auf dem Heimatgebiet der Big Tech",
+   "titel_original": "Samsung Goes 'All-In-One' at Taylor Fab ... Aggressively Chases TSMC on Big Tech's Home Turf",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE43ZkdGTUg1MUhRVHBpWUowNm91VlNzdmdOemJJemRuMVoySE43UlZXdFA1T3U3T1VMdWpzb2xLck9kR2VZZGtlRGFoS2pmV0tfTTdn?oc=5",
+   "quelle": "매일경제",
+   "zeit": "2026-12-17T08:38:21Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "samsung",
+    "tsmc"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Konkurrenz",
+   "zusammenfassung": "Samsung baut sein Werk in Taylor aus und will TSMC bei Chips für US-Technologiekonzerne Konkurrenz machen. Die Meldung beschreibt die Ambitionen, nicht einen konkreten Auftrag.",
+   "wirkung": "Mehr Konkurrenz bei Chipfertigung kann mittelfristig Preisdruck erzeugen und Apple alternative Lieferoptionen eröffnen. Kurzfristig ist der Einfluss auf den Apple-Kurs gering und eher unsicher.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -0.5,
+    0.5
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T13:42:13Z",
+   "reaktion": {
+    "start": 326.57,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "30ab3ba1bc5aa9:AAPL",
+   "ticker": "AAPL",
+   "titel": "TSMC investiert 22,6 Milliarden Dollar in Chipfabriken in Texas",
+   "titel_original": "TSMC investiert 22,6 Milliarden Dollar in Chipfabriken in Texas",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdzNQWjhCZlJud2FlSEdZemlDZG12bDFtMDNVRjVMWFQzTkVETi1mMEdKSEN4anVoalo1US12cHBQcFlaRlN5RWpaNm0tekI4WVdaQU9YLTFjZnYtc1lScm5iYWszQXBQa08zZ213dkxIUTFYcEw2OXpGZmRZcGlKSkhraHFYWlI5LXdnVGR5NA?oc=5",
+   "quelle": "aktien.news",
+   "zeit": "2026-12-17T08:38:17Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "iphone",
+    "mac",
+    "tsmc",
+    "zoelle"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "langfristig",
+   "kategorie": "Kapital",
+   "zusammenfassung": "TSMC plant Investitionen von 22,6 Milliarden Dollar in Chipfabriken in Texas. Die Fabriken sollen fortschrittliche Halbleiter in den USA produzieren.",
+   "wirkung": "Die US-Fertigung verringert für Apple das Risiko durch Zölle und geopolitische Spannungen rund um Taiwan. Der Effekt ist langfristig und betrifft Versorgung und Kostenstruktur, nicht kurzfristig den Kurs.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T13:42:13Z",
+   "reaktion": {
+    "start": 326.57,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "5a273e2bb15a76:AAPL",
+   "ticker": "AAPL",
+   "titel": "TSMC kündigt Bau und Betrieb einer fortschrittlichen Halbleiterfabrik in Texas an",
+   "titel_original": "TSMC Announces Plan to Build and Operate an Advanced Semiconductor Fab in Texas",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE81dGMzcHkwTnZHX2w0SzlOUV9vRVprMHpINlJiRGNlQkthZDlKZFVsYjZUdHRXZDJUbkhqdWZDczY0OVFvR0JMNXFISjRPZw?oc=5",
+   "quelle": "TSMC",
+   "zeit": "2026-12-17T08:37:11Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "iphone",
+    "mac",
+    "tsmc",
+    "zoelle"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "langfristig",
+   "kategorie": "Kapital",
+   "zusammenfassung": "TSMC hat offiziell den Plan bekanntgegeben, in Texas eine fortschrittliche Halbleiterfabrik zu bauen und zu betreiben. Dies ist die Unternehmensmitteilung zum gleichen Vorhaben wie die Investitionsmeldung.",
+   "wirkung": "Die geplante US-Fertigung kann Apple langfristig helfen, Lieferketten zu diversifizieren und Zollrisiken zu senken. Die Umsetzung und Kosten sind noch unsicher, daher nur begrenzter Kurseinfluss.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T13:42:13Z",
+   "reaktion": {
+    "start": 326.57,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "27b7f8f1faa2fb:AAPL",
+   "ticker": "AAPL",
+   "titel": "Micron und Apple besiegeln 8,5-Milliarden-Dollar-Deal für in den USA gefertigte iPhone-Speicherchips",
+   "titel_original": "Micron, Apple seal $8.5 billion deal for U.S.-made iPhone memory chips",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSTRUanBBZ2FlNFN5TzFIRlF1bmY2bllhYXJYN2F3V0JuWTRMTUNfOHpJZjk3TzdPNy13ZmtmTDRMSmtTZmlxMXJxVk85S0NZczhWQ0dTb3htMFliYnZnTWhYQkhPV1E3WHlBT1ZaQWxKM09BakpNX3J4MklWSW9RNjBWWlRwbjdGUUNuYThtMUw2Z0xUZzVDOTdxVVpHbzVUeXZiUDNzS0hQSGFwVkg4QjJtSjloZHoy?oc=5",
+   "quelle": "Korea JoongAng Daily",
+   "zeit": "2026-12-17T08:35:39Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "apple-services",
+    "iphone",
+    "zoelle"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 3,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Auftrag",
+   "zusammenfassung": "Micron und Apple haben einen Deal über 8,5 Milliarden Dollar für Speicherchips besiegelt, die in den USA für das iPhone gefertigt werden. Es handelt sich um denselben Vertrag wie in der Aktienmeldung.",
+   "wirkung": "Ein US-gefertigter Speicherlieferant stärkt Apples Lieferkette und reduziert Zollrisiken, was positiv gesehen wird. Die Marge und der tatsächliche Beitrag zum Gewinn sind aber noch offen.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.5,
+    2.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T13:42:13Z",
+   "reaktion": {
+    "start": 326.57,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "1f6c663b418f2d:AAPL",
+   "ticker": "AAPL",
+   "titel": "Börsenfrühstück: Micron mit Apple-Milliardendeal vor Zahlen, dazu Nike, Nvidia, DHL, Rheinmetall, RWE",
+   "titel_original": "Börsenfrühstück: Micron mit Apple-Milliardendeal vor Zahlen, dazu Nike, Nvidia, DHL, Rheinmetall, RWE",
+   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQUWF4bDVkNU9kUkhQZng4cFlfaGxyT0ZCSWZCVFZWYmNCTmFXRmctYVp0YkNmbVJsOC1mM3ZsWWlGTC1ZbTYySWJBUzhOcVlFa1V1d1MzSzdxaTBiM0dBQnp2UEFrU1Y4VnpGUk9DM1RfZ0NQV2hwMFM5UzFrQmhMZ0prb2c1cUZoekhyZWRpckFuN0puU01nUERCSVJfV2I3SlEyWGhTLTlaUEdsdFloZ3h0azVSMG5HTEl6aUdjcHRKSjhnZnliMFpyblMxUEtjQ2hKRXExUGUzWEJsbW9IZlBoSkFnNXo5YlBSZmVEVmcyOVF3OWJiTmdJc3U?oc=5",
+   "quelle": "FinanzNachrichten.de",
+   "zeit": "2026-12-17T08:26:00Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "iphone"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Ein Tagesüberblick nennt den Micron-Apple-Deal als einen von vielen Börsenthemen des Tages. Die Meldung ist eine Zusammenfassung ohne neue Informationen.",
+   "wirkung": "Der Apple-Bezug ist nur ein Nebenthema im Tagesüberblick und bringt keine neue Information. Der Kurseinfluss ergibt sich aus dem Micron-Deal selbst, nicht aus dieser Meldung.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T13:42:13Z",
    "reaktion": {
     "start": 326.57,
     "1h": null,
