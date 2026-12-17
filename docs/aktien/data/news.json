@@ -1,6 +1,743 @@
 {
- "stand": "2026-12-17T01:49:39Z",
+ "stand": "2026-12-17T08:12:51Z",
  "meldungen": [
+  {
+   "key": "8f859e9b85fad0:NVDA",
+   "ticker": "NVDA",
+   "titel": "KI-Aktien explodieren: Jabil +21 % – folgt jetzt Nvidia?",
+   "titel_original": "KI-Aktien explodieren: Jabil +21 % – folgt jetzt Nvidia?",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNN2RXMnE4ZXpJck94NlFZSUdtV1hLdkQxQjJ4RW1sdTBMMTZtMWlwOG5kMjVVZlVmN3ZyS05VUHJUaWdRSWhKdE92bVpOMnpsT1JxcE5vVHFBc0o2R05XU1ZZSkhaM05sc09qN0pDRU1BSDE0OTAxMmdlUmQ5Z1hQRTE1TWRRdjg?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-17T08:03:46Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "ki-boom",
+    "nvidia-datacenter"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Der KI-Zulieferer Jabil ist stark gestiegen, ein Analystenportal spekuliert, ob Nvidia als Nächstes folgt. Die Meldung enthält keine neuen Fakten zu Nvidia selbst.",
+   "wirkung": "Ein Stimmungsschub im KI-Sektor kann Nvidia kurzfristig mitziehen, die Aussage ist aber spekulativ und nicht belastbar. Ein Kursanstieg dürfte eher Stimmung als Fundamentaldaten widerspiegeln.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T08:11:47Z",
+   "reaktion": {
+    "start": 123.28,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "defe172e7d58b3:NVDA",
+   "ticker": "NVDA",
+   "titel": "Microsoft 365 Copilot Workspaces: Skills und Plugins kommen weltweit im Januar",
+   "titel_original": "Microsoft 365 Copilot Workspaces: Skills und Plugins kommen weltweit im Januar",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObklObElZTGhXZkt0V3RUT1JleUVoUlF5OVpxeEdUZGpDUnF5VTNUYzY3Rmd6V3FSZEVfUGVvcTlRaGpNZ00zSlB1LVdkTkt5SURrX2JGcFBWYm1mOVRFcnNnYmlqZlpqbHB6RzlCZmVIRlU3WUc0SWFvcWo2andhLTVMX0pwQkRRclp1VHdMQ09oSU10VTZWazZKdWl2SERNczhsLXpoWQ?oc=5",
+   "quelle": "BornCity",
+   "zeit": "2026-12-17T07:59:08Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "ki-boom",
+    "microsoft",
+    "nvidia-datacenter"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "Microsoft bringt neue KI-Funktionen für Copilot Workspaces weltweit im Januar heraus. Das zeigt den Ausbau von KI-Produkten bei einem großen GPU-Kunden.",
+   "wirkung": "Mehr KI-Produkte bei Microsoft sprechen für anhaltende Nachfrage nach Rechenzentrums-GPUs, der direkte Kursbeitrag ist aber gering und bereits erwartet.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T08:11:47Z",
+   "reaktion": {
+    "start": 123.28,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "2a0c33004a9d33:NVDA",
+   "ticker": "NVDA",
+   "titel": "SK Hynix-Aktie über 38-Tage-Linie",
+   "titel_original": "SK Hynix-Aktie über 38-Tage-Linie",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPV1BiWWR4cGhQN09mbGNsdU8zRWdYOU5EWTY0N2lNTnpicjZYUXA5TzBjVWVlYlhZb3ZxVW9ocjdUbjlxVjBuc3BJdzM2U2pXa1BCc1otc21BeE04RUh4bVhRRFhxZmtiRlllT0hwRVFQMXVzUWZVUkg5UXVmOXlHbXJUTQ?oc=5",
+   "quelle": "boerse.de",
+   "zeit": "2026-12-17T07:53:00Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "sk-hynix"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Die Aktie des HBM-Speicherzulieferers SK Hynix notiert über ihrer 38-Tage-Linie. Es handelt sich um eine rein technische Kursbeobachtung.",
+   "wirkung": "Die Meldung ist technischer Natur und sagt wenig über Nvidia aus. Ein stabiler Kurs bei SK Hynix spricht allenfalls für intakte Nachfrage im HBM-Segment.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T08:11:47Z",
+   "reaktion": {
+    "start": 123.28,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "5f4eb3969c7198:AAPL",
+   "ticker": "AAPL",
+   "titel": "Micron-Aktie steigt deutlich nach 8,5-Milliarden-Dollar-Deal mit Apple",
+   "titel_original": "Micron-Aktie steigt deutlich nach 8,5-Milliarden-Dollar-Deal mit Apple",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWjFsbm8tZTFqdmhSbUVhN0g0NHJqSm9uWkFGa2dJemtfcUxIQklfcU9PZTNSR1UxQmxjZjgtek9lYlhTaVJ2d3otdmFtc1VXbUZya2xORkVHQWZ1bC1oSGthalp3ZVNFYks3c1c0UkpyWVNvTEVkYzd6eC1TOElMdTN3V1RMelFjNUx2TlB2aEpwUFIxNG1SWQ?oc=5",
+   "quelle": "aktien.news",
+   "zeit": "2026-12-17T07:52:23Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "apple-services",
+    "iphone",
+    "mac"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Auftrag",
+   "zusammenfassung": "Micron hat einen Liefervertrag über 8,5 Milliarden Dollar mit Apple abgeschlossen, woraufhin die Micron-Aktie deutlich zulegte. Die Meldung betrifft Apple nur indirekt als Abnehmer.",
+   "wirkung": "Für Apple dürfte der Deal eine Absicherung bei Speicherchips bedeuten, was Lieferrisiken senkt. Ein direkter, großer Kurseffekt für Apple ist aber unwahrscheinlich, da die Nachricht vor allem Micron betrifft; Details zu Konditionen fehlen.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T08:11:37Z",
+   "reaktion": {
+    "start": 326.57,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "746a2d473e8fd9:NVDA",
+   "ticker": "NVDA",
+   "titel": "Nvidia Aktie: Lutnick soll heute zu China-Chips ran",
+   "titel_original": "Nvidia Aktie: Lutnick soll heute zu China-Chips ran",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTHZyMUpfSldEcEkyRGdMeHNwWENQWEdYSXhRempnN1ZSMTVZcW5CX1FZSzVWVmpQVWhSN0NCbEJBOGJtWUljR2JHY29IOXdaVU1kV0cyOWtIUWxXUU5iejVlMEYzaW5INEJRV1BxRE1pamVTdWlMcWRXWUF5eXJLQmFLUzdOY19NNlp2VU9tOEJtV0pSOUM1Z3JNUXJTYUwxa1Y3Ng?oc=5",
+   "quelle": "Börse Express",
+   "zeit": "2026-12-17T07:49:08Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "china",
+    "exportverbot",
+    "jensen-huang",
+    "nvidia-datacenter"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 4,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Politik",
+   "zusammenfassung": "US-Handelsminister Lutnick soll heute zu den Regeln für Chip-Exporte nach China Stellung nehmen. Der Ausgang ist unklar und kann Exportbeschränkungen für Nvidia-Chips betreffen.",
+   "wirkung": "China ist ein wichtiger Markt, und verschärfte Exportregeln könnten Umsatz kosten. Eine Lockerung wäre positiv, der Ausgang ist aber offen, daher erhöhte Schwankungsgefahr am Tag der Anhörung.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -4.0,
+    2.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T08:11:47Z",
+   "reaktion": {
+    "start": 123.28,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "b404adb90c0a8e:NBIS",
+   "ticker": "NBIS",
+   "titel": "CoreWeave-Aktie über 20-Tage-Linie",
+   "titel_original": "CoreWeave-Aktie über 20-Tage-Linie",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNV0VaT3NrTGVVOWVKdm1JQXVVVTBxMjJ2ZVR6eFRUVW9kYjVreFI2NVh2VmZXdTJvSE52cTk0ZFpDc0VpNFRpbFE0bWtmRmhIRjhjTTUydVA0bTRZQTdZTjZveXJjeV9jOV83Y0VrS3J3RDlqX1hfWkJLZTAtZDVQbGoxVUw?oc=5",
+   "quelle": "boerse.de",
+   "zeit": "2026-12-17T07:47:00Z",
+   "via": "coreweave",
+   "via_name": "CoreWeave",
+   "knoten": [
+    "coreweave"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Die Aktie von CoreWeave notiert über ihrer 20-Tage-Linie. Es handelt sich um eine rein technische Kursmeldung ohne neue Unternehmensinformation.",
+   "wirkung": "CoreWeave ist ein direkter Konkurrent von Nebius, eine technische Kursmarke zeigt aber nur Stimmung im Sektor. Sie liefert keinen Hinweis auf neue Geschäfte, bleibt daher ohne eigenständige Kurswirkung für Nebius.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T08:11:56Z",
+   "reaktion": {
+    "start": 93.4,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "9b715dde8cc1bf:AAPL",
+   "ticker": "AAPL",
+   "titel": "UBS DailyTrader: Apple - November-Tief getestet",
+   "titel_original": "UBS DailyTrader: Apple - November-Tief getestet",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQlVfdnFYbmhfZE40RmVtTDhXdUx3YzdWTnpVNGhibjBtblRRTUxJeEJ6aWMySW9abWI4WENpQW14MlZ0UjY3TnFrbll5QTFSVHRKRG45YTVKZ1BQczBBRXhyQ3dERmFjVmNyZmVvSVdpNFBGYlhvaW5MOU9FNU5pRWdRRjdsazFwcTNyVjFza2tJX2dRcXNOeDdOSWI3ZXMxLTNYVW9uMDFWVHJ2?oc=5",
+   "quelle": "Der Aktionär",
+   "zeit": "2026-12-17T07:46:49Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Die Apple-Aktie hat ihr Tief vom November erneut getestet, laut einer Einschätzung der UBS im Tagesbericht. Es handelt sich um eine technische Momentaufnahme.",
+   "wirkung": "Ein erneuter Test eines Tiefs kann kurzfristig Verkaufsdruck oder Unsicherheit signalisieren, muss aber nicht zu einem Trendbruch führen. Die Aussagekraft einer solchen Momentaufnahme ist begrenzt.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -3.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T08:11:37Z",
+   "reaktion": {
+    "start": 326.57,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "ce6d0ffec15b42:AAPL",
+   "ticker": "AAPL",
+   "titel": "Samsung, TSMC announce Texas chip factory investments",
+   "titel_original": "Samsung, TSMC announce Texas chip factory investments",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1HdFdpck5Udk4yTWxqemNRY2dObk5IVnRQSFBpalVUbi16dHhObUxVZ2hERW5EVzhKRkxHZ2hKVWFmeEo2LW9Rb2VUMDlYV0xHUmtKQjRuMm9TUm1kUXMzaU9aMXdQMjUwMmpHb1lMaVVDYnhNWnRIUVZ3?oc=5",
+   "quelle": "qz.com",
+   "zeit": "2026-12-17T07:33:04Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "iphone",
+    "mac",
+    "samsung",
+    "tsmc"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Kapital",
+   "zusammenfassung": "Samsung und TSMC kündigen Investitionen in Chipfabriken in Texas an. TSMC ist Hauptfertiger der A- und M-Chips für Apple.",
+   "wirkung": "Mehr US-Fertigungskapazität bei TSMC kann die Abhängigkeit von Taiwan und Lieferrisiken mittelfristig verringern, was für Apple positiv wäre. Der Effekt auf den Kurs ist aber gering und zeitlich weit entfernt.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T08:11:37Z",
+   "reaktion": {
+    "start": 326.57,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "50a1c2f638259c:AAPL",
+   "ticker": "AAPL",
+   "titel": "SK Hynix schließt sich TSMC und ASML bei 12-Zoll-EUV-Masken an",
+   "titel_original": "SK Hynix joins TSMC, ASML push for 12-inch EUV masks",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbUo4TDJpdmJFNE9TcE9mZnA1eTlyTHdWSUJIeGNCOEZRcXhOMWlfOHg3anZHdG1qcWR0emdGaTFLcGdJemVIR1k1cG5lMHBqSU5tUUxOdWVtVWlnLXBqdUhRblM5TnloMnVTb2x3YWhMNkN6Nk9aTVIxZnNRZmgyNXpGQ2FjZHVy?oc=5",
+   "quelle": "digitimes",
+   "zeit": "2026-12-17T07:31:48Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "tsmc"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "langfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "SK Hynix arbeitet mit TSMC und ASML an der Entwicklung von 12-Zoll-EUV-Masken für die Chipfertigung. Es handelt sich um eine technische Kooperation in der Halbleiterindustrie.",
+   "wirkung": "Für Apple ist die Meldung nur indirekt relevant, da sie die Halbleiterlieferkette betrifft, aber keine unmittelbaren Auswirkungen auf Produkte oder Kurs hat. Die Wirkung ist langfristig und schwer abzuschätzen.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T08:11:37Z",
+   "reaktion": {
+    "start": 326.57,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "9178e4b3ca7fbe:IONQ",
+   "ticker": "IONQ",
+   "titel": "IBM-Entlassungen: 230 Stellen in zwei Bereichen gestrichen",
+   "titel_original": "IBM Layoffs: 230 Jobs Cut Across Two Divisions; Who Is Affected And What Will Employees Receive?",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQYUtaakxPV3FJSUc4RW5meG0yY1VybExqWmdySlBNUEdZay04SmU4aDBEZUU0Zi1PMXdSTEpxc0JPV2tFTW9FcG9PY0RQRzFiaXd6OUVjVm9MWDRWVnVDbEhSRXBxMWVZcVpOTkFxV3UzWDh4Z2Y4Z05NQXBCRlFxU041aTA3TkZJaHdnTndVWDVZa1ZXdDU4X3JZNl9BOHp5eEFPdk1MNnJfRUp1cncxYUF2Z1phdkZ5OTVheXZfRHBxRzd3aUF6YnI1SXZDb2pQZS1JatIB3AFBVV95cUxNZzBuSWgwQ2YzUlF2bl9vY0c3MFd0d1kxSE5MQlktWlhiX0U4X0lBTWxBX29HaGNJLUFKZEwzdF9kX2J6WDRBdlpYS1ZBSUluSmc3NUEtc1haYnJzY3pEMTZIMkdQdFY1Vmp5SlVLdDIxcGFYQ3RZQ0hYNFRLRXZTdHlJcG55OUFrTk9UazE4UERyQmYxMVRWZWxvLUk5RFBZdWk0WDBZYnVtdndfT0FxWmNrN3Voblp4TVdpRzNOODRLSU95R3IyUGFyOTAtQmRSclJKb0J4Y0hXZlc3?oc=5",
+   "quelle": "NDTV Profit",
+   "zeit": "2026-12-17T07:30:56Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm",
+    "quanten-thema"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Management",
+   "zusammenfassung": "IBM streicht laut Bericht 230 Stellen in zwei Abteilungen. Der Umbau wird mit einer Verlagerung hin zu KI und Indien begründet.",
+   "wirkung": "Für IonQ direkt kaum relevant. Ein Stellenabbau beim Konkurrenten IBM zeigt eher Umbau im Konzern als Schwäche im Quantenbereich; ein Effekt auf den IonQ-Kurs ist unwahrscheinlich.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T08:12:06Z",
+   "reaktion": {
+    "start": 29.97,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "9178e4b3ca7fbe:RGTI",
+   "ticker": "RGTI",
+   "titel": "IBM-Entlassungen: 230 Stellen in zwei Bereichen gestrichen",
+   "titel_original": "IBM Layoffs: 230 Jobs Cut Across Two Divisions; Who Is Affected And What Will Employees Receive?",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQYUtaakxPV3FJSUc4RW5meG0yY1VybExqWmdySlBNUEdZay04SmU4aDBEZUU0Zi1PMXdSTEpxc0JPV2tFTW9FcG9PY0RQRzFiaXd6OUVjVm9MWDRWVnVDbEhSRXBxMWVZcVpOTkFxV3UzWDh4Z2Y4Z05NQXBCRlFxU041aTA3TkZJaHdnTndVWDVZa1ZXdDU4X3JZNl9BOHp5eEFPdk1MNnJfRUp1cncxYUF2Z1phdkZ5OTVheXZfRHBxRzd3aUF6YnI1SXZDb2pQZS1JatIB3AFBVV95cUxNZzBuSWgwQ2YzUlF2bl9vY0c3MFd0d1kxSE5MQlktWlhiX0U4X0lBTWxBX29HaGNJLUFKZEwzdF9kX2J6WDRBdlpYS1ZBSUluSmc3NUEtc1haYnJzY3pEMTZIMkdQdFY1Vmp5SlVLdDIxcGFYQ3RZQ0hYNFRLRXZTdHlJcG55OUFrTk9UazE4UERyQmYxMVRWZWxvLUk5RFBZdWk0WDBZYnVtdndfT0FxWmNrN3Voblp4TVdpRzNOODRLSU95R3IyUGFyOTAtQmRSclJKb0J4Y0hXZlc3?oc=5",
+   "quelle": "NDTV Profit",
+   "zeit": "2026-12-17T07:30:56Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Management",
+   "zusammenfassung": "IBM streicht 230 Stellen in zwei Geschäftsbereichen. Betroffen sind Mitarbeiter, die Abfindungen erhalten sollen.",
+   "wirkung": "Stellenabbau bei IBM kann als Effizienzmaßnahme gelesen werden, was den Konkurrenten IBM indirekt stärken könnte. Der Effekt auf Rigetti dürfte aber gering sein, da es um einen kleinen Teil der Belegschaft geht.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T08:12:26Z",
+   "reaktion": {
+    "start": 10.42,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "734a9ebc1b0abc:AAPL",
+   "ticker": "AAPL",
+   "titel": "Samsung investiert 133 Milliarden Dollar in Texas-Chipausbau, während TSMC und Tesla den Wettbewerb verschärfen",
+   "titel_original": "Samsung commits $133 billion to Texas chip expansion as TSMC, Tesla ramp up competition",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQM0MwTkxLclVlRXFWeDhQWlQ2UVR2OGlnWW52VDNhZGtzckVWT0NEellUeHlNWXVnUEQ1dVRfYzhIYm1ROFd2MHBSSHBmVnNybE05aERvWmZKSFJoX2RTT1dCZWJXOWlPa2FQWVhOOUpnTmt2NXlhaUpMOGJiUXV0SDV1OFB3YzF1b1p0TENFSi1heVNTa2NNdkFzRWtzTHR1dG9JRzAyTFlkbkFxT25VLU03bnBMZlpiWEo4TUhxUHZzSnloVUtMWFdsQ2l1Zkc5WXJNWg?oc=5",
+   "quelle": "Korea JoongAng Daily",
+   "zeit": "2026-12-17T07:30:16Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "samsung",
+    "tsmc"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Konkurrenz",
+   "zusammenfassung": "Samsung kündigt eine Investition von 133 Milliarden Dollar in den Chipausbau in Texas an. Die Meldung betont den wachsenden Wettbewerb in der Chipfertigung.",
+   "wirkung": "Mehr Konkurrenz im Chipbereich kann Preisdruck bei Zulieferern erzeugen, was für Apple eher günstig ist, und stärkt zugleich die Alternativen für Apple-Lieferanten. Der Kurseffekt bleibt insgesamt gering und mittelfristig.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T08:11:37Z",
+   "reaktion": {
+    "start": 326.57,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "6fd95ac7f55485:AAPL",
+   "ticker": "AAPL",
+   "titel": "TSMC erwartet 34-fache Steigerung der HBM-Bandbreite pro System im Package",
+   "titel_original": "TSMC erwartet 34-fache Steigerung der HBM-Bandbreite pro System im Package",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSW5aN1hpSi1KZ0xRdTlIU3ktT1V4S2pPT1hQT2wwREs2NFdBQkNIcU5sOFdUbEtpWDVXcDU2dlB6QlUzeTF6NjNQSU1rNHF3aUtNTGtFLVdZUVU5Njk0UFh4dG9lZ010LTZWaFA1R0NWQVkwSVhDT3E1NFFtdGQ3RW9seXJEU2xNUEYzc0xuMllpemNZdFQ4akhCOXpWRmhYWTRwdWZqY1pkRXJJQlpZag?oc=5",
+   "quelle": "Foro3D",
+   "zeit": "2026-12-17T07:27:29Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "apple-intelligence",
+    "mac",
+    "tsmc"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "langfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "TSMC erwartet eine stark steigende Speicherbandbreite pro System im Package durch HBM-Technik. Es handelt sich um eine Prognose für künftige Chiparchitekturen.",
+   "wirkung": "Steigende Speicherbandbreite kann künftige KI- und Chipprodukte von Apple leistungsfähiger machen und unterstützt die Nachfrage nach fortschrittlicher Fertigung bei TSMC. Die Aussage ist langfristig und eher technisch als kursrelevant.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T08:11:37Z",
+   "reaktion": {
+    "start": 326.57,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "da8ecf1f26ad61:RGTI",
+   "ticker": "RGTI",
+   "titel": "Rigetti Computing-Aktie über 50-Tage-Linie",
+   "titel_original": "Rigetti Computing-Aktie über 50-Tage-Linie",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMXNMWmNOTGU3LXpfLXFhY0d1cTJVNndrQmdQWGFBMzY0YktjMTVWWUtTbldidnNqWXhJTHJ1RkZmRDNqWEF4bk1pRnhxNWZHZWRKWW9jTzhReU5jMUJlS1ZkZVlSMkoyTGVTQU01MmtsSUdQWGNZWWpncWhGS1JLbUoxOEtNcVlxRVc3SVFJOA?oc=5",
+   "quelle": "boerse.de",
+   "zeit": "2026-12-17T07:25:00Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "rigetti-chips"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Die Rigetti-Aktie notiert über ihrem 50-Tage-Durchschnitt. Das ist eine rein technische Marktbeobachtung.",
+   "wirkung": "Technische Signale wie der Durchschnittsbruch werden von manchen Anlegern beachtet und können kurzfristig Kaufinteresse auslösen. Die Aussagekraft ist aber gering und kann schnell wieder drehen.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -2.0,
+    2.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T08:12:26Z",
+   "reaktion": {
+    "start": 10.42,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "de61a293dffca8:QBTS",
+   "ticker": "QBTS",
+   "titel": "D-Wave Quantum Inc. (QBTS) – Wie denken Analysten über die Aktie?",
+   "titel_original": "D-Wave Quantum Inc. (QBTS) - What Are Researchers Thinking About This Stock?",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNYmxDVjF3bU9PbTFEVWhRNzZQd1N3RFRjbXFrOGlZekRNZGpIOE5wcXg2aWYtRHlzLTM1eGQ3S25jNGpoNHlxLUpjRjF5LV90N2sxNUJPLU1rN1lDeXZWMlYxTmhRMVVRb2s2R29UcTF4cExXVkVScS1wRUhTWXJiWUx3d3NKUVNDNGxaY0c3SWhacmFyQkZtN1lIZEcwUW1qcVdZNFg4TVRQTzVOaVRIRzNoOXNiMmkxSGIyaG5sQjlYLURMSmtZRk1kZ0JscGc?oc=5",
+   "quelle": "MarketBeat",
+   "zeit": "2026-12-17T07:24:30Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "annealing",
+    "quanten-thema"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "MarketBeat berichtet über Einschätzungen von Research-Häusern zur D-Wave-Aktie. Es handelt sich um eine allgemeine Übersicht ohne neue Fakten zum Geschäft.",
+   "wirkung": "Solche Übersichten haben meist nur geringen Kurseinfluss, da sie vorhandene Einschätzungen zusammenfassen. Sie können Stimmung erzeugen, sind aber schwer von bekannten Analystenmeinungen zu trennen.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -1.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T08:12:16Z",
+   "reaktion": {
+    "start": 8.69,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "6a9f2274471658:IONQ",
+   "ticker": "IONQ",
+   "titel": "IBM-Entlassungen 2026: 230 Mitarbeiter verlieren Jobs, Fokus verschiebt sich auf KI und Indien",
+   "titel_original": "IBM Layoffs 2026: 230 Employees Lose Jobs As Company Shifts Focus To AI And India; How Will It Affect The Indian Job Market?",
+   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOY2hEdjFndXk2MU02WTl2a2xheUItMGpUTmRjZUF5M2R6cVgxWkZUVVRITWpxRllNQnNqdjNsQ3V1NDNVNHk2UWVLZHg4Q2JDZWpmbWdlQzhRbHZ6ek9RekFtb2R0c1E5dGF5dGxrWGFJcWUxMjhWZ2Y4QkVnY0xYWk83cE5lOWZzSmFkR3JIMnpvclVHeUZ4amxnanZWZmxqZlo4OFdHc2Y4MWJMN2RMNExualFvUF95dWI5VzZqT293S19BZ3NPNTVhdHVvQ21XRGtVb2JFWnR5ankyYmh3aWJlenB4UFhhYTFRakd6RjZkOXZya0J6ekg1NE9kQUZZOW91c0hGMkx1XzTSAZICQVVfeXFMUGJHdjduSUtqS0lDbTJNb001QWQyeGZ3eDlpWDMyN25EMG9ocjlhNHo1blpxZnlJMGJaTmx3akNwODRBRU9OSk9yTzIxX0VLN2Q3LW52YXo2a0VMaWlDVWl3ZTF6ZlJIaVR0ZmxrMWhMb001NkxrX0FLeU5CX21fU093aF9FeFNsZTNKNnI1SS10SEhIYk5KT0FyM2xibEFMUTV2bDBnaXV1eFVJTkJZZlNYcXZ3QktzYmVsbEpsZWUxZEJwc1R0eVFhU0NWUVRwNzZJQXF6a1ZiSDNrTEQwMkJkSE1GcWMzWkpBUTM4QWRxM3R2eHNvbXhhdC1nVHBvNFBlTERpUVJxeWNwLU90eFBQZw?oc=5",
+   "quelle": "Jagran Josh",
+   "zeit": "2026-12-17T07:24:02Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Management",
+   "zusammenfassung": "Derselbe Stellenabbau bei IBM mit 230 Betroffenen wird erneut berichtet. Die Verlagerung von Arbeit nach Indien und der KI-Fokus stehen im Vordergrund.",
+   "wirkung": "Keine erkennbare Wirkung auf IonQ. Es handelt sich um eine Wiederholung einer bekannten Nachricht über den Konkurrenten IBM.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T08:12:06Z",
+   "reaktion": {
+    "start": 29.97,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "3e21577ae166b4:AAPL",
+   "ticker": "AAPL",
+   "titel": "Apple Aktie: Erste Mac minis rollen aus Houston",
+   "titel_original": "Apple Aktie: Erste Mac minis rollen aus Houston",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQTc5dXBwTkRmaDBBaEtMRWY4UG1qQmhYLVc5SGgzc1R4a24ySDlhem1wOURzZjJKdXlxNXZheTBvaktGRFpiNHNjVXJ2d1pYN1BzNkJhSGVCcDE2RG9taldPQ3M2OWNxN2o5a056bUFsX2tZdFFmdndBRnd1Ul9ZeW0tUHRBUWdCQlE?oc=5",
+   "quelle": "Börse Global",
+   "zeit": "2026-12-17T07:23:20Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "china",
+    "mac",
+    "zoelle"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "Die ersten Mac minis werden in Houston produziert und ausgeliefert. Die Meldung betrifft eine Produktionsverlagerung in die USA.",
+   "wirkung": "Eine US-Produktion kann Zollrisiken und den Handelsstreit mit China abfedern und ist politisch willkommen. Der Umsatzeffekt bei einem kleinen Produkt wie dem Mac mini ist aber gering.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T08:11:37Z",
+   "reaktion": {
+    "start": 326.57,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "8e3ded2ea2ceaf:AAPL",
+   "ticker": "AAPL",
+   "titel": "Micron-Aktie: 8,5-Milliarden-Dollar-Deal mit Apple vor den Zahlen",
+   "titel_original": "Micron-Aktie: 8,5-Milliarden-Dollar-Deal mit Apple vor den Zahlen",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNN2dZemxmdWZGWHo2Ry0ycnJoQlVQZzYtLXZOc1FSLW5LZmxSY3JaMmF2aHBCblg5dXl2ZjhTOW52SEZpTHJpTEYwSVdvNG1MZWc4LXNGaGRkUXFUYXZITmJkSXZReGtRX2x4OTctT1lOdGROVkJMSy1UQ1kxTDRYRDEweFpGZjF4R2NNZTJfWHZpTDJZa3ZVZFJraXB6LVVobkVJc3pXWl9fQ2o4RGdKdlFTcXRoSmp1TUhFZWVXSnNsV0EtRndSdlBiR1NDV0kyZ0JYbDVBZUo?oc=5",
+   "quelle": "Der Aktionär",
+   "zeit": "2026-12-17T07:13:34Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "apple-services",
+    "iphone",
+    "mac"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Auftrag",
+   "zusammenfassung": "Vor den anstehenden Zahlen von Micron wird der 8,5-Milliarden-Dollar-Deal mit Apple thematisiert. Es handelt sich um eine Vorschau auf die Micron-Berichterstattung.",
+   "wirkung": "Der Deal ist für Apple eine mögliche Absicherung der Speicherversorgung, bleibt aber für den Apple-Kurs ein Nebenthema. Die Wirkung hängt stark von den Micron-Zahlen und den Vertragsdetails ab.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T08:11:37Z",
+   "reaktion": {
+    "start": 326.57,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "16aefe37eb288f:IONQ",
+   "ticker": "IONQ",
+   "titel": "IBM entlässt 230 Mitarbeiter in 10-Minuten-Meeting, Arbeit soll nach Indien wandern",
+   "titel_original": "IBM fires 230 employees in 10-minute meeting, work reportedly moving to India",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPQkIxN2lzMjdFT2Q2eEo5eEk3Q25ZRm5YYzlJVno3N0NOTWlkMHFQd1ktZEQ3OWhQQ2lDZy1fcV8tUG5CNkpCWG9UZjlVRWc4NDN4Y0x4Q1UxWHJUY3FyaUhQUTZlOURrVFdVU3B2dHJUVmlTYkFEeTVXNlJYeGRmUTRZcDFpc1ZsdnFtMG93UFpKUGdaQkVmWWw1dVYwZGxnLXlqbVNVZlJqbVJfZjloWlBPdExFSGdONUlTT3FlZkNOWmJtVWMzZlJOb003ZExOMGNv0gHYAUFVX3lxTE8yeXBpRFJRdUJqWW8xWXZmeU5PcllycEFaV0ZGSHBVSDhLVzlrNVB3NXBET1pHOXZNR2FUWEhORjJtcWMwOGg0dzQxNEVSNnJ4R0E4bms0SG8zcEt0a1ZpMnl4a25qWVM2dnMyZTJrbGt5dVdLZzI3VlNYQ3czdTdVZlVrbTVDYW1JUTk3VUtTZHRjaXh6SkJTbEZpNDRXSHFURUZJbjJlWnZhd1dZYk1XSlprZEY4QjVsZGJZcmladHlsWkVPY00tZFNpek4xM0tOMzhRc2tudA?oc=5",
+   "quelle": "India Today",
+   "zeit": "2026-12-17T06:46:20Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Management",
+   "zusammenfassung": "IBM soll 230 Mitarbeiter in einem kurzen Online-Meeting entlassen haben, die Arbeit wandert offenbar nach Indien. Es handelt sich um eine Wiederholung der Entlassungsmeldung.",
+   "wirkung": "Für den IonQ-Kurs ohne erkennbare Bedeutung. Die Meldung betrifft nur die Personalpolitik des Konkurrenten IBM.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T08:12:06Z",
+   "reaktion": {
+    "start": 29.97,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "a85f5685cdd213:IONQ",
+   "ticker": "IONQ",
+   "titel": "IBM-Entlassungen: 230 Mitarbeiter in Costa Rica betroffen, Teams-Meeting als Kündigungsweg kritisiert",
+   "titel_original": "IBM layoffs: 230 employees lose jobs in Costa Rica, staff claim they were fired during 10-minute Teams...",
+   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOS1lKU0kxVUF1OV93dFA2VjZ2SlR5cW1YdnJfaDQydUpQa1NlY1BNbmNhcEt6WFhwVHVjZWdSd3QydWlKc09wQjY0WlpxalI2dEtLNjRSd2JCZFJJZGk5bmkzelJGcm80Ti0tc2NtV1RuUk56bW5ueFZESmxsUUFJS241eFB2VThtYjFYR1dpU3ZIVTBPWGpLVkZGMkgwa243NjJCRm1mT2dFcW9aTEtyZEdFdGwxSzcwbDJTUWZvUVpPYVZGWS1XQlFZWlowWi1xWDV6MUVJVTF3eVYtVDE5c3pBekR5cExiNnd2MUxpMlZvWG82YUtyNXk0akdFbU9JUWfSAYcCQVVfeXFMTVVIVjVfUmNUamY4NENEOWljVzEwekJxakh3RXo0ellZbkNGYXlyVlJiTGpqTkFZcnF4SVp3RWMzY01VQWpDV0dTcWlFX0pXdU1ibGhBQUpZNTJuM1hHbmszc3NHNmNXTGlPN004VERTQUtNSjNDMlZmRjdwbExtcmZXaGtZaV83VkdJVVJRVHN6TlNMb2RGQ0plWllQWlVGRHh3XzltMllSMzRPVzJCd2FRRFBOeVppTEp1ME9ITFJBd1gxRXRoWjNCOS0xcHpCWkdkU19VTkdOX19rLXM5Y0UxenZ5a2FVWWV4QTBKLTlBbDNzeWVmTkNQVi04dHByU1JoVTN4dk0?oc=5",
+   "quelle": "Moneycontrol.com",
+   "zeit": "2026-12-17T06:30:53Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Management",
+   "zusammenfassung": "Mitarbeiter in Costa Rica berichten, sie seien in einem zehnminütigen Teams-Meeting gekündigt worden. Es geht um 230 Stellen beim Konkurrenten IBM.",
+   "wirkung": "Ohne Einfluss auf IonQ. Der Vorgang ist arbeitsrechtlich und betrifft den Konkurrenten IBM, nicht das Quantengeschäft von IonQ.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T08:12:06Z",
+   "reaktion": {
+    "start": 29.97,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "d388fd782ed98f:IONQ",
+   "ticker": "IONQ",
+   "titel": "IBM-Entlassungen 2026: 230 Stellen trotz H-1B-Unsicherheit abgebaut",
+   "titel_original": "IBM layoffs 2026: Amid H-1B uncertainty, 230 employees laid off in 10-minute Teams meeting",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNV1FpMllaU040aDNsc0lwNE53NTR4YV9CQzdiX3dlNTk5bGhpVUxhcWc2Tm9XT3RLa2d1UGRXbzduQlI3S2Z5RzNOY3hFU1BqbTdVaC1CLThWUERwM1RwTGhEOGVsdG9FbGc5UUpZOTVhdVo0T2hoMFQ4cFNyanlxR2VEcW5qZk1ET2R3a0p5QnVLaVBIejVTc25oS1pvanhuandxZG1ndVE1SFM1VTJIb3lKM2RGSnphUnRXTVhXNlBaUmlRQTNxN0dPMWtQcFV4bmFsNnF6cjRCekdReXY5ZWhDMkRFNUpq0gHuAUFVX3lxTE5tR01Kb3luUVI3OElhNXV5YTUySUFIQWcwNnZUNjlXeUtzOXA5emV3d1NVaUxnR2QwN0RzRDBOMEl5d3VNTjRTRXFpLWlFVW82U1V4OXZqNTRrQnMzaEMwM1l3YXJKcC03Z2RMU1ZmWWJhTGk1dEZKdG9kakhuSG1ZYzhhbGhUNlBCWGlUN2FUTElRY3h1NFJrNlBLWWxIQVh1VW8wbWEzMjRPUFNzaTJsZnY3SjR6ODlQNnc0OWZ1dDhMb2hSdlZXdVo1Z0pGTm5MWl9ZM2NGRWY4WTNaNTZfR2JlRFNEVXgwdnQtWHc?oc=5",
+   "quelle": "Business Today",
+   "zeit": "2026-12-17T06:29:36Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Management",
+   "zusammenfassung": "Die Meldung nennt die Entlassung von 230 Mitarbeitern in einem Teams-Meeting im Kontext der unsicheren US-Visapolitik (H-1B). Es ist eine weitere Berichterstattung über denselben Vorgang.",
+   "wirkung": "Keine direkte Wirkung auf IonQ. Der Bezug zur H-1B-Politik ist eher ein Thema für den Arbeitsmarkt als für den Quantencomputing-Sektor.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T08:12:06Z",
+   "reaktion": {
+    "start": 29.97,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "915306e7b3fa68:IONQ",
+   "ticker": "IONQ",
+   "titel": "IBMs globale Personalumstellung: 230 Stellen in Costa Rica gestrichen, Indien als Schlüsselstandort",
+   "titel_original": "IBM's global workforce reshuffle: 230 jobs cut in Costa Rica; India emerges as key destination amid US vis",
+   "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQckdPUXRnR19BNW1ydGVIamR1UHR2eWRXYmZPcTZjV3dVYUJOYkZZaG50RlBoWHpJZHp1ZW5FRm85bGhuNTVLb1d4dEVqUXI3TjBtOFJEU195RjA2N1RxVEZ3bUlrZXlZbXZ5SlhWM0ZGWHpDWGZvRnN2U0lpdWdaRjltdlBHbGJ5aEpYajNON1R2ejYxTklacVRRMVdLM242RkVpdUVyVG1NYXVGX3RMN2JKWU9XRjJsMWx5Z3VQZ2Z6eFJIV2xzX1hQSno0SktqME5TaUVXanhkQUVYbFpGcUt3b2Y4TUU2SzEtOEV3WkV4QU9mQzZrNmctYWFLejVyZ29VWWM1aFRVVmFPVWM0SlI0dGzSAZoCQVVfeXFMTlI1WFdYUzN1VmdONDhJdFB3V09sZXlmYTdkaTBET1lUMVB4YXJHQnpGUlFVaUs1aHJuV01hdUFqRF9OZXUyOXFHcTdKeUFtVzFOT1RJRm1jTTFaNmV5amlVM1JENXNGd0NqN080TWJvT0x5REJOWk5NM3BTa3hkVE10WS1tVTFmeXI4Ynp6UjZUTlk5NFoyNVA2ellmWkNyZVViZXh5ektsdDUtb1JXYy0yMUl0M2QzWWdPQkRDaGx6ZVFlODg4M3JnUVdKU1A5c0ZacEMtOXBFbnc4Vnk4dUxOSVltWVRtM0V5bnhzZU9McGh4NEhXX3NqWXZya0tScHVTSndZelRnckktMEViWGdnOHVwOFM3cl9n?oc=5",
+   "quelle": "The Economic Times",
+   "zeit": "2026-12-17T06:24:01Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Management",
+   "zusammenfassung": "IBM verlagert laut Bericht Arbeit aus Costa Rica und baut dort 230 Stellen ab, während Indien an Bedeutung gewinnt. Die Verlagerung steht im Zusammenhang mit US-Visa-Fragen.",
+   "wirkung": "Für den IonQ-Kurs praktisch ohne Relevanz. Die Meldung betrifft die Standortpolitik des Konkurrenten IBM und nicht die Quantentechnologie.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T08:12:06Z",
+   "reaktion": {
+    "start": 29.97,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "1668c5d8ec7af9:IONQ",
+   "ticker": "IONQ",
+   "titel": "IBM warnt: KI-Einführung könnte 2027 schneller voranschreiten als Sicherheit und Governance",
+   "titel_original": "IBM warns AI adoption may outpace security, governance in 2027",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUlFfSzFOQVBuRzhEZU1WQXFvdjVMUUhWU3ZaY3B2TUk3T2F3OVdrZ2VEZl8yUk8yTHltRmpZVms0cEtQRHZIOXJ0bm1CVWd6R2JqSktUNktteFVTZksyaVh5N2ZwclF1UkpoU0ZfNU1HM3RvX3U4ckF2amFnaV9pYkNBa1ZnOHRxcmJLVXJUUmk5WTRXeDFtdzl3?oc=5",
+   "quelle": "Newsbytes.PH",
+   "zeit": "2026-12-17T06:12:07Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm",
+    "pqc"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "langfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "IBM warnt laut Bericht, dass die Verbreitung von KI im Jahr 2027 die Absicherung und Regulierung überholen könnte. Die Aussage ist allgemein gehalten.",
+   "wirkung": "Geringe Relevanz für IonQ. Die Warnung betrifft KI-Sicherheit allgemein; eine indirekte Verbindung zum Thema Verschlüsselungsrisiken (PQC) besteht nur lose.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T08:12:06Z",
+   "reaktion": {
+    "start": 29.97,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
   {
    "key": "980f5fde01150e:NVDA",
    "ticker": "NVDA",
@@ -31,7 +768,8 @@
    "gefunden": "2026-12-17T01:48:34Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -64,7 +802,8 @@
    "gefunden": "2026-12-17T01:48:34Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -98,7 +837,8 @@
    "gefunden": "2026-12-17T01:48:22Z",
    "reaktion": {
     "start": 326.57,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -130,7 +870,8 @@
    "gefunden": "2026-12-17T01:48:34Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -163,7 +904,8 @@
    "gefunden": "2026-12-17T01:48:34Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -196,7 +938,8 @@
    "gefunden": "2026-12-17T01:48:34Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -229,7 +972,8 @@
    "gefunden": "2026-12-17T01:48:34Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -263,7 +1007,8 @@
    "gefunden": "2026-12-17T01:48:34Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -295,7 +1040,8 @@
    "gefunden": "2026-12-17T01:48:22Z",
    "reaktion": {
     "start": 326.57,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -328,7 +1074,8 @@
    "gefunden": "2026-12-17T01:48:22Z",
    "reaktion": {
     "start": 326.57,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -359,7 +1106,8 @@
    "gefunden": "2026-12-17T01:48:22Z",
    "reaktion": {
     "start": 326.57,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -5654,6 +6402,116 @@
     "1h": 1.42,
     "1d": 1.3,
     "seit": -2.05
+   }
+  },
+  {
+   "key": "79050a4cd5206a:MP",
+   "ticker": "MP",
+   "titel": "MP Materials ist der eigentliche Verlierer, wenn der Kongress Trumps Staatsbeteiligungen einschränkt",
+   "titel_original": "MP Materials Is the Real Loser if Congress Curbs Trump’s Government Equity Stakes",
+   "link": "https://www.tikr.com/blog/mp-materials-is-the-real-loser-if-congress-curbs-trumps-government-equity-stakes?ref=yahoofinance&tlnk=yf-261211-4qg426rm&.tsrc=rss",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-11T21:17:36Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "mp-magnete",
+    "ndpr",
+    "pentagon",
+    "staatsfoerderung"
+   ],
+   "stimmung": -2,
+   "wichtigkeit": 4,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Politik",
+   "zusammenfassung": "Sowohl die Haus- als auch die Senatsfassung des 1,15 Billionen Dollar schweren Verteidigungshaushalts begrenzen die Möglichkeit des Pentagons, Unternehmensanteile zu übernehmen. Es wäre der erste große Widerstand des Kongresses gegen die Staatsbeteiligungen der Trump-Regierung.",
+   "wirkung": "Das Pentagon ist Großaktionär und Hauptkunde von MP Materials; ein eingeschränkter Spielraum für Staatsbeteiligungen könnte den Rückhalt und die Attraktivität der Staatsunterstützung schwächen und den Kurs belasten. Das Ausmaß ist unsicher, da die Gesetzgebung noch nicht final ist.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -6.0,
+    -1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T08:12:32Z",
+   "reaktion": {
+    "start": 35.21,
+    "1h": -2.17,
+    "1d": -2.17,
+    "seit": -7.64
+   }
+  },
+  {
+   "key": "993ea91431f4e6:MP",
+   "ticker": "MP",
+   "titel": "MP Materials verliert in einer Woche 13 %, Finanzvorstand sieht keine schnelle Erholung",
+   "titel_original": "MP Materials Sinks 13% in a Week, but Buyers Are “Never Putting Humpty Dumpty Back Together,” Says Its CFO",
+   "link": "https://www.tikr.com/blog/mp-materials-sinks-13-in-a-week-but-buyers-are-never-putting-humpty-dumpty-back-together-says-its-cfo?ref=yahoofinance&tlnk=yf-261211-7gxgfh4v&.tsrc=rss",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-11T04:29:33Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "china",
+    "china-se",
+    "mp-magnete",
+    "ndpr",
+    "pentagon",
+    "pentagon-ausnahmen"
+   ],
+   "stimmung": -2,
+   "wichtigkeit": 4,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Politik",
+   "zusammenfassung": "Die Aktie fiel binnen einer Woche um 13 %, nachdem berichtet wurde, dass Pentagon-Ausnahmen für chinesische Rohstoffe über den 1. Januar hinaus fortgeführt werden. Der CFO äußerte sich skeptisch zu einer schnellen Kurserholung.",
+   "wirkung": "Verlängerte Ausnahmen für chinesische Seltene Erden verringern den Wettbewerbsvorteil von MP Materials als heimischer Anbieter und schwächen die Nachfrage nach seinen Produkten. Der Kursrückgang könnte sich fortsetzen, falls die Ausnahmen bestätigt werden.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    -8.0,
+    -2.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T08:12:32Z",
+   "reaktion": {
+    "start": 36.28,
+    "1h": -1.19,
+    "1d": -5.06,
+    "seit": -10.36
+   }
+  },
+  {
+   "key": "aa85172102456f:MP",
+   "ticker": "MP",
+   "titel": "Ist die MP-Materials-Aktie bei 39 $ ein Kauf?",
+   "titel_original": "Is MP Materials Stock A Buy At $39?",
+   "link": "https://www.trefis.com/stock/mp/articles/633759/is-mp-materials-stock-a-buy-at-39/2026-12-10?.tsrc=rss",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-10T15:56:06Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "china",
+    "mp-magnete",
+    "ndpr",
+    "pentagon"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Ein Analyseartikel bewertet die Aktie bei etwa 39 $ und stellt fest, dass der Kursanstieg nach dem Pentagon-Deal von Juli 2025 weitgehend gehalten hat, während der China-bedingte Sprung verflogen ist. Das Unternehmen wächst schnell, verbrennt aber noch Cash.",
+   "wirkung": "Der Artikel ist eine allgemeine Einordnung ohne neue Fakten und hat daher kaum eigenständigen Kursbezug. Er verdeutlicht die Abhängigkeit des Bewertungsniveaus vom Pentagon-Vertrag, enthält aber keine Kauf- oder Verkaufsempfehlung.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T08:12:32Z",
+   "reaktion": {
+    "start": 37.065,
+    "1h": -1.07,
+    "1d": -4.33,
+    "seit": -12.26
    }
   }
  ]
