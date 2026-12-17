@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-17T23:28:21Z",
+ "stand": "2026-12-17T23:32:31Z",
  "meldungen": [
   {
    "key": "dd4b522b491e1a:AAPL",
@@ -11277,6 +11277,39 @@
    }
   },
   {
+   "key": "360864f7e23448:NVDA",
+   "ticker": "NVDA",
+   "titel": "TSMC-Campus in Texas: 22,6 Mrd. $ Fabrik nahe College Station geplant",
+   "titel_original": "TSMC Texas Campus: $22.6B Fab Site Set Near College Station",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOamgzNkY0SzdTblZqYTVfelVvVWRQcUVmaUJqNmhzZUhVdC04SDZNeWs4djFMUFdIcmlLTTlmY3MzVU9HdHRGYTRnMlZDcUQ0VGZjZXkyWWNDMjE0V0FpakpvX3pjejlFNjZOOXlWMWRlOHRjVEt6UGJnN3ZnU1ZJOGxRcW41NFQwcmdJUGJMb3BhaFVS?oc=5",
+   "quelle": "CRE Daily",
+   "zeit": "2026-12-17T16:11:14Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "nvidia-datacenter",
+    "tsmc"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "langfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "TSMC plant an einem Standort in Texas eine Chipfabrik mit einem Volumen von 22,6 Mrd. Dollar. Das ist ein Ausbau der Fertungskapazitäten in den USA.",
+   "wirkung": "Mehr Fertigungskapazität in den USA kann die Abhängigkeit von Taiwan verringern und die Lieferkette für Nvidia-GPUs stabilisieren. Die Wirkung auf den Kurs ist langfristig und indirekt, Verzögerungen beim Bau sind möglich.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T23:29:52Z",
+   "reaktion": {
+    "start": 135.03,
+    "1h": 0.48,
+    "seit": 2.03
+   }
+  },
+  {
    "key": "e512850d63ae61:NBIS",
    "ticker": "NBIS",
    "titel": "Warum CoreWeave um 14,36 % stieg, obwohl keine Unternehmensmeldung erschien",
@@ -11411,6 +11444,38 @@
     "start": 103.14,
     "seit": -0.78,
     "1h": -0.84
+   }
+  },
+  {
+   "key": "939c92736670e9:NVDA",
+   "ticker": "NVDA",
+   "titel": "Nvidia: Die ehrliche Antwort auf die Frage, die alle stellen",
+   "titel_original": "Nvidia: Die ehrliche Antwort auf die Frage, die alle stellen\"",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUmpqZVc1RHFoWmRka0FzeWxkdGhjTEVKX3Q1S0szYkNjNEVzMGFBc1hnOG1wNVNuXzh2VVNKQUI5U1BneE1iRUlWdExMWC1Yc2F4d1p4M3dpMDZRSlYxQXdYVnY5UWtQNU93NHRER01yd0ZFWXFaa1JmcXhiUnI2dnZfUjRHdklRcGRaNkh3TUVWcFNPUks0cw?oc=5",
+   "quelle": "sharedeals.de",
+   "zeit": "2026-12-17T16:05:22Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "nvidia-datacenter"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Ein Meinungsbeitrag eines Börsenportals beschäftigt sich allgemein mit Nvidia. Er enthält keine neuen Fakten oder Zahlen.",
+   "wirkung": "Meinungsartikel dieser Art bewegen den Kurs in der Regel nicht. Die Aussagekraft ist gering und sollte nicht als Signal verstanden werden.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T23:29:52Z",
+   "reaktion": {
+    "start": 135.03,
+    "1h": 0.48,
+    "seit": 2.03
    }
   },
   {
@@ -11719,6 +11784,39 @@
    }
   },
   {
+   "key": "9c04aa317b06ac:NVDA",
+   "ticker": "NVDA",
+   "titel": "TSMC kauft Grundstück und beginnt Vorbereitungen für Fab in Texas",
+   "titel_original": "TSMC acquires land, starts off-site prep for Texas fab",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE15dG9BZWFra2E5Wk5CMHVUOHFGbmVJUU5rRnhodWV6bU5zRjFPYXBhQ040My1FNXhFMWZfWDUxM3dfbjVJZ3ZucEJDTGowXzNsLWFaMTBHVFBZLWhIVzBzYmdnTW8zTWdHcnltM21pc2RKUkFkOVE?oc=5",
+   "quelle": "Taipei Times",
+   "zeit": "2026-12-17T16:00:00Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "nvidia-datacenter",
+    "tsmc"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "langfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "TSMC hat Land erworben und startet die Vorarbeiten für die Fabrik in Texas. Das Projekt schreitet damit konkret voran.",
+   "wirkung": "Der Fortschritt stützt die Erwartung einer breiteren Fertigungsbasis für Nvidia-Chips außerhalb Asiens. Die Auswirkung auf den Kurs ist langfristig und bereits teilweise bekannt.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T23:29:52Z",
+   "reaktion": {
+    "start": 135.03,
+    "1h": 0.5,
+    "seit": 2.03
+   }
+  },
+  {
    "key": "af0846fd3da00f:RGTI",
    "ticker": "RGTI",
    "titel": "Rigetti steigt um 6 %, da Quantenaktien mit der Chip-Rally mitziehen",
@@ -11817,6 +11915,40 @@
     "start": 326.57,
     "seit": 0.66,
     "1h": 0.74
+   }
+  },
+  {
+   "key": "98dfe8e64c4851:NVDA",
+   "ticker": "NVDA",
+   "titel": "Taiwan Semiconductor Manufacturing-Aktie: TSMC startet Texas-Fab",
+   "titel_original": "Taiwan Semiconductor Manufacturing-Aktie: TSMC startet Texas-Fab",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdDB6TndjWUtIZFRSNUk1TjlCalV0bVhWcUF1ejhPX005eUhKUHo3azRiQXFQdVVBdmMyZFVIWVROTHd6LVlsalRtR3JlTWo4U2J3RnRpMFl3ajdSZjB2ZXRjalFieEFVTFZhN2w1UmNvdkZFMGE3NEF1ck83ODBuQXRBTDFNZzZ0dXVaVzFGSy1LNVVrQ1VTeS1PN2FoWXM5V2pQSWhrNXpoejB1NmZoLWhBQW13MkdiYTh0eU1SdUVCOVBq?oc=5",
+   "quelle": "AD HOC NEWS",
+   "zeit": "2026-12-17T15:56:56Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "exportverbot",
+    "nvidia-datacenter",
+    "tsmc"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "TSMC startet laut Bericht den Bau der Texas-Fabrik. Die Meldung wiederholt im Kern die Texas-Nachrichten vom selben Tag.",
+   "wirkung": "Ein Baustart in den USA kann die Versorgungssicherheit für Nvidia verbessern und Exportrisiken etwas mindern. Der Effekt auf den Kurs bleibt gering, da Produktion erst später anläuft.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T23:29:52Z",
+   "reaktion": {
+    "start": 134.145,
+    "1h": 1.16,
+    "seit": 2.7
    }
   },
   {
@@ -27758,7 +27890,8 @@
    "reaktion": {
     "start": 326.49,
     "1h": -0.01,
-    "seit": 0.69
+    "seit": 0.69,
+    "1d": null
    }
   },
   {
@@ -33298,6 +33431,41 @@
    }
   },
   {
+   "key": "c530e978c847a7:NBIS",
+   "ticker": "NBIS",
+   "titel": "Baird senkt Kursziel für Nebius um 45 %: Finanzierung könnte schwierig werden",
+   "titel_original": "Baird Cut Nebius's Price Target by 45%: The Company May Face Financing Challenges",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNd050VWEwZkFRa0ZISEEyZi1OeFBoNm0tWDRJWk5wbHlCc25rNjFnclJkU2tyR3djWHpDci1leXFOdU4yOVdlMFJFZHpxdXVHVXF6ZEpvSVNnbnVhSVQ1MkoyQ1d2VlJoRGxVaWxkdnZCSzg0bjJIdDFHWHQ2M1J4cDhRT2FaS290ZHRPSnEwSXJGRmR2aEZmaUVjWTNPdVZSMDVna3pFcDhUdEFIT1ZwSA?oc=5",
+   "quelle": "Oninvest",
+   "zeit": "2026-12-16T16:22:40Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "finanzierung",
+    "nebius-cloud",
+    "rz-ausbau"
+   ],
+   "stimmung": -2,
+   "wichtigkeit": 4,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Die Investmentbank Baird hat das Kursziel für Nebius um 45 % gesenkt und warnt vor möglichen Finanzierungsproblemen.",
+   "wirkung": "Eine Kürzung des Kursziels um fast die Hälfte und die Warnung vor Finanzierungsengpässen treffen den Kern des Geschäftsmodells, da Nebius für den Ausbau der Rechenzentren auf Kapital angewiesen ist. Der Kurs dürfte kurzfristig unter Druck geraten, wobei der Umfang der Reaktion davon abhängt, wie viel davon bereits eingepreist ist.",
+   "sicherheit": 0.75,
+   "erwartung": [
+    -8.0,
+    -3.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T23:30:03Z",
+   "reaktion": {
+    "start": 85.995,
+    "1h": 2.14,
+    "1d": 20.63,
+    "seit": 19.01
+   }
+  },
+  {
    "key": "284fb45aa97644:AAPL",
    "ticker": "AAPL",
    "titel": "Apple Aktie 326,57 $: 7,8 % Verlust in Sechs-Tage-Rutsch",
@@ -33329,6 +33497,73 @@
     "1h": 0.45,
     "1d": 1.39,
     "seit": 1.36
+   }
+  },
+  {
+   "key": "711c12a430c96d:NBIS",
+   "ticker": "NBIS",
+   "titel": "Baird senkt Nebius-Kursziel von 200 auf 110 Dollar",
+   "titel_original": "Baird Just Cut Its Nebius Target From $200 to $110",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPYWw5RE5HNndVS1l2Ml93bC1rMXdxTl92WThReUtGeVVrOGpvSmx6UERJblJVdjNEaWFwUmFLdmsxbHJNTlBSVjFCMFhGYlVpMG04TldhQk5LZUg3aHpzc281a2FPVFFjUVZmTTU5amo3TU1BRGRFRUM3SXNFbnZtdQ?oc=5",
+   "quelle": "TIKR.com",
+   "zeit": "2026-12-16T16:16:28Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "finanzierung",
+    "nebius-cloud"
+   ],
+   "stimmung": -2,
+   "wichtigkeit": 4,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Baird reduziert das Kursziel für Nebius von 200 auf 110 Dollar, dies ist dieselbe Analystenänderung wie in der Meldung zur Kürzung um 45 Prozent.",
+   "wirkung": "Die deutliche Abwertung durch einen Analysten kann Anleger verunsichern und Verkäufe auslösen. Da die Nachricht die Baird-Abstufung bestätigt, ist ein Teil davon bereits bekannt, die Wirkung bleibt dennoch spürbar.",
+   "sicherheit": 0.8,
+   "erwartung": [
+    -6.0,
+    -2.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T23:30:03Z",
+   "reaktion": {
+    "start": 85.995,
+    "1h": 2.14,
+    "1d": 20.63,
+    "seit": 19.01
+   }
+  },
+  {
+   "key": "adbc88b2886092:NBIS",
+   "ticker": "NBIS",
+   "titel": "Nebius Aktie: Prognose 2027 und Kursziel",
+   "titel_original": "Nebius Aktie Prognose 2027 & Kursziel",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5lR3VxOG9DSkpJclRmU1doZVhtQTZwUmlOUm9aTWI5M3EtcHhpSi1mNHMxa1lWSktfMzZxVkd5ZUdydkRMdUY2UkZVN1FUREYxUzByc2ZjRGs1MzRSN3E3dXB4V2ZUMzg4b1hKTFZKZUNwUW1VMFAxSnl5bnJKQQ?oc=5",
+   "quelle": "Börse Express",
+   "zeit": "2026-12-16T16:15:36Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "nebius-cloud"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Prognose",
+   "zusammenfassung": "Ein allgemeiner Ausblick auf die Nebius-Aktie für 2027 mit einem genannten Kursziel, ohne neue Unternehmensdaten.",
+   "wirkung": "Ein Ausblick ohne neue Fakten hat kaum eigenständigen Einfluss, er kann aber die bereits laufende Diskussion um das Kursziel von Baird verstärken. Die Aussagekraft solcher Prognosen ist gering.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -1.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T23:30:03Z",
+   "reaktion": {
+    "start": 85.995,
+    "1h": 2.14,
+    "1d": 20.63,
+    "seit": 19.01
    }
   },
   {
@@ -33366,6 +33601,40 @@
    }
   },
   {
+   "key": "d7a8638f87f08d:AAPL",
+   "ticker": "AAPL",
+   "titel": "Apple zahlt, Micron steigt: Wer gewinnt? Warum die Apple-Aktie heute um 1,12 % fällt, während Micron um 6 % zulegt",
+   "titel_original": "Apple pays, Micron pops, so who wins? Why Apple (AAPL) stock crashes 1.12% today as Micron (MU) jumps 6% o",
+   "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOWTVfdWw1M2ROdHJFWjdxYUM0cXZ4bGF3RDlHUXl5Z3BQQ0xsaUdrRGhGT0NzZ0N3T2phRDlOcnBPZWNKeWcxQ0lRRHUyMThzZGhrVjdqX0xoLVdORGtaRHY2bGo5T1dGN0FMcW1VbXdNOXYzWFgzLThIa1RlRC1mYjZwUDlzcnZtR1gwLVpEb3hmUURZVnl2T1V5N1ZvZVdoRHEzeEtBNGxETC1hbng0S0hxLXZuczVSRDZLYTZTZ3NfOU1WYmxfbXljdUg0ZGY2OUNSUV9BUGt0RHhSUzNwS18xTjlBV2doYmJYaVozeGcwdElmWVpVUlZQbnJXOWpHV3hKSkxKUEYzUGVVWmt2ajZ5UEE2N2RkV1kyTUpMRXppV0hYamRMTnJyYjXSAbICQVVfeXFMTjk3eGpXLVFkWEYwVUNXMlVxcGNwb29ZXzQ0aEVJZlBXbS1xdGJIaEllenlCZDhNVThaVUU3MmM2Vk5KVFpEWTBZWXNLd1lXX1loMnM0OUFPQnl4dnRVMWJlY2hYd1N4eHFMVThtcTZtSlkySmVOVWFzVVhwaWFDSktpZnY1eDJZbmxWaG9TX090cWhPVFBIT05GaHNGa2RFd3pKVlg4ZWZYblVOQ2kyRHBZR2hfS192amxTTVJ1MXI3c0xQTkJPSkxnU2JrcW0zTUxFNXh2M19DN2NvMHNrZUtpMjRiaUpQTVIxR1lhSTZYSUROc01HOHZyRmpadHdCbTFkLWxkUmE2MEtFV056WGIwdGJHLVhTRzFTQzdFWkh3YjZoc1NFMGdLaWZmNFhkRGZn?oc=5",
+   "quelle": "The Economic Times",
+   "zeit": "2026-12-16T16:14:30Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "apple-services",
+    "iphone"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Die Apple-Aktie verliert am Tag der Meldung rund 1,12 %, während der Speicherchiphersteller Micron um etwa 6 % steigt. Der Artikel setzt die Kursbewegungen der beiden Werte in Beziehung, nennt aber nach dem vorliegenden Text keine neue Unternehmensnachricht von Apple.",
+   "wirkung": "Die Kursbewegung ist eher Marktrauschen bzw. Sektorrotation als eine fundamentale Nachricht. Ein kurzfristiger Druck auf Apple kann sich ergeben, wenn Anleger Kapital in Halbleiterwerte umschichten, eine nachhaltige Änderung der Geschäftsaussichten lässt sich daraus aber nicht ableiten.",
+   "sicherheit": 0.3,
+   "erwartung": [
+    -1.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T23:29:42Z",
+   "reaktion": {
+    "start": 324.13,
+    "1h": 0.15,
+    "1d": 1.14,
+    "seit": 1.42
+   }
+  },
+  {
    "key": "182160b8434ac8:MP",
    "ticker": "MP",
    "titel": "MP Materials-Aktie markiert 52-Wochen-Tief bei 31,87 USD",
@@ -33397,6 +33666,40 @@
     "1h": 1.02,
     "seit": 4.11,
     "1d": 4.77
+   }
+  },
+  {
+   "key": "5748a34392523f:NBIS",
+   "ticker": "NBIS",
+   "titel": "Nebius bei Baird abgestuft, Bank bevorzugt DigitalOcean und CoreWeave",
+   "titel_original": "Nebius downgraded at Baird as firm likes DigitalOcean, CoreWeave (NBIS)",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOTnR5aUNDd0N3bVV4Nm5iUW0zRk50dTBmTmpVakdabWxlVHVpVnVzdExHTWthUktBLUY3WEhlUkFLOV9mV1Z5TVJIQ1FuVGNudVpudWtxdU1teUgta3JMbzFYZ2R6ZGJBLXYyX3VRQ2J5X0pxU04xZzN3cjhJdktIU0djUGJGYlc2MF9jSnlZQjllQzJxNzduUUVwcVQ1N0U1bVcwVw?oc=5",
+   "quelle": "Seeking Alpha",
+   "zeit": "2026-12-16T16:06:57Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "coreweave",
+    "nebius-cloud"
+   ],
+   "stimmung": -2,
+   "wichtigkeit": 4,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Baird stuft Nebius ab und empfiehlt stattdessen die Wettbewerber DigitalOcean und CoreWeave.",
+   "wirkung": "Die Abstufung samt Vorzug für Konkurrenten signalisiert Skepsis gegenüber Nebius und kann Anlegerkapital zu Wettbewerbern umlenken. Das verstärkt den Druck auf die Aktie kurzfristig, auch wenn die Abstufung teilweise schon in den Kursziel-Meldungen enthalten ist.",
+   "sicherheit": 0.8,
+   "erwartung": [
+    -6.0,
+    -2.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T23:30:03Z",
+   "reaktion": {
+    "start": 85.618,
+    "1h": 1.98,
+    "1d": 20.96,
+    "seit": 19.53
    }
   },
   {
