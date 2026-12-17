@@ -33,7 +33,7 @@ jobs:
             if [ $((i % 2)) -eq 0 ]; then
               gh workflow run scan.yml --ref main || echo "Deal-Scan konnte nicht gestartet werden"
             fi
-            [ "$i" -lt 20 ] && sleep 900
+            if [ "$i" -lt 20 ]; then sleep 900; fi
           done
       - name: Sich selbst neu starten
         if: always()
