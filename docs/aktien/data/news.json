@@ -1,6 +1,324 @@
 {
- "stand": "2026-12-17T12:12:55Z",
+ "stand": "2026-12-17T12:28:01Z",
  "meldungen": [
+  {
+   "key": "8051a7bb07a8b4:NVDA",
+   "ticker": "NVDA",
+   "titel": "Warum steigt die Nvidia-Aktie heute?",
+   "titel_original": "Why is NVIDIA stock surging today?",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNaTlhWjFGS0RsX3k0bVR3MmhLYmVTVmlHWmkyWFNiSXREZzNiVURTOWpMY3I0S0JTemdnc05oVVk0eWZ4TWZZWHBHQkVPWjBBdVlTQ3hUMmlYWWtEZDdwRHduR1dsRlRyTGd6dHE3cXRyRjhVSFRaa0xsNkUzaEd5QnJacXAtZEJFa2FqUDlURlMxekFPOHBTQ0Y3TQ?oc=5",
+   "quelle": "Investing.com",
+   "zeit": "2026-12-17T12:23:40Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "nvidia-datacenter"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Investing.com berichtet über einen deutlichen Kurssprung der Nvidia-Aktie am selben Tag. Der Artikel liefert laut Meldung keine genauen Ursachen im Textauszug.",
+   "wirkung": "Ein Kursanstieg ohne klar benannten Auslöser ist schwer einzuordnen und kann auch durch allgemeine Marktstimmung oder Gerüchte getrieben sein. Die Nachricht selbst liefert wenig Substanz, daher ist die Einschätzung unsicher.",
+   "sicherheit": 0.4,
+   "erwartung": [
+    0.0,
+    2.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T12:26:59Z",
+   "reaktion": {
+    "start": 123.28,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "6bdcda470d4d6d:NVDA",
+   "ticker": "NVDA",
+   "titel": "Google und Amazon drängen SK Hynix bei HBM-Mix; Anfrage nach 4-Layer-Chips: Bericht",
+   "titel_original": "Google, Amazon Push SK Hynix on HBM Mix; 4-Layer Ask: Report",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbGxHMURPd3B1SEhaVUNrTUZreEtNS0hnTEZrdUYwT202anQ4RC1zS2pHTmhoc0tFQXBXRjRIeVlETzA4WmR4eFNDeVFhSW5uelp3RC1IYWJmSkVzVjFSb19zWE42ZVlPbXUyTF80cDF4ZXpzWEJOR0I3SWQ4eXFoMjhQY01rUF9VaWQ2RXBn?oc=5",
+   "quelle": "FourWeekMBA",
+   "zeit": "2026-12-17T12:22:30Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "alphabet",
+    "amazon",
+    "nvidia-datacenter",
+    "sk-hynix"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 3,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Zulieferer",
+   "zusammenfassung": "Laut Bericht fordern Google und Amazon von SK Hynix eine Veränderung des HBM-Speichermixes sowie 4-Layer-Speicherchips. Das betrifft die Zulieferkette für Speicher, die in Nvidia-GPUs verbaut wird.",
+   "wirkung": "Mehr Nachfrage nach fortgeschrittenem HBM-Speicher bei SK Hynix kann die Versorgungslage für GPU-Hersteller beeinflussen. Da Google und Amazon zugleich eigene Chips entwickeln, ist die Wirkung für Nvidia indirekt und unsicher.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -1.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T12:26:59Z",
+   "reaktion": {
+    "start": 123.28,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "e26e2c9e84b39c:NBIS",
+   "ticker": "NBIS",
+   "titel": "CoreWeave sichert sich 4,3 Mrd. US-$ Kreditfazilität für KI-Infrastruktur",
+   "titel_original": "CoreWeave closes US$ 4.3 bn loan facility for AI infrastructure",
+   "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQVEV4T1JNMHZhSlVKSXE3eDZ4S2NBQTNZMXM3QUtYZlBoaVBVSG4yZ0k3aUY1SG91STRvYm9UU25Hdkh3VHUyb0FHVjdaSFNDWUdTVTR0N2ppU0l5ZFJzNjBNdFhRaWdEMnJibVFOcDJxaWxoalNOOVpyVzdRSzBUNVNzVUZfOVJlcFlQT3hZTEJtWGJNMVZpOUJXZi1zUENLdnNva00xNTBVTW55aXcwQWtGeTVfZzZSVDNUT0RDc05SSVVKZHRMTmhCbmF1TDVjbkY4MUhQWWNaaGROYzkxcy1lSXA3MEV6c2FBOWo3NVJLdHdFSTlHNGlhQ3hJU1I0TmhLQ2VlZGV4UHBFanhyR3prQTBiUXdT0gHiAUFVX3lxTE9MY1E0QnM5NXFoV1FTbDgzMmM3LUljM0VuaEdSWlMwclM3WjJGS285MXJDdGYwd2tBWXU4UlItRUN1b0hjSVc4eFlTOTdJcENxRVRkU2pkcWJUd3NhZ2lTMVozaUZtTktmdnYydmo0REFiVko5ay1icmYyYkdZVGpBM19KMWZTSUJTVW9sWEo0cnpDbUlJTDRjanNFbEJ3dWhwV0tFX3lOVzNBdDJzUWY4UGo3VE9iTDg4ZjJvU1l4N2FSc3ZOVU1FT1dUaXd4Wkh0R3JtMVF0UG9ENUdkekNZWHc?oc=5",
+   "quelle": "ET Datacenters",
+   "zeit": "2026-12-17T12:22:18Z",
+   "via": "coreweave",
+   "via_name": "CoreWeave",
+   "knoten": [
+    "coreweave",
+    "finanzierung",
+    "ki-boom"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Finanzierung",
+   "zusammenfassung": "Der Konkurrent CoreWeave hat eine Kreditfazilität über 4,3 Mrd. US-Dollar für den Ausbau seiner KI-Infrastruktur abgeschlossen.",
+   "wirkung": "Die Meldung zeigt, dass der Kapitalmarkt die KI-Cloud-Anbieter weiterhin mit Fremdkapital versorgt, was den Sektor insgesamt stützt. Für Nebius ist sie vor allem ein Indiz für den harten Wettbewerb um Rechenzentrumskapazität und Finanzierung; ein direkter Effekt auf den Nebius-Kurs ist eher gering.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T12:27:08Z",
+   "reaktion": {
+    "start": 93.4,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "cd01314251d74c:NVDA",
+   "ticker": "NVDA",
+   "titel": "Nvidia Aktienanalyse: 115,8 Mrd. Dollar Quartalsumsatz, Kurs fast halbiert – wie viel Vertrauen verlangt die Nvidia-Aktie vor der Senatsanhörung?",
+   "titel_original": "Nvidia Aktienanalyse: 115,8 Mrd. Dollar Quartalsumsatz, Kurs fast halbiert – wie viel Vertrauen verlangt die Nvidia Aktie vor der Senatsanhörung?",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQX2RlNmo2cVctOUVUUC1pWjlxMzVNTjBEUmhUUnRQV1hZdGZGNTZsT2pLcHhLQmhDSEZuY2NXN3VmSWJ2c19IZU9XelZXVWNjSDlTX21zbm1fdkRVY2dVTEgwd3FGOXRpN0oxMEt4ZjdTV21UcU9UMWlBekRmVmdRdHNDdHRmWmk2OGRnejdYQnZQSWJlVjdtWDV6S3B6MjFDZnVuaw?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-17T12:19:17Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "china",
+    "exportverbot",
+    "nvidia-datacenter"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 4,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Politik",
+   "zusammenfassung": "Ein Artikel nennt einen Quartalsumsatz von 115,8 Mrd. Dollar und einen fast halbierten Kurs. Vor einer Senatsanhörung wird die Frage nach dem nötigen Vertrauen in die Aktie gestellt.",
+   "wirkung": "Eine Senatsanhörung kann regulatorische Risiken etwa bei Exportregeln für China mit sich bringen und die Stimmung kurzfristig stark bewegen. Ob das Ergebnis positiv oder negativ ausfällt, ist offen, daher ist die Richtung unklar mit hoher Schwankungsbreite.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -6.0,
+    6.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T12:26:59Z",
+   "reaktion": {
+    "start": 123.28,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "856d1912b055e4:NVDA",
+   "ticker": "NVDA",
+   "titel": "Microsoft-365-Störung: Globale Login-Fehler betreffen Nutzer; Wiederherstellung läuft",
+   "titel_original": "Microsoft 365 outage: Global login errors hit users; service restoration underway",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQX2ZOV25XcHJESWQwc3NxVWFvSmoydlB6emhZZnh2cDhPS21nLVA3ZGVfc2pOTnZtTnlDZmd4NXhQOEt2SjRvanpNSTNJYzFFTkQxRlI4Y0pYb3RVdVJ5YlJXdW1xdklBTy1TLUtEY25QWWhSeHRCRS1rNjRVR0s0SmJZLUdUWm0xWlFZTnI0bFoySjktcTNRRldxVjctdjRoLW1CdW1XZllJdlNFUUxMMk0tUlJCZXNRcW83UnRGQ1VzYWRqclE?oc=5",
+   "quelle": "Deccan Herald",
+   "zeit": "2026-12-17T12:18:03Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "Ein globaler Login-Fehler bei Microsoft 365 hat Nutzer betroffen. Der Dienst wird aktuell wiederhergestellt.",
+   "wirkung": "Eine kurze Dienststörung hat für Nvidia kaum direkten Einfluss, da Microsoft als Kunde nicht betroffen ist. Es handelt sich um Rauschen ohne messbare Wirkung auf den Kurs.",
+   "sicherheit": 0.8,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T12:26:59Z",
+   "reaktion": {
+    "start": 123.28,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "856d1912b055e4:NBIS",
+   "ticker": "NBIS",
+   "titel": "Microsoft-365-Störung: globale Anmeldefehler, Wiederherstellung läuft",
+   "titel_original": "Microsoft 365 outage: Global login errors hit users; service restoration underway",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQX2ZOV25XcHJESWQwc3NxVWFvSmoydlB6emhZZnh2cDhPS21nLVA3ZGVfc2pOTnZtTnlDZmd4NXhQOEt2SjRvanpNSTNJYzFFTkQxRlI4Y0pYb3RVdVJ5YlJXdW1xdklBTy1TLUtEY25QWWhSeHRCRS1rNjRVR0s0SmJZLUdUWm0xWlFZTnI0bFoySjktcTNRRldxVjctdjRoLW1CdW1XZllJdlNFUUxMMk0tUlJCZXNRcW83UnRGQ1VzYWRqclE?oc=5",
+   "quelle": "Deccan Herald",
+   "zeit": "2026-12-17T12:18:03Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "Microsoft 365 hatte eine globale Störung mit Anmeldefehlern, die Dienste werden derzeit wiederhergestellt.",
+   "wirkung": "Eine kurze Störung des Softwaregeschäfts von Microsoft hat für Nebius kaum Relevanz, da Microsoft als Kunde über Rechenzentrumsverträge angebunden ist und nicht über Office-Dienste. Ein Kursbezug ist höchstens indirekt und vorübergehend.",
+   "sicherheit": 0.8,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T12:27:08Z",
+   "reaktion": {
+    "start": 93.4,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "8036edb79a7fef:NVDA",
+   "ticker": "NVDA",
+   "titel": "Microsoft-365-Störung klingt nach Login-Fehlern ab",
+   "titel_original": "Microsoft 365 outage eases after login errors",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBMSkRQbnpIQk1VTUt6NW9NUXBqTmFhclNaRml0RG5CU0dpWHNVZUk5dnRNOEdFN1RqcjBQOWZWdTQ4U1lGR3BCNl9YNnFQUWdCYzdSLUxkODF3SzFlMzNkYWVaU19RMWVL?oc=5",
+   "quelle": "Cybernews",
+   "zeit": "2026-12-17T12:11:15Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "Die Login-Probleme bei Microsoft 365 nehmen laut Cybernews ab. Es ist dieselbe Störung wie in einer früheren Meldung.",
+   "wirkung": "Da es um eine kurze, abklingende Störung ohne Bezug zu Nvidia-Umsätzen geht, ist die Kursrelevanz vernachlässigbar.",
+   "sicherheit": 0.8,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T12:26:59Z",
+   "reaktion": {
+    "start": 123.28,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "8036edb79a7fef:NBIS",
+   "ticker": "NBIS",
+   "titel": "Microsoft-365-Störung klingt ab nach Anmeldefehlern",
+   "titel_original": "Microsoft 365 outage eases after login errors",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBMSkRQbnpIQk1VTUt6NW9NUXBqTmFhclNaRml0RG5CU0dpWHNVZUk5dnRNOEdFN1RqcjBQOWZWdTQ4U1lGR3BCNl9YNnFQUWdCYzdSLUxkODF3SzFlMzNkYWVaU19RMWVL?oc=5",
+   "quelle": "Cybernews",
+   "zeit": "2026-12-17T12:11:15Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "Die Störung bei Microsoft 365 mit Anmeldefehlern beruhigt sich wieder.",
+   "wirkung": "Da die Störung abklingt und Nebius nicht direkt betroffen ist, ergibt sich keine nennenswerte Kursauswirkung. Die Meldung ist eine Fortsetzung des Störungsberichts.",
+   "sicherheit": 0.8,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T12:27:08Z",
+   "reaktion": {
+    "start": 93.4,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "7b24935de8973a:NVDA",
+   "ticker": "NVDA",
+   "titel": "Stratege, der Nvidia-Aktien kauft, warnt vor 5-jährigem Bärenmarkt",
+   "titel_original": "Strategist buying Nvidia stock warns of a 5-year bear market",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQY1dKbnVFbFlpRDVLYUROaVpEaTl6ZGFQX1F2MzYzR3NWLW9MUXVvdWlSLWs1MjR4VGFuZTVDbTg4ZTN0S2txMXpiQnZJTzRSSzhxWFNBVlNSckxSaTExZExscHdra2tRNFdCVTQ2VzJEb3Bialo5SEs0aDFMQUtMQ1VDdkY4SXdCTnBFUkpKWXozdkVvTDNfNnhVNFA?oc=5",
+   "quelle": "TheStreet",
+   "zeit": "2026-12-17T12:10:31Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "ki-boom",
+    "nvidia-datacenter"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 3,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Ein Stratege, der selbst Nvidia-Aktien kauft, warnt vor einem fünfjährigen Bärenmarkt. Die Warnung bezieht sich auf die allgemeine Entwicklung der Aktie.",
+   "wirkung": "Eine Warnung vor einem langen Abwärtstrend kann die Stimmung der Anleger dämpfen, besonders da die Aktie laut anderen Meldungen stark gefallen ist. Die Aussage ist eine Einzelmeinung mit unsicherem Eintritt.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -4.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T12:26:59Z",
+   "reaktion": {
+    "start": 123.28,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "ce823ffd692f5a:NVDA",
+   "ticker": "NVDA",
+   "titel": "SK Hynix schließt zweite Aktienrückkaufrunde über 20 Billionen Won ab",
+   "titel_original": "SK hynix Completes Second Buyback Round of 20 Trillion Won",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8tWHkwcXNxYVBQVnJqX2s1N0VoakhvMjYzM0dhdHpTS2ZMa0Zrb19OblIyei1RdE1sQy1yQ3JPVGVZOXhjMEpQMU9vbkUydlI2cjNrSHdqd0t6eDZ3UFY5bXpjTzE0UlJVN2lEa2Z6TVdQT0tZ?oc=5",
+   "quelle": "Businesskorea",
+   "zeit": "2026-12-17T12:09:21Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "sk-hynix"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Kapital",
+   "zusammenfassung": "SK Hynix hat eine zweite Aktienrückkaufrunde im Umfang von 20 Billionen Won abgeschlossen. Der Rückkauf stützt den Kurs des Speicherzulieferers.",
+   "wirkung": "Ein Rückkauf stärkt die Kapitalseite bei SK Hynix, hat aber kaum direkten Einfluss auf das operative Geschäft mit Nvidia. Die Wirkung auf die Nvidia-Aktie ist daher gering und nur indirekt.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T12:26:59Z",
+   "reaktion": {
+    "start": 123.28,
+    "seit": 0.0
+   }
+  },
   {
    "key": "a0dab17a05f930:AAPL",
    "ticker": "AAPL",
@@ -426,6 +744,37 @@
    }
   },
   {
+   "key": "97308a3d302cef:NBIS",
+   "ticker": "NBIS",
+   "titel": "Microsoft-Störung: Unternehmen untersucht Anmeldeprobleme bei Microsoft 365",
+   "titel_original": "Microsoft outage: Company says probing issues causing Microsoft 365 login problems for some users | World News",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPOEZ3OUR5QXpVcGlEMW5lczlKaV9DeWtZSjdVVm0tcDRZbmJ5N2VMVjVnbVEzUm9ZQXlrOHYtR0FXelhIdTZiYzlSQkNkQm1ONEh5LTFETEdidWpoZEhLMFUyUHhMc09QS1JrU0djY05XbGlidHREcC0wN3VfMnN3c196UG9FNF9lTnJOMHh0TjAtMlhTTGh5VzA1TUE1T1g0ZFdRTUJHUUpGR1dIa1NlWl8tdXhhRVHSAbwBQVVfeXFMTml5SWdBUy1oeWo1T25TODY5NVNuZmdFRHFSdkN6OGphSFNJTGQ3M3hFYUdhbTBYSXAxYmt5end4U1VUZWIyYy1kbUZQeURpNDZPN05QS0R0R0RxYWFlTEwxa0FGbEtvZXltd3BWNVRMTjBsVmJoS2ZVaXR5VEZDSDE3YXlmb1RKZVZzRWN5Qm9BaUFOVTB0cEZrTzVBcFJCNW1VeXd2akttcDJZX0p3YjhXMnJKSnU5MXlIZ3I?oc=5",
+   "quelle": "Hindustan Times",
+   "zeit": "2026-12-17T11:47:58Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "Microsoft untersucht Ursachen für Anmeldeprobleme, die einige Microsoft-365-Nutzer betreffen.",
+   "wirkung": "Die Störung betrifft das Endkundengeschäft von Microsoft und hat kaum Bezug zu Nebius. Eine Kursreaktion ist unwahrscheinlich.",
+   "sicherheit": 0.8,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T12:27:08Z",
+   "reaktion": {
+    "start": 93.4,
+    "seit": 0.0
+   }
+  },
+  {
    "key": "ade668ecc9fde1:AAPL",
    "ticker": "AAPL",
    "titel": "Micron-Aktie schießt nach milliardenschwerem Apple-Deal zweistellig nach oben",
@@ -452,6 +801,39 @@
    ],
    "methode": "ki",
    "gefunden": "2026-12-17T12:11:46Z",
+   "reaktion": {
+    "start": 326.57,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "2b200658008989:AAPL",
+   "ticker": "AAPL",
+   "titel": "Hon Hai entlässt Mitarbeiter, die angeblich Nvidia-Chips nach China verkauft haben",
+   "titel_original": "Hon Hai Dismisses Staff Who Allegedly Sold Nvidia Chips to China",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSHVJLTRCNmFFR2puRWU0UFZMbWY0VEVyWjEyV2MxMEVyaVRqNl9yTUtncjhSb055ZV9xeGh4bnBjSV93dkcwR214bFFlZV9oUzZCOEM5YnpCb2ZCNmM0ZUFGSlI2YVUwQmlVN0stZXpEX0tOQ3N5QV9fTTktYm1QV2Qzai1VbXpNMDFrMWh6SlQ1ZXphcmo0NDRoUkl0c1l5TEFwN0J5SWtYQWU3UzVvRElKN1hGQQ?oc=5",
+   "quelle": "Bloomberg.com",
+   "zeit": "2026-12-17T11:45:16Z",
+   "via": "foxconn",
+   "via_name": "Foxconn",
+   "knoten": [
+    "china",
+    "foxconn",
+    "iphone"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "Foxconn (Hon Hai) hat Mitarbeiter entlassen, denen vorgeworfen wird, Nvidia-Chips unerlaubt nach China verkauft zu haben. Der Fall betrifft Exportkontrollen, nicht direkt Apple-Produkte.",
+   "wirkung": "Für Apple ist vor allem das Reputations- und Compliance-Risiko bei seinem wichtigsten Montagepartner relevant. Solange Produktion und Auslieferung nicht gestört werden, dürfte der direkte Kursbeitrag gering sein, eine verschärfte Exportkontrolle gegenüber China wäre aber ein Stressfaktor.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -0.5,
+    0.2
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T12:26:48Z",
    "reaktion": {
     "start": 326.57,
     "seit": 0.0
@@ -520,6 +902,97 @@
    }
   },
   {
+   "key": "793aca35de3e0c:AAPL",
+   "ticker": "AAPL",
+   "titel": "Apple – November-Tief getestet",
+   "titel_original": "Apple – November-Tief getestet",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZzdVZXgtTEFCMHFwekppV2xJeXJqbkthdVVJYjdVQXVPUnE0eWI5XzBDbTBPakc3N0FJUkJ2cnlza0lZaXcyZXpQUTF2YlUtVDAzQTlYMl9haVpfNFMzT3RqM19TUXhKZV9pZkJlMC1MaVYtbUw1VDRWN05zVHRlY0JEZk9tc2RQX0hLaQ?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-17T11:38:16Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Die Apple-Aktie hat ihr Tief vom November erneut getestet. Es handelt sich um eine reine Kursbeobachtung ohne neue Unternehmensinformation.",
+   "wirkung": "Technische Schwäche kann kurzfristig zu weiterem Verkaufsdruck führen, sagt aber wenig über die fundamentale Lage aus. Ob das Tief hält, ist ungewiss und hängt stark vom Marktumfeld ab.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -2.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T12:26:48Z",
+   "reaktion": {
+    "start": 326.57,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "e633966f849a6e:NBIS",
+   "ticker": "NBIS",
+   "titel": "Microsoft untersucht Anmeldeprobleme bei mehreren 365-Apps",
+   "titel_original": "Microsoft Investigates Login Issues Affecting Multiple 365 Apps",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNS0NSS19rdmRxMHlVMjBSdGpQN0c4LWpiWDdBSzlRc3k1V19TandFdVR4eGhYRDc3Q0lrWDZpT0hKNU9QU1VkUjdETGIwTHNsRm5KQUhZVW0teGpZcWxtU0ZoeXFlZG1YT0NJUFB5NERjVzcyWUp4WndFYnBLZEVEM2VTdzd5UlJJWlpkNkxZTGtwUG9qOHBfWUpIakhkNllYd20tOGlyMGRpM3VCbHhzY2tVMWxsclU?oc=5",
+   "quelle": "marketscreener.com",
+   "zeit": "2026-12-17T11:36:36Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "Microsoft prüft Anmeldeprobleme bei mehreren 365-Anwendungen.",
+   "wirkung": "Eine Softwarestörung ohne direkten Bezug zu Nebius' Cloud-Geschäft. Die Kursrelevanz ist sehr gering.",
+   "sicherheit": 0.8,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T12:27:08Z",
+   "reaktion": {
+    "start": 93.4,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "4a903ffd4f0aec:NBIS",
+   "ticker": "NBIS",
+   "titel": "Microsoft untersucht Anmeldeprobleme bei mehreren 365-Apps",
+   "titel_original": "Microsoft untersucht Anmeldeprobleme bei mehreren 365-Apps",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZnJTNF9kNTB5cjk4dUVVZ2NFY3hZU2hBNDdYZkdPUGx5SHU1QWVmUnhjdUpfMFhFY1pnbkxLN0lvOFllak51YTVfcWZfTnZLeVVadmpzSWo0WVBXMFFmM1RFYkFQZVpjb29UZmF3M2Y5cVc5QmJxck82NHlpZWpvOGkzaFlJWkNwSWxuaDV5bzRZSkJGZ2JaNUVxeXVVaGU4ZEpKc3JBd2hIb1JoanVMWWM0WnZrb1BRdlQySC1kMVJJUQ?oc=5",
+   "quelle": "MarketScreener Schweiz",
+   "zeit": "2026-12-17T11:36:36Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "Microsoft prüft Anmeldeprobleme bei mehreren 365-Anwendungen (deutschsprachige Meldung, gleicher Sachverhalt).",
+   "wirkung": "Dieselbe Störungsmeldung wie zuvor, ohne neue Information. Keine nennenswerte Kursauswirkung für Nebius zu erwarten.",
+   "sicherheit": 0.8,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T12:27:08Z",
+   "reaktion": {
+    "start": 93.4,
+    "seit": 0.0
+   }
+  },
+  {
    "key": "297eac1a879b07:QBTS",
    "ticker": "QBTS",
    "titel": "IBM entlässt 230 Mitarbeiter in Costa Rica bei kurzer Morgenbesprechung",
@@ -578,6 +1051,42 @@
    "gefunden": "2026-12-17T12:12:26Z",
    "reaktion": {
     "start": 8.69,
+    "seit": 0.0,
+    "1h": null
+   }
+  },
+  {
+   "key": "3de5224c962708:AAPL",
+   "ticker": "AAPL",
+   "titel": "TSMC kündigt 22,6-Milliarden-Dollar-Fabrik für 2nm in Texas an",
+   "titel_original": "TSMC announces a $22.6 billion 2nm-capable fab in Texas — third TSMC US facility is around 30 miles from Elon Musk's Terafab",
+   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOeko0anFsNEw4dlVvdlV5VWczWEdEUnZYOURGNFNSVjJNVFpNTzFiNEhuR2NfbWdfTUpNUW5uRVR1MzdEQmdyejVuOEw5YkYxWThKZDJNaF9JSXE2ZmNyT3E2ZGl3WkYyRzIxRFAwOTRrTDlYMEpjcFM3YklpOHVHck9ncDN4b0J5a0owMFlJaTYwc1I3THh2Z2NqT3FGMExSdW9JX1FVajl4M3NSTS1YQUJhWUg0OU9rLVpySkVzTlhWdW5ZNElKLVU5Wmg3SEp0MnVNY25wQlJUOE8wbjlNblBBTjhnenNzZDVONmdzQmpsQkw2WWk3al84SXhTcWxiQ0tfWGstcVZKM2RwN1E?oc=5",
+   "quelle": "Tom's Hardware",
+   "zeit": "2026-12-17T11:25:00Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "iphone",
+    "mac",
+    "tsmc",
+    "zoelle"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 3,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "TSMC plant eine neue 2nm-fähige Fabrik in Texas mit 22,6 Milliarden Dollar Investitionsvolumen. Die Anlage ist die dritte US-Fertigung von TSMC.",
+   "wirkung": "Da TSMC alle A- und M-Chips fertigt, stärkt der US-Ausbau mittelfristig die Versorgungssicherheit und die Position Apples gegenüber Zöllen und Handelskonflikten. Die Wirkung auf den Kurs ist aber langfristig und zum Teil eingepreist.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T12:26:48Z",
+   "reaktion": {
+    "start": 326.57,
+    "1h": null,
     "seit": 0.0
    }
   },
@@ -609,6 +1118,37 @@
    "gefunden": "2026-12-17T12:12:26Z",
    "reaktion": {
     "start": 8.69,
+    "seit": 0.0,
+    "1h": null
+   }
+  },
+  {
+   "key": "138196e75c03c6:AAPL",
+   "ticker": "AAPL",
+   "titel": "Meinung: „Apple underperformt“ 2027, laut Ed Elson – ist das hohe Bewertungs-Premium nun das Problem?",
+   "titel_original": "Opinion: “Apple Underperforms” in 2027, per Ed Elson. Is Its Premium Multiple Finally the Problem?",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSzVybTBla2I5a2VERmwxY2NLNlJYWWNpTkhVcXFRVGdQdUJodzFXcUFGWk5nZEZpUmZka0Rnem1sYVB3SEw1R2EzVC1GbUZaY21MdkNCTHc5MWZxZkZVNV9VdHhUcURzdU93NVZQaG1aeTVJTUszdkRsX3c5YTQyc18tQlZnZGRrQkNvQWQwbWdrWFlFZ0VIYXRqdnpiSHh4b3ZTd1phSFF5N0RidGR2bmFvVFE2aVRmM2JpcGNEcw?oc=5",
+   "quelle": "TIKR.com",
+   "zeit": "2026-12-17T11:10:41Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Ein Meinungsbeitrag erwartet, dass Apple 2027 hinter dem Markt zurückbleibt, und stellt das hohe Bewertungs-Multiple infrage. Es handelt sich um eine Einzelmeinung.",
+   "wirkung": "Meinungsbeiträge dieser Art können Investoren verunsichern, wenn die Bewertung ohnehin hoch ist. Ein echter Kursimpuls entsteht erst, wenn Konsens-Schätzungen oder Wachstumszahlen sich ändern.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -1.0,
+    0.5
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T12:26:48Z",
+   "reaktion": {
+    "start": 326.57,
+    "1h": null,
     "seit": 0.0
    }
   },
@@ -709,6 +1249,553 @@
    "gefunden": "2026-12-17T12:12:26Z",
    "reaktion": {
     "start": 8.69,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "81b582f222bb81:AAPL",
+   "ticker": "AAPL",
+   "titel": "Foxconn entlässt Mitarbeiter nach mutmaßlichem Diebstahl von Nvidia-Chips",
+   "titel_original": "Foxconn Fired Staff After Reported Nvidia Chip Theft",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPaXpQQ3F5cGVURFpZZ3dVejdZRGY2b0xTb1RpUHUySnFWZWdYR1lKOU9lUFBsU3FRNF9VZ1BDU080cGxhT1NGTmtBbWdVN25YT3lVQjVEeGRqaThBVWw1N1ZXaUFRMlQzbWNPTkZpRG1oMHNCekpkUFZKdFl0Y29JQUc5bkFXQ2lE?oc=5",
+   "quelle": "Finimize",
+   "zeit": "2026-12-17T10:53:04Z",
+   "via": "foxconn",
+   "via_name": "Foxconn",
+   "knoten": [
+    "china",
+    "foxconn"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "Foxconn hat Mitarbeiter nach einem mutmaßlichen Diebstahl von Nvidia-Chips entlassen. Die Meldung wiederholt den Vorfall aus einer anderen Quelle.",
+   "wirkung": "Wie bei der ersten Meldung ist das Risiko vor allem indirekt: Compliance- und Sicherheitsprobleme bei einem Schlüsselpartner könnten Regulierer auf den Plan rufen. Direkte Auswirkungen auf Apple-Produkte sind nicht erkennbar.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -0.5,
+    0.2
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T12:26:48Z",
+   "reaktion": {
+    "start": 326.57,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "d3ab552c1006a2:AAPL",
+   "ticker": "AAPL",
+   "titel": "Apple hat Micron vor den Zahlen um 8 % steigen lassen – letzte 5 Mal fiel die Aktie danach",
+   "titel_original": "Apple Just Sent Micron Up 8% the Day Before Earnings. The Last 5 Times the Stock Rose Into a Report, It Fell the Next Day",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOek5nWkt2SVFmSTVzemtLQW1TTE1HcUp6Z3VMS3NpMS1EWkNpSUd5ZTJsWkVkV2d1SE12dU9JNE5JMDVXREdBUEdHXzE2cUw3eXVvd2k1OHJpZHl0S21Gd3REMjAyNDNSa1VrN2tNRW51RGJPYmJwX0pSMzZQbHRyUFBpZWRpWnRxWXpJSDd5TVljaVROUkhJUzQzd1FLaGMyZ0QxemQ5eWZFekg0Z1Y1VHZGbE15UzlfVGZocHBvNEF1RkJGdTFIb1JZLUpqbFBnMWxjLTJqV3FPNGlYNlZUMmJBcXVGaG1iUHBSTHk2QXR1UkNl?oc=5",
+   "quelle": "24/7 Wall St.",
+   "zeit": "2026-12-17T10:43:00Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [],
+   "stimmung": -1,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Die Apple-Aktie ist vor Quartalszahlen gestiegen, und laut Beitrag fiel sie in den letzten fünf solchen Fällen am Folgetag. Es handelt sich um eine statistische Beobachtung.",
+   "wirkung": "Kurzfristige Muster dieser Art sind schwach belegt und können sich nicht verlässlich fortsetzen. Ein möglicher Rücksetzer nach einem Vorlauf ist denkbar, wäre aber nicht durch neue Fakten gedeckt.",
+   "sicherheit": 0.4,
+   "erwartung": [
+    -1.5,
+    0.5
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T12:26:48Z",
+   "reaktion": {
+    "start": 326.57,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "194dd5030c3e48:AAPL",
+   "ticker": "AAPL",
+   "titel": "TSMC steigt nach Anhebung des Kursziels auf 700 Dollar, Erholung im Blick",
+   "titel_original": "TSMC Advances on $700 Target Hike, Eyes Recovery",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNUFRRnJBdjJuR2FOb2R1YVFEWnNsa2wycjVvdlEyOTd1TkdRd0l1OVp1eTY0OXM5U0FCMUJnS2UwNVNxbmZqQzJTRUdjVktGam9lS1VlM185ZjBreWFyZEJEWk4ybjZJSkx2T0RvSDBYdzlRZ1YtZE82SnlHbHBYLWlpWGRUWnc2S3BuQ3VzTkc?oc=5",
+   "quelle": "TradingPedia",
+   "zeit": "2026-12-17T10:40:04Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "iphone",
+    "mac",
+    "tsmc"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Ein Analyst hat das Kursziel für TSMC auf 700 Dollar angehoben, die Aktie legte zu. Die Erholung wird als möglich gesehen.",
+   "wirkung": "Eine Zielanhebung beim Hauptchipfertiger zeigt positive Erwartungen an die Halbleiternachfrage, die auch Apple zugutekommt. Der Effekt auf die Apple-Aktie ist indirekt und begrenzt.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.8
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T12:26:48Z",
+   "reaktion": {
+    "start": 326.57,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "f45426c9ecad72:IONQ",
+   "ticker": "IONQ",
+   "titel": "IBM-Entlassungen: 230 Mitarbeiter verlieren nach 10-minütigem Meeting ihren Job",
+   "titel_original": "IBM Layoffs: 230 Employees Lose Jobs After 10-Minute Meeting",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbkxwNFFIOV9ZWERSRzItWDdwRVFlNmhrY2lQU1NHZl9aZHBwdlc2d2RFUkRxSm9vSE9PcTBzR3pMVzJxb01CcTZEb1dfSDZqeWc2OWJOajl6SEtTZk9QWFI5SDRCN0lNcjA0dWFxQzRNWTgwbzlaeXJlYzBHemdMTUxmLXY2dTN6d1hQMmVpRl83MGtIWjM2NmtVbDNWaEF5aDExalFkUy1TUy1mQ3REcTBQN0J3YzBBMTNwTGl6SWN4OEl5dWd30gHMAUFVX3lxTE50NFNFZVlMTy1yc1pNaXJHRk1MODdfVmU5V04xeS15SGh3RHJYUXJQNURJWThXaVNzSTIyaV9HLW1CZEZEUUEweHIwelJPLTRDQmNPelo0Rnl2dEhMWjhNRjMwRXJjZ212S05sVFVtVUpzUVR1S3ctZUdWNUpRY0E5b202RDczS3ZGTEJ4RW9jaHlubkV3cTFHbzNxdVF1Q3pIeWpuWmFKcTkyVEpwc1R0ZTBZT1ZXd0hnTDNEX2x2NE12NVduc3hEUGtFVg?oc=5",
+   "quelle": "Deccan Chronicle",
+   "zeit": "2026-12-17T09:31:58Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Management",
+   "zusammenfassung": "IBM streicht laut Bericht 230 Stellen in Costa Rica, die Mitteilung erfolgte in einem kurzen Online-Meeting. Es geht um Personalabbau bei einem Konkurrenten im Quantenbereich.",
+   "wirkung": "Stellenabbau bei IBM kann auf Kostendruck hindeuten, ist für IonQ aber nur indirekt relevant. Ein Kurseinfluss ist wahrscheinlich gering, da der Konkurrent sein Quantengeschäft nicht direkt betroffen sieht.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -0.5,
+    0.5
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T12:27:19Z",
+   "reaktion": {
+    "start": 29.97,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "f45426c9ecad72:QBTS",
+   "ticker": "QBTS",
+   "titel": "IBM-Entlassungen: 230 Mitarbeiter verlieren nach 10-minütigem Meeting ihre Jobs",
+   "titel_original": "IBM Layoffs: 230 Employees Lose Jobs After 10-Minute Meeting",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbkxwNFFIOV9ZWERSRzItWDdwRVFlNmhrY2lQU1NHZl9aZHBwdlc2d2RFUkRxSm9vSE9PcTBzR3pMVzJxb01CcTZEb1dfSDZqeWc2OWJOajl6SEtTZk9QWFI5SDRCN0lNcjA0dWFxQzRNWTgwbzlaeXJlYzBHemdMTUxmLXY2dTN6d1hQMmVpRl83MGtIWjM2NmtVbDNWaEF5aDExalFkUy1TUy1mQ3REcTBQN0J3YzBBMTNwTGl6SWN4OEl5dWd30gHMAUFVX3lxTE50NFNFZVlMTy1yc1pNaXJHRk1MODdfVmU5V04xeS15SGh3RHJYUXJQNURJWThXaVNzSTIyaV9HLW1CZEZEUUEweHIwelJPLTRDQmNPelo0Rnl2dEhMWjhNRjMwRXJjZ212S05sVFVtVUpzUVR1S3ctZUdWNUpRY0E5b202RDczS3ZGTEJ4RW9jaHlubkV3cTFHbzNxdVF1Q3pIeWpuWmFKcTkyVEpwc1R0ZTBZT1ZXd0hnTDNEX2x2NE12NVduc3hEUGtFVg?oc=5",
+   "quelle": "Deccan Chronicle",
+   "zeit": "2026-12-17T09:31:58Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm",
+    "quanten-thema"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Management",
+   "zusammenfassung": "IBM hat in Costa Rica 230 Stellen gestrichen, laut Berichten per kurzem Teams-Call. Die Meldung betrifft eine Umstrukturierung beim Konkurrenten.",
+   "wirkung": "Stellenabbau kann auf Restrukturierung oder Kostendruck bei IBM hindeuten, hat aber für D-Wave keinen direkten Einfluss. Eine indirekte Wirkung über die Wahrnehmung des Quantenmarkts ist kaum messbar.",
+   "sicherheit": 0.75,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T12:27:30Z",
+   "reaktion": {
+    "start": 8.69,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "f45426c9ecad72:RGTI",
+   "ticker": "RGTI",
+   "titel": "IBM-Entlassungen: 230 Mitarbeiter verlieren nach 10-minütigem Meeting ihre Stelle",
+   "titel_original": "IBM Layoffs: 230 Employees Lose Jobs After 10-Minute Meeting",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbkxwNFFIOV9ZWERSRzItWDdwRVFlNmhrY2lQU1NHZl9aZHBwdlc2d2RFUkRxSm9vSE9PcTBzR3pMVzJxb01CcTZEb1dfSDZqeWc2OWJOajl6SEtTZk9QWFI5SDRCN0lNcjA0dWFxQzRNWTgwbzlaeXJlYzBHemdMTUxmLXY2dTN6d1hQMmVpRl83MGtIWjM2NmtVbDNWaEF5aDExalFkUy1TUy1mQ3REcTBQN0J3YzBBMTNwTGl6SWN4OEl5dWd30gHMAUFVX3lxTE50NFNFZVlMTy1yc1pNaXJHRk1MODdfVmU5V04xeS15SGh3RHJYUXJQNURJWThXaVNzSTIyaV9HLW1CZEZEUUEweHIwelJPLTRDQmNPelo0Rnl2dEhMWjhNRjMwRXJjZ212S05sVFVtVUpzUVR1S3ctZUdWNUpRY0E5b202RDczS3ZGTEJ4RW9jaHlubkV3cTFHbzNxdVF1Q3pIeWpuWmFKcTkyVEpwc1R0ZTBZT1ZXd0hnTDNEX2x2NE12NVduc3hEUGtFVg?oc=5",
+   "quelle": "Deccan Chronicle",
+   "zeit": "2026-12-17T09:31:58Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Management",
+   "zusammenfassung": "IBM entlässt 230 Mitarbeiter in Costa Rica in einem kurzen Online-Meeting. Es handelt sich um Stellenabbau bei einem Wettbewerber.",
+   "wirkung": "Stellenabbau bei IBM kann auf Restrukturierung und Kostendruck im Quantum- und Technologiesektor hindeuten, hat aber kaum direkten Einfluss auf Rigetti. Eine mögliche Lesart ist ein vorsichtigerer Investitionskurs der Konkurrenz, was zwar unsicher ist.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -0.5,
+    0.5
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T12:27:41Z",
+   "reaktion": {
+    "start": 10.42,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "8c2afd6bb86edb:IONQ",
+   "ticker": "IONQ",
+   "titel": "IBM streicht 230 Stellen in Costa Rica per 10-minütigem Teams-Call, da Beratungsvisa-Regeln verschärft werden",
+   "titel_original": "IBM cuts 230 jobs in Costa Rica via 10-minute teams call, as consulting visa policy tightens",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdTVvTVotZmVKUDVNUzFNLUlXU3ZvVVRJOHhWbGxRdnN2Qnp5YWREZ3dRS1g4SG5VNFJnVmZ5TFdLUG5KMjEwTE81Z2k2dW1iT0VWdjhPZVVZbXRjZlhJNlo4WjQ0M21SWTRZOTVIMVo5MnFCUEl1QmpSWTdrNDFkTExQMHJtYjR6RmFz?oc=5",
+   "quelle": "Wocult",
+   "zeit": "2026-12-17T09:08:32Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Management",
+   "zusammenfassung": "IBM baut 230 Stellen in Costa Rica ab, parallel verschärfen sich die Visaregeln für Beratungstätigkeiten. Die Meldung betrifft vor allem das Dienstleistungsgeschäft von IBM.",
+   "wirkung": "Der Stellenabbau betrifft das Beratungsgeschäft und hat kaum direkten Bezug zum Quantencomputing. Für IonQ ist die Auswirkung auf den Kurs praktisch nicht vorhanden.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -0.5,
+    0.5
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T12:27:19Z",
+   "reaktion": {
+    "start": 29.97,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "8c2afd6bb86edb:QBTS",
+   "ticker": "QBTS",
+   "titel": "IBM streicht 230 Stellen in Costa Rica per 10-minütigem Teams-Call, Beratungsvisa-Regeln verschärfen sich",
+   "titel_original": "IBM cuts 230 jobs in Costa Rica via 10-minute teams call, as consulting visa policy tightens",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdTVvTVotZmVKUDVNUzFNLUlXU3ZvVVRJOHhWbGxRdnN2Qnp5YWREZ3dRS1g4SG5VNFJnVmZ5TFdLUG5KMjEwTE81Z2k2dW1iT0VWdjhPZVVZbXRjZlhJNlo4WjQ0M21SWTRZOTVIMVo5MnFCUEl1QmpSWTdrNDFkTExQMHJtYjR6RmFz?oc=5",
+   "quelle": "Wocult",
+   "zeit": "2026-12-17T09:08:32Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Management",
+   "zusammenfassung": "IBM baut in Costa Rica 230 Stellen ab, wobei zugleich die Visaregeln für Beratungstätigkeiten strenger werden. Die Meldung betrifft vor allem Personalpolitik beim Konkurrenten.",
+   "wirkung": "Die Meldung zeigt Restrukturierung bei IBM, hat aber keinen direkten Bezug zu D-Wave. Ein Kurseffekt ist höchstens indirekt über die Branchenstimmung zu erwarten.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T12:27:30Z",
+   "reaktion": {
+    "start": 8.69,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "8c2afd6bb86edb:RGTI",
+   "ticker": "RGTI",
+   "titel": "IBM streicht 230 Stellen in Costa Rica per 10-minütigem Teams-Call, Beratungsvisa-Regeln verschärfen sich",
+   "titel_original": "IBM cuts 230 jobs in Costa Rica via 10-minute teams call, as consulting visa policy tightens",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdTVvTVotZmVKUDVNUzFNLUlXU3ZvVVRJOHhWbGxRdnN2Qnp5YWREZ3dRS1g4SG5VNFJnVmZ5TFdLUG5KMjEwTE81Z2k2dW1iT0VWdjhPZVVZbXRjZlhJNlo4WjQ0M21SWTRZOTVIMVo5MnFCUEl1QmpSWTdrNDFkTExQMHJtYjR6RmFz?oc=5",
+   "quelle": "Wocult",
+   "zeit": "2026-12-17T09:08:32Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Management",
+   "zusammenfassung": "IBM baut 230 Stellen in Costa Rica ab, parallel verschärfen sich Visa-Regeln für Beratungstätigkeiten. Die Meldung betrifft vor allem den Dienstleistungsbereich von IBM.",
+   "wirkung": "Die Meldung hat voraussichtlich kaum Einfluss auf Rigetti, da es um Consulting-Personal geht und nicht um Quantenhardware. Unsicher bleibt, ob sich daraus Signale über die Gesamtstrategie von IBM ableiten lassen.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -0.5,
+    0.5
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T12:27:41Z",
+   "reaktion": {
+    "start": 10.42,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "49380d8091b6e8:IONQ",
+   "ticker": "IONQ",
+   "titel": "IBM-Umfrage: 61 % der Beschäftigten finden Kommunikation mit Kollegen frustrierender als KI; KI-Token-Ausgaben sollen um 49 % steigen",
+   "titel_original": "IBM Survey: 61% of Workers Find Communicating With Colleagues More Frustrating Than AI… AI Token Spending Projected to Surge 49%",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE55WGoyLVRaSkJGNlFTYlZsdHlpN2lJdDVMblUtV2pUWmQ1c2p4NlBpbkM1XzlXa0pKRnZhY0hhSkpkU29xTWtyRTNzZXJMdEgyT0UwYzRPZ1RDb3IxV1lfWmVhRFNPRmNEWEZfUUdhN1NoR0s0THc?oc=5",
+   "quelle": "BigGo Finance",
+   "zeit": "2026-12-17T09:05:00Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Eine IBM-Umfrage zu Arbeitsfrust und Prognosen zu steigenden KI-Token-Ausgaben wird veröffentlicht. Es handelt sich um eine Umfrage ohne Finanzkennzahlen.",
+   "wirkung": "Die Umfrage hat keinen direkten Bezug zu Quantencomputing oder IonQs Geschäft. Ein Kurseffekt ist nicht erkennbar.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T12:27:19Z",
+   "reaktion": {
+    "start": 29.97,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "49380d8091b6e8:RGTI",
+   "ticker": "RGTI",
+   "titel": "IBM-Umfrage: 61% der Beschäftigten finden Kommunikation mit Kollegen frustrierender als KI, KI-Token-Ausgaben sollen um 49% steigen",
+   "titel_original": "IBM Survey: 61% of Workers Find Communicating With Colleagues More Frustrating Than AI… AI Token Spending Projected to Surge 49%",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE55WGoyLVRaSkJGNlFTYlZsdHlpN2lJdDVMblUtV2pUWmQ1c2p4NlBpbkM1XzlXa0pKRnZhY0hhSkpkU29xTWtyRTNzZXJMdEgyT0UwYzRPZ1RDb3IxV1lfWmVhRFNPRmNEWEZfUUdhN1NoR0s0THc?oc=5",
+   "quelle": "BigGo Finance",
+   "zeit": "2026-12-17T09:05:00Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm",
+    "quanten-thema"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Eine IBM-Umfrage zeigt Frustration bei Mitarbeitern und prognostiziert stark steigende KI-Ausgaben. Die Zahlen beziehen sich auf den allgemeinen KI-Markt.",
+   "wirkung": "Ein wachsender KI-Token-Verbrauch kann die allgemeine Nachfrage nach Rechenleistung stützen, für Rigetti als Quantenhardware-Anbieter ist der Zusammenhang aber nur indirekt. Die Auswirkung auf den Kurs dürfte gering sein.",
+   "sicherheit": 0.4,
+   "erwartung": [
+    0.0,
+    0.5
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T12:27:41Z",
+   "reaktion": {
+    "start": 10.42,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "2f177dbe45c2b8:IONQ",
+   "ticker": "IONQ",
+   "titel": "IBM-Entlassungen: 230 Stellen in Costa Rica im Zuge globaler Umstrukturierung gestrichen",
+   "titel_original": "IBM layoffs: 230 jobs cut in Costa Rica amid global workforce restructuring",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONlFzNTZ0MUk1MmNpaWJ1NjNoUDdSMDJEc1VBbmlLTGJ0dXlvRGZ2OF8tZlEyd20zbTZnbnpaOVU0RUFLb1RIVGl2WlA3em5XdGtjRE5kclNxOThSQnVNZms1cmhKNmlRTHpibW5CbTdWaENHUDVZNVhWUGhXSkJCZ05JUlRRTjlCZS1RTTZvZVYxSGR6Y2lCZzhqWXJYaXhUVGdxZy1QTmk3QlFSd1FPZ01PVVJicW82ak5Z?oc=5",
+   "quelle": "internationalfinance.com",
+   "zeit": "2026-12-17T09:03:30Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Management",
+   "zusammenfassung": "IBM streicht 230 Stellen in Costa Rica im Rahmen einer globalen Umstrukturierung. Die Meldung ist eine Wiederholung des gleichen Ereignisses aus anderen Quellen.",
+   "wirkung": "Der Personalabbau bei IBM ist für IonQ kaum relevant, da er nicht das Quantengeschäft betrifft. Ein Kurseinfluss ist unwahrscheinlich.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -0.5,
+    0.5
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T12:27:19Z",
+   "reaktion": {
+    "start": 29.97,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "2f177dbe45c2b8:QBTS",
+   "ticker": "QBTS",
+   "titel": "IBM-Entlassungen: 230 Stellen in Costa Rica im Zuge globaler Umstrukturierung gestrichen",
+   "titel_original": "IBM layoffs: 230 jobs cut in Costa Rica amid global workforce restructuring",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONlFzNTZ0MUk1MmNpaWJ1NjNoUDdSMDJEc1VBbmlLTGJ0dXlvRGZ2OF8tZlEyd20zbTZnbnpaOVU0RUFLb1RIVGl2WlA3em5XdGtjRE5kclNxOThSQnVNZms1cmhKNmlRTHpibW5CbTdWaENHUDVZNVhWUGhXSkJCZ05JUlRRTjlCZS1RTTZvZVYxSGR6Y2lCZzhqWXJYaXhUVGdxZy1QTmk3QlFSd1FPZ01PVVJicW82ak5Z?oc=5",
+   "quelle": "internationalfinance.com",
+   "zeit": "2026-12-17T09:03:30Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Management",
+   "zusammenfassung": "IBM streicht 230 Stellen in Costa Rica im Rahmen einer globalen Umstrukturierung. Die Nachricht betrifft den Konkurrenten IBM.",
+   "wirkung": "Die Umstrukturierung bei IBM ist für D-Wave nur mittelbar relevant. Ein direkter Kurseffekt ist nicht zu erwarten.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T12:27:30Z",
+   "reaktion": {
+    "start": 8.69,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "2f177dbe45c2b8:RGTI",
+   "ticker": "RGTI",
+   "titel": "IBM-Entlassungen: 230 Stellen in Costa Rica im Rahmen globaler Umstrukturierung gestrichen",
+   "titel_original": "IBM layoffs: 230 jobs cut in Costa Rica amid global workforce restructuring",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONlFzNTZ0MUk1MmNpaWJ1NjNoUDdSMDJEc1VBbmlLTGJ0dXlvRGZ2OF8tZlEyd20zbTZnbnpaOVU0RUFLb1RIVGl2WlA3em5XdGtjRE5kclNxOThSQnVNZms1cmhKNmlRTHpibW5CbTdWaENHUDVZNVhWUGhXSkJCZ05JUlRRTjlCZS1RTTZvZVYxSGR6Y2lCZzhqWXJYaXhUVGdxZy1QTmk3QlFSd1FPZ01PVVJicW82ak5Z?oc=5",
+   "quelle": "internationalfinance.com",
+   "zeit": "2026-12-17T09:03:30Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Management",
+   "zusammenfassung": "IBM streicht 230 Stellen in Costa Rica als Teil einer globalen Umstrukturierung. Die Meldung wiederholt im Kern die bereits bekannten Entlassungsberichte.",
+   "wirkung": "Die Umstrukturierung bei IBM hat für Rigetti voraussichtlich keine spürbare Bedeutung. Eventuell signalisiert sie Kostenfokus im Konzern, was aber nur schwach in den Kurs eingeht.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -0.5,
+    0.5
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T12:27:41Z",
+   "reaktion": {
+    "start": 10.42,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "a8462f6b8f3ee8:IONQ",
+   "ticker": "IONQ",
+   "titel": "IBM-Entlassungen: Warum der Techkonzern 230 Mitarbeiter in 10 Minuten entlassen hat",
+   "titel_original": "IBM layoffs: Why the tech giant laid off 230 employees in 10 minutes",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNREdTR2REMWVhY1FZNlJ5NEdORFpLUE9NS2R5eUNsN2hOUUhtTkkzS09fWThUX1BMdzlEdGJBZTVjeVpySkVKS0RyMzBQdkMyZGtkLVpGVTdNTUF4N2U1SWlWb090MVVZTVFOaU51VjV1cDg3c0VSNlhlbjRjSGpMVk81SUwzRldhMUVmRS1QLVNhNkFkUmtHRV9lbi1wU2s5Vk13VXE3SUU1UUxwanFZYmhKY1RXSWZmWHY0SVlxZVZiZmhtdjFDT2MxU3REQ2dF0gHWAUFVX3lxTFBaWHEtRWNoUWxuTHA2Ml9PWE9pLU1iTlRac2FhOEViLUp2VHdVR0hoRFhKNjcxR1pQSTJjbTFkQkQ1cmZVcjEwM0NobG9iZXA1TTNjZG1qUm9IamhHallOdk1JVFpfZ2NENnpjYVgydEJOSFBhamotSnJnV0Ntd291Vk5kMjVJY0IxYU5LN3d3S2VpckVqOFFIaUZtSHBHME94VkRvNUpNSmJpM0V3WHhrRXJwaHZVbXlZeEhiSERuVVpsNTZ6UDh1SEhoMExvSDVWYzdHVWc?oc=5",
+   "quelle": "India Today",
+   "zeit": "2026-12-17T08:50:45Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Management",
+   "zusammenfassung": "Ein Bericht erklärt den Hintergrund der 230 Entlassungen bei IBM in Costa Rica. Es ist eine Wiederholung der bereits bekannten Meldung.",
+   "wirkung": "Ohne neue Informationen zu Quantenprodukten oder Finanzkennzahlen ist kein relevanter Kurseffekt für IonQ zu erwarten.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -0.5,
+    0.5
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T12:27:19Z",
+   "reaktion": {
+    "start": 29.97,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "a8462f6b8f3ee8:QBTS",
+   "ticker": "QBTS",
+   "titel": "IBM-Entlassungen: Warum der Techkonzern 230 Mitarbeiter in 10 Minuten entlassen hat",
+   "titel_original": "IBM layoffs: Why the tech giant laid off 230 employees in 10 minutes",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNREdTR2REMWVhY1FZNlJ5NEdORFpLUE9NS2R5eUNsN2hOUUhtTkkzS09fWThUX1BMdzlEdGJBZTVjeVpySkVKS0RyMzBQdkMyZGtkLVpGVTdNTUF4N2U1SWlWb090MVVZTVFOaU51VjV1cDg3c0VSNlhlbjRjSGpMVk81SUwzRldhMUVmRS1QLVNhNkFkUmtHRV9lbi1wU2s5Vk13VXE3SUU1UUxwanFZYmhKY1RXSWZmWHY0SVlxZVZiZmhtdjFDT2MxU3REQ2dF0gHWAUFVX3lxTFBaWHEtRWNoUWxuTHA2Ml9PWE9pLU1iTlRac2FhOEViLUp2VHdVR0hoRFhKNjcxR1pQSTJjbTFkQkQ1cmZVcjEwM0NobG9iZXA1TTNjZG1qUm9IamhHallOdk1JVFpfZ2NENnpjYVgydEJOSFBhamotSnJnV0Ntd291Vk5kMjVJY0IxYU5LN3d3S2VpckVqOFFIaUZtSHBHME94VkRvNUpNSmJpM0V3WHhrRXJwaHZVbXlZeEhiSERuVVpsNTZ6UDh1SEhoMExvSDVWYzdHVWc?oc=5",
+   "quelle": "India Today",
+   "zeit": "2026-12-17T08:50:45Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Management",
+   "zusammenfassung": "Ein Bericht erläutert die Hintergründe des IBM-Stellenabbaus von 230 Mitarbeitern in Costa Rica. Die Meldung behandelt Personalmaßnahmen beim Konkurrenten.",
+   "wirkung": "Der Stellenabbau bei IBM hat für D-Wave keine direkte Auswirkung. Allenfalls entsteht eine indirekte Wirkung über die allgemeine Wahrnehmung der Techbranche.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T12:27:30Z",
+   "reaktion": {
+    "start": 8.69,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "a8462f6b8f3ee8:RGTI",
+   "ticker": "RGTI",
+   "titel": "IBM-Entlassungen: Warum der Techkonzern 230 Mitarbeiter in 10 Minuten entlassen hat",
+   "titel_original": "IBM layoffs: Why the tech giant laid off 230 employees in 10 minutes",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNREdTR2REMWVhY1FZNlJ5NEdORFpLUE9NS2R5eUNsN2hOUUhtTkkzS09fWThUX1BMdzlEdGJBZTVjeVpySkVKS0RyMzBQdkMyZGtkLVpGVTdNTUF4N2U1SWlWb090MVVZTVFOaU51VjV1cDg3c0VSNlhlbjRjSGpMVk81SUwzRldhMUVmRS1QLVNhNkFkUmtHRV9lbi1wU2s5Vk13VXE3SUU1UUxwanFZYmhKY1RXSWZmWHY0SVlxZVZiZmhtdjFDT2MxU3REQ2dF0gHWAUFVX3lxTFBaWHEtRWNoUWxuTHA2Ml9PWE9pLU1iTlRac2FhOEViLUp2VHdVR0hoRFhKNjcxR1pQSTJjbTFkQkQ1cmZVcjEwM0NobG9iZXA1TTNjZG1qUm9IamhHallOdk1JVFpfZ2NENnpjYVgydEJOSFBhamotSnJnV0Ntd291Vk5kMjVJY0IxYU5LN3d3S2VpckVqOFFIaUZtSHBHME94VkRvNUpNSmJpM0V3WHhrRXJwaHZVbXlZeEhiSERuVVpsNTZ6UDh1SEhoMExvSDVWYzdHVWc?oc=5",
+   "quelle": "India Today",
+   "zeit": "2026-12-17T08:50:45Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Management",
+   "zusammenfassung": "Ein Bericht erklärt die Hintergründe der 230 Entlassungen bei IBM in Costa Rica. Es handelt sich um eine Wiederholung bereits bekannter Nachrichten.",
+   "wirkung": "Keine wesentliche Auswirkung auf Rigetti zu erwarten. Die Meldung ist eine Wiederholung und wenig kursrelevant.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T12:27:41Z",
+   "reaktion": {
+    "start": 10.42,
     "1h": null,
     "seit": 0.0
    }
@@ -941,6 +2028,72 @@
     "start": 326.57,
     "seit": 0.0,
     "1h": null
+   }
+  },
+  {
+   "key": "cf8c506af76dcc:IONQ",
+   "ticker": "IONQ",
+   "titel": "IBM: KI verschiebt Kosten von Arbeit zu Tokens, fordert Neuaufstellung der Unternehmen",
+   "titel_original": "IBM Says AI Shifts Costs From Labor to Tokens, Urges Company Redesign",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5vZG8zM0w3My1lTHRicjd4YWRVX1h4NWVEWmhsUWlPWC1oWTZWVjYzOWNDUXdkNVVEYXN0RHpEVGRpSldmUDBsWDdzY3lFZkhrcVdXTWNyWmk?oc=5",
+   "quelle": "파이낸셜뉴스",
+   "zeit": "2026-12-17T07:34:11Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm",
+    "quanten-thema"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "IBM äußert die Einschätzung, dass KI die Kostenstruktur von Unternehmen von Personal hin zu Rechenleistung verschiebt. Es handelt sich um eine strategische Aussage ohne konkrete Zahlen.",
+   "wirkung": "Die Aussage zu KI-Kosten betrifft eher Software- und Beratungsgeschäfte als Quantencomputing. Für IonQ ist der Kurseinfluss gering, könnte aber das allgemeine Interesse an Rechenleistung stützen.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    0.5
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T12:27:19Z",
+   "reaktion": {
+    "start": 29.97,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "cf8c506af76dcc:RGTI",
+   "ticker": "RGTI",
+   "titel": "IBM: KI verlagert Kosten von Arbeit zu Token, Unternehmen sollen sich neu aufstellen",
+   "titel_original": "IBM Says AI Shifts Costs From Labor to Tokens, Urges Company Redesign",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5vZG8zM0w3My1lTHRicjd4YWRVX1h4NWVEWmhsUWlPWC1oWTZWVjYzOWNDUXdkNVVEYXN0RHpEVGRpSldmUDBsWDdzY3lFZkhrcVdXTWNyWmk?oc=5",
+   "quelle": "파이낸셜뉴스",
+   "zeit": "2026-12-17T07:34:11Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm",
+    "quanten-thema"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "IBM argumentiert, dass KI Kosten von Personal auf Rechenressourcen verschiebt und Unternehmen eine Neuaufstellung empfiehlt. Die Aussage ist strategischer Natur.",
+   "wirkung": "Die Verschiebung hin zu rechenintensiver KI kann mittelfristig die Bedeutung von Rechenleistung und damit auch des Quantencomputing-Themas stützen. Ob sich das konkret auf Rigetti auswirkt, ist aber unsicher.",
+   "sicherheit": 0.4,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T12:27:41Z",
+   "reaktion": {
+    "start": 10.42,
+    "1h": null,
+    "seit": 0.0
    }
   },
   {
@@ -6393,7 +7546,8 @@
    "reaktion": {
     "start": 29.775,
     "1h": 0.7,
-    "seit": 0.65
+    "seit": 0.65,
+    "1d": null
    }
   },
   {
