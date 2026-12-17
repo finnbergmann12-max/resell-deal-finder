@@ -76,3 +76,10 @@ ki:
   max_produkte_pro_tag: 15    # neue Produkte pro Tag
   max_usd_pro_tag: 0.30       # harte Kostengrenze pro Tag (US-Dollar)
   cache_tage: 7
+
+# Preisfehler-Wächter: prüft alle 5 Minuten, Push mit höchster Priorität
+preisfehler:
+  aktiv: true
+  min_rabatt_pct: 40          # ab so viel Rabatt gegenüber Vergleichspreis oder Marktwert
+  max_alter_minuten: 30       # nur frische Deals melden
+  extra_gruppen: []           # weitere mydealz-Gruppen nur für den Wächter

@@ -107,3 +107,19 @@ def test_ki_to_valuation():
 def test_lego_set_with_comma():
     assert matching.lego_set_number("LEGO Bluey: Blueys Familie (11217, 466 Teile) für 37,79€") == "11217"
     assert matching.lego_set_number("LEGO Technic für 39,99 Euro") is None
+
+
+def test_preisfehler_check():
+    from finder import fehler
+    D = mydealz.Deal
+    cfg = {"min_rabatt_pct": 40}
+    hit = fehler.check(D("1", "Preisfehler: LEGO 10316 Bruchtal", 99.0, None, "Otto", "u", "v"), "lego", cfg, {})
+    assert hit and "als Preisfehler gemeldet" in hit["reasons"]
+    hit = fehler.check(D("2", "LEGO 10316 Bruchtal", 200.0, None, "Otto", "u", "v"), "lego", cfg, {"lego-10316": 450.0})
+    assert hit and hit["rabatt"] > 0.5
+    assert fehler.check(D("3", "LEGO 10316 Bruchtal", 400.0, 450.0, "Otto", "u", "v"), "lego", cfg, {"lego-10316": 450.0}) is None
+
+
+def test_old_price_from_text():
+    assert mydealz._old_price("LEGO 10316 für 299€ statt 469,99€", 299.0) == 469.99
+    assert mydealz._old_price("AirPods Pro 2 (PVG 199 €)", 129.0) == 199.0

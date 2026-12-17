@@ -1,0 +1,46 @@
+name: Preisfehler-Wächter
+
+# Prüft knapp 6 Stunden lang alle 5 Minuten die mydealz-Feeds und startet sich danach selbst neu.
+# Für öffentliche Repos kosten Actions-Minuten nichts.
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "23 */6 * * *"   # Neustart, falls die Kette einmal abreißt
+
+permissions:
+  actions: write
+  contents: read
+
+concurrency:
+  group: preisfehler
+  cancel-in-progress: false
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      # Eigener Checkout, weil dieses Repo das neue SHA-256-Format nutzt
+      - name: Code holen
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: git clone --depth 1 "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" .
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Wächter
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: |
+          # Marktwerte aus dem letzten Scan alle 30 Minuten nachladen
+          ( while sleep 1800; do git pull -q --rebase origin main || true; done ) &
+          python -u -m finder.fehler 335 300
+      - name: Sich selbst neu starten
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: gh workflow run preisfehler.yml --ref main

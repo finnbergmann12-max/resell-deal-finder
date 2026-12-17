@@ -1,6 +1,7 @@
 """Deals aus mydealz-Gruppen lesen (Community meldet Preisfehler und Abverkäufe sehr schnell)."""
 from __future__ import annotations
 
+import email.utils
 import html
 import json
 import re
@@ -104,6 +105,20 @@ def parse_group_html(text: str) -> list[Deal]:
 _PRICE_RE = re.compile(r"(\d{1,5}(?:[.,]\d{2})?)\s?€")
 
 
+_OLD = re.compile(r"(?:statt|uvp|vorher|sonst|vergleichspreis|vgl\.?|idealo|pvg)\s*:?\s*(?:ab\s*)?(\d{1,5}(?:[.,]\d{2})?)\s?€?", re.I)
+
+
+def _old_price(text: str, price: float | None) -> float | None:
+    """Vergleichspreis aus Titel oder Text ("statt 99,99 €", "PVG 120 €")."""
+    if not price:
+        return None
+    for m in _OLD.finditer(text):
+        v = _num(m.group(1))
+        if v and v > price * 1.05:
+            return v
+    return None
+
+
 def parse_rss(text: str) -> list[Deal]:
     deals = []
     try:
@@ -127,8 +142,17 @@ def parse_rss(text: str) -> list[Deal]:
         if price is None:
             pm2 = _PRICE_RE.search(title)
             price = _num(pm2.group(1)) if pm2 else None
-        deals.append(Deal(id=tid, title=html.unescape(title), price=price, list_price=None,
-                          merchant=merchant, deal_url=link, shop_url=f"{BASE}/visit/threadmain/{tid}"))
+        published = 0
+        pd = item.findtext("pubDate")
+        if pd:
+            try:
+                published = int(email.utils.parsedate_to_datetime(pd).timestamp())
+            except (TypeError, ValueError):
+                pass
+        desc = re.sub(r"<[^>]+>", " ", html.unescape(item.findtext("description") or ""))
+        deals.append(Deal(id=tid, title=html.unescape(title), price=price, list_price=_old_price(title + " " + desc, price),
+                          merchant=merchant, deal_url=link, shop_url=f"{BASE}/visit/threadmain/{tid}",
+                          published=published, extra={"text": re.sub(r"\s+", " ", desc)[:600]}))
     return deals
 
 
