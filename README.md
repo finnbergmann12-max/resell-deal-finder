@@ -14,6 +14,10 @@ Findet alle 30 Minuten Preisstürze bei **LEGO**, **Pokémon TCG (versiegelt)** 
 5. **Risiko 0–100:** Datenlage, Preisstreuung, Verkaufsdauer (aus Verkaufsrate und Konkurrenzangeboten), Gewinnpuffer, Storno-Gefahr bei Preisfehlern und Markttrend. Jede Zahl wird in der App begründet.
 6. **Push** über die App *ntfy*, mit Button direkt in den Warenkorb (bei Amazon) bzw. zur Produktseite (andere Shops erlauben keinen vorbefüllten Warenkorb per Link).
 
+## Preisfehler-Wächter
+
+Ein zweiter Workflow (`preisfehler.yml`) prüft alle 5 Minuten die mydealz-Feeds. Steht „Preisfehler“ im Titel oder liegt der Preis mindestens 40 % unter dem Vergleichspreis bzw. dem bekannten Marktwert, kommt sofort ein Push mit höchster Priorität. Ohne KI, daher kostenlos. Einstellungen in `config.yaml` unter `preisfehler`.
+
 ## Wie es lernt
 
 - **Selbstkontrolle:** Jede Push-Prognose wird nach 21 Tagen mit dem dann echten Marktpreis verglichen, systematische Fehler werden je Kategorie korrigiert.
