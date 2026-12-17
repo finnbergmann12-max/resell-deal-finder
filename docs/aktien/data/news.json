@@ -1,6 +1,39 @@
 {
- "stand": "2026-12-17T23:16:32Z",
+ "stand": "2026-12-17T23:28:21Z",
  "meldungen": [
+  {
+   "key": "dd4b522b491e1a:AAPL",
+   "ticker": "AAPL",
+   "titel": "Apple Aktie: Bewertung trifft Speicherknappheit",
+   "titel_original": "Apple Aktie: Bewertung trifft Speicherknappheit",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQmdXdkFqOEZWRS1PdXZuZjNLbFFrVDZaQWctd1JOZE9DUjNqdUJvU0ROQkJUanVDTDFiZG1LdVUxZXJNY3lncnRUUEhCMGJHR3daclY3V3MzbW9nQ1ZwUU1CLTFYVFZOQUJDNWV4MGlzZHJmeVhMMGdKYjdPeGJKQmNKUXhsakJwbWlkakZuaHY4RXlObHpzZ1pHRzhBd0U?oc=5",
+   "quelle": "Börse Express",
+   "zeit": "2026-12-17T23:13:05Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "apple-services",
+    "iphone",
+    "mac"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Ein Börsenbeitrag setzt die hohe Bewertung der Apple-Aktie in Beziehung zu einer möglichen Speicherknappheit. Der Text liefert nur die Schlagzeile, keine belastbaren Details.",
+   "wirkung": "Speicherengpässe könnten Kosten für iPhone und Mac erhöhen oder Lieferungen verzögern, was Margen belasten kann. Da die Meldung dünn belegt ist, bleibt die Wirkung unsicher und ist vermutlich bereits eingepreist.",
+   "sicherheit": 0.4,
+   "erwartung": [
+    -2.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T23:25:30Z",
+   "reaktion": {
+    "start": 328.73,
+    "seit": 0.0
+   }
+  },
   {
    "key": "af16e443af668b:NVDA",
    "ticker": "NVDA",
@@ -29,6 +62,39 @@
    ],
    "methode": "ki",
    "gefunden": "2026-12-17T23:13:40Z",
+   "reaktion": {
+    "start": 137.77,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "19e63de48fceaf:NVDA",
+   "ticker": "NVDA",
+   "titel": "Meinung: Nvidia hat \"den besten Chip der Welt\" bei 9,6-fachem Forward-KGV, laut David Katz. Zeit zum Kauf?",
+   "titel_original": "Opinion: Nvidia Has “the Best Chip in the World” at 9.6x Forward Earnings, per David Katz. Time to Buy?",
+   "link": "https://www.tikr.com/blog/opinion-nvidia-has-the-best-chip-in-the-world-at-9-6x-forward-earnings-per-david-katz-time-to-buy?ref=yahoofinance&tlnk=yf-261217-hwf5m5h2&.tsrc=rss",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-17T23:08:06Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "jensen-huang",
+    "ki-boom",
+    "nvidia-datacenter"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Ein Meinungsbeitrag argumentiert, die Aktie sei nach einem Tief vom 14. Dezember günstig bewertet, mit einem Forward-KGV von 9,6. Das Tief liegt auf dem niedrigsten Stand seit Mai 2025.",
+   "wirkung": "Eine Kaufempfehlung aus einer Meinungskolumne hat meist nur begrenzte Kurswirkung, kann aber kurzfristig Käufer anziehen. Die günstige Bewertung ist bereits bekannt und stark von den Gewinnerwartungen abhängig, die unsicher sind.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    2.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T23:25:41Z",
    "reaktion": {
     "start": 137.77,
     "seit": 0.0
@@ -580,7 +646,8 @@
    "gefunden": "2026-12-17T22:28:54Z",
    "reaktion": {
     "start": 102.34,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -612,7 +679,8 @@
    "gefunden": "2026-12-17T22:28:54Z",
    "reaktion": {
     "start": 102.34,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -643,7 +711,8 @@
    "gefunden": "2026-12-17T22:28:58Z",
    "reaktion": {
     "start": 33.05,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -674,7 +743,8 @@
    "gefunden": "2026-12-17T22:43:32Z",
    "reaktion": {
     "start": 137.77,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -708,7 +778,8 @@
    "gefunden": "2026-12-17T22:28:54Z",
    "reaktion": {
     "start": 102.34,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -740,7 +811,8 @@
    "gefunden": "2026-12-17T22:28:44Z",
    "reaktion": {
     "start": 137.77,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -2398,6 +2470,74 @@
     "start": 137.949,
     "1h": null,
     "seit": -0.13
+   }
+  },
+  {
+   "key": "111804b738efa6:AAPL",
+   "ticker": "AAPL",
+   "titel": "Samsung und TSMC erweitern US-Investitionen, während Amerika Chipproduktion an sich zieht",
+   "titel_original": "Samsung and TSMC Expand U.S. Investment as America Grabs Chip Production",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdFZBT19hQjV2aElXcTBNN3dqWFB1b2dQR192S1ZXV1BLWnVaQ0JBTHk2Y1h0cVRDNGFWazlDdTZHQUVwQnBZLU43S1B4X2I1bmVBMkFCYzd2QTZ1ZTBOZ2ZheW5fZ2R3cFRVaFNWUk1KSmk2b2JQWVQyR2JyN1BrbDg4d0xSYnBt?oc=5",
+   "quelle": "조선일보",
+   "zeit": "2026-12-17T20:58:17Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "samsung",
+    "tsmc",
+    "zoelle"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "Samsung und TSMC bauen ihre Investitionen in den USA aus, da die Regierung die Chipfertigung ins Land holen will. Die Meldung betrifft Apples wichtigsten Chip-Zulieferer TSMC direkt.",
+   "wirkung": "Mehr US-Fertigung kann Apples Lieferkette gegenüber geopolitischen Risiken stabilisieren und Zölle abfedern, was langfristig positiv wirkt. Kurzfristig sind die Kosten und Ausbauzeiten jedoch ungewiss, und der Effekt auf den Apple-Kurs bleibt gering.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T23:25:30Z",
+   "reaktion": {
+    "start": 328.7,
+    "1h": null,
+    "seit": 0.01
+   }
+  },
+  {
+   "key": "111804b738efa6:NVDA",
+   "ticker": "NVDA",
+   "titel": "Samsung und TSMC erweitern US-Investitionen, während Amerika die Chipproduktion an sich zieht",
+   "titel_original": "Samsung and TSMC Expand U.S. Investment as America Grabs Chip Production",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdFZBT19hQjV2aElXcTBNN3dqWFB1b2dQR192S1ZXV1BLWnVaQ0JBTHk2Y1h0cVRDNGFWazlDdTZHQUVwQnBZLU43S1B4X2I1bmVBMkFCYzd2QTZ1ZTBOZ2ZheW5fZ2R3cFRVaFNWUk1KSmk2b2JQWVQyR2JyN1BrbDg4d0xSYnBt?oc=5",
+   "quelle": "조선일보",
+   "zeit": "2026-12-17T20:58:17Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "nvidia-datacenter",
+    "samsung",
+    "tsmc"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "Samsung und TSMC kündigen eine Ausweitung ihrer Investitionen in den USA an. Die Meldung spiegelt eine politisch gewollte Verlagerung der Chipfertigung in die USA wider.",
+   "wirkung": "TSMC fertigt alle Nvidia-GPUs, daher kann ein größerer US-Standort die Lieferkette robuster machen und Risiken aus Taiwan mindern. Der Effekt ist aber langfristig und die Kapazitäten entstehen erst in Jahren.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T23:25:41Z",
+   "reaktion": {
+    "start": 137.97,
+    "1h": null,
+    "seit": -0.14
    }
   },
   {
@@ -9419,6 +9559,107 @@
    }
   },
   {
+   "key": "32a24ba2a5a91f:IONQ",
+   "ticker": "IONQ",
+   "titel": "IBM erweitert den Zugang zu Quanten-Falcon-Chips für Forschung und Ökosystemwachstum",
+   "titel_original": "IBM Erweitert den Zugang zu Quanten-Falcon-Chips für Forschung und Ökosystemwachstum",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1GRURzaXB4RkNpNjdnay1qMEx3elp0U09sZXB0Z0pwRUlWQzRiUWJwODNNYktwWWFxNjM2Ylo1UVZ1eFNoY0ZRTFVPazV4Y241ZElvZC0zak1hOU9lcXdWZTc1V3NSWFMwcTJhUjZyTkZaVTFWMnJHLXRCWjJUQQ?oc=5",
+   "quelle": "blockchain.news",
+   "zeit": "2026-12-17T16:58:33Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm",
+    "quanten-thema"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Konkurrenz",
+   "zusammenfassung": "IBM weitet den Zugang zu seinen Quanten-Falcon-Chips für Forschungseinrichtungen und Partner aus. Der Text der Meldung ist nur sehr knapp, konkrete Details zu Umfang und Konditionen fehlen.",
+   "wirkung": "Für IonQ ist das eher ein Signal für wachsenden Wettbewerb im Quantencomputing um Forschungskunden und Ökosystempartner. Ein direkter, messbarer Effekt auf den IonQ-Kurs ist unwahrscheinlich, zumal IBM supraleitende Chips nutzt und keine Ionenfallen. Die Einschätzung bleibt unsicher, da die Quellenlage dünn ist.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T23:25:54Z",
+   "reaktion": {
+    "start": 31.7293,
+    "1h": 1.06,
+    "seit": 4.16
+   }
+  },
+  {
+   "key": "32a24ba2a5a91f:QBTS",
+   "ticker": "QBTS",
+   "titel": "IBM erweitert den Zugang zu Quanten-Falcon-Chips für Forschung und Ökosystemwachstum",
+   "titel_original": "IBM Erweitert den Zugang zu Quanten-Falcon-Chips für Forschung und Ökosystemwachstum",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1GRURzaXB4RkNpNjdnay1qMEx3elp0U09sZXB0Z0pwRUlWQzRiUWJwODNNYktwWWFxNjM2Ylo1UVZ1eFNoY0ZRTFVPazV4Y241ZElvZC0zak1hOU9lcXdWZTc1V3NSWFMwcTJhUjZyTkZaVTFWMnJHLXRCWjJUQQ?oc=5",
+   "quelle": "blockchain.news",
+   "zeit": "2026-12-17T16:58:33Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "dwave-gate",
+    "ibm",
+    "quanten-thema"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Konkurrenz",
+   "zusammenfassung": "IBM macht seine Falcon-Quantenchips einem größeren Kreis aus Forschung und Partnern zugänglich und baut so sein Quantenökosystem aus. Der Text der Meldung ist nur sehr knapp, konkrete Zahlen fehlen.",
+   "wirkung": "Ein breiterer Zugang stärkt IBM als Konkurrenten im Quantencomputing, was die Wettbewerbsposition von D-Wave im Gate-Modell-Umfeld und bei Entwicklern etwas belasten könnte. Direkte Auswirkungen auf das Annealing-Geschäft von D-Wave sind eher gering. Der Kurseffekt dürfte begrenzt und schwer messbar sein.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -1.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T23:25:56Z",
+   "reaktion": {
+    "start": 9.185,
+    "1h": -0.22,
+    "seit": 1.47
+   }
+  },
+  {
+   "key": "32a24ba2a5a91f:RGTI",
+   "ticker": "RGTI",
+   "titel": "IBM erweitert den Zugang zu Quanten-Falcon-Chips für Forschung und Ökosystemwachstum",
+   "titel_original": "IBM Erweitert den Zugang zu Quanten-Falcon-Chips für Forschung und Ökosystemwachstum",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1GRURzaXB4RkNpNjdnay1qMEx3elp0U09sZXB0Z0pwRUlWQzRiUWJwODNNYktwWWFxNjM2Ylo1UVZ1eFNoY0ZRTFVPazV4Y241ZElvZC0zak1hOU9lcXdWZTc1V3NSWFMwcTJhUjZyTkZaVTFWMnJHLXRCWjJUQQ?oc=5",
+   "quelle": "blockchain.news",
+   "zeit": "2026-12-17T16:58:33Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm",
+    "quanten-thema",
+    "rigetti-chips"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Konkurrenz",
+   "zusammenfassung": "IBM stellt seine Falcon-Quantenchips einem größeren Kreis aus Forschung und Entwicklern zur Verfügung und baut so sein Ökosystem aus. Der Text der Meldung ist sehr knapp, weitere Details fehlen.",
+   "wirkung": "Ein breiteres Ökosystem um IBM kann Entwickler und Forschungsgelder binden, die sonst zu Rigetti oder anderen Anbietern fließen würden. Der Effekt auf den Rigetti-Kurs dürfte gering und indirekt sein, da es sich um einen Konkurrenten-Schritt handelt, der das Marktumfeld insgesamt aber bestätigt. Unsicher bleibt, wie stark IBM mit diesem Schritt tatsächlich Marktanteile gewinnt.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -1.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T23:25:59Z",
+   "reaktion": {
+    "start": 11.1108,
+    "1h": 0.35,
+    "seit": 1.25
+   }
+  },
+  {
    "key": "900b833e5a19c6:AAPL",
    "ticker": "AAPL",
    "titel": "Apple-Aktie: Bullen-Story unter Beschuss",
@@ -10500,6 +10741,73 @@
    }
   },
   {
+   "key": "7fd5c695796a6f:NVDA",
+   "ticker": "NVDA",
+   "titel": "NVIDIA Aktie: Senatsausschuss fordert Aussagen von Vorstand und Chefjurist",
+   "titel_original": "NVIDIA Aktie: Senatsausschuss fordert Aussagen von Vorstand und Chefjurist",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYkZpZXprMF8wWWE1YXdJNFhFZzZLZllVbkVlVnAyX0E4SjctRFM4ZVZHaEV6VHQ3UzVzVEllc29JVTJtQXlaYWNHZmJ3MjdTSno4ZTY5WTUtaFZHMVU2UThESHh0MjFFNnJwTE8zOEh1Z2dBQTUyUnFVdllIRjdwdUpDazhycWVjRktjRHBjMUlob252RkI3bXJWa1U3dUE0akZLVFFta24?oc=5",
+   "quelle": "Goldesel.de",
+   "zeit": "2026-12-17T16:25:12Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "china",
+    "exportverbot",
+    "jensen-huang"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Recht",
+   "zusammenfassung": "Ein Senatsausschuss verlangt Aussagen von Nvidia-Vorstand und Chefjurist. Den genauen Anlass liefert die Meldung nicht.",
+   "wirkung": "Ein Kongressverfahren gegen die Führung kann Unsicherheit schaffen und Reputationsrisiken bergen, besonders im Zusammenhang mit Exportfragen. Ob daraus konkrete Auflagen oder Strafen folgen, ist offen.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -3.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T23:25:41Z",
+   "reaktion": {
+    "start": 135.5014,
+    "1h": 0.32,
+    "seit": 1.67
+   }
+  },
+  {
+   "key": "bfb27a44128635:NVDA",
+   "ticker": "NVDA",
+   "titel": "Lutnick bestreitet, dass sein Sohn nach China-Briefing Nvidia-Aktien verkauft hat",
+   "titel_original": "Lutnick bestreitet, dass sein Sohn nach China-Briefing Nvidia-Aktien verkauft hat",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNRFZleXJYWjcxUkZyOHF2aXdFV0VtMzZXTy0zcnE2SC1OT1Q3ZnQ5TG1yV3BHSlZQUWNnd1NqcDRlb2xLeTZvdlBaRUwtNThKMVZkU2FKdlJhSFBNVVVFaWQtOXBTS2hnYUVCQ0dPMFhiVkpwM0lMOHV3Y2JvQTZ6Z2V5OExjWjBubWg1VkdGWndqYzBDMG1WbnExNXhsUmNDM1hMeFBGSndJbzQ0c0FJRG8xTC1JMTFsNjVCSGJYNHlaaVN2R1drcDhCZlpoNE9YdWNqU3VBMUdCb1JfSGxV?oc=5",
+   "quelle": "MarketScreener Deutschland",
+   "zeit": "2026-12-17T16:24:55Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "china",
+    "exportverbot"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Politik",
+   "zusammenfassung": "Handelsminister Lutnick weist den Vorwurf zurück, sein Sohn habe nach einem China-Briefing Nvidia-Aktien verkauft. Der Vorgang wirft Fragen zu Insiderwissen auf.",
+   "wirkung": "Der Vorwurf kann das Vertrauen in die politische Chip-Regulierung und in die Aktie belasten, falls Ermittlungen folgen. Ein direkter fundamentaler Effekt auf Nvidia ist nicht erkennbar.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -1.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T23:25:41Z",
+   "reaktion": {
+    "start": 135.5014,
+    "1h": 0.32,
+    "seit": 1.67
+   }
+  },
+  {
    "key": "30f11d6b1f6f10:AAPL",
    "ticker": "AAPL",
    "titel": "TSMC-Aktien steigen um 4,72 % nach 22,6-Milliarden-Dollar-Plan für 2-Nanometer-Fab in Texas",
@@ -10733,6 +11041,40 @@
     "start": 327.83,
     "seit": 0.27,
     "1h": 0.4
+   }
+  },
+  {
+   "key": "166612f50d2010:NVDA",
+   "ticker": "NVDA",
+   "titel": "Wie Washingtons neue Regel zur Rückseiten-Stromversorgung TSMCs nächsten Leading-Edge-Knoten hinter eine Lizenzschranke stellt",
+   "titel_original": "How Washington's new rule on backside power puts TSMC's next leading-edge node behind a licence wall",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSHdYTDVEVlNxMjhhMGZVTUxlVlBRd25UWEZmZ0J0Q2I5bmxraHZoMUxWUWdXZ2poQndrRVBZMWZVWFdKdzY3MDRRSjA4dFF0azBuUUVIdU5aYVZtNDdWTjhZMzlVTmJEZFR4WnlMOXY3cHA1QVNwUlFMVnZaLWJJTEpxX0wyRmZpSVl5dg?oc=5",
+   "quelle": "digitimes",
+   "zeit": "2026-12-17T16:18:00Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "exportverbot",
+    "nvidia-datacenter",
+    "tsmc"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 3,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Exportverbot",
+   "zusammenfassung": "Eine neue US-Regel zur Rückseiten-Stromversorgung soll TSMCs nächsten Leading-Edge-Prozess an eine Lizenzpflicht koppeln. Das betrifft die Verfügbarkeit fortschrittlicher Fertigung.",
+   "wirkung": "Ein Lizenzerfordernis kann Fertigungszeitplan und Kosten für Nvidias nächste GPU-Generationen verteuern oder verzögern, da TSMC alle Nvidia-GPUs fertigt. Wie stark das wirkt, hängt von der konkreten Ausgestaltung der Regel ab.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -3.0,
+    -1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T23:25:41Z",
+   "reaktion": {
+    "start": 135.5014,
+    "1h": 0.32,
+    "seit": 1.67
    }
   },
   {
@@ -27450,7 +27792,8 @@
    "reaktion": {
     "start": 326.49,
     "1h": -0.01,
-    "seit": 0.69
+    "seit": 0.69,
+    "1d": null
    }
   },
   {
@@ -27482,7 +27825,8 @@
    "reaktion": {
     "start": 326.49,
     "1h": -0.01,
-    "seit": 0.69
+    "seit": 0.69,
+    "1d": null
    }
   },
   {
@@ -27516,7 +27860,8 @@
    "reaktion": {
     "start": 93.38,
     "1h": 11.06,
-    "seit": 9.6
+    "seit": 9.6,
+    "1d": null
    }
   },
   {
@@ -31936,6 +32281,112 @@
    }
   },
   {
+   "key": "1b850102d2ae13:NBIS",
+   "ticker": "NBIS",
+   "titel": "Mizuho belässt CoreWeave auf „Neutral“ und senkt das Kursziel von $60 auf $50",
+   "titel_original": "Mizuho belässt CoreWeave auf „Neutral“ und senkt das Kursziel von $60 auf $50",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBrR0JJVGNoV19LQXZLckc5cUJLU3NueUVRV21jd0h6NVFPZEJuNXhvY1B0cWNMTXNjcTdkQk1BTzFlZEowbVJ0NlhCWHM1RUh4SjJXQ2xuN1dwcVhjTVh0Nm1mRGktcTN5YXdEaA?oc=5",
+   "quelle": "TradingView",
+   "zeit": "2026-12-16T17:37:27Z",
+   "via": "coreweave",
+   "via_name": "CoreWeave",
+   "knoten": [
+    "coreweave",
+    "ki-boom",
+    "nebius-cloud"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Die Investmentbank Mizuho bestätigt ihre Neutral-Einstufung für CoreWeave und senkt das Kursziel von 60 auf 50 Dollar.",
+   "wirkung": "CoreWeave ist der direkteste Konkurrent von Nebius im KI-Cloud-Markt. Eine Kurszielsenkung bei CoreWeave kann auf eine vorsichtigere Sicht auf den Sektor hindeuten und Nebius leicht mitziehen, zumal die Bewertungsdebatte im Neocloud-Segment insgesamt läuft.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -2.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T23:25:51Z",
+   "reaktion": {
+    "start": 87.835,
+    "1h": 4.5,
+    "1d": 16.06,
+    "seit": 16.51
+   }
+  },
+  {
+   "key": "1ce4c9cf6f3e70:NBIS",
+   "ticker": "NBIS",
+   "titel": "CoreWeave sichert 4,3 Mrd. Dollar zu rund 7,4 % Rendite und bekommt Strong Buy — doch Baird und Mizuho kappen die Kursziele",
+   "titel_original": "CoreWeave sichert 4,3 Mrd. Dollar zu rund 7,4 % Rendite und bekommt Strong Buy — doch Baird und Mizuho kappen die Kursziele",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQUkNOZ2E2WTVvRG5sWWdWTTkyU29scE91Qmgxdm05djRaOWRYRnJwZ2dMcjdZN2NHVEM1Z0ViTXN6S1F1VEYwZW4zRlIyMVpCRzZvaWJoVmNUZEhsTEhVdVgtU0x4N2I4UWVPTmRkOGJkUmR6d3JwcmtpWDV5aWpMOVJGNVdST2RjZktfMmV6Yk53bW1VLWtjUERfR050eEhwaThDeGYxRDBxdUdiYWk1djRqVVI2QWJPZ2hYa2tfQ1VGZGxjWW50VnlHcm9ycnVvd1FRYi1KZlZYMUE2Znc?oc=5",
+   "quelle": "wallstreetONLINE",
+   "zeit": "2026-12-16T17:34:26Z",
+   "via": "coreweave",
+   "via_name": "CoreWeave",
+   "knoten": [
+    "coreweave",
+    "finanzierung",
+    "ki-boom",
+    "zinsen"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Finanzierung",
+   "zusammenfassung": "CoreWeave hat eine Finanzierung von 4,3 Mrd. Dollar zu rund 7,4 % Zinsen gesichert, gleichzeitig senken Baird und Mizuho die Kursziele, während ein Analyst auf Strong Buy geht.",
+   "wirkung": "Die gesicherte Finanzierung zeigt, dass Kapital für KI-Rechenzentren weiterhin verfügbar ist, was positiv für den Sektor ist. Der Zinssatz von rund 7,4 % verdeutlicht aber die Kosten solcher Schulden, was bei Nebius als Thema Finanzierung ebenfalls relevant ist.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -1.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T23:25:51Z",
+   "reaktion": {
+    "start": 87.835,
+    "1h": 4.5,
+    "1d": 16.06,
+    "seit": 16.51
+   }
+  },
+  {
+   "key": "9ab2e5a6d5d865:NBIS",
+   "ticker": "NBIS",
+   "titel": "2 Neocloud Stocks Baird Likes Better Than Nebius",
+   "titel_original": "2 Neocloud Stocks Baird Likes Better Than Nebius",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMlNzT2pqd0JSNXdiX0cyaXp0OVRHV3Nydm1Fd3NSSHFqVnJycUNpZHVfcUVrVFJtVUZoV0lqVHd6M29YZ1JVZS1UZFZQYTNXWUJsTFo1aVZ2Xzhid3FjRy1NUG5JdURRVzcxQXAtX1B4TDFIdW5IQ0VCclJQWk82THk4aHQ4WE9GYU5DVkNYTVRvcm1uZWJR?oc=5",
+   "quelle": "Barchart.com",
+   "zeit": "2026-12-16T17:31:22Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "coreweave",
+    "ki-boom",
+    "nebius-cloud"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Baird sieht zwei andere Neocloud-Aktien attraktiver als Nebius und stellt Nebius damit relativ zurück.",
+   "wirkung": "Eine Analystenmeinung, die Nebius im Vergleich zu Wettbewerbern zurückstuft, kann Investoren verunsichern und Kapital umlenken. Der Effekt ist meist moderat, passt aber zur Abstufung von Baird auf Neutral.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -2.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T23:25:51Z",
+   "reaktion": {
+    "start": 87.835,
+    "1h": 4.5,
+    "1d": 16.06,
+    "seit": 16.51
+   }
+  },
+  {
    "key": "303fd112853411:AAPL",
    "ticker": "AAPL",
    "titel": "3 Gründe, warum Apples 8,5-Mrd.-Dollar-Deal mit Micron gut für die Apple-Aktie ist",
@@ -32004,6 +32455,41 @@
     "1h": 0.71,
     "1d": 1.42,
     "seit": 1.27
+   }
+  },
+  {
+   "key": "821c24501d9f74:NBIS",
+   "ticker": "NBIS",
+   "titel": "CoreWeave-Aktie steigt am Mittwoch deutlich: Was steckt dahinter?",
+   "titel_original": "CoreWeave Stock Is Surging Wednesday: What's Going On?",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeWRaejhNeXEzSmpYOUlqLWc3cTVqTF9jcGNHWEtWN1VIc1lXTi0zckxLM2x1UDYyM21YVjBfLWg5TXV2QjZWc3E3MnhaM0FHaTM0NUc5STA5a2FtTk0wV3IzaHItQ2xEeTMxTVJYYmwxbVRRVk9GdDJWVFV0a3ZWVjZ3RDBDWF9Zc0hHUEh5ci1HaDlpaUthdktWMU5XRkw0U2dDZURSRQ?oc=5",
+   "quelle": "Benzinga",
+   "zeit": "2026-12-16T17:24:48Z",
+   "via": "coreweave",
+   "via_name": "CoreWeave",
+   "knoten": [
+    "coreweave",
+    "ki-boom",
+    "nebius-cloud"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Die CoreWeave-Aktie legt am Mittwoch deutlich zu, die Gründe werden in der Meldung diskutiert.",
+   "wirkung": "Starke Kursbewegungen bei CoreWeave strahlen oft auf den ganzen Neocloud-Sektor aus und können Nebius mit ins Plus ziehen. Ein Grund für die Bewegung ist aus dem Titel nicht ersichtlich, daher bleibt die Einschätzung unsicher.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    2.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T23:25:51Z",
+   "reaktion": {
+    "start": 87.31,
+    "1h": 2.28,
+    "1d": 16.81,
+    "seit": 17.21
    }
   },
   {
@@ -32144,6 +32630,43 @@
     "1h": 0.62,
     "1d": 1.43,
     "seit": 1.27
+   }
+  },
+  {
+   "key": "7d70b954f34925:NBIS",
+   "ticker": "NBIS",
+   "titel": "Goldman hebt Nebius-Umsatzprognose für 2030 auf 35,5 Mrd. $ an, während Burry die Aktie shortet",
+   "titel_original": "Goldman raises Nebius 2030 revenue to $35.5B as Burry shorts stock",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOUjBKVzZsSGFyYV9fcUItZFFvWDdNcGlEUXdUSnYxUmFmN0xHY29UN0t6QUd0YjJlODRYRkhPaU5GYXFaNmVUcWhpWWZJVHBIQXBNWUN1WE9ITmtuT2ZnTzRYV1d5d0VrenZVNWtadWl4eWtlMk9DSW1nTjdqelVjSENIejBxWHI0bC1mZjItYy10NExjaG8xYnNhTFkzZ1MwaGJyWmN0UWs0alN2MWxRRTFfdnpUbTZfNEY3NVNQbk9xYlhMdGw3cFBIcGRQcm1ocFE?oc=5",
+   "quelle": "scanx.trade",
+   "zeit": "2026-12-16T17:14:12Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "ki-boom",
+    "meta",
+    "microsoft",
+    "nebius-cloud",
+    "rz-ausbau"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 4,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Prognose",
+   "zusammenfassung": "Goldman Sachs erhöht die Umsatzprognose für Nebius im Jahr 2030 auf 35,5 Mrd. Dollar, gleichzeitig setzt Michael Burry auf fallende Kurse mit einer Short-Position.",
+   "wirkung": "Eine deutlich höhere Langfristprognose einer großen Bank ist klar positiv und kann Vertrauen stärken, zumal sie auf den Großverträgen mit Microsoft und Meta beruht. Der bekannte Short von Burry zeigt aber, dass nicht alle Marktteilnehmer optimistisch sind, und die Prognose ist typischerweise stark von Annahmen zum KI-Wachstum abhängig.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    1.0,
+    4.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T23:25:51Z",
+   "reaktion": {
+    "start": 88.02,
+    "1h": -0.03,
+    "1d": 15.76,
+    "seit": 16.27
    }
   },
   {
@@ -32323,6 +32846,40 @@
     "1h": -0.59,
     "seit": 9.7,
     "1d": 7.9
+   }
+  },
+  {
+   "key": "a77c273cbb4930:NBIS",
+   "ticker": "NBIS",
+   "titel": "Nebius-Aktie: Baird stuft auf Neutral ab",
+   "titel_original": "Nebius-Aktie: Baird stuft auf Neutral ab",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPaTBTOFRjSm5RczVmYUs0X3J4QlNLMTdVQ3FQSUYzbk1wSGI4akJ6R3VuTEo4T2lUeUZSVC1MZ3VaMzhrOXdjT3puZ1M4bGN5anJ2ajAzTXZJbFplN2pfTWV3X004V1BZd21fTlhVQ2hJUWJPUy1NT3Iyc3JGNzRuajVXczNpNW5jc0xmYU9rY2ZPVXpwak9Kc1RoQzAxQlRXd0xnTA?oc=5",
+   "quelle": "AD HOC NEWS",
+   "zeit": "2026-12-16T17:03:26Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "ki-boom",
+    "nebius-cloud"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Die Investmentbank Baird stuft die Nebius-Aktie auf Neutral herab.",
+   "wirkung": "Eine Abstufung durch eine bekannte Bank kann kurzfristig Verkaufsdruck erzeugen und Kursziele in Frage stellen. Da die Aktie stark schwankt, kann der Effekt deutlich ausfallen, ist aber oft schon teilweise eingepreist.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    -5.0,
+    -1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T23:25:51Z",
+   "reaktion": {
+    "start": 88.02,
+    "1h": -0.03,
+    "1d": 15.76,
+    "seit": 16.27
    }
   },
   {
@@ -33445,6 +34002,42 @@
    ],
    "methode": "ki",
    "gefunden": "2026-12-17T18:57:46Z",
+   "reaktion": {
+    "start": 325.89,
+    "1h": -0.32,
+    "1d": 0.36,
+    "seit": 0.87
+   }
+  },
+  {
+   "key": "acd41042079a7b:AAPL",
+   "ticker": "AAPL",
+   "titel": "TSMC wählt Texas für 22,6 Milliarden Dollar teuren Chip-Campus",
+   "titel_original": "TSMC Chooses Texas for $22.6 Billion Chip Campus",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObGV3cFI2YTY3YjlGMUxjMW1Jb2lqOHpLVmxmdGlGU1pjeGpQNmFfa2FVRDJiRERRVVF1UGM5YWRoam9PelF4Q2xNZk0zVVhrdXNVTzllQzJqa2lFMkREbEl6MHExU1U0RkdnSG5aQ3l4VDJwcV9TUFRSTU0wZUVOWXhXSzdYS1EtOGJ6QnE5Ykhabl90S3JCajZZMnFBQ211ODdXc1NuSmRpamtsMHpYYlI2b20?oc=5",
+   "quelle": "Design and Development Today",
+   "zeit": "2026-12-16T15:20:50Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "iphone",
+    "mac",
+    "tsmc",
+    "zoelle"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "TSMC hat sich für einen Standort in Texas für einen Chip-Campus mit 22,6 Milliarden Dollar Investition entschieden. Der Campus soll Chips fertigen, die auch für Apple relevant sind.",
+   "wirkung": "Ein zusätzlicher US-Standort von TSMC verringert das Risiko einer Abhängigkeit von Taiwan und kann Apples Versorgung mit A- und M-Chips langfristig sichern. Die Wirkung auf den Kurs ist moderat, da der Ausbau Jahre dauert.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T23:25:30Z",
    "reaktion": {
     "start": 325.89,
     "1h": -0.32,
@@ -37225,6 +37818,42 @@
     "1h": 2.41,
     "1d": 6.63,
     "seit": 6.51
+   }
+  },
+  {
+   "key": "2054b86197d70c:AAPL",
+   "ticker": "AAPL",
+   "titel": "TSMC wählt Brazos, Texas für 22,6-Milliarden-Dollar-Fabrikstandort",
+   "titel_original": "TSMC chooses Brazos, Texas for $22.6bn fab-site",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4yOGVVZnAtOXp4LU40UGJGVjhHTWF5bmxOenFIRThrYU9IRjNQem9nOW5RcFV3Z0RTMHNPZVc1LUVac29FS0F5a3VPQXZRbnFFR3NRc0xn?oc=5",
+   "quelle": "Electronics Weekly",
+   "zeit": "2026-12-16T06:25:12Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "iphone",
+    "mac",
+    "tsmc",
+    "zoelle"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "Electronics Weekly meldet denselben Standortentscheid von TSMC in Brazos, Texas, mit 22,6 Milliarden Dollar Investition. Es handelt sich um eine Bestätigung der Meldung zum Texas-Campus.",
+   "wirkung": "Wie bei der Texas-Meldung kann eine US-Fertigung die Lieferkette für Apple robuster machen und Zollrisiken mindern. Die Wirkung ist eher langfristig und vergleichsweise klein gegenüber dem Gesamtgeschäft.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T23:25:30Z",
+   "reaktion": {
+    "start": 327.63,
+    "1h": -0.73,
+    "1d": -0.35,
+    "seit": 0.34
    }
   },
   {
