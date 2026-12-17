@@ -1,6 +1,334 @@
 {
- "stand": "2026-12-17T20:31:10Z",
+ "stand": "2026-12-17T20:45:40Z",
  "meldungen": [
+  {
+   "key": "2df6ee1f8235e1:NVDA",
+   "ticker": "NVDA",
+   "titel": "Amazon und Microsoft sollen dem Super-Intelligence-Abkommen des Weißen Hauses beitreten, sagt Trump",
+   "titel_original": "Amazon, Microsoft to join White House Super Intelligence Accord, Trump says",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaXhUdXBwMHhNX1RPcVBwckNxZEVNT0VCSFd4dUxjUGM3YjAzQkpfM2p5aGQzQVNORVlqU1FaRnJSdlpoNXUzbGNhRlNhWHhNS0hrWjRtR18weGk3bWVNQU1HdVdmSzdOUktuWnZkTjhLb0xxaHJ4NGVMS09KdWVUX3lQd3pJX09wN05yY2NZZlpGNHo3UHJzR0s5V3FYaGtnYVkyNjg1Q0JOdjTSAasBQVVfeXFMT3liUk10MlprSHJsYXo4ZEZ4QkZhNk5oU0xtaktsbXVLRVNmUVYzQW5HN2ExVUdlYTBNZ0NNYmd1cGowQ1FJaURMUGVCdWxoM0RHazVtRjZwTVBoOVMxanVUZkM5eEhDWTlHTW9LV2NZLTdKSzd2TkE2ZF95ZHFWMEJZdkdQZEptUUY2cklQRVZUeGU5TEVrT2EwWDExNlo0Y0N5bzJmVzBBMEN3?oc=5",
+   "quelle": "Qazinform",
+   "zeit": "2026-12-17T20:41:23Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "amazon",
+    "ki-boom",
+    "microsoft",
+    "nvidia-datacenter"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Politik",
+   "zusammenfassung": "US-Präsident Trump kündigte an, dass Amazon und Microsoft einem Abkommen des Weißen Hauses zur Super-Intelligenz beitreten sollen. Details zum Inhalt fehlen in der Meldung.",
+   "wirkung": "Politische Rückendeckung für große KI-Investitionen der Kunden kann die Nachfrage nach Nvidia-Rechenzentrums-GPUs indirekt stützen. Der Effekt auf den Kurs dürfte gering und unsicher sein, da die Meldung wenig konkret ist.",
+   "sicherheit": 0.4,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T20:43:05Z",
+   "reaktion": {
+    "start": 137.855,
+    "seit": 0.02
+   }
+  },
+  {
+   "key": "86116a36365c91:NVDA",
+   "ticker": "NVDA",
+   "titel": "Microsoft Copilot: Wöchentlich aktive Geschäftsnutzer über 80 Millionen, Wachstum bei bezahlten Plätzen stark verlangsamt",
+   "titel_original": "Microsoft Copilot’s weekly active business users surpassed 80 million, but the growth rate of paid seats has slowed significantly.",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcy05RzZpcTVZZlFaVEwyUmJwTEdEMHpqdFVtM3pPSE1jeUNNV0ZVQ1lLdVVPVzBONnZsa1hjZGdtS0hnbjlyZkJ5RjV4bDVWb29oWW5uMmV6MkU2UVNobm4wRy1UOVg4RzVjNnhoMHRKel8ySWxFQjY2YUlCVVNtM040QVM5TkhzSEVEUEFwYUZHcnUtM21mSHR5V1JIMmx6YVd5X3dvbDVENEppX2hLZFFn?oc=5",
+   "quelle": "富途牛牛",
+   "zeit": "2026-12-17T20:36:54Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "ki-boom",
+    "microsoft",
+    "nvidia-datacenter"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Microsoft Copilot hat über 80 Millionen wöchentlich aktive Geschäftsnutzer, das Wachstum bei kostenpflichtigen Lizenzen hat sich aber deutlich verlangsamt.",
+   "wirkung": "Ein nachlassendes Wachstum bei bezahlten KI-Diensten könnte Zweifel an der Rendite der KI-Investitionen von Microsoft wecken. Daraus könnten sich später etwas geringere Investitionen in Nvidia-GPUs ergeben, was den Kurs belasten könnte.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -1.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T20:43:05Z",
+   "reaktion": {
+    "start": 137.855,
+    "seit": 0.02
+   }
+  },
+  {
+   "key": "86116a36365c91:NBIS",
+   "ticker": "NBIS",
+   "titel": "Microsoft Copilot: über 80 Mio. wöchentlich aktive Business-Nutzer, Wachstum bei bezahlten Plätzen verlangsamt sich deutlich",
+   "titel_original": "Microsoft Copilot’s weekly active business users surpassed 80 million, but the growth rate of paid seats has slowed significantly.",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcy05RzZpcTVZZlFaVEwyUmJwTEdEMHpqdFVtM3pPSE1jeUNNV0ZVQ1lLdVVPVzBONnZsa1hjZGdtS0hnbjlyZkJ5RjV4bDVWb29oWW5uMmV6MkU2UVNobm4wRy1UOVg4RzVjNnhoMHRKel8ySWxFQjY2YUlCVVNtM040QVM5TkhzSEVEUEFwYUZHcnUtM21mSHR5V1JIMmx6YVd5X3dvbDVENEppX2hLZFFn?oc=5",
+   "quelle": "富途牛牛",
+   "zeit": "2026-12-17T20:36:54Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "ki-boom",
+    "microsoft",
+    "nebius-cloud"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "Microsoft Copilot hat über 80 Mio. wöchentlich aktive Business-Nutzer, die Zuwachsrate bei bezahlten Lizenzen hat sich aber stark verlangsamt. Die Meldung stammt von Futu Niuniu.",
+   "wirkung": "Ein nachlassendes KI-Monetarisierungswachstum bei Microsoft könnte die Erwartungen an die KI-Ausgaben von Kunden etwas dämpfen, was indirekt Nebius als Cloud-Anbieter treffen könnte. Die Wirkung auf Nebius ist aber gering und unsicher.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -1.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T20:43:15Z",
+   "reaktion": {
+    "start": 102.6132,
+    "seit": -0.0
+   }
+  },
+  {
+   "key": "8123ed29f14da4:NBIS",
+   "ticker": "NBIS",
+   "titel": "Nebius Aktie: Baird sieht Risiken beim Ausbau 2027",
+   "titel_original": "Nebius Aktie: Baird sieht Risiken beim Ausbau 2027",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSXVUYUdseGc1OFkyS3FvNDNyRlV4VkdWbnNkTE9RM3dDNHNtNGhZRExFT1FSYjdrYXdsX0dEVC1xcmhuWG5vZUJJazZpdW44bzRpampFeWM5UmRZZmtUNW44b3piWEZvcVVJekc0SC1RYTZ4Z1ZJNDJWQXRHU1BkdnlwWmllWkFETW5XYmNR?oc=5",
+   "quelle": "Börse Global",
+   "zeit": "2026-12-17T20:35:20Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "finanzierung",
+    "nebius-cloud",
+    "rz-ausbau"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 3,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Die Analysten von Baird sehen Risiken beim geplanten Ausbau von Nebius im Jahr 2027. Die Meldung stammt von Börse Global.",
+   "wirkung": "Zweifel am Ausbau können Anleger verunsichern, besonders da Nebius stark auf Rechenzentrumswachstum und Finanzierung angewiesen ist. Ob die Risiken eingepreist sind, ist unklar; der Kurs könnte kurzfristig nachgeben.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -4.0,
+    -1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T20:43:15Z",
+   "reaktion": {
+    "start": 102.6132,
+    "seit": -0.0
+   }
+  },
+  {
+   "key": "344da003c3bf9c:NVDA",
+   "ticker": "NVDA",
+   "titel": "Warum Michael Burry seine Nvidia-Put-Optionen in Call-Optionen umgeschichtet hat",
+   "titel_original": "Why Michael Burry Flipped From Nvidia (NVDA) Puts to Calls",
+   "link": "https://finance.yahoo.com/markets/options/articles/why-michael-burry-flipped-nvidia-203000555.html?.tsrc=rss",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-17T20:30:00Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "nvidia-datacenter"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Investor Michael Burry hat seine Put-Optionen auf Nvidia geschlossen und langfristige, weit aus dem Geld liegende Call-Optionen gekauft. Er rechnet laut Bericht kurzfristig eher mit einer Erholung als mit weiterem Abwärtsdruck, ist aber nicht bullisch.",
+   "wirkung": "Die Positionierung eines bekannten Shortsellers ist ein Stimmungssignal, hat aber begrenzte Kursrelevanz. Die Wette betrifft eher eine Erholung der KI-Aktien als Nvidia selbst; der Effekt auf den Kurs ist klein und unsicher.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T20:43:05Z",
+   "reaktion": {
+    "start": 137.855,
+    "seit": 0.02
+   }
+  },
+  {
+   "key": "5ed1d596a55996:NVDA",
+   "ticker": "NVDA",
+   "titel": "SK Hynix Aktie: Kwak warnt vor unsicheren KI-Investitionen",
+   "titel_original": "SK Hynix Aktie: Kwak warnt vor unsicheren KI-Investitionen",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPLV8zZ1Bib2lvU2FadFhNb1MwV3J3UEp6TTBwbVNid25CZTlsanM0c1ZIQXdtOTYwNmR2R3JyS2lUTWVLZndDQkFiSHJQTnpYUV9sVXdxZ2I0Sk9jVExySmd1Tl9qV1pCbzhURXdNSDBvWWtRSjBIT2dJMFlNaHVzNDB1WUI0TlVXNDlQbEtySTNwZWdPb1ZlXzlsZ05hM2FHRXVzQXpIdDlKVTNiUmc?oc=5",
+   "quelle": "Börse Express",
+   "zeit": "2026-12-17T20:28:08Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "ki-boom",
+    "nvidia-datacenter",
+    "sk-hynix"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Ein Vertreter bzw. Analyst Kwak warnt laut Bericht vor unsicheren KI-Investitionen. SK Hynix ist HBM-Zulieferer von Nvidia.",
+   "wirkung": "Warnungen vor nachlassenden KI-Investitionen betreffen indirekt die Nachfrage nach HBM-Speicher und damit auch nach Nvidia-GPUs. Die Aussage ist allgemein gehalten, die Kursrelevanz für Nvidia ist daher begrenzt.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -1.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T20:43:05Z",
+   "reaktion": {
+    "start": 138.24,
+    "seit": -0.26
+   }
+  },
+  {
+   "key": "47ce8f097ecd25:NBIS",
+   "ticker": "NBIS",
+   "titel": "Microsoft warnt Nutzer: Windows 11 neu installieren, da Update-Fehler seit Dezember Sicherheitsupdates blockiert",
+   "titel_original": "Microsoft warns users to reinstall Windows 11 after an update bug accidentally blocks security updates since December",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQQmJjZWdZU3BUMjJPWXRMdDM5a2VVSlhCYmxvME5VdnU0d0FYX2VkbU85NU5BT2gtUzd6TmR0NVQwZ1RCNV9sbUNNYVFMVTRCNkFXYkQ5SzZTc21CWHVFdnc2YUVvaWJIYU9YaUZFbVowbTBNX3VEbFo3Y00wWW45WENSV1JmZy1VRjU3MzhMZ1NPeFlndl9xdTJ6dS1fT0NCVmhXay01bWNvTVZUVWk3YnJnN1lOQ0RyRTNGbGg0a00yMzRiLTB2c1dUSU5GSGdfM3o2MldZQ0hfRTZ5eUpOTUhXZTR4TVNra3NLWFBINmU?oc=5",
+   "quelle": "Windows Latest",
+   "zeit": "2026-12-17T20:27:21Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "Ein Update-Fehler blockiert bei Windows 11 seit Dezember Sicherheitsupdates, Microsoft rät zur Neuinstallation. Die Meldung stammt von Windows Latest.",
+   "wirkung": "Für Nebius ist das praktisch ohne Bedeutung; Reputationsschäden bei Microsoft wirken sich kaum auf den Kurs eines KI-Cloud-Anbieters aus.",
+   "sicherheit": 0.8,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T20:43:15Z",
+   "reaktion": {
+    "start": 103.34,
+    "seit": -0.71
+   }
+  },
+  {
+   "key": "4b4d7ff51e60e1:NVDA",
+   "ticker": "NVDA",
+   "titel": "Nvidia-Aktie steigt im US-Handel um 11,88 Prozent",
+   "titel_original": "Nvidia-Aktie steigt im US-Handel um 11,88 Prozent",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9SRFoxZ0RHT2FqVHJ4OEdacDgwcFBqSnBEdk0ybmY1NlliU2ZJbVhzV0ZfUW1HNmdlNFJWczFYbnpXekZ4TS1XRnpfUE9lNll2WlJyczZuV19lMUg5aFZsU1FDdlRvMTJ5YWtHNjhMRDZ0eVU?oc=5",
+   "quelle": "Netz Trends",
+   "zeit": "2026-12-17T20:26:00Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "nvidia-datacenter"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Die Nvidia-Aktie ist im US-Handel um knapp 12 Prozent gestiegen. Der Grund wird in der Meldung nicht genannt.",
+   "wirkung": "Ein starker Tagesanstieg zeigt eine hohe Kursschwankung, sagt aber wenig über die Ursache aus. Ob der Anstieg Bestand hat, hängt von den Nachrichten dahinter ab; kurzfristig ist mit Gegenbewegungen zu rechnen.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -3.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T20:43:05Z",
+   "reaktion": {
+    "start": 138.24,
+    "seit": -0.26
+   }
+  },
+  {
+   "key": "1b0efc34cc85fc:NVDA",
+   "ticker": "NVDA",
+   "titel": "NVIDIA Aktie: Umsatzbeteiligung für Cloud-Anbieter geplant",
+   "titel_original": "NVIDIA Aktie: Umsatzbeteiligung für Cloud-Anbieter geplant",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOejdGUmpqS0hVSmplSUFiRHk2dlhKcXl2M0lNOFJQc3VRQU1raU9oTEFUYmk2SHN2b25sb3FOZDEtaHMxaFRQZFRVMmJYUmNELVFldTJoZ2ozX2Zzai1rM3Roc084VFpTa0ZYLW5HYnp5WFBZOFpvZ2JpblItWmxtenFzdUI4N1hiWTFQazdsWHhuRjg?oc=5",
+   "quelle": "Goldesel.de",
+   "zeit": "2026-12-17T20:24:20Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "alphabet",
+    "amazon",
+    "microsoft",
+    "nvidia-datacenter",
+    "oracle"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 3,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Management",
+   "zusammenfassung": "Laut Bericht plant Nvidia eine Umsatzbeteiligung für Cloud-Anbieter. Details zu Umfang und Bedingungen fehlen in der Meldung.",
+   "wirkung": "Eine Umsatzbeteiligung für Cloud-Partner könnte Nvidias Vertriebsmodell verändern und Margen oder Kundenbeziehungen beeinflussen. Ob das die Erträge belastet oder stützt, ist ohne Details unklar.",
+   "sicherheit": 0.4,
+   "erwartung": [
+    -2.0,
+    2.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T20:43:05Z",
+   "reaktion": {
+    "start": 138.24,
+    "seit": -0.26
+   }
+  },
+  {
+   "key": "c60fbbdbf0cb75:NVDA",
+   "ticker": "NVDA",
+   "titel": "Jim Cramer: „Vielleicht ist OpenAI Yahoo“ – großes Risiko für Microsoft und Oracle",
+   "titel_original": "Jim Cramer: “Maybe OpenAI Is Yahoo.” That’s a Big Risk for Microsoft and Oracle",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUU1MMXg2OEh3SlQ2T0g3MlhGOXZ6MDRzZGVDWnVVZS10dXVaOFR1SGE3YnJ4OVFwVV9aOUFFQ296dTc1YTN3ZG5UcUpIcjV1NGJLQzlqVmQwM3pHUk85b2ZVdDlINnpxbExzNkthejBKTGpuZnA0WUNMYzVBN2I4UlJKQkcxWVdDZzQxRFp2TUFJOWx6R0xXSEpnd2htZFY3Vk9VcjN0WQ?oc=5",
+   "quelle": "TIKR.com",
+   "zeit": "2026-12-17T20:23:50Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "ki-boom",
+    "microsoft",
+    "nvidia-datacenter",
+    "oracle"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Der Börsenkommentator Jim Cramer sieht das Risiko, dass OpenAI ähnlich wie Yahoo an Bedeutung verlieren könnte. Dies stelle ein großes Risiko für Microsoft und Oracle dar.",
+   "wirkung": "OpenAI ist ein wichtiger Abnehmer für KI-Rechenleistung. Zweifel an dessen Zukunft könnten Microsoft und Oracle als Großkunden von Nvidia-GPUs betreffen und dadurch indirekt die Nachfrage belasten. Es handelt sich um eine Meinung ohne harte Fakten.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -1.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T20:43:05Z",
+   "reaktion": {
+    "start": 138.24,
+    "seit": -0.26
+   }
+  },
   {
    "key": "11a050acfc9906:IONQ",
    "ticker": "IONQ",
@@ -29,7 +357,7 @@
    "gefunden": "2026-12-17T20:28:43Z",
    "reaktion": {
     "start": 33.26,
-    "seit": -0.11
+    "seit": -1.22
    }
   },
   {
@@ -62,7 +390,7 @@
    "gefunden": "2026-12-17T20:28:43Z",
    "reaktion": {
     "start": 33.26,
-    "seit": -0.11
+    "seit": -1.22
    }
   },
   {
@@ -94,7 +422,7 @@
    "gefunden": "2026-12-17T20:28:46Z",
    "reaktion": {
     "start": 9.475,
-    "seit": -0.05
+    "seit": -1.0
    }
   },
   {
@@ -126,7 +454,7 @@
    "gefunden": "2026-12-17T20:28:49Z",
    "reaktion": {
     "start": 11.365,
-    "seit": 0.04
+    "seit": -1.28
    }
   },
   {
@@ -158,7 +486,7 @@
    "gefunden": "2026-12-17T20:28:27Z",
    "reaktion": {
     "start": 138.295,
-    "seit": -0.02
+    "seit": -0.3
    }
   },
   {
@@ -190,7 +518,7 @@
    "gefunden": "2026-12-17T20:28:27Z",
    "reaktion": {
     "start": 138.295,
-    "seit": -0.02
+    "seit": -0.3
    }
   },
   {
@@ -223,7 +551,7 @@
    "gefunden": "2026-12-17T20:28:37Z",
    "reaktion": {
     "start": 103.09,
-    "seit": 0.2
+    "seit": -0.47
    }
   },
   {
@@ -255,7 +583,7 @@
    "gefunden": "2026-12-17T20:28:16Z",
    "reaktion": {
     "start": 328.14,
-    "seit": 0.21
+    "seit": 0.01
    }
   },
   {
@@ -287,7 +615,40 @@
    "gefunden": "2026-12-17T20:28:27Z",
    "reaktion": {
     "start": 138.26,
-    "seit": 0.0
+    "seit": -0.27
+   }
+  },
+  {
+   "key": "fbe184cdfd6167:IONQ",
+   "ticker": "IONQ",
+   "titel": "IonQ (IONQ) expandiert nach Indien mit einem Quanten-Computing-Zentrum",
+   "titel_original": "IonQ (IONQ) Expands Into India With A Quantum Computing Centre",
+   "link": "https://finance.yahoo.com/technology/ai/articles/ionq-ionq-expands-india-quantum-200942640.html?.tsrc=rss",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-17T20:09:42Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "ionen-fallen",
+    "quanten-thema",
+    "staatsfoerderung"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Partnerschaft",
+   "zusammenfassung": "IonQ und das Indian Institute of Science (IISc) vereinbaren ein gemeinsames Centre of Excellence für Quantencomputing in Bengaluru. Es unterstützt Indiens National Quantum Mission und umfasst auch Ausbildung von Fachkräften.",
+   "wirkung": "Die Kooperation stärkt die internationale Präsenz und das Wachstumsnarrativ von IonQ, dürfte aber kurzfristig nur geringe Umsätze bringen. Der Kurs wird vor allem vom Quanten-Hype und von Finanzierungsfragen getrieben, daher ist die Wirkung eher gering und unsicher.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T20:43:17Z",
+   "reaktion": {
+    "start": 32.8865,
+    "seit": -0.1
    }
   },
   {
@@ -320,7 +681,7 @@
    "gefunden": "2026-12-17T20:28:27Z",
    "reaktion": {
     "start": 138.26,
-    "seit": 0.0
+    "seit": -0.27
    }
   },
   {
@@ -355,7 +716,7 @@
    "gefunden": "2026-12-17T20:28:27Z",
    "reaktion": {
     "start": 138.26,
-    "seit": 0.0
+    "seit": -0.27
    }
   },
   {
@@ -386,7 +747,7 @@
    "gefunden": "2026-12-17T20:13:04Z",
    "reaktion": {
     "start": 138.215,
-    "seit": 0.04
+    "seit": -0.24
    }
   },
   {
@@ -417,7 +778,7 @@
    "gefunden": "2026-12-17T20:13:04Z",
    "reaktion": {
     "start": 138.215,
-    "seit": 0.04
+    "seit": -0.24
    }
   },
   {
@@ -449,7 +810,7 @@
    "gefunden": "2026-12-17T20:12:52Z",
    "reaktion": {
     "start": 328.86,
-    "seit": -0.01
+    "seit": -0.21
    }
   },
   {
@@ -480,7 +841,7 @@
    "gefunden": "2026-12-17T20:13:04Z",
    "reaktion": {
     "start": 138.26,
-    "seit": 0.0
+    "seit": -0.27
    }
   },
   {
@@ -512,7 +873,7 @@
    "gefunden": "2026-12-17T20:13:04Z",
    "reaktion": {
     "start": 138.26,
-    "seit": 0.0
+    "seit": -0.27
    }
   },
   {
@@ -546,7 +907,7 @@
    "gefunden": "2026-12-17T20:28:16Z",
    "reaktion": {
     "start": 328.86,
-    "seit": -0.01
+    "seit": -0.21
    }
   },
   {
@@ -580,7 +941,7 @@
    "gefunden": "2026-12-17T20:28:27Z",
    "reaktion": {
     "start": 138.26,
-    "seit": 0.0
+    "seit": -0.27
    }
   },
   {
@@ -612,7 +973,7 @@
    "gefunden": "2026-12-17T20:13:04Z",
    "reaktion": {
     "start": 138.26,
-    "seit": 0.0
+    "seit": -0.27
    }
   },
   {
@@ -643,7 +1004,7 @@
    "gefunden": "2026-12-17T19:58:20Z",
    "reaktion": {
     "start": 32.445,
-    "seit": 2.4
+    "seit": 1.26
    }
   },
   {
@@ -675,7 +1036,7 @@
    "gefunden": "2026-12-17T19:58:26Z",
    "reaktion": {
     "start": 11.2199,
-    "seit": 1.34
+    "seit": 0.0
    }
   },
   {
@@ -710,7 +1071,7 @@
    "gefunden": "2026-12-17T20:13:04Z",
    "reaktion": {
     "start": 138.26,
-    "seit": 0.0
+    "seit": -0.27
    }
   },
   {
@@ -743,7 +1104,8 @@
    "gefunden": "2026-12-17T19:58:07Z",
    "reaktion": {
     "start": 137.8923,
-    "seit": 0.27
+    "seit": -0.01,
+    "1h": null
    }
   },
   {
@@ -778,7 +1140,8 @@
    "gefunden": "2026-12-17T19:58:07Z",
    "reaktion": {
     "start": 137.8923,
-    "seit": 0.27
+    "seit": -0.01,
+    "1h": -0.01
    }
   },
   {
@@ -810,7 +1173,8 @@
    "gefunden": "2026-12-17T19:47:13Z",
    "reaktion": {
     "start": 137.8923,
-    "seit": 0.27
+    "seit": -0.01,
+    "1h": -0.01
    }
   },
   {
@@ -843,7 +1207,8 @@
    "gefunden": "2026-12-17T19:43:00Z",
    "reaktion": {
     "start": 137.695,
-    "seit": 0.41
+    "seit": 0.13,
+    "1h": 0.13
    }
   },
   {
@@ -878,7 +1243,8 @@
    "gefunden": "2026-12-17T20:28:27Z",
    "reaktion": {
     "start": 137.8923,
-    "seit": 0.27
+    "seit": -0.01,
+    "1h": -0.01
    }
   },
   {
@@ -911,7 +1277,8 @@
    "gefunden": "2026-12-17T20:13:04Z",
    "reaktion": {
     "start": 137.8923,
-    "seit": 0.27
+    "seit": -0.01,
+    "1h": -0.01
    }
   },
   {
@@ -945,7 +1312,8 @@
    "gefunden": "2026-12-17T19:58:07Z",
    "reaktion": {
     "start": 137.8923,
-    "seit": 0.27
+    "seit": -0.01,
+    "1h": -0.01
    }
   },
   {
@@ -979,7 +1347,8 @@
    "gefunden": "2026-12-17T19:43:00Z",
    "reaktion": {
     "start": 137.695,
-    "seit": 0.41
+    "seit": 0.13,
+    "1h": 0.13
    }
   },
   {
@@ -1011,7 +1380,8 @@
    "gefunden": "2026-12-17T19:58:20Z",
    "reaktion": {
     "start": 32.1918,
-    "seit": 3.21
+    "seit": 2.06,
+    "1h": 2.06
    }
   },
   {
@@ -1043,8 +1413,8 @@
    "gefunden": "2026-12-17T19:58:07Z",
    "reaktion": {
     "start": 137.8923,
-    "seit": 0.27,
-    "1h": null
+    "seit": -0.01,
+    "1h": -0.01
    }
   },
   {
@@ -1075,7 +1445,7 @@
    "gefunden": "2026-12-17T19:43:00Z",
    "reaktion": {
     "start": 137.625,
-    "seit": 0.47,
+    "seit": 0.19,
     "1h": 0.47
    }
   },
@@ -1107,7 +1477,7 @@
    "gefunden": "2026-12-17T19:43:14Z",
    "reaktion": {
     "start": 9.125,
-    "seit": 3.78,
+    "seit": 2.79,
     "1h": 3.78
    }
   },
@@ -1139,7 +1509,7 @@
    "gefunden": "2026-12-17T19:28:17Z",
    "reaktion": {
     "start": 32.02,
-    "seit": 3.76,
+    "seit": 2.61,
     "1h": 3.76
    }
   },
@@ -1172,7 +1542,7 @@
    "gefunden": "2026-12-17T19:28:23Z",
    "reaktion": {
     "start": 11.0714,
-    "seit": 2.7,
+    "seit": 1.34,
     "1h": 2.7
    }
   },
@@ -1205,7 +1575,7 @@
    "gefunden": "2026-12-17T20:13:19Z",
    "reaktion": {
     "start": 32.015,
-    "seit": 3.78,
+    "seit": 2.62,
     "1h": 3.78
    }
   },
@@ -1237,7 +1607,7 @@
    "gefunden": "2026-12-17T19:43:14Z",
    "reaktion": {
     "start": 9.125,
-    "seit": 3.78,
+    "seit": 2.79,
     "1h": 3.78
    }
   },
@@ -1270,7 +1640,7 @@
    "gefunden": "2026-12-17T19:43:00Z",
    "reaktion": {
     "start": 137.625,
-    "seit": 0.47,
+    "seit": 0.19,
     "1h": 0.47
    }
   },
@@ -1307,7 +1677,7 @@
    "gefunden": "2026-12-17T19:28:00Z",
    "reaktion": {
     "start": 137.6301,
-    "seit": 0.46,
+    "seit": 0.18,
     "1h": 0.46
    }
   },
@@ -1341,7 +1711,7 @@
    "gefunden": "2026-12-17T19:28:00Z",
    "reaktion": {
     "start": 137.6301,
-    "seit": 0.46,
+    "seit": 0.18,
     "1h": 0.46
    }
   },
@@ -1371,7 +1741,7 @@
    "gefunden": "2026-12-17T19:27:49Z",
    "reaktion": {
     "start": 328.485,
-    "seit": 0.11,
+    "seit": -0.09,
     "1h": 0.07
    }
   },
@@ -1404,7 +1774,7 @@
    "gefunden": "2026-12-17T19:27:49Z",
    "reaktion": {
     "start": 328.485,
-    "seit": 0.11,
+    "seit": -0.09,
     "1h": -0.13
    }
   },
@@ -1438,7 +1808,7 @@
    "gefunden": "2026-12-17T19:28:00Z",
    "reaktion": {
     "start": 137.99,
-    "seit": 0.2,
+    "seit": -0.08,
     "1h": 0.16
    }
   },
@@ -1475,7 +1845,7 @@
    "gefunden": "2026-12-17T19:28:00Z",
    "reaktion": {
     "start": 137.99,
-    "seit": 0.2,
+    "seit": -0.08,
     "1h": 0.16
    }
   },
@@ -1508,7 +1878,7 @@
    "gefunden": "2026-12-17T19:43:00Z",
    "reaktion": {
     "start": 137.99,
-    "seit": 0.2,
+    "seit": -0.08,
     "1h": 0.16
    }
   },
@@ -1540,7 +1910,7 @@
    "gefunden": "2026-12-17T19:13:10Z",
    "reaktion": {
     "start": 138.07,
-    "seit": 0.14,
+    "seit": -0.14,
     "1h": 0.1
    }
   },
@@ -1574,7 +1944,7 @@
    "gefunden": "2026-12-17T19:13:10Z",
    "reaktion": {
     "start": 138.07,
-    "seit": 0.14,
+    "seit": -0.14,
     "1h": 0.11
    }
   },
@@ -1604,7 +1974,7 @@
    "gefunden": "2026-12-17T19:43:00Z",
    "reaktion": {
     "start": 137.4099,
-    "seit": 0.62,
+    "seit": 0.34,
     "1h": 0.68
    }
   },
@@ -1640,7 +2010,7 @@
    "gefunden": "2026-12-17T19:13:10Z",
    "reaktion": {
     "start": 137.4099,
-    "seit": 0.62,
+    "seit": 0.34,
     "1h": 0.68
    }
   },
@@ -1674,7 +2044,7 @@
    "gefunden": "2026-12-17T19:13:10Z",
    "reaktion": {
     "start": 137.4099,
-    "seit": 0.62,
+    "seit": 0.34,
     "1h": 0.68
    }
   },
@@ -1708,7 +2078,7 @@
    "gefunden": "2026-12-17T19:13:10Z",
    "reaktion": {
     "start": 137.4099,
-    "seit": 0.62,
+    "seit": 0.34,
     "1h": 0.68
    }
   },
@@ -1742,7 +2112,7 @@
    "gefunden": "2026-12-17T18:58:09Z",
    "reaktion": {
     "start": 102.89,
-    "seit": 0.4,
+    "seit": -0.27,
     "1h": -0.19
    }
   },
@@ -1776,7 +2146,7 @@
    "gefunden": "2026-12-17T18:57:46Z",
    "reaktion": {
     "start": 328.9,
-    "seit": -0.02,
+    "seit": -0.22,
     "1h": 0.02
    }
   },
@@ -1809,7 +2179,7 @@
    "gefunden": "2026-12-17T18:57:58Z",
    "reaktion": {
     "start": 137.485,
-    "seit": 0.57,
+    "seit": 0.29,
     "1h": 0.62
    }
   },
@@ -1841,7 +2211,7 @@
    "gefunden": "2026-12-17T19:13:10Z",
    "reaktion": {
     "start": 137.4099,
-    "seit": 0.62,
+    "seit": 0.34,
     "1h": 0.68
    }
   },
@@ -1873,7 +2243,7 @@
    "gefunden": "2026-12-17T18:58:11Z",
    "reaktion": {
     "start": 9.165,
-    "seit": 3.33,
+    "seit": 2.35,
     "1h": 1.31
    }
   },
@@ -1906,7 +2276,7 @@
    "gefunden": "2026-12-17T19:43:00Z",
    "reaktion": {
     "start": 137.4099,
-    "seit": 0.62,
+    "seit": 0.34,
     "1h": 0.68
    }
   },
@@ -1940,7 +2310,7 @@
    "gefunden": "2026-12-17T18:58:09Z",
    "reaktion": {
     "start": 102.89,
-    "seit": 0.4,
+    "seit": -0.27,
     "1h": -0.09
    }
   },
@@ -1973,7 +2343,7 @@
    "gefunden": "2026-12-17T19:13:10Z",
    "reaktion": {
     "start": 137.4099,
-    "seit": 0.62,
+    "seit": 0.34,
     "1h": 0.33
    }
   },
@@ -2007,7 +2377,7 @@
    "gefunden": "2026-12-17T19:13:20Z",
    "reaktion": {
     "start": 102.97,
-    "seit": 0.32,
+    "seit": -0.35,
     "1h": -0.17
    }
   },
@@ -2042,7 +2412,7 @@
    "reaktion": {
     "start": 102.97,
     "1h": -0.17,
-    "seit": 0.32
+    "seit": -0.35
    }
   },
   {
@@ -2076,7 +2446,7 @@
    "reaktion": {
     "start": 137.4099,
     "1h": 0.33,
-    "seit": 0.62
+    "seit": 0.34
    }
   },
   {
@@ -2110,7 +2480,7 @@
    "reaktion": {
     "start": 137.4099,
     "1h": 0.33,
-    "seit": 0.62
+    "seit": 0.34
    }
   },
   {
@@ -2144,7 +2514,7 @@
    "gefunden": "2026-12-17T18:57:58Z",
    "reaktion": {
     "start": 137.271,
-    "seit": 0.72,
+    "seit": 0.44,
     "1h": 0.35
    }
   },
@@ -2180,7 +2550,7 @@
    "reaktion": {
     "start": 137.271,
     "1h": 0.51,
-    "seit": 0.72
+    "seit": 0.44
    }
   },
   {
@@ -2213,7 +2583,7 @@
    "gefunden": "2026-12-17T18:42:52Z",
    "reaktion": {
     "start": 137.26,
-    "seit": 0.73,
+    "seit": 0.45,
     "1h": 0.36
    }
   },
@@ -2247,7 +2617,7 @@
    "gefunden": "2026-12-17T18:57:58Z",
    "reaktion": {
     "start": 137.271,
-    "seit": 0.72,
+    "seit": 0.44,
     "1h": 0.35
    }
   },
@@ -2280,7 +2650,7 @@
    "reaktion": {
     "start": 137.271,
     "1h": 0.51,
-    "seit": 0.72
+    "seit": 0.44
    }
   },
   {
@@ -2312,7 +2682,7 @@
    "reaktion": {
     "start": 32.15,
     "1h": 1.14,
-    "seit": 3.34
+    "seit": 2.19
    }
   },
   {
@@ -2345,7 +2715,7 @@
    "gefunden": "2026-12-17T18:42:52Z",
    "reaktion": {
     "start": 138.14,
-    "seit": 0.09,
+    "seit": -0.19,
     "1h": -0.32
    }
   },
@@ -2379,7 +2749,7 @@
    "gefunden": "2026-12-17T18:42:52Z",
    "reaktion": {
     "start": 138.14,
-    "seit": 0.09,
+    "seit": -0.19,
     "1h": -0.31
    }
   },
@@ -2414,7 +2784,7 @@
    "gefunden": "2026-12-17T18:43:02Z",
    "reaktion": {
     "start": 102.075,
-    "seit": 1.2,
+    "seit": 0.52,
     "1h": 0.0
    }
   },
@@ -2448,7 +2818,7 @@
    "gefunden": "2026-12-17T18:43:02Z",
    "reaktion": {
     "start": 102.075,
-    "seit": 1.2,
+    "seit": 0.52,
     "1h": 0.0
    }
   },
@@ -2482,7 +2852,7 @@
    "gefunden": "2026-12-17T18:57:58Z",
    "reaktion": {
     "start": 138.14,
-    "seit": 0.09,
+    "seit": -0.19,
     "1h": -0.31
    }
   },
@@ -2516,7 +2886,7 @@
    "reaktion": {
     "start": 138.14,
     "1h": -0.18,
-    "seit": 0.09
+    "seit": -0.19
    }
   },
   {
@@ -2549,7 +2919,7 @@
    "gefunden": "2026-12-17T18:57:58Z",
    "reaktion": {
     "start": 138.14,
-    "seit": 0.09,
+    "seit": -0.19,
     "1h": -0.31
    }
   },
@@ -2583,7 +2953,7 @@
    "gefunden": "2026-12-17T18:28:00Z",
    "reaktion": {
     "start": 138.0,
-    "seit": 0.19,
+    "seit": -0.09,
     "1h": -0.21
    }
   },
@@ -2617,7 +2987,7 @@
    "gefunden": "2026-12-17T18:28:11Z",
    "reaktion": {
     "start": 102.02,
-    "seit": 1.25,
+    "seit": 0.58,
     "1h": 0.06
    }
   },
@@ -2651,7 +3021,7 @@
    "gefunden": "2026-12-17T18:42:52Z",
    "reaktion": {
     "start": 138.14,
-    "seit": 0.09,
+    "seit": -0.19,
     "1h": -0.31
    }
   },
@@ -2685,7 +3055,7 @@
    "gefunden": "2026-12-17T18:43:02Z",
    "reaktion": {
     "start": 102.075,
-    "seit": 1.2,
+    "seit": 0.52,
     "1h": 0.0
    }
   },
@@ -2719,7 +3089,7 @@
    "gefunden": "2026-12-17T18:42:52Z",
    "reaktion": {
     "start": 138.14,
-    "seit": 0.09,
+    "seit": -0.19,
     "1h": -0.31
    }
   },
@@ -2753,7 +3123,7 @@
    "gefunden": "2026-12-17T18:43:02Z",
    "reaktion": {
     "start": 102.075,
-    "seit": 1.2,
+    "seit": 0.52,
     "1h": 0.0
    }
   },
@@ -2787,7 +3157,7 @@
    "gefunden": "2026-12-17T18:42:41Z",
    "reaktion": {
     "start": 329.52,
-    "seit": -0.21,
+    "seit": -0.41,
     "1h": -0.25
    }
   },
@@ -2820,7 +3190,7 @@
    "gefunden": "2026-12-17T18:28:00Z",
    "reaktion": {
     "start": 138.0,
-    "seit": 0.19,
+    "seit": -0.09,
     "1h": -0.21
    }
   },
@@ -2853,7 +3223,7 @@
    "gefunden": "2026-12-17T18:28:11Z",
    "reaktion": {
     "start": 102.02,
-    "seit": 1.25,
+    "seit": 0.58,
     "1h": 0.06
    }
   },
@@ -2886,7 +3256,7 @@
    "gefunden": "2026-12-17T18:28:00Z",
    "reaktion": {
     "start": 138.0,
-    "seit": 0.19,
+    "seit": -0.09,
     "1h": -0.21
    }
   },
@@ -2920,7 +3290,7 @@
    "gefunden": "2026-12-17T18:28:00Z",
    "reaktion": {
     "start": 138.0,
-    "seit": 0.19,
+    "seit": -0.09,
     "1h": -0.21
    }
   },
@@ -2954,7 +3324,7 @@
    "gefunden": "2026-12-17T18:57:58Z",
    "reaktion": {
     "start": 138.14,
-    "seit": 0.09,
+    "seit": -0.19,
     "1h": -0.31
    }
   },
@@ -2988,7 +3358,7 @@
    "gefunden": "2026-12-17T18:58:09Z",
    "reaktion": {
     "start": 102.075,
-    "seit": 1.2,
+    "seit": 0.52,
     "1h": 0.0
    }
   },
@@ -3024,7 +3394,7 @@
    "gefunden": "2026-12-17T18:28:15Z",
    "reaktion": {
     "start": 33.4,
-    "seit": -0.45,
+    "seit": -1.29,
     "1h": -0.33
    }
   },
@@ -3056,7 +3426,7 @@
    "gefunden": "2026-12-17T18:28:00Z",
    "reaktion": {
     "start": 137.27,
-    "seit": 0.72,
+    "seit": 0.44,
     "1h": 0.56
    }
   },
@@ -3089,7 +3459,7 @@
    "gefunden": "2026-12-17T18:28:11Z",
    "reaktion": {
     "start": 101.655,
-    "seit": 1.62,
+    "seit": 0.94,
     "1h": 1.72
    }
   },
@@ -3124,7 +3494,7 @@
    "gefunden": "2026-12-17T18:28:00Z",
    "reaktion": {
     "start": 137.27,
-    "seit": 0.72,
+    "seit": 0.44,
     "1h": 0.56
    }
   },
@@ -3158,7 +3528,7 @@
    "gefunden": "2026-12-17T18:28:00Z",
    "reaktion": {
     "start": 137.27,
-    "seit": 0.72,
+    "seit": 0.44,
     "1h": 0.56
    }
   },
@@ -3192,7 +3562,7 @@
    "gefunden": "2026-12-17T18:42:52Z",
    "reaktion": {
     "start": 137.27,
-    "seit": 0.72,
+    "seit": 0.44,
     "1h": 0.56
    }
   },
@@ -3226,7 +3596,7 @@
    "gefunden": "2026-12-17T18:13:10Z",
    "reaktion": {
     "start": 101.54,
-    "seit": 1.73,
+    "seit": 1.05,
     "1h": 1.83
    }
   },
@@ -3259,7 +3629,7 @@
    "gefunden": "2026-12-17T18:28:15Z",
    "reaktion": {
     "start": 33.39,
-    "seit": -0.42,
+    "seit": -1.26,
     "1h": -0.3
    }
   },
@@ -3293,7 +3663,7 @@
    "gefunden": "2026-12-17T18:57:58Z",
    "reaktion": {
     "start": 137.27,
-    "seit": 0.72,
+    "seit": 0.44,
     "1h": 0.56
    }
   },
@@ -3326,7 +3696,7 @@
    "reaktion": {
     "start": 329.705,
     "1h": -0.34,
-    "seit": -0.27
+    "seit": -0.46
    }
   },
   {
@@ -3358,7 +3728,7 @@
    "gefunden": "2026-12-17T18:13:18Z",
    "reaktion": {
     "start": 9.185,
-    "seit": 3.1,
+    "seit": 2.12,
     "1h": -0.81
    }
   },
@@ -3391,7 +3761,7 @@
    "gefunden": "2026-12-17T18:28:11Z",
    "reaktion": {
     "start": 101.655,
-    "seit": 1.62,
+    "seit": 0.94,
     "1h": 1.72
    }
   },
@@ -3426,7 +3796,7 @@
    "reaktion": {
     "start": 137.27,
     "1h": 0.26,
-    "seit": 0.72
+    "seit": 0.44
    }
   },
   {
@@ -3458,7 +3828,7 @@
    "gefunden": "2026-12-17T18:12:59Z",
    "reaktion": {
     "start": 137.145,
-    "seit": 0.82,
+    "seit": 0.54,
     "1h": 0.65
    }
   },
@@ -3491,7 +3861,7 @@
    "gefunden": "2026-12-17T18:13:10Z",
    "reaktion": {
     "start": 101.94,
-    "seit": 1.33,
+    "seit": 0.66,
     "1h": 1.39
    }
   },
@@ -3524,7 +3894,7 @@
    "gefunden": "2026-12-17T18:12:46Z",
    "reaktion": {
     "start": 329.34,
-    "seit": -0.15,
+    "seit": -0.35,
     "1h": -0.21
    }
   },
@@ -3557,7 +3927,7 @@
    "gefunden": "2026-12-17T18:43:02Z",
    "reaktion": {
     "start": 101.94,
-    "seit": 1.33,
+    "seit": 0.66,
     "1h": 0.98
    }
   },
@@ -3592,7 +3962,7 @@
    "reaktion": {
     "start": 136.44,
     "1h": 1.14,
-    "seit": 1.34
+    "seit": 1.06
    }
   },
   {
@@ -3623,7 +3993,7 @@
    "gefunden": "2026-12-17T18:13:18Z",
    "reaktion": {
     "start": 9.2599,
-    "seit": 2.27,
+    "seit": 1.3,
     "1h": -0.87
    }
   },
@@ -3655,7 +4025,7 @@
    "gefunden": "2026-12-17T18:13:20Z",
    "reaktion": {
     "start": 11.205,
-    "seit": 1.47,
+    "seit": 0.13,
     "1h": 0.09
    }
   },
@@ -3689,7 +4059,7 @@
    "gefunden": "2026-12-17T17:57:46Z",
    "reaktion": {
     "start": 136.37,
-    "seit": 1.39,
+    "seit": 1.11,
     "1h": 0.76
    }
   },
@@ -3723,7 +4093,7 @@
    "gefunden": "2026-12-17T17:57:56Z",
    "reaktion": {
     "start": 102.0,
-    "seit": 1.27,
+    "seit": 0.6,
     "1h": 0.92
    }
   },
@@ -3758,7 +4128,7 @@
    "reaktion": {
     "start": 101.94,
     "1h": 1.39,
-    "seit": 1.33
+    "seit": 0.66
    }
   },
   {
@@ -3792,7 +4162,7 @@
    "gefunden": "2026-12-17T18:13:10Z",
    "reaktion": {
     "start": 101.94,
-    "seit": 1.33,
+    "seit": 0.66,
     "1h": 0.98
    }
   },
@@ -3828,7 +4198,7 @@
    "gefunden": "2026-12-17T17:57:35Z",
    "reaktion": {
     "start": 329.38,
-    "seit": -0.17,
+    "seit": -0.36,
     "1h": -0.15
    }
   },
@@ -3862,8 +4232,41 @@
    "gefunden": "2026-12-17T17:57:46Z",
    "reaktion": {
     "start": 136.37,
-    "seit": 1.39,
+    "seit": 1.11,
     "1h": 0.76
+   }
+  },
+  {
+   "key": "b0eb6e78edbd3b:NBIS",
+   "ticker": "NBIS",
+   "titel": "Microsoft ist Morgan Stanleys Top-Pick für 2027",
+   "titel_original": "\"The Best Choice\" in Challenging Times: Microsoft Is Now Morgan Stanley's Top Pick for 2027",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOa2FKSGZBaGNYLWtEekE1aU9tM1FGd1BVelNIR2JTQXJIX3hqYUxaSnVnVW1kZHV2SEJkeWlhUzctVEhoakFtWjdjN0lFTWJmNFFKdEtLNzJndG90WGV1RnNpNGY1M0J6cTlYdTdacVVKbjFPYVg1ang4MGo3cUQ0RGdqVlN4XzVkM3VhaGthR2ZWZUhMSlhrMG5EeGFuWXFfVGlmWEl2U1V1MW1RblZzb1VhQ3dGWjNMWG43TQ?oc=5",
+   "quelle": "Oninvest",
+   "zeit": "2026-12-17T17:51:55Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "ki-boom",
+    "microsoft"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Morgan Stanley nennt Microsoft seinen Top-Pick für 2027 trotz schwieriger Zeiten. Die Meldung stammt von Oninvest.",
+   "wirkung": "Positive Analystenstimmung zu einem wichtigen Kunden von Nebius kann das Vertrauen in die Nachfrage nach KI-Rechenleistung stützen. Der direkte Effekt auf Nebius ist aber begrenzt.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T20:43:15Z",
+   "reaktion": {
+    "start": 101.94,
+    "1h": 1.48,
+    "seit": 0.66
    }
   },
   {
@@ -3895,7 +4298,7 @@
    "gefunden": "2026-12-17T17:57:56Z",
    "reaktion": {
     "start": 102.0,
-    "seit": 1.27,
+    "seit": 0.6,
     "1h": 0.92
    }
   },
@@ -3927,7 +4330,7 @@
    "gefunden": "2026-12-17T17:58:05Z",
    "reaktion": {
     "start": 9.2499,
-    "seit": 2.38,
+    "seit": 1.41,
     "1h": -0.76
    }
   },
@@ -3962,7 +4365,7 @@
    "gefunden": "2026-12-17T17:57:46Z",
    "reaktion": {
     "start": 136.37,
-    "seit": 1.39,
+    "seit": 1.11,
     "1h": 0.76
    }
   },
@@ -3994,7 +4397,7 @@
    "gefunden": "2026-12-17T17:57:46Z",
    "reaktion": {
     "start": 136.37,
-    "seit": 1.39,
+    "seit": 1.11,
     "1h": 0.76
    }
   },
@@ -4026,7 +4429,7 @@
    "gefunden": "2026-12-17T17:57:56Z",
    "reaktion": {
     "start": 102.0,
-    "seit": 1.27,
+    "seit": 0.6,
     "1h": 0.92
    }
   },
@@ -4061,7 +4464,7 @@
    "gefunden": "2026-12-17T18:12:59Z",
    "reaktion": {
     "start": 136.44,
-    "seit": 1.34,
+    "seit": 1.06,
     "1h": 0.71
    }
   },
@@ -4097,7 +4500,7 @@
    "reaktion": {
     "start": 101.985,
     "1h": 0.97,
-    "seit": 1.29
+    "seit": 0.61
    }
   },
   {
@@ -4129,7 +4532,7 @@
    "gefunden": "2026-12-17T17:57:46Z",
    "reaktion": {
     "start": 135.94,
-    "seit": 1.71,
+    "seit": 1.43,
     "1h": 0.96
    }
   },
@@ -4163,7 +4566,7 @@
    "gefunden": "2026-12-17T17:57:56Z",
    "reaktion": {
     "start": 101.985,
-    "seit": 1.29,
+    "seit": 0.61,
     "1h": -0.01
    }
   },
@@ -4197,7 +4600,7 @@
    "gefunden": "2026-12-17T18:12:59Z",
    "reaktion": {
     "start": 135.94,
-    "seit": 1.71,
+    "seit": 1.43,
     "1h": 0.96
    }
   },
@@ -4231,7 +4634,7 @@
    "gefunden": "2026-12-17T17:58:00Z",
    "reaktion": {
     "start": 31.855,
-    "seit": 4.3,
+    "seit": 3.14,
     "1h": 0.83
    }
   },
@@ -4265,7 +4668,7 @@
    "gefunden": "2026-12-17T17:58:10Z",
    "reaktion": {
     "start": 11.155,
-    "seit": 1.93,
+    "seit": 0.58,
     "1h": 0.72
    }
   },
@@ -4300,7 +4703,7 @@
    "reaktion": {
     "start": 135.94,
     "1h": 1.08,
-    "seit": 1.71
+    "seit": 1.43
    }
   },
   {
@@ -4331,7 +4734,7 @@
    "gefunden": "2026-12-17T17:57:56Z",
    "reaktion": {
     "start": 101.985,
-    "seit": 1.29,
+    "seit": 0.61,
     "1h": -0.01
    }
   },
@@ -4363,7 +4766,7 @@
    "gefunden": "2026-12-17T17:42:37Z",
    "reaktion": {
     "start": 329.2142,
-    "seit": -0.12,
+    "seit": -0.31,
     "1h": -0.12
    }
   },
@@ -4396,7 +4799,7 @@
    "gefunden": "2026-12-17T17:42:49Z",
    "reaktion": {
     "start": 135.8328,
-    "seit": 1.79,
+    "seit": 1.51,
     "1h": 1.04
    }
   },
@@ -4430,7 +4833,7 @@
    "gefunden": "2026-12-17T17:57:46Z",
    "reaktion": {
     "start": 135.68,
-    "seit": 1.91,
+    "seit": 1.62,
     "1h": 1.16
    }
   },
@@ -4464,7 +4867,7 @@
    "gefunden": "2026-12-17T17:42:49Z",
    "reaktion": {
     "start": 135.68,
-    "seit": 1.91,
+    "seit": 1.62,
     "1h": 1.69
    }
   },
@@ -4498,7 +4901,7 @@
    "gefunden": "2026-12-17T17:43:01Z",
    "reaktion": {
     "start": 101.8955,
-    "seit": 1.38,
+    "seit": 0.7,
     "1h": 0.21
    }
   },
@@ -4533,7 +4936,7 @@
    "gefunden": "2026-12-17T17:42:49Z",
    "reaktion": {
     "start": 135.68,
-    "seit": 1.91,
+    "seit": 1.62,
     "1h": 1.69
    }
   },
@@ -4566,7 +4969,7 @@
    "gefunden": "2026-12-17T17:42:49Z",
    "reaktion": {
     "start": 135.68,
-    "seit": 1.91,
+    "seit": 1.62,
     "1h": 1.69
    }
   },
@@ -4600,7 +5003,7 @@
    "gefunden": "2026-12-17T17:43:01Z",
    "reaktion": {
     "start": 101.8955,
-    "seit": 1.38,
+    "seit": 0.7,
     "1h": 0.21
    }
   },
@@ -4633,7 +5036,7 @@
    "gefunden": "2026-12-17T17:57:46Z",
    "reaktion": {
     "start": 135.68,
-    "seit": 1.91,
+    "seit": 1.62,
     "1h": 1.69
    }
   },
@@ -4666,7 +5069,7 @@
    "gefunden": "2026-12-17T17:43:01Z",
    "reaktion": {
     "start": 101.8955,
-    "seit": 1.38,
+    "seit": 0.7,
     "1h": 0.21
    }
   },
@@ -4700,7 +5103,7 @@
    "gefunden": "2026-12-17T18:12:59Z",
    "reaktion": {
     "start": 135.68,
-    "seit": 1.91,
+    "seit": 1.62,
     "1h": 1.69
    }
   },
@@ -4734,7 +5137,7 @@
    "gefunden": "2026-12-17T18:13:10Z",
    "reaktion": {
     "start": 101.8955,
-    "seit": 1.38,
+    "seit": 0.7,
     "1h": 0.21
    }
   },
@@ -4768,7 +5171,7 @@
    "reaktion": {
     "start": 329.255,
     "1h": 0.14,
-    "seit": -0.13
+    "seit": -0.32
    }
   },
   {
@@ -4801,7 +5204,7 @@
    "gefunden": "2026-12-17T17:27:41Z",
    "reaktion": {
     "start": 135.525,
-    "seit": 2.02,
+    "seit": 1.74,
     "1h": 1.81
    }
   },
@@ -4835,7 +5238,7 @@
    "gefunden": "2026-12-17T17:27:52Z",
    "reaktion": {
     "start": 101.655,
-    "seit": 1.62,
+    "seit": 0.94,
     "1h": 0.45
    }
   },
@@ -4869,7 +5272,7 @@
    "gefunden": "2026-12-17T18:12:59Z",
    "reaktion": {
     "start": 135.68,
-    "seit": 1.91,
+    "seit": 1.62,
     "1h": 1.69
    }
   },
@@ -4901,7 +5304,7 @@
    "gefunden": "2026-12-17T17:27:30Z",
    "reaktion": {
     "start": 329.0506,
-    "seit": -0.07,
+    "seit": -0.26,
     "1h": 0.21
    }
   },
@@ -4935,7 +5338,7 @@
    "gefunden": "2026-12-17T17:27:41Z",
    "reaktion": {
     "start": 135.525,
-    "seit": 2.02,
+    "seit": 1.74,
     "1h": 1.81
    }
   },
@@ -4969,7 +5372,7 @@
    "gefunden": "2026-12-17T17:27:52Z",
    "reaktion": {
     "start": 101.655,
-    "seit": 1.62,
+    "seit": 0.94,
     "1h": 0.45
    }
   },
@@ -5004,7 +5407,7 @@
    "reaktion": {
     "start": 101.8955,
     "1h": 0.03,
-    "seit": 1.38
+    "seit": 0.7
    }
   },
   {
@@ -5039,7 +5442,7 @@
    "gefunden": "2026-12-17T17:43:12Z",
    "reaktion": {
     "start": 33.2739,
-    "seit": -0.07,
+    "seit": -0.91,
     "1h": 0.35
    }
   },
@@ -5072,7 +5475,7 @@
    "gefunden": "2026-12-17T17:42:49Z",
    "reaktion": {
     "start": 135.68,
-    "seit": 1.91,
+    "seit": 1.62,
     "1h": 1.69
    }
   },
@@ -5106,7 +5509,7 @@
    "gefunden": "2026-12-17T17:27:54Z",
    "reaktion": {
     "start": 31.63,
-    "seit": 5.04,
+    "seit": 3.87,
     "1h": 1.74
    }
   },
@@ -5140,7 +5543,7 @@
    "gefunden": "2026-12-17T17:27:59Z",
    "reaktion": {
     "start": 9.14,
-    "seit": 3.61,
+    "seit": 2.63,
     "1h": 0.88
    }
   },
@@ -5174,7 +5577,7 @@
    "gefunden": "2026-12-17T17:28:02Z",
    "reaktion": {
     "start": 11.075,
-    "seit": 2.66,
+    "seit": 1.31,
     "1h": 0.68
    }
   },
@@ -5208,7 +5611,7 @@
    "gefunden": "2026-12-17T17:12:39Z",
    "reaktion": {
     "start": 329.105,
-    "seit": -0.08,
+    "seit": -0.28,
     "1h": 0.22
    }
   },
@@ -5242,7 +5645,7 @@
    "gefunden": "2026-12-17T17:12:52Z",
    "reaktion": {
     "start": 135.835,
-    "seit": 1.79,
+    "seit": 1.51,
     "1h": 1.02
    }
   },
@@ -5274,7 +5677,7 @@
    "gefunden": "2026-12-17T17:27:41Z",
    "reaktion": {
     "start": 135.6999,
-    "seit": 1.89,
+    "seit": 1.61,
     "1h": 1.12
    }
   },
@@ -5307,7 +5710,7 @@
    "gefunden": "2026-12-17T17:42:49Z",
    "reaktion": {
     "start": 135.6999,
-    "seit": 1.89,
+    "seit": 1.61,
     "1h": 1.12
    }
   },
@@ -5340,7 +5743,7 @@
    "gefunden": "2026-12-17T17:27:41Z",
    "reaktion": {
     "start": 135.6999,
-    "seit": 1.89,
+    "seit": 1.61,
     "1h": 1.12
    }
   },
@@ -5374,7 +5777,7 @@
    "gefunden": "2026-12-17T17:27:59Z",
    "reaktion": {
     "start": 9.14,
-    "seit": 3.61,
+    "seit": 2.63,
     "1h": 0.27
    }
   },
@@ -5407,7 +5810,7 @@
    "gefunden": "2026-12-17T17:12:52Z",
    "reaktion": {
     "start": 135.835,
-    "seit": 1.79,
+    "seit": 1.51,
     "1h": 1.02
    }
   },
@@ -5441,7 +5844,7 @@
    "gefunden": "2026-12-17T17:12:39Z",
    "reaktion": {
     "start": 329.105,
-    "seit": -0.08,
+    "seit": -0.28,
     "1h": 0.22
    }
   },
@@ -5475,7 +5878,7 @@
    "gefunden": "2026-12-17T17:27:30Z",
    "reaktion": {
     "start": 329.105,
-    "seit": -0.08,
+    "seit": -0.28,
     "1h": 0.22
    }
   },
@@ -5509,7 +5912,7 @@
    "gefunden": "2026-12-17T17:42:49Z",
    "reaktion": {
     "start": 135.6999,
-    "seit": 1.89,
+    "seit": 1.61,
     "1h": 1.12
    }
   },
@@ -5544,7 +5947,7 @@
    "gefunden": "2026-12-17T17:12:39Z",
    "reaktion": {
     "start": 329.105,
-    "seit": -0.08,
+    "seit": -0.28,
     "1h": 0.22
    }
   },
@@ -5577,7 +5980,7 @@
    "gefunden": "2026-12-17T17:12:52Z",
    "reaktion": {
     "start": 135.835,
-    "seit": 1.79,
+    "seit": 1.51,
     "1h": 1.02
    }
   },
@@ -5610,7 +6013,7 @@
    "gefunden": "2026-12-17T17:12:52Z",
    "reaktion": {
     "start": 135.835,
-    "seit": 1.79,
+    "seit": 1.51,
     "1h": 1.02
    }
   },
@@ -5643,7 +6046,7 @@
    "gefunden": "2026-12-17T17:13:11Z",
    "reaktion": {
     "start": 9.185,
-    "seit": 3.1,
+    "seit": 2.12,
     "1h": 0.82
    }
   },
@@ -5676,7 +6079,7 @@
    "gefunden": "2026-12-17T17:12:39Z",
    "reaktion": {
     "start": 328.985,
-    "seit": -0.05,
+    "seit": -0.24,
     "1h": 0.11
    }
   },
@@ -5710,7 +6113,7 @@
    "gefunden": "2026-12-17T17:12:52Z",
    "reaktion": {
     "start": 136.26,
-    "seit": 1.47,
+    "seit": 1.19,
     "1h": 0.05
    }
   },
@@ -5746,7 +6149,7 @@
    "gefunden": "2026-12-17T17:12:52Z",
    "reaktion": {
     "start": 136.26,
-    "seit": 1.47,
+    "seit": 1.19,
     "1h": 0.05
    }
   },
@@ -5779,7 +6182,7 @@
    "gefunden": "2026-12-17T17:27:41Z",
    "reaktion": {
     "start": 136.26,
-    "seit": 1.47,
+    "seit": 1.19,
     "1h": 0.05
    }
   },
@@ -5811,7 +6214,7 @@
    "gefunden": "2026-12-17T17:27:41Z",
    "reaktion": {
     "start": 136.26,
-    "seit": 1.47,
+    "seit": 1.19,
     "1h": 0.05
    }
   },
@@ -5847,7 +6250,7 @@
    "reaktion": {
     "start": 136.26,
     "1h": 0.65,
-    "seit": 1.47
+    "seit": 1.19
    }
   },
   {
@@ -5879,7 +6282,7 @@
    "gefunden": "2026-12-17T16:57:27Z",
    "reaktion": {
     "start": 136.4269,
-    "seit": 1.35,
+    "seit": 1.07,
     "1h": -0.07
    }
   },
@@ -5912,7 +6315,7 @@
    "gefunden": "2026-12-17T16:57:38Z",
    "reaktion": {
     "start": 103.1,
-    "seit": 0.19,
+    "seit": -0.48,
     "1h": -1.2
    }
   },
@@ -5945,7 +6348,7 @@
    "gefunden": "2026-12-17T16:57:15Z",
    "reaktion": {
     "start": 328.88,
-    "seit": -0.02,
+    "seit": -0.21,
     "1h": 0.15
    }
   },
@@ -5981,7 +6384,7 @@
    "reaktion": {
     "start": 328.985,
     "1h": 0.11,
-    "seit": -0.05
+    "seit": -0.24
    }
   },
   {
@@ -6013,7 +6416,7 @@
    "gefunden": "2026-12-17T16:57:27Z",
    "reaktion": {
     "start": 135.915,
-    "seit": 1.73,
+    "seit": 1.45,
     "1h": -0.04
    }
   },
@@ -6047,7 +6450,7 @@
    "gefunden": "2026-12-17T17:13:04Z",
    "reaktion": {
     "start": 31.7793,
-    "seit": 4.55,
+    "seit": 3.38,
     "1h": 0.23
    }
   },
@@ -6081,7 +6484,7 @@
    "gefunden": "2026-12-17T17:13:11Z",
    "reaktion": {
     "start": 9.17,
-    "seit": 3.27,
+    "seit": 2.29,
     "1h": 0.04
    }
   },
@@ -6115,7 +6518,7 @@
    "gefunden": "2026-12-17T17:13:14Z",
    "reaktion": {
     "start": 11.04,
-    "seit": 2.99,
+    "seit": 1.63,
     "1h": 1.02
    }
   },
@@ -6147,7 +6550,7 @@
    "gefunden": "2026-12-17T16:57:27Z",
    "reaktion": {
     "start": 135.915,
-    "seit": 1.73,
+    "seit": 1.45,
     "1h": -0.04
    }
   },
@@ -6179,7 +6582,7 @@
    "gefunden": "2026-12-17T16:42:27Z",
    "reaktion": {
     "start": 135.69,
-    "seit": 1.9,
+    "seit": 1.61,
     "1h": 0.13
    }
   },
@@ -6213,7 +6616,7 @@
    "gefunden": "2026-12-17T16:42:16Z",
    "reaktion": {
     "start": 328.7,
-    "seit": 0.04,
+    "seit": -0.16,
     "1h": 0.16
    }
   },
@@ -6246,7 +6649,7 @@
    "gefunden": "2026-12-17T16:42:27Z",
    "reaktion": {
     "start": 135.69,
-    "seit": 1.9,
+    "seit": 1.61,
     "1h": 0.13
    }
   },
@@ -6280,7 +6683,7 @@
    "gefunden": "2026-12-17T16:57:27Z",
    "reaktion": {
     "start": 135.915,
-    "seit": 1.73,
+    "seit": 1.45,
     "1h": -0.04
    }
   },
@@ -6313,7 +6716,7 @@
    "gefunden": "2026-12-17T16:57:27Z",
    "reaktion": {
     "start": 135.915,
-    "seit": 1.73,
+    "seit": 1.45,
     "1h": -0.04
    }
   },
@@ -6347,7 +6750,7 @@
    "gefunden": "2026-12-17T16:42:27Z",
    "reaktion": {
     "start": 135.69,
-    "seit": 1.9,
+    "seit": 1.61,
     "1h": 0.13
    }
   },
@@ -6380,7 +6783,7 @@
    "gefunden": "2026-12-17T16:57:27Z",
    "reaktion": {
     "start": 135.915,
-    "seit": 1.73,
+    "seit": 1.45,
     "1h": -0.04
    }
   },
@@ -6413,7 +6816,7 @@
    "gefunden": "2026-12-17T16:42:27Z",
    "reaktion": {
     "start": 135.69,
-    "seit": 1.9,
+    "seit": 1.61,
     "1h": 0.13
    }
   },
@@ -6447,7 +6850,7 @@
    "gefunden": "2026-12-17T16:42:27Z",
    "reaktion": {
     "start": 135.69,
-    "seit": 1.9,
+    "seit": 1.61,
     "1h": 0.13
    }
   },
@@ -6480,7 +6883,7 @@
    "gefunden": "2026-12-17T16:42:50Z",
    "reaktion": {
     "start": 9.16,
-    "seit": 3.38,
+    "seit": 2.4,
     "1h": 0.15
    }
   },
@@ -6514,7 +6917,7 @@
    "gefunden": "2026-12-17T17:13:11Z",
    "reaktion": {
     "start": 9.17,
-    "seit": 3.27,
+    "seit": 2.29,
     "1h": 0.04
    }
   },
@@ -6551,7 +6954,7 @@
    "gefunden": "2026-12-17T16:42:27Z",
    "reaktion": {
     "start": 135.69,
-    "seit": 1.9,
+    "seit": 1.61,
     "1h": 0.13
    }
   },
@@ -6585,7 +6988,7 @@
    "gefunden": "2026-12-17T16:42:38Z",
    "reaktion": {
     "start": 103.7159,
-    "seit": -0.4,
+    "seit": -1.07,
     "1h": -1.53
    }
   },
@@ -6621,7 +7024,7 @@
    "gefunden": "2026-12-17T16:57:38Z",
    "reaktion": {
     "start": 103.56,
-    "seit": -0.25,
+    "seit": -0.92,
     "1h": -1.39
    }
   },
@@ -6655,7 +7058,7 @@
    "gefunden": "2026-12-17T16:57:38Z",
    "reaktion": {
     "start": 103.56,
-    "seit": -0.25,
+    "seit": -0.92,
     "1h": -1.91
    }
   },
@@ -6690,7 +7093,7 @@
    "reaktion": {
     "start": 103.56,
     "1h": -1.39,
-    "seit": -0.25
+    "seit": -0.92
    }
   },
   {
@@ -6723,7 +7126,7 @@
    "gefunden": "2026-12-17T16:27:13Z",
    "reaktion": {
     "start": 327.48,
-    "seit": 0.41,
+    "seit": 0.22,
     "1h": 0.51
    }
   },
@@ -6756,7 +7159,7 @@
    "gefunden": "2026-12-17T16:27:23Z",
    "reaktion": {
     "start": 135.87,
-    "seit": 1.76,
+    "seit": 1.48,
     "1h": -0.27
    }
   },
@@ -6791,7 +7194,7 @@
    "gefunden": "2026-12-17T16:27:13Z",
    "reaktion": {
     "start": 327.48,
-    "seit": 0.41,
+    "seit": 0.22,
     "1h": 0.51
    }
   },
@@ -6824,7 +7227,7 @@
    "gefunden": "2026-12-17T16:27:23Z",
    "reaktion": {
     "start": 135.87,
-    "seit": 1.76,
+    "seit": 1.48,
     "1h": -0.27
    }
   },
@@ -6858,7 +7261,7 @@
    "reaktion": {
     "start": 103.56,
     "1h": -1.52,
-    "seit": -0.25
+    "seit": -0.92
    }
   },
   {
@@ -6891,7 +7294,7 @@
    "gefunden": "2026-12-17T16:57:38Z",
    "reaktion": {
     "start": 103.56,
-    "seit": -0.25,
+    "seit": -0.92,
     "1h": -1.91
    }
   },
@@ -6925,7 +7328,7 @@
    "gefunden": "2026-12-17T17:12:39Z",
    "reaktion": {
     "start": 327.83,
-    "seit": 0.31,
+    "seit": 0.11,
     "1h": 0.4
    }
   },
@@ -6958,7 +7361,7 @@
    "gefunden": "2026-12-17T16:27:39Z",
    "reaktion": {
     "start": 31.78,
-    "seit": 4.55,
+    "seit": 3.38,
     "1h": -0.57
    }
   },
@@ -6990,7 +7393,7 @@
    "gefunden": "2026-12-17T16:27:23Z",
    "reaktion": {
     "start": 135.87,
-    "seit": 1.76,
+    "seit": 1.48,
     "1h": -0.27
    }
   },
@@ -7023,7 +7426,7 @@
    "gefunden": "2026-12-17T16:27:39Z",
    "reaktion": {
     "start": 31.73,
-    "seit": 4.71,
+    "seit": 3.55,
     "1h": -0.43
    }
   },
@@ -7055,7 +7458,7 @@
    "gefunden": "2026-12-17T16:27:23Z",
    "reaktion": {
     "start": 135.03,
-    "seit": 2.4,
+    "seit": 2.11,
     "1h": 0.37
    }
   },
@@ -7089,7 +7492,7 @@
    "gefunden": "2026-12-17T16:27:23Z",
    "reaktion": {
     "start": 135.03,
-    "seit": 2.4,
+    "seit": 2.11,
     "1h": 0.37
    }
   },
@@ -7125,7 +7528,7 @@
    "reaktion": {
     "start": 327.95,
     "1h": 0.34,
-    "seit": 0.27
+    "seit": 0.07
    }
   },
   {
@@ -7158,7 +7561,7 @@
    "gefunden": "2026-12-17T16:42:38Z",
    "reaktion": {
     "start": 103.14,
-    "seit": 0.16,
+    "seit": -0.51,
     "1h": -0.84
    }
   },
@@ -7193,7 +7596,7 @@
    "reaktion": {
     "start": 103.14,
     "1h": -0.84,
-    "seit": 0.16
+    "seit": -0.51
    }
   },
   {
@@ -7226,7 +7629,7 @@
    "gefunden": "2026-12-17T16:27:33Z",
    "reaktion": {
     "start": 103.14,
-    "seit": 0.16,
+    "seit": -0.51,
     "1h": -0.84
    }
   },
@@ -7261,7 +7664,7 @@
    "gefunden": "2026-12-17T16:42:38Z",
    "reaktion": {
     "start": 103.14,
-    "seit": 0.16,
+    "seit": -0.51,
     "1h": -0.84
    }
   },
@@ -7294,7 +7697,7 @@
    "gefunden": "2026-12-17T16:12:19Z",
    "reaktion": {
     "start": 134.635,
-    "seit": 2.7,
+    "seit": 2.41,
     "1h": 0.94
    }
   },
@@ -7328,7 +7731,7 @@
    "gefunden": "2026-12-17T16:12:19Z",
    "reaktion": {
     "start": 134.635,
-    "seit": 2.7,
+    "seit": 2.41,
     "1h": 0.94
    }
   },
@@ -7362,7 +7765,7 @@
    "gefunden": "2026-12-17T16:12:30Z",
    "reaktion": {
     "start": 102.78,
-    "seit": 0.51,
+    "seit": -0.17,
     "1h": -0.5
    }
   },
@@ -7396,7 +7799,7 @@
    "gefunden": "2026-12-17T16:12:19Z",
    "reaktion": {
     "start": 134.635,
-    "seit": 2.7,
+    "seit": 2.41,
     "1h": 0.94
    }
   },
@@ -7430,7 +7833,7 @@
    "gefunden": "2026-12-17T16:12:19Z",
    "reaktion": {
     "start": 134.635,
-    "seit": 2.7,
+    "seit": 2.41,
     "1h": 0.94
    }
   },
@@ -7465,7 +7868,7 @@
    "gefunden": "2026-12-17T16:12:19Z",
    "reaktion": {
     "start": 134.635,
-    "seit": 2.7,
+    "seit": 2.41,
     "1h": 0.94
    }
   },
@@ -7498,7 +7901,7 @@
    "gefunden": "2026-12-17T16:12:19Z",
    "reaktion": {
     "start": 134.635,
-    "seit": 2.7,
+    "seit": 2.41,
     "1h": 0.94
    }
   },
@@ -7532,7 +7935,7 @@
    "gefunden": "2026-12-17T16:12:19Z",
    "reaktion": {
     "start": 134.635,
-    "seit": 2.7,
+    "seit": 2.41,
     "1h": 0.94
    }
   },
@@ -7566,7 +7969,7 @@
    "gefunden": "2026-12-17T16:12:05Z",
    "reaktion": {
     "start": 327.98,
-    "seit": 0.26,
+    "seit": 0.06,
     "1h": 0.34
    }
   },
@@ -7599,7 +8002,7 @@
    "gefunden": "2026-12-17T16:12:47Z",
    "reaktion": {
     "start": 10.985,
-    "seit": 3.5,
+    "seit": 2.14,
     "1h": 0.65
    }
   },
@@ -7632,7 +8035,7 @@
    "gefunden": "2026-12-17T16:12:05Z",
    "reaktion": {
     "start": 326.57,
-    "seit": 0.69,
+    "seit": 0.49,
     "1h": 0.74
    }
   },
@@ -7667,7 +8070,7 @@
    "gefunden": "2026-12-17T16:12:05Z",
    "reaktion": {
     "start": 326.57,
-    "seit": 0.69,
+    "seit": 0.49,
     "1h": 0.74
    }
   },
@@ -7702,7 +8105,7 @@
    "gefunden": "2026-12-17T15:57:36Z",
    "reaktion": {
     "start": 102.87,
-    "seit": 0.42,
+    "seit": -0.25,
     "1h": 0.26
    }
   },
@@ -7737,7 +8140,7 @@
    "reaktion": {
     "start": 326.57,
     "1h": 0.78,
-    "seit": 0.69
+    "seit": 0.49
    }
   },
   {
@@ -7770,7 +8173,7 @@
    "gefunden": "2026-12-17T15:57:23Z",
    "reaktion": {
     "start": 134.16,
-    "seit": 3.06,
+    "seit": 2.77,
     "1h": 1.63
    }
   },
@@ -7804,7 +8207,7 @@
    "gefunden": "2026-12-17T15:57:13Z",
    "reaktion": {
     "start": 326.35,
-    "seit": 0.76,
+    "seit": 0.56,
     "1h": 0.8
    }
   },
@@ -7837,7 +8240,7 @@
    "gefunden": "2026-12-17T15:57:13Z",
    "reaktion": {
     "start": 326.35,
-    "seit": 0.76,
+    "seit": 0.56,
     "1h": 0.8
    }
   },
@@ -7873,7 +8276,7 @@
    "reaktion": {
     "start": 326.57,
     "1h": 0.78,
-    "seit": 0.69
+    "seit": 0.49
    }
   },
   {
@@ -7904,7 +8307,7 @@
    "gefunden": "2026-12-17T15:57:36Z",
    "reaktion": {
     "start": 102.665,
-    "seit": 0.62,
+    "seit": -0.05,
     "1h": 0.42
    }
   },
@@ -7937,7 +8340,7 @@
    "gefunden": "2026-12-17T15:57:36Z",
    "reaktion": {
     "start": 102.665,
-    "seit": 0.62,
+    "seit": -0.05,
     "1h": 0.42
    }
   },
@@ -7970,7 +8373,7 @@
    "gefunden": "2026-12-17T15:57:13Z",
    "reaktion": {
     "start": 327.05,
-    "seit": 0.54,
+    "seit": 0.35,
     "1h": 0.56
    }
   },
@@ -8004,7 +8407,7 @@
    "gefunden": "2026-12-17T15:57:23Z",
    "reaktion": {
     "start": 133.78,
-    "seit": 3.35,
+    "seit": 3.06,
     "1h": 1.98
    }
   },
@@ -8037,7 +8440,7 @@
    "gefunden": "2026-12-17T15:57:23Z",
    "reaktion": {
     "start": 133.78,
-    "seit": 3.35,
+    "seit": 3.06,
     "1h": 1.98
    }
   },
@@ -8070,7 +8473,7 @@
    "gefunden": "2026-12-17T15:57:23Z",
    "reaktion": {
     "start": 133.78,
-    "seit": 3.35,
+    "seit": 3.06,
     "1h": 1.46
    }
   },
@@ -8103,7 +8506,7 @@
    "gefunden": "2026-12-17T15:42:17Z",
    "reaktion": {
     "start": 133.4393,
-    "seit": 3.62,
+    "seit": 3.33,
     "1h": 1.71
    }
   },
@@ -8135,7 +8538,7 @@
    "gefunden": "2026-12-17T15:42:17Z",
    "reaktion": {
     "start": 133.4393,
-    "seit": 3.62,
+    "seit": 3.33,
     "1h": 1.71
    }
   },
@@ -8167,7 +8570,7 @@
    "gefunden": "2026-12-17T15:42:17Z",
    "reaktion": {
     "start": 133.4393,
-    "seit": 3.62,
+    "seit": 3.33,
     "1h": 1.71
    }
   },
@@ -8200,7 +8603,7 @@
    "gefunden": "2026-12-17T15:42:06Z",
    "reaktion": {
     "start": 327.0275,
-    "seit": 0.55,
+    "seit": 0.35,
     "1h": 0.53
    }
   },
@@ -8234,7 +8637,7 @@
    "gefunden": "2026-12-17T15:42:17Z",
    "reaktion": {
     "start": 133.4393,
-    "seit": 3.62,
+    "seit": 3.33,
     "1h": 1.71
    }
   },
@@ -8269,7 +8672,7 @@
    "gefunden": "2026-12-17T15:42:17Z",
    "reaktion": {
     "start": 133.4393,
-    "seit": 3.62,
+    "seit": 3.33,
     "1h": 1.71
    }
   },
@@ -8302,7 +8705,7 @@
    "gefunden": "2026-12-17T15:42:17Z",
    "reaktion": {
     "start": 133.4393,
-    "seit": 3.62,
+    "seit": 3.33,
     "1h": 1.71
    }
   },
@@ -8334,7 +8737,7 @@
    "gefunden": "2026-12-17T15:42:17Z",
    "reaktion": {
     "start": 133.4393,
-    "seit": 3.62,
+    "seit": 3.33,
     "1h": 1.69
    }
   },
@@ -8365,7 +8768,7 @@
    "reaktion": {
     "start": 327.028,
     "1h": 0.51,
-    "seit": 0.55
+    "seit": 0.35
    }
   },
   {
@@ -8397,7 +8800,7 @@
    "reaktion": {
     "start": 102.45,
     "1h": 1.26,
-    "seit": 0.83
+    "seit": 0.16
    }
   },
   {
@@ -8429,7 +8832,7 @@
    "gefunden": "2026-12-17T15:42:06Z",
    "reaktion": {
     "start": 327.028,
-    "seit": 0.55,
+    "seit": 0.35,
     "1h": 0.51
    }
   },
@@ -8464,7 +8867,7 @@
    "gefunden": "2026-12-17T15:42:06Z",
    "reaktion": {
     "start": 327.028,
-    "seit": 0.55,
+    "seit": 0.35,
     "1h": 0.24
    }
   },
@@ -8499,7 +8902,7 @@
    "gefunden": "2026-12-17T15:42:47Z",
    "reaktion": {
     "start": 9.215,
-    "seit": 2.77,
+    "seit": 1.79,
     "1h": -0.26
    }
   },
@@ -8534,7 +8937,7 @@
    "gefunden": "2026-12-17T15:27:08Z",
    "reaktion": {
     "start": 327.12,
-    "seit": 0.52,
+    "seit": 0.33,
     "1h": 0.21
    }
   },
@@ -8567,7 +8970,7 @@
    "gefunden": "2026-12-17T15:27:20Z",
    "reaktion": {
     "start": 132.94,
-    "seit": 4.01,
+    "seit": 3.72,
     "1h": 2.13
    }
   },
@@ -8601,7 +9004,7 @@
    "gefunden": "2026-12-17T15:27:20Z",
    "reaktion": {
     "start": 132.94,
-    "seit": 4.01,
+    "seit": 3.72,
     "1h": 2.13
    }
   },
@@ -8636,7 +9039,7 @@
    "reaktion": {
     "start": 102.45,
     "1h": 1.26,
-    "seit": 0.83
+    "seit": 0.16
    }
   },
   {
@@ -8669,7 +9072,7 @@
    "gefunden": "2026-12-17T15:27:20Z",
    "reaktion": {
     "start": 132.94,
-    "seit": 4.01,
+    "seit": 3.72,
     "1h": 2.13
    }
   },
@@ -8702,7 +9105,7 @@
    "gefunden": "2026-12-17T15:57:13Z",
    "reaktion": {
     "start": 327.028,
-    "seit": 0.55,
+    "seit": 0.35,
     "1h": 0.24
    }
   },
@@ -8736,7 +9139,7 @@
    "gefunden": "2026-12-17T15:27:29Z",
    "reaktion": {
     "start": 102.42,
-    "seit": 0.86,
+    "seit": 0.19,
     "1h": 1.13
    }
   },
@@ -8769,7 +9172,7 @@
    "gefunden": "2026-12-17T15:27:29Z",
    "reaktion": {
     "start": 102.42,
-    "seit": 0.86,
+    "seit": 0.19,
     "1h": 1.13
    }
   },
@@ -8806,7 +9209,7 @@
    "gefunden": "2026-12-17T15:28:04Z",
    "reaktion": {
     "start": 33.5201,
-    "seit": -0.81,
+    "seit": -1.64,
     "1h": 0.76
    }
   },
@@ -8838,7 +9241,7 @@
    "gefunden": "2026-12-17T15:27:20Z",
    "reaktion": {
     "start": 132.94,
-    "seit": 4.01,
+    "seit": 3.72,
     "1h": 2.13
    }
   },
@@ -8870,7 +9273,7 @@
    "gefunden": "2026-12-17T15:27:08Z",
    "reaktion": {
     "start": 327.12,
-    "seit": 0.52,
+    "seit": 0.33,
     "1h": 0.21
    }
   },
@@ -8904,7 +9307,7 @@
    "gefunden": "2026-12-17T15:27:08Z",
    "reaktion": {
     "start": 327.12,
-    "seit": 0.52,
+    "seit": 0.33,
     "1h": 0.21
    }
   },
@@ -8938,7 +9341,7 @@
    "gefunden": "2026-12-17T15:27:20Z",
    "reaktion": {
     "start": 132.94,
-    "seit": 4.01,
+    "seit": 3.72,
     "1h": 2.13
    }
   },
@@ -8972,7 +9375,7 @@
    "gefunden": "2026-12-17T15:27:08Z",
    "reaktion": {
     "start": 327.12,
-    "seit": 0.52,
+    "seit": 0.33,
     "1h": 0.11
    }
   },
@@ -9005,7 +9408,7 @@
    "gefunden": "2026-12-17T15:27:29Z",
    "reaktion": {
     "start": 102.42,
-    "seit": 0.86,
+    "seit": 0.19,
     "1h": 1.23
    }
   },
@@ -9040,7 +9443,7 @@
    "gefunden": "2026-12-17T15:27:20Z",
    "reaktion": {
     "start": 133.53,
-    "seit": 3.55,
+    "seit": 3.26,
     "1h": 1.75
    }
   },
@@ -9075,7 +9478,7 @@
    "gefunden": "2026-12-17T15:27:29Z",
    "reaktion": {
     "start": 103.745,
-    "seit": -0.43,
+    "seit": -1.09,
     "1h": -0.06
    }
   },
@@ -9112,7 +9515,7 @@
    "gefunden": "2026-12-17T15:42:27Z",
    "reaktion": {
     "start": 103.745,
-    "seit": -0.43,
+    "seit": -1.09,
     "1h": -0.06
    }
   },
@@ -9144,7 +9547,7 @@
    "gefunden": "2026-12-17T15:27:20Z",
    "reaktion": {
     "start": 133.53,
-    "seit": 3.55,
+    "seit": 3.26,
     "1h": 1.75
    }
   },
@@ -9177,7 +9580,7 @@
    "gefunden": "2026-12-17T15:27:29Z",
    "reaktion": {
     "start": 103.745,
-    "seit": -0.43,
+    "seit": -1.09,
     "1h": -0.06
    }
   },
@@ -9210,7 +9613,7 @@
    "gefunden": "2026-12-17T15:12:53Z",
    "reaktion": {
     "start": 11.2002,
-    "seit": 1.52,
+    "seit": 0.18,
     "1h": -1.88
    }
   },
@@ -9242,7 +9645,7 @@
    "gefunden": "2026-12-17T15:27:50Z",
    "reaktion": {
     "start": 9.39,
-    "seit": 0.85,
+    "seit": -0.11,
     "1h": -2.02
    }
   },
@@ -9276,7 +9679,7 @@
    "gefunden": "2026-12-17T15:42:06Z",
    "reaktion": {
     "start": 326.99,
-    "seit": 0.56,
+    "seit": 0.37,
     "1h": 0.29
    }
   },
@@ -9310,7 +9713,7 @@
    "gefunden": "2026-12-17T15:12:10Z",
    "reaktion": {
     "start": 133.765,
-    "seit": 3.36,
+    "seit": 3.08,
     "1h": 0.7
    }
   },
@@ -9344,7 +9747,7 @@
    "gefunden": "2026-12-17T15:27:29Z",
    "reaktion": {
     "start": 103.745,
-    "seit": -0.43,
+    "seit": -1.09,
     "1h": -0.76
    }
   },
@@ -9379,7 +9782,7 @@
    "gefunden": "2026-12-17T15:07:51Z",
    "reaktion": {
     "start": 134.23,
-    "seit": 3.01,
+    "seit": 2.72,
     "1h": 0.35
    }
   },
@@ -9411,7 +9814,7 @@
    "gefunden": "2026-12-17T15:07:51Z",
    "reaktion": {
     "start": 134.23,
-    "seit": 3.01,
+    "seit": 2.72,
     "1h": 0.35
    }
   },
@@ -9443,7 +9846,7 @@
    "gefunden": "2026-12-17T15:08:20Z",
    "reaktion": {
     "start": 9.3614,
-    "seit": 1.16,
+    "seit": 0.2,
     "1h": -1.78
    }
   },
@@ -9475,7 +9878,7 @@
    "gefunden": "2026-12-17T15:08:32Z",
    "reaktion": {
     "start": 11.175,
-    "seit": 1.74,
+    "seit": 0.4,
     "1h": -1.57
    }
   },
@@ -9509,7 +9912,7 @@
    "gefunden": "2026-12-17T15:08:02Z",
    "reaktion": {
     "start": 104.09,
-    "seit": -0.76,
+    "seit": -1.42,
     "1h": -1.26
    }
   },
@@ -9544,7 +9947,7 @@
    "gefunden": "2026-12-17T15:07:40Z",
    "reaktion": {
     "start": 326.67,
-    "seit": 0.66,
+    "seit": 0.46,
     "1h": -0.05
    }
   },
@@ -9577,7 +9980,7 @@
    "gefunden": "2026-12-17T15:07:51Z",
    "reaktion": {
     "start": 133.71,
-    "seit": 3.41,
+    "seit": 3.12,
     "1h": 0.25
    }
   },
@@ -9612,7 +10015,7 @@
    "gefunden": "2026-12-17T15:42:27Z",
    "reaktion": {
     "start": 104.09,
-    "seit": -0.76,
+    "seit": -1.42,
     "1h": -1.5
    }
   },
@@ -9645,7 +10048,7 @@
    "gefunden": "2026-12-17T15:07:51Z",
    "reaktion": {
     "start": 133.71,
-    "seit": 3.41,
+    "seit": 3.12,
     "1h": 0.25
    }
   },
@@ -9680,7 +10083,7 @@
    "gefunden": "2026-12-17T15:12:10Z",
    "reaktion": {
     "start": 133.71,
-    "seit": 3.41,
+    "seit": 3.12,
     "1h": 0.25
    }
   },
@@ -9714,7 +10117,7 @@
    "gefunden": "2026-12-17T15:27:08Z",
    "reaktion": {
     "start": 326.67,
-    "seit": 0.66,
+    "seit": 0.46,
     "1h": -0.05
    }
   },
@@ -9749,7 +10152,7 @@
    "reaktion": {
     "start": 104.09,
     "1h": -1.26,
-    "seit": -0.76
+    "seit": -1.42
    }
   },
   {
@@ -9783,7 +10186,7 @@
    "gefunden": "2026-12-17T15:07:51Z",
    "reaktion": {
     "start": 133.71,
-    "seit": 3.41,
+    "seit": 3.12,
     "1h": 0.25
    }
   },
@@ -9816,7 +10219,7 @@
    "gefunden": "2026-12-17T14:57:42Z",
    "reaktion": {
     "start": 103.86,
-    "seit": -0.54,
+    "seit": -1.2,
     "1h": -1.29
    }
   },
@@ -9849,7 +10252,7 @@
    "gefunden": "2026-12-17T14:58:00Z",
    "reaktion": {
     "start": 9.365,
-    "seit": 1.12,
+    "seit": 0.16,
     "1h": -2.78
    }
   },
@@ -9883,7 +10286,7 @@
    "gefunden": "2026-12-17T15:12:10Z",
    "reaktion": {
     "start": 133.71,
-    "seit": 3.41,
+    "seit": 3.12,
     "1h": 0.25
    }
   },
@@ -9916,7 +10319,7 @@
    "gefunden": "2026-12-17T14:57:42Z",
    "reaktion": {
     "start": 103.86,
-    "seit": -0.54,
+    "seit": -1.2,
     "1h": -1.29
    }
   },
@@ -9950,7 +10353,7 @@
    "reaktion": {
     "start": 104.09,
     "1h": -0.91,
-    "seit": -0.76
+    "seit": -1.42
    }
   },
   {
@@ -9983,7 +10386,7 @@
    "gefunden": "2026-12-17T14:57:31Z",
    "reaktion": {
     "start": 134.1089,
-    "seit": 3.1,
+    "seit": 2.81,
     "1h": 0.04
    }
   },
@@ -10017,7 +10420,7 @@
    "gefunden": "2026-12-17T14:57:19Z",
    "reaktion": {
     "start": 326.47,
-    "seit": 0.72,
+    "seit": 0.53,
     "1h": -0.04
    }
   },
@@ -10050,7 +10453,7 @@
    "gefunden": "2026-12-17T14:57:42Z",
    "reaktion": {
     "start": 103.71,
-    "seit": -0.4,
+    "seit": -1.06,
     "1h": -1.1
    }
   },
@@ -10083,7 +10486,7 @@
    "gefunden": "2026-12-17T14:57:31Z",
    "reaktion": {
     "start": 134.1089,
-    "seit": 3.1,
+    "seit": 2.81,
     "1h": -0.5
    }
   },
@@ -10117,7 +10520,7 @@
    "gefunden": "2026-12-17T14:58:09Z",
    "reaktion": {
     "start": 11.205,
-    "seit": 1.47,
+    "seit": 0.13,
     "1h": -1.16
    }
   },
@@ -10151,7 +10554,7 @@
    "gefunden": "2026-12-17T14:57:31Z",
    "reaktion": {
     "start": 134.1089,
-    "seit": 3.1,
+    "seit": 2.81,
     "1h": -0.5
    }
   },
@@ -10183,7 +10586,7 @@
    "gefunden": "2026-12-17T14:57:31Z",
    "reaktion": {
     "start": 134.1089,
-    "seit": 3.1,
+    "seit": 2.81,
     "1h": -0.5
    }
   },
@@ -10218,7 +10621,7 @@
    "reaktion": {
     "start": 103.71,
     "1h": -0.81,
-    "seit": -0.4
+    "seit": -1.06
    }
   },
   {
@@ -10250,7 +10653,7 @@
    "gefunden": "2026-12-17T14:42:26Z",
    "reaktion": {
     "start": 133.67,
-    "seit": 3.44,
+    "seit": 3.15,
     "1h": -0.18
    }
   },
@@ -10285,7 +10688,7 @@
    "gefunden": "2026-12-17T14:57:31Z",
    "reaktion": {
     "start": 134.1089,
-    "seit": 3.1,
+    "seit": 2.81,
     "1h": -0.5
    }
   },
@@ -10320,7 +10723,7 @@
    "gefunden": "2026-12-17T15:12:10Z",
    "reaktion": {
     "start": 134.1089,
-    "seit": 3.1,
+    "seit": 2.81,
     "1h": -0.5
    }
   },
@@ -10352,7 +10755,7 @@
    "gefunden": "2026-12-17T15:08:20Z",
    "reaktion": {
     "start": 9.33,
-    "seit": 1.5,
+    "seit": 0.54,
     "1h": -1.71
    }
   },
@@ -10384,7 +10787,7 @@
    "gefunden": "2026-12-17T15:08:32Z",
    "reaktion": {
     "start": 11.205,
-    "seit": 1.47,
+    "seit": 0.13,
     "1h": -1.16
    }
   },
@@ -10418,7 +10821,7 @@
    "gefunden": "2026-12-17T15:08:02Z",
    "reaktion": {
     "start": 103.71,
-    "seit": -0.4,
+    "seit": -1.06,
     "1h": -1.1
    }
   },
@@ -10452,7 +10855,7 @@
    "gefunden": "2026-12-17T14:42:17Z",
    "reaktion": {
     "start": 327.15,
-    "seit": 0.51,
+    "seit": 0.32,
     "1h": -0.05
    }
   },
@@ -10488,7 +10891,7 @@
    "reaktion": {
     "start": 326.47,
     "1h": 0.03,
-    "seit": 0.72
+    "seit": 0.53
    }
   },
   {
@@ -10519,7 +10922,7 @@
    "gefunden": "2026-12-17T14:42:17Z",
    "reaktion": {
     "start": 326.49,
-    "seit": 0.72,
+    "seit": 0.52,
     "1h": 0.23
    }
   },
@@ -10553,7 +10956,7 @@
    "gefunden": "2026-12-17T14:42:17Z",
    "reaktion": {
     "start": 326.49,
-    "seit": 0.72,
+    "seit": 0.52,
     "1h": 0.23
    }
   },
@@ -10586,7 +10989,7 @@
    "gefunden": "2026-12-17T14:42:17Z",
    "reaktion": {
     "start": 326.49,
-    "seit": 0.72,
+    "seit": 0.52,
     "1h": 0.23
    }
   },
@@ -10622,7 +11025,7 @@
    "reaktion": {
     "start": 93.38,
     "1h": 9.94,
-    "seit": 10.62
+    "seit": 9.88
    }
   },
   {
@@ -10653,7 +11056,7 @@
    "gefunden": "2026-12-17T14:42:26Z",
    "reaktion": {
     "start": 123.06,
-    "seit": 12.36,
+    "seit": 12.04,
     "1h": 7.99
    }
   },
@@ -10686,7 +11089,7 @@
    "gefunden": "2026-12-17T14:57:19Z",
    "reaktion": {
     "start": 326.49,
-    "seit": 0.72,
+    "seit": 0.52,
     "1h": 0.23
    }
   },
@@ -10720,7 +11123,7 @@
    "gefunden": "2026-12-17T14:42:26Z",
    "reaktion": {
     "start": 123.06,
-    "seit": 12.36,
+    "seit": 12.04,
     "1h": 7.99
    }
   },
@@ -10755,7 +11158,7 @@
    "gefunden": "2026-12-17T14:42:26Z",
    "reaktion": {
     "start": 123.06,
-    "seit": 12.36,
+    "seit": 12.04,
     "1h": 7.99
    }
   },
@@ -10790,7 +11193,7 @@
    "gefunden": "2026-12-17T14:42:35Z",
    "reaktion": {
     "start": 93.38,
-    "seit": 10.62,
+    "seit": 9.88,
     "1h": 9.62
    }
   },
@@ -10822,7 +11225,7 @@
    "gefunden": "2026-12-17T14:42:26Z",
    "reaktion": {
     "start": 123.06,
-    "seit": 12.36,
+    "seit": 12.04,
     "1h": 7.99
    }
   },
@@ -10855,7 +11258,7 @@
    "gefunden": "2026-12-17T14:42:26Z",
    "reaktion": {
     "start": 123.06,
-    "seit": 12.36,
+    "seit": 12.04,
     "1h": 7.99
    }
   },
@@ -10887,7 +11290,7 @@
    "gefunden": "2026-12-17T14:27:07Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 12.16,
+    "seit": 11.84,
     "1h": 7.84
    }
   },
@@ -10921,7 +11324,7 @@
    "gefunden": "2026-12-17T14:27:07Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 12.16,
+    "seit": 11.84,
     "1h": 7.84
    }
   },
@@ -10954,7 +11357,7 @@
    "gefunden": "2026-12-17T14:27:07Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 12.16,
+    "seit": 11.84,
     "1h": 8.71
    }
   },
@@ -10988,7 +11391,7 @@
    "reaktion": {
     "start": 123.06,
     "1h": 8.91,
-    "seit": 12.36
+    "seit": 12.04
    }
   },
   {
@@ -11021,7 +11424,7 @@
    "reaktion": {
     "start": 123.06,
     "1h": 8.91,
-    "seit": 12.36
+    "seit": 12.04
    }
   },
   {
@@ -11055,7 +11458,7 @@
    "gefunden": "2026-12-17T14:12:07Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 12.16,
+    "seit": 11.84,
     "1h": 8.71
    }
   },
@@ -11090,7 +11493,7 @@
    "gefunden": "2026-12-17T14:27:07Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 12.16,
+    "seit": 11.84,
     "1h": 8.71
    }
   },
@@ -11123,7 +11526,7 @@
    "gefunden": "2026-12-17T14:42:35Z",
    "reaktion": {
     "start": 93.38,
-    "seit": 10.62,
+    "seit": 9.88,
     "1h": 9.93
    }
   },
@@ -11158,7 +11561,7 @@
    "reaktion": {
     "start": 123.06,
     "1h": 8.91,
-    "seit": 12.36
+    "seit": 12.04
    }
   },
   {
@@ -11191,7 +11594,7 @@
    "gefunden": "2026-12-17T14:12:18Z",
    "reaktion": {
     "start": 93.4,
-    "seit": 10.6,
+    "seit": 9.86,
     "1h": 9.9
    }
   },
@@ -11224,7 +11627,7 @@
    "gefunden": "2026-12-17T14:12:27Z",
    "reaktion": {
     "start": 29.97,
-    "seit": 10.86,
+    "seit": 9.63,
     "1h": 7.44
    }
   },
@@ -11257,7 +11660,7 @@
    "gefunden": "2026-12-17T14:12:35Z",
    "reaktion": {
     "start": 8.69,
-    "seit": 8.98,
+    "seit": 7.94,
     "1h": 7.73
    }
   },
@@ -11291,7 +11694,7 @@
    "gefunden": "2026-12-17T14:12:44Z",
    "reaktion": {
     "start": 10.42,
-    "seit": 9.12,
+    "seit": 7.68,
     "1h": 7.25
    }
   },
@@ -11325,7 +11728,7 @@
    "gefunden": "2026-12-17T14:11:56Z",
    "reaktion": {
     "start": 326.57,
-    "seit": 0.69,
+    "seit": 0.49,
     "1h": 0.15
    }
   },
@@ -11357,7 +11760,7 @@
    "gefunden": "2026-12-17T14:12:07Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 12.16,
+    "seit": 11.84,
     "1h": 8.88
    }
   },
@@ -11390,7 +11793,7 @@
    "gefunden": "2026-12-17T14:12:18Z",
    "reaktion": {
     "start": 93.4,
-    "seit": 10.6,
+    "seit": 9.86,
     "1h": 9.83
    }
   },
@@ -11425,7 +11828,7 @@
    "gefunden": "2026-12-17T14:12:07Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 12.16,
+    "seit": 11.84,
     "1h": 8.61
    }
   },
@@ -11457,7 +11860,7 @@
    "gefunden": "2026-12-17T14:27:07Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 12.16,
+    "seit": 11.84,
     "1h": 8.61
    }
   },
@@ -11491,7 +11894,7 @@
    "gefunden": "2026-12-17T14:12:18Z",
    "reaktion": {
     "start": 93.4,
-    "seit": 10.6,
+    "seit": 9.86,
     "1h": 11.17
    }
   },
@@ -11525,7 +11928,7 @@
    "gefunden": "2026-12-17T14:11:56Z",
    "reaktion": {
     "start": 326.57,
-    "seit": 0.69,
+    "seit": 0.49,
     "1h": 0.01
    }
   },
@@ -11560,7 +11963,7 @@
    "gefunden": "2026-12-17T14:12:07Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 12.16,
+    "seit": 11.84,
     "1h": 8.61
    }
   },
@@ -11593,7 +11996,7 @@
    "gefunden": "2026-12-17T13:56:56Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 12.16,
+    "seit": 11.84,
     "1h": 8.61
    }
   },
@@ -11626,7 +12029,7 @@
    "gefunden": "2026-12-17T13:56:56Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 12.16,
+    "seit": 11.84,
     "1h": 8.61
    }
   },
@@ -11659,7 +12062,7 @@
    "reaktion": {
     "start": 326.49,
     "1h": 0.15,
-    "seit": 0.72
+    "seit": 0.52
    }
   },
   {
@@ -11692,7 +12095,7 @@
    "gefunden": "2026-12-17T14:11:56Z",
    "reaktion": {
     "start": 326.57,
-    "seit": 0.69,
+    "seit": 0.49,
     "1h": 0.01
    }
   },
@@ -11724,7 +12127,7 @@
    "gefunden": "2026-12-17T13:56:56Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 12.16,
+    "seit": 11.84,
     "1h": 8.61
    }
   },
@@ -11757,7 +12160,7 @@
    "gefunden": "2026-12-17T13:56:56Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 12.16,
+    "seit": 11.84,
     "1h": 8.61
    }
   },
@@ -11790,7 +12193,7 @@
    "gefunden": "2026-12-17T13:56:56Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 12.16,
+    "seit": 11.84,
     "1h": 8.54
    }
   },
@@ -11823,7 +12226,7 @@
    "gefunden": "2026-12-17T13:56:56Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 12.16,
+    "seit": 11.84,
     "1h": 8.54
    }
   },
@@ -11856,7 +12259,7 @@
    "gefunden": "2026-12-17T13:57:15Z",
    "reaktion": {
     "start": 29.97,
-    "seit": 10.86,
+    "seit": 9.63,
     "1h": 8.07
    }
   },
@@ -11889,7 +12292,7 @@
    "gefunden": "2026-12-17T13:57:06Z",
    "reaktion": {
     "start": 93.4,
-    "seit": 10.6,
+    "seit": 9.86,
     "1h": 10.57
    }
   },
@@ -11922,7 +12325,7 @@
    "gefunden": "2026-12-17T13:56:56Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 12.16,
+    "seit": 11.84,
     "1h": 8.39
    }
   },
@@ -11956,7 +12359,7 @@
    "gefunden": "2026-12-17T13:56:56Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 12.16,
+    "seit": 11.84,
     "1h": 8.39
    }
   },
@@ -11991,7 +12394,7 @@
    "gefunden": "2026-12-17T13:42:25Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 12.16,
+    "seit": 11.84,
     "1h": 8.39
    }
   },
@@ -12024,7 +12427,7 @@
    "gefunden": "2026-12-17T13:42:25Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 12.16,
+    "seit": 11.84,
     "1h": 8.39
    }
   },
@@ -12059,7 +12462,7 @@
    "gefunden": "2026-12-17T13:42:25Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 12.16,
+    "seit": 11.84,
     "1h": 8.39
    }
   },
@@ -12091,7 +12494,7 @@
    "gefunden": "2026-12-17T13:42:44Z",
    "reaktion": {
     "start": 29.97,
-    "seit": 10.86,
+    "seit": 9.63,
     "1h": 8.14
    }
   },
@@ -12123,7 +12526,7 @@
    "gefunden": "2026-12-17T13:42:52Z",
    "reaktion": {
     "start": 8.69,
-    "seit": 8.98,
+    "seit": 7.94,
     "1h": 8.0
    }
   },
@@ -12156,7 +12559,7 @@
    "gefunden": "2026-12-17T13:42:59Z",
    "reaktion": {
     "start": 10.42,
-    "seit": 9.12,
+    "seit": 7.68,
     "1h": 8.06
    }
   },
@@ -12189,7 +12592,7 @@
    "gefunden": "2026-12-17T13:42:25Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 12.16,
+    "seit": 11.84,
     "1h": 8.39
    }
   },
@@ -12222,7 +12625,7 @@
    "gefunden": "2026-12-17T13:42:36Z",
    "reaktion": {
     "start": 93.4,
-    "seit": 10.6,
+    "seit": 9.86,
     "1h": 10.57
    }
   },
@@ -12256,7 +12659,7 @@
    "gefunden": "2026-12-17T13:56:44Z",
    "reaktion": {
     "start": 326.57,
-    "seit": 0.69,
+    "seit": 0.49,
     "1h": 0.18
    }
   },
@@ -12290,7 +12693,7 @@
    "gefunden": "2026-12-17T13:42:25Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 12.16,
+    "seit": 11.84,
     "1h": 8.43
    }
   },
@@ -12324,7 +12727,7 @@
    "gefunden": "2026-12-17T13:57:06Z",
    "reaktion": {
     "start": 93.4,
-    "seit": 10.6,
+    "seit": 9.86,
     "1h": 10.63
    }
   },
@@ -12359,7 +12762,7 @@
    "gefunden": "2026-12-17T13:42:25Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 12.16,
+    "seit": 11.84,
     "1h": 8.43
    }
   },
@@ -12391,7 +12794,7 @@
    "gefunden": "2026-12-17T13:26:52Z",
    "reaktion": {
     "start": 326.57,
-    "seit": 0.69,
+    "seit": 0.49,
     "1h": 0.18
    }
   },
@@ -12423,7 +12826,7 @@
    "gefunden": "2026-12-17T13:42:36Z",
    "reaktion": {
     "start": 93.4,
-    "seit": 10.6,
+    "seit": 9.86,
     "1h": 10.63
    }
   },
@@ -12457,7 +12860,7 @@
    "gefunden": "2026-12-17T13:42:13Z",
    "reaktion": {
     "start": 326.57,
-    "seit": 0.69,
+    "seit": 0.49,
     "1h": 0.18
    }
   },
@@ -12491,7 +12894,7 @@
    "gefunden": "2026-12-17T13:42:25Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 12.16,
+    "seit": 11.84,
     "1h": 8.43
    }
   },
@@ -12524,7 +12927,7 @@
    "gefunden": "2026-12-17T13:26:52Z",
    "reaktion": {
     "start": 326.57,
-    "seit": 0.69,
+    "seit": 0.49,
     "1h": 0.18
    }
   },
@@ -12557,7 +12960,7 @@
    "gefunden": "2026-12-17T13:27:15Z",
    "reaktion": {
     "start": 93.4,
-    "seit": 10.6,
+    "seit": 9.86,
     "1h": 10.63
    }
   },
@@ -12590,7 +12993,7 @@
    "gefunden": "2026-12-17T13:56:44Z",
    "reaktion": {
     "start": 326.57,
-    "seit": 0.69,
+    "seit": 0.49,
     "1h": 0.18
    }
   },
@@ -12624,7 +13027,7 @@
    "reaktion": {
     "start": 326.57,
     "1h": 0.18,
-    "seit": 0.69
+    "seit": 0.49
    }
   },
   {
@@ -12656,7 +13059,7 @@
    "gefunden": "2026-12-17T13:27:04Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 12.16,
+    "seit": 11.84,
     "1h": 8.43
    }
   },
@@ -12689,7 +13092,7 @@
    "gefunden": "2026-12-17T13:27:15Z",
    "reaktion": {
     "start": 93.4,
-    "seit": 10.6,
+    "seit": 9.86,
     "1h": 10.63
    }
   },
@@ -12723,7 +13126,7 @@
    "gefunden": "2026-12-17T13:27:15Z",
    "reaktion": {
     "start": 93.4,
-    "seit": 10.6,
+    "seit": 9.86,
     "1h": 10.63
    }
   },
@@ -12757,7 +13160,7 @@
    "reaktion": {
     "start": 326.49,
     "1h": -0.01,
-    "seit": 0.72
+    "seit": 0.52
    }
   },
   {
@@ -12788,7 +13191,7 @@
    "gefunden": "2026-12-17T13:27:04Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 12.16,
+    "seit": 11.84,
     "1h": 8.43
    }
   },
@@ -12820,7 +13223,7 @@
    "gefunden": "2026-12-17T13:27:15Z",
    "reaktion": {
     "start": 93.4,
-    "seit": 10.6,
+    "seit": 9.86,
     "1h": 10.63
    }
   },
@@ -12855,7 +13258,7 @@
    "gefunden": "2026-12-17T13:27:15Z",
    "reaktion": {
     "start": 93.4,
-    "seit": 10.6,
+    "seit": 9.86,
     "1h": 10.63
    }
   },
@@ -12888,7 +13291,7 @@
    "gefunden": "2026-12-17T13:27:04Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 12.16,
+    "seit": 11.84,
     "1h": 8.43
    }
   },
@@ -12921,7 +13324,7 @@
    "gefunden": "2026-12-17T13:27:15Z",
    "reaktion": {
     "start": 93.4,
-    "seit": 10.6,
+    "seit": 9.86,
     "1h": 10.63
    }
   },
@@ -12954,7 +13357,7 @@
    "gefunden": "2026-12-17T13:26:52Z",
    "reaktion": {
     "start": 326.57,
-    "seit": 0.69,
+    "seit": 0.49,
     "1h": 0.18
    }
   },
@@ -12986,7 +13389,7 @@
    "gefunden": "2026-12-17T13:26:52Z",
    "reaktion": {
     "start": 326.57,
-    "seit": 0.69,
+    "seit": 0.49,
     "1h": 0.18
    }
   },
@@ -13020,7 +13423,7 @@
    "gefunden": "2026-12-17T13:27:23Z",
    "reaktion": {
     "start": 29.97,
-    "seit": 10.86,
+    "seit": 9.63,
     "1h": 8.24
    }
   },
@@ -13055,7 +13458,7 @@
    "reaktion": {
     "start": 326.57,
     "1h": 0.18,
-    "seit": 0.69
+    "seit": 0.49
    }
   },
   {
@@ -13087,7 +13490,7 @@
    "gefunden": "2026-12-17T13:27:04Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 12.16,
+    "seit": 11.84,
     "1h": 8.43
    }
   },
@@ -13120,7 +13523,7 @@
    "gefunden": "2026-12-17T13:27:15Z",
    "reaktion": {
     "start": 93.4,
-    "seit": 10.6,
+    "seit": 9.86,
     "1h": 10.63
    }
   },
@@ -13153,7 +13556,7 @@
    "gefunden": "2026-12-17T13:27:04Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 12.16,
+    "seit": 11.84,
     "1h": 8.43
    }
   },
@@ -13187,7 +13590,7 @@
    "gefunden": "2026-12-17T13:13:07Z",
    "reaktion": {
     "start": 93.4,
-    "seit": 10.6,
+    "seit": 9.86,
     "1h": 10.63
    }
   },
@@ -13220,7 +13623,7 @@
    "reaktion": {
     "start": 93.38,
     "1h": 11.06,
-    "seit": 10.62
+    "seit": 9.88
    }
   },
   {
@@ -13251,7 +13654,7 @@
    "gefunden": "2026-12-17T13:12:44Z",
    "reaktion": {
     "start": 326.57,
-    "seit": 0.69,
+    "seit": 0.49,
     "1h": 0.18
    }
   },
@@ -13284,7 +13687,7 @@
    "gefunden": "2026-12-17T13:12:44Z",
    "reaktion": {
     "start": 326.57,
-    "seit": 0.69,
+    "seit": 0.49,
     "1h": 0.18
    }
   },
@@ -13316,7 +13719,7 @@
    "gefunden": "2026-12-17T13:13:07Z",
    "reaktion": {
     "start": 93.4,
-    "seit": 10.6,
+    "seit": 9.86,
     "1h": 10.63
    }
   },
@@ -13350,7 +13753,7 @@
    "gefunden": "2026-12-17T13:13:17Z",
    "reaktion": {
     "start": 29.97,
-    "seit": 10.86,
+    "seit": 9.63,
     "1h": 8.24
    }
   },
@@ -13382,7 +13785,7 @@
    "gefunden": "2026-12-17T13:12:56Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 12.16,
+    "seit": 11.84,
     "1h": 8.43
    }
   },
@@ -13414,7 +13817,7 @@
    "gefunden": "2026-12-17T13:12:56Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 12.16,
+    "seit": 11.84,
     "1h": 8.43
    }
   },
@@ -13448,7 +13851,7 @@
    "gefunden": "2026-12-17T13:27:04Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 12.16,
+    "seit": 11.84,
     "1h": 8.43
    }
   },
@@ -13481,7 +13884,7 @@
    "gefunden": "2026-12-17T13:27:04Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 12.16,
+    "seit": 11.84,
     "1h": 8.43
    }
   },
@@ -13514,7 +13917,7 @@
    "gefunden": "2026-12-17T13:27:15Z",
    "reaktion": {
     "start": 93.4,
-    "seit": 10.6,
+    "seit": 9.86,
     "1h": 10.63
    }
   },
@@ -13546,7 +13949,7 @@
    "gefunden": "2026-12-17T13:12:56Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 12.16,
+    "seit": 11.84,
     "1h": 8.43
    }
   },
@@ -13578,7 +13981,7 @@
    "gefunden": "2026-12-17T13:12:44Z",
    "reaktion": {
     "start": 326.57,
-    "seit": 0.69,
+    "seit": 0.49,
     "1h": 0.18
    }
   },
@@ -13611,7 +14014,7 @@
    "gefunden": "2026-12-17T12:56:46Z",
    "reaktion": {
     "start": 326.57,
-    "seit": 0.69,
+    "seit": 0.49,
     "1h": 0.18
    }
   },
@@ -13645,7 +14048,7 @@
    "gefunden": "2026-12-17T12:56:57Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 12.16,
+    "seit": 11.84,
     "1h": 8.43
    }
   },
@@ -13679,7 +14082,7 @@
    "gefunden": "2026-12-17T12:57:06Z",
    "reaktion": {
     "start": 93.4,
-    "seit": 10.6,
+    "seit": 9.86,
     "1h": 10.63
    }
   },
@@ -13714,7 +14117,7 @@
    "gefunden": "2026-12-17T13:12:44Z",
    "reaktion": {
     "start": 326.57,
-    "seit": 0.69,
+    "seit": 0.49,
     "1h": 0.18
    }
   },
@@ -13746,7 +14149,7 @@
    "gefunden": "2026-12-17T13:12:56Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 12.16,
+    "seit": 11.84,
     "1h": 8.43
    }
   },
@@ -13784,7 +14187,7 @@
    "gefunden": "2026-12-17T13:12:56Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 12.16,
+    "seit": 11.84,
     "1h": 8.43
    }
   },
@@ -13820,7 +14223,7 @@
    "reaktion": {
     "start": 326.49,
     "1h": -0.01,
-    "seit": 0.72
+    "seit": 0.52
    }
   },
   {
@@ -13851,7 +14254,7 @@
    "gefunden": "2026-12-17T12:56:57Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 12.16,
+    "seit": 11.84,
     "1h": 8.43
    }
   },
@@ -13885,7 +14288,7 @@
    "gefunden": "2026-12-17T13:13:07Z",
    "reaktion": {
     "start": 93.4,
-    "seit": 10.6,
+    "seit": 9.86,
     "1h": 10.63
    }
   },
@@ -13918,7 +14321,7 @@
    "gefunden": "2026-12-17T12:56:57Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 12.16,
+    "seit": 11.84,
     "1h": 8.43
    }
   },
@@ -13950,7 +14353,7 @@
    "gefunden": "2026-12-17T12:56:57Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 12.16,
+    "seit": 11.84,
     "1h": 8.43
    }
   },
@@ -13983,7 +14386,7 @@
    "gefunden": "2026-12-17T12:56:46Z",
    "reaktion": {
     "start": 326.57,
-    "seit": 0.69,
+    "seit": 0.49,
     "1h": 0.18
    }
   },
@@ -14016,7 +14419,7 @@
    "gefunden": "2026-12-17T12:56:46Z",
    "reaktion": {
     "start": 326.57,
-    "seit": 0.69,
+    "seit": 0.49,
     "1h": 0.18
    }
   },
@@ -14050,7 +14453,7 @@
    "gefunden": "2026-12-17T12:56:57Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 12.16,
+    "seit": 11.84,
     "1h": 8.43
    }
   },
@@ -14085,7 +14488,7 @@
    "gefunden": "2026-12-17T12:57:06Z",
    "reaktion": {
     "start": 93.4,
-    "seit": 10.6,
+    "seit": 9.86,
     "1h": 10.63
    }
   },
@@ -14118,7 +14521,7 @@
    "gefunden": "2026-12-17T12:56:57Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 12.16,
+    "seit": 11.84,
     "1h": 8.43
    }
   },
@@ -14151,7 +14554,7 @@
    "gefunden": "2026-12-17T13:13:07Z",
    "reaktion": {
     "start": 93.4,
-    "seit": 10.6,
+    "seit": 9.86,
     "1h": 10.63
    }
   },
@@ -14185,7 +14588,7 @@
    "reaktion": {
     "start": 326.49,
     "1h": -0.01,
-    "seit": 0.72
+    "seit": 0.52
    }
   },
   {
@@ -14217,7 +14620,7 @@
    "gefunden": "2026-12-17T13:12:56Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 12.16,
+    "seit": 11.84,
     "1h": 8.43
    }
   },
@@ -14252,7 +14655,7 @@
    "gefunden": "2026-12-17T13:27:04Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 12.16,
+    "seit": 11.84,
     "1h": 8.43
    }
   },
@@ -14286,7 +14689,7 @@
    "gefunden": "2026-12-17T12:57:06Z",
    "reaktion": {
     "start": 93.4,
-    "seit": 10.6,
+    "seit": 9.86,
     "1h": 10.63
    }
   },
@@ -14318,7 +14721,7 @@
    "gefunden": "2026-12-17T12:42:01Z",
    "reaktion": {
     "start": 29.97,
-    "seit": 10.86,
+    "seit": 9.63,
     "1h": 8.24
    }
   },
@@ -14351,7 +14754,7 @@
    "gefunden": "2026-12-17T12:41:50Z",
    "reaktion": {
     "start": 93.4,
-    "seit": 10.6,
+    "seit": 9.86,
     "1h": 10.63
    }
   },
@@ -14386,7 +14789,7 @@
    "reaktion": {
     "start": 93.4,
     "1h": 10.63,
-    "seit": 10.6
+    "seit": 9.86
    }
   },
   {
@@ -14417,7 +14820,7 @@
    "gefunden": "2026-12-17T12:41:40Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 12.16,
+    "seit": 11.84,
     "1h": 8.43
    }
   },
@@ -14450,7 +14853,7 @@
    "reaktion": {
     "start": 93.38,
     "1h": 11.06,
-    "seit": 10.62
+    "seit": 9.88
    }
   },
   {
@@ -14478,7 +14881,7 @@
    "reaktion": {
     "start": 8.69,
     "1h": 7.36,
-    "seit": 8.98
+    "seit": 7.94
    }
   },
   {
@@ -14510,7 +14913,7 @@
    "reaktion": {
     "start": 93.4,
     "1h": 10.63,
-    "seit": 10.6
+    "seit": 9.86
    }
   },
   {
@@ -14541,7 +14944,7 @@
    "gefunden": "2026-12-17T12:56:46Z",
    "reaktion": {
     "start": 326.57,
-    "seit": 0.69,
+    "seit": 0.49,
     "1h": 0.18
    }
   },
@@ -14574,7 +14977,7 @@
    "gefunden": "2026-12-17T12:41:50Z",
    "reaktion": {
     "start": 93.4,
-    "seit": 10.6,
+    "seit": 9.86,
     "1h": 10.63
    }
   },
@@ -14609,7 +15012,7 @@
    "reaktion": {
     "start": 93.4,
     "1h": 10.63,
-    "seit": 10.6
+    "seit": 9.86
    }
   },
   {
@@ -14640,7 +15043,7 @@
    "gefunden": "2026-12-17T12:26:59Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 12.16,
+    "seit": 11.84,
     "1h": 8.43
    }
   },
@@ -14675,7 +15078,7 @@
    "reaktion": {
     "start": 326.49,
     "1h": -0.01,
-    "seit": 0.72
+    "seit": 0.52
    }
   },
   {
@@ -14709,7 +15112,7 @@
    "gefunden": "2026-12-17T12:26:59Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 12.16,
+    "seit": 11.84,
     "1h": 8.43
    }
   },
@@ -14743,7 +15146,7 @@
    "gefunden": "2026-12-17T12:27:08Z",
    "reaktion": {
     "start": 93.4,
-    "seit": 10.6,
+    "seit": 9.86,
     "1h": 10.63
    }
   },
@@ -14775,7 +15178,7 @@
    "gefunden": "2026-12-17T12:41:40Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 12.16,
+    "seit": 11.84,
     "1h": 8.43
    }
   },
@@ -14808,7 +15211,7 @@
    "gefunden": "2026-12-17T12:41:29Z",
    "reaktion": {
     "start": 326.57,
-    "seit": 0.69,
+    "seit": 0.49,
     "1h": 0.18
    }
   },
@@ -14841,7 +15244,7 @@
    "reaktion": {
     "start": 93.4,
     "1h": 10.63,
-    "seit": 10.6
+    "seit": 9.86
    }
   },
   {
@@ -14874,7 +15277,7 @@
    "gefunden": "2026-12-17T12:26:59Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 12.16,
+    "seit": 11.84,
     "1h": 8.43
    }
   },
@@ -14906,7 +15309,7 @@
    "gefunden": "2026-12-17T12:26:59Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 12.16,
+    "seit": 11.84,
     "1h": 8.43
    }
   },
@@ -14938,7 +15341,7 @@
    "gefunden": "2026-12-17T12:27:08Z",
    "reaktion": {
     "start": 93.4,
-    "seit": 10.6,
+    "seit": 9.86,
     "1h": 10.63
    }
   },
@@ -14970,7 +15373,7 @@
    "gefunden": "2026-12-17T12:42:01Z",
    "reaktion": {
     "start": 29.97,
-    "seit": 10.86,
+    "seit": 9.63,
     "1h": 8.24
    }
   },
@@ -15002,7 +15405,7 @@
    "gefunden": "2026-12-17T12:26:59Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 12.16,
+    "seit": 11.84,
     "1h": 8.43
    }
   },
@@ -15034,7 +15437,7 @@
    "gefunden": "2026-12-17T12:27:08Z",
    "reaktion": {
     "start": 93.4,
-    "seit": 10.6,
+    "seit": 9.86,
     "1h": 10.63
    }
   },
@@ -15066,7 +15469,7 @@
    "gefunden": "2026-12-17T12:56:46Z",
    "reaktion": {
     "start": 326.57,
-    "seit": 0.69,
+    "seit": 0.49,
     "1h": 0.18
    }
   },
@@ -15099,7 +15502,7 @@
    "gefunden": "2026-12-17T12:26:59Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 12.16,
+    "seit": 11.84,
     "1h": 8.43
    }
   },
@@ -15131,7 +15534,7 @@
    "gefunden": "2026-12-17T12:26:59Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 12.16,
+    "seit": 11.84,
     "1h": 8.43
    }
   },
@@ -15165,7 +15568,7 @@
    "gefunden": "2026-12-17T12:11:46Z",
    "reaktion": {
     "start": 326.57,
-    "seit": 0.69,
+    "seit": 0.49,
     "1h": 0.18
    }
   },
@@ -15198,7 +15601,7 @@
    "gefunden": "2026-12-17T12:11:57Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 12.16,
+    "seit": 11.84,
     "1h": 8.43
    }
   },
@@ -15231,7 +15634,7 @@
    "reaktion": {
     "start": 93.4,
     "1h": 10.63,
-    "seit": 10.6
+    "seit": 9.86
    }
   },
   {
@@ -15263,7 +15666,7 @@
    "gefunden": "2026-12-17T12:12:26Z",
    "reaktion": {
     "start": 8.69,
-    "seit": 8.98,
+    "seit": 7.94,
     "1h": 7.94
    }
   },
@@ -15297,7 +15700,7 @@
    "gefunden": "2026-12-17T12:11:57Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 12.16,
+    "seit": 11.84,
     "1h": 8.43
    }
   },
@@ -15330,7 +15733,7 @@
    "gefunden": "2026-12-17T12:11:46Z",
    "reaktion": {
     "start": 326.57,
-    "seit": 0.69,
+    "seit": 0.49,
     "1h": 0.18
    }
   },
@@ -15363,7 +15766,7 @@
    "reaktion": {
     "start": 93.38,
     "1h": 11.06,
-    "seit": 10.62
+    "seit": 9.88
    }
   },
   {
@@ -15394,7 +15797,7 @@
    "gefunden": "2026-12-17T12:11:57Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 12.16,
+    "seit": 11.84,
     "1h": 8.43
    }
   },
@@ -15428,7 +15831,7 @@
    "gefunden": "2026-12-17T12:11:57Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 12.16,
+    "seit": 11.84,
     "1h": 8.43
    }
   },
@@ -15462,7 +15865,7 @@
    "gefunden": "2026-12-17T12:11:57Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 12.16,
+    "seit": 11.84,
     "1h": 8.43
    }
   },
@@ -15496,7 +15899,7 @@
    "gefunden": "2026-12-17T12:11:46Z",
    "reaktion": {
     "start": 326.57,
-    "seit": 0.69,
+    "seit": 0.49,
     "1h": 0.18
    }
   },
@@ -15532,7 +15935,7 @@
    "gefunden": "2026-12-17T12:11:57Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 12.16,
+    "seit": 11.84,
     "1h": 8.43
    }
   },
@@ -15566,7 +15969,7 @@
    "gefunden": "2026-12-17T12:41:40Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 12.16,
+    "seit": 11.84,
     "1h": 8.43
    }
   },
@@ -15598,7 +16001,7 @@
    "gefunden": "2026-12-17T12:11:46Z",
    "reaktion": {
     "start": 326.57,
-    "seit": 0.69,
+    "seit": 0.49,
     "1h": 0.18
    }
   },
@@ -15632,7 +16035,7 @@
    "gefunden": "2026-12-17T12:12:16Z",
    "reaktion": {
     "start": 29.97,
-    "seit": 10.86,
+    "seit": 9.63,
     "1h": 8.24
    }
   },
@@ -15666,7 +16069,7 @@
    "gefunden": "2026-12-17T12:12:26Z",
    "reaktion": {
     "start": 8.69,
-    "seit": 8.98,
+    "seit": 7.94,
     "1h": 7.94
    }
   },
@@ -15698,7 +16101,7 @@
    "gefunden": "2026-12-17T12:27:08Z",
    "reaktion": {
     "start": 93.4,
-    "seit": 10.6,
+    "seit": 9.86,
     "1h": 10.63
    }
   },
@@ -15731,7 +16134,7 @@
    "gefunden": "2026-12-17T12:11:46Z",
    "reaktion": {
     "start": 326.57,
-    "seit": 0.69,
+    "seit": 0.49,
     "1h": 0.18
    }
   },
@@ -15765,7 +16168,7 @@
    "gefunden": "2026-12-17T12:26:48Z",
    "reaktion": {
     "start": 326.57,
-    "seit": 0.69,
+    "seit": 0.49,
     "1h": 0.18
    }
   },
@@ -15797,7 +16200,7 @@
    "gefunden": "2026-12-17T12:11:46Z",
    "reaktion": {
     "start": 326.57,
-    "seit": 0.69,
+    "seit": 0.49,
     "1h": 0.18
    }
   },
@@ -15829,7 +16232,7 @@
    "gefunden": "2026-12-17T12:11:46Z",
    "reaktion": {
     "start": 326.57,
-    "seit": 0.69,
+    "seit": 0.49,
     "1h": 0.18
    }
   },
@@ -15864,7 +16267,7 @@
    "reaktion": {
     "start": 326.49,
     "1h": -0.01,
-    "seit": 0.72
+    "seit": 0.52
    }
   },
   {
@@ -15893,7 +16296,7 @@
    "gefunden": "2026-12-17T12:26:48Z",
    "reaktion": {
     "start": 326.57,
-    "seit": 0.69,
+    "seit": 0.49,
     "1h": 0.18
    }
   },
@@ -15925,7 +16328,7 @@
    "gefunden": "2026-12-17T12:27:08Z",
    "reaktion": {
     "start": 93.4,
-    "seit": 10.6,
+    "seit": 9.86,
     "1h": 10.63
    }
   },
@@ -15957,7 +16360,7 @@
    "gefunden": "2026-12-17T12:27:08Z",
    "reaktion": {
     "start": 93.4,
-    "seit": 10.6,
+    "seit": 9.86,
     "1h": 10.63
    }
   },
@@ -15990,7 +16393,7 @@
    "reaktion": {
     "start": 326.57,
     "1h": 0.18,
-    "seit": 0.69
+    "seit": 0.49
    }
   },
   {
@@ -16021,7 +16424,7 @@
    "gefunden": "2026-12-17T12:12:26Z",
    "reaktion": {
     "start": 8.69,
-    "seit": 8.98,
+    "seit": 7.94,
     "1h": 7.94
    }
   },
@@ -16054,7 +16457,7 @@
    "reaktion": {
     "start": 93.4,
     "1h": 10.63,
-    "seit": 10.6
+    "seit": 9.86
    }
   },
   {
@@ -16088,7 +16491,7 @@
    "reaktion": {
     "start": 8.69,
     "1h": 7.94,
-    "seit": 8.98
+    "seit": 7.94
    }
   },
   {
@@ -16122,7 +16525,7 @@
    "reaktion": {
     "start": 10.42,
     "1h": 8.06,
-    "seit": 9.12
+    "seit": 7.68
    }
   },
   {
@@ -16153,7 +16556,7 @@
    "gefunden": "2026-12-17T12:12:26Z",
    "reaktion": {
     "start": 8.69,
-    "seit": 8.98,
+    "seit": 7.94,
     "1h": 7.94
    }
   },
@@ -16189,7 +16592,7 @@
    "reaktion": {
     "start": 326.57,
     "1h": 0.18,
-    "seit": 0.69
+    "seit": 0.49
    }
   },
   {
@@ -16220,7 +16623,7 @@
    "gefunden": "2026-12-17T12:12:26Z",
    "reaktion": {
     "start": 8.69,
-    "seit": 8.98,
+    "seit": 7.94,
     "1h": 7.94
    }
   },
@@ -16255,7 +16658,7 @@
    "reaktion": {
     "start": 29.97,
     "1h": 8.24,
-    "seit": 10.86
+    "seit": 9.63
    }
   },
   {
@@ -16288,7 +16691,7 @@
    "reaktion": {
     "start": 10.42,
     "1h": 8.06,
-    "seit": 9.12
+    "seit": 7.68
    }
   },
   {
@@ -16318,7 +16721,7 @@
    "reaktion": {
     "start": 326.57,
     "1h": 0.18,
-    "seit": 0.69
+    "seit": 0.49
    }
   },
   {
@@ -16351,7 +16754,7 @@
    "reaktion": {
     "start": 326.57,
     "1h": 0.18,
-    "seit": 0.69
+    "seit": 0.49
    }
   },
   {
@@ -16385,7 +16788,7 @@
    "reaktion": {
     "start": 93.4,
     "1h": 10.63,
-    "seit": 10.6
+    "seit": 9.86
    }
   },
   {
@@ -16419,7 +16822,7 @@
    "reaktion": {
     "start": 29.97,
     "1h": 8.24,
-    "seit": 10.86
+    "seit": 9.63
    }
   },
   {
@@ -16453,7 +16856,7 @@
    "reaktion": {
     "start": 8.69,
     "1h": 7.94,
-    "seit": 8.98
+    "seit": 7.94
    }
   },
   {
@@ -16486,7 +16889,7 @@
    "reaktion": {
     "start": 93.38,
     "1h": 11.06,
-    "seit": 10.62
+    "seit": 9.88
    }
   },
   {
@@ -16519,7 +16922,7 @@
    "reaktion": {
     "start": 8.69,
     "1h": 7.94,
-    "seit": 8.98
+    "seit": 7.94
    }
   },
   {
@@ -16552,7 +16955,7 @@
    "reaktion": {
     "start": 93.38,
     "1h": 11.06,
-    "seit": 10.62
+    "seit": 9.88
    }
   },
   {
@@ -16585,7 +16988,7 @@
    "reaktion": {
     "start": 93.38,
     "1h": 11.06,
-    "seit": 10.62
+    "seit": 9.88
    }
   },
   {
@@ -16620,7 +17023,7 @@
    "reaktion": {
     "start": 93.38,
     "1h": 11.06,
-    "seit": 10.62
+    "seit": 9.88
    }
   },
   {
@@ -16652,7 +17055,7 @@
    "reaktion": {
     "start": 93.38,
     "1h": 11.06,
-    "seit": 10.62
+    "seit": 9.88
    }
   },
   {
@@ -16685,7 +17088,7 @@
    "reaktion": {
     "start": 326.57,
     "1h": 0.18,
-    "seit": 0.69
+    "seit": 0.49
    }
   },
   {
@@ -16717,7 +17120,7 @@
    "reaktion": {
     "start": 93.38,
     "1h": 11.06,
-    "seit": 10.62
+    "seit": 9.88
    }
   },
   {
@@ -16750,7 +17153,7 @@
    "reaktion": {
     "start": 93.38,
     "1h": 11.06,
-    "seit": 10.62
+    "seit": 9.88
    }
   },
   {
@@ -16782,7 +17185,7 @@
    "reaktion": {
     "start": 93.38,
     "1h": 11.06,
-    "seit": 10.62
+    "seit": 9.88
    }
   },
   {
@@ -16814,7 +17217,7 @@
    "reaktion": {
     "start": 93.38,
     "1h": 11.06,
-    "seit": 10.62
+    "seit": 9.88
    }
   },
   {
@@ -16848,7 +17251,7 @@
    "reaktion": {
     "start": 93.38,
     "1h": 11.06,
-    "seit": 10.62
+    "seit": 9.88
    }
   },
   {
@@ -16880,7 +17283,7 @@
    "reaktion": {
     "start": 93.38,
     "1h": 11.06,
-    "seit": 10.62
+    "seit": 9.88
    }
   },
   {
@@ -16910,7 +17313,7 @@
    "reaktion": {
     "start": 326.57,
     "1h": 0.18,
-    "seit": 0.69
+    "seit": 0.49
    }
   },
   {
@@ -16944,7 +17347,7 @@
    "reaktion": {
     "start": 326.57,
     "1h": 0.18,
-    "seit": 0.69
+    "seit": 0.49
    }
   },
   {
@@ -16976,7 +17379,7 @@
    "reaktion": {
     "start": 93.38,
     "1h": 11.06,
-    "seit": 10.62
+    "seit": 9.88
    }
   },
   {
@@ -17008,7 +17411,7 @@
    "reaktion": {
     "start": 93.38,
     "1h": 11.06,
-    "seit": 10.62
+    "seit": 9.88
    }
   },
   {
@@ -17041,7 +17444,7 @@
    "reaktion": {
     "start": 326.57,
     "1h": 0.18,
-    "seit": 0.69
+    "seit": 0.49
    }
   },
   {
@@ -17073,7 +17476,7 @@
    "reaktion": {
     "start": 29.97,
     "1h": 7.57,
-    "seit": 10.86
+    "seit": 9.63
    }
   },
   {
@@ -17108,7 +17511,7 @@
    "reaktion": {
     "start": 326.57,
     "1h": 0.18,
-    "seit": 0.69
+    "seit": 0.49
    }
   },
   {
@@ -17142,7 +17545,7 @@
    "reaktion": {
     "start": 93.38,
     "1h": 11.06,
-    "seit": 10.62
+    "seit": 9.88
    }
   },
   {
@@ -17177,7 +17580,7 @@
    "reaktion": {
     "start": 326.57,
     "1h": 0.18,
-    "seit": 0.69
+    "seit": 0.49
    }
   },
   {
@@ -17212,7 +17615,7 @@
    "reaktion": {
     "start": 93.38,
     "1h": 11.06,
-    "seit": 10.62
+    "seit": 9.88
    }
   },
   {
@@ -17245,7 +17648,7 @@
    "reaktion": {
     "start": 326.49,
     "1h": -0.01,
-    "seit": 0.72
+    "seit": 0.52
    }
   },
   {
@@ -17278,7 +17681,7 @@
    "reaktion": {
     "start": 326.57,
     "1h": 0.18,
-    "seit": 0.69
+    "seit": 0.49
    }
   },
   {
@@ -17312,7 +17715,7 @@
    "reaktion": {
     "start": 93.38,
     "1h": 11.06,
-    "seit": 10.62
+    "seit": 9.88
    }
   },
   {
@@ -17346,7 +17749,7 @@
    "reaktion": {
     "start": 93.38,
     "1h": 11.06,
-    "seit": 10.62
+    "seit": 9.88
    }
   },
   {
@@ -17378,7 +17781,7 @@
    "reaktion": {
     "start": 93.38,
     "1h": 11.06,
-    "seit": 10.62
+    "seit": 9.88
    }
   },
   {
@@ -17413,7 +17816,7 @@
    "reaktion": {
     "start": 326.57,
     "1h": 0.18,
-    "seit": 0.69
+    "seit": 0.49
    }
   },
   {
@@ -17448,7 +17851,7 @@
    "reaktion": {
     "start": 326.57,
     "1h": 0.18,
-    "seit": 0.69
+    "seit": 0.49
    }
   },
   {
@@ -17480,7 +17883,7 @@
    "reaktion": {
     "start": 93.38,
     "1h": 11.06,
-    "seit": 10.62
+    "seit": 9.88
    }
   },
   {
@@ -17512,7 +17915,7 @@
    "reaktion": {
     "start": 93.38,
     "1h": 11.06,
-    "seit": 10.62
+    "seit": 9.88
    }
   },
   {
@@ -17547,7 +17950,7 @@
    "reaktion": {
     "start": 326.57,
     "1h": 0.18,
-    "seit": 0.69
+    "seit": 0.49
    }
   },
   {
@@ -17579,7 +17982,7 @@
    "reaktion": {
     "start": 29.97,
     "1h": 8.24,
-    "seit": 10.86
+    "seit": 9.63
    }
   },
   {
@@ -17612,7 +18015,7 @@
    "reaktion": {
     "start": 8.69,
     "1h": 7.94,
-    "seit": 8.98
+    "seit": 7.94
    }
   },
   {
@@ -17644,7 +18047,7 @@
    "reaktion": {
     "start": 10.42,
     "1h": 8.06,
-    "seit": 9.12
+    "seit": 7.68
    }
   },
   {
@@ -17679,7 +18082,7 @@
    "reaktion": {
     "start": 326.57,
     "1h": 0.18,
-    "seit": 0.69
+    "seit": 0.49
    }
   },
   {
@@ -17711,7 +18114,7 @@
    "reaktion": {
     "start": 29.97,
     "1h": 8.24,
-    "seit": 10.86
+    "seit": 9.63
    }
   },
   {
@@ -17743,7 +18146,7 @@
    "reaktion": {
     "start": 8.69,
     "1h": 7.94,
-    "seit": 8.98
+    "seit": 7.94
    }
   },
   {
@@ -17775,7 +18178,7 @@
    "reaktion": {
     "start": 10.42,
     "1h": 8.06,
-    "seit": 9.12
+    "seit": 7.68
    }
   },
   {
@@ -17807,7 +18210,7 @@
    "reaktion": {
     "start": 29.97,
     "1h": 8.24,
-    "seit": 10.86
+    "seit": 9.63
    }
   },
   {
@@ -17840,7 +18243,7 @@
    "reaktion": {
     "start": 10.42,
     "1h": 8.06,
-    "seit": 9.12
+    "seit": 7.68
    }
   },
   {
@@ -17876,7 +18279,7 @@
    "reaktion": {
     "start": 93.38,
     "1h": 11.06,
-    "seit": 10.62
+    "seit": 9.88
    }
   },
   {
@@ -17908,7 +18311,7 @@
    "reaktion": {
     "start": 29.97,
     "1h": 8.24,
-    "seit": 10.86
+    "seit": 9.63
    }
   },
   {
@@ -17940,7 +18343,7 @@
    "reaktion": {
     "start": 8.69,
     "1h": 7.94,
-    "seit": 8.98
+    "seit": 7.94
    }
   },
   {
@@ -17972,7 +18375,7 @@
    "reaktion": {
     "start": 10.42,
     "1h": 8.06,
-    "seit": 9.12
+    "seit": 7.68
    }
   },
   {
@@ -18002,7 +18405,7 @@
    "reaktion": {
     "start": 326.57,
     "1h": 0.18,
-    "seit": 0.69
+    "seit": 0.49
    }
   },
   {
@@ -18036,7 +18439,7 @@
    "reaktion": {
     "start": 93.38,
     "1h": 11.06,
-    "seit": 10.62
+    "seit": 9.88
    }
   },
   {
@@ -18068,7 +18471,7 @@
    "reaktion": {
     "start": 29.97,
     "1h": 8.24,
-    "seit": 10.86
+    "seit": 9.63
    }
   },
   {
@@ -18100,7 +18503,7 @@
    "reaktion": {
     "start": 8.69,
     "1h": 7.94,
-    "seit": 8.98
+    "seit": 7.94
    }
   },
   {
@@ -18132,7 +18535,7 @@
    "reaktion": {
     "start": 10.42,
     "1h": 8.06,
-    "seit": 9.12
+    "seit": 7.68
    }
   },
   {
@@ -18165,7 +18568,7 @@
    "reaktion": {
     "start": 326.57,
     "1h": 0.18,
-    "seit": 0.69
+    "seit": 0.49
    }
   },
   {
@@ -18200,7 +18603,7 @@
    "reaktion": {
     "start": 326.57,
     "1h": 0.18,
-    "seit": 0.69
+    "seit": 0.49
    }
   },
   {
@@ -18234,7 +18637,7 @@
    "reaktion": {
     "start": 326.57,
     "1h": 0.18,
-    "seit": 0.69
+    "seit": 0.49
    }
   },
   {
@@ -18268,7 +18671,7 @@
    "reaktion": {
     "start": 326.57,
     "1h": 0.18,
-    "seit": 0.69
+    "seit": 0.49
    }
   },
   {
@@ -18300,7 +18703,7 @@
    "reaktion": {
     "start": 326.57,
     "1h": 0.18,
-    "seit": 0.69
+    "seit": 0.49
    }
   },
   {
@@ -18333,7 +18736,7 @@
    "reaktion": {
     "start": 326.57,
     "1h": 0.18,
-    "seit": 0.69
+    "seit": 0.49
    }
   },
   {
@@ -18366,7 +18769,7 @@
    "reaktion": {
     "start": 326.57,
     "1h": 0.18,
-    "seit": 0.69
+    "seit": 0.49
    }
   },
   {
@@ -18401,7 +18804,7 @@
    "reaktion": {
     "start": 93.38,
     "1h": 11.06,
-    "seit": 10.62
+    "seit": 9.88
    }
   },
   {
@@ -18435,7 +18838,7 @@
    "reaktion": {
     "start": 93.38,
     "1h": 11.06,
-    "seit": 10.62
+    "seit": 9.88
    }
   },
   {
@@ -18468,7 +18871,7 @@
    "reaktion": {
     "start": 326.57,
     "1h": 0.18,
-    "seit": 0.69
+    "seit": 0.49
    }
   },
   {
@@ -18503,7 +18906,7 @@
    "reaktion": {
     "start": 326.57,
     "1h": 0.18,
-    "seit": 0.69
+    "seit": 0.49
    }
   },
   {
@@ -18538,7 +18941,7 @@
    "reaktion": {
     "start": 326.57,
     "1h": 0.18,
-    "seit": 0.69
+    "seit": 0.49
    }
   },
   {
@@ -18572,7 +18975,7 @@
    "reaktion": {
     "start": 326.57,
     "1h": 0.18,
-    "seit": 0.69
+    "seit": 0.49
    }
   },
   {
@@ -18607,7 +19010,7 @@
    "reaktion": {
     "start": 93.38,
     "1h": 11.06,
-    "seit": 10.62
+    "seit": 9.88
    }
   },
   {
@@ -18642,7 +19045,7 @@
    "reaktion": {
     "start": 93.38,
     "1h": 11.06,
-    "seit": 10.62
+    "seit": 9.88
    }
   },
   {
@@ -18674,7 +19077,7 @@
    "reaktion": {
     "start": 326.57,
     "1h": 0.18,
-    "seit": 0.69
+    "seit": 0.49
    }
   },
   {
@@ -18704,7 +19107,7 @@
    "reaktion": {
     "start": 326.57,
     "1h": 0.18,
-    "seit": 0.69
+    "seit": 0.49
    }
   },
   {
@@ -18734,7 +19137,7 @@
    "reaktion": {
     "start": 326.57,
     "1h": 0.18,
-    "seit": 0.69
+    "seit": 0.49
    }
   },
   {
@@ -18767,7 +19170,7 @@
    "reaktion": {
     "start": 8.69,
     "1h": 7.94,
-    "seit": 8.98
+    "seit": 7.94
    }
   },
   {
@@ -18801,7 +19204,7 @@
    "reaktion": {
     "start": 93.38,
     "1h": 11.06,
-    "seit": 10.62
+    "seit": 9.88
    }
   },
   {
@@ -18835,7 +19238,7 @@
    "reaktion": {
     "start": 93.38,
     "1h": 11.06,
-    "seit": 10.62
+    "seit": 9.88
    }
   },
   {
@@ -18867,7 +19270,7 @@
    "gefunden": "2026-12-17T08:11:47Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 12.16,
+    "seit": 11.84,
     "1h": 8.43
    }
   },
@@ -18901,7 +19304,7 @@
    "reaktion": {
     "start": 93.38,
     "1h": 11.06,
-    "seit": 10.62
+    "seit": 9.88
    }
   },
   {
@@ -18934,7 +19337,7 @@
    "gefunden": "2026-12-17T08:11:47Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 12.16,
+    "seit": 11.84,
     "1h": 8.43
    }
   },
@@ -18967,7 +19370,7 @@
    "reaktion": {
     "start": 29.97,
     "1h": 8.24,
-    "seit": 10.86
+    "seit": 9.63
    }
   },
   {
@@ -18999,7 +19402,7 @@
    "reaktion": {
     "start": 8.69,
     "1h": 7.94,
-    "seit": 8.98
+    "seit": 7.94
    }
   },
   {
@@ -19031,7 +19434,7 @@
    "reaktion": {
     "start": 10.42,
     "1h": 8.06,
-    "seit": 9.12
+    "seit": 7.68
    }
   },
   {
@@ -19062,7 +19465,7 @@
    "gefunden": "2026-12-17T08:11:47Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 12.16,
+    "seit": 11.84,
     "1h": 8.43
    }
   },
@@ -19096,7 +19499,7 @@
    "gefunden": "2026-12-17T08:11:37Z",
    "reaktion": {
     "start": 326.57,
-    "seit": 0.69,
+    "seit": 0.49,
     "1h": 0.18
    }
   },
@@ -19131,7 +19534,7 @@
    "gefunden": "2026-12-17T08:11:47Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 12.16,
+    "seit": 11.84,
     "1h": 8.43
    }
   },
@@ -19163,7 +19566,7 @@
    "gefunden": "2026-12-17T08:11:56Z",
    "reaktion": {
     "start": 93.4,
-    "seit": 10.6,
+    "seit": 9.86,
     "1h": 10.63
    }
   },
@@ -19193,7 +19596,7 @@
    "gefunden": "2026-12-17T08:11:37Z",
    "reaktion": {
     "start": 326.57,
-    "seit": 0.69,
+    "seit": 0.49,
     "1h": 0.18
    }
   },
@@ -19227,7 +19630,7 @@
    "reaktion": {
     "start": 29.97,
     "1h": 8.24,
-    "seit": 10.86
+    "seit": 9.63
    }
   },
   {
@@ -19260,7 +19663,7 @@
    "reaktion": {
     "start": 10.42,
     "1h": 8.06,
-    "seit": 9.12
+    "seit": 7.68
    }
   },
   {
@@ -19294,7 +19697,7 @@
    "gefunden": "2026-12-17T08:11:37Z",
    "reaktion": {
     "start": 326.57,
-    "seit": 0.69,
+    "seit": 0.49,
     "1h": 0.18
    }
   },
@@ -19326,7 +19729,7 @@
    "gefunden": "2026-12-17T08:11:37Z",
    "reaktion": {
     "start": 326.57,
-    "seit": 0.69,
+    "seit": 0.49,
     "1h": 0.18
    }
   },
@@ -19359,7 +19762,7 @@
    "gefunden": "2026-12-17T08:12:06Z",
    "reaktion": {
     "start": 29.97,
-    "seit": 10.86,
+    "seit": 9.63,
     "1h": 8.24
    }
   },
@@ -19391,7 +19794,7 @@
    "gefunden": "2026-12-17T08:12:26Z",
    "reaktion": {
     "start": 10.42,
-    "seit": 9.12,
+    "seit": 7.68,
     "1h": 8.06
    }
   },
@@ -19424,7 +19827,7 @@
    "gefunden": "2026-12-17T08:11:37Z",
    "reaktion": {
     "start": 326.57,
-    "seit": 0.69,
+    "seit": 0.49,
     "1h": 0.18
    }
   },
@@ -19458,7 +19861,7 @@
    "gefunden": "2026-12-17T08:11:37Z",
    "reaktion": {
     "start": 326.57,
-    "seit": 0.69,
+    "seit": 0.49,
     "1h": 0.18
    }
   },
@@ -19490,7 +19893,7 @@
    "gefunden": "2026-12-17T08:12:26Z",
    "reaktion": {
     "start": 10.42,
-    "seit": 9.12,
+    "seit": 7.68,
     "1h": 8.06
    }
   },
@@ -19523,7 +19926,7 @@
    "gefunden": "2026-12-17T08:12:16Z",
    "reaktion": {
     "start": 8.69,
-    "seit": 8.98,
+    "seit": 7.94,
     "1h": 7.94
    }
   },
@@ -19555,7 +19958,7 @@
    "gefunden": "2026-12-17T08:12:06Z",
    "reaktion": {
     "start": 29.97,
-    "seit": 10.86,
+    "seit": 9.63,
     "1h": 8.24
    }
   },
@@ -19588,7 +19991,7 @@
    "reaktion": {
     "start": 29.97,
     "1h": 8.24,
-    "seit": 10.86
+    "seit": 9.63
    }
   },
   {
@@ -19621,7 +20024,7 @@
    "gefunden": "2026-12-17T08:11:37Z",
    "reaktion": {
     "start": 326.57,
-    "seit": 0.69,
+    "seit": 0.49,
     "1h": 0.18
    }
   },
@@ -19655,7 +20058,7 @@
    "gefunden": "2026-12-17T08:11:37Z",
    "reaktion": {
     "start": 326.57,
-    "seit": 0.69,
+    "seit": 0.49,
     "1h": 0.18
    }
   },
@@ -19689,7 +20092,7 @@
    "reaktion": {
     "start": 326.57,
     "1h": 0.18,
-    "seit": 0.69
+    "seit": 0.49
    }
   },
   {
@@ -19722,7 +20125,7 @@
    "reaktion": {
     "start": 326.57,
     "1h": 0.18,
-    "seit": 0.69
+    "seit": 0.49
    }
   },
   {
@@ -19757,7 +20160,7 @@
    "reaktion": {
     "start": 93.38,
     "1h": 11.06,
-    "seit": 10.62
+    "seit": 9.88
    }
   },
   {
@@ -19787,7 +20190,7 @@
    "reaktion": {
     "start": 326.57,
     "1h": 0.18,
-    "seit": 0.69
+    "seit": 0.49
    }
   },
   {
@@ -19821,7 +20224,7 @@
    "reaktion": {
     "start": 8.69,
     "1h": 7.36,
-    "seit": 8.98
+    "seit": 7.94
    }
   },
   {
@@ -19853,7 +20256,7 @@
    "reaktion": {
     "start": 93.38,
     "1h": 11.06,
-    "seit": 10.62
+    "seit": 9.88
    }
   },
   {
@@ -19885,7 +20288,7 @@
    "reaktion": {
     "start": 93.38,
     "1h": 11.06,
-    "seit": 10.62
+    "seit": 9.88
    }
   },
   {
@@ -19919,7 +20322,7 @@
    "reaktion": {
     "start": 326.49,
     "1h": -0.01,
-    "seit": 0.72
+    "seit": 0.52
    }
   },
   {
@@ -19953,7 +20356,7 @@
    "reaktion": {
     "start": 326.57,
     "1h": 0.18,
-    "seit": 0.69
+    "seit": 0.49
    }
   },
   {
@@ -19985,7 +20388,7 @@
    "reaktion": {
     "start": 29.97,
     "1h": 8.24,
-    "seit": 10.86
+    "seit": 9.63
    }
   },
   {
@@ -20019,7 +20422,7 @@
    "reaktion": {
     "start": 326.57,
     "1h": 0.18,
-    "seit": 0.69
+    "seit": 0.49
    }
   },
   {
@@ -20052,7 +20455,7 @@
    "reaktion": {
     "start": 29.97,
     "1h": 8.24,
-    "seit": 10.86
+    "seit": 9.63
    }
   },
   {
@@ -20085,7 +20488,7 @@
    "reaktion": {
     "start": 10.42,
     "1h": 8.06,
-    "seit": 9.12
+    "seit": 7.68
    }
   },
   {
@@ -20119,7 +20522,7 @@
    "reaktion": {
     "start": 8.69,
     "1h": 7.94,
-    "seit": 8.98
+    "seit": 7.94
    }
   },
   {
@@ -20153,7 +20556,7 @@
    "reaktion": {
     "start": 326.57,
     "1h": 0.18,
-    "seit": 0.69
+    "seit": 0.49
    }
   },
   {
@@ -20185,7 +20588,7 @@
    "reaktion": {
     "start": 29.97,
     "1h": 8.24,
-    "seit": 10.86
+    "seit": 9.63
    }
   },
   {
@@ -20217,7 +20620,7 @@
    "reaktion": {
     "start": 29.97,
     "1h": 8.24,
-    "seit": 10.86
+    "seit": 9.63
    }
   },
   {
@@ -20249,7 +20652,39 @@
    "reaktion": {
     "start": 29.97,
     "1h": 8.24,
-    "seit": 10.86
+    "seit": 9.63
+   }
+  },
+  {
+   "key": "da56f5b2ce7f21:NBIS",
+   "ticker": "NBIS",
+   "titel": "Software-Aktie: Fallendes Messer? Microsoft ist verdammt günstig!",
+   "titel_original": "Software-Aktie: Fallendes Messer? Microsoft ist verdammt günstig!",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQRm9DQ2N2S25HcDgwUEZkOHBaZkJjaURwdE5uUExxVGhENl9qZTlwNUlIdW5Rc1FXSFdIVk5VNDJ1TXE2c3B1RExXdXYteHdUbWtxOXlEZ0htM2hOSU9teGluM2FLMWpLTEdfOTVHcE45YThBOF9YQlpPUzVtNlA3UnR0MUt4Y3VqUEh3WFVGNjJUSTZkdk1qak0tX3JPWGJNQ3ZPNk5fRUpxdkprd2oycHVzRVFxcWZHUVYxVGY5RXVQTl9nN0g1NDBIY2haQQ?oc=5",
+   "quelle": "FinanzNachrichten.de",
+   "zeit": "2026-12-17T06:23:00Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Ein Kommentar von FinanzNachrichten.de stuft Microsoft nach Kursrückgängen als günstig ein. Es handelt sich um eine Meinungsmeldung ohne neue Fakten.",
+   "wirkung": "Meinungsartikel dieser Art haben für Nebius kaum Kursrelevanz; Stimmungseffekte im Softwaresektor könnten allenfalls schwach ausstrahlen.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T20:43:15Z",
+   "reaktion": {
+    "start": 93.38,
+    "1h": 11.06,
+    "seit": 9.88
    }
   },
   {
@@ -20282,7 +20717,7 @@
    "reaktion": {
     "start": 29.97,
     "1h": 8.24,
-    "seit": 10.86
+    "seit": 9.63
    }
   },
   {
@@ -20315,7 +20750,7 @@
    "reaktion": {
     "start": 10.42,
     "1h": 8.06,
-    "seit": 9.12
+    "seit": 7.68
    }
   },
   {
@@ -20348,7 +20783,7 @@
    "reaktion": {
     "start": 8.69,
     "1h": 7.94,
-    "seit": 8.98
+    "seit": 7.94
    }
   },
   {
@@ -20381,7 +20816,7 @@
    "reaktion": {
     "start": 326.57,
     "1h": 0.18,
-    "seit": 0.69
+    "seit": 0.49
    }
   },
   {
@@ -20414,7 +20849,7 @@
    "reaktion": {
     "start": 326.57,
     "1h": 0.18,
-    "seit": 0.69
+    "seit": 0.49
    }
   },
   {
@@ -20449,7 +20884,7 @@
    "reaktion": {
     "start": 326.57,
     "1h": 0.18,
-    "seit": 0.69
+    "seit": 0.49
    }
   },
   {
@@ -20481,7 +20916,7 @@
    "reaktion": {
     "start": 326.57,
     "1h": 0.18,
-    "seit": 0.69
+    "seit": 0.49
    }
   },
   {
@@ -20514,7 +20949,7 @@
    "reaktion": {
     "start": 326.57,
     "1h": 0.18,
-    "seit": 0.69
+    "seit": 0.49
    }
   },
   {
@@ -20546,7 +20981,7 @@
    "reaktion": {
     "start": 29.97,
     "1h": 8.24,
-    "seit": 10.86
+    "seit": 9.63
    }
   },
   {
@@ -20578,7 +21013,7 @@
    "reaktion": {
     "start": 29.97,
     "1h": 8.24,
-    "seit": 10.86
+    "seit": 9.63
    }
   },
   {
@@ -20610,7 +21045,7 @@
    "reaktion": {
     "start": 10.42,
     "1h": 8.06,
-    "seit": 9.12
+    "seit": 7.68
    }
   },
   {
@@ -20642,7 +21077,7 @@
    "reaktion": {
     "start": 10.42,
     "1h": 8.06,
-    "seit": 9.12
+    "seit": 7.68
    }
   },
   {
@@ -20675,7 +21110,7 @@
    "reaktion": {
     "start": 326.57,
     "1h": 0.18,
-    "seit": 0.69
+    "seit": 0.49
    }
   },
   {
@@ -20710,7 +21145,7 @@
    "reaktion": {
     "start": 326.49,
     "1h": 0.2,
-    "seit": 0.72
+    "seit": 0.52
    }
   },
   {
@@ -20744,7 +21179,7 @@
    "reaktion": {
     "start": 326.49,
     "1h": 0.2,
-    "seit": 0.72
+    "seit": 0.52
    }
   },
   {
@@ -20776,7 +21211,7 @@
    "reaktion": {
     "start": 29.97,
     "1h": 8.24,
-    "seit": 10.86
+    "seit": 9.63
    }
   },
   {
@@ -20810,7 +21245,7 @@
    "reaktion": {
     "start": 326.49,
     "1h": 0.2,
-    "seit": 0.72
+    "seit": 0.52
    }
   },
   {
@@ -20845,7 +21280,7 @@
    "reaktion": {
     "start": 326.49,
     "1h": 0.2,
-    "seit": 0.72
+    "seit": 0.52
    }
   },
   {
@@ -20877,7 +21312,7 @@
    "reaktion": {
     "start": 29.97,
     "1h": 8.24,
-    "seit": 10.86
+    "seit": 9.63
    }
   },
   {
@@ -20910,7 +21345,7 @@
    "reaktion": {
     "start": 326.49,
     "1h": -0.01,
-    "seit": 0.72
+    "seit": 0.52
    }
   },
   {
@@ -20944,7 +21379,7 @@
    "reaktion": {
     "start": 326.49,
     "1h": -0.01,
-    "seit": 0.72
+    "seit": 0.52
    }
   },
   {
@@ -20979,7 +21414,7 @@
    "reaktion": {
     "start": 326.49,
     "1h": -0.01,
-    "seit": 0.72
+    "seit": 0.52
    }
   },
   {
@@ -21011,7 +21446,7 @@
    "reaktion": {
     "start": 326.49,
     "1h": -0.01,
-    "seit": 0.72
+    "seit": 0.52
    }
   },
   {
@@ -21043,7 +21478,7 @@
    "reaktion": {
     "start": 326.49,
     "1h": -0.01,
-    "seit": 0.72
+    "seit": 0.52
    }
   },
   {
@@ -21075,7 +21510,7 @@
    "reaktion": {
     "start": 326.49,
     "1h": -0.01,
-    "seit": 0.72
+    "seit": 0.52
    }
   },
   {
@@ -21110,7 +21545,7 @@
    "reaktion": {
     "start": 326.49,
     "1h": -0.01,
-    "seit": 0.72
+    "seit": 0.52
    }
   },
   {
@@ -21145,7 +21580,7 @@
    "reaktion": {
     "start": 326.49,
     "1h": -0.01,
-    "seit": 0.72
+    "seit": 0.52
    }
   },
   {
@@ -21177,7 +21612,7 @@
    "reaktion": {
     "start": 29.97,
     "1h": 8.24,
-    "seit": 10.86
+    "seit": 9.63
    }
   },
   {
@@ -21209,7 +21644,7 @@
    "reaktion": {
     "start": 8.69,
     "1h": 7.94,
-    "seit": 8.98
+    "seit": 7.94
    }
   },
   {
@@ -21242,7 +21677,7 @@
    "reaktion": {
     "start": 326.49,
     "1h": -0.01,
-    "seit": 0.72
+    "seit": 0.52
    }
   },
   {
@@ -21274,7 +21709,7 @@
    "reaktion": {
     "start": 326.49,
     "1h": -0.01,
-    "seit": 0.72
+    "seit": 0.52
    }
   },
   {
@@ -21306,7 +21741,7 @@
    "reaktion": {
     "start": 326.49,
     "1h": -0.01,
-    "seit": 0.72
+    "seit": 0.52
    }
   },
   {
@@ -21339,7 +21774,7 @@
    "reaktion": {
     "start": 29.97,
     "1h": 8.24,
-    "seit": 10.86
+    "seit": 9.63
    }
   },
   {
@@ -21371,7 +21806,7 @@
    "reaktion": {
     "start": 326.49,
     "1h": -0.01,
-    "seit": 0.72
+    "seit": 0.52
    }
   },
   {
@@ -21405,7 +21840,7 @@
    "reaktion": {
     "start": 326.49,
     "1h": -0.01,
-    "seit": 0.72
+    "seit": 0.52
    }
   },
   {
@@ -21438,7 +21873,7 @@
    "reaktion": {
     "start": 8.69,
     "1h": 7.94,
-    "seit": 8.98
+    "seit": 7.94
    }
   },
   {
@@ -21472,7 +21907,7 @@
    "reaktion": {
     "start": 326.49,
     "1h": -0.01,
-    "seit": 0.72
+    "seit": 0.52
    }
   },
   {
@@ -21507,7 +21942,7 @@
    "reaktion": {
     "start": 326.49,
     "1h": -0.01,
-    "seit": 0.72
+    "seit": 0.52
    }
   },
   {
@@ -21535,7 +21970,7 @@
    "reaktion": {
     "start": 326.49,
     "1h": -0.01,
-    "seit": 0.72
+    "seit": 0.52
    }
   },
   {
@@ -21568,7 +22003,7 @@
    "reaktion": {
     "start": 8.69,
     "1h": 7.94,
-    "seit": 8.98
+    "seit": 7.94
    }
   },
   {
@@ -21604,7 +22039,7 @@
    "reaktion": {
     "start": 326.49,
     "1h": -0.01,
-    "seit": 0.72
+    "seit": 0.52
    }
   },
   {
@@ -21638,7 +22073,7 @@
    "reaktion": {
     "start": 326.49,
     "1h": -0.01,
-    "seit": 0.72
+    "seit": 0.52
    }
   },
   {
@@ -21673,7 +22108,7 @@
    "reaktion": {
     "start": 326.49,
     "1h": -0.01,
-    "seit": 0.72
+    "seit": 0.52
    }
   },
   {
@@ -21706,7 +22141,7 @@
    "reaktion": {
     "start": 8.69,
     "1h": 7.94,
-    "seit": 8.98
+    "seit": 7.94
    }
   },
   {
@@ -21740,7 +22175,7 @@
    "reaktion": {
     "start": 326.49,
     "1h": -0.01,
-    "seit": 0.72
+    "seit": 0.52
    }
   },
   {
@@ -21774,7 +22209,7 @@
    "reaktion": {
     "start": 326.49,
     "1h": -0.01,
-    "seit": 0.72
+    "seit": 0.52
    }
   },
   {
@@ -21806,7 +22241,7 @@
    "reaktion": {
     "start": 326.49,
     "1h": -0.01,
-    "seit": 0.72
+    "seit": 0.52
    }
   },
   {
@@ -21838,7 +22273,7 @@
    "reaktion": {
     "start": 326.49,
     "1h": -0.01,
-    "seit": 0.72
+    "seit": 0.52
    }
   },
   {
@@ -21873,7 +22308,7 @@
    "reaktion": {
     "start": 326.49,
     "1h": -0.01,
-    "seit": 0.72
+    "seit": 0.52
    }
   },
   {
@@ -21906,7 +22341,7 @@
    "gefunden": "2026-12-17T01:48:34Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 12.16,
+    "seit": 11.84,
     "1h": 8.43
    }
   },
@@ -21940,7 +22375,7 @@
    "gefunden": "2026-12-17T01:48:34Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 12.16,
+    "seit": 11.84,
     "1h": 8.43
    }
   },
@@ -21976,7 +22411,7 @@
    "reaktion": {
     "start": 326.49,
     "1h": -0.01,
-    "seit": 0.72
+    "seit": 0.52
    }
   },
   {
@@ -22010,7 +22445,7 @@
    "gefunden": "2026-12-17T01:48:22Z",
    "reaktion": {
     "start": 326.57,
-    "seit": 0.69,
+    "seit": 0.49,
     "1h": 0.18
    }
   },
@@ -22043,7 +22478,7 @@
    "gefunden": "2026-12-17T01:48:34Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 12.16,
+    "seit": 11.84,
     "1h": 8.43
    }
   },
@@ -22078,7 +22513,7 @@
    "reaktion": {
     "start": 326.49,
     "1h": -0.01,
-    "seit": 0.72
+    "seit": 0.52
    }
   },
   {
@@ -22111,7 +22546,7 @@
    "gefunden": "2026-12-17T01:48:34Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 12.16,
+    "seit": 11.84,
     "1h": 8.43
    }
   },
@@ -22145,7 +22580,7 @@
    "gefunden": "2026-12-17T01:48:34Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 12.16,
+    "seit": 11.84,
     "1h": 8.43
    }
   },
@@ -22179,7 +22614,7 @@
    "gefunden": "2026-12-17T01:48:34Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 12.16,
+    "seit": 11.84,
     "1h": 8.43
    }
   },
@@ -22214,7 +22649,7 @@
    "gefunden": "2026-12-17T01:48:34Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 12.16,
+    "seit": 11.84,
     "1h": 8.43
    }
   },
@@ -22250,7 +22685,7 @@
    "reaktion": {
     "start": 326.49,
     "1h": -0.01,
-    "seit": 0.72
+    "seit": 0.52
    }
   },
   {
@@ -22282,7 +22717,7 @@
    "gefunden": "2026-12-17T01:48:22Z",
    "reaktion": {
     "start": 326.57,
-    "seit": 0.69,
+    "seit": 0.49,
     "1h": 0.18
    }
   },
@@ -22316,7 +22751,7 @@
    "gefunden": "2026-12-17T01:48:22Z",
    "reaktion": {
     "start": 326.57,
-    "seit": 0.69,
+    "seit": 0.49,
     "1h": 0.18
    }
   },
@@ -22348,7 +22783,7 @@
    "gefunden": "2026-12-17T01:48:22Z",
    "reaktion": {
     "start": 326.57,
-    "seit": 0.69,
+    "seit": 0.49,
     "1h": 0.18
    }
   },
@@ -22383,7 +22818,7 @@
    "reaktion": {
     "start": 326.57,
     "1h": 0.18,
-    "seit": 0.69
+    "seit": 0.49
    }
   },
   {
@@ -22418,7 +22853,7 @@
    "reaktion": {
     "start": 326.49,
     "1h": -0.01,
-    "seit": 0.72
+    "seit": 0.52
    }
   },
   {
@@ -22452,7 +22887,7 @@
    "reaktion": {
     "start": 326.49,
     "1h": -0.01,
-    "seit": 0.72
+    "seit": 0.52
    }
   },
   {
@@ -22486,7 +22921,7 @@
    "reaktion": {
     "start": 326.49,
     "1h": -0.01,
-    "seit": 0.72
+    "seit": 0.52
    }
   },
   {
@@ -22520,7 +22955,7 @@
    "reaktion": {
     "start": 326.49,
     "1h": -0.01,
-    "seit": 0.72
+    "seit": 0.52
    }
   },
   {
@@ -22554,7 +22989,7 @@
    "reaktion": {
     "start": 326.49,
     "1h": -0.01,
-    "seit": 0.72
+    "seit": 0.52
    }
   },
   {
@@ -22588,7 +23023,7 @@
    "reaktion": {
     "start": 326.49,
     "1h": -0.01,
-    "seit": 0.72
+    "seit": 0.52
    }
   },
   {
@@ -22620,7 +23055,7 @@
    "reaktion": {
     "start": 326.49,
     "1h": -0.01,
-    "seit": 0.72
+    "seit": 0.52
    }
   },
   {
@@ -22654,7 +23089,7 @@
    "reaktion": {
     "start": 326.49,
     "1h": -0.01,
-    "seit": 0.72
+    "seit": 0.52
    }
   },
   {
@@ -22686,7 +23121,7 @@
    "reaktion": {
     "start": 326.49,
     "1h": -0.01,
-    "seit": 0.72
+    "seit": 0.52
    }
   },
   {
@@ -22719,7 +23154,7 @@
    "reaktion": {
     "start": 326.49,
     "1h": -0.01,
-    "seit": 0.72
+    "seit": 0.52
    }
   },
   {
@@ -22752,7 +23187,7 @@
    "reaktion": {
     "start": 326.49,
     "1h": -0.01,
-    "seit": 0.72
+    "seit": 0.52
    }
   },
   {
@@ -22785,7 +23220,7 @@
    "reaktion": {
     "start": 326.49,
     "1h": -0.01,
-    "seit": 0.72
+    "seit": 0.52
    }
   },
   {
@@ -22819,7 +23254,7 @@
    "reaktion": {
     "start": 29.97,
     "1h": 8.24,
-    "seit": 10.86
+    "seit": 9.63
    }
   },
   {
@@ -22852,7 +23287,7 @@
    "gefunden": "2026-12-16T22:06:21Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 12.16,
+    "seit": 11.84,
     "1h": 8.43
    }
   },
@@ -22885,7 +23320,7 @@
    "gefunden": "2026-12-16T22:06:21Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 12.16,
+    "seit": 11.84,
     "1h": 8.43
    }
   },
@@ -22921,7 +23356,7 @@
    "gefunden": "2026-12-16T22:06:09Z",
    "reaktion": {
     "start": 326.57,
-    "seit": 0.69,
+    "seit": 0.49,
     "1h": 0.18
    }
   },
@@ -22955,7 +23390,7 @@
    "gefunden": "2026-12-16T22:06:21Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 12.16,
+    "seit": 11.84,
     "1h": 8.43
    }
   },
@@ -22991,7 +23426,7 @@
    "gefunden": "2026-12-16T22:06:31Z",
    "reaktion": {
     "start": 93.4,
-    "seit": 10.6,
+    "seit": 9.86,
     "1h": 10.63
    }
   },
@@ -23026,7 +23461,7 @@
    "gefunden": "2026-12-16T22:06:09Z",
    "reaktion": {
     "start": 326.57,
-    "seit": 0.69,
+    "seit": 0.49,
     "1h": 0.18
    }
   },
@@ -23059,7 +23494,7 @@
    "gefunden": "2026-12-16T22:06:21Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 12.16,
+    "seit": 11.84,
     "1h": 8.43
    }
   },
@@ -23092,7 +23527,7 @@
    "gefunden": "2026-12-16T21:36:41Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 12.16,
+    "seit": 11.84,
     "1h": 8.43
    }
   },
@@ -23126,7 +23561,7 @@
    "gefunden": "2026-12-16T22:06:21Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 12.16,
+    "seit": 11.84,
     "1h": 8.43
    }
   },
@@ -23159,7 +23594,7 @@
    "gefunden": "2026-12-16T21:46:25Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 12.16,
+    "seit": 11.84,
     "1h": 8.43
    }
   },
@@ -23193,7 +23628,7 @@
    "gefunden": "2026-12-16T21:36:13Z",
    "reaktion": {
     "start": 326.57,
-    "seit": 0.69,
+    "seit": 0.49,
     "1h": 0.18
    }
   },
@@ -23227,7 +23662,7 @@
    "gefunden": "2026-12-16T21:36:41Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 12.16,
+    "seit": 11.84,
     "1h": 8.43
    }
   },
@@ -23260,7 +23695,7 @@
    "gefunden": "2026-12-16T22:06:09Z",
    "reaktion": {
     "start": 326.57,
-    "seit": 0.69,
+    "seit": 0.49,
     "1h": 0.18
    }
   },
@@ -23294,7 +23729,7 @@
    "reaktion": {
     "start": 326.49,
     "1h": -0.01,
-    "seit": 0.72
+    "seit": 0.52
    }
   },
   {
@@ -23325,7 +23760,7 @@
    "gefunden": "2026-12-16T21:30:43Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 12.16,
+    "seit": 11.84,
     "1h": 8.43
    }
   },
@@ -23359,7 +23794,7 @@
    "gefunden": "2026-12-16T21:30:16Z",
    "reaktion": {
     "start": 326.57,
-    "seit": 0.69,
+    "seit": 0.49,
     "1h": 0.18
    }
   },
@@ -23393,7 +23828,7 @@
    "gefunden": "2026-12-16T21:30:43Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 12.16,
+    "seit": 11.84,
     "1h": 8.43
    }
   },
@@ -23425,7 +23860,7 @@
    "gefunden": "2026-12-16T22:06:31Z",
    "reaktion": {
     "start": 93.4,
-    "seit": 10.6,
+    "seit": 9.86,
     "1h": 10.63
    }
   },
@@ -23459,7 +23894,7 @@
    "reaktion": {
     "start": 326.49,
     "1h": -0.01,
-    "seit": 0.72
+    "seit": 0.52
    }
   },
   {
@@ -23488,7 +23923,7 @@
    "gefunden": "2026-12-16T21:30:43Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 12.16,
+    "seit": 11.84,
     "1h": 8.43
    }
   },
@@ -23520,7 +23955,7 @@
    "gefunden": "2026-12-16T21:36:41Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 12.16,
+    "seit": 11.84,
     "1h": 8.43
    }
   },
@@ -23552,7 +23987,7 @@
    "gefunden": "2026-12-16T22:06:21Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 12.16,
+    "seit": 11.84,
     "1h": 8.43
    }
   },
@@ -23585,7 +24020,7 @@
    "gefunden": "2026-12-16T21:30:16Z",
    "reaktion": {
     "start": 326.57,
-    "seit": 0.69,
+    "seit": 0.49,
     "1h": 0.18
    }
   },
@@ -23618,7 +24053,7 @@
    "gefunden": "2026-12-16T21:30:43Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 12.16,
+    "seit": 11.84,
     "1h": 8.43
    }
   },
@@ -23651,7 +24086,7 @@
    "reaktion": {
     "start": 326.49,
     "1h": -0.01,
-    "seit": 0.72
+    "seit": 0.52
    }
   },
   {
@@ -23684,7 +24119,7 @@
    "gefunden": "2026-12-16T21:46:25Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 12.16,
+    "seit": 11.84,
     "1h": 8.43
    }
   },
@@ -23718,7 +24153,7 @@
    "gefunden": "2026-12-16T21:30:43Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 12.16,
+    "seit": 11.84,
     "1h": 8.43
    }
   },
@@ -23751,7 +24186,7 @@
    "gefunden": "2026-12-16T21:45:57Z",
    "reaktion": {
     "start": 326.57,
-    "seit": 0.69,
+    "seit": 0.49,
     "1h": 0.18
    }
   },
@@ -23784,7 +24219,7 @@
    "gefunden": "2026-12-16T21:46:25Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 12.16,
+    "seit": 11.84,
     "1h": 8.43
    }
   },
@@ -23814,7 +24249,7 @@
    "gefunden": "2026-12-16T21:36:41Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 12.16,
+    "seit": 11.84,
     "1h": 8.43
    }
   },
@@ -23846,7 +24281,7 @@
    "gefunden": "2026-12-16T21:32:27Z",
    "reaktion": {
     "start": 93.4,
-    "seit": 10.6,
+    "seit": 9.86,
     "1h": 10.63
    }
   },
@@ -23881,7 +24316,7 @@
    "gefunden": "2026-12-16T21:32:27Z",
    "reaktion": {
     "start": 93.4,
-    "seit": 10.6,
+    "seit": 9.86,
     "1h": 10.63
    }
   },
@@ -23914,7 +24349,7 @@
    "reaktion": {
     "start": 326.49,
     "1h": -0.01,
-    "seit": 0.72
+    "seit": 0.52
    }
   },
   {
@@ -23946,7 +24381,7 @@
    "gefunden": "2026-12-16T21:36:41Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 12.16,
+    "seit": 11.84,
     "1h": 8.43
    }
   },
@@ -23980,7 +24415,7 @@
    "gefunden": "2026-12-16T21:30:43Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 12.16,
+    "seit": 11.84,
     "1h": 8.43
    }
   },
@@ -24012,7 +24447,7 @@
    "gefunden": "2026-12-16T21:32:27Z",
    "reaktion": {
     "start": 93.4,
-    "seit": 10.6,
+    "seit": 9.86,
     "1h": 10.63
    }
   },
@@ -24042,7 +24477,7 @@
    "gefunden": "2026-12-16T21:30:16Z",
    "reaktion": {
     "start": 326.57,
-    "seit": 0.69,
+    "seit": 0.49,
     "1h": 0.18
    }
   },
@@ -24075,7 +24510,7 @@
    "reaktion": {
     "start": 123.28,
     "1h": 8.43,
-    "seit": 12.16
+    "seit": 11.84
    }
   },
   {
@@ -24108,7 +24543,7 @@
    "gefunden": "2026-12-16T21:30:16Z",
    "reaktion": {
     "start": 326.57,
-    "seit": 0.69,
+    "seit": 0.49,
     "1h": 0.18
    }
   },
@@ -24141,7 +24576,7 @@
    "gefunden": "2026-12-16T21:30:43Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 12.16,
+    "seit": 11.84,
     "1h": 8.43
    }
   },
@@ -24171,7 +24606,7 @@
    "gefunden": "2026-12-16T21:30:43Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 12.16,
+    "seit": 11.84,
     "1h": 8.43
    }
   },
@@ -24204,7 +24639,7 @@
    "gefunden": "2026-12-16T21:33:16Z",
    "reaktion": {
     "start": 8.69,
-    "seit": 8.98,
+    "seit": 7.94,
     "1h": 7.94
    }
   },
@@ -24238,7 +24673,7 @@
    "gefunden": "2026-12-16T21:30:43Z",
    "reaktion": {
     "start": 123.06,
-    "seit": 12.36,
+    "seit": 12.04,
     "1h": 8.62
    }
   },
@@ -24272,7 +24707,7 @@
    "gefunden": "2026-12-16T21:32:27Z",
    "reaktion": {
     "start": 93.38,
-    "seit": 10.62,
+    "seit": 9.88,
     "1h": 10.65
    }
   },
@@ -24302,7 +24737,7 @@
    "gefunden": "2026-12-16T21:30:16Z",
    "reaktion": {
     "start": 326.49,
-    "seit": 0.72,
+    "seit": 0.52,
     "1h": 0.2
    }
   },
@@ -24336,7 +24771,7 @@
    "reaktion": {
     "start": 8.69,
     "1h": 7.94,
-    "seit": 8.98
+    "seit": 7.94
    }
   },
   {
@@ -24368,8 +24803,9 @@
    "gefunden": "2026-12-16T21:30:43Z",
    "reaktion": {
     "start": 123.06,
-    "seit": 12.36,
-    "1h": 8.62
+    "seit": 12.04,
+    "1h": 8.62,
+    "1d": null
    }
   },
   {
@@ -24402,8 +24838,9 @@
    "gefunden": "2026-12-16T21:30:16Z",
    "reaktion": {
     "start": 325.64,
-    "seit": 0.98,
-    "1h": 0.46
+    "seit": 0.78,
+    "1h": 0.46,
+    "1d": null
    }
   },
   {
@@ -24436,8 +24873,9 @@
    "gefunden": "2026-12-16T21:32:27Z",
    "reaktion": {
     "start": 93.0,
-    "seit": 11.08,
-    "1h": 11.11
+    "seit": 10.33,
+    "1h": 11.11,
+    "1d": 10.33
    }
   },
   {
@@ -24468,8 +24906,9 @@
    "gefunden": "2026-12-16T21:36:41Z",
    "reaktion": {
     "start": 123.34,
-    "seit": 12.1,
-    "1h": 8.38
+    "seit": 11.79,
+    "1h": 8.38,
+    "1d": 11.79
    }
   },
   {
@@ -24500,8 +24939,9 @@
    "gefunden": "2026-12-16T21:36:41Z",
    "reaktion": {
     "start": 123.34,
-    "seit": 12.1,
-    "1h": 8.38
+    "seit": 11.79,
+    "1h": 8.38,
+    "1d": 11.79
    }
   },
   {
@@ -24533,8 +24973,9 @@
    "gefunden": "2026-12-16T21:32:27Z",
    "reaktion": {
     "start": 93.0,
-    "seit": 11.08,
-    "1h": 11.11
+    "seit": 10.33,
+    "1h": 11.11,
+    "1d": 10.33
    }
   },
   {
@@ -24568,7 +25009,8 @@
    "reaktion": {
     "start": 123.34,
     "1h": 8.38,
-    "seit": 12.1
+    "seit": 11.79,
+    "1d": 11.79
    }
   },
   {
@@ -24599,8 +25041,9 @@
    "gefunden": "2026-12-16T21:32:27Z",
    "reaktion": {
     "start": 93.0,
-    "seit": 11.08,
-    "1h": 11.11
+    "seit": 10.33,
+    "1h": 11.11,
+    "1d": 10.33
    }
   },
   {
@@ -24632,7 +25075,8 @@
    "reaktion": {
     "start": 325.64,
     "1h": 0.46,
-    "seit": 0.98
+    "seit": 0.78,
+    "1d": 0.78
    }
   },
   {
@@ -24664,7 +25108,7 @@
    "reaktion": {
     "start": 123.68,
     "1h": 8.08,
-    "seit": 11.79,
+    "seit": 11.48,
     "1d": 11.79
    }
   },
@@ -24695,7 +25139,7 @@
    "reaktion": {
     "start": 326.58,
     "1h": 0.17,
-    "seit": 0.69,
+    "seit": 0.49,
     "1d": 0.68
    }
   },
@@ -24729,7 +25173,7 @@
    "reaktion": {
     "start": 326.58,
     "1h": 0.17,
-    "seit": 0.69,
+    "seit": 0.49,
     "1d": 0.68
    }
   },
@@ -24764,7 +25208,7 @@
    "reaktion": {
     "start": 123.68,
     "1h": 8.08,
-    "seit": 11.79,
+    "seit": 11.48,
     "1d": 11.79
    }
   },
@@ -24797,7 +25241,7 @@
    "reaktion": {
     "start": 123.68,
     "1h": 8.08,
-    "seit": 11.79,
+    "seit": 11.48,
     "1d": 11.79
    }
   },
@@ -24832,7 +25276,7 @@
    "reaktion": {
     "start": 93.61,
     "1h": 10.38,
-    "seit": 10.35,
+    "seit": 9.61,
     "1d": 10.34
    }
   },
@@ -24863,7 +25307,7 @@
    "reaktion": {
     "start": 326.58,
     "1h": 0.17,
-    "seit": 0.69,
+    "seit": 0.49,
     "1d": 0.68
    }
   },
@@ -24896,7 +25340,7 @@
    "reaktion": {
     "start": 122.98,
     "1h": 8.69,
-    "seit": 12.43,
+    "seit": 12.12,
     "1d": 12.38
    }
   },
@@ -24931,7 +25375,7 @@
    "reaktion": {
     "start": 92.7101,
     "1h": 11.45,
-    "seit": 11.42,
+    "seit": 10.68,
     "1d": 11.13
    }
   },
@@ -24966,7 +25410,7 @@
    "reaktion": {
     "start": 122.98,
     "1h": 8.69,
-    "seit": 12.43,
+    "seit": 12.12,
     "1d": 12.38
    }
   },
@@ -25001,7 +25445,7 @@
    "reaktion": {
     "start": 326.68,
     "1h": 0.14,
-    "seit": 0.66,
+    "seit": 0.46,
     "1d": 0.43
    }
   },
@@ -25037,7 +25481,7 @@
    "reaktion": {
     "start": 122.98,
     "1h": 8.69,
-    "seit": 12.43,
+    "seit": 12.12,
     "1d": 12.38
    }
   },
@@ -25072,7 +25516,7 @@
    "reaktion": {
     "start": 92.7101,
     "1h": 11.45,
-    "seit": 11.42,
+    "seit": 10.68,
     "1d": 11.13
    }
   },
@@ -25105,7 +25549,7 @@
    "reaktion": {
     "start": 326.68,
     "1h": 0.14,
-    "seit": 0.66,
+    "seit": 0.46,
     "1d": 0.43
    }
   },
@@ -25138,7 +25582,7 @@
    "reaktion": {
     "start": 326.68,
     "1h": -0.06,
-    "seit": 0.66,
+    "seit": 0.46,
     "1d": 0.43
    }
   },
@@ -25172,7 +25616,7 @@
    "reaktion": {
     "start": 92.7101,
     "1h": 11.45,
-    "seit": 11.42,
+    "seit": 10.68,
     "1d": 11.13
    }
   },
@@ -25203,7 +25647,7 @@
    "reaktion": {
     "start": 326.68,
     "1h": 0.14,
-    "seit": 0.66,
+    "seit": 0.46,
     "1d": 0.43
    }
   },
@@ -25236,7 +25680,7 @@
    "reaktion": {
     "start": 92.7101,
     "1h": 11.45,
-    "seit": 11.42,
+    "seit": 10.68,
     "1d": 11.13
    }
   },
@@ -25269,7 +25713,7 @@
    "reaktion": {
     "start": 327.475,
     "1h": -0.28,
-    "seit": 0.41,
+    "seit": 0.22,
     "1d": 0.45
    }
   },
@@ -25303,7 +25747,7 @@
    "reaktion": {
     "start": 92.36,
     "1h": 1.13,
-    "seit": 11.84,
+    "seit": 11.1,
     "1d": 11.3
    }
   },
@@ -25334,7 +25778,7 @@
    "reaktion": {
     "start": 327.475,
     "1h": -0.28,
-    "seit": 0.41,
+    "seit": 0.22,
     "1d": 0.53
    }
   },
@@ -25371,7 +25815,7 @@
    "reaktion": {
     "start": 29.99,
     "1h": -0.07,
-    "seit": 10.79,
+    "seit": 9.55,
     "1d": 7.52
    }
   },
@@ -25406,7 +25850,7 @@
    "reaktion": {
     "start": 10.5,
     "1h": -0.76,
-    "seit": 8.29,
+    "seit": 6.86,
     "1d": 5.86
    }
   },
@@ -25439,7 +25883,7 @@
    "reaktion": {
     "start": 327.14,
     "1h": -0.2,
-    "seit": 0.52,
+    "seit": 0.32,
     "1d": 0.64
    }
   },
@@ -25473,7 +25917,7 @@
    "reaktion": {
     "start": 327.14,
     "1h": -0.2,
-    "seit": 0.52,
+    "seit": 0.32,
     "1d": 0.53
    }
   },
@@ -25507,7 +25951,7 @@
    "reaktion": {
     "start": 91.61,
     "1h": 1.93,
-    "seit": 12.76,
+    "seit": 12.01,
     "1d": 11.98
    }
   },
@@ -25543,7 +25987,7 @@
    "reaktion": {
     "start": 91.61,
     "1h": 1.93,
-    "seit": 12.76,
+    "seit": 12.01,
     "1d": 11.98
    }
   },
@@ -25578,7 +26022,7 @@
    "reaktion": {
     "start": 91.61,
     "1h": 1.93,
-    "seit": 12.76,
+    "seit": 12.01,
     "1d": 11.98
    }
   },
@@ -25614,7 +26058,7 @@
    "reaktion": {
     "start": 327.14,
     "1h": -0.2,
-    "seit": 0.52,
+    "seit": 0.32,
     "1d": 0.53
    }
   },
@@ -25645,7 +26089,7 @@
    "reaktion": {
     "start": 326.94,
     "1h": -0.4,
-    "seit": 0.58,
+    "seit": 0.38,
     "1d": 0.62
    }
   },
@@ -25680,7 +26124,7 @@
    "reaktion": {
     "start": 92.505,
     "1h": 0.54,
-    "seit": 11.67,
+    "seit": 10.92,
     "1d": 10.35
    }
   },
@@ -25711,7 +26155,7 @@
    "reaktion": {
     "start": 326.94,
     "1h": -0.4,
-    "seit": 0.58,
+    "seit": 0.38,
     "1d": 0.54
    }
   },
@@ -25745,7 +26189,7 @@
    "reaktion": {
     "start": 92.505,
     "1h": 0.54,
-    "seit": 11.67,
+    "seit": 10.92,
     "1d": 10.35
    }
   },
@@ -25779,7 +26223,7 @@
    "reaktion": {
     "start": 92.505,
     "1h": 0.54,
-    "seit": 11.67,
+    "seit": 10.92,
     "1d": 10.35
    }
   },
@@ -25813,7 +26257,7 @@
    "reaktion": {
     "start": 8.855,
     "1h": 0.34,
-    "seit": 6.95,
+    "seit": 5.93,
     "1d": 2.89
    }
   },
@@ -25846,7 +26290,7 @@
    "reaktion": {
     "start": 327.42,
     "1h": -0.23,
-    "seit": 0.43,
+    "seit": 0.23,
     "1d": 0.38
    }
   },
@@ -25882,7 +26326,7 @@
    "reaktion": {
     "start": 327.42,
     "1h": -0.23,
-    "seit": 0.43,
+    "seit": 0.23,
     "1d": 0.38
    }
   },
@@ -25913,7 +26357,7 @@
    "reaktion": {
     "start": 327.42,
     "1h": -0.23,
-    "seit": 0.43,
+    "seit": 0.23,
     "1d": 0.45
    }
   },
@@ -25948,7 +26392,7 @@
    "reaktion": {
     "start": 91.79,
     "1h": 1.0,
-    "seit": 12.54,
+    "seit": 11.79,
     "1d": 12.15
    }
   },
@@ -25981,7 +26425,7 @@
    "reaktion": {
     "start": 327.42,
     "1h": -0.23,
-    "seit": 0.43,
+    "seit": 0.23,
     "1d": 0.45
    }
   },
@@ -26017,7 +26461,7 @@
    "reaktion": {
     "start": 327.42,
     "1h": -0.23,
-    "seit": 0.43,
+    "seit": 0.23,
     "1d": 0.45
    }
   },
@@ -26050,7 +26494,7 @@
    "reaktion": {
     "start": 327.42,
     "1h": -0.23,
-    "seit": 0.43,
+    "seit": 0.23,
     "1d": 0.45
    }
   },
@@ -26085,7 +26529,7 @@
    "reaktion": {
     "start": 326.93,
     "1h": 0.17,
-    "seit": 0.58,
+    "seit": 0.38,
     "1d": 0.58
    }
   },
@@ -26119,7 +26563,7 @@
    "reaktion": {
     "start": 29.3901,
     "1h": 2.04,
-    "seit": 13.05,
+    "seit": 11.79,
     "1d": 9.29
    }
   },
@@ -26154,7 +26598,7 @@
    "reaktion": {
     "start": 8.745,
     "1h": 1.89,
-    "seit": 8.29,
+    "seit": 7.26,
     "1d": 5.15
    }
   },
@@ -26188,7 +26632,7 @@
    "reaktion": {
     "start": 10.27,
     "1h": 2.24,
-    "seit": 10.71,
+    "seit": 9.25,
     "1d": 9.4
    }
   },
@@ -26222,7 +26666,7 @@
    "reaktion": {
     "start": 8.62,
     "1h": 2.44,
-    "seit": 9.86,
+    "seit": 8.82,
     "1d": 6.96
    }
   },
@@ -26255,7 +26699,7 @@
    "reaktion": {
     "start": 10.2,
     "1h": 1.42,
-    "seit": 11.47,
+    "seit": 10.0,
     "1d": 9.31
    }
   },
@@ -26289,7 +26733,7 @@
    "reaktion": {
     "start": 326.63,
     "1h": 0.09,
-    "seit": 0.67,
+    "seit": 0.48,
     "1d": 0.98
    }
   },
@@ -26324,7 +26768,7 @@
    "reaktion": {
     "start": 326.63,
     "1h": 0.09,
-    "seit": 0.67,
+    "seit": 0.48,
     "1d": 0.98
    }
   },
@@ -26357,7 +26801,7 @@
    "reaktion": {
     "start": 326.9735,
     "1h": 0.02,
-    "seit": 0.57,
+    "seit": 0.37,
     "1d": 0.73
    }
   },
@@ -26390,7 +26834,7 @@
    "reaktion": {
     "start": 326.9735,
     "1h": 0.02,
-    "seit": 0.57,
+    "seit": 0.37,
     "1d": 0.73
    }
   },
@@ -26424,7 +26868,7 @@
    "reaktion": {
     "start": 326.9735,
     "1h": 0.02,
-    "seit": 0.57,
+    "seit": 0.37,
     "1d": 0.73
    }
   },
@@ -26457,7 +26901,7 @@
    "reaktion": {
     "start": 326.9735,
     "1h": 0.02,
-    "seit": 0.57,
+    "seit": 0.37,
     "1d": 0.73
    }
   },
@@ -26491,7 +26935,7 @@
    "reaktion": {
     "start": 326.9735,
     "1h": 0.02,
-    "seit": 0.57,
+    "seit": 0.37,
     "1d": 0.73
    }
   },
@@ -26525,7 +26969,7 @@
    "reaktion": {
     "start": 325.7701,
     "1h": 0.51,
-    "seit": 0.94,
+    "seit": 0.74,
     "1d": 1.06
    }
   },
@@ -26561,7 +27005,7 @@
    "reaktion": {
     "start": 325.7701,
     "1h": 0.51,
-    "seit": 0.94,
+    "seit": 0.74,
     "1d": 1.06
    }
   },
@@ -26597,7 +27041,7 @@
     "start": 324.61,
     "1h": 0.71,
     "1d": 1.4,
-    "seit": 1.3
+    "seit": 1.1
    }
   },
   {
@@ -26633,7 +27077,7 @@
     "start": 324.61,
     "1h": 0.71,
     "1d": 1.42,
-    "seit": 1.3
+    "seit": 1.1
    }
   },
   {
@@ -26667,7 +27111,7 @@
     "start": 324.61,
     "1h": 0.71,
     "1d": 1.39,
-    "seit": 1.3
+    "seit": 1.1
    }
   },
   {
@@ -26702,7 +27146,7 @@
     "start": 324.61,
     "1h": 0.71,
     "1d": 1.42,
-    "seit": 1.3
+    "seit": 1.1
    }
   },
   {
@@ -26738,7 +27182,7 @@
     "start": 324.61,
     "1h": 0.71,
     "1d": 1.42,
-    "seit": 1.3
+    "seit": 1.1
    }
   },
   {
@@ -26773,7 +27217,7 @@
     "start": 324.61,
     "1h": 0.62,
     "1d": 1.43,
-    "seit": 1.3
+    "seit": 1.1
    }
   },
   {
@@ -26809,7 +27253,7 @@
    "reaktion": {
     "start": 32.26,
     "1h": -0.34,
-    "seit": 3.07,
+    "seit": 2.2,
     "1d": 2.91
    }
   },
@@ -26847,7 +27291,7 @@
     "start": 325.43,
     "1h": 0.37,
     "1d": 1.18,
-    "seit": 1.04
+    "seit": 0.85
    }
   },
   {
@@ -26881,7 +27325,7 @@
    "reaktion": {
     "start": 29.295,
     "1h": -0.43,
-    "seit": 13.42,
+    "seit": 12.15,
     "1d": 7.9
    }
   },
@@ -26916,7 +27360,7 @@
    "reaktion": {
     "start": 8.635,
     "1h": -0.17,
-    "seit": 9.67,
+    "seit": 8.63,
     "1d": 5.79
    }
   },
@@ -26951,7 +27395,7 @@
    "reaktion": {
     "start": 10.255,
     "1h": -0.59,
-    "seit": 10.87,
+    "seit": 9.41,
     "1d": 7.9
    }
   },
@@ -26987,7 +27431,7 @@
     "start": 324.941,
     "1h": 0.52,
     "1d": 1.28,
-    "seit": 1.2
+    "seit": 1.0
    }
   },
   {
@@ -27020,7 +27464,7 @@
    "reaktion": {
     "start": 32.32,
     "1h": -0.37,
-    "seit": 2.88,
+    "seit": 2.01,
     "1d": 2.94
    }
   },
@@ -27054,7 +27498,7 @@
    "reaktion": {
     "start": 8.63,
     "1h": -0.06,
-    "seit": 9.73,
+    "seit": 8.69,
     "1d": 6.32
    }
   },
@@ -27088,7 +27532,7 @@
    "reaktion": {
     "start": 29.2699,
     "1h": -0.34,
-    "seit": 13.51,
+    "seit": 12.25,
     "1d": 8.61
    }
   },
@@ -27122,7 +27566,7 @@
    "reaktion": {
     "start": 8.63,
     "1h": -0.06,
-    "seit": 9.73,
+    "seit": 8.69,
     "1d": 6.32
    }
   },
@@ -27156,7 +27600,7 @@
    "reaktion": {
     "start": 10.2399,
     "1h": -0.38,
-    "seit": 11.04,
+    "seit": 9.57,
     "1d": 8.55
    }
   },
@@ -27190,7 +27634,7 @@
    "reaktion": {
     "start": 32.125,
     "1h": 0.58,
-    "seit": 3.5,
+    "seit": 2.63,
     "1d": 3.66
    }
   },
@@ -27226,7 +27670,7 @@
     "start": 324.845,
     "1h": 0.66,
     "1d": 1.27,
-    "seit": 1.23
+    "seit": 1.03
    }
   },
   {
@@ -27262,7 +27706,7 @@
     "start": 324.845,
     "1h": 0.66,
     "1d": 1.27,
-    "seit": 1.23
+    "seit": 1.03
    }
   },
   {
@@ -27296,7 +27740,7 @@
     "start": 324.845,
     "1h": 0.66,
     "1d": 1.27,
-    "seit": 1.23
+    "seit": 1.03
    }
   },
   {
@@ -27332,7 +27776,7 @@
     "start": 324.845,
     "1h": 0.66,
     "1d": 1.27,
-    "seit": 1.23
+    "seit": 1.03
    }
   },
   {
@@ -27366,8 +27810,42 @@
    "reaktion": {
     "start": 29.05,
     "1h": 0.86,
-    "seit": 14.37,
+    "seit": 13.1,
     "1d": 9.5
+   }
+  },
+  {
+   "key": "284fb45aa97644:AAPL",
+   "ticker": "AAPL",
+   "titel": "Apple Aktie 326,57 $: 7,8 % Verlust in Sechs-Tage-Rutsch",
+   "titel_original": "Apple Aktie 326,57 $: 7,8 % Verlust in Sechs-Tage-Rutsch",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBMT2pYZi1rdDY2NWRhRlR6SzY0Uk9CV2NDc1htTDRTdUs3YURJN1U2NG9Xb0IzZndkYjNqMDk5RnFMSzJncWtERV81Rng1Vmd4dEMtLUMwaVBVOVU1QlBYQ0lmTEpneVM5QjFGZA?oc=5",
+   "quelle": "FinanceFeeds",
+   "zeit": "2026-12-16T16:21:33Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "apple-services",
+    "iphone"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Die Apple-Aktie hat in sechs Handelstagen rund 7,8 Prozent verloren und notiert bei etwa 326,57 Dollar. Die Meldung nennt keine konkreten Auslöser.",
+   "wirkung": "Der Abwärtstrend zeigt eine kurzfristige Schwäche, die Ursache bleibt jedoch unklar. Ohne neue Unternehmensnachricht ist unsicher, ob die Bewegung anhält oder sich stabilisiert.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -3.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T20:42:53Z",
+   "reaktion": {
+    "start": 324.31,
+    "1h": 0.45,
+    "1d": 1.39,
+    "seit": 1.19
    }
   },
   {
@@ -27400,7 +27878,7 @@
    "reaktion": {
     "start": 8.55,
     "1h": 1.4,
-    "seit": 10.76,
+    "seit": 9.71,
     "1d": 7.5
    }
   },
@@ -27434,7 +27912,7 @@
    "reaktion": {
     "start": 31.89,
     "1h": 1.02,
-    "seit": 4.26,
+    "seit": 3.39,
     "1d": 4.77
    }
   },
@@ -27469,7 +27947,7 @@
     "start": 324.13,
     "1h": 0.15,
     "1d": 1.14,
-    "seit": 1.45
+    "seit": 1.25
    }
   },
   {
@@ -27502,7 +27980,7 @@
    "reaktion": {
     "start": 8.525,
     "1h": 0.94,
-    "seit": 11.09,
+    "seit": 10.03,
     "1d": 7.92
    }
   },
@@ -27536,7 +28014,7 @@
    "reaktion": {
     "start": 10.155,
     "1h": 0.54,
-    "seit": 11.96,
+    "seit": 10.49,
     "1d": 8.22
    }
   },
@@ -27572,7 +28050,7 @@
     "start": 324.13,
     "1h": 0.4,
     "1d": 1.18,
-    "seit": 1.45
+    "seit": 1.25
    }
   },
   {
@@ -27606,7 +28084,7 @@
     "start": 323.995,
     "1h": 0.44,
     "1d": 1.22,
-    "seit": 1.49
+    "seit": 1.29
    }
   },
   {
@@ -27640,7 +28118,7 @@
     "start": 323.995,
     "1h": 0.44,
     "1d": 1.22,
-    "seit": 1.49
+    "seit": 1.29
    }
   },
   {
@@ -27674,7 +28152,7 @@
     "start": 323.995,
     "1h": 0.44,
     "1d": 1.22,
-    "seit": 1.49
+    "seit": 1.29
    }
   },
   {
@@ -27708,7 +28186,7 @@
     "start": 324.635,
     "1h": 0.09,
     "1d": 0.6,
-    "seit": 1.29
+    "seit": 1.09
    }
   },
   {
@@ -27741,7 +28219,7 @@
    "reaktion": {
     "start": 10.265,
     "1h": 0.44,
-    "seit": 10.76,
+    "seit": 9.3,
     "1d": 7.21
    }
   },
@@ -27776,7 +28254,7 @@
    "reaktion": {
     "start": 29.46,
     "1h": 0.02,
-    "seit": 12.78,
+    "seit": 11.52,
     "1d": 6.94
    }
   },
@@ -27810,7 +28288,7 @@
    "reaktion": {
     "start": 8.625,
     "1h": 0.64,
-    "seit": 9.8,
+    "seit": 8.75,
     "1d": 5.58
    }
   },
@@ -27843,7 +28321,7 @@
    "reaktion": {
     "start": 8.625,
     "1h": 0.64,
-    "seit": 9.8,
+    "seit": 8.75,
     "1d": 6.32
    }
   },
@@ -27877,7 +28355,7 @@
     "start": 324.635,
     "1h": 0.09,
     "1d": 0.6,
-    "seit": 1.29
+    "seit": 1.09
    }
   },
   {
@@ -27911,7 +28389,7 @@
     "start": 324.635,
     "1h": 0.09,
     "1d": 0.6,
-    "seit": 1.29
+    "seit": 1.09
    }
   },
   {
@@ -27946,7 +28424,7 @@
     "start": 324.635,
     "1h": 0.09,
     "1d": 0.6,
-    "seit": 1.29
+    "seit": 1.09
    }
   },
   {
@@ -27979,7 +28457,7 @@
    "reaktion": {
     "start": 8.625,
     "1h": 0.64,
-    "seit": 9.8,
+    "seit": 8.75,
     "1d": 6.32
    }
   },
@@ -28011,7 +28489,7 @@
     "start": 325.89,
     "1h": -0.32,
     "1d": 0.36,
-    "seit": 0.9
+    "seit": 0.7
    }
   },
   {
@@ -28045,7 +28523,7 @@
     "start": 325.89,
     "1h": -0.32,
     "1d": 0.36,
-    "seit": 0.9
+    "seit": 0.7
    }
   },
   {
@@ -28081,7 +28559,7 @@
     "start": 325.89,
     "1h": -0.32,
     "1d": 0.36,
-    "seit": 0.9
+    "seit": 0.7
    }
   },
   {
@@ -28116,7 +28594,7 @@
     "start": 325.89,
     "1h": -0.32,
     "1d": 0.36,
-    "seit": 0.9
+    "seit": 0.7
    }
   },
   {
@@ -28149,7 +28627,7 @@
    "reaktion": {
     "start": 8.705,
     "1h": -0.86,
-    "seit": 8.79,
+    "seit": 7.75,
     "1d": 5.86
    }
   },
@@ -28185,7 +28663,7 @@
     "start": 326.05,
     "1h": -0.53,
     "1d": 0.3,
-    "seit": 0.85
+    "seit": 0.65
    }
   },
   {
@@ -28219,7 +28697,7 @@
     "start": 326.05,
     "1h": -0.53,
     "1d": 0.3,
-    "seit": 0.85
+    "seit": 0.65
    }
   },
   {
@@ -28252,7 +28730,7 @@
    "reaktion": {
     "start": 8.8392,
     "1h": -3.27,
-    "seit": 7.14,
+    "seit": 6.12,
     "1d": 6.06
    }
   },
@@ -28289,7 +28767,7 @@
     "start": 326.05,
     "1h": -0.53,
     "1d": 0.3,
-    "seit": 0.85
+    "seit": 0.65
    }
   },
   {
@@ -28325,7 +28803,7 @@
     "start": 326.05,
     "1h": -0.53,
     "1d": 0.3,
-    "seit": 0.85
+    "seit": 0.65
    }
   },
   {
@@ -28359,7 +28837,7 @@
    "reaktion": {
     "start": 32.8,
     "1h": -2.77,
-    "seit": 1.37,
+    "seit": 0.52,
     "1d": 3.96
    }
   },
@@ -28395,7 +28873,7 @@
     "start": 324.05,
     "1h": 0.02,
     "1d": 0.91,
-    "seit": 1.48
+    "seit": 1.28
    }
   },
   {
@@ -28429,7 +28907,7 @@
     "start": 324.05,
     "1h": 0.02,
     "1d": 0.91,
-    "seit": 1.48
+    "seit": 1.28
    }
   },
   {
@@ -28462,7 +28940,7 @@
    "reaktion": {
     "start": 29.44,
     "1h": -1.24,
-    "seit": 12.86,
+    "seit": 11.6,
     "1d": 10.16
    }
   },
@@ -28495,7 +28973,7 @@
    "reaktion": {
     "start": 8.66,
     "1h": -1.56,
-    "seit": 9.35,
+    "seit": 8.31,
     "1d": 8.31
    }
   },
@@ -28528,7 +29006,7 @@
    "reaktion": {
     "start": 10.33,
     "1h": -1.69,
-    "seit": 10.07,
+    "seit": 8.62,
     "1d": 8.45
    }
   },
@@ -28565,7 +29043,7 @@
     "start": 324.05,
     "1h": 0.02,
     "1d": 0.91,
-    "seit": 1.48
+    "seit": 1.28
    }
   },
   {
@@ -28599,7 +29077,7 @@
     "start": 324.05,
     "1h": 0.02,
     "1d": 0.91,
-    "seit": 1.48
+    "seit": 1.28
    }
   },
   {
@@ -28630,7 +29108,7 @@
     "start": 325.25,
     "1h": -0.39,
     "1d": 0.44,
-    "seit": 1.1
+    "seit": 0.9
    }
   },
   {
@@ -28664,7 +29142,7 @@
     "start": 325.25,
     "1h": -0.39,
     "1d": 0.44,
-    "seit": 1.1
+    "seit": 0.9
    }
   },
   {
@@ -28697,7 +29175,7 @@
     "start": 325.25,
     "1h": -0.39,
     "1d": 0.44,
-    "seit": 1.1
+    "seit": 0.9
    }
   },
   {
@@ -28731,7 +29209,7 @@
     "start": 325.25,
     "1h": -0.39,
     "1d": 0.44,
-    "seit": 1.1
+    "seit": 0.9
    }
   },
   {
@@ -28765,7 +29243,7 @@
     "start": 325.25,
     "1h": -0.39,
     "1d": 0.44,
-    "seit": 1.1
+    "seit": 0.9
    }
   },
   {
@@ -28799,7 +29277,7 @@
     "start": 325.25,
     "1h": -0.39,
     "1d": 0.44,
-    "seit": 1.1
+    "seit": 0.9
    }
   },
   {
@@ -28833,7 +29311,7 @@
     "start": 327.63,
     "1h": -0.91,
     "1d": -0.35,
-    "seit": 0.37
+    "seit": 0.17
    }
   },
   {
@@ -28868,7 +29346,7 @@
     "start": 327.63,
     "1h": -0.91,
     "1d": -0.35,
-    "seit": 0.37
+    "seit": 0.17
    }
   },
   {
@@ -28901,7 +29379,7 @@
    "reaktion": {
     "start": 29.775,
     "1h": -1.06,
-    "seit": 11.59,
+    "seit": 10.34,
     "1d": 8.95
    }
   },
@@ -28935,7 +29413,7 @@
    "reaktion": {
     "start": 10.685,
     "1h": -3.93,
-    "seit": 6.41,
+    "seit": 5.01,
     "1d": 5.38
    }
   },
@@ -28969,7 +29447,7 @@
    "reaktion": {
     "start": 8.75,
     "1h": -1.43,
-    "seit": 8.23,
+    "seit": 7.2,
     "1d": 7.2
    }
   },
@@ -29003,7 +29481,7 @@
     "start": 327.63,
     "1h": -0.91,
     "1d": -0.35,
-    "seit": 0.37
+    "seit": 0.17
    }
   },
   {
@@ -29038,7 +29516,7 @@
     "start": 327.63,
     "1h": -0.91,
     "1d": -0.35,
-    "seit": 0.37
+    "seit": 0.17
    }
   },
   {
@@ -29073,7 +29551,7 @@
     "start": 327.63,
     "1h": -0.91,
     "1d": -0.35,
-    "seit": 0.37
+    "seit": 0.17
    }
   },
   {
@@ -29107,7 +29585,7 @@
     "start": 327.63,
     "1h": -0.53,
     "1d": -0.35,
-    "seit": 0.37
+    "seit": 0.17
    }
   },
   {
@@ -29140,7 +29618,7 @@
    "reaktion": {
     "start": 29.775,
     "1h": -0.42,
-    "seit": 11.59,
+    "seit": 10.34,
     "1d": 8.95
    }
   },
@@ -29174,7 +29652,7 @@
     "start": 327.63,
     "1h": -0.48,
     "1d": -0.35,
-    "seit": 0.37
+    "seit": 0.17
    }
   },
   {
@@ -29208,7 +29686,7 @@
    "reaktion": {
     "start": 8.75,
     "1h": 1.02,
-    "seit": 8.23,
+    "seit": 7.2,
     "1d": 7.2
    }
   },
@@ -29242,7 +29720,7 @@
     "start": 327.63,
     "1h": -0.48,
     "1d": -0.35,
-    "seit": 0.37
+    "seit": 0.17
    }
   },
   {
@@ -29276,7 +29754,7 @@
     "start": 327.63,
     "1h": -1.09,
     "1d": -0.35,
-    "seit": 0.37
+    "seit": 0.17
    }
   },
   {
@@ -29307,7 +29785,7 @@
     "start": 327.63,
     "1h": -0.73,
     "1d": -0.35,
-    "seit": 0.37
+    "seit": 0.17
    }
   },
   {
@@ -29340,7 +29818,7 @@
     "start": 327.63,
     "1h": -0.73,
     "1d": -0.35,
-    "seit": 0.37
+    "seit": 0.17
    }
   },
   {
@@ -29374,7 +29852,7 @@
     "start": 327.63,
     "1h": -0.73,
     "1d": -0.35,
-    "seit": 0.37
+    "seit": 0.17
    }
   },
   {
@@ -29409,7 +29887,7 @@
     "start": 29.775,
     "1h": 0.7,
     "1d": 8.95,
-    "seit": 11.59
+    "seit": 10.34
    }
   },
   {
@@ -29445,7 +29923,7 @@
     "start": 8.75,
     "1h": 2.41,
     "1d": 7.2,
-    "seit": 8.23
+    "seit": 7.2
    }
   },
   {
@@ -29479,7 +29957,7 @@
     "start": 10.685,
     "1h": 0.09,
     "1d": 5.38,
-    "seit": 6.41
+    "seit": 5.01
    }
   },
   {
@@ -29512,7 +29990,7 @@
     "start": 327.63,
     "1h": -0.73,
     "1d": -0.35,
-    "seit": 0.37
+    "seit": 0.17
    }
   },
   {
@@ -29542,7 +30020,7 @@
    "reaktion": {
     "start": 29.775,
     "1h": 0.7,
-    "seit": 11.59,
+    "seit": 10.34,
     "1d": 8.95
    }
   },
@@ -29577,7 +30055,7 @@
    "reaktion": {
     "start": 29.775,
     "1h": 0.7,
-    "seit": 11.59,
+    "seit": 10.34,
     "1d": 8.95
    }
   },
@@ -29612,7 +30090,7 @@
    "reaktion": {
     "start": 10.685,
     "1h": 0.09,
-    "seit": 6.41,
+    "seit": 5.01,
     "1d": 5.38
    }
   },
@@ -29647,7 +30125,7 @@
    "reaktion": {
     "start": 8.75,
     "1h": 2.41,
-    "seit": 8.23,
+    "seit": 7.2,
     "1d": 7.2
    }
   },
@@ -29681,7 +30159,7 @@
     "start": 327.63,
     "1h": -0.73,
     "1d": -0.35,
-    "seit": 0.37
+    "seit": 0.17
    }
   },
   {
@@ -29715,7 +30193,7 @@
    "reaktion": {
     "start": 33.17,
     "1h": -0.42,
-    "seit": 0.24,
+    "seit": -0.6,
     "1d": 2.89
    }
   },
@@ -29749,7 +30227,7 @@
     "start": 327.63,
     "1h": -0.73,
     "1d": -0.35,
-    "seit": 0.37
+    "seit": 0.17
    }
   },
   {
@@ -29783,7 +30261,7 @@
     "start": 327.63,
     "1h": -0.73,
     "1d": -0.35,
-    "seit": 0.37
+    "seit": 0.17
    }
   },
   {
@@ -29817,7 +30295,7 @@
     "start": 327.63,
     "1h": -0.73,
     "1d": -0.35,
-    "seit": 0.37
+    "seit": 0.17
    }
   },
   {
@@ -29850,7 +30328,7 @@
     "start": 327.63,
     "1h": -0.73,
     "1d": -0.35,
-    "seit": 0.37
+    "seit": 0.17
    }
   },
   {
@@ -29885,7 +30363,7 @@
     "start": 8.75,
     "1h": 2.41,
     "1d": 7.2,
-    "seit": 8.23
+    "seit": 7.2
    }
   },
   {
@@ -29918,7 +30396,7 @@
     "start": 327.63,
     "1h": -0.73,
     "1d": -0.35,
-    "seit": 0.37
+    "seit": 0.17
    }
   },
   {
@@ -29952,7 +30430,7 @@
    "reaktion": {
     "start": 29.775,
     "1h": 0.7,
-    "seit": 11.59,
+    "seit": 10.34,
     "1d": 8.95
    }
   },
@@ -29989,7 +30467,7 @@
     "start": 327.63,
     "1h": -0.73,
     "1d": -0.35,
-    "seit": 0.37
+    "seit": 0.17
    }
   },
   {
@@ -30023,7 +30501,7 @@
    "reaktion": {
     "start": 8.75,
     "1h": 2.41,
-    "seit": 8.23,
+    "seit": 7.2,
     "1d": 7.2
    }
   },
@@ -30057,7 +30535,7 @@
    "reaktion": {
     "start": 8.75,
     "1h": 2.41,
-    "seit": 8.23,
+    "seit": 7.2,
     "1d": 7.2
    }
   },
@@ -30092,7 +30570,7 @@
    "reaktion": {
     "start": 8.75,
     "1h": 2.41,
-    "seit": 8.23,
+    "seit": 7.2,
     "1d": 7.2
    }
   },
@@ -30125,7 +30603,7 @@
    "reaktion": {
     "start": 8.75,
     "1h": 2.41,
-    "seit": 8.23,
+    "seit": 7.2,
     "1d": 7.2
    }
   },
@@ -30160,7 +30638,7 @@
     "start": 8.75,
     "1h": 2.41,
     "1d": 7.2,
-    "seit": 8.23
+    "seit": 7.2
    }
   },
   {
@@ -30192,7 +30670,7 @@
    "reaktion": {
     "start": 33.17,
     "1h": -0.42,
-    "seit": 0.24,
+    "seit": -0.6,
     "1d": 2.89
    }
   },
@@ -30227,7 +30705,7 @@
     "start": 8.75,
     "1h": 2.41,
     "1d": 7.2,
-    "seit": 8.23
+    "seit": 7.2
    }
   },
   {
@@ -30262,7 +30740,7 @@
    "reaktion": {
     "start": 33.17,
     "1h": -0.42,
-    "seit": 0.24,
+    "seit": -0.6,
     "1d": 2.89
    }
   },
@@ -30297,7 +30775,7 @@
     "start": 8.75,
     "1h": 2.41,
     "1d": 6.63,
-    "seit": 8.23
+    "seit": 7.2
    }
   },
   {
@@ -30332,7 +30810,7 @@
     "start": 327.63,
     "1h": -0.73,
     "1d": -0.35,
-    "seit": 0.37
+    "seit": 0.17
    }
   },
   {
@@ -30364,7 +30842,7 @@
    "reaktion": {
     "start": 10.685,
     "1h": 0.09,
-    "seit": 6.41,
+    "seit": 5.01,
     "1d": 5.38
    }
   },
@@ -30399,7 +30877,7 @@
     "start": 327.63,
     "1h": -0.73,
     "1d": -0.35,
-    "seit": 0.37
+    "seit": 0.17
    }
   },
   {
@@ -30434,7 +30912,7 @@
     "start": 327.63,
     "1h": -0.73,
     "1d": -0.35,
-    "seit": 0.37
+    "seit": 0.17
    }
   },
   {
@@ -30468,7 +30946,7 @@
    "reaktion": {
     "start": 29.775,
     "1h": 0.7,
-    "seit": 11.59,
+    "seit": 10.34,
     "1d": 8.95
    }
   },
@@ -30502,7 +30980,7 @@
    "reaktion": {
     "start": 10.685,
     "1h": 0.09,
-    "seit": 6.41,
+    "seit": 5.01,
     "1d": 5.38
    }
   },
@@ -30536,7 +31014,7 @@
     "start": 8.75,
     "1h": 2.41,
     "1d": 6.63,
-    "seit": 8.23
+    "seit": 7.2
    }
   },
   {
@@ -30570,7 +31048,7 @@
     "start": 327.63,
     "1h": -0.73,
     "1d": -0.35,
-    "seit": 0.37
+    "seit": 0.17
    }
   },
   {
@@ -30604,7 +31082,7 @@
    "reaktion": {
     "start": 29.775,
     "1h": 0.7,
-    "seit": 11.59,
+    "seit": 10.34,
     "1d": 8.95
    }
   },
@@ -30639,7 +31117,7 @@
     "start": 327.63,
     "1h": -0.73,
     "1d": -0.35,
-    "seit": 0.37
+    "seit": 0.17
    }
   },
   {
@@ -30673,7 +31151,7 @@
     "start": 327.63,
     "1h": -0.73,
     "1d": -0.35,
-    "seit": 0.37
+    "seit": 0.17
    }
   },
   {
@@ -30709,7 +31187,7 @@
     "start": 327.63,
     "1h": -0.73,
     "1d": -0.35,
-    "seit": 0.37
+    "seit": 0.17
    }
   },
   {
@@ -30742,7 +31220,7 @@
    "reaktion": {
     "start": 29.775,
     "1h": 0.7,
-    "seit": 11.59,
+    "seit": 10.34,
     "1d": 8.95
    }
   },
@@ -30775,7 +31253,7 @@
    "reaktion": {
     "start": 29.775,
     "1h": 0.7,
-    "seit": 11.59,
+    "seit": 10.34,
     "1d": 8.95
    }
   },
@@ -30809,7 +31287,7 @@
    "reaktion": {
     "start": 10.685,
     "1h": 0.09,
-    "seit": 6.41,
+    "seit": 5.01,
     "1d": 5.38
    }
   },
@@ -30843,7 +31321,7 @@
    "reaktion": {
     "start": 29.775,
     "1h": 0.7,
-    "seit": 11.59,
+    "seit": 10.34,
     "1d": 8.95
    }
   },
@@ -30880,7 +31358,41 @@
     "start": 327.63,
     "1h": -0.73,
     "1d": -0.35,
-    "seit": 0.37
+    "seit": 0.17
+   }
+  },
+  {
+   "key": "dcf582b717aff3:AAPL",
+   "ticker": "AAPL",
+   "titel": "Apple Aktie: Citigroup erwartet robuste iPhone-Nachfrage",
+   "titel_original": "Apple Aktie: Citigroup erwartet robuste iPhone-Nachfrage",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNXhkVXJ3LWJUaUdIMzRxSml4djJ2ajlwN3VGcnRWTzBTdkVpZEg2dGpQSUgtU3pXVXJMZmctV3hUUDJPcU9KRUwwS0JWT0x1aFFCRmZaSnRhN2hKVWs1YnBmaFF0bVJ6eTVXeTlYZDVYU21LUDZvMGtsZHRDaklEMlRpb2VrbGpDeEFEWENZMmkwTms?oc=5",
+   "quelle": "Finanztrends",
+   "zeit": "2026-12-16T09:13:06Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "china",
+    "iphone"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Citigroup erwartet eine solide Nachfrage nach dem iPhone. Die Einschätzung stammt von einem Analysehaus.",
+   "wirkung": "Positive Nachfrageerwartungen können die Stimmung stützen, da das iPhone der wichtigste Umsatzbringer ist. Analystenschätzungen sind jedoch oft schon eingepreist und keine Garantie.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    2.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T20:42:53Z",
+   "reaktion": {
+    "start": 327.63,
+    "1h": -0.73,
+    "1d": -0.35,
+    "seit": 0.17
    }
   },
   {
@@ -30914,8 +31426,44 @@
    "reaktion": {
     "start": 10.685,
     "1h": 0.09,
-    "seit": 6.41,
+    "seit": 5.01,
     "1d": 5.38
+   }
+  },
+  {
+   "key": "7d8ceafba576aa:AAPL",
+   "ticker": "AAPL",
+   "titel": "TSMC wählt Texas für neues Chipwerk im Wert von 22,6 Mrd. US-Dollar",
+   "titel_original": "TSMC Picks Texas for New $22.6 Billion U.S. Chip Plant",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNTI4QUVQZmZYUHc5YmdHbnpwVlc0VzlWM0FJMXpGMXlJUnVtb253ekEya21xbmZReWEtMFpBdlN1OXpHM2dXeEcwandSMDBrVUo4SEJrSjFjckJDTG1wLXRTRzc3aU5rcXgxWUdmdExBWENKTXRyV0xLV3dBUXd6bzZPbnV1VExJdC14Z0xRMWJXSk0?oc=5",
+   "quelle": "The Information",
+   "zeit": "2026-12-16T09:04:00Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "apple-intelligence",
+    "mac",
+    "tsmc",
+    "zoelle"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 3,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "TSMC hat Texas als Standort für eine neue Chipfabrik mit 22,6 Milliarden US-Dollar Investition gewählt. Das stärkt die US-Fertigungskapazität eines Hauptlieferanten.",
+   "wirkung": "Apple bezieht seine A- und M-Chips von TSMC, daher könnte eine breitere US-Fertigung die Lieferkette robuster machen und Zollrisiken mindern. Der Effekt auf den Kurs ist mittelfristig und eher indirekt.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T20:42:53Z",
+   "reaktion": {
+    "start": 327.63,
+    "1h": -0.73,
+    "1d": -0.35,
+    "seit": 0.17
    }
   },
   {
@@ -30950,7 +31498,72 @@
     "start": 8.75,
     "1h": 2.41,
     "1d": 6.63,
-    "seit": 8.23
+    "seit": 7.2
+   }
+  },
+  {
+   "key": "f072f86f8e6d78:AAPL",
+   "ticker": "AAPL",
+   "titel": "Nun offiziell: TSMC baut zweiten Fabrikcampus in den USA",
+   "titel_original": "Nun offiziell: TSMC baut zweiten Fabrikcampus in den USA",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQkVOTC1Wa1B6MUYzUWFzUnQ5MzRpenlCNllaOWhWVDlQTEExaUIxSlM1UGNVWnJ4YjJmZHczN2VUc3RFSkdhbG16Q2tneXNDaVl6b3JzVGtTOW5UZWlSRVYwZWpIZ0NvRjNIemcxRTFIaDRPSmdVOUU0WjRIYzFJamxVVXdTT1ZuazZFdkxNTGEzeUVTdnBiUUM4TVIyYjl6eHJ2NXN5UTY3MTQ?oc=5",
+   "quelle": "ComputerBase",
+   "zeit": "2026-12-16T08:45:00Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "tsmc",
+    "zoelle"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "TSMC hat offiziell bestätigt, einen zweiten Fabrikcampus in den USA zu errichten. Die Meldung bestätigt eine bereits bekannte Planung.",
+   "wirkung": "Die Bestätigung stärkt die Erwartung einer diversifizierten Chipversorgung für Apple. Da die Nachricht weitgehend bekannt ist, dürfte der Kurseffekt gering bleiben.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    0.5
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T20:42:53Z",
+   "reaktion": {
+    "start": 327.63,
+    "1h": -0.73,
+    "1d": -0.35,
+    "seit": 0.17
+   }
+  },
+  {
+   "key": "fb6bf59608a2f9:AAPL",
+   "ticker": "AAPL",
+   "titel": "Apple-Aktie: Lohnt sich der Einstieg im Monat Dezember?",
+   "titel_original": "Apple-Aktie: Lohnt sich der Einstieg im Monat Dezember?",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMjg5SXhBbkdPV1hpaVg0TFlTVnlHM3M1Qm5FSTdpX2ZKV0JhbHE3SmZyQmFRcGJ6VW5XOTFqSEJ6YmJzVURlN3JPZHlfOEhTOXhveWVKdTRiazVZclhVVVpZMXlrMHVQZXA1UG1sTTlpaVJTLUYxMG9lZnNZcENqQkVUMlhWcFRza251ZGxhWDhpYVdqZ0hjcWI4WVfSAaIBQVVfeXFMTVlmYjVuT04xS3pINmVkNjJHME93dVo4V09PZGx0eTRMRW1yVHd0aGVmODlSeTY2RFFkQnhGT0ZvTkxJWFpPYXdlZXFEUlFMb1FDV1BBSXJ4eHItTEIyR3hFVmV2TDJnYUx0NGVzZm80Yjh5aUNMcWl6WncxcmxrSFNfZ0l3SkNmX1RLLVNieXNGR2NiLUYxYS1JVkZlZGs3akZR?oc=5",
+   "quelle": "boerse.de",
+   "zeit": "2026-12-16T08:41:00Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Ein Ratgeberartikel fragt, ob sich der Einstieg in die Apple-Aktie im Dezember lohnt. Er enthält keine neuen Unternehmensinformationen.",
+   "wirkung": "Der Artikel ist allgemeiner Natur und hat kaum eigenen Kursbezug. Er spiegelt höchstens die Stimmung einzelner Anleger wider.",
+   "sicherheit": 0.8,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T20:42:53Z",
+   "reaktion": {
+    "start": 327.63,
+    "1h": -0.73,
+    "1d": -0.35,
+    "seit": 0.17
    }
   },
   {
@@ -30984,7 +31597,41 @@
     "start": 29.775,
     "1h": 0.7,
     "1d": 8.95,
-    "seit": 11.59
+    "seit": 10.34
+   }
+  },
+  {
+   "key": "636d472ebfd530:AAPL",
+   "ticker": "AAPL",
+   "titel": "Nach Ansiedlung bei Foxconn: Chinas Shanghai Zhihe will mit „0,01 mm Montage-KI“ nach Südkorea",
+   "titel_original": "After Landing Foxconn, China’s Shanghai Zhihe Eyes South Korea With ‘0.01 mm Assembly AI’",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5yS3p0aW1JWmlOMVJRNGVQREdMRUVXclFLWmNGMi1TM1RKNm1BZkRQS1Y2VGdocWI4TmtEc3Y1aHFmY0xUSTdpSDdSRGJBb1oya21Bd2hYSW4zLUs2TXc?oc=5",
+   "quelle": "뉴스톱",
+   "zeit": "2026-12-16T08:35:00Z",
+   "via": "foxconn",
+   "via_name": "Foxconn",
+   "knoten": [
+    "china",
+    "foxconn"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "langfristig",
+   "kategorie": "Konkurrenz",
+   "zusammenfassung": "Das chinesische Unternehmen Shanghai Zhihe, das sich bei Foxconn angesiedelt hat, plant den Markteintritt in Südkorea mit einer KI-gestützten Montagetechnik. Die Meldung betrifft vor allem einen Dritten.",
+   "wirkung": "Foxconn ist ein wichtiger Montagepartner von Apple, eine Technologieverbesserung dort könnte langfristig die Fertigungseffizienz erhöhen. Der direkte Kurseinfluss ist aber gering und unsicher.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    0.5
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T20:42:53Z",
+   "reaktion": {
+    "start": 327.63,
+    "1h": -0.73,
+    "1d": -0.35,
+    "seit": 0.17
    }
   },
   {
@@ -31017,7 +31664,7 @@
     "start": 29.775,
     "1h": 0.7,
     "1d": 8.95,
-    "seit": 11.59
+    "seit": 10.34
    }
   },
   {
@@ -31051,7 +31698,7 @@
     "start": 8.75,
     "1h": 2.41,
     "1d": 6.63,
-    "seit": 8.23
+    "seit": 7.2
    }
   },
   {
@@ -31084,7 +31731,38 @@
     "start": 8.75,
     "1h": 2.41,
     "1d": 6.63,
-    "seit": 8.23
+    "seit": 7.2
+   }
+  },
+  {
+   "key": "2af1212c7454df:AAPL",
+   "ticker": "AAPL",
+   "titel": "Apple-Optionen bleiben gelassen: Iron Condor setzt auf die Sonderrolle",
+   "titel_original": "Apple-Optionen bleiben gelassen: Iron Condor setzt auf die Sonderrolle",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbU16b3RucTMzT3haV3JTQ2luVlBFYkJyRFh5aS0xV3ZtVkZMZko1NDhUQlBKcU9VazBwYm5QZ2NfN0daMG5kUGltUTFHTi1zSnhaWHpOcEV2c0tlZG9ULW9mVHNJSkdxdGxNdlBhUTVNRU50Q0lLWHM3VWpjVllxSk5SS1E0Qm5US3dvV0VIVDFkNVo0OTlsXw?oc=5",
+   "quelle": "aktien.news",
+   "zeit": "2026-12-16T08:20:27Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Ein Optionsstrategie-Artikel beschreibt eine Iron-Condor-Position auf Apple-Optionen, die auf geringe Schwankungen setzt. Er analysiert Optionsmarktdaten.",
+   "wirkung": "Solche Strategien deuten auf erwartete Seitwärtsbewegung hin, liefern aber kein Signal für die Richtung des Kurses. Die Aussagekraft für den Aktienkurs ist gering.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T20:42:53Z",
+   "reaktion": {
+    "start": 327.63,
+    "1h": -0.73,
+    "1d": -0.35,
+    "seit": 0.17
    }
   },
   {
@@ -31118,7 +31796,40 @@
     "start": 29.775,
     "1h": 0.7,
     "1d": 8.95,
-    "seit": 11.59
+    "seit": 10.34
+   }
+  },
+  {
+   "key": "2a6d1f7cfdf025:AAPL",
+   "ticker": "AAPL",
+   "titel": "TSMC Aktie: Goldman bleibt beim Kauf und legt nach",
+   "titel_original": "TSMC Aktie: Goldman bleibt beim Kauf und legt nach",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQLUdrbm04MmhPWkVnM0tVVXFBX3pMNE1kdnFsWTVQY3pRSFJyS0FfRGZWTXlFWEVYdXVwdmpZdy0tRm5EYXJIQktlcGdmV1oyZ2tMVWo4WVlLV1ZpcmI0NGl3OWFPcS1VWEQxb3pObVNoYmRlMFpxNE1LakxIMXp1SWNNZ3NKQQ?oc=5",
+   "quelle": "Finanztrends",
+   "zeit": "2026-12-16T07:59:05Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "tsmc"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Goldman Sachs bekräftigt die Kaufempfehlung für TSMC und erhöht offenbar das Kursziel. Die Einschätzung betrifft den Zulieferer, nicht Apple selbst.",
+   "wirkung": "Eine positive Bewertung des wichtigen Chipzulieferers kann indirekt die Erwartungen an die Lieferkette stützen. Der Einfluss auf Apple selbst ist begrenzt und indirekt.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T20:42:53Z",
+   "reaktion": {
+    "start": 327.63,
+    "1h": -0.73,
+    "1d": -0.35,
+    "seit": 0.17
    }
   },
   {
@@ -31151,7 +31862,7 @@
     "start": 29.775,
     "1h": 0.7,
     "1d": 8.28,
-    "seit": 11.59
+    "seit": 10.34
    }
   },
   {
@@ -31184,7 +31895,7 @@
     "start": 29.775,
     "1h": 0.7,
     "1d": 8.28,
-    "seit": 11.59
+    "seit": 10.34
    }
   },
   {
@@ -31217,7 +31928,7 @@
     "start": 10.685,
     "1h": 0.09,
     "1d": 5.38,
-    "seit": 6.41
+    "seit": 5.01
    }
   },
   {
@@ -31250,7 +31961,7 @@
     "start": 8.75,
     "1h": 2.41,
     "1d": 6.63,
-    "seit": 8.23
+    "seit": 7.2
    }
   },
   {
@@ -31284,7 +31995,7 @@
     "start": 10.685,
     "1h": 0.09,
     "1d": 4.87,
-    "seit": 6.41
+    "seit": 5.01
    }
   },
   {
@@ -31318,7 +32029,7 @@
     "start": 8.75,
     "1h": 2.41,
     "1d": 6.63,
-    "seit": 8.23
+    "seit": 7.2
    }
   },
   {
@@ -31352,7 +32063,7 @@
     "start": 10.685,
     "1h": 0.09,
     "1d": 5.38,
-    "seit": 6.41
+    "seit": 5.01
    }
   },
   {
@@ -31386,7 +32097,7 @@
     "start": 29.775,
     "1h": 0.7,
     "1d": 8.28,
-    "seit": 11.59
+    "seit": 10.34
    }
   },
   {
@@ -31420,7 +32131,7 @@
     "start": 8.75,
     "1h": 2.41,
     "1d": 6.63,
-    "seit": 8.23
+    "seit": 7.2
    }
   },
   {
@@ -31453,7 +32164,7 @@
     "start": 10.685,
     "1h": 0.09,
     "1d": 5.38,
-    "seit": 6.41
+    "seit": 5.01
    }
   },
   {
@@ -31487,7 +32198,7 @@
     "start": 29.775,
     "1h": 0.7,
     "1d": 8.28,
-    "seit": 11.59
+    "seit": 10.34
    }
   },
   {
@@ -31520,7 +32231,7 @@
     "start": 10.685,
     "1h": 0.09,
     "1d": 5.38,
-    "seit": 6.41
+    "seit": 5.01
    }
   },
   {
@@ -31554,7 +32265,7 @@
     "start": 29.775,
     "1h": 0.7,
     "1d": 8.28,
-    "seit": 11.59
+    "seit": 10.34
    }
   },
   {
@@ -31587,7 +32298,7 @@
     "start": 8.75,
     "1h": 2.41,
     "1d": 6.63,
-    "seit": 8.23
+    "seit": 7.2
    }
   },
   {
@@ -31622,7 +32333,7 @@
     "start": 29.775,
     "1h": 0.7,
     "1d": 8.28,
-    "seit": 11.59
+    "seit": 10.34
    }
   },
   {
@@ -31657,7 +32368,7 @@
     "start": 10.685,
     "1h": 0.09,
     "1d": 4.87,
-    "seit": 6.41
+    "seit": 5.01
    }
   },
   {
@@ -31690,7 +32401,7 @@
     "start": 8.75,
     "1h": 2.41,
     "1d": 6.63,
-    "seit": 8.23
+    "seit": 7.2
    }
   },
   {
@@ -31723,7 +32434,7 @@
     "start": 8.75,
     "1h": 2.41,
     "1d": 6.63,
-    "seit": 8.23
+    "seit": 7.2
    }
   },
   {
@@ -31758,7 +32469,7 @@
     "start": 10.685,
     "1h": 0.09,
     "1d": 5.38,
-    "seit": 6.41
+    "seit": 5.01
    }
   },
   {
@@ -31791,7 +32502,7 @@
     "start": 29.775,
     "1h": 0.7,
     "1d": 8.28,
-    "seit": 11.59
+    "seit": 10.34
    }
   },
   {
@@ -31826,7 +32537,7 @@
     "start": 10.685,
     "1h": 0.09,
     "1d": 5.38,
-    "seit": 6.41
+    "seit": 5.01
    }
   },
   {
@@ -31861,7 +32572,7 @@
     "start": 29.775,
     "1h": 0.7,
     "1d": 8.28,
-    "seit": 11.59
+    "seit": 10.34
    }
   },
   {
@@ -31896,7 +32607,7 @@
     "start": 8.75,
     "1h": 2.41,
     "1d": 6.63,
-    "seit": 8.23
+    "seit": 7.2
    }
   },
   {
@@ -31929,7 +32640,7 @@
     "start": 10.685,
     "1h": 0.09,
     "1d": 5.38,
-    "seit": 6.41
+    "seit": 5.01
    }
   },
   {
@@ -31964,7 +32675,7 @@
     "start": 8.75,
     "1h": 2.41,
     "1d": 6.63,
-    "seit": 8.23
+    "seit": 7.2
    }
   },
   {
@@ -31999,7 +32710,7 @@
    "reaktion": {
     "start": 33.17,
     "1h": -0.42,
-    "seit": 0.24,
+    "seit": -0.6,
     "1d": 2.89
    }
   },
@@ -32033,7 +32744,7 @@
     "start": 29.775,
     "1h": 0.7,
     "1d": 8.28,
-    "seit": 11.59
+    "seit": 10.34
    }
   },
   {
@@ -32066,7 +32777,7 @@
     "start": 8.75,
     "1h": 2.41,
     "1d": 6.63,
-    "seit": 8.23
+    "seit": 7.2
    }
   },
   {
@@ -32100,7 +32811,7 @@
     "start": 10.685,
     "1h": 0.09,
     "1d": 5.38,
-    "seit": 6.41
+    "seit": 5.01
    }
   },
   {
@@ -32133,7 +32844,7 @@
     "start": 8.75,
     "1h": 2.41,
     "1d": 6.63,
-    "seit": 8.23
+    "seit": 7.2
    }
   },
   {
@@ -32166,7 +32877,7 @@
     "start": 29.775,
     "1h": 0.7,
     "1d": 8.28,
-    "seit": 11.59
+    "seit": 10.34
    }
   },
   {
@@ -32200,7 +32911,7 @@
     "start": 29.775,
     "1h": 0.7,
     "1d": 8.28,
-    "seit": 11.59
+    "seit": 10.34
    }
   },
   {
@@ -32234,7 +32945,7 @@
     "start": 8.75,
     "1h": 2.41,
     "1d": 6.63,
-    "seit": 8.23
+    "seit": 7.2
    }
   },
   {
@@ -32268,7 +32979,7 @@
     "start": 10.685,
     "1h": 0.09,
     "1d": 4.87,
-    "seit": 6.41
+    "seit": 5.01
    }
   },
   {
@@ -32301,7 +33012,7 @@
     "start": 30.01,
     "1h": -0.08,
     "1d": -0.13,
-    "seit": 10.71
+    "seit": 9.48
    }
   },
   {
@@ -32335,7 +33046,7 @@
     "start": 10.575,
     "1h": 1.13,
     "1d": -0.8,
-    "seit": 7.52
+    "seit": 6.1
    }
   },
   {
@@ -32368,7 +33079,7 @@
     "start": 10.575,
     "1h": 1.13,
     "1d": -0.8,
-    "seit": 7.52
+    "seit": 6.1
    }
   },
   {
@@ -32403,7 +33114,7 @@
     "start": 33.2714,
     "1h": -0.73,
     "1d": -2.08,
-    "seit": -0.06
+    "seit": -0.91
    }
   },
   {
@@ -32438,7 +33149,7 @@
     "start": 10.428,
     "1h": 2.56,
     "1d": -0.22,
-    "seit": 9.03
+    "seit": 7.59
    }
   },
   {
@@ -32473,7 +33184,7 @@
     "start": 29.78,
     "1h": 0.69,
     "1d": 0.13,
-    "seit": 11.57
+    "seit": 10.33
    }
   },
   {
@@ -32508,7 +33219,7 @@
     "start": 8.64,
     "1h": 3.72,
     "1d": 2.17,
-    "seit": 9.61
+    "seit": 8.56
    }
   },
   {
@@ -32542,7 +33253,7 @@
     "start": 33.22,
     "1h": -0.15,
     "1d": -1.32,
-    "seit": 0.09
+    "seit": -0.75
    }
   },
   {
@@ -32575,7 +33286,7 @@
     "start": 29.95,
     "1h": 0.2,
     "1d": -0.6,
-    "seit": 10.93
+    "seit": 9.7
    }
   },
   {
@@ -32609,7 +33320,7 @@
     "start": 8.699,
     "1h": 0.7,
     "1d": 1.51,
-    "seit": 8.86
+    "seit": 7.83
    }
   },
   {
@@ -32643,7 +33354,7 @@
     "start": 29.7699,
     "1h": 0.13,
     "1d": 0.0,
-    "seit": 11.61
+    "seit": 10.36
    }
   },
   {
@@ -32677,7 +33388,7 @@
     "start": 10.43,
     "1h": 1.39,
     "1d": 0.0,
-    "seit": 9.01
+    "seit": 7.57
    }
   },
   {
@@ -32710,7 +33421,7 @@
     "start": 10.425,
     "1h": 1.44,
     "1d": 0.05,
-    "seit": 9.06
+    "seit": 7.63
    }
   },
   {
@@ -32744,7 +33455,7 @@
     "start": 8.7068,
     "1h": -0.4,
     "1d": 1.7,
-    "seit": 8.77
+    "seit": 7.73
    }
   },
   {
@@ -32777,7 +33488,7 @@
     "start": 29.71,
     "1h": 0.24,
     "1d": 0.4,
-    "seit": 11.83
+    "seit": 10.59
    }
   },
   {
@@ -32814,7 +33525,7 @@
     "start": 10.4101,
     "1h": 0.17,
     "1d": -0.05,
-    "seit": 9.22
+    "seit": 7.78
    }
   },
   {
@@ -32850,7 +33561,7 @@
     "start": 29.71,
     "1h": 0.24,
     "1d": 0.4,
-    "seit": 11.83
+    "seit": 10.59
    }
   },
   {
@@ -32886,7 +33597,7 @@
     "start": 8.735,
     "1h": -1.09,
     "1d": 1.49,
-    "seit": 8.41
+    "seit": 7.38
    }
   },
   {
@@ -32920,7 +33631,7 @@
     "start": 10.42,
     "1h": 0.2,
     "1d": -1.44,
-    "seit": 9.12
+    "seit": 7.68
    }
   },
   {
@@ -32955,7 +33666,7 @@
     "start": 30.06,
     "1h": -0.5,
     "1d": -2.23,
-    "seit": 10.53
+    "seit": 9.3
    }
   },
   {
@@ -32989,7 +33700,7 @@
     "start": 8.79,
     "1h": -1.42,
     "1d": -0.51,
-    "seit": 7.74
+    "seit": 6.71
    }
   },
   {
@@ -33023,7 +33734,7 @@
     "start": 30.06,
     "1h": -0.5,
     "1d": -2.23,
-    "seit": 10.53
+    "seit": 9.3
    }
   },
   {
@@ -33057,7 +33768,7 @@
     "start": 8.845,
     "1h": -1.56,
     "1d": -2.49,
-    "seit": 7.07
+    "seit": 6.05
    }
   },
   {
@@ -33090,7 +33801,7 @@
     "start": 10.345,
     "1h": 0.77,
     "1d": -1.39,
-    "seit": 9.91
+    "seit": 8.46
    }
   },
   {
@@ -33123,7 +33834,7 @@
     "start": 10.345,
     "1h": 0.77,
     "1d": -1.39,
-    "seit": 9.91
+    "seit": 8.46
    }
   },
   {
@@ -33158,7 +33869,7 @@
     "start": 30.16,
     "1h": -1.49,
     "1d": -2.85,
-    "seit": 10.16
+    "seit": 8.94
    }
   },
   {
@@ -33191,7 +33902,7 @@
     "start": 10.345,
     "1h": 0.72,
     "1d": -1.31,
-    "seit": 9.91
+    "seit": 8.46
    }
   },
   {
@@ -33224,7 +33935,7 @@
     "start": 8.86,
     "1h": -0.79,
     "1d": -2.88,
-    "seit": 6.88
+    "seit": 5.87
    }
   },
   {
@@ -33258,7 +33969,7 @@
     "start": 10.385,
     "1h": 0.14,
     "1d": -1.25,
-    "seit": 9.48
+    "seit": 8.04
    }
   },
   {
@@ -33291,7 +34002,7 @@
     "start": 8.89,
     "1h": -0.84,
     "1d": -2.87,
-    "seit": 6.52
+    "seit": 5.51
    }
   },
   {
@@ -33325,7 +34036,7 @@
     "start": 10.385,
     "1h": 0.14,
     "1d": -1.25,
-    "seit": 9.48
+    "seit": 8.04
    }
   },
   {
@@ -33359,7 +34070,7 @@
     "start": 30.12,
     "1h": -0.5,
     "1d": -2.74,
-    "seit": 10.31
+    "seit": 9.08
    }
   },
   {
@@ -33392,7 +34103,7 @@
     "start": 10.295,
     "1h": 0.49,
     "1d": -1.36,
-    "seit": 10.44
+    "seit": 8.98
    }
   },
   {
@@ -33425,7 +34136,7 @@
     "start": 10.295,
     "1h": 0.49,
     "1d": -1.36,
-    "seit": 10.44
+    "seit": 8.98
    }
   },
   {
@@ -33462,7 +34173,7 @@
     "start": 8.5781,
     "1h": 5.33,
     "1d": 3.04,
-    "seit": 10.4
+    "seit": 9.35
    }
   },
   {
@@ -33497,7 +34208,7 @@
     "start": 8.615,
     "1h": -0.43,
     "1d": 4.02,
-    "seit": 9.92
+    "seit": 8.88
    }
   },
   {
@@ -33533,7 +34244,7 @@
     "start": 8.615,
     "1h": 2.26,
     "1d": 4.02,
-    "seit": 9.92
+    "seit": 8.88
    }
   },
   {
@@ -33567,7 +34278,7 @@
     "start": 9.955,
     "1h": 1.7,
     "1d": 7.43,
-    "seit": 14.21
+    "seit": 12.71
    }
   },
   {
@@ -33600,7 +34311,7 @@
     "start": 8.615,
     "1h": 1.8,
     "1d": 4.02,
-    "seit": 9.92
+    "seit": 8.88
    }
   },
   {
@@ -33634,7 +34345,7 @@
     "start": 9.955,
     "1h": 1.7,
     "1d": 7.43,
-    "seit": 14.21
+    "seit": 12.71
    }
   },
   {
@@ -33668,7 +34379,7 @@
     "start": 8.615,
     "1h": 1.8,
     "1d": 4.02,
-    "seit": 9.92
+    "seit": 8.88
    }
   },
   {
@@ -33702,7 +34413,7 @@
     "start": 33.975,
     "1h": -0.13,
     "1d": -2.78,
-    "seit": -2.13
+    "seit": -2.96
    }
   },
   {
@@ -33735,7 +34446,7 @@
     "start": 33.975,
     "1h": -0.13,
     "1d": -2.78,
-    "seit": -2.13
+    "seit": -2.96
    }
   },
   {
@@ -33768,7 +34479,7 @@
     "start": 33.975,
     "1h": -0.13,
     "1d": -2.78,
-    "seit": -2.13
+    "seit": -2.96
    }
   },
   {
@@ -33803,7 +34514,7 @@
     "start": 9.955,
     "1h": 1.7,
     "1d": 7.43,
-    "seit": 14.21
+    "seit": 12.71
    }
   },
   {
@@ -33838,7 +34549,7 @@
     "start": 8.615,
     "1h": 1.8,
     "1d": 4.02,
-    "seit": 9.92
+    "seit": 8.88
    }
   },
   {
@@ -33873,7 +34584,7 @@
     "start": 9.955,
     "1h": 1.7,
     "1d": 7.43,
-    "seit": 14.21
+    "seit": 12.71
    }
   },
   {
@@ -33908,7 +34619,7 @@
     "start": 33.2,
     "1h": 1.42,
     "1d": 1.3,
-    "seit": 0.15
+    "seit": -0.69
    }
   },
   {
@@ -33944,7 +34655,7 @@
     "start": 10.5393,
     "1h": -5.54,
     "1d": -0.61,
-    "seit": 7.88
+    "seit": 6.46
    }
   },
   {
@@ -33978,7 +34689,7 @@
     "start": 10.28,
     "1h": 2.58,
     "1d": -0.92,
-    "seit": 10.6
+    "seit": 9.14
    }
   },
   {
@@ -34014,7 +34725,7 @@
     "start": 35.21,
     "1h": -2.17,
     "1d": -2.17,
-    "seit": -5.57
+    "seit": -6.36
    }
   },
   {
@@ -34052,7 +34763,7 @@
     "start": 36.28,
     "1h": -1.19,
     "1d": -5.06,
-    "seit": -8.35
+    "seit": -9.12
    }
   },
   {
@@ -34088,7 +34799,7 @@
     "start": 37.065,
     "1h": -1.07,
     "1d": -4.33,
-    "seit": -10.29
+    "seit": -11.05
    }
   }
  ]
