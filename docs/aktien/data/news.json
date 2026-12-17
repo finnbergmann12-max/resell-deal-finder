@@ -1,6 +1,435 @@
 {
- "stand": "2026-12-16T22:07:20Z",
+ "stand": "2026-12-17T01:49:39Z",
  "meldungen": [
+  {
+   "key": "980f5fde01150e:NVDA",
+   "ticker": "NVDA",
+   "titel": "US-Halbleiterindex springt um 5,99 % – auch Samsung Electronics und SK Hynix im Plus",
+   "titel_original": "US-Halbleiterindex springt um 5,99 % in die Höhe – Auch Samsung Electronics und SK Hynix im Plus",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1aSXVmYWdzT2c3R0F3OTQ1ZUt1ekxEX3VheXloLXJ5SHE2TVJsSUtRUmNzdER1ZFBDakk1dmtLaHBkTTZhcGFrNG9VTlFZYUh0OGUzeGl6eEVOakRIUXhoWg?oc=5",
+   "quelle": "재경일보",
+   "zeit": "2026-12-17T01:40:39Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "nvidia-datacenter",
+    "samsung",
+    "sk-hynix"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Der US-Halbleiterindex legte um knapp 6 % zu, und auch koreanische Speicherhersteller wie SK Hynix und Samsung stiegen. Die Bewegung zeigt eine starke Sektorstimmung.",
+   "wirkung": "Ein breiter Branchenanstieg kann auf Nvidia abfärben, da Nvidia Teil des Index ist und HBM-Speicher von SK Hynix bezieht. Ein so starker Tagessprung ist jedoch oft kurzlebig und die Ursache ist aus der Meldung nicht erkennbar.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    2.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T01:48:34Z",
+   "reaktion": {
+    "start": 123.28,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "0ead84f09f79ff:NVDA",
+   "ticker": "NVDA",
+   "titel": "US-Halbleiterindex springt um 5,99 % – Samsung Electronics und SK Hynix steigen ebenfalls",
+   "titel_original": "U.S. semiconductor index jumps 5.99%... Samsung Electronics and SK Hynix also rise",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE45ZDRadDAwNHlITTRuS3dnVEFneTV0eEt4b2tIZk4xR3pwRjJyT09IRFg0UE1FWnlabXRlMkNWWFEzQmNTSFFEUERhUlhYcElEanFOSkV1cTNZaGhxa1RmOTZ3?oc=5",
+   "quelle": "재경일보",
+   "zeit": "2026-12-17T01:40:08Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "nvidia-datacenter",
+    "samsung",
+    "sk-hynix"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Es handelt sich um die englische Fassung derselben Meldung zum starken Anstieg des US-Halbleiterindex und der koreanischen Speicherwerte. Inhaltlich ist es keine neue Information.",
+   "wirkung": "Wie bei der deutschen Fassung kann die Sektorstimmung Nvidia leicht stützen, die Unsicherheit über die Ursache bleibt jedoch groß. Die Meldung ist eine Wiederholung und sollte nicht doppelt gewichtet werden.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    2.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T01:48:34Z",
+   "reaktion": {
+    "start": 123.28,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "fcdc2812056152:AAPL",
+   "ticker": "AAPL",
+   "titel": "TSMC bestätigt neue Fabrik im Wert von 22,6 Milliarden Dollar in Texas",
+   "titel_original": "TSMC bestätigt neue Fabrik im Wert von 22,6 Milliarden Dollar in Texas",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5CWWZFYUU2ODRYVEF5MlhBYnozWHRlam9leXZkQTdaRUJYRjN0aE5xTWdDcWlOdlJmM0FUdmVOcWNGTjVSdUFpM2ItVW5PMzEwSHd6bjNsZ2RoWWRGSXJ5Vjc1dXVMQzhPNktYMFpjakt2OFlMWG04?oc=5",
+   "quelle": "TradingView",
+   "zeit": "2026-12-17T01:37:00Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "apple-services",
+    "iphone",
+    "mac",
+    "tsmc"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "langfristig",
+   "kategorie": "Produktion",
+   "zusammenfassung": "TSMC bestätigt den Bau einer neuen Chipfabrik in Texas mit einem Investitionsvolumen von 22,6 Milliarden Dollar.",
+   "wirkung": "Ein zusätzlicher US-Standort von TSMC, der Apple-Chips fertigen könnte, stärkt die Lieferkette in den USA und verringert Abhängigkeit von Taiwan. Wirkung auf den Kurs ist indirekt und erst langfristig spürbar.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T01:48:22Z",
+   "reaktion": {
+    "start": 326.57,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "fcdc2812056152:NVDA",
+   "ticker": "NVDA",
+   "titel": "TSMC bestätigt neue Fabrik im Wert von 22,6 Milliarden Dollar in Texas",
+   "titel_original": "TSMC bestätigt neue Fabrik im Wert von 22,6 Milliarden Dollar in Texas",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5CWWZFYUU2ODRYVEF5MlhBYnozWHRlam9leXZkQTdaRUJYRjN0aE5xTWdDcWlOdlJmM0FUdmVOcWNGTjVSdUFpM2ItVW5PMzEwSHd6bjNsZ2RoWWRGSXJ5Vjc1dXVMQzhPNktYMFpjakt2OFlMWG04?oc=5",
+   "quelle": "TradingView",
+   "zeit": "2026-12-17T01:37:00Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "nvidia-datacenter",
+    "tsmc"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 3,
+   "zeitraum": "langfristig",
+   "kategorie": "Produktion",
+   "zusammenfassung": "TSMC bestätigt den Bau einer neuen Fabrik in Texas mit einem Investitionsvolumen von 22,6 Milliarden Dollar. Die Fabrik soll Kapazität für Halbleiter in den USA aufbauen.",
+   "wirkung": "Da TSMC alle Nvidia-GPUs fertigt, kann zusätzliche US-Kapazität die Versorgung langfristig absichern und die Abhängigkeit von Taiwan verringern. Der Effekt tritt aber erst in Jahren ein und ist für den Kurs kurzfristig gering.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T01:48:34Z",
+   "reaktion": {
+    "start": 123.28,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "a1a46af297e9cb:NVDA",
+   "ticker": "NVDA",
+   "titel": "Trump gibt Amazon und Microsoft Erlaubnis zur Unterzeichnung des \"historischen\" KI-Abkommens des Weißen Hauses",
+   "titel_original": "‘I have Agreed to Allow’: Amazon, Microsoft Get Trump’s Nod to Sign ‘Historic’ White House Super Intelligence Accord",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWFgwRURwNkR4YjYxdU1oX0lTcnN3MXJkbGI5OTdfRXpJOVh4LVFWSUFpQUlKUWRPVTR3UnY2VHAxOHhTRnBvdmVDdFA2RTJUUUVYVFVRQnEwdXdLb0JTdEVnRk4taU1EVHZnMmhzY2JtaXVnLTRpZnFuR3ZqZnlHSGFjanFmT3VDUHJrQmNB?oc=5",
+   "quelle": "Benzinga",
+   "zeit": "2026-12-17T01:35:32Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "amazon",
+    "ki-boom",
+    "microsoft"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Politik",
+   "zusammenfassung": "Amazon und Microsoft dürfen dem freiwilligen KI-Sicherheitsabkommen des Weißen Hauses beitreten. Die Teilnahme ist laut Meldung politisch gewollt.",
+   "wirkung": "Ein freiwilliges Sicherheitsabkommen hat kaum direkte finanzielle Folgen. Mögliche Nebeneffekte sind eine stabilere Regulierungslage für KI-Investitionen, von denen auch Nvidia als Lieferant profitieren könnte.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T01:48:34Z",
+   "reaktion": {
+    "start": 123.28,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "a8b4bbfa3113ab:NVDA",
+   "ticker": "NVDA",
+   "titel": "Trump erlaubt Amazon und Microsoft den Beitritt zum KI-Abkommen des Weißen Hauses",
+   "titel_original": "Trump Allows Amazon and Microsoft to Join White House AI Accord",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPaHpmcXZvRVVHNlV1Vnp6dVpScTVRN1dGR05RYWZuVEgxcjVNdVdmNjZzRG5uampFM1dRWEhaX3F5ZVcyYkFtQVZaZm9WUmlGY09GeEJfUWNhRGpYRGFJdGYxWFA5dUR5SjczaTdxUXhWdXk3Uy14RkQ5MS1QVHZZYjZFRlB0SElGUnNWTWdn?oc=5",
+   "quelle": "Unite.AI",
+   "zeit": "2026-12-17T01:35:02Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "amazon",
+    "ki-boom",
+    "microsoft"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Politik",
+   "zusammenfassung": "Amazon und Microsoft erhalten die Erlaubnis, dem KI-Abkommen des Weißen Hauses beizutreten. Es geht um eine freiwillige Vereinbarung zur KI-Sicherheit.",
+   "wirkung": "Die Meldung ist eine Dopplung der Abkommensnachricht. Für Nvidia ist der Effekt gering, da Regulierungsklarheit KI-Investitionen eher unterstützt, ohne direkten Umsatzeffekt.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T01:48:34Z",
+   "reaktion": {
+    "start": 123.28,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "a05a1748cbe895:NVDA",
+   "ticker": "NVDA",
+   "titel": "Microsoft tritt KI-Sicherheitsabkommen des Weißen Hauses bei",
+   "titel_original": "Microsoft joins White House AI safety accord",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSWVTRWYyNVNNMTZFLUJkMmI3VjlNa0RuX2tnRG5NSWN5eDNzNElXSDdWWk5FUXBBYXE3eUVzdEowMmlyMUpxaDRxeHc2VVc0dDF3Q3RYeFJJaHVNYlE4OWpVc3Qwdk1RM2U5OFJsUzRDVTNfdk1nbm1ieXJoQ3hpRl9fQTRSRGVhQkVPUFFMT293UDg?oc=5",
+   "quelle": "Breakingthenews.net",
+   "zeit": "2026-12-17T01:26:00Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "ki-boom",
+    "microsoft",
+    "nvidia-datacenter"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Politik",
+   "zusammenfassung": "Microsoft schließt sich dem freiwilligen KI-Sicherheitsabkommen des Weißen Hauses an. Die Meldung betrifft einen der größten Nvidia-GPU-Kunden.",
+   "wirkung": "Der Beitritt des großen Kunden Microsoft ändert an den Bestellungen bei Nvidia wenig. Er kann aber das Vertrauen in den weiteren KI-Ausbau stärken, was die Nachfrage nach Rechenzentrum-GPUs indirekt stützt.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T01:48:34Z",
+   "reaktion": {
+    "start": 123.28,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "5b8ca9c927e504:NVDA",
+   "ticker": "NVDA",
+   "titel": "Microsoft und Amazon treten Trumps freiwilligem KI-Sicherheitspakt bei",
+   "titel_original": "Microsoft and Amazon join Trump's voluntary AI safety pact",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB4WEl5MWhzWWFwckRDMERfSDFGelgtNWJXbzNBQ3diSDlhSGtRRkcyRmtWZXdFbWhKRi1kaS1OR0xUNzBkeW4yUUZjTmxYWjgtSzRGakxaRG9PaUxhZmRCZkxudFFZNjV3WWlESmN0OHhRWmdVN2fSAXtBVV95cUxPSjJWOGpPdXQyc2NwY2RuSVVqbnlZYkNqVTZSS2hWeGpsVE82NENmVnJRc05CTU5sb1V5X3hCZlZoMzB0LVVCckRiU2w4VExFYlNBclZVTVBRNTA3LXlnV0FrYmZnQWowZkljWGRsWG90RmswYkJ3aTZJejg?oc=5",
+   "quelle": "CNBC",
+   "zeit": "2026-12-17T01:22:00Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "amazon",
+    "ki-boom",
+    "microsoft",
+    "nvidia-datacenter"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Politik",
+   "zusammenfassung": "Microsoft und Amazon schließen sich dem freiwilligen KI-Sicherheitspakt von Präsident Trump an. Beide sind große Kunden von Nvidia.",
+   "wirkung": "Die Teilnahme der beiden großen Cloud-Anbieter signalisiert politische Rückendeckung für den KI-Ausbau. Für Nvidia ist das ein leicht positiver Rahmen, aber ohne unmittelbaren Auftragseffekt.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T01:48:34Z",
+   "reaktion": {
+    "start": 123.28,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "371d83e913852f:AAPL",
+   "ticker": "AAPL",
+   "titel": "iPhone-18-Käufer haben ein Problem mit dem 8. Januar bei Apple",
+   "titel_original": "iPhone 18 shoppers have a Jan. 8 problem with Apple",
+   "link": "https://www.thestreet.com/retail/iphone-18-shoppers-have-a-jan-8-problem-with-apple?.tsrc=rss",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-17T01:03:00Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "apple-services",
+    "iphone"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "Laut Yahoo Finance fallen die Rückgabefristen für iPhone-18-Käufer ungünstig aus, wenn sie erst kaufen und später tauschen wollen. Nur mit einer Ausnahme gilt die Frist bis zum 8. Januar.",
+   "wirkung": "Die Meldung betrifft das Kundenverhalten rund um den Verkauf des iPhone 18 und kann die Nachfrage kurzfristig leicht dämpfen. Die Auswirkung auf den Kurs dürfte gering bleiben.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -1.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T01:48:22Z",
+   "reaktion": {
+    "start": 326.57,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "6e7e543f504ddb:AAPL",
+   "ticker": "AAPL",
+   "titel": "Falls KI-Finanzierung stockt, könnte TSMCs CoWoS-Auslastung auf 70 % fallen, Institutionelle schätzen EPS-Risiko von bis zu 16,6 %",
+   "titel_original": "If AI Fundraising Stalls, TSMC's CoWoS Utilization Could Fall to 70%, with Institutional Investors Estimating EPS Downside of as Much as 16.6%",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9feGtoVTByWWdaZkN5bWk4ampWY1NrUXdodF9FZUVSb1Z6UGxyUHdVQld5bklldG5GbUVTX25SWFNJeXg5UC1vNGdJSDQzTlRkTHFKS2ctYi1EZVlkU0hBUFhWU09mQWU3R3k5NnZ2OTRYbzV5YXc?oc=5",
+   "quelle": "BigGo Finance",
+   "zeit": "2026-12-17T00:55:00Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "iphone",
+    "mac",
+    "tsmc"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 3,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "Eine Analyse warnt, dass bei einem Stocken der KI-Finanzierung die Auslastung der TSMC-Verpackungstechnik CoWoS auf 70 % sinken könnte. Institutionelle Investoren sehen darin ein EPS-Abwärtsrisiko von bis zu 16,6 %.",
+   "wirkung": "Ein Rückgang bei TSMC würde die Chipverfügbarkeit und Margen der Lieferkette belasten, was auch Apple betreffen kann. Es handelt sich um ein Szenario mit unsicherer Eintrittswahrscheinlichkeit.",
+   "sicherheit": 0.45,
+   "erwartung": [
+    -3.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T01:48:22Z",
+   "reaktion": {
+    "start": 326.57,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "f64fdd8496d92e:AAPL",
+   "ticker": "AAPL",
+   "titel": "Lokale Politiker, Gesetzgeber und Tech-Manager reagieren auf TSMCs Pläne im Brazos County",
+   "titel_original": "Local leaders, lawmakers and tech executives react to TSMC’s Brazos County plans",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNb1BzUmRtUzdvUzVWYVdnYVAzS2txZWdhZ2Z1dll0Q0RDOEl3WHJEdTJCYXNCX29XMEh1OWpRRDlNR2pfWDRqdk1YMFhhUXpyT2gwRkdxbDhza04yRTVPZHFxMFl6TGljVHI2cmxPQkVWYUVZb3NnX2dPbE5RRS1aZXZ0bko2V0ZRamJuSGpILWNrZS1mVXpMV3huV01UbHdfTkdNOWdDbw?oc=5",
+   "quelle": "KBTX News 3",
+   "zeit": "2026-12-17T00:52:00Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "tsmc"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 1,
+   "zeitraum": "langfristig",
+   "kategorie": "Politik",
+   "zusammenfassung": "Lokale Verantwortliche und Tech-Vertreter äußern sich zu den Plänen von TSMC im Brazos County in Texas.",
+   "wirkung": "Die Reaktionen sind Teil der Standortplanung für TSMCs US-Fabriken. Auf den Apple-Kurs hat das nur sehr mittelbaren Einfluss.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T01:48:22Z",
+   "reaktion": {
+    "start": 326.57,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "87624586d97b89:AAPL",
+   "ticker": "AAPL",
+   "titel": "TSMC-ADR steigt 5 %, Nachtsession-Rally von 935 Punkten, taiwanesischer Indexfuture über 37.000",
+   "titel_original": "TSMC ADR Surges 5%, Driving Night-Session Rally of 935 Points as Taiwan Index Futures Break 37,000 Level",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBpVzB3bW1CVGdpWFRBZ0RHcHgxNmgyQk9uS2xCZnc2M0dpZ3h4dFN3UlhqaWpjTHFXSUpjSGI0N3U5bnBibnc5SEZDRkNjNU9rWllDMkdFbEk3ZEhDb1pXRFpSYXN5SHZBOHJxdmMtd0lXRDVZTVE?oc=5",
+   "quelle": "BigGo Finance",
+   "zeit": "2026-12-17T00:05:00Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "iphone",
+    "mac",
+    "tsmc"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Der TSMC-ADR steigt in der Nachtsession um 5 %, der taiwanesische Index-Future überschreitet 37.000 Punkte.",
+   "wirkung": "Die Stärke bei TSMC spiegelt eine positive Stimmung für Halbleiterwerte und kann auf Apple kurzfristig ausstrahlen. Die Wirkung ist aber stark marktabhängig und kurzlebig.",
+   "sicherheit": 0.55,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T01:48:22Z",
+   "reaktion": {
+    "start": 326.57,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "37145d3af7eaa3:IONQ",
+   "ticker": "IONQ",
+   "titel": "Trump plant Exportbeschränkungen für Quantentechnik – IonQ-CEO bezeichnet F&E bereits als \"nationales Gut\"",
+   "titel_original": "Trump Plans Export Curbs on Quantum Tech. IonQ’s CEO Already Calls Its R&D “a National Asset”",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdU1VWUQ4NnVVLW5wc0tGQkppRkNjRFk3VWRyeXRrWnBQbE5NU3VBVWNBTlByV1Y2aUJaNHA5bk1iSnNaTk1OQ1FBWUE4ckVNd0hLQW9CcFNFRDRtLTlQQWtHMzZsaE1JUjVpelpDZ05uTU9mVWtySWU3T09YUnJkbXFYZmNxV1JHUnRINWVCVUxRVHBLNENSUEVOdTdoRGxSeTVtQmcyMURvZzdxZHdzTE1IU3lUZw?oc=5",
+   "quelle": "TIKR.com",
+   "zeit": "2026-12-16T22:11:26Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "ionen-fallen",
+    "quanten-thema",
+    "staatsfoerderung"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 4,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Politik",
+   "zusammenfassung": "Die US-Regierung soll Exportbeschränkungen für Quantentechnologie planen. IonQs CEO hat die Forschung des Unternehmens bereits als nationales Gut bezeichnet.",
+   "wirkung": "Exportbeschränkungen können den internationalen Absatz erschweren, stärken aber gleichzeitig die Rolle von IonQ als heimischer Anbieter und könnten staatliche Förderung begünstigen. Die konkreten Maßnahmen sind unklar, der Nettoeffekt daher ungewiss.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -3.0,
+    4.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T01:48:54Z",
+   "reaktion": {
+    "start": 29.97,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
   {
    "key": "a395aa27cf8351:NVDA",
    "ticker": "NVDA",
@@ -31,7 +460,8 @@
    "gefunden": "2026-12-16T22:06:21Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -63,7 +493,8 @@
    "gefunden": "2026-12-16T22:06:21Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -98,7 +529,8 @@
    "gefunden": "2026-12-16T22:06:09Z",
    "reaktion": {
     "start": 326.57,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -131,7 +563,8 @@
    "gefunden": "2026-12-16T22:06:21Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -166,7 +599,8 @@
    "gefunden": "2026-12-16T22:06:31Z",
    "reaktion": {
     "start": 93.4,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -200,7 +634,8 @@
    "gefunden": "2026-12-16T22:06:09Z",
    "reaktion": {
     "start": 326.57,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -232,7 +667,8 @@
    "gefunden": "2026-12-16T22:06:21Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -264,7 +700,8 @@
    "gefunden": "2026-12-16T21:36:41Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -297,7 +734,8 @@
    "gefunden": "2026-12-16T22:06:21Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -329,7 +767,8 @@
    "gefunden": "2026-12-16T21:46:25Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -362,7 +801,8 @@
    "gefunden": "2026-12-16T21:36:13Z",
    "reaktion": {
     "start": 326.57,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -395,7 +835,8 @@
    "gefunden": "2026-12-16T21:36:41Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -427,7 +868,8 @@
    "gefunden": "2026-12-16T22:06:09Z",
    "reaktion": {
     "start": 326.57,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -458,7 +900,8 @@
    "gefunden": "2026-12-16T21:30:43Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -491,7 +934,8 @@
    "gefunden": "2026-12-16T21:30:16Z",
    "reaktion": {
     "start": 326.57,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -524,7 +968,8 @@
    "gefunden": "2026-12-16T21:30:43Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -555,7 +1000,8 @@
    "gefunden": "2026-12-16T22:06:31Z",
    "reaktion": {
     "start": 93.4,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -584,7 +1030,8 @@
    "gefunden": "2026-12-16T21:30:43Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -615,7 +1062,8 @@
    "gefunden": "2026-12-16T21:36:41Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -646,7 +1094,8 @@
    "gefunden": "2026-12-16T22:06:21Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -678,7 +1127,8 @@
    "gefunden": "2026-12-16T21:30:16Z",
    "reaktion": {
     "start": 326.57,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -710,7 +1160,8 @@
    "gefunden": "2026-12-16T21:30:43Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -743,7 +1194,8 @@
    "gefunden": "2026-12-16T21:46:25Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -776,7 +1228,8 @@
    "gefunden": "2026-12-16T21:30:43Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -808,7 +1261,8 @@
    "gefunden": "2026-12-16T21:45:57Z",
    "reaktion": {
     "start": 326.57,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -840,7 +1294,8 @@
    "gefunden": "2026-12-16T21:46:25Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -869,7 +1324,8 @@
    "gefunden": "2026-12-16T21:36:41Z",
    "reaktion": {
     "start": 123.28,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -900,7 +1356,8 @@
    "gefunden": "2026-12-16T21:32:27Z",
    "reaktion": {
     "start": 93.4,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -934,7 +1391,8 @@
    "gefunden": "2026-12-16T21:32:27Z",
    "reaktion": {
     "start": 93.4,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -4528,6 +4986,72 @@
    }
   },
   {
+   "key": "9c5047274320e7:QBTS",
+   "ticker": "QBTS",
+   "titel": "QBTS: QuantumCT vereinbart Kauf von D-Waves erstem Gate-Modell-Quantencomputer",
+   "titel_original": "QBTS: QuantumCT agrees to buy D-Wave's first gate-model quantum...",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMkpEcFJiNUUyVlNQVU5sNVNDMHhIdDhsanpFUmJ3WDFTME5VV3U0cGc4dWEzbnNIblQtSXRldEpTY0pHdDZMUnFxQ3lzTE1GbVdZZ29QdXdqNUhBeVBVbHFLS2x3ZE82SkJCMFdrSm90WXQwOU5maHVjVGJGZlRvQ2diREMtcXh2VGFpRE0xbnR3bVBRTWNORHpXbXQ0NTlVbVVaUUFuUHE?oc=5",
+   "quelle": "Quantisnow",
+   "zeit": "2026-12-16T12:09:12Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "annealing",
+    "dwave-gate",
+    "quanten-thema"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 3,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Auftrag",
+   "zusammenfassung": "Der Quantencomputing-Anbieter QuantumCT will laut Meldung D-Waves ersten Gate-Modell-Quantencomputer kaufen. Das wäre ein erster Verkauf aus dem neuen Gate-Modell-Geschäft.",
+   "wirkung": "Ein Verkauf im Gate-Modell-Bereich stützt die Glaubwürdigkeit der Diversifizierung weg vom Annealing und kann positiv wirken. Der Umsatzbeitrag dürfte aber zunächst klein sein, und Details zu Preis und Lieferzeit fehlen, daher bleibt die Einschätzung unsicher.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    1.0,
+    4.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T01:49:03Z",
+   "reaktion": {
+    "start": 8.75,
+    "1h": 2.41,
+    "seit": -0.69
+   }
+  },
+  {
+   "key": "228fd62a2f2f0d:QBTS",
+   "ticker": "QBTS",
+   "titel": "D-Wave Quantum-Aktie: Keine weiteren Fragen!",
+   "titel_original": "D-Wave Quantum-Aktie: Keine weiteren Fragen!",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSDdnSnhMNFpyaEU4T3E0SW9kQnFSTWhBTmU4dHN1SzZRZ2ktZ3N6TTNWb25XMjhKUFVnZS1vSGEwTHdwaUFCMllFOExkNU5jcUFKUHpiSXlSSnVvVWZjRTh1THBjNml2VS1vaVFTWi0tZG5EQ0Q0Q2pfSGlIczBTZ213?oc=5",
+   "quelle": "Finanztrends",
+   "zeit": "2026-12-16T12:05:47Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "quanten-thema"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Ein Finanzblog kommentiert die D-Wave-Aktie mit einer knappen Meinungsäußerung ohne neue Fakten. Der genaue Inhalt ist aus dem Titel nicht ersichtlich.",
+   "wirkung": "Meinungsbeiträge dieser Art haben meist nur geringe Kurswirkung. Ohne neue Zahlen oder Ereignisse ist kein belastbarer Effekt zu erwarten.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -1.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T01:49:03Z",
+   "reaktion": {
+    "start": 8.75,
+    "1h": 2.41,
+    "seit": -0.69
+   }
+  },
+  {
    "key": "090453c04ef1b3:MP",
    "ticker": "MP",
    "titel": "Warum MP Materials (NYSE:MP) im NYSE Composite fiel, als Seltenerdaktien schwächelten",
@@ -4826,6 +5350,39 @@
    }
   },
   {
+   "key": "9e8ba296731391:IONQ",
+   "ticker": "IONQ",
+   "titel": "IBM treibt Quantencomputing voran",
+   "titel_original": "IBM Pushes Quantum Computing | The Wall Street Journal - newspaper",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcWgzMWJnNG16WjhldGhGQnBVTzhSQWtGWjBYZlFjYl9zX0ZRNHgtVTBGQjhDOXV5RUFjQ3FNMDAxdmFsUGpZN1BxUEJ0NmZ0RDBtS2FWbDFzV3NNbld6U2dTTlpOb0d2TmlsWUhvMGZvdXhUQkx3NnZtYjR6R05maEVuYVk5UlRPVEVieklLMHNCU0N6aUlMS09n?oc=5",
+   "quelle": "Magzter",
+   "zeit": "2026-12-16T09:53:55Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm",
+    "quanten-thema"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Konkurrenz",
+   "zusammenfassung": "Ein Bericht beschreibt IBMs Vorstoß im Quantencomputing. IBM ist ein direkter Wettbewerber von IonQ auf dem Quantenmarkt.",
+   "wirkung": "Stärkere Konkurrenz durch IBM kann IonQs Marktanteil unter Druck setzen, gleichzeitig bestätigt der Fortschritt eines großen Konzerns das Marktinteresse am Quantencomputing. Der Effekt auf den Kurs ist voraussichtlich gering und schwer abzuschätzen.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -1.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T01:48:54Z",
+   "reaktion": {
+    "start": 29.775,
+    "1h": 0.7,
+    "seit": 0.65
+   }
+  },
+  {
    "key": "bec52b7c5ecb82:RGTI",
    "ticker": "RGTI",
    "titel": "Rigetti Computing (RGTI) steigt um 7,1 % – was sich nach dem Quanten-Förderdeal geändert hat",
@@ -4891,7 +5448,212 @@
    "reaktion": {
     "start": 33.17,
     "1h": -0.42,
-    "seit": -1.96
+    "seit": -1.96,
+    "1d": null
+   }
+  },
+  {
+   "key": "fb251e22260714:MP",
+   "ticker": "MP",
+   "titel": "MP Materials' Q3-Umsatz fast verdreifacht auf 147 Mio. $",
+   "titel_original": "MP Materials’ Q3 revenue nearly tripled to $147...",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQX2dsdlpya3JEQXVQZHhJRlNjSVFNQlhqZXNDRnI2YjlzbWdhQ25tR2dFNDdnVkVrQTdxbTZCZlRITGZLSjZ5dERZaDA1TkdFc1EyTTJjYmtaT0t2RlYtN3JseXFSLWtpQVVlQ2FxMVVtblVOOXhsWXE5X1NtTVRYd2xDQWdIa0Jh?oc=5",
+   "quelle": "Pluang",
+   "zeit": "2026-12-15T19:54:56Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "mp-magnete",
+    "ndpr",
+    "pentagon"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 4,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Zahlen",
+   "zusammenfassung": "MP Materials meldet für das dritte Quartal einen fast verdreifachten Umsatz auf rund 147 Mio. $. Der Anstieg dürfte vor allem durch die Magnetproduktion und Abnahmen des Pentagon getragen sein.",
+   "wirkung": "Starkes Umsatzwachstum ist grundsätzlich positiv, der Kurs hängt aber stark von Margen, Verlusten und dem Hochlauf des 10X-Werks ab. Ob die Zahl die Erwartungen übertraf, ist aus der Meldung nicht sicher ersichtlich. Die Aktie könnte deshalb deutlich, in beide Richtungen, reagieren.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -3.0,
+    6.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T01:49:22Z",
+   "reaktion": {
+    "start": 33.2714,
+    "1h": -0.73,
+    "1d": -2.08,
+    "seit": -2.26
+   }
+  },
+  {
+   "key": "fc18a6f2643a3d:MP",
+   "ticker": "MP",
+   "titel": "Umsatz fast verdreifacht – warum fällt die Aktie noch 65 % unter ihr Hoch?",
+   "titel_original": "MP Materials' Sales Nearly Tripled. Why Is the Stock Still Down 65% From Its High?",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQV2hTNjhJWlplTGVtQUlNRjVEOHl3TU51NWVUSDFSUFdnX3pVMnNFN09jejk3Qk1XQ3o0bkZ6WG5ubVBUNkt2cWxNckZDWmEwYnJES2pkb1c2TE0wS0tpWjdRTXZmSWtDbmFLeENhcXZaWnBKVkZmNm9jUTJ2UTIwcDhCaU1CLUJXamhUejNWY2xjb3NpZzZlWjh0N0NEUG40ejdYanRfbGxvSFJWQlpOWE00aFZQeTBOclY1NTVR?oc=5",
+   "quelle": "The Motley Fool",
+   "zeit": "2026-12-15T19:30:01Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "mp-magnete",
+    "pentagon"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 3,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Ein Artikel verweist auf den nahezu verdreifachten Quartalsumsatz, hebt aber hervor, dass die Aktie seit ihrem Hoch stark gefallen ist. Die Diskrepanz zwischen Umsatzwachstum und Kursentwicklung wird thematisiert.",
+   "wirkung": "Die Meldung bestätigt vor allem die Umsatzzahlen und die schwache Kursentwicklung; neue Informationen mit direkter Kurswirkung enthält sie nicht. Das Vertrauen des Marktes in Margen und Profitabilität bleibt offenbar niedrig.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -2.0,
+    3.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T01:49:22Z",
+   "reaktion": {
+    "start": 33.22,
+    "1h": -0.15,
+    "1d": -1.32,
+    "seit": -2.11
+   }
+  },
+  {
+   "key": "3b5b631c6f0319:MP",
+   "ticker": "MP",
+   "titel": "Kursziel für MP Materials von DA Davidson auf 65 $ angehoben",
+   "titel_original": "MP Materials stock price target raised to $65 by DA Davidson on production outlook",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNQno4NEVBamp2R0lodnkwR09iU1FLY05zbkVLbEd4ZmR1blFHOWlpc1lHU1ZyMWV4azU4eW5LVnphU0twUUFvZ1FvaC14cGhaa24tTXBLV2RMa2pmd3duQy1YSGU5M3hqek0xTmkxNWJXUklwUkNkcmdWN2RFNjhaYzl1czllamdjRUFkb1NIdXJMTW5uX2dyOFgwTERNdl92eUxuMHhKbnNvS21OdmprUDZGZkx5NUR4TjhEblM0LWVaV1BoVWJJeVNFMGJGdFpDU2ZHNGdFSzVrQQ?oc=5",
+   "quelle": "Investing.com Australia",
+   "zeit": "2026-12-15T09:08:04Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "mp-magnete",
+    "ndpr"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Die Analysten von DA Davidson haben ihr Kursziel für MP Materials auf 65 $ erhöht, begründet mit der Produktionsperspektive. Die Anhebung betrifft die Erwartungen an den Hochlauf der Magnetproduktion.",
+   "wirkung": "Kurszielanhebungen wirken meist kurzfristig stützend, besonders wenn sie auf höhere Produktion zielen. Da das Kursziel vermutlich deutlich über dem aktuellen Kurs liegt, ist der Effekt aber wenig verlässlich.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    4.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T01:49:22Z",
+   "reaktion": {
+    "start": 33.975,
+    "1h": -0.13,
+    "1d": -2.78,
+    "seit": -4.28
+   }
+  },
+  {
+   "key": "3c78243e914449:MP",
+   "ticker": "MP",
+   "titel": "Kann MP Materials um 96 % steigen? Oder liegt D.A. Davidson völlig falsch?",
+   "titel_original": "Could MP Materials Actually Climb 96%? Or Is D.A. Davidson Totally Wrong?",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNd2F6SDJrXzZDRlpoOWR2SXBVbzZNV0NkcmdtUEJpckVrSTR2UkhkNm9WN0lZUGs2LUZNdXNqelRVZDZJUC1DMV95NXUwU0dnWXlKZ2tZUEJ2bVZzNUsxM3dtLXhOU2ZsM2NwSDhKMjhMdGNXLVN3bklyRWF1SEVLWFpOYTEzUDFVeV8wQWdjZTBZSzVZQU1CekV1LS1mX1E?oc=5",
+   "quelle": "TIKR.com",
+   "zeit": "2026-12-15T08:00:00Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "mp-magnete"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Ein Beitrag bewertet das Kursziel von D.A. Davidson, das ein Aufwärtspotenzial von rund 96 % impliziert, und hinterfragt die Plausibilität. Es handelt sich um eine Meinungsanalyse ohne neue Unternehmensdaten.",
+   "wirkung": "Die Einordnung ist eher Meinungsbildung als Nachricht; sie kann die Stimmung kurzfristig beeinflussen, ist aber kaum kursbewegend. Die Spannweite der Analystenmeinungen zeigt vor allem Unsicherheit.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -1.0,
+    2.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T01:49:22Z",
+   "reaktion": {
+    "start": 33.975,
+    "1h": -0.13,
+    "1d": -2.78,
+    "seit": -4.28
+   }
+  },
+  {
+   "key": "74b233b7aacd8c:MP",
+   "ticker": "MP",
+   "titel": "MP Materials fällt weiter: Warum Morgan Stanley noch 60 % Potenzial sieht",
+   "titel_original": "MP Materials Keeps Sliding: Why Morgan Stanley Still Sees 60% Upside",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdS1mOERFZWpidEJKUFpqd0s5LVdYaXdZUzhXYUtlQk01a3VSeEM5OW9XNDZleTVUcG5HblNaczRKRExTRElHUkhRRkE3Z1Q5RzlXR2ZsbVFpbkp2d0NRcGZlQnRHb1NJVjNEN2RCeG5CMndfYVdCcWt2R3BEZjdzdXpaV0NpR3BvNGFoUkF3YmJpNFhJS0o0?oc=5",
+   "quelle": "TIKR.com",
+   "zeit": "2026-12-15T08:00:00Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "mp-magnete"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Morgan Stanley sieht trotz anhaltender Kursverluste rund 60 % Aufwärtspotenzial für MP Materials. Die Aktie hat zuletzt weiter nachgegeben.",
+   "wirkung": "Eine positive Einschätzung einer großen Bank kann Käufer anziehen, dürfte den Kurs aber nur begrenzt bewegen, da sie bekannt sein dürfte. Die anhaltende Schwäche zeigt, dass der Markt skeptisch bleibt.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -1.0,
+    2.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T01:49:22Z",
+   "reaktion": {
+    "start": 33.975,
+    "1h": -0.13,
+    "1d": -2.78,
+    "seit": -4.28
+   }
+  },
+  {
+   "key": "7f95c10f028d1f:MP",
+   "ticker": "MP",
+   "titel": "Überrascht vom Rückgang der MP-Materials-Aktie? Was Anleger übersahen",
+   "titel_original": "Surprised By MP Materials' Slide? What Investors Overlooked",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/surprised-mp-materials-slide-investors-171010789.html?.tsrc=rss",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-14T17:10:10Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "mp-magnete",
+    "pentagon",
+    "staatsfoerderung"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Der Artikel stellt fest, dass die Aktie über das letzte Jahr etwa 38 % verloren hat, obwohl staatlich gestützte Deals und positive Analystenziele vorlagen. Er fragt, welche Signale auf eine Lücke zwischen Erwartungen und Geschäftsentwicklung hindeuteten.",
+   "wirkung": "Die Meldung betont die Diskrepanz zwischen Erwartungen und Umsetzung, was das Vertrauen in die Story schwächen kann. Konkrete neue Fakten fehlen, die Wirkung ist daher eher stimmungsbezogen.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -2.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T01:49:22Z",
+   "reaktion": {
+    "start": 33.2,
+    "1h": 1.42,
+    "1d": 1.3,
+    "seit": -2.05
    }
   }
  ]
