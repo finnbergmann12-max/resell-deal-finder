@@ -1,0 +1,40 @@
+name: Takt
+
+# Ersatz-Zeitplan: GitHub hat in diesem Repo bisher keinen einzigen "schedule"-Lauf gestartet.
+# Dieser Workflow läuft gut 5 Stunden, startet in der Zeit Aktien-Radar alle 15 Minuten
+# und Deal-Scan alle 30 Minuten, und startet sich danach selbst neu.
+# Für öffentliche Repos kosten Actions-Minuten nichts.
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "7 */6 * * *"   # falls GitHub den Zeitplan doch noch aufnimmt: Neustart, wenn der Takt abgerissen ist
+
+permissions:
+  actions: write
+  contents: read
+
+concurrency:
+  group: takt
+  cancel-in-progress: false
+
+jobs:
+  takt:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - name: Scans im Takt starten
+        run: |
+          for i in $(seq 0 20); do
+            gh workflow run aktien.yml --ref main || echo "Aktien-Radar konnte nicht gestartet werden"
+            if [ $((i % 2)) -eq 0 ]; then
+              gh workflow run scan.yml --ref main || echo "Deal-Scan konnte nicht gestartet werden"
+            fi
+            [ "$i" -lt 20 ] && sleep 900
+          done
+      - name: Sich selbst neu starten
+        if: always()
+        run: gh workflow run takt.yml --ref main
