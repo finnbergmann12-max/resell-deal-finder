@@ -1,6 +1,73 @@
 {
- "stand": "2026-12-18T03:01:49Z",
+ "stand": "2026-12-18T03:16:53Z",
  "meldungen": [
+  {
+   "key": "9e06bff961768a:NVDA",
+   "ticker": "NVDA",
+   "titel": "Wie lange hält der Boom bei Samsung Electronics und SK Hynix? KB Securities: \"Sorgen vor einem Überangebot 2028 sind verfrüht\"",
+   "titel_original": "How Long Will the Samsung Electronics and SK Hynix Boom Last? KB Securities: “Fears of a 2028 Oversupply Are Premature”",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE84b0pxellyUzM3eVJzdE10cU1HYjVZLTM2dUtPcm5Ld25RRDRzaUJHOUFaM1lJa1A5TjF4Tm9meUJnb1I0N1JORGxhRGpQOC04cnNwdkVTYlA?oc=5",
+   "quelle": "파이낸셜뉴스",
+   "zeit": "2026-12-18T02:55:28Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "ki-boom",
+    "nvidia-datacenter",
+    "samsung",
+    "sk-hynix"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 3,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Ein Analysehaus von KB Securities hält die Befürchtungen eines Speicher-Überangebots ab 2028 für verfrüht. Die Speicherboom-Phase der Zulieferer wird als länger tragfähig eingeschätzt.",
+   "wirkung": "Ein anhaltender HBM-Boom bei SK Hynix stützt die Versorgungssicherheit und die Nachfrage nach KI-Hardware, was für Nvidia positiv ist. Die Einschätzung ist eine Meinung einer einzelnen Analystenstimme und die Speichermärkte sind zyklisch, daher bleibt die Unsicherheit hoch.",
+   "sicherheit": 0.55,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T03:14:31Z",
+   "reaktion": {
+    "start": 137.77,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "ea76146af93c73:NVDA",
+   "ticker": "NVDA",
+   "titel": "Micron \"hätte eine deutlich größere Zahl gebraucht, einen Aktienrückkauf\", sagt Jim Cramer, da die MU-Aktie nach dem Q1-Bericht fällt und NVDA, SNDK, DELL mit sich zieht",
+   "titel_original": "Micron ‘Needed A Much Bigger Number, Buyback’, Jim Cramer Says As MU Stock Slides After Q1 Report And Drags NVDA, SNDK, DELL",
+   "link": "https://stocktwits.com/news-articles/markets/equity/micron-needed-a-much-bigger-number-buyback-jim-cramer-says-as-mu-stock-slides-after-q1-report-and-drags-nvda-sndk-dell/cNddeGGRaPP?.tsrc=rss",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-18T02:44:04Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "ki-boom",
+    "micron",
+    "nvidia-datacenter"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Zahlen",
+   "zusammenfassung": "Micron hat Quartalszahlen veröffentlicht, deren Umsatzprognose für das zweite Quartal nur knapp über den Erwartungen liegt. Die Aktie fiel deutlich, nachdem sie vor dem Bericht stark gestiegen war, und zog auch Nvidia mit nach unten.",
+   "wirkung": "Der Kursrückgang bei Nvidia ist eher eine Stimmungsübertragung aus dem Speichersektor als eine Folge eigener Zahlen. Schwache Reaktionen auf knapp beatende Prognosen können die Erwartungen an den KI-Zyklus dämpfen, dürften bei Nvidia aber nur kurzfristig wirken.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -3.0,
+    -1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T03:14:31Z",
+   "reaktion": {
+    "start": 137.77,
+    "seit": 0.0
+   }
+  },
   {
    "key": "c2c615c628b0ce:NVDA",
    "ticker": "NVDA",
@@ -131,7 +198,8 @@
    "gefunden": "2026-12-18T02:29:09Z",
    "reaktion": {
     "start": 328.73,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -163,7 +231,8 @@
    "gefunden": "2026-12-18T02:29:09Z",
    "reaktion": {
     "start": 328.73,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -195,7 +264,8 @@
    "gefunden": "2026-12-18T02:29:09Z",
    "reaktion": {
     "start": 328.73,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -227,7 +297,8 @@
    "gefunden": "2026-12-18T02:29:09Z",
    "reaktion": {
     "start": 328.73,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -259,7 +330,8 @@
    "gefunden": "2026-12-18T02:29:09Z",
    "reaktion": {
     "start": 328.73,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -290,6 +362,41 @@
    "gefunden": "2026-12-18T02:38:24Z",
    "reaktion": {
     "start": 137.77,
+    "seit": 0.0,
+    "1h": null
+   }
+  },
+  {
+   "key": "efe5e830792fa0:NVDA",
+   "ticker": "NVDA",
+   "titel": "Trump sagt, Howard Lutnick habe sich bei der Nvidia-Anhörung \"sehr gut verteidigt\", Senatoren glauben das aber nicht",
+   "titel_original": "Trump Says Howard Lutnick ‘Defended Himself Very Well’ At Nvidia Hearing, But Senators Aren’t Buying It: ‘Biden Ate Your Homework?’",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/trump-says-howard-lutnick-defended-020403638.html?.tsrc=rss",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-18T02:04:03Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "china",
+    "exportverbot",
+    "nvidia-datacenter"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 4,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Recht",
+   "zusammenfassung": "Bei einer Anhörung wurde Handelsminister Lutnick von beiden Parteien für den Umgang mit einem mutmaßlichen Schmuggel von Nvidia-KI-Chips nach China kritisiert. Das Handelsministerium hatte das Unternehmen Megaspeed erst nach Monaten auf eine schwarze Liste gesetzt.",
+   "wirkung": "Verschärfte Exportkontrollen oder strengere Auflagen für Chips nach China könnten den Zugang zu einem wichtigen Markt einschränken und das Vertrauen in Nvidias Compliance belasten. Ob politische Konsequenzen folgen, ist offen, daher bleibt die Wirkung auf den Kurs unsicher.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -4.0,
+    -1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T03:14:31Z",
+   "reaktion": {
+    "start": 137.77,
+    "1h": null,
     "seit": 0.0
    }
   },
@@ -19689,6 +19796,41 @@
    }
   },
   {
+   "key": "3bb8c0381c88ac:NVDA",
+   "ticker": "NVDA",
+   "titel": "Chinas KI-Giganten wollen Speicherchip-Verträge mit Samsung und SK Hynix verkleinern – The Information",
+   "titel_original": "China's AI Giants Push To Shrink Memory Chip Deals With Samsung, Sk Hynix - The Information",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNUFM3d0YwWkhMMXJZcy02VXB1TjcwRjhUMGhNcG5FMG9PMFRUWkZzaVhaM1VpLTBnTi1EVU5RQWhaTGxtdHpaYmM5OU1XNHRNbHBpRVoxWnBOM09fRmRFUEZzenJNMDlIWVI4OURiTXV0RG9SaktfVmpNTm4xT0ZGWUl3SUluaUdHRU9UN1hFZHR5SXhTU2tZbzJVZHBUOEk5eVAxbWh4T1BQUF9HbG8zdU1IeFc4blJIYS04NmdUTEJlRFdqRWUxV0VNYkZyQnFPdjB2eUNUakFOblBaaUhzcXJ3dWVUdFd2dHBqcmhTbw?oc=5",
+   "quelle": "TradingView",
+   "zeit": "2026-12-17T13:33:25Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "china",
+    "ki-boom",
+    "samsung",
+    "sk-hynix"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "Laut The Information versuchen chinesische KI-Unternehmen, ihre Abnahmeverträge für Speicherchips bei Samsung und SK Hynix zu reduzieren. Das deutet auf geringere Nachfrage aus China hin.",
+   "wirkung": "Sinkende Speicherabnahmen aus China könnten auf die Auslastung und Preise bei SK Hynix drücken, was indirekt die HBM-Versorgung und die Kostenbasis für KI-Hardware berührt. Für Nvidia ist der Effekt wegen des China-Geschäfts und der Lieferkette eher gering bis mittelstark, mit unsicherer Tragweite.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -2.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T03:14:31Z",
+   "reaktion": {
+    "start": 123.06,
+    "1h": 8.65,
+    "seit": 11.95
+   }
+  },
+  {
    "key": "fd91c64b116d65:NVDA",
    "ticker": "NVDA",
    "titel": "Microsoft führt Ausfall des Azure-Speichers auf eigenen Sicherheitsscan zurück",
@@ -24210,6 +24352,38 @@
    ],
    "methode": "ki",
    "gefunden": "2026-12-18T02:59:27Z",
+   "reaktion": {
+    "start": 123.06,
+    "1h": 8.98,
+    "seit": 11.95
+   }
+  },
+  {
+   "key": "066d6796ae1d0b:NVDA",
+   "ticker": "NVDA",
+   "titel": "Der gesamte Verlust der Nvidia-Aktie im Jahr 2026 fiel an einzelnen Tagen an",
+   "titel_original": "All Of Nvidia Stock’s 2026 Loss Came By Day",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUWFTaTBya1E0SlJmNXZ2MXk1NFM1YUR6TFBLdEVkMXB3Mzlxcjg0bkRELXJIenBwZTg4U25udFhhQmdLZkFEdk9UX01OT1p0a2g4RmNMeE4ycUFXTHI2WnI3M05ubWQtdFNyOVZRcGpQTEkyc3B2TUhLWUxGMlhOZnBIeXdLRnpuclpzQ3diMVFiZ2xia05kMEhBejc4LXhLVzV1U3Vn?oc=5",
+   "quelle": "Trefis",
+   "zeit": "2026-12-17T11:29:06Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "nvidia-datacenter"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Eine Auswertung zeigt, dass Nvidias Kursverlust im Jahr 2026 vollständig auf einzelne Handelstage entfiel. Der Artikel beschreibt einen Rückblick ohne neue Information.",
+   "wirkung": "Die Meldung ist eine Rückschau auf bereits bekannte Kursbewegungen und liefert keine neuen Fundamentaldaten. Sie hat daher kaum eigenen Einfluss auf den künftigen Kurs.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T03:14:31Z",
    "reaktion": {
     "start": 123.06,
     "1h": 8.98,
@@ -30061,7 +30235,8 @@
    "reaktion": {
     "start": 326.49,
     "1h": -0.01,
-    "seit": 0.69
+    "seit": 0.69,
+    "1d": null
    }
   },
   {
