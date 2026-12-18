@@ -1,6 +1,107 @@
 {
- "stand": "2026-12-18T06:47:37Z",
+ "stand": "2026-12-18T07:02:36Z",
  "meldungen": [
+  {
+   "key": "79e4a87097e591:NVDA",
+   "ticker": "NVDA",
+   "titel": "Micron prognostiziert länger anhaltende Speicherknappheit durch HBM – grünes Licht für Samsung und SK Hynix",
+   "titel_original": "Micron also forecasts prolonged memory supply crunch driven by HBM… 'Green light' for Samsung Electronics and SK hynix earnings",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1sU3dfaGhSaWo2NW5hUXVhUnlhVkY5ZnFaeU1KX05jUnZwblAtNlUtNlNSVDdYVHlxemRGdnlKSzZLQjhDZFRiUXhYamUwZ1lmYW4yNVlIU2FrUTNaODF4ZG9IMXh5M0JZZmpaaTVnaXE?oc=5",
+   "quelle": "머니투데이",
+   "zeit": "2026-12-18T06:50:00Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "micron",
+    "nvidia-datacenter",
+    "samsung",
+    "sk-hynix"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 3,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "Micron erwartet, dass die Knappheit bei HBM-Speicher länger anhält als bisher gedacht. Davon profitieren die Speicherhersteller SK Hynix und Samsung, deren Zahlen als Nächstes folgen.",
+   "wirkung": "Für Nvidia ist knapper und teurer HBM-Speicher ein Engpass bei der Produktion von KI-GPUs. Ein langer Engpass kann Liefermengen begrenzen, sichert aber gleichzeitig die Preise der Zulieferer. Der Effekt auf Nvidia selbst ist indirekt und eher neutral bis leicht negativ.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -1.0,
+    0.5
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T07:00:02Z",
+   "reaktion": {
+    "start": 137.77,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "16a85f071dfe4a:NVDA",
+   "ticker": "NVDA",
+   "titel": "Megatrend-Folger: Microsoft und Nvidia – OpenAI zeigt, wie viel Potenzial im KI-Megatrend noch steckt",
+   "titel_original": "Megatrend Folger: Microsoft und Nvidia – OpenAI zeigt, wie viel Potenzial noch im KI-Megatrend steckt",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxObXJ5LUNKQUt1ejVKZ1htdEh5Q1ZvQlZkajU1d2g2V2Z5WDV3ZlNBWjVrZENwVzNrX1Rmb19Ua2tjT0FTa2llQm1wWmV5SWNwSzBzVVo1ZlZWbFBSb2lrWW92STRrcnc0d0VSUU1oUHV5dTVoeUFycGtUWEUzU00wdDdsTlJXLXE2cVVqcU5vV0ZpRERpRXp2bUtPSXh3UEMwU1RkcXpySUwzTHl5U21SSTc2RzlvQ1FYN053T2FpV0ZtSXFCXzl3ang5XzQ2THVkZVhGSDlkTkRCTFlvZmNPYS1uTHVReDF3M0E?oc=5",
+   "quelle": "Der Aktionär",
+   "zeit": "2026-12-18T06:49:47Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "ki-boom",
+    "microsoft",
+    "nvidia-datacenter"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Ein Anlegermagazin hebt das Wachstumspotenzial des KI-Trends hervor und nennt Microsoft und Nvidia als Profiteure. Es handelt sich um eine Einschätzung ohne neue Fakten.",
+   "wirkung": "Allgemein positive Stimmung für KI-Werte, die aber bereits bekannt und eingepreist ist. Kursauswirkung auf Nvidia dürfte gering bleiben. Die Meldung ist eher Meinungsmache als Nachricht.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    0.3
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T07:00:02Z",
+   "reaktion": {
+    "start": 137.77,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "16a85f071dfe4a:NBIS",
+   "ticker": "NBIS",
+   "titel": "Megatrend-Folger: Microsoft und Nvidia – OpenAI zeigt, wie viel Potenzial noch im KI-Megatrend steckt",
+   "titel_original": "Megatrend Folger: Microsoft und Nvidia – OpenAI zeigt, wie viel Potenzial noch im KI-Megatrend steckt",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxObXJ5LUNKQUt1ejVKZ1htdEh5Q1ZvQlZkajU1d2g2V2Z5WDV3ZlNBWjVrZENwVzNrX1Rmb19Ua2tjT0FTa2llQm1wWmV5SWNwSzBzVVo1ZlZWbFBSb2lrWW92STRrcnc0d0VSUU1oUHV5dTVoeUFycGtUWEUzU00wdDdsTlJXLXE2cVVqcU5vV0ZpRERpRXp2bUtPSXh3UEMwU1RkcXpySUwzTHl5U21SSTc2RzlvQ1FYN053T2FpV0ZtSXFCXzl3ang5XzQ2THVkZVhGSDlkTkRCTFlvZmNPYS1uTHVReDF3M0E?oc=5",
+   "quelle": "Der Aktionär",
+   "zeit": "2026-12-18T06:49:47Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "NVDA",
+    "ki-boom",
+    "microsoft",
+    "nebius-cloud"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Ein Anlegermagazin beschreibt Microsoft und Nvidia als Profiteure des KI-Megatrends, ausgelöst durch OpenAI-Entwicklungen. Es handelt sich um allgemeine Meinungsbeiträge ohne neue Unternehmensdaten.",
+   "wirkung": "Indirekt positiv für das KI-Umfeld, von dem Nebius über Nvidia-GPUs und Microsoft-Verträge abhängt. Die Meldung ist aber bekannt und enthält keine neue Information, daher nur geringer Kurseinfluss.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T07:00:08Z",
+   "reaktion": {
+    "start": 102.34,
+    "seit": 0.0
+   }
+  },
   {
    "key": "5fb6aba6dab057:NVDA",
    "ticker": "NVDA",
@@ -256,6 +357,71 @@
    }
   },
   {
+   "key": "8128d54cf5c1fa:NVDA",
+   "ticker": "NVDA",
+   "titel": "Microsoft nennt 7 KI-Prioritäten für 2027 und verschiebt den Fokus von Leistungsfähigkeit auf Vertrauen",
+   "titel_original": "Microsoft Unveils 7 AI Priorities for 2027, Shifting from Capability to Trust",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE00WEthU0h6T3doTWh0SU9GdXJrVkNjUEE1MXFTUHA4SDQtdnVZdnNSbk02UktiRERxREZDb0xubC03QmRNc2loajFTUURvVUNRTmpSMGp3X0ZfSzhXVnN0ckdqaw?oc=5",
+   "quelle": "Nation Thailand",
+   "zeit": "2026-12-18T06:09:00Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "ki-boom",
+    "microsoft",
+    "nvidia-datacenter"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "Microsoft kündigt Schwerpunkte für seine KI-Strategie 2027 an, mit Betonung auf Vertrauen und Sicherheit der Modelle. Konkrete Investitionszahlen werden nicht genannt.",
+   "wirkung": "Als großer GPU-Kunde ist Microsoft für Nvidia wichtig, aber die Ankündigung ist strategisch und ohne unmittelbare Auftragswirkung. Der Kurs dürfte kaum reagieren, eine spätere Investitionsaussage könnte relevanter werden.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -0.3,
+    0.3
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T07:00:02Z",
+   "reaktion": {
+    "start": 137.77,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "8128d54cf5c1fa:NBIS",
+   "ticker": "NBIS",
+   "titel": "Microsoft stellt 7 KI-Prioritäten für 2027 vor, Fokus wechselt von Fähigkeit zu Vertrauen",
+   "titel_original": "Microsoft Unveils 7 AI Priorities for 2027, Shifting from Capability to Trust",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE00WEthU0h6T3doTWh0SU9GdXJrVkNjUEE1MXFTUHA4SDQtdnVZdnNSbk02UktiRERxREZDb0xubC03QmRNc2loajFTUURvVUNRTmpSMGp3X0ZfSzhXVnN0ckdqaw?oc=5",
+   "quelle": "Nation Thailand",
+   "zeit": "2026-12-18T06:09:00Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "ki-boom",
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "Microsoft kündigt strategische KI-Schwerpunkte für 2027 an, mit stärkerem Gewicht auf Vertrauen und Sicherheit statt reiner Leistungsfähigkeit. Konkrete Auftrags- oder Investitionszahlen werden nicht genannt.",
+   "wirkung": "Kaum direkte Auswirkung auf Nebius, da kein neuer Vertrag oder Kapazitätsbedarf genannt wird. Mittelbar könnte ein Fokus auf Vertrauen eher Investitionen in Qualitätssicherung als in zusätzliche GPU-Kapazität bedeuten, was unsicher ist.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T07:00:08Z",
+   "reaktion": {
+    "start": 102.34,
+    "seit": 0.0
+   }
+  },
+  {
    "key": "7d3abf034272c9:NVDA",
    "ticker": "NVDA",
    "titel": "Microsoft fordert strengere Regeln für autonome KI-Agenten",
@@ -284,7 +450,8 @@
    "gefunden": "2026-12-18T06:15:05Z",
    "reaktion": {
     "start": 137.77,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -315,7 +482,8 @@
    "gefunden": "2026-12-18T06:15:15Z",
    "reaktion": {
     "start": 33.05,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -346,7 +514,8 @@
    "gefunden": "2026-12-18T06:15:22Z",
    "reaktion": {
     "start": 9.32,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -377,7 +546,8 @@
    "gefunden": "2026-12-18T06:15:28Z",
    "reaktion": {
     "start": 11.25,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -408,7 +578,8 @@
    "gefunden": "2026-12-18T06:30:17Z",
    "reaktion": {
     "start": 9.32,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -439,7 +610,8 @@
    "gefunden": "2026-12-18T06:30:20Z",
    "reaktion": {
     "start": 11.25,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -472,7 +644,8 @@
    "gefunden": "2026-12-18T05:59:58Z",
    "reaktion": {
     "start": 102.34,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -503,7 +676,8 @@
    "gefunden": "2026-12-18T06:15:05Z",
    "reaktion": {
     "start": 137.77,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -536,7 +710,8 @@
    "gefunden": "2026-12-18T05:59:40Z",
    "reaktion": {
     "start": 328.73,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -3713,6 +3888,70 @@
     "start": 137.77,
     "seit": 0.0,
     "1h": null
+   }
+  },
+  {
+   "key": "4d4f78a68a5f0b:NVDA",
+   "ticker": "NVDA",
+   "titel": "Warum Microsoft-Mitarbeiter freiwillige Abfindungsangebote annehmen",
+   "titel_original": "Why Microsoft employees are taking voluntary exit buyouts",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOM1lLZnM1LXR6U3N5V0JSdVlKQXkxMUNnV055SzZiZko0TG9td0MzOTNRVHdINXEwQW0xbDVrZ2dGNDc3ZjJsOXEwcXVYcGVnZjVuT0EySVRqYTI4eVg3NGtuRUhhRVhSTjJpbmg3TTg3VklFV3ZSVy1pdW8zWURteWc0eE5YTlJQVFRpQjJXVXg2WjRya2hGUl8waWFQQQ?oc=5",
+   "quelle": "The Spokesman-Review",
+   "zeit": "2026-12-18T00:45:00Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Management",
+   "zusammenfassung": "Bei Microsoft werden freiwillige Austrittsprogramme genutzt, vermutlich im Rahmen von Kostenmaßnahmen. Details zu Umfang und Bereichen fehlen im Artikel.",
+   "wirkung": "Personalabbau bei Microsoft kann auf Sparsamkeit hindeuten, hat aber keinen direkten Bezug zu Nvidia-Aufträgen. Der Kurseinfluss dürfte gering sein.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    0.2
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T07:00:02Z",
+   "reaktion": {
+    "start": 137.77,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "4d4f78a68a5f0b:NBIS",
+   "ticker": "NBIS",
+   "titel": "Warum Microsoft-Mitarbeiter freiwillige Abfindungsangebote annehmen",
+   "titel_original": "Why Microsoft employees are taking voluntary exit buyouts",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOM1lLZnM1LXR6U3N5V0JSdVlKQXkxMUNnV055SzZiZko0TG9td0MzOTNRVHdINXEwQW0xbDVrZ2dGNDc3ZjJsOXEwcXVYcGVnZjVuT0EySVRqYTI4eVg3NGtuRUhhRVhSTjJpbmg3TTg3VklFV3ZSVy1pdW8zWURteWc0eE5YTlJQVFRpQjJXVXg2WjRya2hGUl8waWFQQQ?oc=5",
+   "quelle": "The Spokesman-Review",
+   "zeit": "2026-12-18T00:45:00Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Management",
+   "zusammenfassung": "Bei Microsoft nehmen Mitarbeiter freiwillige Ausstiegsangebote an. Es geht um interne Personalmaßnahmen, ohne Bezug zu Großaufträgen oder Rechenzentren.",
+   "wirkung": "Für Nebius praktisch ohne Relevanz, solange die Kundenverträge und Rechenzentrumspläne von Microsoft nicht betroffen sind. Ein Personalabbau könnte allenfalls auf Sparkurs hindeuten, was hier spekulativ bleibt.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T07:00:08Z",
+   "reaktion": {
+    "start": 102.34,
+    "1h": null,
+    "seit": 0.0
    }
   },
   {
@@ -26494,6 +26733,39 @@
    }
   },
   {
+   "key": "ebb32b90570f59:AAPL",
+   "ticker": "AAPL",
+   "titel": "Foxconn verschärft Sicherheit nach mutmaßlichem Diebstahl von Nvidia-Chips in Taiwan",
+   "titel_original": "Foxconn tightens security after reported Nvidia chip theft in Taiwan",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQVdER2Z0NGJKTVpMUjBnWExEQ3g0TTVnMzVQRkplOF80cF9rSnpZWTBQTG8wTDAxM3FpWWZha3JHcDdUQ2JHYkZ2dkJ1Zk1jd3pCQzYwSFphaUFqeEhQd0pwZGpDQWIzZ0JnNDQzTG5odThEVGdqX3kzNzI3OHNyQlBkUFczOExaTjF2dWIwYw?oc=5",
+   "quelle": "Traders Union",
+   "zeit": "2026-12-17T12:11:52Z",
+   "via": "foxconn",
+   "via_name": "Foxconn",
+   "knoten": [
+    "foxconn",
+    "iphone"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "Foxconn soll nach einem gemeldeten Diebstahl von Nvidia-Chips in Taiwan seine Sicherheitsmaßnahmen verschärft haben. Der Vorfall betrifft direkt Nvidia, Apple nur indirekt als Kunde des Auftragsfertigers.",
+   "wirkung": "Für Apple dürfte die Meldung kaum Kursrelevanz haben, da der Vorfall Nvidia-Bestände betrifft und Foxconn die Sicherheit erhöht. Ein Risiko wäre nur, falls Produktionsabläufe für iPhones dadurch gestört würden, was aus der Meldung nicht hervorgeht.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T06:59:50Z",
+   "reaktion": {
+    "start": 326.49,
+    "1h": -0.01,
+    "seit": 0.69
+   }
+  },
+  {
    "key": "8036edb79a7fef:NVDA",
    "ticker": "NVDA",
    "titel": "Microsoft-365-Störung klingt nach Login-Fehlern ab",
@@ -29752,6 +30024,38 @@
    }
   },
   {
+   "key": "e931ec930eef77:NVDA",
+   "ticker": "NVDA",
+   "titel": "Anmeldeprobleme: Microsoft meldet erneute Störungen bei Office 365 und Teams",
+   "titel_original": "Anmeldeprobleme: Microsoft meldet erneute Störungen in Office 365 und Teams",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUkVzVGZyOGpTekw5U0NLRVZFdmphVW9aRVRPdlFTQ3dzNmFNVXNHY2h2TDNkY05NV3FQd2ZFMXlqQy1nZDlUSW5jeV8wV213TEhpMWEycjFRWkZTaWVBT0g3TlZqSHFleWdhdTZCb2lVRmJUWXNsV0JhTjE2RGhscmRXUHVSeWVodlp3dXhxM3I2bkFMMXpPVFNDdHBCMGRLZG9FVmtGOHRGcmY4WmFmcF95N3NMUndBa3c?oc=5",
+   "quelle": "Golem.de",
+   "zeit": "2026-12-17T10:34:02Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "Microsoft hat erneut Störungen bei der Anmeldung in Office 365 und Teams gemeldet. Die Ausfälle sind vorübergehend.",
+   "wirkung": "Störungen bei Microsoft-Diensten sind für Nvidia ohne direkte Relevanz. Ein Einfluss auf den Kurs ist unwahrscheinlich.",
+   "sicherheit": 0.9,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T07:00:02Z",
+   "reaktion": {
+    "start": 123.06,
+    "1h": 8.98,
+    "seit": 11.95
+   }
+  },
+  {
    "key": "74a5080d5cdaec:AAPL",
    "ticker": "AAPL",
    "titel": "TSMC-Aktie: Drittes US-Werk in Texas geplant",
@@ -29853,6 +30157,39 @@
     "start": 326.57,
     "1h": 0.18,
     "seit": 0.66
+   }
+  },
+  {
+   "key": "8fea4410f5f457:NVDA",
+   "ticker": "NVDA",
+   "titel": "TSMC investiert weitere Milliarden in US-Chipproduktion",
+   "titel_original": "TSMC investiert weitere Milliarden in US-Chipproduktion",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVzNCTGhfdVBhUDJrR2hWS0wzb0JDbGNJaWZXdHRrSnFFR21vLS1ZdEdQZnYwS3ZXN1hlUVZNVTFBQmQxc1E3bk1yVFhqRzR2ZkloMHVNaktNOFphOUluaXlhbU85M1E3b1NpZHBjNlpHWmlsZU9lTy1rS0VhRE5mRVZPRG9BaHBDTEdJdElkN1dGRXVrX2c?oc=5",
+   "quelle": "ECOreporter.de",
+   "zeit": "2026-12-17T10:24:31Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "nvidia-datacenter",
+    "tsmc"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 3,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "TSMC kündigt weitere Milliardeninvestitionen in die Chipfertigung in den USA an. Das Ziel ist, Produktion näher an US-Kunden zu bringen.",
+   "wirkung": "TSMC fertigt alle Nvidia-GPUs, daher stärkt eine zusätzliche US-Fertigung mittelfristig die Versorgungssicherheit und verringert Abhängigkeit von Taiwan. Die Fertigung in den USA ist teurer und ihre Wirkung auf Liefermengen dauert Jahre, deshalb eher leicht positiv.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    -0.5,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T07:00:02Z",
+   "reaktion": {
+    "start": 123.06,
+    "1h": 8.98,
+    "seit": 11.95
    }
   },
   {
@@ -32691,7 +33028,8 @@
    "reaktion": {
     "start": 93.38,
     "1h": 11.06,
-    "seit": 9.6
+    "seit": 9.6,
+    "1d": null
    }
   },
   {
@@ -32725,7 +33063,8 @@
    "reaktion": {
     "start": 326.49,
     "1h": -0.01,
-    "seit": 0.69
+    "seit": 0.69,
+    "1d": null
    }
   },
   {
@@ -32759,7 +33098,8 @@
    "reaktion": {
     "start": 326.57,
     "1h": 0.18,
-    "seit": 0.66
+    "seit": 0.66,
+    "1d": null
    }
   },
   {
