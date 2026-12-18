@@ -1,6 +1,201 @@
 {
- "stand": "2026-12-18T04:17:19Z",
+ "stand": "2026-12-18T04:32:11Z",
  "meldungen": [
+  {
+   "key": "ba60f551ac426e:NVDA",
+   "ticker": "NVDA",
+   "titel": "Asiatische Börsen mehrheitlich im Plus nach KI-Rally an der Wall Street",
+   "titel_original": "Asian benchmarks mostly rise after an AI stock rally sent Wall Street higher",
+   "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-benchmarks-mostly-rise-ai-042327101.html?.tsrc=rss",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-18T04:23:27Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "ki-boom",
+    "nvidia-datacenter"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Nach einer starken Rally an der Wall Street, angetrieben von Nvidia und anderen KI-nahen Titeln, legten asiatische Aktien am Freitag mehrheitlich zu. Der Nikkei 225 stieg deutlich.",
+   "wirkung": "Die Stimmung im KI-Sektor ist positiv und kann kurzfristig auf Nvidia abfärben. Da es sich um eine Marktbewegung handelt, ist der Effekt auf die Aktie meist begrenzt und kann schnell wieder drehen.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    1.5
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T04:29:44Z",
+   "reaktion": {
+    "start": 137.77,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "fdbcce774441f6:NVDA",
+   "ticker": "NVDA",
+   "titel": "Amazon und Microsoft treten dem Sicherheitsabkommen für KI des Weißen Hauses bei",
+   "titel_original": "Amazon and Microsoft Join White House AI Safety Accord",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYzBrV2hJTk04cEpFUWoyN1JPU0VtRktHa3VXby0xWWYyM2R3eHJhUDlXUktDZFVGaW8yRk9VUzAwUEdqYU1EVmppNkJsMjN0R1BySWlIZG12UmtyaVNCXzZzeEMtRnpDQll5bU1sU0hpd2t6SXN1TzdjQUFQOFVrTkNGaTN5Ty0ySzR3d2s3QlA1bVhLcEduYzFxU29FVG1KX0VVdHdOTjFLdw?oc=5",
+   "quelle": "CDO Magazine",
+   "zeit": "2026-12-18T04:22:00Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "amazon",
+    "ki-boom",
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Politik",
+   "zusammenfassung": "Amazon und Microsoft haben sich einem freiwilligen KI-Sicherheitsabkommen des Weißen Hauses angeschlossen. Die Meldung ist nur knapp angerissen.",
+   "wirkung": "Freiwillige Selbstverpflichtungen haben meist wenig Einfluss auf den Kurs. Mögliche indirekte Folge ist eine stärkere Regulierung von KI-Entwicklung, was Nachfrage nach Rechenzentrum-GPUs kaum bremsen dürfte.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T04:29:44Z",
+   "reaktion": {
+    "start": 137.77,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "fdbcce774441f6:NBIS",
+   "ticker": "NBIS",
+   "titel": "Amazon und Microsoft treten dem Weißen-Haus-Abkommen zur KI-Sicherheit bei",
+   "titel_original": "Amazon and Microsoft Join White House AI Safety Accord",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYzBrV2hJTk04cEpFUWoyN1JPU0VtRktHa3VXby0xWWYyM2R3eHJhUDlXUktDZFVGaW8yRk9VUzAwUEdqYU1EVmppNkJsMjN0R1BySWlIZG12UmtyaVNCXzZzeEMtRnpDQll5bU1sU0hpd2t6SXN1TzdjQUFQOFVrTkNGaTN5Ty0ySzR3d2s3QlA1bVhLcEduYzFxU29FVG1KX0VVdHdOTjFLdw?oc=5",
+   "quelle": "CDO Magazine",
+   "zeit": "2026-12-18T04:22:00Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "amazon",
+    "ki-boom",
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Politik",
+   "zusammenfassung": "Amazon und Microsoft haben sich einer freiwilligen Selbstverpflichtung des Weißen Hauses zur Sicherheit von KI angeschlossen. Die Meldung betrifft den Konkurrenten Amazon und den Kunden Microsoft.",
+   "wirkung": "Freiwillige Sicherheitszusagen der großen Cloud-Anbieter sind weitgehend eingepreist und dürften den Kurs von Nebius kaum bewegen. Mögliche spätere Regulierung wäre ein Thema, das über diese Meldung hinausgeht.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T04:29:49Z",
+   "reaktion": {
+    "start": 102.34,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "4e61736f0fdd2f:NVDA",
+   "ticker": "NVDA",
+   "titel": "Nvidia-Aktie: Senat hakt im Fall Megaspeed nach",
+   "titel_original": "Nvidia Aktie: Der Senat hakt beim Fall Megaspeed nach",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWVJXZ0k4Y2kydDk2czlYWmhaZmYwMG9JZmpVNXVuZEoySVRsTkVlaHpWbk1RYzM4Qk9CaURERVl5WU5meXR1aUdYZXNqV3BFVGgweFdsWloxY0ZLQzdYMUJoZzVsYzJTVnBPNzUwQU52SnNPMmo4ZldySmhMV29yemFHdDVSWFlqTWd1Q29fV3JGSjNvSmp3clNaQXNvYk9PVkg4NDNmQQ?oc=5",
+   "quelle": "Börse Express",
+   "zeit": "2026-12-18T04:15:08Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "china",
+    "exportverbot",
+    "nvidia-datacenter"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Recht",
+   "zusammenfassung": "Der US-Senat geht im Zusammenhang mit Megaspeed weiter Fragen zu Nvidia nach. Details zum genauen Vorwurf sind der Kurzmeldung nicht zu entnehmen.",
+   "wirkung": "Politische Nachforschungen zu Exportkontrollen oder Geschäftspraktiken können Unsicherheit schaffen und Kursschwankungen verstärken. Ohne Kenntnis des Inhalts ist das Ausmaß schwer abzuschätzen, ein Strafverfahren oder Exportauflagen wären aber relevant.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -3.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T04:29:44Z",
+   "reaktion": {
+    "start": 137.77,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "c002b98932813a:NVDA",
+   "ticker": "NVDA",
+   "titel": "Greentech: Wie Microsoft mit Hilfe von KI CO₂ entfernen will",
+   "titel_original": "Greentech: Wie Microsoft mit Hilfe von KI CO₂ entfernen will",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOa3VjMnA0NE4yZFNMc0EwOFI0QzczR3ZNY2JPMDhRckF3eXotT1drdjVIYWdKVWhNNGh3YmZvWTJJU3dzVXl0UDlTTG81MmFTeFBueE11RS14dlBfSW90UF9XZkw2OE9kaERORWVfdjBZcDN5eC1Vb0x0Y2xXSFRHUHFpR3NMRUhTVXlaZzhULXB1UQ?oc=5",
+   "quelle": "Table.Briefings",
+   "zeit": "2026-12-18T04:12:47Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "ki-boom",
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "langfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "Microsoft setzt auf KI-Unterstützung bei der CO₂-Entfernung. Es handelt sich um ein Nachhaltigkeitsthema ohne unmittelbaren Bezug zu Nvidia-Umsätzen.",
+   "wirkung": "Ein indirekter Zusammenhang besteht über den KI-Rechenbedarf von Microsoft, der in Richtung Nvidia-Chips wirkt. Kurseffekt dürfte vernachlässigbar sein.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T04:29:44Z",
+   "reaktion": {
+    "start": 137.77,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "f099684d7e071e:AAPL",
+   "ticker": "AAPL",
+   "titel": "Apple: Warum sich das Halten der Aktie für 2027 lohnen könnte (NASDAQ:AAPL)",
+   "titel_original": "Apple: The Reasons Why It Is Worth Holding For 2027 (NASDAQ:AAPL)",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQ0JqejgweldQU2VQNGlPZUh4QW5fUjZmLVRPbjQwbFhYeWJOQzA5SzVaelROVkJOc2RhX1hqdmdBNGZVN1lqNUVKem5xYklaTWVUaFF5bGhVZU1MY0dLTUxwbW41MDJONGF1MlhhN2hQUUc3TWx6THJab2ctai1nNUw5RWhJRjJablhIa3pzek5GeGhHV202LQ?oc=5",
+   "quelle": "Seeking Alpha",
+   "zeit": "2026-12-18T04:12:25Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "apple-services",
+    "iphone"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 1,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Ein Meinungsbeitrag auf Seeking Alpha argumentiert für das Halten der Apple-Aktie bis 2027. Es handelt sich um eine Einschätzung eines Autors, keine neue Unternehmensnachricht.",
+   "wirkung": "Meinungsbeiträge dieser Art bewegen den Kurs in der Regel kaum, da sie bereits bekannte Faktoren wie Services und iPhone-Geschäft zusammenfassen. Der Einfluss ist gering und unsicher.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.5
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T04:29:32Z",
+   "reaktion": {
+    "start": 328.73,
+    "seit": 0.0
+   }
+  },
   {
    "key": "77c03cda6e2f65:IONQ",
    "ticker": "IONQ",
@@ -96,6 +291,38 @@
    }
   },
   {
+   "key": "326d9582588691:AAPL",
+   "ticker": "AAPL",
+   "titel": "Foxconn erklärt, bei Untersuchung zu angeblichem Diebstahl von Nvidia-Chips zu kooperieren",
+   "titel_original": "Foxconn says cooperating with probe after report of Nvidia chip theft",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPVUEzb3h5T01fcHZLRDRvYmpJRU9md1JKdG9RSjVlbEp6QkV5MWpRalZhc1JCYTREOTlvdkJWLVFHT0tCTHpYUmFEOEQzRG5ya0NQalpZeWdwQjAtUVBZNE40NnN3UFZIdDlfSVhheHdMbTJvTXVtQzBuamtUMVN6UFZWTzRQcFozaHVCRktRSUlXSG1YRkphX3ZJdk54NXNUS093T2NrNXN0MEdLVWlQb0x2U21PanRidzUwVkN6RGhHUkxsVElBbHZ6NF9nNnFYZHprbTBNZkgyQUk5dEdVMGlBaUNWd9IB6wFBVV95cUxPbkhzMGxvRzlJUzN2bl81Yl84MzRSSzBKZjhGa3pwSjVsaVI1d0FyVkJ5bUVRajBkM0xqOWM5cllHVzFJbFlWblRfTHJ6amc2RTF1cmZfQnJmYU1QeWJEVzkyOVNiS2Y0Nmd4Y1FsWFRkNUNMRFdYUVJaamVYV1dvdjF2ZWtjb3ZXMFhWc1dfYnlWWF9ydTRoVEFZdUg3MTVDQ2xHeXVHaXJaY2JuS2ttM1lseDc3cDQwOU1WaEhpSzNNMlh1NVo3R3g0VmZ2SE5Sbkc1X0VEMUJCd0M1SkVRYW0xN2U5VTZYUlc0?oc=5",
+   "quelle": "The Economic Times",
+   "zeit": "2026-12-18T04:09:03Z",
+   "via": "foxconn",
+   "via_name": "Foxconn",
+   "knoten": [
+    "foxconn",
+    "iphone"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "Foxconn, der wichtigste Montagepartner für iPhones, kooperiert nach einem Bericht über einen möglichen Diebstahl von Nvidia-Chips mit den Ermittlungen. Apple wird in der Meldung nicht direkt genannt.",
+   "wirkung": "Für Apple ist vor allem das Reputations- und Lieferkettenrisiko relevant, falls die Untersuchung Foxconn-Standorte oder Abläufe betrifft. Konkrete Auswirkungen auf die iPhone-Produktion sind derzeit nicht absehbar, die Unsicherheit ist hoch.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -1.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T04:29:32Z",
+   "reaktion": {
+    "start": 328.73,
+    "seit": 0.0
+   }
+  },
+  {
    "key": "f120eef29682a8:NBIS",
    "ticker": "NBIS",
    "titel": "Warum fallen die Neocloud-Aktien CoreWeave und Nebius im nachbörslichen Handel am 17. Dezember?",
@@ -125,6 +352,39 @@
    "gefunden": "2026-12-18T04:14:46Z",
    "reaktion": {
     "start": 102.34,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "7f343769e4911d:NVDA",
+   "ticker": "NVDA",
+   "titel": "NVIDIA-Aktie: US-Senat fordert Vorstand zu öffentlicher Anhörung auf",
+   "titel_original": "NVIDIA Aktie: US-Senat fordert Vorstand zu öffentlicher Anhörung auf",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSkNqSVhZNVVuWjlFcXE2cXpLT1hEZlBqRGszOE5UMUFzbDdjeHdzUVU0Ylo4TFVTdmNHV1lLQVVNMVdhNHRVZ25nd1ZWeUE2cjBGRXhZUXdGZUV2WUdyOHB1UmYtdXRmZTc5YjJ3RGtZVEQ5YzZHWTBkazZKQTZ4TjlrSnkyTk1TaTF6SDdobnhYS1E1NHYxZmwzazhNelVv?oc=5",
+   "quelle": "Goldesel.de",
+   "zeit": "2026-12-18T04:06:20Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "exportverbot",
+    "jensen-huang",
+    "nvidia-datacenter"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Recht",
+   "zusammenfassung": "Der US-Senat verlangt, dass der Nvidia-Vorstand öffentlich angehört wird. Der Anlass wird in der Kurzmeldung nicht genannt.",
+   "wirkung": "Eine öffentliche Anhörung des Vorstands kann Druck und Unsicherheit erzeugen und die Aktie kurzfristig belasten. Ob daraus konkrete Folgen wie Auflagen entstehen, ist offen.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -3.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T04:29:44Z",
+   "reaktion": {
+    "start": 137.77,
     "seit": 0.0
    }
   },
@@ -226,6 +486,71 @@
    }
   },
   {
+   "key": "e2fa5f6a76d05d:NVDA",
+   "ticker": "NVDA",
+   "titel": "Britischer Vermögensverwalter mit 320 Mrd. US-Dollar: KI-Investitionen noch im frühen Stadium, zurückhaltend bei Samsung und SK Hynix",
+   "titel_original": "UK's $320 Billion Asset Manager Says AI Investment Is Still Early Stage, Cautious on Samsung and SK Hynix",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9XaV9vVHJIOXpWUmk5dDctZE9tQWpnNmtBaFRtelRzY2xLVHpBMmw0TzVqRnVIaV9LZk9hT3pNOXJ6TE00RXlFOThUZjlfS25LLWF6WDQ1Vks1RVk5dWM0Q3ZCbThrdkNtUlY3T21neko0dmpOX2c?oc=5",
+   "quelle": "BigGo Finance",
+   "zeit": "2026-12-18T04:00:11Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "ki-boom",
+    "samsung",
+    "sk-hynix"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Ein großer britischer Vermögensverwalter sieht KI-Investitionen als noch früh und ist bei Speicherherstellern Samsung und SK Hynix zurückhaltend. Die Einschätzung betrifft Zulieferer von Nvidia.",
+   "wirkung": "Zurückhaltung bei HBM-Zulieferern kann auf Sorgen über Margen oder Nachfrage hindeuten, was indirekt auf Nvidia-Lieferketten zurückwirkt. Gleichzeitig spricht die Aussage, dass KI noch am Anfang steht, für weiteres Wachstum.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -1.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T04:29:44Z",
+   "reaktion": {
+    "start": 137.77,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "874d9fdbce19b4:NVDA",
+   "ticker": "NVDA",
+   "titel": "Südkoreas Top-1-Prozent-Trader kaufen Samsung-Vorzugsaktien; SK Hynix unter Gewinnmitnahmen",
+   "titel_original": "South Korea's Top 1% Traders Pile Into Samsung Electronics Preferred Shares; SK Hynix Hit by Second Day of Profit-Taking",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9FYWQ1WU5GSTFSUnhpQ1lRdGtrUEZiYV91VTVjRkEzSnF5dkNfeXVRcTQzWVJISzhUME4zMm1Gd2VfQjN5eG53d1RHQUJULWJNc0NRVFhJUnVMMmpXSnFxVWdZWWY1Z2RBNXdKQjVpV2FYa2VwbFE?oc=5",
+   "quelle": "BigGo Finance",
+   "zeit": "2026-12-18T03:55:00Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "samsung",
+    "sk-hynix"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Große Privatanleger in Südkorea kaufen Samsung-Vorzüge, während SK Hynix am zweiten Tag in Folge unter Gewinnmitnahmen leidet.",
+   "wirkung": "Gewinnmitnahmen bei SK Hynix, dem HBM-Lieferanten von Nvidia, können auf kurzfristige Ermüdung im Speichersegment hindeuten. Der Effekt auf Nvidia selbst ist eher gering und vor allem stimmungsgetrieben.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -1.0,
+    0.5
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T04:29:44Z",
+   "reaktion": {
+    "start": 137.77,
+    "seit": 0.0
+   }
+  },
+  {
    "key": "07650e5d4910d5:QBTS",
    "ticker": "QBTS",
    "titel": "D-Wave steigt im KI-getriebenen Rally, 15-Mio.-$-Verkauf von Gate-Modell und Davidson-Übernahme konkurrieren mit Sammelklage",
@@ -288,7 +613,8 @@
    "gefunden": "2026-12-18T03:44:32Z",
    "reaktion": {
     "start": 137.77,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -321,7 +647,8 @@
    "gefunden": "2026-12-18T04:14:41Z",
    "reaktion": {
     "start": 137.77,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -354,7 +681,8 @@
    "gefunden": "2026-12-18T03:59:37Z",
    "reaktion": {
     "start": 137.77,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -385,7 +713,8 @@
    "gefunden": "2026-12-18T03:44:42Z",
    "reaktion": {
     "start": 9.32,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -419,7 +748,8 @@
    "gefunden": "2026-12-18T03:44:19Z",
    "reaktion": {
     "start": 328.73,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -451,7 +781,8 @@
    "gefunden": "2026-12-18T03:44:32Z",
    "reaktion": {
     "start": 137.77,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -484,7 +815,8 @@
    "gefunden": "2026-12-18T03:29:35Z",
    "reaktion": {
     "start": 137.77,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -552,6 +884,38 @@
     "start": 137.77,
     "seit": 0.0,
     "1h": null
+   }
+  },
+  {
+   "key": "bd3f3034ea07ee:NVDA",
+   "ticker": "NVDA",
+   "titel": "SK Hynix arbeitet mit Regierung zusammen, um Branche der CO₂-Entfernung zu stärken",
+   "titel_original": "SK Hynix Partners with Government to Boost Carbon Removal Industry",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NZ1U0cDhJU1RaRTZpTEZUOXJERHR5MlVNS3FoeHgtUmQycVZHSnlyT2VMZ05ubTZJbnA1MHNnY3F2Zk9WNXktMlZBc2dUT2JhdHNKZHo3WkZyUWs?oc=5",
+   "quelle": "Aju Press",
+   "zeit": "2026-12-18T03:04:00Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "sk-hynix"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "langfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "SK Hynix kooperiert mit der südkoreanischen Regierung beim Ausbau der CO₂-Entfernung. Es handelt sich um ein Nachhaltigkeitsprojekt ohne direkten Bezug zum Kerngeschäft.",
+   "wirkung": "Kaum Auswirkung auf den Kurs von Nvidia. Relevant wäre nur, falls es die HBM-Fertigung von SK Hynix beeinflusst, was hier nicht erkennbar ist.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T04:29:44Z",
+   "reaktion": {
+    "start": 137.77,
+    "1h": null,
+    "seit": 0.0
    }
   },
   {
@@ -30864,7 +31228,8 @@
    "reaktion": {
     "start": 326.49,
     "1h": -0.01,
-    "seit": 0.69
+    "seit": 0.69,
+    "1d": null
    }
   },
   {
@@ -30896,7 +31261,8 @@
    "reaktion": {
     "start": 326.49,
     "1h": -0.01,
-    "seit": 0.69
+    "seit": 0.69,
+    "1d": null
    }
   },
   {
@@ -36050,6 +36416,41 @@
     "1h": 11.45,
     "seit": 10.39,
     "1d": 11.13
+   }
+  },
+  {
+   "key": "07607198029e3e:NBIS",
+   "ticker": "NBIS",
+   "titel": "CoreWeave-Aktie: Meine Kursziel spiegelt eine große Wachstumschance wider",
+   "titel_original": "CoreWeave Stock: My Price Target Reflects a Major Growth Opportunity",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA0TVdQYXRqWlE2VlNIeC14dkdaSnIxSGNjLWE1cEhyaEhTVEw5UU4xRkJ3a2JtNmpGaWJOTWFCQ2NoNm9NUDBEV2RQVWxUMmRNNzU0S2dqaEU?oc=5",
+   "quelle": "Webull",
+   "zeit": "2026-12-16T19:51:52Z",
+   "via": "coreweave",
+   "via_name": "CoreWeave",
+   "knoten": [
+    "coreweave",
+    "ki-boom",
+    "nebius-cloud"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Ein Privatanleger-Kommentar auf Webull äußert ein optimistisches Kursziel für CoreWeave, den direkten Wettbewerber von Nebius im KI-Cloud-Markt. Es handelt sich um eine Meinungsäußerung ohne neue Fakten.",
+   "wirkung": "Positive Stimmung im Sektor kann Nebius indirekt stützen, da beide um dieselbe GPU-Nachfrage konkurrieren. Der Einfluss eines einzelnen Meinungsbeitrags ist aber gering und kurzlebig.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T04:29:49Z",
+   "reaktion": {
+    "start": 92.36,
+    "1h": 12.29,
+    "1d": 11.62,
+    "seit": 10.81
    }
   },
   {
