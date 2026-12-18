@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-18T03:47:06Z",
+ "stand": "2026-12-18T04:02:03Z",
  "meldungen": [
   {
    "key": "7e4d66bf351d2a:NVDA",
@@ -29,6 +29,39 @@
    ],
    "methode": "ki",
    "gefunden": "2026-12-18T03:44:32Z",
+   "reaktion": {
+    "start": 137.77,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "cb69ab7178f12b:NVDA",
+   "ticker": "NVDA",
+   "titel": "Top-Trader kaufen Samsung-Vorzugsaktien und verkaufen zum zweiten Tag in Folge SK Hynix",
+   "titel_original": "Top Traders Pile Into Samsung Preferred Shares, Sell SK hynix for Second Day",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNY29tek8zTzFRTEMyWG1kbDNxazZaX1p2LXFKWVVZSlBrcENNV19ySDBCMV90SXpVc1UwUDhGb3JqR1hvdlpnTUNpc0luV3BaNHhFVTNhMnljUmV6eVF2VHBSWXdHb1RablFoZ0lYZ05YaU1iRDhDX282QlhhaVIta1VtU2FRZktRN29COEM1UmJnSk9hZEdHR1pQaw?oc=5",
+   "quelle": "Seoul Economic Daily",
+   "zeit": "2026-12-18T03:28:20Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "nvidia-datacenter",
+    "samsung",
+    "sk-hynix"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Große Investoren verlagern in Südkorea Kapital von SK Hynix hin zu Samsung-Vorzugsaktien. Es handelt sich um Umschichtungen innerhalb des Speichersektors über zwei Handelstage.",
+   "wirkung": "Kurzfristige Kapitalabflüsse bei SK Hynix können den Kurs des wichtigen HBM-Zulieferers belasten und über die Lieferkette auf die Stimmung rund um Nvidia abfärben. Die Wirkung auf Nvidia selbst ist indirekt und gering, die Datenlage ist dünn.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -1.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T03:59:37Z",
    "reaktion": {
     "start": 137.77,
     "seit": 0.0
@@ -260,6 +293,74 @@
    "gefunden": "2026-12-18T03:14:31Z",
    "reaktion": {
     "start": 137.77,
+    "seit": 0.0,
+    "1h": null
+   }
+  },
+  {
+   "key": "5c1c8ef815df75:NVDA",
+   "ticker": "NVDA",
+   "titel": "SK Hynix Aktie: Spotpreise für DRAM beginnen zu fallen",
+   "titel_original": "SK Hynix Aktie: Spotpreise für DRAM beginnen zu fallen",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSWlodW5YdHM5cktxcGVGQzJYcDJhQlRmQVZocTFydldvNWNLcWhqUTV4QW5GUVk0ZUNrOWF2b3I3dG5JUS04MGF3c0QxX2VIXzVfYXhSbTBxQTk5dW8xRUMzOHFpQVE0NVVJR3ByRTFWWHAzMHlYVkNYVGN6YUlCTVFiMmg3cE1nZG1KN0Jn?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-18T02:54:06Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "micron",
+    "nvidia-datacenter",
+    "samsung",
+    "sk-hynix"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 3,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Die Spotpreise für DRAM-Speicherchips geben nach. Das deutet auf nachlassende Nachfrage oder Überkapazitäten im Speichermarkt hin.",
+   "wirkung": "Fallende Speicherpreise belasten die Margen von SK Hynix und können auf Micron und Samsung ausstrahlen. Für Nvidia ist das eher ein Vorteil bei den Beschaffungskosten für HBM, sofern die Liefermengen stabil bleiben. Ob der Trend anhält, ist unsicher.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -1.0,
+    0.5
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T03:59:37Z",
+   "reaktion": {
+    "start": 137.77,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "97680cc16fd1b8:AAPL",
+   "ticker": "AAPL",
+   "titel": "Foxconn-Tochter Ingrasys meldet Diebstahl von fast 100 Nvidia-Chips; Konzern hat Fall bei der Polizei angezeigt und beteiligtes Personal entlassen",
+   "titel_original": "Foxconn Subsidiary Ingrasys Reports Theft of Nearly 100 Nvidia Chips; Group Says It Has Reported Case to Police and Dismissed Involved Personnel",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRkUxbWRuUjI1WkVSdXBDeVh0MFdIdjU4WkhhN1B6VURleVc1bHZYRUxfQ0lWYlpyMHJsMXpWenhjanNkeS1jRGZGSUp0Zzh0M1pFUEFpWklmQ1J3U0lFeXlWWUxHc0tLMkVHTFBMQV9FMVlBNVJDU2xURjlJMHg5Sm95eDV6RHNZNzN5VTJXRGJCbkZ1Ync?oc=5",
+   "quelle": "AAstocks",
+   "zeit": "2026-12-18T02:47:00Z",
+   "via": "foxconn",
+   "via_name": "Foxconn",
+   "knoten": [
+    "foxconn"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "Die Foxconn-Tochter Ingrasys hat den Diebstahl von rund 100 Nvidia-Chips gemeldet. Der Konzern hat den Vorfall bei der Polizei angezeigt und die beteiligten Mitarbeiter entlassen.",
+   "wirkung": "Der Vorfall betrifft vor allem Nvidia-Server und nicht die iPhone-Montage von Foxconn. Direkte Auswirkungen auf Apple sind nach den vorliegenden Informationen unwahrscheinlich. Ein Reputationsrisiko für Foxconn als Partner besteht, die Auswirkung auf den Apple-Kurs dürfte aber gering bleiben.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T03:59:26Z",
+   "reaktion": {
+    "start": 328.73,
+    "1h": null,
     "seit": 0.0
    }
   },
@@ -7370,6 +7471,39 @@
    }
   },
   {
+   "key": "9ee970d6837d22:NBIS",
+   "ticker": "NBIS",
+   "titel": "CrowdStrike setzt 43,9 Milliarden Dollar auf KI-Agenten-Sicherheit, doch die meisten Unternehmen setzen auf Microsoft, OpenAI und Anthropic",
+   "titel_original": "CrowdStrike is betting $43.9 billion on AI agent security, but most companies rely on Microsoft, OpenAI and Anthropic",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQUG9WYTdYY2ptSlphQ2hfYUU3YmRqeWNJNmRjWWtJM2tfazRDSkJGWVJOMndpNDNlQmZHYlgzcmJRbDRqcTVtZGpaRWRiM01TclRVN2dDVVVXdlJHQnBMQWdnWWNoU1RZNmsyeFRjZlo0R1RVajRZSDFQZU10RXJXR3NqNXdWVnFORzZOUlBYb2FjTW95aHdGdHB5dlk1bjFIOWlscUZ1Ri1JOUZwQkpOdWI0M1ZPOUVYcThYbnV2U1pzbFpqajhhRG42QWNJcjZBeERPVGl5QUJhWHJKNmkycQ?oc=5",
+   "quelle": "VentureBeat",
+   "zeit": "2026-12-17T19:14:29Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "ki-boom",
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Konkurrenz",
+   "zusammenfassung": "CrowdStrike plant eine große Investition in die Sicherheit von KI-Agenten. Der Artikel betont, dass Unternehmen bei KI weiterhin stark auf Microsoft, OpenAI und Anthropic setzen.",
+   "wirkung": "Für Nebius hat die Meldung nur geringe direkte Bedeutung, da es um Sicherheitssoftware geht und nicht um GPU-Cloud-Kapazität. Mittelbar bestätigt sie die Nachfrage nach KI-Infrastruktur im Umfeld von Microsoft als Kunde, die Wirkung auf den Kurs bleibt aber gering und unsicher.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T03:59:41Z",
+   "reaktion": {
+    "start": 103.45,
+    "1h": -0.11,
+    "seit": -1.07
+   }
+  },
+  {
    "key": "39e71887bf884e:AAPL",
    "ticker": "AAPL",
    "titel": "Apple-Aktie ist 2026 um 20 % gestiegen. Warum MoffettNathanson sich um 2027 sorgt",
@@ -11671,6 +11805,38 @@
     "start": 135.835,
     "seit": 1.42,
     "1h": 1.02
+   }
+  },
+  {
+   "key": "a40867d60e974a:AAPL",
+   "ticker": "AAPL",
+   "titel": "Apple-Aktie: Unterstützung bei 325 US-Dollar hält, Käufer testen 329 US-Dollar",
+   "titel_original": "Apple-Aktie: Unterstützung bei 325 US-Dollar hält, Käufer testen 329 US-Dollar",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOclU4OFlQS25EdEVaY18zQjJwd3ZxbjczWllnWlV6VU9OUVVLMmdadHYyTTZRNW9YZmU5bGxVNzIwNTFGcE1GU252QzFNbXJYU0V2ZmMzLUhtanUyUmZ4NEJDem9QZW1VN0h6U0hzc2xocXl1WWhGSUZsQ2J5djBBMDUtSEtWNDA4STJxS0h3Yw?oc=5",
+   "quelle": "Traders Union",
+   "zeit": "2026-12-17T17:07:18Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "apple-services"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Die Apple-Aktie hält laut technischer Analyse die Unterstützung bei 325 US-Dollar, Käufer testen die Marke von 329 US-Dollar. Es handelt sich um eine rein chartbasierte Einschätzung.",
+   "wirkung": "Technische Kursmarken haben nur begrenzte Aussagekraft und können kurzfristig Käufer- oder Verkäuferinteresse auslösen. Ohne neue fundamentale Nachrichten ist mit keiner nachhaltigen Kursbewegung zu rechnen. Die Einschätzung ist unsicher.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -1.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T03:59:26Z",
+   "reaktion": {
+    "start": 329.105,
+    "1h": 0.13,
+    "seit": -0.11
    }
   },
   {
@@ -25152,6 +25318,74 @@
    }
   },
   {
+   "key": "d8af3053972c89:NVDA",
+   "ticker": "NVDA",
+   "titel": "OpenAI kooperiert mit Samsung und SK Hynix bei Stargate, Speicherchips und weiteren Projekten",
+   "titel_original": "OpenAI Partners With Korea’s Samsung, SK Hynix on Stargate, Memory Chips, More",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZ0dfU2RjVTB1Y1NndnlRZlRCbGhUQnZ0SklKV1NZOXVWWEgzMlZiR0NtNEpuVkdOdTFBT1JvS0dkWHd0SXFDT0J2Zk5sc0RRbEdhRklPQlNscUtGakZQOXJDc2JoRGwyYm5NR3cyYWxFU2RwNmZDOXZ5Ynp3QzNacjkyNW5YTVJ1VU1LUWc1ZzVVaU94?oc=5",
+   "quelle": "TechRepublic",
+   "zeit": "2026-12-17T11:19:40Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "ki-boom",
+    "nvidia-datacenter",
+    "samsung",
+    "sk-hynix"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 3,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Auftrag",
+   "zusammenfassung": "OpenAI vereinbart Partnerschaften mit den koreanischen Speicherherstellern Samsung und SK Hynix im Rahmen des Stargate-Rechenzentrumsprojekts. Es geht um Speicherchips und weitere Bereiche.",
+   "wirkung": "Eine verstärkte HBM-Nachfrage von OpenAI-Infrastrukturprojekten stützt indirekt den KI-Investitionszyklus, von dem Nvidia-Rechenzentrumsgeschäft profitiert. Die Auswirkungen auf Nvidia hängen davon ab, wie sich die Kapazitäten konkret verteilen. Unsicherheit bleibt bei Umfang und Zeitplan.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    1.5
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T03:59:37Z",
+   "reaktion": {
+    "start": 123.06,
+    "1h": 8.98,
+    "seit": 11.95
+   }
+  },
+  {
+   "key": "7a47168f19b28d:NVDA",
+   "ticker": "NVDA",
+   "titel": "SK Hynix prüft den Ausbau von Speicherproduktionsstandorten (SEC-Meldung Form 6-K)",
+   "titel_original": "SK hynix Reviews Adding Memory Production Bases | SKHY SEC Filing - Form 6-K",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWHNIdXozYjd1akV5MGNCZ2M0dzRfRjg5Y1hiRHlVdlN4RGR0Q0puX0hlZVhYNXVZd2pYWFlHS0hCNEV2b3VQWXpYbmpvM3JXMjBZcnlGNkdYUzZNVGRNZjdEMXd0U2RxeURFVVZGdFJjczN0NW9aZ0RNcEhKa2k4ZVQ0M0Y1ekNyeTlwb0tILVZ1c3B3cEM1V1hpOWhzd3NTY2M5X2NBclJpU05J?oc=5",
+   "quelle": "StockTitan",
+   "zeit": "2026-12-17T11:17:04Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "nvidia-datacenter",
+    "sk-hynix"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "langfristig",
+   "kategorie": "Kapital",
+   "zusammenfassung": "SK Hynix prüft laut einer Einreichung bei der US-Börsenaufsicht den Ausbau seiner Speicherproduktion. Konkrete Investitionssummen und Zeitpläne werden in der Meldung nicht genannt.",
+   "wirkung": "Mehr HBM-Produktionskapazität des Zulieferers könnte langfristig die Lieferengpässe für Nvidia entschärfen. Da es sich um eine Prüfung handelt, ist der Effekt auf den Kurs von Nvidia gering und zeitlich weit entfernt.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.5
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T03:59:37Z",
+   "reaktion": {
+    "start": 123.06,
+    "1h": 8.98,
+    "seit": 11.95
+   }
+  },
+  {
    "key": "5545e222b2b425:IONQ",
    "ticker": "IONQ",
    "titel": "MothGo startet kostenloses quantengestütztes Go auf Hardware von Quantinuum und IBM",
@@ -30435,7 +30669,8 @@
    "reaktion": {
     "start": 93.38,
     "1h": 11.06,
-    "seit": 9.6
+    "seit": 9.6,
+    "1d": null
    }
   },
   {
@@ -30470,7 +30705,8 @@
    "reaktion": {
     "start": 326.49,
     "1h": -0.01,
-    "seit": 0.69
+    "seit": 0.69,
+    "1d": null
    }
   },
   {
@@ -30505,7 +30741,8 @@
    "reaktion": {
     "start": 326.49,
     "1h": -0.01,
-    "seit": 0.69
+    "seit": 0.69,
+    "1d": null
    }
   },
   {
@@ -30537,7 +30774,8 @@
    "reaktion": {
     "start": 29.97,
     "1h": 8.24,
-    "seit": 10.28
+    "seit": 10.28,
+    "1d": null
    }
   },
   {
@@ -30569,7 +30807,8 @@
    "reaktion": {
     "start": 8.69,
     "1h": 7.94,
-    "seit": 7.25
+    "seit": 7.25,
+    "1d": null
    }
   },
   {
