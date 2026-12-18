@@ -1,6 +1,40 @@
 {
- "stand": "2026-12-18T00:16:48Z",
+ "stand": "2026-12-18T00:31:30Z",
  "meldungen": [
+  {
+   "key": "dc1fe400069195:NVDA",
+   "ticker": "NVDA",
+   "titel": "Samsung und SK Hynix verlieren an Wert, nachdem Micron Schwäche bei der NAND-Nachfrage signalisiert",
+   "titel_original": "Samsung, SK hynix stocks dip as Micron signals cracks in NAND demand",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSkFhWVFsMW4zU1dGYjZkUkdIX2pTU1hkMEQ2N2tHREY0c3lTU3NfU2tvT3RRQk9GVFBzMWV4cGtXdE5qVUdheG9panY3M01PUzFPWGt3R0JFN2pVRWo4eW5UOXBEdG9UQTVxc3BVMnRtNWJUdU9rSGVvck1JTmJ0UklkM0lFM25NUXJiWUhrVEl4cDhVYTBsRDBoMFpiMzhYSm51b2JrbkdCakZ5UE02Z0N2RldXVF9Ib0REcA?oc=5",
+   "quelle": "Korea JoongAng Daily",
+   "zeit": "2026-12-18T00:20:29Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "micron",
+    "nvidia-datacenter",
+    "samsung",
+    "sk-hynix"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Micron deutet laut Bericht Risse bei der NAND-Flash-Nachfrage an, daraufhin gaben die Aktien von Samsung und SK Hynix nach. Die Meldung betrifft vor allem Speicherhersteller.",
+   "wirkung": "SK Hynix ist HBM-Lieferant für Nvidia; eine schwächere Speicherkonjunktur könnte die Kapazitäten und Preise im Speicherbereich unter Druck setzen. NAND betrifft Nvidia nur indirekt, daher bleibt der Effekt auf die Nvidia-Aktie wahrscheinlich gering und kurzfristig.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -1.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T00:28:48Z",
+   "reaktion": {
+    "start": 137.77,
+    "seit": 0.0
+   }
+  },
   {
    "key": "27e1082bf2a5c2:AAPL",
    "ticker": "AAPL",
@@ -30,6 +64,38 @@
    "gefunden": "2026-12-18T00:13:55Z",
    "reaktion": {
     "start": 328.73,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "f69fbcd2770243:NVDA",
+   "ticker": "NVDA",
+   "titel": "Nvidia verkauft Intel-Aktien für 6,5 Milliarden USD und kauft mehr SpaceX-Aktien",
+   "titel_original": "Nvidia Sold $6.5 Billion of Intel Stock and Bought More SpaceX Stock. Here’s Which One I’d Buy.",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPeU5fZDNHN3hUTXJlc0JpaU1tNEF1Y1U3Tjljc0MzR3haVjdvdnA2bENuMWoyQUdsWHlZZDV6T2NEaWlTU1pNTzRXWHJORGkxODA3TVJxMjkwWndqX18wc0JhNGNzcmNjWlMwZzJkdm94S3pmT2RPNXlEQy1RZ1U4Vm1iaW5wVHlXZ3FJa0dxRVdyVjJEN19zX3p4WUgzenljQ1FHMEJ3UzBkTWQ1eGdvdGF1ZkNPdUkzWHl0dzk3eXpGV0tyMDNBYl85MF8?oc=5",
+   "quelle": "The Motley Fool",
+   "zeit": "2026-12-18T00:06:00Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "intel",
+    "nvidia-datacenter"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Kapital",
+   "zusammenfassung": "Nvidia hat eigene Beteiligungsbestände umgeschichtet: Intel-Aktien im Wert von 6,5 Milliarden USD wurden verkauft, SpaceX-Anteile aufgestockt. Es handelt sich um Finanzanlagen, nicht um das operative Geschäft.",
+   "wirkung": "Die Umschichtung hat für das Kerngeschäft kaum Bedeutung. Sie kann höchstens als Signal für Kapitalallokation gelesen werden, ein messbarer Kursimpuls ist unwahrscheinlich.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T00:28:48Z",
+   "reaktion": {
+    "start": 137.77,
     "seit": 0.0
    }
   },
@@ -127,6 +193,39 @@
    "gefunden": "2026-12-18T00:14:25Z",
    "reaktion": {
     "start": 11.25,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "2f5ed854098c56:NVDA",
+   "ticker": "NVDA",
+   "titel": "Wichtige Fakten: SK Hynix erwartet, dass HBM4 im vierten Quartal HBM3E überholt; stellt HBM-Plattform vor",
+   "titel_original": "Key facts: SK hynix expects HBM4 to outship HBM3E in Q4; unveils HBM platform",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQbTUxS0x0X0gtUGJuay1GRkJUSy1Tc3U4OG1URVh0SmtvWndKWnlkTGFOek5zZGl1OTBVcGFha1BYY1FtanNhY0g2dEZIQmJPQTA1bF9lRmpSWmpnT3FnZEM2T2lKaXB6Q2hzcHRrMExMTlFYZGNhYm50RnpxNE1uOHRFZTVRaC1fOEhIeGxSYkhiRlVuZHp5TFZlRThOTFVyU1o3VTlEY21uUWx5TFpvVVBfOGxFMjkyekVxc1RENnZrdmdnak83NkxNdjBudW01c01B?oc=5",
+   "quelle": "TradingView",
+   "zeit": "2026-12-18T00:00:00Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "ki-boom",
+    "nvidia-datacenter",
+    "sk-hynix"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 3,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "SK Hynix rechnet damit, dass der neue Speicherstandard HBM4 im vierten Quartal mehr Stückzahlen ausliefert als HBM3E und hat eine neue HBM-Plattform vorgestellt. Der Hochlauf des Nachfolgers ist ein Schritt für KI-Beschleuniger.",
+   "wirkung": "HBM4 ist für die nächsten Nvidia-Rechenzentrums-GPUs wichtig, ein schneller Hochlauf bei SK Hynix spricht für ausreichende Versorgung und stützt die Produktzyklen. Das ist eine positive Lieferketten-Nachricht, die Wirkung auf den Kurs hängt aber von der tatsächlichen Liefermenge ab.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T00:28:48Z",
+   "reaktion": {
+    "start": 137.77,
     "seit": 0.0
    }
   },
@@ -352,7 +451,8 @@
    "gefunden": "2026-12-17T23:43:41Z",
    "reaktion": {
     "start": 137.77,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -385,7 +485,8 @@
    "gefunden": "2026-12-17T23:43:32Z",
    "reaktion": {
     "start": 328.73,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -417,7 +518,8 @@
    "gefunden": "2026-12-17T23:43:41Z",
    "reaktion": {
     "start": 137.77,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -1123,6 +1225,40 @@
    }
   },
   {
+   "key": "20504788be92c0:NVDA",
+   "ticker": "NVDA",
+   "titel": "Technologiewerte im Minus wegen Micron, nachdem Nvidia erneut eine starke Rally anführt",
+   "titel_original": "Tech Futures Fall On Micron After Nvidia Leads Another Big Rally",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcTl1ZTMtcFY4ak90aER5aXpoaWJnMVp3dnVqUV9KOFAzdnotMDZXeEx3R19DcjhtakRSazNETWdSaldiQzVNX1dyWXI5ejA2bjFEckE3OXJSV0lFb1JDWlJhcGdWdkxIcG51Tm5CRTFyNmFNUmdfbzFhdnlMUEszZ0FoSUZiazJ3dDYyT1FoWXZMdjQ2UHIyWEg4aUZKNmUwYlhWNW1ZLU5yejFJbE9UZUtLOXpNQQ?oc=5",
+   "quelle": "Investor's Business Daily",
+   "zeit": "2026-12-17T22:28:00Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "ki-boom",
+    "micron",
+    "nvidia-datacenter"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Technologiewerte fielen nach Zahlen von Micron, während Nvidia zuvor eine große Kursrally angeführt hatte. Es handelt sich um eine Marktbeschreibung ohne neue Unternehmensinformation.",
+   "wirkung": "Die Meldung beschreibt Stimmung und Sektorbewegung. Kurzfristige Gewinnmitnahmen nach einer Rally sind möglich, eine dauerhafte Wirkung ist aus dieser Nachricht nicht ableitbar.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -1.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T00:28:48Z",
+   "reaktion": {
+    "start": 137.77,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
    "key": "962cfb2d2d6c65:NBIS",
    "ticker": "NBIS",
    "titel": "Nebius Group (NASDAQ:NBIS) Aktie steigt um 9,6% – Zeit zum Kauf?",
@@ -1218,6 +1354,107 @@
     "start": 33.05,
     "seit": 0.0,
     "1h": null
+   }
+  },
+  {
+   "key": "e4cc1ad4c994c7:IONQ",
+   "ticker": "IONQ",
+   "titel": "27-Qubit-IBM-Falcon-Chip unterstützt praktische Hardware-Experimente",
+   "titel_original": "27-qubit IBM Falcon Chip Supports Hands-on Hardware Experimentation",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBjb3UxeEpmWl9OTXFfN0NKRUhBS1MzQjQzSVM0cVpqR1YtMVpWWkhyX2lwQXphM3BmZUNpZG9ubkFCUlM1eEZCZlBYMmdiNFZ5a1JtSFo3SnBTQ0s4RHAwTEVpRHV3VVhKMmhERA?oc=5",
+   "quelle": "Quantum Zeitgeist",
+   "zeit": "2026-12-17T22:25:10Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm",
+    "quanten-thema"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Konkurrenz",
+   "zusammenfassung": "IBM stellt einen 27-Qubit-Falcon-Chip für praktische Experimente an Hardware bereit. Die Meldung betrifft einen Konkurrenten, nennt aber keine neuen Zahlen zu Umsatz, Aufträgen oder Technologiesprüngen.",
+   "wirkung": "Für IonQ ist das eher Hintergrundrauschen: Der Ausbau der Forschungszugänge bei IBM kann den Wettbewerb um Entwickler und Kunden leicht verschärfen. Eine direkte Kursrelevanz ist unwahrscheinlich, da es sich um eine bereits bekannte Produktstufe handelt.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T00:29:01Z",
+   "reaktion": {
+    "start": 33.05,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "e4cc1ad4c994c7:QBTS",
+   "ticker": "QBTS",
+   "titel": "27-Qubit-IBM-Falcon-Chip ermöglicht praktische Hardware-Experimente",
+   "titel_original": "27-qubit IBM Falcon Chip Supports Hands-on Hardware Experimentation",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBjb3UxeEpmWl9OTXFfN0NKRUhBS1MzQjQzSVM0cVpqR1YtMVpWWkhyX2lwQXphM3BmZUNpZG9ubkFCUlM1eEZCZlBYMmdiNFZ5a1JtSFo3SnBTQ0s4RHAwTEVpRHV3VVhKMmhERA?oc=5",
+   "quelle": "Quantum Zeitgeist",
+   "zeit": "2026-12-17T22:25:10Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "dwave-gate",
+    "ibm",
+    "quanten-thema"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Konkurrenz",
+   "zusammenfassung": "IBM stellt laut Quantum Zeitgeist einen 27-Qubit-Falcon-Chip vor, der praktische Experimente an echter Quantenhardware erlaubt. Die Meldung ist eher technischer Natur und enthält keine neuen Geschäftszahlen.",
+   "wirkung": "IBM ist ein Konkurrent im Quantencomputing, besonders im Gate-Modell, das D-Wave mit seinem Gate-Produkt nur am Rand betrifft. Eine solche Meldung kann die Konkurrenzwahrnehmung stärken, bewegt den Kurs von D-Wave aber erfahrungsgemäß kaum. Die Wirkung ist gering und unsicher.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T00:29:05Z",
+   "reaktion": {
+    "start": 9.32,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "e4cc1ad4c994c7:RGTI",
+   "ticker": "RGTI",
+   "titel": "27-Qubit-IBM-Falcon-Chip unterstützt praktische Hardware-Experimente",
+   "titel_original": "27-qubit IBM Falcon Chip Supports Hands-on Hardware Experimentation",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBjb3UxeEpmWl9OTXFfN0NKRUhBS1MzQjQzSVM0cVpqR1YtMVpWWkhyX2lwQXphM3BmZUNpZG9ubkFCUlM1eEZCZlBYMmdiNFZ5a1JtSFo3SnBTQ0s4RHAwTEVpRHV3VVhKMmhERA?oc=5",
+   "quelle": "Quantum Zeitgeist",
+   "zeit": "2026-12-17T22:25:10Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm",
+    "quanten-thema",
+    "rigetti-chips"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Konkurrenz",
+   "zusammenfassung": "IBM stellt einen 27-Qubit-Falcon-Chip vor, der praktische Experimente mit echter Quantenhardware ermöglicht. Die Meldung betrifft einen Konkurrenten und beschreibt eine bereits bekannte Plattform.",
+   "wirkung": "Für Rigetti ergibt sich daraus kein direkter Effekt. Ein etablierter Konkurrent, der Forschern Zugang zu Hardware bietet, könnte den Wettbewerb um Kunden und Entwickler leicht verschärfen, das ist aber wenig konkret und schwer abzuschätzen.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T00:29:08Z",
+   "reaktion": {
+    "start": 11.25,
+    "1h": null,
+    "seit": 0.0
    }
   },
   {
@@ -4993,6 +5230,40 @@
     "start": 32.1918,
     "seit": 2.67,
     "1h": 2.06
+   }
+  },
+  {
+   "key": "d535e33894a278:NVDA",
+   "ticker": "NVDA",
+   "titel": "Cathie Wood verkauft Nvidia-Aktien im Wert von 42,2 Mio. USD, nachdem Schmuggelvorwürfe auftauchen",
+   "titel_original": "Cathie Wood Dumps $42.2 Million in Nvidia Stock as Smuggling Allegations Surface, Doubles Down on Crypto Stocks as Bitcoin Slides Below $45,000",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOQkJBX2xGUGx5N20zWVY3Q2RjRmZHZ1ZWT3hBdTdnM2xPOUFqUVNUMlNpNjlfMzhvMi1uY3hUOUJ0TGx3OHZ4UHl4QWVwYmFlbWZ3SnplbFpZQlVVd1RTbUZLMkV1alhZUy1QV25EX0dSWm9SMTRuUVVZNXZraXJHQ09jX1YzX0stVnNvQW1CeGk?oc=5",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-17T19:31:03Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "china",
+    "exportverbot",
+    "nvidia-datacenter"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Recht",
+   "zusammenfassung": "Die Investorin Cathie Wood hat Nvidia-Aktien für rund 42,2 Mio. USD verkauft, parallel sind Vorwürfe über Chipschmuggel aufgetaucht. Die Verkäufe werden mit den Vorwürfen in Verbindung gebracht.",
+   "wirkung": "Schmuggelvorwürfe bei Exportkontrollen können Ermittlungen, Bußgelder oder verschärfte Exportregeln nach sich ziehen, was China-Geschäft und Sicherheit belasten könnte. Der Verkauf eines einzelnen Investors ist für sich genommen klein, die Vorwürfe bleiben aber unklar.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -4.0,
+    -1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T00:28:48Z",
+   "reaktion": {
+    "start": 137.8923,
+    "1h": 0.04,
+    "seit": -0.09
    }
   },
   {
@@ -12924,6 +13195,72 @@
    }
   },
   {
+   "key": "c665a55d1b90a0:NVDA",
+   "ticker": "NVDA",
+   "titel": "KI-gestützte Hacker dringen über eine Microsoft-Schwachstelle in US-Justizministerium-Warnsystem ein",
+   "titel_original": "AI-Powered Hackers Breach US Justice Department Emergency Alerts System via Microsoft Flaw",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYVhnb0tkTEtyRllDY1pSdmZtaWg5QUtBNVBwOUFPMXdVV1otbklraW9KaEF1MVAxVEdkSFdNcVliTTZBQmxaUzZ6VVlvN3U0aXJUdkt0blNaS2Z5bWUxNkh6VWdPaHpUZzMzajZXZHM5cDcwRGg5em5PVUNxX1RDU2Q4XzBKRUk5NDgwX3EzWnpzOE5lc0pubDY3aE1SMFUydTY3ek5VQUJsajA2Z25CZ1E1OGJUcjJZeWtKbE9OaDV6QdIBxwFBVV95cUxQLWZ2NkRlRDdkLTVBNXFXX1YwejBLMXM0VHExVTlIRzhFSE1SUEJhXzVKVUJoVXNVdk5xazRld2ZOYUNYWDVxLWpFMUNTNldJRzBuM1V2bTdGVXNlQkxHVjJQOXY1bnFkTWN6cVh2T0x1UE9FQ1EtUjNiQ2RtR0pvQmJFZEFNY09GWV9rbWphZ3dDZkxTdDlmSlhLRUxmTmo0NHBvVXd2VTRVYmFDMTVPdm1kWmx6OXZmRTJsU3BzUWNwWkcwZnow?oc=5",
+   "quelle": "The Daily Hodl",
+   "zeit": "2026-12-17T15:41:07Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft",
+    "nvidia-datacenter"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Recht",
+   "zusammenfassung": "Hacker sollen über eine Microsoft-Schwachstelle in das Notfallwarnsystem des US-Justizministeriums eingedrungen sein, KI wurde dabei eingesetzt. Der Vorfall betrifft direkt Microsoft, nicht Nvidia.",
+   "wirkung": "Microsoft ist ein wichtiger Nvidia-Kunde; ein Reputationsschaden könnte Investitionen kurzfristig nicht beeinflussen, dürfte aber als Sicherheitsrisiko bei KI-Diensten diskutiert werden. Die Wirkung auf Nvidia ist indirekt und gering.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -1.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T00:28:48Z",
+   "reaktion": {
+    "start": 133.78,
+    "1h": 1.85,
+    "seit": 2.98
+   }
+  },
+  {
+   "key": "c665a55d1b90a0:NBIS",
+   "ticker": "NBIS",
+   "titel": "KI-gestützte Hacker dringen über eine Microsoft-Schwachstelle in das Notfallwarnsystem des US-Justizministeriums ein",
+   "titel_original": "AI-Powered Hackers Breach US Justice Department Emergency Alerts System via Microsoft Flaw",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOYVhnb0tkTEtyRllDY1pSdmZtaWg5QUtBNVBwOUFPMXdVV1otbklraW9KaEF1MVAxVEdkSFdNcVliTTZBQmxaUzZ6VVlvN3U0aXJUdkt0blNaS2Z5bWUxNkh6VWdPaHpUZzMzajZXZHM5cDcwRGg5em5PVUNxX1RDU2Q4XzBKRUk5NDgwX3EzWnpzOE5lc0pubDY3aE1SMFUydTY3ek5VQUJsajA2Z25CZ1E1OGJUcjJZeWtKbE9OaDV6QdIBxwFBVV95cUxQLWZ2NkRlRDdkLTVBNXFXX1YwejBLMXM0VHExVTlIRzhFSE1SUEJhXzVKVUJoVXNVdk5xazRld2ZOYUNYWDVxLWpFMUNTNldJRzBuM1V2bTdGVXNlQkxHVjJQOXY1bnFkTWN6cVh2T0x1UE9FQ1EtUjNiQ2RtR0pvQmJFZEFNY09GWV9rbWphZ3dDZkxTdDlmSlhLRUxmTmo0NHBvVXd2VTRVYmFDMTVPdm1kWmx6OXZmRTJsU3BzUWNwWkcwZnow?oc=5",
+   "quelle": "The Daily Hodl",
+   "zeit": "2026-12-17T15:41:07Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft",
+    "nebius-cloud"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Recht",
+   "zusammenfassung": "Hacker sollen mithilfe von KI eine Sicherheitslücke in Microsoft-Software ausgenutzt haben, um Zugang zum Notfallwarnsystem des US-Justizministeriums zu erlangen. Die Meldung betrifft Microsoft als Kunde von Nebius, nicht Nebius selbst.",
+   "wirkung": "Ein direkter Effekt auf Nebius ist unwahrscheinlich. Mittelbar könnte ein Imageschaden bei Microsoft Fragen zur Sicherheit von Cloud-Infrastruktur aufwerfen, was Kundenbeziehungen im Rechenzentrumsgeschäft theoretisch belasten könnte. Das Ausmaß ist derzeit unklar.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T00:28:59Z",
+   "reaktion": {
+    "start": 102.665,
+    "1h": 0.54,
+    "seit": -0.32
+   }
+  },
+  {
    "key": "2198a09d05333a:NVDA",
    "ticker": "NVDA",
    "titel": "Warum die Nvidia-Aktie gerade gestiegen ist",
@@ -14053,6 +14390,40 @@
     "start": 132.94,
     "seit": 3.63,
     "1h": 2.13
+   }
+  },
+  {
+   "key": "6b80dd109a5474:NVDA",
+   "ticker": "NVDA",
+   "titel": "Nvidia gewinnt 300 Milliarden USD, nachdem Anhörung mit Lutnick zentrale China-Chip-Sorgen ausräumt",
+   "titel_original": "Nvidia gewinnt 300 Milliarden USD, nachdem Anhörung mit Lutnick zentrale China-Chip-Sorgen ausräumt",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5iSkNrYmRvTVljdGhuVE0wZWR0eGZucHpyZHpNeFhEbEFEX0FWanF0cjhOZnRVb0xQbDJGZDZURjgtUDI2TEJJTUV6cjhfemc0Mlk1NU9QUVllSk5xNU1GZVNjSXVhdVN1TWtWSXRFcG5HaEYyOFNJdFdUbEs?oc=5",
+   "quelle": "BeInCrypto",
+   "zeit": "2026-12-17T15:16:00Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "china",
+    "exportverbot",
+    "nvidia-datacenter"
+   ],
+   "stimmung": 2,
+   "wichtigkeit": 4,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Politik",
+   "zusammenfassung": "Nach einer Anhörung mit Handelsminister Lutnick, in der zentrale Sorgen zu China-Chipexporten ausgeräumt wurden, hat Nvidia an Marktwert rund 300 Mrd. USD gewonnen. Die Politik scheint Exportfragen gelockert zu sehen.",
+   "wirkung": "China ist ein wichtiger Markt und die Exportregeln sind ein großer Unsicherheitsfaktor; wenn diese Sorgen ausgeräumt sind, sinkt das Risiko eines Geschäftsverlusts deutlich. Der starke Kursanstieg zeigt, dass die Entwarnung bereits stark eingepreist wurde, eine Fortsetzung ist nicht sicher.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    1.0,
+    5.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T00:28:48Z",
+   "reaktion": {
+    "start": 132.89,
+    "1h": 2.28,
+    "seit": 3.67
    }
   },
   {
@@ -36742,6 +37113,39 @@
    }
   },
   {
+   "key": "7fe0c2d520d123:NBIS",
+   "ticker": "NBIS",
+   "titel": "Nebius Group N.V. von Robert W. Baird mit neuem Kursziel herabgestuft",
+   "titel_original": "Nebius Group N.V. downgraded by Robert W. Baird with a new price target",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQVlNTE0wMjl5R195bDZDQUM3TkNDQ19mY2JlNGFSbFR4OElHNE9TWFVSR091OGl6cU0xaHMyOXRCRVpxWDM0OTlVVXBYTmw4QU03YnE2dlFMajlVOWZJU0F3SjFNM0tuMERCSTQtbjRNLUJDdUtrYUlXa1VNcVoyRl9TcHVZcXpsLXloSHJLNF9tRXVJVV9VYkFR?oc=5",
+   "quelle": "Quantisnow",
+   "zeit": "2026-12-16T13:52:05Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "nebius-cloud"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Die Analysten von Robert W. Baird haben die Nebius-Aktie herabgestuft und ein neues, niedrigeres Kursziel genannt. Die genaue Höhe des Kursziels geht aus der Meldung nicht hervor.",
+   "wirkung": "Abstufungen können kurzfristig Verkaufsdruck erzeugen, vor allem bei Anlegern, die sich an Analystenempfehlungen orientieren. Da es sich nur um eine Einzelbewertung handelt, ist der Effekt meist begrenzt und oft schon eingepreist.",
+   "sicherheit": 0.8,
+   "erwartung": [
+    -3.0,
+    -1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T00:28:59Z",
+   "reaktion": {
+    "start": 85.52,
+    "1h": 3.84,
+    "1d": 21.27,
+    "seit": 19.67
+   }
+  },
+  {
    "key": "2a0058f37b6b3a:AAPL",
    "ticker": "AAPL",
    "titel": "Meinung: Schnelle kundenspezifische Chips könnten für TSMC sehr schlecht sein",
@@ -37178,6 +37582,39 @@
    }
   },
   {
+   "key": "0bb898d835b471:NBIS",
+   "ticker": "NBIS",
+   "titel": "Nebius Group (NASDAQ:NBIS): Bewertung bei Robert W. Baird auf Neutral gesenkt",
+   "titel_original": "Nebius Group (NASDAQ:NBIS) Rating Lowered to Neutral at Robert W. Baird",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMV9sVzFlb1hZal9ON0w3TlktanQ0eXdFSnJtOGQ5NGxVTEF1U1V3Qk10cDMyRGdLTnNtdE84RnVvNkstcWEyVUd5d2hfZGJ5NnlrWG9ScnBnS2RnVW9NZzFTSS0xdHc0VEVlYUNFanVfWmVnMHg5X0JVTzVsUWpZSVNEOGUycUozUDFkOVhOVWhORTdHT0V4VDJ3WnZFQTFqWUNQY1FiZF9RVnpnYXV2aDI3aWJfQ3hwckZYMjlYVlI2MGRwcWVycVZn?oc=5",
+   "quelle": "MarketBeat",
+   "zeit": "2026-12-16T13:18:42Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "nebius-cloud"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Robert W. Baird hat die Bewertung von Nebius auf Neutral gesenkt. Es handelt sich um dieselbe Analystenänderung wie in der Meldung zur Herabstufung mit neuem Kursziel.",
+   "wirkung": "Die Abstufung auf Neutral signalisiert, dass Baird kein klares Kurspotenzial mehr sieht. Kurzfristig kann das Stimmung dämpfen, eine langfristige Bedeutung hat eine einzelne Analystenänderung aber meist nicht.",
+   "sicherheit": 0.8,
+   "erwartung": [
+    -3.0,
+    -1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T00:28:59Z",
+   "reaktion": {
+    "start": 85.52,
+    "1h": 1.22,
+    "1d": 21.27,
+    "seit": 19.67
+   }
+  },
+  {
    "key": "b65a5459d05bc1:IONQ",
    "ticker": "IONQ",
    "titel": "Cyberangriffe: IBM-Schweiz-Chefin warnt vor Verschlüsselungsrisiken",
@@ -37452,6 +37889,108 @@
    }
   },
   {
+   "key": "ae9bf505389b95:NBIS",
+   "ticker": "NBIS",
+   "titel": "Nebius Group (NASDAQ:NBIS): Aktie bei Analysten von New Street Research beachtet",
+   "titel_original": "Nebius Group (NASDAQ:NBIS) Stock Picked Up by Analysts at New Street Research",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQcG5HQ2RsY3ExZjdfZG84bmE5RVgzVzljenVmLVZ4Y3VQY2ZGQm9TRlRZc0J2WGdlcTJfN0Nta25iOUgxMEs3dlhjV21oS0wwZEdsOU9aQ0hCWXp5dndyVkF4Wjg1a3hXejY4Ui12ZFZMSkdvTW1DNXo0RmZJMFEtUk53RmctS3d2cHFBeEdfVXFjQk5hVDBzTHR5Mng5TkdQc3R1V2hGWnFnZ0liY0JHVGJXeEpEMTNWTVk2UExoUlBEeFhCbzBwWEZnWFJnLXZEQVdZ?oc=5",
+   "quelle": "MarketBeat",
+   "zeit": "2026-12-16T12:46:40Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "nebius-cloud"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "New Street Research hat sich in einer Analystennotiz mit der Nebius-Aktie befasst. Die Meldung nennt weder Richtung noch Kursziel eindeutig.",
+   "wirkung": "Ohne erkennbare Empfehlung oder Kursziel ist der Kursbeitrag gering. Wichtig wäre, ob New Street eine Kaufempfehlung oder Abstufung ausspricht.",
+   "sicherheit": 0.4,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T00:28:59Z",
+   "reaktion": {
+    "start": 85.52,
+    "1h": 1.22,
+    "1d": 21.27,
+    "seit": 19.67
+   }
+  },
+  {
+   "key": "07f7c9199a9c50:NBIS",
+   "ticker": "NBIS",
+   "titel": "CoreWeave fliegt nach sechs Monaten aus dem Nasdaq-100, Anthropic rückt nach",
+   "titel_original": "CoreWeave Out of Nasdaq-100 After 6 Months, Anthropic In",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBSQ3dUcWRYVVczRzRsVTBtOG1HVHRlM3BzdC0zbGVPTF9iaHFZZ2o2aU1uZXBvclNVLTFpX0RhVlNaelZYb3Zha3BPM0I2WjFmLVJLTGUzWVMtLUM3MlFKUzdoM1I4V1FQdjk2UEJhXzJUTVNnRlZ5TDRHOFlwNmc?oc=5",
+   "quelle": "FinanceFeeds",
+   "zeit": "2026-12-16T12:46:35Z",
+   "via": "coreweave",
+   "via_name": "CoreWeave",
+   "knoten": [
+    "coreweave",
+    "nebius-cloud"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Konkurrenz",
+   "zusammenfassung": "CoreWeave, ein direkter Konkurrent von Nebius im KI-Cloud-Geschäft, wird aus dem Nasdaq-100 entfernt, Anthropic wird aufgenommen. Die Indexänderung betrifft CoreWeave direkt.",
+   "wirkung": "Ein Index-Rauswurf eines Konkurrenten kann Abflüsse aus passiven Fonds bei CoreWeave auslösen, was den Sektor etwas belasten könnte. Für Nebius ist der Effekt indirekt und vermutlich gering.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -1.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T00:28:59Z",
+   "reaktion": {
+    "start": 85.52,
+    "1h": 1.22,
+    "1d": 21.27,
+    "seit": 19.67
+   }
+  },
+  {
+   "key": "cc5b6b2a2fbf62:NBIS",
+   "ticker": "NBIS",
+   "titel": "CoreWeave ist 2026 um 42 % gefallen: toter Kapitalwert oder Erholung in Sicht?",
+   "titel_original": "CoreWeave Is Down 42% in 2026: Dead Money, or Due for a Bounce?",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNYUtESjBJcVhieWJoZlR0V0FsdHVZRkdodkJRdEVPUk96NUFNZmR5YlhpdXhRRWY5cThQck1jb2Y1cTZHcmhhYTQ4TUw0RWZqMUtzUFIwT1dDVVpRbWVwWlBSN3VRaGpkQ2UwdVh5TlRuLUNEaTFEMnNSQW1sUWQxYlRYMXg2QllLVklUQy13?oc=5",
+   "quelle": "TIKR.com",
+   "zeit": "2026-12-16T12:38:40Z",
+   "via": "coreweave",
+   "via_name": "CoreWeave",
+   "knoten": [
+    "coreweave",
+    "ki-boom",
+    "nebius-cloud"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Die Aktie des Konkurrenten CoreWeave hat seit Jahresbeginn etwa 42 % verloren. Der Artikel fragt, ob eine Erholung bevorsteht oder die Aktie stagniert.",
+   "wirkung": "Der Kursrückgang bei CoreWeave deutet auf eine gedämpfte Stimmung im KI-Cloud-Sektor hin, was auch auf Nebius abfärben kann, da beide als vergleichbare Wetten auf den KI-Infrastrukturmarkt gelten. Ein eigener Kursimpuls geht davon aber nicht aus.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -2.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T00:28:59Z",
+   "reaktion": {
+    "start": 85.52,
+    "1h": 1.22,
+    "1d": 21.27,
+    "seit": 19.67
+   }
+  },
+  {
    "key": "68980e7a356564:AAPL",
    "ticker": "AAPL",
    "titel": "Foxconn-Tochter kauft KI-Computing-Cluster und Peripheriegeräte im Wert von 27 Mrd. NT$ bei Dell",
@@ -37483,6 +38022,39 @@
     "1h": -0.73,
     "1d": -0.35,
     "seit": 0.34
+   }
+  },
+  {
+   "key": "b79c07d46b2bc0:NBIS",
+   "ticker": "NBIS",
+   "titel": "Nebius-Aktie: Baird bleibt nur noch bei Neutral",
+   "titel_original": "Nebius Aktie: Baird sagt nur noch Neutral",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5WZjlob1Z2ZmRGckI2XzlrbDcxbGJXWGFQWlVidXdZd3Z6ZTFlRmE4NGxKcG5TbVdQamVlOEU1NHpxMFp3bllRZHhIMGVwSUFGUklEMGducmQyUkY2aG5xR2Q3TkRibjZpdTBBMlh1MENJLWV4al9JX0RiZzhXdGc?oc=5",
+   "quelle": "Finanztrends",
+   "zeit": "2026-12-16T12:34:09Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "nebius-cloud"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Die Analysten von Baird stufen die Nebius-Aktie nur noch auf Neutral ein. Es handelt sich um dieselbe Analystenänderung wie in den anderen Meldungen zu Baird.",
+   "wirkung": "Wie bei den übrigen Baird-Meldungen dämpft die Abstufung kurzfristig die Stimmung, ein nachhaltiger Effekt ist aber unsicher und wahrscheinlich bereits eingepreist.",
+   "sicherheit": 0.8,
+   "erwartung": [
+    -3.0,
+    -1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T00:28:59Z",
+   "reaktion": {
+    "start": 85.52,
+    "1h": 1.22,
+    "1d": 21.27,
+    "seit": 19.67
    }
   },
   {
@@ -38714,6 +39286,42 @@
    ],
    "methode": "ki",
    "gefunden": "2026-12-17T20:42:53Z",
+   "reaktion": {
+    "start": 327.63,
+    "1h": -0.73,
+    "1d": -0.35,
+    "seit": 0.34
+   }
+  },
+  {
+   "key": "0926424ea3d870:AAPL",
+   "ticker": "AAPL",
+   "titel": "TSMC wählt Texas für 22,6 Mrd. USD teuren Halbleiter-Produktionscampus",
+   "titel_original": "TSMC wählt Texas für 22,6 Mrd. USD teuren Halbleiter-Produktionscampus",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMUpUdGVRWDU4QS1YcXVrRXlzQTg5YjZPUUhReHo1cnJmMVBhV1hxX3JVdWdzcUQ4bGhNN1BTU3M1YWkweTYzbWozelhGZzVxZDU0S1A3Q1RnSTllMDZGVGk2WGZITzBSaUtFWG0wV25XVGp5UVpER082WjdSM2I0Vm1MaF9OeWdlMGU4T3lDRjJSTy1QekQxZkctSURvVTgzRkxzVC1DcE1qeXJsVmx2LVVLYXVsVUVUMjBOSHZnSGxMS0ltVXlFd2dhS1BjbDFfWkxR?oc=5",
+   "quelle": "MarketScreener Deutschland",
+   "zeit": "2026-12-16T09:02:14Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "iphone",
+    "mac",
+    "tsmc",
+    "zoelle"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "langfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "TSMC plant einen Produktionscampus in Texas mit einem Volumen von 22,6 Milliarden US-Dollar. Der Standort ist Teil der Ausweitung der Chipfertigung in den USA.",
+   "wirkung": "Da TSMC alle A- und M-Chips für Apple fertigt, kann eine stärkere US-Fertigung die Versorgungssicherheit erhöhen und Zoll- sowie Handelsrisiken verringern. Die Wirkung auf den Kurs dürfte aber gering und erst langfristig spürbar sein, da der Campus erst in Jahren produktiv wird.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T00:28:35Z",
    "reaktion": {
     "start": 327.63,
     "1h": -0.73,
