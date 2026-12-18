@@ -1,6 +1,72 @@
 {
- "stand": "2026-12-18T08:54:41Z",
+ "stand": "2026-12-18T09:03:34Z",
  "meldungen": [
+  {
+   "key": "43b0452d57b84c:AAPL",
+   "ticker": "AAPL",
+   "titel": "Nvidia-Chips angeblich aus Foxconn-Tochter gestohlen und nach China verschifft, Mitarbeiter entlassen und Ermittlungen in Taiwan",
+   "titel_original": "Nvidia Chips Allegedly Stolen From Foxconn Unit and Shipped to China, Employees Fired and Taiwan Probes: Report",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPaUs4SW11LV9haVY5dTdSa2hXdGhpdXJfbzlSZktVTHhuZE9QNXlrc1RIWXBGVW04eWdRNmZoVEFLWDNFbG9FWUtDLWpVR01KV005MHVqaThwSzRROVh4Vm9aRWE4UHhGRFV2VmkwRDdWTU5ZTUN6YmlCRzg5WHJTSDN5YWMxY1g2d1B1UVNiSTVVSzJWZ0RFMWtESTBpMVBFQTBpOUI3MkVyQk5lS0ZQVmxLRVhST0JRRWJFc09MYnNVQmZUTThMRlNuSmJSSmNkRTVSZ2lrbnJ0Rm54TDBKQ3ZmR1B2WGhmRTNBbE9hN1RnN0NJ?oc=5",
+   "quelle": "Benzinga",
+   "zeit": "2026-12-18T08:49:46Z",
+   "via": "foxconn",
+   "via_name": "Foxconn",
+   "knoten": [
+    "china",
+    "foxconn",
+    "iphone"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "Laut Bericht wurden Nvidia-Chips angeblich aus einer Foxconn-Tochter entwendet und nach China gebracht; betroffene Mitarbeiter wurden entlassen und in Taiwan laufen Ermittlungen. Der Bericht stammt aus einer Quelle mit begrenzter Reichweite.",
+   "wirkung": "Foxconn montiert einen großen Teil der iPhones und ist stark in China und Indien aktiv. Ein Skandal um Sicherheit und Compliance könnte Fragen zur Zuverlässigkeit dieses Partners aufwerfen und Ermittlungen oder Auflagen nach sich ziehen. Direkte Auswirkungen auf Apple sind derzeit nicht belegt, daher bleibt die Wirkung auf den Kurs gering und unsicher.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -0.5,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T09:00:54Z",
+   "reaktion": {
+    "start": 328.73,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "c01cf4ab1341e9:NVDA",
+   "ticker": "NVDA",
+   "titel": "Nvidia-Aktie steigt um mehr als 11 %: Warum diese Anhörung im US-Senat Anleger aufhorchen lässt",
+   "titel_original": "Nvidia-Aktie steigt um mehr als 11 %: Warum diese Anhörung im US-Senat Anleger aufhorchen lässt",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNanc0dzBQSjBjOFU3T0hMcFAzTVFsQ2tKM3U0am8wTHhkUDNFYk1RWnAxZU9JUEVZbnpPeEt2d0VCUjgxM3luRFpDVldXV3h1VDh0eGRlQlVUd1hZSjY1Z2szeDR2WkFlU1M5dklHeUl3NjZwR2haM0QwZ1lkUE5SQlRELWZZLWRmc3doWUUxYXlwUkY3aFNreXRPWTdzdEJGUHR0eG9RV3hrWWdjNzVkWDBDX1JPWlozSXJqVXM0ekhlVjZmS1JtR0dUWTFfQUNSLTdWZDgwZFV1NmFlZWtYd3BwLU50NGsx?oc=5",
+   "quelle": "Business Insider Deutschland",
+   "zeit": "2026-12-18T08:47:29Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "china",
+    "exportverbot",
+    "nvidia-datacenter"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Politik",
+   "zusammenfassung": "Die Nvidia-Aktie ist laut Meldung um mehr als 11 % gestiegen, im Zusammenhang mit einer Anhörung im US-Senat. Der Text selbst ist nur ein Quellenverweis, Details zur Anhörung fehlen.",
+   "wirkung": "Ein so starker Tagesanstieg zeigt hohe Sensibilität für regulatorische Signale aus Washington, etwa zu Exportregeln. Ob der Anstieg nachhaltig ist, lässt sich aus der knappen Meldung nicht beurteilen; kurzfristige Gegenbewegungen sind möglich.",
+   "sicherheit": 0.4,
+   "erwartung": [
+    -3.0,
+    3.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T09:01:07Z",
+   "reaktion": {
+    "start": 137.77,
+    "seit": 0.0
+   }
+  },
   {
    "key": "a42e8cbfeeaa3d:QBTS",
    "ticker": "QBTS",
@@ -257,6 +323,39 @@
    "gefunden": "2026-12-18T08:45:40Z",
    "reaktion": {
     "start": 137.77,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "ca7519c8f942ed:AAPL",
+   "ticker": "AAPL",
+   "titel": "Apple gilt als unerwarteter Gewinner unter den Big-Tech-Konzernen – große Pläne für 2027",
+   "titel_original": "Apple Emerged As The Unexpected Big Tech Winner — It Now Has Big Plans For 2027",
+   "link": "https://stocktwits.com/news-articles/markets/equity/apple-emerged-as-the-unexpected-big-tech-winner-it-now-has-big-plans-for-2027/cNdd0W6RaPY?.tsrc=rss",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-18T08:36:13Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "apple-intelligence",
+    "apple-services",
+    "iphone"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "Apple plant laut Bericht eine Reihe von Produktneuheiten zum 20. Jubiläum des iPhones im Jahr 2027. Apple wird zudem als unerwarteter Gewinner im Big-Tech-Vergleich beschrieben.",
+   "wirkung": "Ein starker Produktzyklus zum iPhone-Jubiläum könnte Nachfrage und Kurs stützen, vor allem wenn die Neuheiten Upgrade-Zyklen auslösen. Es handelt sich um Pläne und Spekulationen ohne belastbare Zahlen, die Wirkung ist daher unsicher und schon teilweise eingepreist.",
+   "sicherheit": 0.4,
+   "erwartung": [
+    0.0,
+    1.5
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T09:00:54Z",
+   "reaktion": {
+    "start": 328.73,
     "seit": 0.0
    }
   },
@@ -522,6 +621,37 @@
    }
   },
   {
+   "key": "d9b84551d47688:NVDA",
+   "ticker": "NVDA",
+   "titel": "Ist Microsoft (MSFT) nach seiner KI-Autopartnerschaft mit Bosch fair bewertet?",
+   "titel_original": "Is Microsoft (MSFT) Fairly Valued Following Its Bosch AI Car Partnership?",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQWmRVYmN0SnpHNXl0OUFTVUhWMTBWa0pZelUyMjFKY3BJTFdpVWFWcU9LYW96MUZOMmFLNWxfWjM0Zzk2MTRpVVBXM0c3OElBMzdOSXU0czJEUlEyR0RWUWIzMTRBZzZMUFJ5R1RrREZTVlEzUC1LeHA5dEM4VU1GZkF0d3ktSkFpVUk0cVpLYmVmWG1xZnRiMWZfcVAtVGVpR1NuOFktVUI1WHBNYmxqSElxTmtuMVgtS3ZxRjI4ZlJESE1leUFZ0gHMAUFVX3lxTE9aR3R0cFoxd0c4TktHOWZNRUE2WHhZbUFTRWhrcHc1M2ZUV1lnSkI4dWRmQTdBdHNhR1hnNjU0V3hqZjFBNlBWd0VtS3Zqdm1pOVBrREg0bmhXbmhLZWxlZmlKemszRDZPeTBkRVdRdFBqamRJR0dlQUVPNk9PaEJHZmxtbG41X1FTekxJM2lZMUF6N2R6Zk1qUlU4Mm5lLWVZWDdET1JjeTR3dmtNcG5uVGwteUtlZlB1cVBGZXdRYzU4WUFETkZQTS1oYg?oc=5",
+   "quelle": "Simply Wall St",
+   "zeit": "2026-12-18T08:15:30Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Ein Bewertungsartikel über Microsoft im Kontext einer KI-Partnerschaft mit Bosch im Automobilbereich. Nvidia wird darin nicht genannt.",
+   "wirkung": "Für Nvidia ist die Meldung kaum relevant, da sie keine direkte Auftrags- oder Nachfragewirkung beschreibt. Microsoft ist ein großer Nvidia-Kunde, doch eine Bewertungsdiskussion ändert daran kurzfristig nichts.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T09:01:07Z",
+   "reaktion": {
+    "start": 137.77,
+    "seit": 0.0
+   }
+  },
+  {
    "key": "1233aaab47c34a:NVDA",
    "ticker": "NVDA",
    "titel": "„So ernst wie vier Herzinfarkte“: John Kennedy warnt, die USA hätten die Kontrolle über Nvidia-Chips verloren, die China erreichen",
@@ -582,7 +712,8 @@
    "gefunden": "2026-12-18T08:15:09Z",
    "reaktion": {
     "start": 33.05,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -613,7 +744,8 @@
    "gefunden": "2026-12-18T08:15:11Z",
    "reaktion": {
     "start": 9.32,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -644,7 +776,8 @@
    "gefunden": "2026-12-18T08:15:13Z",
    "reaktion": {
     "start": 11.25,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -677,7 +810,8 @@
    "gefunden": "2026-12-18T08:15:05Z",
    "reaktion": {
     "start": 137.77,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -709,7 +843,8 @@
    "gefunden": "2026-12-18T08:30:49Z",
    "reaktion": {
     "start": 137.77,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -775,6 +910,41 @@
     "start": 102.34,
     "seit": 0.0,
     "1h": null
+   }
+  },
+  {
+   "key": "492769bc44d26d:NVDA",
+   "ticker": "NVDA",
+   "titel": "Nvidia soll Lobbyisten und PR-Agenturen engagiert haben, um Chip-Exportpolitik zu beeinflussen – Handelsminister Lutnick verteidigt Jensen Huang",
+   "titel_original": "Nvidia Reportedly Hired Lobbyists And PR Firms To Shape Chip Export Policy, As Howard Lutnick Defends Jensen Huang",
+   "link": "https://finance.yahoo.com/technology/articles/nvidia-reportedly-hired-lobbyists-pr-075007421.html?.tsrc=rss",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-18T07:50:07Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "china",
+    "exportverbot",
+    "jensen-huang",
+    "nvidia-datacenter"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 4,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Recht",
+   "zusammenfassung": "Laut Bericht hat Nvidia über Jahre Lobbyisten und Agenturen eingesetzt, um US-Exportkontrollen für seine Chips zu lockern. Hintergrund ist eine Beschränkung des H20-Verkaufs nach China, die Nvidia nach eigenen Angaben 5,5 Mrd. Dollar kostet; Handelsminister Lutnick verteidigt Jensen Huang.",
+   "wirkung": "Die Berichte erhöhen die politische und reputative Angriffsfläche und können schärfere Exportregeln oder Untersuchungen wahrscheinlicher machen, was den China-Umsatz belasten könnte. Die Verteidigung durch die Regierung dämpft das Risiko aber etwas; die Auswirkung auf den Kurs bleibt unsicher.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -4.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T09:01:07Z",
+   "reaktion": {
+    "start": 137.77,
+    "1h": null,
+    "seit": 0.0
    }
   },
   {
@@ -12341,6 +12511,73 @@
    ],
    "methode": "ki",
    "gefunden": "2026-12-17T21:43:13Z",
+   "reaktion": {
+    "start": 137.99,
+    "1h": 0.18,
+    "seit": -0.16
+   }
+  },
+  {
+   "key": "618f3dbc083cde:AAPL",
+   "ticker": "AAPL",
+   "titel": "SMIC-Mitgründer: China liegt fünf bis sechs Jahre hinter TSMC zurück, Abstand wächst weiter",
+   "titel_original": "SMIC Co-Founder Puts China Five to Six Years Behind TSMC, and Says the Gap Is Still Growing",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMGV2WU93T2V5YlhiZUNtNTM2bzVvaTFXVkZvZzhuWjNuR3ZWWmk5YXN5VVRuQ3ozODRwWS1reG5vS1JTZTNCMjJSbS03Ym5IU1M5UkdLVmw3LVRMVGtVQXdGa0lkb2owSDRjY09lQVpJZURGRVkwalh2eWtHNUZlSS1iZEhRYWR0VmhkTVJNakhlTW5UNHRYR1Fnem1iVHdGTE5EVHNIWUROSXNuekk4WkU1SVd3dVBRTUE?oc=5",
+   "quelle": "Hardware Busters",
+   "zeit": "2026-12-17T19:08:44Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "china",
+    "tsmc"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 1,
+   "zeitraum": "langfristig",
+   "kategorie": "Konkurrenz",
+   "zusammenfassung": "Ein Mitgründer des chinesischen Chipherstellers SMIC sieht China fünf bis sechs Jahre hinter TSMC und sagt, dass der Abstand weiter wächst. Die Aussage betrifft die technologische Lage in der Halbleiterfertigung.",
+   "wirkung": "TSMC fertigt alle A- und M-Chips für Apple, ein wachsender technologischer Vorsprung stützt die Versorgungssicherheit von Apple. Die Aussage ist eine Einschätzung ohne unmittelbare Kursrelevanz, die Wirkung auf Apple dürfte gering sein.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.2
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T09:00:54Z",
+   "reaktion": {
+    "start": 328.485,
+    "1h": 0.14,
+    "seit": 0.07
+   }
+  },
+  {
+   "key": "618f3dbc083cde:NVDA",
+   "ticker": "NVDA",
+   "titel": "SMIC-Mitgründer: China liegt fünf bis sechs Jahre hinter TSMC zurück, und der Abstand wächst weiter",
+   "titel_original": "SMIC Co-Founder Puts China Five to Six Years Behind TSMC, and Says the Gap Is Still Growing",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMGV2WU93T2V5YlhiZUNtNTM2bzVvaTFXVkZvZzhuWjNuR3ZWWmk5YXN5VVRuQ3ozODRwWS1reG5vS1JTZTNCMjJSbS03Ym5IU1M5UkdLVmw3LVRMVGtVQXdGa0lkb2owSDRjY09lQVpJZURGRVkwalh2eWtHNUZlSS1iZEhRYWR0VmhkTVJNakhlTW5UNHRYR1Fnem1iVHdGTE5EVHNIWUROSXNuekk4WkU1SVd3dVBRTUE?oc=5",
+   "quelle": "Hardware Busters",
+   "zeit": "2026-12-17T19:08:44Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "china",
+    "nvidia-datacenter",
+    "tsmc"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "langfristig",
+   "kategorie": "Konkurrenz",
+   "zusammenfassung": "Ein Mitgründer des chinesischen Chipherstellers SMIC sagt, China liege fünf bis sechs Jahre hinter TSMC und der Rückstand wachse. TSMC fertigt alle Nvidia-GPUs.",
+   "wirkung": "Die Aussage spricht für anhaltende Abhängigkeit Chinas von westlicher Fertigung und stützt die Stellung von TSMC als Nvidia-Zulieferer. Für Nvidia wirkt das indirekt positiv, da chinesische Konkurrenz kurzfristig weniger drängt; die Wirkung auf den Kurs ist aber gering.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T09:01:07Z",
    "reaktion": {
     "start": 137.99,
     "1h": 0.18,
@@ -32949,6 +33186,38 @@
    }
   },
   {
+   "key": "821ac0a9057fce:NVDA",
+   "ticker": "NVDA",
+   "titel": "SK Hynix hat einen Aktienrückkauf im Volumen von 20 Billionen Won abgeschlossen",
+   "titel_original": "SK Hynix Has Completed a 20 Trillion Won Share Buyback.",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRy00VkFhejJLSUVDWmtURGNXcldGbkpXRWYyTWt1U3hzb21qd0YtQm1xdHJNTW9vT09vQi1UazRkY1FnN29aSnVxVElWWjNNZ0c5LWFMNVJCX1dySzJSYWpsVEJuN1pYUVFTZmxRRTVHbUhiOXFKNmwyZm1VUW9RMlg1emhQRGNzZzRxQllGZlg1MzJVeHVObjZFcG94dFJv?oc=5",
+   "quelle": "Moomoo",
+   "zeit": "2026-12-17T09:21:14Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "sk-hynix"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Kapital",
+   "zusammenfassung": "SK Hynix hat ein Aktienrückkaufprogramm im Umfang von 20 Billionen Won abgeschlossen. SK Hynix ist HBM-Speicherlieferant für Nvidia.",
+   "wirkung": "Ein abgeschlossener Rückkauf signalisiert finanzielle Stärke des HBM-Lieferanten und Vertrauen des Managements, was die Lieferfähigkeit indirekt stützt. Direkte Auswirkungen auf den Nvidia-Kurs sind gering.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T09:01:07Z",
+   "reaktion": {
+    "start": 123.06,
+    "1h": 8.98,
+    "seit": 11.95
+   }
+  },
+  {
    "key": "8c2afd6bb86edb:IONQ",
    "ticker": "IONQ",
    "titel": "IBM streicht 230 Stellen in Costa Rica per 10-minütigem Teams-Call, da Beratungsvisa-Regeln verschärft werden",
@@ -33042,6 +33311,72 @@
     "start": 10.42,
     "1h": 8.06,
     "seit": 7.97
+   }
+  },
+  {
+   "key": "09e38f37a26d2b:NVDA",
+   "ticker": "NVDA",
+   "titel": "Micron vs. SK Hynix Aktienanalyse: Das Branchen-Duell 2026",
+   "titel_original": "Micron vs. SK hynix Aktienanalyse: Das Branchen-Duell 2026",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQYVVWZ1pFa21UcDk2cUlRcjJOd19mS0s2TmFaOUNYTjE5X3ZnS01zcFNWQkJMek5rWHlIR2Z4NFpsZnp6YnZoNVZVVkp0aThlV1lkSVM0Y1NTajhQbnNFdUg2cE9sRWgtY05iYzJXVGZZUHVFNmQ5alNtOHhrc3BFMHNabEFCLXl6MzhZ?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-17T09:08:17Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "micron",
+    "sk-hynix"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Vergleichende Aktienanalyse der HBM-Speicherhersteller Micron und SK Hynix für 2026. Es werden keine neuen Fakten zu Nvidia genannt.",
+   "wirkung": "Der Vergleich zweier Zulieferer hat für Nvidia kaum unmittelbare Bedeutung, zeigt aber den Wettbewerb im HBM-Markt. Auf den Kurs wirkt das praktisch nicht.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T09:01:07Z",
+   "reaktion": {
+    "start": 123.06,
+    "1h": 8.98,
+    "seit": 11.95
+   }
+  },
+  {
+   "key": "40f1cb1bd7c4e0:NVDA",
+   "ticker": "NVDA",
+   "titel": "NVIDIA-Aktie: Anthropic verhandelt über 17 Milliarden Dollar für Chips",
+   "titel_original": "NVIDIA Aktie: Anthropic verhandelt über 17 Milliarden Dollar für Chips",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPY0tCaGRtOGIxOFFQS2JOWDFiQjVURXBTYXRrdUdOR0hyZXRZeE9HVC1IMUJ5T1VFUjhGWVFvOEZEM0pIckF3ZkF0VUlIVTl2ODBfeWNHMXgzUkw5cHRTRmhEdFQ5eVlPTlJGLUlNY21CME1mSFZsbVEzZVBoX2UxQjJhT1dEdzNhM3ZRaVlzazZobXJxazJpVnl5bzQxV3REbFpN?oc=5",
+   "quelle": "Goldesel.de",
+   "zeit": "2026-12-17T09:06:14Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "ki-boom",
+    "nvidia-datacenter"
+   ],
+   "stimmung": 2,
+   "wichtigkeit": 3,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Auftrag",
+   "zusammenfassung": "Laut Meldung verhandelt das KI-Unternehmen Anthropic über Chipkäufe im Volumen von 17 Milliarden Dollar, vermutlich bei Nvidia. Ob der Auftrag zustande kommt, ist nicht bestätigt.",
+   "wirkung": "Ein Großauftrag dieser Größe wäre ein deutlich positives Signal für die Nachfrage nach Rechenzentrum-GPUs und den KI-Boom. Da es sich um Verhandlungen handelt, ist der Effekt unsicher und könnte teilweise schon eingepreist sein.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    1.0,
+    4.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T09:01:07Z",
+   "reaktion": {
+    "start": 123.06,
+    "1h": 8.98,
+    "seit": 11.95
    }
   },
   {
@@ -33174,7 +33509,8 @@
    "reaktion": {
     "start": 29.97,
     "1h": 8.24,
-    "seit": 10.28
+    "seit": 10.28,
+    "1d": null
    }
   },
   {
@@ -33206,7 +33542,8 @@
    "reaktion": {
     "start": 8.69,
     "1h": 7.94,
-    "seit": 7.25
+    "seit": 7.25,
+    "1d": null
    }
   },
   {
@@ -33238,7 +33575,8 @@
    "reaktion": {
     "start": 10.42,
     "1h": 8.06,
-    "seit": 7.97
+    "seit": 7.97,
+    "1d": null
    }
   },
   {
@@ -33268,7 +33606,8 @@
    "reaktion": {
     "start": 326.57,
     "1h": 0.18,
-    "seit": 0.66
+    "seit": 0.66,
+    "1d": null
    }
   },
   {
