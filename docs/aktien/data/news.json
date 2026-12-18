@@ -1,6 +1,39 @@
 {
- "stand": "2026-12-18T05:17:19Z",
+ "stand": "2026-12-18T05:32:05Z",
  "meldungen": [
+  {
+   "key": "4d2c7560dd0c7e:NVDA",
+   "ticker": "NVDA",
+   "titel": "TSMC-Aktie: SK Hynix erhält einen Platz im Konsortium",
+   "titel_original": "TSMC Aktie: SK Hynix holt sich einen Platz im Konsortium",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNk5NZ3ZoSDljek83ejFIelJhbVVVaGYwc2k5RnlOd2tkQmtESThsVGhjMkpBSTdEUjNNVnRuREdQd09LN21QeXloREZ0UFBDSUpzN2RLYUpjUGxFWnpNSnhTSDZCSTgySFVUbjVtYmlXYnM1M2dudUpBZGRteVVKeXpmalVRdnZfX2ZSek55RF8wcnM?oc=5",
+   "quelle": "Finanztrends",
+   "zeit": "2026-12-18T05:26:23Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "nvidia-datacenter",
+    "sk-hynix",
+    "tsmc"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "Laut Finanztrends bekommt SK Hynix einen Platz in einem Konsortium rund um TSMC. Die Meldung ist knapp und ohne Details zu Umfang oder Finanzierung.",
+   "wirkung": "Für Nvidia ist das allenfalls indirekt relevant, da SK Hynix HBM-Speicher liefert und TSMC alle Nvidia-GPUs fertigt. Ein stabiler Zulieferer-Verbund könnte die Versorgung langfristig absichern, der Effekt auf den Kurs dürfte aber gering sein.",
+   "sicherheit": 0.4,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T05:29:42Z",
+   "reaktion": {
+    "start": 137.77,
+    "seit": 0.0
+   }
+  },
   {
    "key": "0f66a5492d5714:NVDA",
    "ticker": "NVDA",
@@ -27,6 +60,38 @@
    ],
    "methode": "ki",
    "gefunden": "2026-12-18T05:14:53Z",
+   "reaktion": {
+    "start": 137.77,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "16922e52ac277c:NVDA",
+   "ticker": "NVDA",
+   "titel": "SK Hynix leitet Abwasser des Werks Yongin um und begrenzt BSB-Wert auf 2 mg/L im Jahresmittel",
+   "titel_original": "South Korea's SK Hynix to Route Yongin Fab Effluent Around Gosam Reservoir, Cap BOD at 2mg/L Annual Average",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBISm03dmNDZ3hMNmFtdXprSG1UU0NQdk82NG9JZ2xCQzB1eGtvSjRFYTBTcmZPUjBWMjF0bldBbkkwX3BGOGJONzEwaklvdDZ2OFF6amVPYUhNVmhwUzdwbXZ3ZmFadFNEbXFxTWkyQ3k2SE5Rb2c?oc=5",
+   "quelle": "BigGo Finance",
+   "zeit": "2026-12-18T04:55:00Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "nvidia-datacenter",
+    "sk-hynix"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "langfristig",
+   "kategorie": "Produktion",
+   "zusammenfassung": "SK Hynix plant, Abwasser seines Werks Yongin um das Gosam-Reservoir herumzuleiten und den BSB-Wert auf 2 mg/L im Jahresmittel zu begrenzen. Es handelt sich um Umweltauflagen beim Fabrikbau.",
+   "wirkung": "Umweltauflagen können den Bau neuer Kapazitäten verzögern oder verteuern, was die HBM-Versorgung langfristig beeinflussen könnte. Die Auswirkung auf Nvidia ist nach heutigem Stand gering und schwer abzuschätzen.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T05:29:42Z",
    "reaktion": {
     "start": 137.77,
     "seit": 0.0
@@ -126,7 +191,8 @@
    "gefunden": "2026-12-18T04:59:37Z",
    "reaktion": {
     "start": 137.77,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -158,7 +224,8 @@
    "gefunden": "2026-12-18T04:44:42Z",
    "reaktion": {
     "start": 137.77,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -190,7 +257,8 @@
    "gefunden": "2026-12-18T04:44:42Z",
    "reaktion": {
     "start": 137.77,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -222,7 +290,8 @@
    "gefunden": "2026-12-18T04:44:42Z",
    "reaktion": {
     "start": 137.77,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -253,7 +322,8 @@
    "gefunden": "2026-12-18T04:44:42Z",
    "reaktion": {
     "start": 137.77,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -285,7 +355,8 @@
    "gefunden": "2026-12-18T04:29:44Z",
    "reaktion": {
     "start": 137.77,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -317,7 +388,8 @@
    "gefunden": "2026-12-18T04:44:51Z",
    "reaktion": {
     "start": 33.05,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -349,7 +421,8 @@
    "gefunden": "2026-12-18T04:44:55Z",
    "reaktion": {
     "start": 9.32,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -381,7 +454,8 @@
    "gefunden": "2026-12-18T04:44:59Z",
    "reaktion": {
     "start": 11.25,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -416,7 +490,8 @@
    "gefunden": "2026-12-18T04:44:42Z",
    "reaktion": {
     "start": 137.77,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -449,7 +524,8 @@
    "gefunden": "2026-12-18T04:29:44Z",
    "reaktion": {
     "start": 137.77,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -482,7 +558,8 @@
    "gefunden": "2026-12-18T04:29:49Z",
    "reaktion": {
     "start": 102.34,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -27172,6 +27249,38 @@
    }
   },
   {
+   "key": "205bb4a6496b1f:NVDA",
+   "ticker": "NVDA",
+   "titel": "Outlook, Teams und weitere Microsoft-365-Apps haben Anmeldeprobleme",
+   "titel_original": "Outlook, Teams, Other Microsoft 365 Apps Face Sign-In Issues",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNd1B0WnIzVkRiQmJhdDJORzBBc3BiTTQ0Q2E3ZEVRYktUUGZBamlCVjZCNDBxZlNRcmZBMWU4SjhlbE1NMXQ0MEhwREl6aXRzTmNpXzZrTmRUWW1RWEp4ZVZRZFBOdmpFcWlENnVvUHhHUUY3aTFLWUdTUEFQRXlZZ1pENjA5YjlzaEhJTFNyMFlEa1JXUjVHVl95bVpRVWZnYUpuNHo2ajZrM0l0bjFpc0V2TjRFNDjSAb8BQVVfeXFMTXFjNnZ2NkV1eXlMbHZRc0JRN0tsMEhHbkI5XzQxV3I0cVBQQ1pBVTlfcGtoTG5QZnotQUVUcVhpSnFUNGtGNDIzcW10QzNFT0Z5Si05OE1GblNtdWxMcTNxMTRHUEF6MW1YZ0lLcGhPT09rbGd1TTdLU1dMSWNMTTVPWVNkVjZ3RjI1cWhBLUFzcHpNQThsUjZ6NlhxVVRlXzYxUldzeHp6QzJPcE1uZjY0Ykt3RjFvSzFyVDF4YXc?oc=5",
+   "quelle": "NDTV",
+   "zeit": "2026-12-17T11:06:41Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "Bei Outlook, Teams und weiteren Microsoft-365-Apps gab es Probleme bei der Anmeldung. Die Störung ist laut Meldung vorübergehend.",
+   "wirkung": "Eine kurze Störung bei Software hat für Nvidia praktisch keine Kursrelevanz. Sie betrifft nicht die Investitionsentscheidungen Microsofts bei GPUs.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T05:29:42Z",
+   "reaktion": {
+    "start": 123.06,
+    "1h": 8.98,
+    "seit": 11.95
+   }
+  },
+  {
    "key": "49789479e40605:IONQ",
    "ticker": "IONQ",
    "titel": "Zehn Jahre nach AlphaGo: Moth führt quantengestütztes Go auf den modernsten Maschinen von Quantinuum und IBM aus",
@@ -27275,6 +27384,40 @@
    }
   },
   {
+   "key": "ccf4a4bb10ad9b:NVDA",
+   "ticker": "NVDA",
+   "titel": "TSMC baut Chipfabrik in Texas für 22,6 Mrd. USD",
+   "titel_original": "TSMC To Build $22.6bn Chip Plant In Texas",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5TLS1IYVRmTVBpYld3U3p5eml2b2NCWHA0eE9hM3ZNX01lMXdrVmZydDNTeDlwaFhqU3F5WWd5RWxCdlZLTGUxSmFuR2FZaTZlLWdzdUpsc1hXZWF4LWI3d0ZtbW1vb2tDd2czM3ZXb2sxRnd6?oc=5",
+   "quelle": "Silicon UK",
+   "zeit": "2026-12-17T11:00:49Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "exportverbot",
+    "nvidia-datacenter",
+    "tsmc"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 3,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Produktion",
+   "zusammenfassung": "TSMC plant eine Chipfabrik in Texas mit einem Investitionsvolumen von 22,6 Milliarden US-Dollar. Die Anlage soll Chips in den USA fertigen.",
+   "wirkung": "Da TSMC alle Nvidia-GPUs fertigt, kann eine zusätzliche US-Fertigung die Lieferkette robuster machen und die Abhängigkeit von Taiwan verringern. Der Effekt tritt aber erst mittelfristig ein, und ein Teil der Nachricht dürfte bereits eingepreist sein.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T05:29:42Z",
+   "reaktion": {
+    "start": 123.06,
+    "1h": 8.98,
+    "seit": 11.95
+   }
+  },
+  {
    "key": "4900ecff5f7bef:NBIS",
    "ticker": "NBIS",
    "titel": "GridCARE holt früheren Nebius- und AIB-Manager Eyal Rozen als Vertriebsleiter",
@@ -27338,6 +27481,40 @@
     "start": 8.69,
     "1h": 7.94,
     "seit": 7.25
+   }
+  },
+  {
+   "key": "d87d3885610686:NVDA",
+   "ticker": "NVDA",
+   "titel": "NVIDIA-Aktie: Trump nennt Huang für zehn Jahre voraus",
+   "titel_original": "NVIDIA Aktie: Trump nennt Huang zehn Jahre voraus",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNT244QV84TXQzQ3dFVlpmRU91SWtBSkRzdk5xUXI1enBtVDBvYlBJb29idmVoWGwyQ0w4bWlLRDZJVFV4OUJZdG9aRTBvUDJLSXNxWmoyVDg1b3ZtRFZsQU11c3FOaUh3Y20xYnRLQlVCdElBOWlFeHN4TktuZVBmcHJ0OHFsUnc?oc=5",
+   "quelle": "Goldesel.de",
+   "zeit": "2026-12-17T10:58:45Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "exportverbot",
+    "jensen-huang",
+    "nvidia-datacenter"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Management",
+   "zusammenfassung": "Trump äußert sich zu Jensen Huang und stellt ihn für die kommenden zehn Jahre in eine führende Rolle. Konkrete Maßnahmen oder Auftragsfolgen werden nicht genannt.",
+   "wirkung": "Politische Wertschätzung für den CEO kann das Vertrauen in die Führung stärken, verändert aber die Geschäftszahlen nicht direkt. Mögliche Auswirkungen auf Exportregeln für China bleiben unklar.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -1.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T05:29:42Z",
+   "reaktion": {
+    "start": 123.06,
+    "1h": 8.98,
+    "seit": 11.95
    }
   },
   {
@@ -31597,7 +31774,8 @@
    "reaktion": {
     "start": 326.57,
     "1h": 0.18,
-    "seit": 0.66
+    "seit": 0.66,
+    "1d": null
    }
   },
   {
@@ -39210,6 +39388,41 @@
     "start": 324.61,
     "1h": 0.71,
     "1d": 1.42,
+    "seit": 1.27
+   }
+  },
+  {
+   "key": "db181ff1f82c36:AAPL",
+   "ticker": "AAPL",
+   "titel": "Micron-Aktie steigt, da Apple 8,5 Milliarden Dollar für US-Speicher zusagt",
+   "titel_original": "Micron Stock Rises as Apple Commits $8.5 Billion to US Memory",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxObFlqMmR6RUdjX2haQTlrakN3QWw0X3pvdTN4cVFaNzRCWTVlZkx6NURXUDRGd0hIT2RWZEVielBlUnpvNzBtZWljTTF2MlNkZW9WTy1UcDNXU0ZGS3JfZGZxYlV4S3RLcGpYMlBjNlhFbDlCNDR2MXlaUjZYTnBTR253ZGtFaHdMU0hiV1J4OGR6VklITktMdWxTZlc2Zw?oc=5",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-16T17:21:27Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "apple-services",
+    "iphone",
+    "zoelle"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 3,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Auftrag",
+   "zusammenfassung": "Apple hat laut Meldung eine Zusage über 8,5 Milliarden Dollar für Speicherchips aus US-Produktion gemacht. Die Nachricht betrifft direkt Apples Lieferkette und bewegte vor allem den Kurs von Micron.",
+   "wirkung": "Die Zusage stärkt die Lieferkette in den USA und kann Zölle- und Standortrisiken etwas abfedern, was positiv wirkt. Die Summe ist im Verhältnis zu Apples Umsatz moderat, und ein Teil dürfte bereits eingepreist sein, daher bleibt die Kursauswirkung begrenzt.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T05:29:32Z",
+   "reaktion": {
+    "start": 324.61,
+    "1h": 0.71,
+    "1d": 1.39,
     "seit": 1.27
    }
   },
