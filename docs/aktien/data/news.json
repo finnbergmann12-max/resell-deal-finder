@@ -1,6 +1,69 @@
 {
- "stand": "2026-12-18T10:48:32Z",
+ "stand": "2026-12-18T11:03:50Z",
  "meldungen": [
+  {
+   "key": "3d785e04e44771:NVDA",
+   "ticker": "NVDA",
+   "titel": "Warum rutscht die SK-Hynix-Aktie heute ab? Von Investing.com",
+   "titel_original": "Why is SK hynix stock sliding today? By Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQ2p5MURwYXFwZDFpT0RQVXJjM2pQbGxKbDkxdnYwOWhaZFFSb3lIaE1FV2cwSmNkNlpXY1MwVW5MbEJLOHlFSTI2alFKdnVZTHRGQXBUQzhGaDBtTThtMzRISV9QWHM0WTBZVHhDeVBpMEw1V0pXRHF1MGhYMFVCZ2F0aUhqU2UyTlViTXNkYU8xUXVVZUpNeXBBY3I?oc=5",
+   "quelle": "Investing.com India",
+   "zeit": "2026-12-18T10:44:43Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "nvidia-datacenter",
+    "sk-hynix"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Zulieferer",
+   "zusammenfassung": "Die Aktie des Nvidia-Zulieferers SK Hynix verliert an diesem Tag deutlich an Wert. Die Meldung nennt nur den Kursrückgang, die Ursache bleibt im bereitgestellten Text offen.",
+   "wirkung": "Da SK Hynix HBM-Speicher für Nvidia-GPUs liefert, könnte ein anhaltender Abschlag auf Nachfrage- oder Margensorgen im KI-Speichermarkt hindeuten. Die Auswirkung auf Nvidia ist indirekt und ohne Kenntnis der Ursache unsicher.",
+   "sicherheit": 0.4,
+   "erwartung": [
+    -1.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T11:01:24Z",
+   "reaktion": {
+    "start": 137.77,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "b8311424a72155:NVDA",
+   "ticker": "NVDA",
+   "titel": "Milliardär Bill Ackman sagt, er habe weiterhin kein Interesse an Nvidia nach dem massiven Ausverkauf. Hier ist der Grund.",
+   "titel_original": "Billionaire Bill Ackman Says He’s Still Not Interested in Nvidia After Its Massive Sell-Off. Here’s Why.",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOZ3I1U3RlZTJXdFpGOC1KTW9tdVRzUjlLZ0Izc3pwY0dEcmIxX3RCcUdEQXBpNzM5ZTFzaDVRVnRiX3doQTQxR3Y2cFBLQ1BURFpCZmVla0pXT2x2Z21RQURrN1NIbDl0NElwTkFKZWZvcC1mR3YwTWlETmZmWFctdEw5WVBFcHVRbXhNYU9idGdXclplNlV2bUg4a2xzMEtYYVBkMkJyMFdPd280VGF3ci1tRTRKSUoybkxqX29qc2FGZFVqWVpTZ0R2NzBFUldSTTJEQUpKcGhXRXM?oc=5",
+   "quelle": "The Motley Fool",
+   "zeit": "2026-12-18T10:43:01Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "nvidia-datacenter"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Der Investor Bill Ackman bekräftigt, dass er nach dem starken Kursrückgang der Nvidia-Aktie nicht einsteigen will. Die Meldung ist eine Meinungsäußerung eines Einzelinvestors.",
+   "wirkung": "Einzelne prominente Aussagen gegen einen Einstieg haben meist nur geringen Einfluss auf den Kurs, können aber die Stimmung kurzfristig dämpfen. Die Wirkung hängt davon ab, wie viel der Abverkauf bereits eingepreist ist.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -1.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T11:01:24Z",
+   "reaktion": {
+    "start": 137.77,
+    "seit": 0.0
+   }
+  },
   {
    "key": "b1ac792c81209b:NVDA",
    "ticker": "NVDA",
@@ -520,7 +583,8 @@
    "gefunden": "2026-12-18T10:15:56Z",
    "reaktion": {
     "start": 137.77,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -1693,6 +1757,39 @@
     "start": 137.77,
     "seit": 0.0,
     "1h": null
+   }
+  },
+  {
+   "key": "2b584bc5a7db7e:NVDA",
+   "ticker": "NVDA",
+   "titel": "Trump lobt 265-Milliarden-Dollar-Investition von TSMC in Arizona",
+   "titel_original": "Trump applauds $265 billion TSMC investment in Arizona",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeUdwYXFSY216bVBidmU4R2pXWWM0WnkzM3NidzRCOFFrMUNiZGF5YUxfSHpLYWFFNmozcXRaVEtrMkROYzI3N1hjVmZ1c1gyOEZocTlpdWd3bE9pMzBmemxGeUxWbUlMZWwzZnJUcE1iRUFXWUxXVUxFNk1oU0N1eFBPOGtRZFdWbGl0TXp6ZV9LLWRxXzNnMDVB?oc=5",
+   "quelle": "AZ Big Media",
+   "zeit": "2026-12-18T08:27:14Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "nvidia-datacenter",
+    "tsmc"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Zulieferer",
+   "zusammenfassung": "TSMC kündigt eine sehr große Investition in ein Werk in Arizona an, die der US-Präsident öffentlich begrüßt. Der Ausbau betrifft die Fertigungskapazität in den USA.",
+   "wirkung": "Mehr US-Fertigungskapazität von TSMC kann die Lieferrisiken für Nvidia-GPUs langfristig verringern und ist positiv für die Versorgungssicherheit. Kurzfristig dürfte der Effekt gering sein, da Werke erst Jahre später produzieren.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T11:01:24Z",
+   "reaktion": {
+    "start": 137.77,
+    "1h": null,
+    "seit": 0.0
    }
   },
   {
@@ -32810,7 +32907,8 @@
    "reaktion": {
     "start": 29.97,
     "1h": 8.24,
-    "seit": 10.28
+    "seit": 10.28,
+    "1d": null
    }
   },
   {
@@ -32844,7 +32942,8 @@
    "reaktion": {
     "start": 8.69,
     "1h": 7.94,
-    "seit": 7.25
+    "seit": 7.25,
+    "1d": null
    }
   },
   {
@@ -32879,7 +32978,8 @@
    "reaktion": {
     "start": 326.49,
     "1h": -0.01,
-    "seit": 0.69
+    "seit": 0.69,
+    "1d": null
    }
   },
   {
@@ -32913,7 +33013,8 @@
    "reaktion": {
     "start": 123.06,
     "1h": 8.98,
-    "seit": 11.95
+    "seit": 11.95,
+    "1d": null
    }
   },
   {
@@ -32946,7 +33047,8 @@
    "reaktion": {
     "start": 93.38,
     "1h": 11.06,
-    "seit": 9.6
+    "seit": 9.6,
+    "1d": null
    }
   },
   {
@@ -32979,7 +33081,8 @@
    "reaktion": {
     "start": 8.69,
     "1h": 7.94,
-    "seit": 7.25
+    "seit": 7.25,
+    "1d": null
    }
   },
   {
@@ -33013,7 +33116,8 @@
    "reaktion": {
     "start": 123.06,
     "1h": 8.98,
-    "seit": 11.95
+    "seit": 11.95,
+    "1d": null
    }
   },
   {
@@ -33046,7 +33150,8 @@
    "reaktion": {
     "start": 93.38,
     "1h": 11.06,
-    "seit": 9.6
+    "seit": 9.6,
+    "1d": null
    }
   },
   {
@@ -33079,7 +33184,8 @@
    "reaktion": {
     "start": 93.38,
     "1h": 11.06,
-    "seit": 9.6
+    "seit": 9.6,
+    "1d": null
    }
   },
   {
@@ -33111,7 +33217,8 @@
    "reaktion": {
     "start": 123.06,
     "1h": 8.98,
-    "seit": 11.95
+    "seit": 11.95,
+    "1d": null
    }
   },
   {
@@ -33146,7 +33253,8 @@
    "reaktion": {
     "start": 93.38,
     "1h": 11.06,
-    "seit": 9.6
+    "seit": 9.6,
+    "1d": null
    }
   },
   {
@@ -33178,7 +33286,8 @@
    "reaktion": {
     "start": 93.38,
     "1h": 11.06,
-    "seit": 9.6
+    "seit": 9.6,
+    "1d": null
    }
   },
   {
@@ -33211,7 +33320,8 @@
    "reaktion": {
     "start": 326.57,
     "1h": 0.18,
-    "seit": 0.66
+    "seit": 0.66,
+    "1d": null
    }
   },
   {
@@ -33246,7 +33356,8 @@
    "reaktion": {
     "start": 123.06,
     "1h": 8.98,
-    "seit": 11.95
+    "seit": 11.95,
+    "1d": null
    }
   },
   {
@@ -33278,7 +33389,8 @@
    "reaktion": {
     "start": 93.38,
     "1h": 11.06,
-    "seit": 9.6
+    "seit": 9.6,
+    "1d": null
    }
   },
   {
@@ -33310,7 +33422,8 @@
    "reaktion": {
     "start": 123.06,
     "1h": 8.98,
-    "seit": 11.95
+    "seit": 11.95,
+    "1d": null
    }
   },
   {
@@ -33342,7 +33455,8 @@
    "reaktion": {
     "start": 123.06,
     "1h": 8.98,
-    "seit": 11.95
+    "seit": 11.95,
+    "1d": null
    }
   },
   {
@@ -33375,7 +33489,8 @@
    "reaktion": {
     "start": 93.38,
     "1h": 11.06,
-    "seit": 9.6
+    "seit": 9.6,
+    "1d": null
    }
   },
   {
@@ -33407,7 +33522,8 @@
    "reaktion": {
     "start": 93.38,
     "1h": 11.06,
-    "seit": 9.6
+    "seit": 9.6,
+    "1d": null
    }
   },
   {
@@ -33439,7 +33555,8 @@
    "reaktion": {
     "start": 123.06,
     "1h": 8.98,
-    "seit": 11.95
+    "seit": 11.95,
+    "1d": null
    }
   },
   {
