@@ -1,6 +1,205 @@
 {
- "stand": "2026-12-18T08:17:38Z",
+ "stand": "2026-12-18T08:33:24Z",
  "meldungen": [
+  {
+   "key": "458c7d545a7b7e:NVDA",
+   "ticker": "NVDA",
+   "titel": "Microsoft Aktie: Smith sagt Ja zum KI-Pakt!",
+   "titel_original": "Microsoft Aktie: Smith sagt Ja zum KI-Pakt!",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVXVtU0MxWVVQRlNXeHFrT3dEZDV6MDlqNmhNYnFoS1NhQUc3dVVRQi1uNkJGanNmVTZsUlI1WHl2MlFyMGZ4b2ZYcUtDWXhVcDJGR1RxcFNRNWN0cnhEbUZfOHZ4NWxGNlZnZVk2c0RYeG1udGprVnBfWkgtZW1EVE1ydWhLRXZwUlZaeFUwVndkZkotQXVlQw?oc=5",
+   "quelle": "Börse Express",
+   "zeit": "2026-12-18T08:28:06Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "ki-boom",
+    "microsoft",
+    "nvidia-datacenter"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Kunde",
+   "zusammenfassung": "Laut Überschrift stimmt Microsoft-Chef Smith einem KI-Pakt zu. Der Text ist nur eine Quellenangabe, Details fehlen.",
+   "wirkung": "Microsoft ist einer der größten GPU-Käufer von Nvidia, eine Ausweitung von KI-Investitionen wäre daher eher positiv für die Nachfrage nach Rechenzentrum-GPUs. Da die Meldung dünn ist und keine Zahlen nennt, bleibt die Wirkung auf den Nvidia-Kurs unsicher.",
+   "sicherheit": 0.35,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T08:30:49Z",
+   "reaktion": {
+    "start": 137.77,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "5a40fd81063753:NVDA",
+   "ticker": "NVDA",
+   "titel": "Chinas Tech-Konzerne wollen Speicherbestellungen bei Samsung und SK Hynix kürzen",
+   "titel_original": "China’s tech giants seek to cut memory orders from Samsung, SK Hynix",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE11R0JoYVBtQy1Fdk5pZHJ1SkUxSEJaR3BZNTAxNUhJWmZQMlNxWnBpcWF4aVJ1RkdDRVRtOGNGSEFwcGYxQTJxaHVqV1RQczhtbkRFTWRUeDhsbjJfN3gwXzRMN2RwNlpJMXdjbW0zQVR6S1BHcVdV?oc=5",
+   "quelle": "KED Global",
+   "zeit": "2026-12-18T08:26:00Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "china",
+    "nvidia-datacenter",
+    "samsung",
+    "sk-hynix"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "Chinesische Technologiekonzerne sollen planen, ihre Bestellungen für Speicherchips bei Samsung und SK Hynix zu reduzieren.",
+   "wirkung": "SK Hynix liefert HBM-Speicher, der für Nvidia-GPUs zentral ist. Sinkende Speicherbestellungen aus China könnten auf die Verfügbarkeit und Margen der Zulieferer drücken, und indirekt auch auf Nvidias Lieferkette. Ob China-Nachfrage nach Nvidia-Produkten betroffen ist, geht aus der Meldung nicht hervor.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -2.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T08:30:49Z",
+   "reaktion": {
+    "start": 137.77,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "6d21b7808b8694:NVDA",
+   "ticker": "NVDA",
+   "titel": "Nvidia Aktie: Mietmodell für Cloud-Anbieter!",
+   "titel_original": "Nvidia Aktie: Mietmodell für Cloud-Anbieter!",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNY25MV2s5OThPY1Vycmo2cXRCb05rVTFyMXlLOVdQekJQVm1hRjZHcWMyM2RmUXhnb2FTWFB4LTNGeDdGUzhZNFMxbGRyaU1uRmFyLXI3ZmFuLWZaV3ZGQnM0OVZJcGhfZ2JidldCS2dFbjVmbm1hbUQ1MFE1MWJ4MHJsUWNWN3RKdHpLLWNXUWI5MkVWelZ4WllIaw?oc=5",
+   "quelle": "Börse Express",
+   "zeit": "2026-12-18T08:25:08Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "amazon",
+    "microsoft",
+    "nvidia-datacenter"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "Nvidia soll ein Mietmodell für seine Chips bei Cloud-Anbietern planen oder eingeführt haben. Details sind der Meldung nicht zu entnehmen.",
+   "wirkung": "Ein Mietmodell könnte den Zugang zu Nvidia-Hardware für Kunden erleichtern und wiederkehrende Einnahmen schaffen. Der Effekt auf Umsatz und Kurs hängt von Konditionen ab, die hier fehlen.",
+   "sicherheit": 0.3,
+   "erwartung": [
+    0.0,
+    2.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T08:30:49Z",
+   "reaktion": {
+    "start": 137.77,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "d2e4efeb7bfdee:NVDA",
+   "ticker": "NVDA",
+   "titel": "Auslieferungen verdoppeln: Nvidia-Rivale will binnen eines Jahres zwei Millionen KI-Chips ausliefern",
+   "titel_original": "Auslieferungen verdoppeln: Nvidia-Rivale will binnen eines Jahres zwei Millionen KI-Chips ausliefern",
+   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPWmFNUXI2Ml9kNVdubm5iWjRvdnRkbkVoOXBCbkVfd2trdGZRSWJQR3BTNm9KQll4R0ppbk1mMUxrWWZyTDFZNHJ0clQ5dEpNOHVLaWxMdjVuSnoyeDJraU9DeHdsR292aldhVWxDb25jeE9hOE02Ti14bjZVcHJBSUE1Zk9QcldtRERNNHBVaDE3Zk9laktUSG9IVmlNRWtPQ3VsellDMHBSVGpDcjNjZE81UFFGTmtKeTl3WkhpdW5iVnE5eF9ONHpadHZ0d091NzVOOG5tUndhTnIzLVU5dFpKM29nUVRMQU1yUEJkcWFaeHRoYlJmRG9aSERJUQ?oc=5",
+   "quelle": "FinanzNachrichten.de",
+   "zeit": "2026-12-18T08:23:00Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "amd",
+    "ki-boom",
+    "nvidia-datacenter"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 3,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Konkurrenz",
+   "zusammenfassung": "Ein Nvidia-Konkurrent plant, innerhalb eines Jahres zwei Millionen KI-Chips auszuliefern und damit seine Auslieferungen zu verdoppeln.",
+   "wirkung": "Wachsende Auslieferungen eines Konkurrenten, vermutlich AMD, können Nvidias Marktanteil unter Druck setzen und Preisdruck erzeugen. Da die Nachfrage nach KI-Chips insgesamt hoch ist, könnte der Effekt begrenzt bleiben; die Unsicherheit ist groß.",
+   "sicherheit": 0.55,
+   "erwartung": [
+    -3.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T08:30:49Z",
+   "reaktion": {
+    "start": 137.77,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "174ac23530c737:NBIS",
+   "ticker": "NBIS",
+   "titel": "CoreWeave ist um mehr als 70% gefallen. Hier ist der Kurs, ab dem ich 2027 kaufen würde.",
+   "titel_original": "CoreWeave Is Down More Than 70%. Here's the Price Where I'd Be a Buyer in 2027.",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaGlpNXcyNnozbVRiQy1SR2NyVkJhdkhqWnM2TEwzWEFVdWpqekpydC1XenNhSTlfZWVWMVBabG5ocklLQUZIakQxd2M0UWRMeHVZbUZLckhFa3JaSVV6S1RFNnJXeDRXdmNjSGxnNFgydjJHNmZ3YzQzcEJuTW9VcnVndm5KdDBybDIzb1FpWUNSdnZOZDhOZlNfaVlaMWd1WG92TG1YQjl4d1BQakg2bXE2aUxuUWh2LWdJ?oc=5",
+   "quelle": "The Motley Fool",
+   "zeit": "2026-12-18T08:17:02Z",
+   "via": "coreweave",
+   "via_name": "CoreWeave",
+   "knoten": [
+    "coreweave",
+    "ki-boom",
+    "nebius-cloud"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Konkurrenz",
+   "zusammenfassung": "Ein Motley-Fool-Artikel stellt fest, dass die Aktie des Konkurrenten CoreWeave mehr als 70% verloren hat, und nennt einen möglichen Einstiegskurs.",
+   "wirkung": "Der starke Kursverfall beim direkten Konkurrenten CoreWeave kann die Stimmung im KI-Cloud-Sektor belasten und Bewertungen von Nebius mitziehen. Gleichzeitig zeigt er, dass der Markt bei GPU-Cloud-Anbietern kritischer wird. Die Aussage ist eine Meinungsbeitrag ohne neue Fakten.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -2.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T08:30:54Z",
+   "reaktion": {
+    "start": 102.34,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "1233aaab47c34a:NVDA",
+   "ticker": "NVDA",
+   "titel": "„So ernst wie vier Herzinfarkte“: John Kennedy warnt, die USA hätten die Kontrolle über Nvidia-Chips verloren, die China erreichen",
+   "titel_original": "‘As Serious as Four Heart Attacks’: John Kennedy Warns US Has Lost Control of Nvidia Chips Reaching China as Crypto Bettors Wager on NVDA’s Next Move",
+   "link": "https://www.benzinga.com/markets/prediction-markets/26/12/64282481/john-kennedy-warns-on-chinas-access-to-advanced-nvidia-chips-as-crypto-bettors-wager-on-nvdas-next-move?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-18T08:11:55Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "china",
+    "exportverbot",
+    "nvidia-datacenter"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 3,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Politik",
+   "zusammenfassung": "US-Senator John Kennedy sagt, Chinas Zugang zu fortschrittlichen Nvidia-Chips liege bereits weit außerhalb der Kontrolle Washingtons. Zudem wetten Krypto-Händler auf die Kursbewegungen der Aktie.",
+   "wirkung": "Die Aussage deutet auf mögliche verschärfte Exportregeln hin, was China-Umsätze von Nvidia gefährden könnte. Eine politische Äußerung ist aber noch keine beschlossene Maßnahme, daher bleibt das Risiko unklar.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -3.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T08:30:49Z",
+   "reaktion": {
+    "start": 137.77,
+    "seit": 0.0
+   }
+  },
   {
    "key": "c9dde4ba6c4818:IONQ",
    "ticker": "IONQ",
@@ -122,6 +321,38 @@
    ],
    "methode": "ki",
    "gefunden": "2026-12-18T08:15:05Z",
+   "reaktion": {
+    "start": 137.77,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "97cda1e23b15cc:NVDA",
+   "ticker": "NVDA",
+   "titel": "Nvidia-Rivale will binnen eines Jahres zwei Millionen KI-Chips ausliefern",
+   "titel_original": "Nvidia-Rivale will binnen eines Jahres zwei Millionen KI-Chips ausliefern",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOTXV0Y3hPbmkyOEx4ckIxLWR4ZkdocUhoUm9SUm1mM3lIX285T0tQY0pyTVZPRlFLMV9vNkhjNl9PZml2c2NJSzF2UWxKamZ3ekZfQ2dnSURYTTRxQURFTFlvM25qR0hwMU1jWWZTZXFhU0RJeXRUTEo5MUE0Zl93NDJBNnBfRE8wVVRuUmFmUmZPelIxUEtvTkRpMlNsUnhwUkM0LUhXcWhTVXg4dTRfOFZzMEplWG1rUm5USWdYVnNOaVRlSTB2a3VXLUJ2aFZB?oc=5",
+   "quelle": "wallstreetONLINE",
+   "zeit": "2026-12-18T08:00:00Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "amd",
+    "nvidia-datacenter"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Konkurrenz",
+   "zusammenfassung": "Ein Nvidia-Konkurrent will binnen eines Jahres zwei Millionen KI-Chips ausliefern. Dies ist eine Doppelmeldung zu einer bereits bekannten Nachricht.",
+   "wirkung": "Gleiche Nachricht wie zuvor. Der mögliche Druck auf Nvidias Marktanteil ist bereits in der Einschätzung der Schwesternmeldung berücksichtigt, eine zusätzliche Wirkung ist kaum zu erwarten.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T08:30:49Z",
    "reaktion": {
     "start": 137.77,
     "seit": 0.0
@@ -511,7 +742,8 @@
    "gefunden": "2026-12-18T07:45:18Z",
    "reaktion": {
     "start": 102.34,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -542,7 +774,8 @@
    "gefunden": "2026-12-18T07:45:25Z",
    "reaktion": {
     "start": 9.32,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -574,7 +807,8 @@
    "gefunden": "2026-12-18T07:45:09Z",
    "reaktion": {
     "start": 137.77,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -605,7 +839,8 @@
    "gefunden": "2026-12-18T07:45:18Z",
    "reaktion": {
     "start": 102.34,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -637,7 +872,8 @@
    "gefunden": "2026-12-18T07:30:12Z",
    "reaktion": {
     "start": 9.32,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -672,7 +908,8 @@
    "gefunden": "2026-12-18T07:45:09Z",
    "reaktion": {
     "start": 137.77,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -708,7 +945,8 @@
    "gefunden": "2026-12-18T07:30:09Z",
    "reaktion": {
     "start": 102.34,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -740,7 +978,8 @@
    "gefunden": "2026-12-18T08:00:09Z",
    "reaktion": {
     "start": 137.77,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -33171,7 +33410,8 @@
    "reaktion": {
     "start": 93.38,
     "1h": 11.06,
-    "seit": 9.6
+    "seit": 9.6,
+    "1d": null
    }
   },
   {
@@ -33203,7 +33443,8 @@
    "reaktion": {
     "start": 326.57,
     "1h": 0.18,
-    "seit": 0.66
+    "seit": 0.66,
+    "1d": null
    }
   },
   {
