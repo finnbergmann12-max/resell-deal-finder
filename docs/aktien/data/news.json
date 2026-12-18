@@ -1,6 +1,71 @@
 {
- "stand": "2026-12-18T23:36:22Z",
+ "stand": "2026-12-18T23:46:27Z",
  "meldungen": [
+  {
+   "key": "70808c43dd7c1f:QBTS",
+   "ticker": "QBTS",
+   "titel": "D-Wave Quantum-Aktie steigt um 8% nach Reuters-Bericht über JPMorgans Vorstoß bei post-quantum Verschlüsselung",
+   "titel_original": "D-Wave Quantum stock rises 8% after Reuters reports JPMorgan's post-quantum encryption push",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE11ajM3OXZQSGZlZlQ3c3QzbXB1S3g2T1dyWmt4bnF1cDdGWDhsWnFkREtzLW16SVA0azVTZHFOYVF3Y1dqaTdSdlpkWjk1djMyTm9TT2JNOGhwWGJ2TklSS3MwVG5DOVJ5c0xBNWYweUJxMThmR3VlekhpaDBKUQ?oc=5",
+   "quelle": "Crypto Briefing",
+   "zeit": "2026-12-18T23:36:58Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "annealing",
+    "pqc",
+    "quanten-thema"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Laut Reuters treibt JPMorgan die Entwicklung post-quantensicherer Verschlüsselung voran, und die D-Wave-Aktie legte daraufhin rund 8% zu. Der Anstieg dürfte vor allem durch das allgemeine Quantencomputing-Thema und Stimmung getrieben sein.",
+   "wirkung": "Der Kurssprung ist eher stimmungsgetrieben als fundamental, da JPMorgan nicht direkt mit D-Wave zusammenarbeitet. Solche Bewegungen können schnell wieder abflachen. Die Nachricht stärkt das Thema Quantenrisiko für Verschlüsselung, was dem Quantencomputing-Hype zugutekommen kann, ist aber keine Änderung der Geschäftslage.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    3.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T23:44:04Z",
+   "reaktion": {
+    "start": 10.42,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "578786a84c9c28:QBTS",
+   "ticker": "QBTS",
+   "titel": "Warum die D-Wave Quantum-Aktie heute gestiegen ist",
+   "titel_original": "Why D-Wave Quantum Stock Popped Today",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQS1Nva2VFTnRETzdKcDNTaDRKR3VlRk4xR1o4TU5rak4yZ2VUaE5SdkFXckl3STVwZmhnallZUzhnWUtYV2t1Y3BILW16Z1VNM1p3UmVNUE9WVUVwd05iOTBaQm81a3VRb29LSGR3S19OM0hMV2VoLTVuN0VWTUxSM0hOSi0yNm8?oc=5",
+   "quelle": "The Motley Fool",
+   "zeit": "2026-12-18T23:29:57Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "pqc",
+    "quanten-thema"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Ein Artikel von The Motley Fool erklärt den heutigen Kursanstieg der D-Wave-Aktie. Er bezieht sich vermutlich auf dieselbe Meldung zu JPMorgan und post-quantum Verschlüsselung und enthält keine neuen Fakten.",
+   "wirkung": "Da es sich um eine Erklärung eines bereits bekannten Kursanstiegs handelt, ist kaum neue Information enthalten. Der Effekt auf den Kurs dürfte gering sein und bereits eingepreist. Die Stimmung im Quantencomputing-Umfeld bleibt kurzfristig der Haupttreiber.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T23:44:04Z",
+   "reaktion": {
+    "start": 10.42,
+    "seit": 0.0
+   }
+  },
   {
    "key": "27e77167533eea:NVDA",
    "ticker": "NVDA",
@@ -351,7 +416,8 @@
    "gefunden": "2026-12-18T22:48:27Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -385,7 +451,8 @@
    "gefunden": "2026-12-18T22:48:17Z",
    "reaktion": {
     "start": 337.76,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -418,7 +485,8 @@
    "gefunden": "2026-12-18T22:48:27Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -15420,6 +15488,38 @@
    }
   },
   {
+   "key": "8579f93fb58d42:NVDA",
+   "ticker": "NVDA",
+   "titel": "Nvidia-Aktie ist 2026 um 33 % gefallen. Ist sie vor dem Jahreswechsel ein Kauf?",
+   "titel_original": "Nvidia Stock Is Down 33% in 2026. Is It a Buy Before the New Year?",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0tbHdEWUNkdWpfUVFEekl6QUtjbGNhQ0NQbkgwM2thNUVLdDJnQi0zeG84bEZqa3RWaVVFeXdqTHBpc21ZaWY3N0FfdjllM01CY29VWXpWRlQ?oc=5",
+   "quelle": "Webull",
+   "zeit": "2026-12-18T11:48:04Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "nvidia-datacenter"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Ein Anlegermagazin bilanziert den starken Kursrückgang der Nvidia-Aktie im Jahr 2026 und fragt nach einer Kaufchance. Es handelt sich um eine Meinungsbeobachtung ohne neue Unternehmensdaten.",
+   "wirkung": "Solche Artikel spiegeln meist eine bereits bekannte Kursschwäche wider und geben kaum neue Impulse. Ob sich die Stimmung dreht, ist ungewiss, deshalb nur geringe Kursbewegung zu erwarten.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -1.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T23:43:57Z",
+   "reaktion": {
+    "start": 137.949,
+    "1h": -1.17,
+    "seit": 2.37
+   }
+  },
+  {
    "key": "f9e26e196cef91:AAPL",
    "ticker": "AAPL",
    "titel": "Polens EMP und Foxconn unterzeichnen EV-Joint-Venture für Werk in Jaworzno",
@@ -24011,6 +24111,42 @@
    }
   },
   {
+   "key": "9c1173688f4bea:NVDA",
+   "ticker": "NVDA",
+   "titel": "Samsung Electronics und SK Hynix uneinheitlich, da Microns Ergebnisse Anleger enttäuschen",
+   "titel_original": "Samsung Elec, SK hynix trade mixed as Micron’s results disappoint investors",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE13ZjI4dDBnd09vcWhiNXh1aDRfRXRJcmVLVnZJdFpNMEw3Q0RDUUU5aWJpT3FFRU1lYl9hMVJCampFeGNHZ3pVcGN4aHZrVGlIb0Z1V2tMWQ?oc=5",
+   "quelle": "매일경제",
+   "zeit": "2026-12-18T02:36:07Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "ki-boom",
+    "micron",
+    "nvidia-datacenter",
+    "samsung",
+    "sk-hynix"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Konkurrenz",
+   "zusammenfassung": "Die Aktien der Speicherhersteller Samsung und SK Hynix bewegen sich gemischt, nachdem Micron Zahlen vorgelegt hat, die Anleger enttäuscht haben. Das deutet auf Zweifel an der Nachfrage nach HBM-Speicher hin.",
+   "wirkung": "SK Hynix und Micron sind die HBM-Lieferanten für Nvidias KI-GPUs. Schwache Speicherzahlen können auf eine gedämpfte KI-Nachfrage oder Lieferprobleme hindeuten, was Nvidia belasten kann. Die Wirkung auf Nvidia bleibt jedoch indirekt und unsicher.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -3.0,
+    -1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T23:43:57Z",
+   "reaktion": {
+    "start": 137.949,
+    "1h": -1.17,
+    "seit": 2.37
+   }
+  },
+  {
    "key": "c2c615c628b0ce:NVDA",
    "ticker": "NVDA",
    "titel": "Chinesische Big-Tech-Konzerne wollen langfristige Speicherverträge mit Samsung und SK Hynix kürzen, da DRAM-Spotpreise fallen",
@@ -25737,7 +25873,8 @@
    "reaktion": {
     "start": 9.32,
     "seit": 11.8,
-    "1h": 2.84
+    "1h": 2.84,
+    "1d": null
    }
   },
   {
@@ -25769,7 +25906,8 @@
    "reaktion": {
     "start": 33.05,
     "1h": 2.21,
-    "seit": 11.1
+    "seit": 11.1,
+    "1d": null
    }
   },
   {
@@ -25801,7 +25939,8 @@
    "reaktion": {
     "start": 9.32,
     "1h": 2.84,
-    "seit": 11.8
+    "seit": 11.8,
+    "1d": null
    }
   },
   {
@@ -25833,7 +25972,8 @@
    "reaktion": {
     "start": 11.25,
     "1h": 2.84,
-    "seit": 17.42
+    "seit": 17.42,
+    "1d": null
    }
   },
   {
