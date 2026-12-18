@@ -1,6 +1,107 @@
 {
- "stand": "2026-12-18T07:17:45Z",
+ "stand": "2026-12-18T07:32:34Z",
  "meldungen": [
+  {
+   "key": "8ca6c50523956b:QBTS",
+   "ticker": "QBTS",
+   "titel": "D-Wave Quantum Aktie: Fehlerjagd mit 17 Qubits läuft!",
+   "titel_original": "D-Wave Quantum Aktie: Fehlerjagd mit 17 Qubits läuft!",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMHhvYXptamw4elJ4VEFqUnR0NlNKOVhLR3lqcExoRDVoNnEzVXVwVnBDanp2T2ppS0tPeC1nZnBNQWtBdlJybTNWa05IOUFKdkVmWENKeW5wX1NUTzFUV2hjUVR6bGpaMjB1S3dyaEl2VVJ0NVVNQVpFak52WXdRWThQUzZEaFg4R3J1RUJLaw?oc=5",
+   "quelle": "Finanztrends",
+   "zeit": "2026-12-18T07:23:22Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "annealing",
+    "quanten-thema"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "Ein Finanzportal berichtet über Fehlersuche an einem Quantencomputer mit 17 Qubits bei D-Wave. Der Text selbst ist inhaltlich sehr dünn und nennt keine konkreten neuen Fakten oder Zahlen.",
+   "wirkung": "Eine solche Meldung hat für sich genommen kaum Kurswirkung, da sie eher allgemein und werblich klingt. Möglich ist allenfalls eine kurze Stimmungsreaktion im Umfeld des Quantencomputing-Hypes, die schnell wieder verpufft. Die Einschätzung ist unsicher, da die Quelle kaum Substanz liefert.",
+   "sicherheit": 0.4,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T07:30:12Z",
+   "reaktion": {
+    "start": 9.32,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "3d128e74b172aa:NBIS",
+   "ticker": "NBIS",
+   "titel": "CoreWeave-CDS-Spread fällt um 105 Basispunkte, da Sorgen über KI-Schulden nachlassen; auch Oracle- und Nvidia-Spreads sinken",
+   "titel_original": "CoreWeave CDS spread plunges 105 bps as AI debt concerns ease; Oracle, Nvidia spreads decline- Moneycontrol.com",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSlBwUy1vMFR6azdaV3lNcWY1U0ZKbnRkRmIwaEFsVjN4RXRsOFRhbUxWM083OGZJMmpfS3pHWG5yelZRUi1rdXlYUnNvQ29kU1A2bmJ2MnRVQ1BNQjFQMy1NLS1KVHVuSnFocnIyVFdQdXowN1M0S2t1ZGVIOWdTZWxsenNYVVQwTGJDSG55ZXFlSlR5clI1OTZUYmNaMXpidDN3NllRMnczc1k5TGRLVGtCdzFXckQzRlpScw?oc=5",
+   "quelle": "LinkedIn",
+   "zeit": "2026-12-18T07:21:30Z",
+   "via": "coreweave",
+   "via_name": "CoreWeave",
+   "knoten": [
+    "NVDA",
+    "coreweave",
+    "finanzierung",
+    "ki-boom",
+    "nebius-cloud",
+    "oracle"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Finanzierung",
+   "zusammenfassung": "Die Kreditausfallabsicherung (CDS) von CoreWeave ist deutlich gefallen, ebenso die von Oracle und Nvidia. Der Markt bewertet das Risiko kreditfinanzierter KI-Infrastruktur also etwas entspannter.",
+   "wirkung": "Sinkende Finanzierungsrisiken im KI-Cloud-Sektor sprechen tendenziell für günstigere Kapitalkosten auch bei Nebius, das ebenfalls stark auf Fremdkapital für GPU-Käufe angewiesen ist. Der Effekt ist eher indirekt und kann sich schnell wieder drehen.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T07:30:09Z",
+   "reaktion": {
+    "start": 102.34,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "e734e21a71b811:NVDA",
+   "ticker": "NVDA",
+   "titel": "Samsung soll bei DRAM-Umsatz 2026 wieder Platz 1 zurückerobern, SK Hynix auf Platz 2",
+   "titel_original": "Samsung Electronics to Retake No. 1 Spot in Annual DRAM Revenue, SK Hynix Seen at No. 2",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBNOVpHWU9nak9FOWpGTW9PZHRhY3U3S19MdE1KOEp6aWxjeFppS0ZhOVhQbXRtWnVPXzc5OUc2dnAwVlY4dkF1akJTb3ZsN0JfSlo0WQ?oc=5",
+   "quelle": "bloomingbit",
+   "zeit": "2026-12-18T07:15:17Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "micron",
+    "samsung",
+    "sk-hynix"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Laut Bericht wird Samsung im Jahresvergleich wieder die größte DRAM-Umsatzposition einnehmen, SK Hynix folgt auf Platz zwei. Es geht um Marktanteile im Speichermarkt.",
+   "wirkung": "SK Hynix ist HBM-Lieferant für Nvidia-GPUs. Ein Rangwechsel bei DRAM ändert wenig an der HBM-Versorgung, zeigt aber den starken Speicherzyklus. Der Effekt auf Nvidia ist indirekt und gering.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -0.5,
+    0.5
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T07:30:01Z",
+   "reaktion": {
+    "start": 137.77,
+    "seit": 0.0
+   }
+  },
   {
    "key": "d89f11248a0717:AAPL",
    "ticker": "AAPL",
@@ -98,6 +199,38 @@
    "gefunden": "2026-12-18T07:15:15Z",
    "reaktion": {
     "start": 102.34,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "684d6f1de2b675:NVDA",
+   "ticker": "NVDA",
+   "titel": "Nvidia Aktie: Vera-Rubin nur unter Auflagen",
+   "titel_original": "Nvidia Aktie: Vera-Rubin nur unter Auflagen",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB1cHNzaGVMZTRXZjZaMEpKVk5WZ2dBQlNsM2ZwVWJmVy0yc3U1aVZieE9EOEFhZWdGNnZrUXRuYlc0MXVHZzc2TWdkZ2txMHhQaDFfV0ZQalYxN01mZzVwWjBfQXBydDQtLUlaSnZqRFlDQnAwT1FDTVFKTExkdw?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-18T06:58:06Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "nvidia-datacenter",
+    "tsmc"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 3,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "Die nächste Rechenzentrum-Plattform Vera Rubin scheint nur mit Auflagen freigegeben zu werden. Details zu den Auflagen werden im Artikel offenbar nicht vollständig genannt.",
+   "wirkung": "Verzögerungen oder Auflagen bei der neuen Datacenter-Generation könnten Umsatz im Folgejahr verschieben und die Wachstumserwartung dämpfen. Die Unsicherheit ist hoch, da die Tragweite der Auflagen unklar ist.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -3.0,
+    -1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T07:30:01Z",
+   "reaktion": {
+    "start": 137.77,
     "seit": 0.0
    }
   },
@@ -326,7 +459,8 @@
    "gefunden": "2026-12-18T06:45:11Z",
    "reaktion": {
     "start": 137.77,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -357,7 +491,8 @@
    "gefunden": "2026-12-18T06:45:00Z",
    "reaktion": {
     "start": 328.73,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -391,7 +526,8 @@
    "gefunden": "2026-12-18T06:45:15Z",
    "reaktion": {
     "start": 102.34,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -422,7 +558,8 @@
    "gefunden": "2026-12-18T06:29:59Z",
    "reaktion": {
     "start": 328.73,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -2684,6 +2821,39 @@
     "start": 9.32,
     "seit": 0.0,
     "1h": null
+   }
+  },
+  {
+   "key": "bffdbb69583b78:NVDA",
+   "ticker": "NVDA",
+   "titel": "Nvidia so billig wie seit Mai 2025 nicht mehr: KI-Kater an der Wall Street",
+   "titel_original": "Nvidia so billig wie seit Mai 2025 nicht mehr: KI-Kater an der Wall Street",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRjJlTmhKYldkSE42SmpHYjg3SFgtOUw3Wms2Vm1QQ2ZlRXBYUkdCeFNGNTB2TDVRckdDZnpMOV9TU2h3RnBnblRoMThqMFVyaWRjZmw2YWxsLXZycS1OR2MyUGF3cW1PMEF3VHlrRWFFR1dTOU9MT0tkeWZmRmdEQ3d0VnJKVlR0YXVHdXN2X0ZxQnc1amdTZzJjUU0zekpaUk11M1lrVE5GUmZlYlBncExoQjZNZw?oc=5",
+   "quelle": "wallstreetONLINE",
+   "zeit": "2026-12-18T03:22:30Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "ki-boom",
+    "nvidia-datacenter"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Die Nvidia-Aktie notiert so niedrig bewertet wie seit Mai 2025 nicht mehr, begleitet von Skepsis gegenüber KI-Investitionen an der Wall Street. Der Titel ist unter Druck.",
+   "wirkung": "Die Stimmung gegenüber dem KI-Thema hat sich eingetrübt, was Kurse von Nvidia belasten kann. Gleichzeitig kann die niedrige Bewertung Kaufinteresse wecken. Ob der Trend anhält, ist offen.",
+   "sicherheit": 0.55,
+   "erwartung": [
+    -4.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T07:30:01Z",
+   "reaktion": {
+    "start": 137.77,
+    "1h": null,
+    "seit": 0.0
    }
   },
   {
@@ -30630,6 +30800,38 @@
    }
   },
   {
+   "key": "776acbe94dfb29:NVDA",
+   "ticker": "NVDA",
+   "titel": "NVIDIA Aktie: Raskin prüft FBI-Umgang mit Huang-Affäre",
+   "titel_original": "NVIDIA Aktie: Raskin prüft FBI-Umgang mit Huang-Affäre",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQlBtTTQxMGVsRlA2Y2pXYmNZQUxWOHotVk5MZmtWbEZWa3NOalBmejFkbVV6WWxjZ3NSSU9uZmNiOFBBYWlNTGJtZmJxZmlLVW4wRW1VWmZaUUtNc2NwV3FnUUFsV1o4WXNBUUgyRkx1LUlVRm5TNHU3REpOU1JvNEJQUUVwbk5iZXNRQ25B?oc=5",
+   "quelle": "Goldesel.de",
+   "zeit": "2026-12-17T10:06:15Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "jensen-huang"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Management",
+   "zusammenfassung": "Ein Senator prüft den Umgang des FBI mit einer Affäre um Konzernchef Jensen Huang. Details und Tragweite sind aus der Meldung nicht eindeutig erkennbar.",
+   "wirkung": "Reputationsrisiko und mögliche politische Unruhe rund um die Führung könnten kurzfristig auf den Kurs drücken. Ob daraus rechtliche oder operative Folgen entstehen, ist derzeit offen.",
+   "sicherheit": 0.45,
+   "erwartung": [
+    -3.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T07:30:01Z",
+   "reaktion": {
+    "start": 123.06,
+    "1h": 8.98,
+    "seit": 11.95
+   }
+  },
+  {
    "key": "3540337585c8c1:AAPL",
    "ticker": "AAPL",
    "titel": "TSMC baut 22,6-Mrd.-Dollar-Werk in Texas",
@@ -32671,7 +32873,8 @@
    "reaktion": {
     "start": 326.57,
     "seit": 0.66,
-    "1h": 0.18
+    "1h": 0.18,
+    "1d": null
    }
   },
   {
@@ -32704,7 +32907,8 @@
    "reaktion": {
     "start": 29.97,
     "seit": 10.28,
-    "1h": 8.24
+    "1h": 8.24,
+    "1d": null
    }
   },
   {
@@ -32736,7 +32940,8 @@
    "reaktion": {
     "start": 10.42,
     "seit": 7.97,
-    "1h": 8.06
+    "1h": 8.06,
+    "1d": null
    }
   },
   {
@@ -32769,7 +32974,8 @@
    "reaktion": {
     "start": 326.57,
     "seit": 0.66,
-    "1h": 0.18
+    "1h": 0.18,
+    "1d": null
    }
   },
   {
@@ -32803,7 +33009,8 @@
    "reaktion": {
     "start": 326.57,
     "seit": 0.66,
-    "1h": 0.18
+    "1h": 0.18,
+    "1d": null
    }
   },
   {
@@ -32835,7 +33042,8 @@
    "reaktion": {
     "start": 10.42,
     "seit": 7.97,
-    "1h": 8.06
+    "1h": 8.06,
+    "1d": null
    }
   },
   {
@@ -32868,7 +33076,8 @@
    "reaktion": {
     "start": 8.69,
     "seit": 7.25,
-    "1h": 7.94
+    "1h": 7.94,
+    "1d": null
    }
   },
   {
@@ -32900,7 +33109,8 @@
    "reaktion": {
     "start": 29.97,
     "seit": 10.28,
-    "1h": 8.24
+    "1h": 8.24,
+    "1d": null
    }
   },
   {
@@ -32932,7 +33142,8 @@
    "reaktion": {
     "start": 29.97,
     "1h": 8.24,
-    "seit": 10.28
+    "seit": 10.28,
+    "1d": null
    }
   },
   {
@@ -32966,7 +33177,8 @@
    "reaktion": {
     "start": 326.57,
     "seit": 0.66,
-    "1h": 0.18
+    "1h": 0.18,
+    "1d": null
    }
   },
   {
