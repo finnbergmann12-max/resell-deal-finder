@@ -1,6 +1,235 @@
 {
- "stand": "2026-12-18T13:18:59Z",
+ "stand": "2026-12-18T13:34:22Z",
  "meldungen": [
+  {
+   "key": "5d42847d48f377:AAPL",
+   "ticker": "AAPL",
+   "titel": "100 Nvidia-Chips aus Taiwans Foxconn gestohlen und nach China und Hongkong geschmuggelt",
+   "titel_original": "100 Nvidia chips stolen from Taiwan’s Foxconn, smuggled to China, Hong Kong",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOaV9CUjMxT3JWb1FBN1FqYnZiTEVBdF9HdmNleGtDQmt3cmJXSXNiemFpdkhhWUlzTk15akJGWkxzRm1BdTEyWkZzbDlSdmM4X1ZiV0k3ajhOdVRGQXhMc24yVjZuVEhKQi1GLVZZWTdLNGJ2b2hnTUp4TDJHNFBJLUFQRFZ3TzE4NmZETWVQSk1UQndUVjdjR1ZqVGVZcTNCSm9kdzJ4U3V1a0EtVGVjLWRuSUVyNGk2U1BLaHZ5eWFpSF9OTzNSZkUtYTAxLWlRdWVF0gHaAUFVX3lxTFBTejJMTkdpcmdGTkRMNGo0Q19IeUwweWo1WFBxUU8zbDF2cklWaGl6b1JTeEh2QWtxeEduaUpnUGV5aXY4UTRzVTBCZlhBbF9YaTVTUGZ1aDJJNnpCemd5S00zcTVCWkxHZEwteVBocUNSbVlFZDR5UnB5dElOSWVvX2Y5a3pNUFlrR0YxZHdGeTBfZkIyamJIR0R5UF9jWDR3cEp6WmdOUWhKR0pndEhKVjNpUDZTOG90Q3ktMzN5R0pwei1UMm5GVkp5REVXaVJCRXZDUHNIU1FR?oc=5",
+   "quelle": "The Indian Express",
+   "zeit": "2026-12-18T13:23:51Z",
+   "via": "foxconn",
+   "via_name": "Foxconn",
+   "knoten": [
+    "china",
+    "foxconn",
+    "iphone",
+    "tsmc"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "Laut Bericht wurden etwa 100 Nvidia-Chips bei Foxconn in Taiwan gestohlen und illegal nach China und Hongkong geschmuggelt. Apple ist nicht direkt betroffen, Foxconn ist aber einer der wichtigsten Montagepartner für iPhones.",
+   "wirkung": "Der Vorfall rückt Foxconn in den Fokus von Sicherheits- und Exportkontrollfragen, besonders beim Umgang mit China. Für Apple dürfte der direkte Effekt gering sein, sofern die Produktion nicht gestört wird. Bei verschärften Auflagen oder Ermittlungen gegen Foxconn könnte das Sentiment aber leicht belasten.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -0.5,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T13:31:29Z",
+   "reaktion": {
+    "start": 328.73,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "89a00ac42cf57d:NVDA",
+   "ticker": "NVDA",
+   "titel": "Baillie Gifford erhöht Beteiligung an Anthropic, bleibt optimistisch für Nvidia",
+   "titel_original": "Baillie Gifford erhöht Beteiligung an Anthropic, bleibt optimistisch für Nvidia.",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE81aXdqZmI3Z0hpNmprMW96REdZWFV5RjFROGpmN0NhdnluSUxLa0JyNHFHN2dodlNuNG95d1JwLXpRUUNiUjVOLU9ucmdlMzJwUjJCVVJpcDc4Wm1MWU9qOTZzVk5pN2I1dHNWSkx2c0lxLXFkejcycmdPZw?oc=5",
+   "quelle": "de.qz.com",
+   "zeit": "2026-12-18T13:21:55Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "ki-boom",
+    "nvidia-datacenter"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Der Investor Baillie Gifford stockt seine Beteiligung an Anthropic auf und äußert sich optimistisch zu Nvidia. Es handelt sich um eine Einschätzung eines Großinvestors.",
+   "wirkung": "Die positive Haltung eines Großinvestors kann die Stimmung stützen, ist aber nur eine Meinung und kaum kursbewegend. Der Hinweis auf Anthropic verweist indirekt auf die anhaltende Nachfrage nach KI-Rechenleistung, die Nvidias Rechenzentrumsgeschäft zugutekommt.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T13:31:41Z",
+   "reaktion": {
+    "start": 137.77,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "e4933861185269:MP",
+   "ticker": "MP",
+   "titel": "MP Materials Aktie: Brasilien erwägt Seltenerd-Stopp für die USA – was heißt das für den Neodym-Markt?",
+   "titel_original": "MP Materials Aktie: Brasilien erwägt Seltenerd-Stopp für die USA – was heißt das für den Neodym-Markt?",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVWlHc08zU1VjVHFobVdGX0tULU9VUXppYkNlUll2b0hjYWRjVnVUd2N0N2I0V0FlQUtHLVVyYVNHVDRNTmUwS0J6bXlvam90dmlnMDlYZi1GcGpvbnRQYnA0c29JellIRFdpc3U4SkxBMHJLR1BOTjVRNFU5ZTk2anlvQ0pJd3dWcXNjTEZScm0tMUNtN0I3YnZVUGtRUQ?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-18T13:20:14Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "china",
+    "china-se",
+    "mp-magnete",
+    "ndpr"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Brasilien prüft laut Bericht, den Export von Seltenen Erden in die USA zu stoppen. Der Artikel selbst bleibt inhaltlich dünn und beschreibt vor allem die Auswirkungen auf den Neodym-Markt.",
+   "wirkung": "Ein Exportstopp aus Brasilien würde das globale Angebot an Seltenen Erden weiter verknappen und könnte die Preise für NdPr stützen, wovon MP Materials als US-Produzent profitieren könnte. Unsicher ist, ob die Maßnahme tatsächlich umgesetzt wird und wie stark Brasilien als Lieferant für die USA überhaupt ins Gewicht fällt.",
+   "sicherheit": 0.4,
+   "erwartung": [
+    0.0,
+    2.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T13:32:01Z",
+   "reaktion": {
+    "start": 33.2,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "6911192f2feb6d:AAPL",
+   "ticker": "AAPL",
+   "titel": "Apple Aktie: Deep Value Investing stuft ab",
+   "titel_original": "Apple Aktie: Deep Value Investing stuft ab!",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNd0V6alhfdkxQZ3JLYkd6Y2xoZ0s1RGdraVNXRjNTM0NpMlZSMmlOV2ZMVDlYRlhOS3pfUHU1bGl5QlBjQnRxRUY0dkJYV1lhekhPclF3N1RvOXRKRU51aXRxcDRQMlo2UEh5UFR0elhyNjlCUEZPd3pER3BKalI2bVJxMA?oc=5",
+   "quelle": "Börse Global",
+   "zeit": "2026-12-18T13:18:26Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "apple-services"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Der Finanzdienst Deep Value Investing hat die Apple-Aktie abgestuft. Die Meldung betrifft die Einschätzung eines einzelnen Dienstes und enthält laut Titel keine neuen Fundamentaldaten.",
+   "wirkung": "Einzelne Abstufungen von kleineren Research-Häusern bewegen den Kurs meist kaum, da Marktteilnehmer sie oft schon erwarten. Der Effekt ist allenfalls kurzfristig und gering. Ohne Begründung ist die Aussagekraft begrenzt.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -0.5,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T13:31:29Z",
+   "reaktion": {
+    "start": 328.73,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "5d39b95744bd60:NVDA",
+   "ticker": "NVDA",
+   "titel": "Nvidia-Aktie steigt um 12 % vom Tief nahe dem 2026er Niveau, während der Skandal um Jensen Huang sich vertieft",
+   "titel_original": "Nvidia Stock Surges 12% From Near 2026 Low as Jensen Huang Scandal Deepens",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB0MjNFVzdkd0RKTGZPU0Y5bGZXdHh2eGxodTRzdEZ6T3YtM0NUWDQ5N2piRmUzdDQ5RW1NWGxMa0xra01nWlpBLVY5MENkYjE1NWY0YUVMaENFREhGbC1HUFhKZjRSQTFLNXFiZQ?oc=5",
+   "quelle": "International Business Times",
+   "zeit": "2026-12-18T13:16:47Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "jensen-huang"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Management",
+   "zusammenfassung": "Die Nvidia-Aktie hat sich nach einem Tief deutlich erholt, gleichzeitig weitet sich ein Skandal um CEO Jensen Huang aus. Die Lage ist widersprüchlich.",
+   "wirkung": "Die Erholung spricht für kurzfristige Kaufnachfrage, der Skandal um die zentrale Führungsfigur schafft aber Unsicherheit über Reputation und mögliche Folgen für Management und Governance. Der Nettoeffekt ist schwer abzuschätzen und die Schwankungen können hoch ausfallen.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -4.0,
+    3.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T13:31:41Z",
+   "reaktion": {
+    "start": 137.77,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "317e1591df1495:NVDA",
+   "ticker": "NVDA",
+   "titel": "Nvidia- und AMD-Aktien fallen nach Micron-Warnung zu Rechenzentrumsgrenzen",
+   "titel_original": "Nvidia and AMD Shares Fall on Micron Warning On Data Center Limits",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-amd-shares-fall-micron-131553244.html?.tsrc=rss",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-18T13:15:53Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "amd",
+    "ki-boom",
+    "micron",
+    "nvidia-datacenter"
+   ],
+   "stimmung": -2,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "Micron-CEO Sanjay Mehrotra warnt vor Grenzen beim Ausbau von Rechenzentren, woraufhin Nvidia- und AMD-Aktien nachgaben. Die Warnung betrifft die Nachfrage nach KI-Hardware.",
+   "wirkung": "Eine Warnung eines wichtigen HBM-Speicherlieferanten vor Ausbaugrenzen von Rechenzentren kann auf eine geringere Nachfrage nach Nvidia-GPUs hindeuten. Zugleich ist unklar, ob es sich um Kapazitätsengpässe oder um eine echte Nachfragedelle handelt, daher bleibt die Einschätzung unsicher.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -4.0,
+    -1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T13:31:41Z",
+   "reaktion": {
+    "start": 137.77,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "0bd0ed960445b3:AAPL",
+   "ticker": "AAPL",
+   "titel": "Foxconn-Tochter, die KI-Server baut, entlässt Mitarbeiter wegen Diebstahls von hunderten Nvidia-B200-KI-Chips",
+   "titel_original": "Foxconn subsidiary that makes AI servers fires employees over theft of hundreds of Nvidia B200 AI chips,",
+   "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxPbjFvaDlTTHVtOS1fSmh4d0FKbGI1UG9QRGRrQUVnc1BBcEZKR0NCeVhHTktjNHFHTkdGb2pka2xiMk9naTY5UGoyQ2ZWTWhYZFRSaVRmNTBNcEVCbEhRbVVtQ25qVDhiUG94ZTRqaW9vcnQtVzJ5dEoxRHBHYTFpUnBwZGhZbWNqOEtEQVVPYkxRRWw1T1FSZTVlZ0QyelY3cm5OSm1hckp5R2toN1U1Ui1GQU1Dejl3NTdDUG54Zko1V25XZTd1bTNhcU5KSExkX09MaGVnS3J5R2lkNDlxcGNFR0FqbzVMeDhuSEhOUi1lcHdFM1lwT0I5eWJnMlRTeldFT3ZSeWdpWjNROEhzOW9QUGE3NjVkUzEybFlMVUdfUGZmdUJiQ2NZNFFJMjdK0gG2AkFVX3lxTE5lQ1h3MXEwS0dkYUo3eGtsb0thaXhuYndtRWxzRjctSV8teUx5d3Y2MjBtdTBOdE83d1Npd3FMdFNuRm5jbTRjY3dNNzlKdG04bVAtM1lDUlFUR0JvYmNIRjdmQW5wOEFxbk5LaXJRX3habG1kNllHYXNYbldlQ2pFWmVveGRSUzBRTlpVQXlXWS1JbjZuSDZnWEp5YXVFUEJDWFo5dlFQeV9KcWp6THVnZ2luMUIwdnMzNWpIbnlQLThxSFFzeUZMc3RiUmh3NE1oeTlwazZPbkR6Ujg0QVpnSl9aZmhoMHR2Qmx1ZXhFbW9HY1NYbHlCODE1STg5SWt2bi15cjdUdjJZLXJTR2NlNmNzQ1l2Nm92elZLb3RleTZXWDFXU2swbGV3TjNoSEpFU20xNVE?oc=5",
+   "quelle": "The Times of India",
+   "zeit": "2026-12-18T13:15:00Z",
+   "via": "foxconn",
+   "via_name": "Foxconn",
+   "knoten": [
+    "china",
+    "foxconn",
+    "iphone"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "Eine Foxconn-Tochter, die KI-Server herstellt, hat Mitarbeiter entlassen, nachdem hunderte Nvidia-B200-Chips gestohlen wurden. Der Vorfall betrifft vor allem den KI-Servermarkt und nicht das iPhone-Geschäft.",
+   "wirkung": "Für Apple ist der Fall vor allem ein Hinweis auf Sicherheitsrisiken bei Foxconn, dem zentralen Montagepartner. Ein direkter Produktionsausfall ist nicht berichtet. Sollte daraus eine Prüfung der Lieferkette oder Reputationsschaden für Foxconn folgen, könnte das die Aktie leicht belasten.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -0.5,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T13:31:29Z",
+   "reaktion": {
+    "start": 328.73,
+    "seit": 0.0
+   }
+  },
   {
    "key": "8fdaec2efab15b:NBIS",
    "ticker": "NBIS",
@@ -94,6 +323,38 @@
    "gefunden": "2026-12-18T13:16:14Z",
    "reaktion": {
     "start": 137.77,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "7ec9ecaa0c9a22:NBIS",
+   "ticker": "NBIS",
+   "titel": "Microsoft-Aktie wirkt attraktiv bewertet, Wall Street sieht 48% Kurspotenzial",
+   "titel_original": "Microsoft Stock Appears Attractively Valued as Wall Street Sees 48% Upside",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZm0xeVJURU9haXJzYlZjMndWalY0Y1NfYTBDRVpSdnFfay10YkdCc1ZfZ2x6RjFRcnZQamh2Z1pWcDRkWlEyRzg5aHZtN0M4NDVDVm9wcGZQSWdWWVBEZG1ITXp1M0hMQnZfelZUaXBTcTB2emxIRlF4MG81Yy1ZRVU2SUlMdnhnR0x4VENmZi1BM2Y0bnVuQzJoQW9lS3pBeFUzdC02NlVzSG5yNWhpU3lXejJzTUlp?oc=5",
+   "quelle": "Barchart.com",
+   "zeit": "2026-12-18T13:07:43Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft",
+    "nebius-cloud"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Barchart berichtet, dass Analysten der Microsoft-Aktie erhebliches Aufwärtspotenzial zuschreiben. Das ist eine Einschätzung zum Kunden, nicht zu Nebius selbst.",
+   "wirkung": "Ein optimistisches Umfeld für Microsoft kann indirekt die Stimmung zu KI-Cloud-Kunden stützen, da Microsoft ein großer Nebius-Kunde ist. Der direkte Effekt auf den Nebius-Kurs dürfte gering bleiben.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T13:31:51Z",
+   "reaktion": {
+    "start": 102.34,
     "seit": 0.0
    }
   },
@@ -544,7 +805,8 @@
    "gefunden": "2026-12-18T12:46:19Z",
    "reaktion": {
     "start": 137.77,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -578,7 +840,8 @@
    "gefunden": "2026-12-18T12:46:19Z",
    "reaktion": {
     "start": 137.77,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -609,7 +872,8 @@
    "gefunden": "2026-12-18T13:16:27Z",
    "reaktion": {
     "start": 102.34,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -642,7 +906,8 @@
    "gefunden": "2026-12-18T12:32:27Z",
    "reaktion": {
     "start": 137.77,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -675,7 +940,8 @@
    "gefunden": "2026-12-18T12:46:19Z",
    "reaktion": {
     "start": 137.77,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -708,7 +974,8 @@
    "gefunden": "2026-12-18T12:32:16Z",
    "reaktion": {
     "start": 328.73,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -2621,6 +2888,73 @@
    "gefunden": "2026-12-18T12:16:00Z",
    "reaktion": {
     "start": 328.73,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "09f1dd7fb4467c:NVDA",
+   "ticker": "NVDA",
+   "titel": "Intels 14A-Fertigung laut Analyst „intakt“ für 2028, während die Ausbeuten steigen; TSMC hat keinen „Grund“, als Backup für TPU-Packaging einzuspringen",
+   "titel_original": "Intel's 14A Production Progress 'Intact' for 2028 as Yields Improve, TSMC Has No 'Reason' to Act as Backup for TPU Packaging: Analyst",
+   "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOQnZPQjAzSGpyTS1mQTd1TEZUU3ZjUTBqVHhLaDVrRlhqRWN5ZUp2S2xBUGI4M2thUFB1VDl6LWd2V1ViWTd3OHRaVmR4eGNZLXp3V3VsYV9JdzR0T1ZiWUVDeEpuUmxEcHFGdldQd1laNkVucnI1MWxWR3NMN1pQd1V0dTBqV1AwVjJOaHl2V1E0S2YyTVBOZzd0UzhCRXh3VUwySmFKb2pZWVdwWUpvY1FnUXVoS3RPMDdCWkNBa2JMVzBBNEpqbndWM1ZfV0xBbjd3Ylh4QzhuQ0F3c0stRXVYbGdlSVVMY0xmd0s4WmlLU3JRYlU4QXFTaW1hOWFVa25ueHF0dU5wT0lUdTZ6bEVfZFA?oc=5",
+   "quelle": "TradingView",
+   "zeit": "2026-12-18T10:29:39Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "intel",
+    "nvidia-datacenter",
+    "tsmc"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Konkurrenz",
+   "zusammenfassung": "Ein Analyst sieht Intels 14A-Fertigungsziel für 2028 auf Kurs und meint, TSMC müsse nicht als Backup für Googles TPU-Packaging einspringen. Es geht um Fertigungsalternativen im Chipmarkt.",
+   "wirkung": "Ein erfolgreicher Intel-Fertigungsstart würde mittelfristig die Abhängigkeit von TSMC verringern und Intel als Konkurrenten stärken, was für Nvidia eine leichte Belastung wäre. Da der Zeitraum weit entfernt ist, bleibt der Effekt gering und unsicher.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -1.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T13:31:41Z",
+   "reaktion": {
+    "start": 137.77,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "b301efe3ceb207:NBIS",
+   "ticker": "NBIS",
+   "titel": "48% Kurspotenzial für Microsoft? Morgan Stanley sieht das so, und hier ist warum",
+   "titel_original": "48% Upside for Microsoft? Morgan Stanley Thinks So, and Here’s How",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNaE5lcElxNzRobk1NZFotY1FSZmFtd0NtYjU4MHZsZUZEaXJKbm5hSk4xQS1mRDEyWEZWYU5abTQxVkRFWUtoQ3ExWVRTektVeDhhSVdwYnhlNGM2cDQ3RmJxR0F0ODVoX0RBNEhFZmVHZ1RWZHlESGZsR0ZtWHB4eEV0T3Y4a0xDdXVtRzdSYnJ6dw?oc=5",
+   "quelle": "TIKR.com",
+   "zeit": "2026-12-18T10:26:06Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft",
+    "nebius-cloud"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "TIKR berichtet über eine Morgan-Stanley-Einschätzung mit 48% Kurspotenzial für Microsoft. Es geht um den Großkunden von Nebius, nicht um Nebius selbst.",
+   "wirkung": "Eine positive Einschätzung zu Microsoft kann das Vertrauen in Nebius' größten Kundenvertrag indirekt stützen. Ein direkter Kurseffekt auf Nebius ist aber unwahrscheinlich und unsicher.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T13:31:51Z",
+   "reaktion": {
+    "start": 102.34,
     "1h": null,
     "seit": 0.0
    }
@@ -30166,7 +30500,8 @@
    "reaktion": {
     "start": 123.06,
     "1h": 8.65,
-    "seit": 11.95
+    "seit": 11.95,
+    "1d": null
    }
   },
   {
@@ -30199,7 +30534,8 @@
    "reaktion": {
     "start": 123.28,
     "seit": 11.75,
-    "1h": 8.39
+    "1h": 8.39,
+    "1d": null
    }
   },
   {
@@ -30232,7 +30568,8 @@
    "reaktion": {
     "start": 93.4,
     "seit": 9.57,
-    "1h": 10.57
+    "1h": 10.57,
+    "1d": null
    }
   },
   {
@@ -30266,7 +30603,8 @@
    "reaktion": {
     "start": 326.57,
     "seit": 0.66,
-    "1h": 0.18
+    "1h": 0.18,
+    "1d": null
    }
   },
   {
@@ -30300,7 +30638,8 @@
    "reaktion": {
     "start": 123.28,
     "seit": 11.75,
-    "1h": 8.43
+    "1h": 8.43,
+    "1d": null
    }
   },
   {
@@ -30334,7 +30673,8 @@
    "reaktion": {
     "start": 93.4,
     "seit": 9.57,
-    "1h": 10.63
+    "1h": 10.63,
+    "1d": null
    }
   },
   {
@@ -30369,7 +30709,8 @@
    "reaktion": {
     "start": 123.28,
     "seit": 11.75,
-    "1h": 8.43
+    "1h": 8.43,
+    "1d": null
    }
   },
   {
@@ -30401,7 +30742,8 @@
    "reaktion": {
     "start": 326.57,
     "seit": 0.66,
-    "1h": 0.18
+    "1h": 0.18,
+    "1d": null
    }
   },
   {
@@ -30433,7 +30775,8 @@
    "reaktion": {
     "start": 93.4,
     "seit": 9.57,
-    "1h": 10.63
+    "1h": 10.63,
+    "1d": null
    }
   },
   {
@@ -30467,7 +30810,8 @@
    "reaktion": {
     "start": 326.57,
     "seit": 0.66,
-    "1h": 0.18
+    "1h": 0.18,
+    "1d": null
    }
   },
   {
@@ -30501,7 +30845,8 @@
    "reaktion": {
     "start": 123.28,
     "seit": 11.75,
-    "1h": 8.43
+    "1h": 8.43,
+    "1d": null
    }
   },
   {
@@ -30534,7 +30879,8 @@
    "reaktion": {
     "start": 326.57,
     "seit": 0.66,
-    "1h": 0.18
+    "1h": 0.18,
+    "1d": null
    }
   },
   {
@@ -30567,7 +30913,8 @@
    "reaktion": {
     "start": 93.4,
     "seit": 9.57,
-    "1h": 10.63
+    "1h": 10.63,
+    "1d": null
    }
   },
   {
