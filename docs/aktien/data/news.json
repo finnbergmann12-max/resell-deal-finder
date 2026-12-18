@@ -1,6 +1,163 @@
 {
- "stand": "2026-12-18T06:02:31Z",
+ "stand": "2026-12-18T06:17:50Z",
  "meldungen": [
+  {
+   "key": "45d866dd35e94c:NVDA",
+   "ticker": "NVDA",
+   "titel": "Bosch und Microsoft bringen KI ans Steuer",
+   "titel_original": "Bosch und Microsoft bringen KI ans Steuer",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNW91ZzlYYzNCZlNwbHk1REtOWUt4TUt5UEhleFlzcWI5UDFPRld0dF94S0oyMEc1eWMtb1lKOXl0bW1qU0pUQVRKY1NZalkybnNFYlFfRjRuMWhKbUdGWE9rLUh2STRpN01QUGR6ZmI2SlhWdk9rNGVSZjZGdktJek5jT1pXbmlkZTRuVjZxRHVySjBUWThscGFBTmZZUWxUQmlxOUZNMVdzcUFsTF9xVWRjOHZhVmFKOTZUWlo1dno?oc=5",
+   "quelle": "agrartechnik.ch",
+   "zeit": "2026-12-18T06:11:23Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft",
+    "nvidia-auto"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "langfristig",
+   "kategorie": "Kooperation",
+   "zusammenfassung": "Bosch und Microsoft arbeiten an KI-Lösungen für das Fahren. Die Meldung betrifft Microsoft als Kunden von Nvidia, nicht Nvidia direkt.",
+   "wirkung": "Die Kooperation dürfte Nvidia nur indirekt berühren, etwa wenn KI-Rechenleistung im Auto oder in der Cloud benötigt wird. Ein direkter Effekt auf den Kurs ist kaum zu erwarten.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T06:15:05Z",
+   "reaktion": {
+    "start": 137.77,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "7d3abf034272c9:NVDA",
+   "ticker": "NVDA",
+   "titel": "Microsoft fordert strengere Regeln für autonome KI-Agenten",
+   "titel_original": "Microsoft fordert strengere Regeln für autonome KI-Agenten",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBBRUVjTkszd2UyT2FpWVBDd19Ba0lDZHhQaXJiMXAxVDFZWEpjYzdmdGVtRi1oZmJTZ29iREVtSy1hdkxWRXpCOTV2VFU3YWtqRmlWQzJtTmZTQ0dqWXhHdWFTTU93LXUxS2NBSnlhM0tKbmdvN1c0?oc=5",
+   "quelle": "Forbes Austria",
+   "zeit": "2026-12-18T06:00:00Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "ki-boom",
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "langfristig",
+   "kategorie": "Politik",
+   "zusammenfassung": "Microsoft spricht sich für strengere Regulierung autonomer KI-Agenten aus. Es geht um Regulierungsforderungen, nicht um konkrete Beschränkungen.",
+   "wirkung": "Strengere KI-Regeln könnten mittelfristig die Nachfrage nach KI-Rechenleistung leicht dämpfen, sind aber derzeit nur eine Forderung. Der Effekt auf Nvidia wäre gering und unsicher.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T06:15:05Z",
+   "reaktion": {
+    "start": 137.77,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "836b82aaa3b1a7:IONQ",
+   "ticker": "IONQ",
+   "titel": "IBM streicht 230 Stellen in einer 10-Minuten-Besprechung, Arbeit soll nach Indien verlagert werden: Was ist beim Techkonzern passiert?",
+   "titel_original": "IBM lays off 230 employees in a 10-minute meeting, work reportedly shifts to India: What happened at the tech giant?",
+   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNUHZEckFoNm1qam9nd3pvS25seVhKWGhCT3M2UHJGaS1JM1NSdy1tV2dZWkwyaGpGZXBxT1pNdU9DSDMteWZlNC1jX3VuSldkdGQ5SUxGVXZZSkJqaDZXaG9YM2cycmlxdnc4eWl5Y3BHQm1xM0RhSld5VXBYM3hwVUZJMUZaTk9xWEtsWUpRNmNoV2p1emY5YWlFdFV5ZU9sZnZ1WmNDekM3Ni03cTNFdHN3WVR0UVVyaDVBRmNYSE9hVkg0VC0zTHZnRmRYRFloYmFaaUZDUHRpTVZZNTRWTmFaY0x5NDlRNnJZTnZjeU4taHlOWng4Q2szWTZsdnlQMjA5bW1n0gGLAkFVX3lxTE1QMU1QaERhZ01PQm9DWDVUMlZ5aUZYdlJ2ZGt1eEFUaVk5MWhlVFhKWjVIWVVWNXdXMGw4NGo5NDZxSXJIQnpNMDRrdVRxelAtQUlySEttS3FacGVmU19rS1gwZEF1WUxtaU0tcU5kSkxaTThialpQMkxWT01wcFBQXzBUSDgtLXhGTUk1MWNmN1V4eU1tOGx2T3ZYa2NfMW16aEZBM0JkeXVoRUdnNm1PUUZrT2tGSUpvcm9yOWxDSEwwQVZ1V3NqYktaZVNTZDhDRzZ3aVZzMmpON0REUFcxSzVWNnZ0cGw2Mi1NZHRQUlhrRHJSYkZTeXVOb3cxVG5zc1pMYm9RakFPbw?oc=5",
+   "quelle": "Education Times",
+   "zeit": "2026-12-18T06:00:00Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Management",
+   "zusammenfassung": "IBM hat laut Bericht 230 Mitarbeiter entlassen, die Arbeit soll teilweise nach Indien wandern. Der Text der Quelle ist nur ein Verweis, Details fehlen.",
+   "wirkung": "Für IonQ direkt kaum relevant, da es sich um Kostenmaßnahmen eines Konkurrenten im Allgemeinbereich handelt. Eine indirekte Wirkung auf den Quantenmarkt ist nicht erkennbar; der Kurs dürfte kaum reagieren.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T06:15:15Z",
+   "reaktion": {
+    "start": 33.05,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "836b82aaa3b1a7:QBTS",
+   "ticker": "QBTS",
+   "titel": "IBM streicht 230 Stellen in einer 10-minütigen Besprechung, Arbeit soll nach Indien verlagert werden: Was ist beim Technologiekonzern passiert?",
+   "titel_original": "IBM lays off 230 employees in a 10-minute meeting, work reportedly shifts to India: What happened at the tech giant?",
+   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNUHZEckFoNm1qam9nd3pvS25seVhKWGhCT3M2UHJGaS1JM1NSdy1tV2dZWkwyaGpGZXBxT1pNdU9DSDMteWZlNC1jX3VuSldkdGQ5SUxGVXZZSkJqaDZXaG9YM2cycmlxdnc4eWl5Y3BHQm1xM0RhSld5VXBYM3hwVUZJMUZaTk9xWEtsWUpRNmNoV2p1emY5YWlFdFV5ZU9sZnZ1WmNDekM3Ni03cTNFdHN3WVR0UVVyaDVBRmNYSE9hVkg0VC0zTHZnRmRYRFloYmFaaUZDUHRpTVZZNTRWTmFaY0x5NDlRNnJZTnZjeU4taHlOWng4Q2szWTZsdnlQMjA5bW1n0gGLAkFVX3lxTE1QMU1QaERhZ01PQm9DWDVUMlZ5aUZYdlJ2ZGt1eEFUaVk5MWhlVFhKWjVIWVVWNXdXMGw4NGo5NDZxSXJIQnpNMDRrdVRxelAtQUlySEttS3FacGVmU19rS1gwZEF1WUxtaU0tcU5kSkxaTThialpQMkxWT01wcFBQXzBUSDgtLXhGTUk1MWNmN1V4eU1tOGx2T3ZYa2NfMW16aEZBM0JkeXVoRUdnNm1PUUZrT2tGSUpvcm9yOWxDSEwwQVZ1V3NqYktaZVNTZDhDRzZ3aVZzMmpON0REUFcxSzVWNnZ0cGw2Mi1NZHRQUlhrRHJSYkZTeXVOb3cxVG5zc1pMYm9RakFPbw?oc=5",
+   "quelle": "Education Times",
+   "zeit": "2026-12-18T06:00:00Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Management",
+   "zusammenfassung": "IBM soll 230 Mitarbeiter in einer kurzen Videokonferenz entlassen haben und Teile der Arbeit nach Indien verlagern. Die Quelle ist ein Bildungsportal, die Darstellung wirkt zugespitzt.",
+   "wirkung": "Für den Kurs von D-Wave dürfte das kaum relevant sein, da es IBMs Kerngeschäft außerhalb des Quantenbereichs betrifft. Kostensenkungen bei einem Konkurrenten ändern wenig an der Wettbewerbslage im Quantencomputing.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T06:15:22Z",
+   "reaktion": {
+    "start": 9.32,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "836b82aaa3b1a7:RGTI",
+   "ticker": "RGTI",
+   "titel": "IBM streicht 230 Stellen in einem 10-minütigen Meeting, Arbeit soll nach Indien verlagert werden",
+   "titel_original": "IBM lays off 230 employees in a 10-minute meeting, work reportedly shifts to India: What happened at the tech giant?",
+   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNUHZEckFoNm1qam9nd3pvS25seVhKWGhCT3M2UHJGaS1JM1NSdy1tV2dZWkwyaGpGZXBxT1pNdU9DSDMteWZlNC1jX3VuSldkdGQ5SUxGVXZZSkJqaDZXaG9YM2cycmlxdnc4eWl5Y3BHQm1xM0RhSld5VXBYM3hwVUZJMUZaTk9xWEtsWUpRNmNoV2p1emY5YWlFdFV5ZU9sZnZ1WmNDekM3Ni03cTNFdHN3WVR0UVVyaDVBRmNYSE9hVkg0VC0zTHZnRmRYRFloYmFaaUZDUHRpTVZZNTRWTmFaY0x5NDlRNnJZTnZjeU4taHlOWng4Q2szWTZsdnlQMjA5bW1n0gGLAkFVX3lxTE1QMU1QaERhZ01PQm9DWDVUMlZ5aUZYdlJ2ZGt1eEFUaVk5MWhlVFhKWjVIWVVWNXdXMGw4NGo5NDZxSXJIQnpNMDRrdVRxelAtQUlySEttS3FacGVmU19rS1gwZEF1WUxtaU0tcU5kSkxaTThialpQMkxWT01wcFBQXzBUSDgtLXhGTUk1MWNmN1V4eU1tOGx2T3ZYa2NfMW16aEZBM0JkeXVoRUdnNm1PUUZrT2tGSUpvcm9yOWxDSEwwQVZ1V3NqYktaZVNTZDhDRzZ3aVZzMmpON0REUFcxSzVWNnZ0cGw2Mi1NZHRQUlhrRHJSYkZTeXVOb3cxVG5zc1pMYm9RakFPbw?oc=5",
+   "quelle": "Education Times",
+   "zeit": "2026-12-18T06:00:00Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Management",
+   "zusammenfassung": "IBM soll 230 Mitarbeiter in einer sehr kurzen Besprechung entlassen haben, Teile der Arbeit sollen nach Indien wandern. Der Bericht stammt von einer wenig bekannten Quelle und enthält wenig Detail.",
+   "wirkung": "Für Rigetti ist IBM ein Konkurrent, nicht Kunde oder Lieferant, daher hat dies kaum direkte Auswirkung auf den Kurs. Kostensenkungen bei IBM könnten allenfalls die Wahrnehmung des Quantensektors leicht beeinflussen, ohne klaren Effekt auf Rigetti.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T06:15:28Z",
+   "reaktion": {
+    "start": 11.25,
+    "seit": 0.0
+   }
+  },
   {
    "key": "983eddf8db7a6e:NBIS",
    "ticker": "NBIS",
@@ -35,6 +192,37 @@
    }
   },
   {
+   "key": "2f78106b841d93:NVDA",
+   "ticker": "NVDA",
+   "titel": "SK Hynix schließt Vereinbarung zu Abwasser-Maßnahmen… Sicherheit von Agrarwasser wird überprüft",
+   "titel_original": "SK Hynix schließt Vereinbarung zu Abwasser-Maßnahmen… Sicherheit von Agrarwasser wird überprüft",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBRak5ndElIT1NNWlBScTBpMEk2a1RMMnpQaThCalZVb1RGRE9XdEJFSndoVkNjNmRqX3MzRUxzdDA2WlNMTTBvSllEN3MwMXpfMkJ6STQ1bGZqeUpuRWhCTA?oc=5",
+   "quelle": "재경일보",
+   "zeit": "2026-12-18T05:55:16Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "sk-hynix"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "SK Hynix hat eine Vereinbarung zu Abwasser-Maßnahmen getroffen, und die Sicherheit des Agrarwassers wird geprüft. Es geht um Umweltauflagen am Standort Yongin.",
+   "wirkung": "Umweltauflagen können Bau- oder Produktionsverzögerungen beim HBM-Zulieferer auslösen. Nach den vorliegenden Informationen dürfte der Effekt auf die HBM-Versorgung von Nvidia gering sein.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T06:15:05Z",
+   "reaktion": {
+    "start": 137.77,
+    "seit": 0.0
+   }
+  },
+  {
    "key": "d797a00e983dbd:AAPL",
    "ticker": "AAPL",
    "titel": "Morgan Stanley Favoriten 2027: ASML, TSMC und Alphabet – zwei Listen, 24 Aktien",
@@ -64,6 +252,37 @@
    "gefunden": "2026-12-18T05:59:40Z",
    "reaktion": {
     "start": 328.73,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "b1ee6325004f8b:NVDA",
+   "ticker": "NVDA",
+   "titel": "Anseong-Bürgermeisterin Kim Bora sichert SK-hynix-Bypass-Leitung am Gosam-Stausee",
+   "titel_original": "Anseong Mayor Kim Bora Secures SK hynix's \"Gosam Reservoir Bypass Pipeline\"",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5Rdnk1QWVNN2NGcmNlVHdHblN6clVDR1U1TWRENmVNOEppRHhUYnJRdDhzMlo2S1IxRlNyeWZKdTNsbjU4Mlk2Vk5RZ1FPUk5pWjlnSEJubl9lMkFGc1JxeG93WGZ2Z0dxcVROSVdINXF4Y1BwUUpfRg?oc=5",
+   "quelle": "아시아경제",
+   "zeit": "2026-12-18T05:45:13Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "sk-hynix"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "Die Bürgermeisterin von Anseong hat sich eine Umleitungsleitung von SK Hynix am Gosam-Stausee gesichert. Es handelt sich um eine lokale Infrastrukturmaßnahme.",
+   "wirkung": "Lokale Infrastrukturprojekte haben für Nvidia kaum direkte Relevanz. Eine Verzögerung des Halbleiterclusters wäre nur bei größerem Ausmaß ein Thema.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T06:15:05Z",
+   "reaktion": {
+    "start": 137.77,
     "seit": 0.0
    }
   },
@@ -297,6 +516,38 @@
    }
   },
   {
+   "key": "2ccb947e085c53:NVDA",
+   "ticker": "NVDA",
+   "titel": "SK Hynix will Abwassereinleitung aus Yongin-Halbleitercluster um 10 % senken",
+   "titel_original": "SK hynix to Cut Wastewater Discharge From Yongin Semiconductor Cluster by 10% ... Plans to Divert It Around Gosam Reservoir",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5XMExUUW5CM0dtR1RWZnM1SFdmYTNQLTlmMUxpcFd0dWtRdUxmQkFlN0ZDcGI5V0dRQURpVHBZWl93Wk9JdGVYSTNYRE9tNmdmRnNQSTFGLV8?oc=5",
+   "quelle": "파이낸셜뉴스",
+   "zeit": "2026-12-18T05:30:09Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "nvidia-datacenter",
+    "sk-hynix"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "SK Hynix plant, die Abwassereinleitung aus dem Yongin-Cluster um 10 % zu senken und das Wasser am Gosam-Stausee vorbeizuleiten. Es geht um Umweltmaßnahmen am Produktionsstandort.",
+   "wirkung": "Die Maßnahme ist eher ein Umweltthema. Sie könnte den Ausbau des Clusters leicht verzögern, was die HBM-Versorgung langfristig beeinflussen könnte, die Auswirkung ist aber unsicher und klein.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T06:15:05Z",
+   "reaktion": {
+    "start": 137.77,
+    "seit": 0.0
+   }
+  },
+  {
    "key": "f1604edb0dcefa:IONQ",
    "ticker": "IONQ",
    "titel": "IonQ Aktie: Donnerstagsplus von 9,8 Prozent",
@@ -451,7 +702,8 @@
    "gefunden": "2026-12-18T05:14:53Z",
    "reaktion": {
     "start": 137.77,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -15346,6 +15598,109 @@
    }
   },
   {
+   "key": "dd6b7bf8b3acba:IONQ",
+   "ticker": "IONQ",
+   "titel": "IBM erweitert Zugang zu Quantenchips vom Typ Falcon für Forschung und Ökosystem",
+   "titel_original": "IBM Expands Access to Quantum Falcon Chips for Research and Ecosystem Growth",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5GbWd3ekRpQ2NRV3FxdVdoMzljb3RINFVpTWd6RGRrR0dUMVZaanplbVcwWlhMOUFhQjNybXhGb2VVcHFXbVNjSzBnSWVGUWpaaWY4QW5mQ0VVMVVuMEw3emtXVy1IUGNpY1QxbEwtRWYxZmc5a2c?oc=5",
+   "quelle": "Blockchain News",
+   "zeit": "2026-12-17T16:30:00Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm",
+    "quanten-thema",
+    "quantinuum"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Konkurrenz",
+   "zusammenfassung": "IBM macht seine supraleitenden Falcon-Quantenchips für mehr Forschungseinrichtungen und Partner zugänglich. Das stärkt das Ökosystem des Konkurrenten.",
+   "wirkung": "Ein breiterer Zugang zu IBM-Quantenhardware kann die Konkurrenz um Forscher, Kunden und Entwickler verschärfen, was für IonQ leicht negativ sein kann. Gleichzeitig bestätigt es den allgemeinen Markt für Quantencomputing, was das Thema stützt. Die Auswirkung auf den Kurs dürfte gering und schwer messbar sein.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -1.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T06:15:15Z",
+   "reaktion": {
+    "start": 31.7793,
+    "1h": 0.24,
+    "seit": 4.0
+   }
+  },
+  {
+   "key": "dd6b7bf8b3acba:QBTS",
+   "ticker": "QBTS",
+   "titel": "IBM erweitert Zugang zu Quantum-Falcon-Chips für Forschung und Ökosystemwachstum",
+   "titel_original": "IBM Expands Access to Quantum Falcon Chips for Research and Ecosystem Growth",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5GbWd3ekRpQ2NRV3FxdVdoMzljb3RINFVpTWd6RGRrR0dUMVZaanplbVcwWlhMOUFhQjNybXhGb2VVcHFXbVNjSzBnSWVGUWpaaWY4QW5mQ0VVMVVuMEw3emtXVy1IUGNpY1QxbEwtRWYxZmc5a2c?oc=5",
+   "quelle": "Blockchain News",
+   "zeit": "2026-12-17T16:30:00Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "annealing",
+    "dwave-gate",
+    "ibm",
+    "quanten-thema"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Konkurrenz",
+   "zusammenfassung": "IBM macht seine Quantenchips der Falcon-Generation für Forscher und Partner leichter zugänglich. Das stärkt das Quantenökosystem des Konkurrenten.",
+   "wirkung": "Ein breiterer Zugang zu IBMs Quantenhardware kann IBM als Standardplattform für Forschung festigen und Kunden binden, die sonst zu D-Wave gegangen wären. Gleichzeitig kann mehr Aktivität im Quantenbereich allgemein den Hype und damit das Interesse an Quantenwerten stützen. Der Nettoeffekt auf D-Wave ist unsicher.",
+   "sicherheit": 0.55,
+   "erwartung": [
+    -1.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T06:15:22Z",
+   "reaktion": {
+    "start": 9.17,
+    "1h": 0.0,
+    "seit": 1.64
+   }
+  },
+  {
+   "key": "dd6b7bf8b3acba:RGTI",
+   "ticker": "RGTI",
+   "titel": "IBM erweitert Zugang zu Quantum-Falcon-Chips für Forschung und Ökosystem",
+   "titel_original": "IBM Expands Access to Quantum Falcon Chips for Research and Ecosystem Growth",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5GbWd3ekRpQ2NRV3FxdVdoMzljb3RINFVpTWd6RGRrR0dUMVZaanplbVcwWlhMOUFhQjNybXhGb2VVcHFXbVNjSzBnSWVGUWpaaWY4QW5mQ0VVMVVuMEw3emtXVy1IUGNpY1QxbEwtRWYxZmc5a2c?oc=5",
+   "quelle": "Blockchain News",
+   "zeit": "2026-12-17T16:30:00Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm",
+    "quanten-thema",
+    "rigetti-chips"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Konkurrenz",
+   "zusammenfassung": "IBM will den Zugang zu seinen Quantenchips der Falcon-Generation für Forscher und Partner ausweiten. Das stärkt IBMs Position im Quantenökosystem.",
+   "wirkung": "Als direkter Konkurrent im Bereich supraleitender Quantenchips könnte IBM durch breiteren Zugang Entwickler und Forschungsgelder an sich binden, was Rigettis Marktanteile unter Druck setzen kann. Der Effekt auf den Kurs dürfte aber gering und schwer abzuschätzen sein, zumal Quantenhype den Sektor insgesamt stützt.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -1.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T06:15:28Z",
+   "reaktion": {
+    "start": 11.04,
+    "1h": 1.04,
+    "seit": 1.9
+   }
+  },
+  {
    "key": "51a978032f7ca8:NBIS",
    "ticker": "NBIS",
    "titel": "Microsoft unterzeichnet Vertrag über 43,8 Mrd. $ mit Nscale, während Wells Fargo vor Projektverzögerungen warnt",
@@ -16084,6 +16439,39 @@
     "start": 135.03,
     "seit": 2.03,
     "1h": 0.37
+   }
+  },
+  {
+   "key": "966bfd25c767d1:NVDA",
+   "ticker": "NVDA",
+   "titel": "Die Nvidia-Aktie (NVDA) wird trotz ihres Kursanstiegs um 322 % mit einem Abschlag gehandelt",
+   "titel_original": "Die Nvidia-Aktie (NVDA) wird trotz ihres Kursanstiegs um 322 % mit einem Abschlag gehandelt",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUmt3eHdaSnFWN3pvV0s1WDBXWXZFc1J1UlpIam1QVzdEYldway1PX1ZVZHZIZFdBMFhwMGVzUEh4UGRDbXJRM0J4SUJUM0hvRmM2YVVvT0wtVFE3TlJnVEZVR1NYQ1hvNll5YmNiZVJJQm52Q1M4cC1GTzFYX3JfaTZ1VUNWc3RsTWQwa3lmdXVCMkRPVVRkTnZqS29uS2loVXhkckdNXzRUOHBZNmRtU0d5RzR0OGlBVnpVZGRfRVZVOHBpX084MEhWWV9Jb2vSAdQBQVVfeXFMTk5SLTJVcGJoZ1lxZnhqTkVNc1UxUldkWm9iWDdIbW1nekoxSDNyUDExbndIb1dYek5NTFBKQmNYNndYeFdyZ0EzVHdrZ2RTTFR3S0VfUzZzN2lzdHhWX3d4Tk1WanVVaXNDR25vM2k3RGNtN2pyRUVFOTVTMnFFdnpDTEE0NFgzLTNoSnJzNUszSUljeHBmZXVBbWdjRnNvb1BsRUlFYXgxWENzT0FsY2VRT0otQ3I4S3NWRlFReWlMM1RvdTdtS3VzNUlFbm84M2cwNnc?oc=5",
+   "quelle": "Simply Wall St",
+   "zeit": "2026-12-17T16:11:37Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "ki-boom",
+    "nvidia-datacenter"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Bewertung",
+   "zusammenfassung": "Simply Wall St berichtet, dass die Nvidia-Aktie trotz eines Kursanstiegs von 322 % noch mit einem Abschlag auf den geschätzten fairen Wert gehandelt wird. Es handelt sich um eine Bewertungsanalyse.",
+   "wirkung": "Eine Bewertung unter dem geschätzten fairen Wert kann Kaufinteresse stützen, ist aber ein Modell mit vielen Annahmen. Wie stark der Kurs reagiert, hängt vor allem von den Quartalszahlen und der KI-Nachfrage ab.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -2.0,
+    2.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T06:15:05Z",
+   "reaktion": {
+    "start": 135.03,
+    "1h": 0.48,
+    "seit": 2.03
    }
   },
   {
@@ -32001,7 +32389,8 @@
    "reaktion": {
     "start": 93.38,
     "1h": 11.06,
-    "seit": 9.6
+    "seit": 9.6,
+    "1d": null
    }
   },
   {
@@ -32034,7 +32423,8 @@
    "reaktion": {
     "start": 29.97,
     "1h": 8.24,
-    "seit": 10.28
+    "seit": 10.28,
+    "1d": null
    }
   },
   {
@@ -32067,7 +32457,8 @@
    "reaktion": {
     "start": 10.42,
     "1h": 8.06,
-    "seit": 7.97
+    "seit": 7.97,
+    "1d": null
    }
   },
   {
@@ -32100,7 +32491,8 @@
    "reaktion": {
     "start": 8.69,
     "1h": 7.94,
-    "seit": 7.25
+    "seit": 7.25,
+    "1d": null
    }
   },
   {
@@ -40519,6 +40911,40 @@
    }
   },
   {
+   "key": "a23e4dfbfe7613:AAPL",
+   "ticker": "AAPL",
+   "titel": "TSMC baut Fabrik für 22,6 Milliarden US-Dollar in Texas",
+   "titel_original": "TSMC To Build $22.6 Billion Fab In Texas",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA1bGZ0eUloR3lGSlg3eFhkTm0zNFlqMHZfZ1FtLXJ2V0Vnc3Y2RmYzWWVJejdCdmZyanhlOUFJMFZiejkweldULXFlekMxcnRzbENoRzlaZDNvUGFJSzZHMk0wdXdnc2Z3YjVuTDRSenFqcklld1E?oc=5",
+   "quelle": "Semiecosystem",
+   "zeit": "2026-12-16T16:38:56Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "tsmc",
+    "zoelle"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "langfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "TSMC plant eine neue Chipfabrik in Texas mit einem Volumen von 22,6 Milliarden US-Dollar. Der Bau soll die US-Chipfertigung stärken.",
+   "wirkung": "Für Apple ist TSMC der zentrale Chipfertiger, und eine zusätzliche US-Fertigung kann die Lieferkette gegen Zoll- und Handelsrisiken absichern. Der direkte Kurseffekt ist aber gering, da die Fabrik erst in Jahren Ertrag bringt.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T06:14:55Z",
+   "reaktion": {
+    "start": 324.845,
+    "1h": 0.66,
+    "1d": 1.27,
+    "seit": 1.2
+   }
+  },
+  {
    "key": "81847da3f1f456:AAPL",
    "ticker": "AAPL",
    "titel": "Apple-Aktie: Vereinbarungen sehen 8,5 Milliarden Dollar für US-Speicherchips vor",
@@ -44046,6 +44472,41 @@
    }
   },
   {
+   "key": "eb19eacca229a9:AAPL",
+   "ticker": "AAPL",
+   "titel": "TSMCs 22,6-Milliarden-Wette in Texas leitet 2-nm-Duell neben Samsung ein",
+   "titel_original": "[Focus] TSMC’s $22.6B Texas Bet Sets Up 2nm Showdown Next Door to Samsung",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9keHJ5Y0lsS0F0cE1TdDRyaFBjVUtpUmZJb2M4MnlOLUROQ0JOR0k3QUxqTkJVbXItZl9FUXRXQW1Zb1pnNDVvOW9TbHB1MjhnNlJ3TmRod3BudG8xUlVGcjhyT2lsMF9zb0tVR3RzdFM5cFpD?oc=5",
+   "quelle": "Businesskorea",
+   "zeit": "2026-12-16T12:48:31Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "apple-intelligence",
+    "samsung",
+    "tsmc"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Konkurrenz",
+   "zusammenfassung": "Die TSMC-Fabrik in Texas entsteht in unmittelbarer Nähe zu einem Samsung-Standort, und beide Konzerne konkurrieren dort um die 2-nm-Fertigung. Die Analyse betont den Wettbewerb um Spitzenchips.",
+   "wirkung": "Ein harter Wettbewerb zwischen TSMC und Samsung um 2-nm-Technik kann Apple Verhandlungsmacht bei Preisen und Kapazitäten geben, bleibt aber für den Kurs eher indirekt. Ein Risiko wäre eine Verzögerung der Fertigung, was Apples Chipzyklen belasten könnte.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -0.5,
+    0.5
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T06:14:55Z",
+   "reaktion": {
+    "start": 327.63,
+    "1h": -0.73,
+    "1d": -0.35,
+    "seit": 0.34
+   }
+  },
+  {
    "key": "84187b81792802:AAPL",
    "ticker": "AAPL",
    "titel": "Apple hat 6 Verkaufsempfehlungen, mehr als jede andere Big-Tech-Aktie auf der Liste",
@@ -45242,6 +45703,40 @@
     "1h": 0.09,
     "seit": 5.29,
     "1d": 5.38
+   }
+  },
+  {
+   "key": "fbfe5c0ef581b4:AAPL",
+   "ticker": "AAPL",
+   "titel": "TSMC wählt Brazos County für 22,6-Milliarden-Werk in Texas",
+   "titel_original": "TSMC Picks Brazos County for $22.6 Billion Texas Plant",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYmZ0bmtzNXRCSUV1SU9RS0dLNERRbjVkTGJnczN3eXJMM3pUU3dvUUJrVGJ6THluZ2xTS1pwU244YzFKMVpsZkZXczNtVFBCZGd3eDljb1dOZGQyeG1nZ2VaLUtpRC1jWHYwRHQycF9WT0dYbFBQcXRQMlgxeUZtdTJxbG1tTnB3?oc=5",
+   "quelle": "Briefs Finance",
+   "zeit": "2026-12-16T11:15:00Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "tsmc",
+    "zoelle"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "langfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "TSMC hat den Standort Brazos County in Texas für das geplante 22,6-Milliarden-Dollar-Werk ausgewählt. Der Standort ist damit festgelegt.",
+   "wirkung": "Die Standortwahl bestätigt den Ausbau der US-Fertigung, der Apple bei künftigen Zöllen entlasten kann. Der Effekt auf den Apple-Kurs bleibt aufgrund der langen Bauzeit gering.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T06:14:55Z",
+   "reaktion": {
+    "start": 327.63,
+    "1h": -0.73,
+    "1d": -0.35,
+    "seit": 0.34
    }
   },
   {
