@@ -1,6 +1,264 @@
 {
- "stand": "2026-12-18T13:49:46Z",
+ "stand": "2026-12-18T14:05:18Z",
  "meldungen": [
+  {
+   "key": "411fd143f11084:NBIS",
+   "ticker": "NBIS",
+   "titel": "Baird senkt Kursziel für Nebius um 45 %, dennoch steigen große Investoren bei 103 $ ein",
+   "titel_original": "Baird Slashed Nebius’s Target by 45% Yet Big Money Piling In at $103 Points Me To The 'Buy' Button",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNdlI2ZWJxa0pPcWFzS04zdXNEMldWUmZjckN5YkdTWDJyLTdwdkE3cW83bU5lWFFtUU5MTFdHd1lxbXBQcWlDbHhpYkRuNWVGbHVENkMtT05zbHZHRkhPMkVHSEM4TVczVVVEYXRUY2R1SkF4ZDFYUVNERERGcjd3LU1VdzdPRFIxMGV5V2l6TzAxWFYyZjNKTlpsQng4QkFwY19lRGw1OXRrVHNlT2ZjOHNYWmRkcVFoZm1IRFBxeDVWNzhaR1hmamU4LWItS2t6MDlR?oc=5",
+   "quelle": "24/7 Wall St.",
+   "zeit": "2026-12-18T13:58:00Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "nebius-cloud"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Die Investmentbank Baird hat das Kursziel für Nebius deutlich gesenkt. Gleichzeitig berichtet der Artikel über Zukäufe großer Investoren rund um 103 $.",
+   "wirkung": "Die Herabstufung des Kursziels kann kurzfristig auf Stimmung drücken, während Käufe großer Investoren gegenläufig wirken. Der Artikel ist meinungsgetrieben und die Richtung bleibt unsicher; eine Kaufempfehlung ist daraus nicht abzuleiten.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -3.0,
+    2.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T14:02:43Z",
+   "reaktion": {
+    "start": 102.34,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "fc225956c0413c:NVDA",
+   "ticker": "NVDA",
+   "titel": "Warum fällt die SK-Hynix-Aktie am Freitag?",
+   "titel_original": "Why Is SK hynix Stock Falling Friday?",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOaFdTdW5CVFNFVmNtTUFEV3p5ellIUEY4OGhrbEtMVXNDRWljd0ZVdjJ6OUk5MkVIQ2JXV01OR0VjLWdiYmE3WklveGlwcjdiNkpVRnU3cm8tQUlrdGtfTTNHNG83OXN4bm81UEZWM2w5TlRfbEI4cGhjMDZJM1daUnJIck1jZVVrNTByVmVwT1pDSzQ?oc=5",
+   "quelle": "Benzinga",
+   "zeit": "2026-12-18T13:57:03Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "nvidia-datacenter",
+    "sk-hynix"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Zulieferer",
+   "zusammenfassung": "Die Aktie des HBM-Speicherherstellers SK Hynix gibt am Freitag nach. Die Ursache wird im Artikel nur angerissen.",
+   "wirkung": "SK Hynix ist HBM-Lieferant für Nvidia-GPUs. Ein schwächerer Zulieferer kann auf Lieferrisiken oder Margendruck im HBM-Markt hindeuten. Die Auswirkung auf Nvidia dürfte aber gering und kurzfristig bleiben, da der Grund unklar ist.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -1.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T14:02:35Z",
+   "reaktion": {
+    "start": 137.77,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "6cd5ee5a1e633a:NVDA",
+   "ticker": "NVDA",
+   "titel": "Enttäuschende Micron-Prognose zieht Nvidia, Sandisk und andere Chipwerte nach unten",
+   "titel_original": "Micron's disappointing guidance drags down Nvidia, Sandisk, and other chip stocks",
+   "link": "https://finance.yahoo.com/markets/article/nvidia-leads-chip-stocks-lower-as-micron-guidance-dissapoints-135518820.html?.tsrc=rss",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-18T13:55:18Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "ki-boom",
+    "micron",
+    "nvidia-datacenter"
+   ],
+   "stimmung": -2,
+   "wichtigkeit": 4,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Prognose",
+   "zusammenfassung": "Micron hat mit seinem Ausblick die Erwartungen der Wall Street verfehlt. Daraufhin fielen Chipwerte, darunter Nvidia, am Freitag.",
+   "wirkung": "Micron ist HBM-Zulieferer, und eine schwache Prognose kann auf eine gedämpfte KI-Speichernachfrage oder Preisdruck hindeuten. Das schlägt direkt auf die Stimmung für Nvidia durch. Ob der Rückgang Bestand hat, hängt davon ab, ob sich die Nachfrage nach Rechenzentrum-GPUs trotzdem stabil zeigt.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    -4.0,
+    -1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T14:02:35Z",
+   "reaktion": {
+    "start": 137.77,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "c52987d78b1918:AAPL",
+   "ticker": "AAPL",
+   "titel": "Foxconn entlässt Mitarbeiter nach mutmaßlichem Diebstahl von Nvidia B200",
+   "titel_original": "Foxconn entlässt Mitarbeiter nach mutmaßlichem Diebstahl von Nvidia B200",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRE0yYk9CTzFDVXpQdXdwLUk0ckhEbEhZQjFvVFotNmlaOFVtV285VVpOcDlYSExCclMwYmRLc1JGUjlPd2E1d1N1ODQ5aUI1NDl6em9GZFlqVTF2NnlIZGswUHdWYlZ4ZVdoMkxRc3V5S1BQcF96UkhVbjBjeE5BQW9oSTZvXzVGVmxYVw?oc=5",
+   "quelle": "remio",
+   "zeit": "2026-12-18T13:54:16Z",
+   "via": "foxconn",
+   "via_name": "Foxconn",
+   "knoten": [
+    "foxconn",
+    "iphone"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "Foxconn hat nach Angaben der Meldung Mitarbeiter entlassen, die mutmaßlich Nvidia-B200-Chips entwendet haben. Der Text der Meldung ist nur als Quellenhinweis erkennbar, Details fehlen.",
+   "wirkung": "Für Apple ist der Vorfall kaum direkt relevant, da Foxconn vor allem iPhones montiert und nicht Nvidia-Server. Mögliche Folgen wären verschärfte Sicherheits- oder Exportkontrollen bei Foxconn, was die Produktion theoretisch verlangsamen könnte. Die Unsicherheit ist hoch, weil die Meldung kaum Inhalt liefert.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T14:02:25Z",
+   "reaktion": {
+    "start": 328.73,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "5901eb2758d69c:NBIS",
+   "ticker": "NBIS",
+   "titel": "SpaceX, IonQ und CoreWeave unter den meistgehandelten US-Werten: Wo Spekulanten vor 15:30 Uhr wetten",
+   "titel_original": "SpaceX, IonQ und CoreWeave unter den meistgehandelten US-Werten: Wo Spekulanten vor 15:30 Uhr wetten",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNLUhKNWl2U3MtWVBxSExlS01TVGdaYWRQWl9yV1lGNGFkMFYyMFJKSmdVZG5fSDEwSVhSSk0zRnBFVF9kc2lCY2t1QjlURE9JSm95ckpzR0dDc1VhTmhMaFBTUm5lOFdOem1xR3NDa1REeHo3ZzlBOTVnNzlZMm1xd2RtekhqQkVEd09GalVLcVFNdExtS29yRjFnTHRVYm5XUXc4Qw?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-18T13:49:05Z",
+   "via": "coreweave",
+   "via_name": "CoreWeave",
+   "knoten": [
+    "coreweave",
+    "ki-boom",
+    "nebius-cloud"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Ein Handelsüberblick nennt CoreWeave unter den meistgehandelten US-Werten am Tag. Es geht um Handelsvolumen, nicht um neue Unternehmensdaten.",
+   "wirkung": "CoreWeave als direkter Konkurrent zeigt erhöhtes Spekulationsinteresse am KI-Cloud-Sektor, was Nebius indirekt berühren kann. Ein eigenständiger Kursimpuls ist aber unwahrscheinlich.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    -1.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T14:02:43Z",
+   "reaktion": {
+    "start": 102.34,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "5901eb2758d69c:IONQ",
+   "ticker": "IONQ",
+   "titel": "SpaceX, IonQ und CoreWeave unter den meistgehandelten US-Werten: Wo Spekulanten vor 15:30 Uhr wetten",
+   "titel_original": "SpaceX, IonQ und CoreWeave unter den meistgehandelten US-Werten: Wo Spekulanten vor 15:30 Uhr wetten",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNLUhKNWl2U3MtWVBxSExlS01TVGdaYWRQWl9yV1lGNGFkMFYyMFJKSmdVZG5fSDEwSVhSSk0zRnBFVF9kc2lCY2t1QjlURE9JSm95ckpzR0dDc1VhTmhMaFBTUm5lOFdOem1xR3NDa1REeHo3ZzlBOTVnNzlZMm1xd2RtekhqQkVEd09GalVLcVFNdExtS29yRjFnTHRVYm5XUXc4Qw?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-18T13:49:05Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "quanten-thema"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "IonQ zählt laut AktienCheck.de zu den am häufigsten gehandelten US-Werten am Tag. Die Meldung nennt keine neuen Fakten zum Unternehmen.",
+   "wirkung": "Hohes Handelsvolumen zeigt vor allem spekulatives Interesse und kann kurzfristig für starke Kursschwankungen sorgen, ohne fundamentale Aussage. Die Richtung ist unklar, daher keine klare Wirkung auf den Kurs.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -2.0,
+    2.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T14:02:49Z",
+   "reaktion": {
+    "start": 33.05,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "56e015c5b0b018:NVDA",
+   "ticker": "NVDA",
+   "titel": "Microsoft-Bericht untersucht fünf Sorgen über KI am Arbeitsplatz",
+   "titel_original": "Microsoft-Bericht untersucht fünf Sorgen über KI am Arbeitsplatz",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPd2g5TzI3NHlGMTBqQWVDVDl2MXZWQ2RYeUpsemRWVVEzOE95V0x4YmIxMmRGVGFUd1ZlY2ZaMS1STDNpRTJUT21HakVkYXpZcWstNjhsbWx1amdUZ2NBTExiT1RyczExcGx6LVl1UDJtWW9RRXhfYm45SnF1d1FlTkt4VnE?oc=5",
+   "quelle": "remio",
+   "zeit": "2026-12-18T13:47:30Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "ki-boom",
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "langfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Ein Bericht zu fünf gesellschaftlichen Sorgen rund um KI am Arbeitsplatz. Microsoft wird als Autor oder Thema genannt.",
+   "wirkung": "Ein allgemeiner Bericht ohne konkreten Auftrags- oder Nachfrageeffekt. Er kann höchstens die öffentliche Debatte über KI-Regulierung verstärken, was indirekt zum Thema KI-Boom gehört.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T14:02:35Z",
+   "reaktion": {
+    "start": 137.77,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "e7548106172ad8:AAPL",
+   "ticker": "AAPL",
+   "titel": "Foxconn sagt, Mitarbeiter haben fast 100 Nvidia-Chips gestohlen und nach Hongkong und China geschmuggelt",
+   "titel_original": "Foxconn says staff stole nearly 100 Nvidia chips, smuggled them to Hong Kong and China",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSmpJZWVwb0w0alY4V1pBY0hSdHBma1BKc0FIWXNwRXVqeFdyU0Y1aURuWDROSGw4WDBCemRQLWYydlYtTlU4VVZSeTYwaW9SX1YwX0dmTDdQVk9WYnppdl9XdmI5d3c4cmVvVHpBS3lhZndmTXZ2bkVpY1ZvX2hzZHptZXFaZjVKUW1uNlhEc2NwbXpxUGNkX3dicEtnYXVuM2VrV3FGaEt3Q21mVUpROEJNd2lwTlHSAcQBQVVfeXFMTzBkV1JVRktPOWV5WngyT3VyWERMWlNrTmxaMGpzQTBxVGlKbzB0TWZRR3dpd2tLMUZVeTJWVEw5anFRT0FCemh1N1VFN0tmYUN0SjVUNTdEUmMtZk10UmFydzZiblVKX29KRHp0WVVpREFFLXFERG9DQ3pINHo0VHE4MUtRaGl5MkYwMmYtTW1LZGl0NzJtNGtUX2FvZnJmZDBOZVFJVUhQOU5QTUVVeXFhaElvZnp2QlhLSFBzRWcwdFJaTA?oc=5",
+   "quelle": "The Pioneer",
+   "zeit": "2026-12-18T13:41:38Z",
+   "via": "foxconn",
+   "via_name": "Foxconn",
+   "knoten": [
+    "china",
+    "foxconn",
+    "iphone",
+    "zoelle"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "Foxconn bestätigt laut The Pioneer, dass Mitarbeiter fast 100 Nvidia-Chips gestohlen und über Hongkong nach China geschmuggelt haben sollen. Es geht um einen Compliance- und Sicherheitsvorfall beim Auftragsfertiger.",
+   "wirkung": "Apple ist nicht direkt betroffen, da es um Nvidia-Chips geht, Foxconn aber auch Apples wichtigster iPhone-Montagepartner ist. Ein solcher Vorfall kann zu verschärften Exportkontrollen, Prüfungen durch US-Behörden und Imageschäden für Foxconn führen, was Lieferrisiken für Apple erhöhen könnte. Die Auswirkung auf den Apple-Kurs dürfte gering bleiben, solange die Produktion nicht gestört wird.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -1.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T14:02:25Z",
+   "reaktion": {
+    "start": 328.73,
+    "seit": 0.0
+   }
+  },
   {
    "key": "dea3a065dcffa0:AAPL",
    "ticker": "AAPL",
@@ -609,7 +867,8 @@
    "gefunden": "2026-12-18T13:16:30Z",
    "reaktion": {
     "start": 33.05,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -640,7 +899,8 @@
    "gefunden": "2026-12-18T13:16:32Z",
    "reaktion": {
     "start": 9.32,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -672,7 +932,8 @@
    "gefunden": "2026-12-18T13:16:36Z",
    "reaktion": {
     "start": 11.25,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -705,7 +966,8 @@
    "gefunden": "2026-12-18T13:16:27Z",
    "reaktion": {
     "start": 102.34,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -737,7 +999,8 @@
    "gefunden": "2026-12-18T13:16:14Z",
    "reaktion": {
     "start": 137.77,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -769,7 +1032,8 @@
    "gefunden": "2026-12-18T13:16:27Z",
    "reaktion": {
     "start": 102.34,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -802,7 +1066,8 @@
    "gefunden": "2026-12-18T13:01:53Z",
    "reaktion": {
     "start": 137.77,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -834,7 +1099,8 @@
    "gefunden": "2026-12-18T13:02:03Z",
    "reaktion": {
     "start": 102.34,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -2720,6 +2986,38 @@
    }
   },
   {
+   "key": "a5269599de092a:NVDA",
+   "ticker": "NVDA",
+   "titel": "Windows stirbt, und Microsoft ist es egal",
+   "titel_original": "Windows is dying and Microsoft doesn't care",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSmc0ZWc0dmdOVThRVVI1UldpSjEzQzlTVkxmR19vSWlkOUZ6TkozN1JxZHFwWGV3dTAwTWt1WlFvY0JyNHUxazE2dDBYUXl1UURxa001SFJvY2VHdGF0RDluZE9RcGxSaUNYczdaS3pJUTR0RzM5SDNQMEo5V0Z1WHlHaURxeGEtRzFZZTRMT2JhV1VtTkE?oc=5",
+   "quelle": "Observatorio Blockchain",
+   "zeit": "2026-12-18T11:00:00Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "langfristig",
+   "kategorie": "Meinung",
+   "zusammenfassung": "Ein Meinungsbeitrag, der Microsofts Umgang mit Windows kritisiert. Es handelt sich um eine Kolumne ohne neue Fakten.",
+   "wirkung": "Kaum Relevanz für Nvidia. Der Beitrag betrifft das Betriebssystemgeschäft, nicht den KI-Chip-Markt.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T14:02:35Z",
+   "reaktion": {
+    "start": 137.77,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
    "key": "26e800fc057f3b:NVDA",
    "ticker": "NVDA",
    "titel": "NVIDIA-Aktie: Was Huaweis Ziel von über 2 Millionen KI-Chips für NVIDIAs China-Geschäft bedeutet",
@@ -3584,6 +3882,38 @@
     "start": 137.77,
     "seit": 0.0,
     "1h": null
+   }
+  },
+  {
+   "key": "0fdd43248525f6:NVDA",
+   "ticker": "NVDA",
+   "titel": "Klage gegen SK Hynix geht weiter, nachdem US-Gericht Abweisung ablehnt",
+   "titel_original": "SK Hynix (KOSE:A000660) Lawsuit Moves Ahead After US Court Denies Dismissal",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVk45NUtwWkl2RjdwRE50cTQydW95amVmcHBHTk1XMEdEMTlGLTF2M19PR0lyTGs3REo2N0xzQ2VNaXhfYnJYMHNsVG1MSnMtblFFcVZkQ0kyQUMxbFNIN0hac0FCUS1jUVVZcVB3U1lYd1lOd3ZsY2dISWEzdmdNWU8wbUhla1F6M3k0Q2hJeC1CV3p1VFVjeE93?oc=5",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-18T10:10:30Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "sk-hynix"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Recht",
+   "zusammenfassung": "Ein US-Gericht hat eine Abweisung der Klage gegen SK Hynix abgelehnt, das Verfahren läuft also weiter. Die Höhe möglicher Schäden ist nicht genannt.",
+   "wirkung": "Ein laufendes Rechtsverfahren belastet den Zulieferer mit Unsicherheit und möglichen Kosten. Für Nvidia ist der Effekt indirekt und vermutlich gering, solange die Lieferung nicht beeinträchtigt ist.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -1.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T14:02:35Z",
+   "reaktion": {
+    "start": 137.77,
+    "1h": null,
+    "seit": 0.0
    }
   },
   {
@@ -8023,6 +8353,108 @@
    "gefunden": "2026-12-18T06:30:09Z",
    "reaktion": {
     "start": 137.77,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "c62845b08d3e54:IONQ",
+   "ticker": "IONQ",
+   "titel": "IBM-Aktie und 2 Cybersicherheitswerte für den Wandel hin zur Post-Quanten-Kryptografie",
+   "titel_original": "IBM Stock And 2 Cybersecurity Picks for the Post Quantum Shift",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9fd21SWGdfbmJSRkJJSU50NFZuRWhLLUYwVWdtOWZHUmhsQ3RHb2NUSDJyVUtWRENGbXg5ZGhhR19pZnl5Z0NGUDE5dUJTNU9pd3RGbmNhejU?oc=5",
+   "quelle": "Webull",
+   "zeit": "2026-12-18T04:42:49Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm",
+    "pqc",
+    "quanten-thema"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Konkurrenz",
+   "zusammenfassung": "Ein Artikel von Webull empfiehlt IBM und zwei Cybersicherheitswerte als Profiteure des Übergangs zur Post-Quanten-Kryptografie. IonQ wird darin nicht direkt genannt.",
+   "wirkung": "IBM ist ein Konkurrent im Quantencomputing; positive Aufmerksamkeit für IBM könnte kurzfristig Kapital von IonQ abziehen. Das Thema Post-Quanten-Kryptografie stärkt zudem das Bewusstsein für Quantenrisiken, ist für IonQ selbst aber nur indirekt relevant.",
+   "sicherheit": 0.55,
+   "erwartung": [
+    -1.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T14:02:49Z",
+   "reaktion": {
+    "start": 33.05,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "c62845b08d3e54:QBTS",
+   "ticker": "QBTS",
+   "titel": "IBM-Aktie und 2 Cybersecurity-Favoriten für den Post-Quanten-Wandel",
+   "titel_original": "IBM Stock And 2 Cybersecurity Picks for the Post Quantum Shift",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9fd21SWGdfbmJSRkJJSU50NFZuRWhLLUYwVWdtOWZHUmhsQ3RHb2NUSDJyVUtWRENGbXg5ZGhhR19pZnl5Z0NGUDE5dUJTNU9pd3RGbmNhejU?oc=5",
+   "quelle": "Webull",
+   "zeit": "2026-12-18T04:42:49Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm",
+    "pqc",
+    "quanten-thema"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Ein Webull-Beitrag stellt IBM als Aktie vor, die vom Umstieg auf post-quantensichere Verschlüsselung profitieren könnte, und nennt zwei Cybersecurity-Titel als Alternativen. Der Text selbst liefert nur den Titel, keine konkreten Fakten.",
+   "wirkung": "IBM wird hier als möglicher Profiteur des Post-Quanten-Themas genannt, was für Quantenwerte wie D-Wave eher neutral bis indirekt positiv ist, da das Thema Aufmerksamkeit bündelt. Direkte Auswirkungen auf D-Wave sind unwahrscheinlich, und die Einschätzung bleibt unsicher, da es sich um eine Meinungsmeldung ohne Substanz handelt.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T14:02:52Z",
+   "reaktion": {
+    "start": 9.32,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "c62845b08d3e54:RGTI",
+   "ticker": "RGTI",
+   "titel": "IBM-Aktie und 2 Cybersicherheitswerte für die Post-Quanten-Wende",
+   "titel_original": "IBM Stock And 2 Cybersecurity Picks for the Post Quantum Shift",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9fd21SWGdfbmJSRkJJSU50NFZuRWhLLUYwVWdtOWZHUmhsQ3RHb2NUSDJyVUtWRENGbXg5ZGhhR19pZnl5Z0NGUDE5dUJTNU9pd3RGbmNhejU?oc=5",
+   "quelle": "Webull",
+   "zeit": "2026-12-18T04:42:49Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm",
+    "pqc",
+    "quanten-thema"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Konkurrenz",
+   "zusammenfassung": "Ein Webull-Artikel empfiehlt IBM sowie zwei Cybersicherheitswerte als Profiteure des Umstiegs auf post-quantensichere Verschlüsselung. Rigetti wird darin nicht genannt.",
+   "wirkung": "Der Artikel betrifft Rigetti nur indirekt über das Thema Quantenbedrohung und Post-Quanten-Kryptografie, nicht über Umsätze oder Produkte. IBM ist als Konkurrent im Quantencomputing relevant, eine direkte Kursauswirkung auf Rigetti ist aber kaum zu erwarten. Der Inhalt ist eine Anlageempfehlung ohne neue Fakten.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T14:02:57Z",
+   "reaktion": {
+    "start": 11.25,
     "1h": null,
     "seit": 0.0
    }
@@ -29457,7 +29889,8 @@
    "reaktion": {
     "start": 93.4,
     "seit": 9.57,
-    "1h": 9.9
+    "1h": 9.9,
+    "1d": null
    }
   },
   {
@@ -29490,7 +29923,8 @@
    "reaktion": {
     "start": 123.06,
     "1h": 7.99,
-    "seit": 11.95
+    "seit": 11.95,
+    "1d": null
    }
   },
   {
@@ -29523,7 +29957,8 @@
    "reaktion": {
     "start": 29.97,
     "seit": 10.28,
-    "1h": 7.44
+    "1h": 7.44,
+    "1d": null
    }
   },
   {
@@ -29556,7 +29991,8 @@
    "reaktion": {
     "start": 8.69,
     "seit": 7.25,
-    "1h": 7.73
+    "1h": 7.73,
+    "1d": null
    }
   },
   {
@@ -29590,7 +30026,8 @@
    "reaktion": {
     "start": 10.42,
     "seit": 7.97,
-    "1h": 7.25
+    "1h": 7.25,
+    "1d": null
    }
   },
   {
@@ -29624,7 +30061,8 @@
    "reaktion": {
     "start": 326.57,
     "seit": 0.66,
-    "1h": 0.15
+    "1h": 0.15,
+    "1d": null
    }
   },
   {
@@ -29656,7 +30094,8 @@
    "reaktion": {
     "start": 123.28,
     "seit": 11.75,
-    "1h": 8.88
+    "1h": 8.88,
+    "1d": null
    }
   },
   {
@@ -29689,7 +30128,8 @@
    "reaktion": {
     "start": 93.4,
     "seit": 9.57,
-    "1h": 9.83
+    "1h": 9.83,
+    "1d": null
    }
   },
   {
@@ -29724,7 +30164,8 @@
    "reaktion": {
     "start": 123.28,
     "seit": 11.75,
-    "1h": 8.61
+    "1h": 8.61,
+    "1d": null
    }
   },
   {
@@ -29756,7 +30197,8 @@
    "reaktion": {
     "start": 123.28,
     "seit": 11.75,
-    "1h": 8.61
+    "1h": 8.61,
+    "1d": null
    }
   },
   {
@@ -29790,7 +30232,8 @@
    "reaktion": {
     "start": 93.4,
     "seit": 9.57,
-    "1h": 11.17
+    "1h": 11.17,
+    "1d": null
    }
   },
   {
@@ -29824,7 +30267,8 @@
    "reaktion": {
     "start": 326.57,
     "seit": 0.66,
-    "1h": 0.01
+    "1h": 0.01,
+    "1d": null
    }
   },
   {
@@ -29859,7 +30303,8 @@
    "reaktion": {
     "start": 123.28,
     "seit": 11.75,
-    "1h": 8.61
+    "1h": 8.61,
+    "1d": null
    }
   },
   {
@@ -29892,7 +30337,8 @@
    "reaktion": {
     "start": 123.28,
     "seit": 11.75,
-    "1h": 8.61
+    "1h": 8.61,
+    "1d": null
    }
   },
   {
@@ -29927,7 +30373,8 @@
    "reaktion": {
     "start": 123.06,
     "1h": 8.51,
-    "seit": 11.95
+    "seit": 11.95,
+    "1d": null
    }
   },
   {
@@ -29961,7 +30408,8 @@
    "reaktion": {
     "start": 123.06,
     "1h": 8.51,
-    "seit": 11.95
+    "seit": 11.95,
+    "1d": null
    }
   },
   {
@@ -29994,7 +30442,8 @@
    "reaktion": {
     "start": 123.28,
     "seit": 11.75,
-    "1h": 8.61
+    "1h": 8.61,
+    "1d": null
    }
   },
   {
@@ -30027,7 +30476,8 @@
    "reaktion": {
     "start": 326.49,
     "1h": 0.15,
-    "seit": 0.69
+    "seit": 0.69,
+    "1d": null
    }
   },
   {
