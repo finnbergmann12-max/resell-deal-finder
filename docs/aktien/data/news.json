@@ -1,6 +1,137 @@
 {
- "stand": "2026-12-18T05:47:19Z",
+ "stand": "2026-12-18T06:02:31Z",
  "meldungen": [
+  {
+   "key": "983eddf8db7a6e:NBIS",
+   "ticker": "NBIS",
+   "titel": "CoreWeave Aktie: Donnerstagsplus von 9 Prozent",
+   "titel_original": "CoreWeave Aktie: Donnerstagsplus von 9 Prozent",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTzNKMzlDN3A1bW1LSU9rd0xVUXR3RVBEcWhnOHJCR00xLTZmZGkyYXIwX1ZXMUNKdEE1UTgtOVJ3WUpOc2xQYmJoU2xrM2lBV2ZvazJMREd1el9BRV9SN2ttQ2ZqTFdEM21OdlZWc0J1R2R0ckkyUXBkcld0d3IwYUpLTVdXQ1VDUkJ0ckFyemFHcHE1TDNrV2drdGlhdw?oc=5",
+   "quelle": "Börse Express",
+   "zeit": "2026-12-18T05:56:06Z",
+   "via": "coreweave",
+   "via_name": "CoreWeave",
+   "knoten": [
+    "coreweave",
+    "ki-boom",
+    "nebius-cloud"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Die Aktie des Konkurrenten CoreWeave ist am Donnerstag um rund 9 Prozent gestiegen. Die Meldung nennt keine konkreten Gründe.",
+   "wirkung": "Ein starker Tag bei CoreWeave deutet auf wieder steigendes Interesse an KI-Cloud-Anbietern hin und kann Nebius indirekt stützen, da beide im selben Markt um GPU-Kapazitäten konkurrieren. Die Ursache ist unklar, daher ist der Effekt auf Nebius nur schwach und kurzlebig.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T05:59:58Z",
+   "reaktion": {
+    "start": 102.34,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "d797a00e983dbd:AAPL",
+   "ticker": "AAPL",
+   "titel": "Morgan Stanley Favoriten 2027: ASML, TSMC und Alphabet – zwei Listen, 24 Aktien",
+   "titel_original": "Morgan Stanley Favoriten 2027: ASML, TSMC und Alphabet zwei Listen, 24 Aktien",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNaC1BODVHZzRkeWxVa2VNOTlGX3B3THpRRjN3VC1ibENFT0NwNzVJUEhDaWN6YzI5cnhaZzVFV0xrdGlYTVpxT2J2c2VJVnZSVWlMMXZzbE9rUGptbkl0dWFqMHI0X2lzWHlIY1ZZbGk5STZ2RnpkQU9LMGdIbzNNR0hIc250UERpNW05bXpaQS1sN0h5Tk92TjJSbmpNbHM5U3U1dXU3akg?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-18T05:54:49Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "alphabet",
+    "apple-services",
+    "tsmc"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "langfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Morgan Stanley nennt in einer Ausblick-Liste für 2027 unter anderem TSMC und Alphabet als Favoriten. Der Text ist dünn und enthält keine Begründung im Detail.",
+   "wirkung": "Für Apple ist die Meldung nur indirekt relevant: TSMC als Fertiger der Apple-Chips und Alphabet als Google-Suchpartner werden positiv erwähnt, ohne dass sich daraus ein direkter Kurseffekt für Apple ableiten lässt. Analystenlisten dieser Art bewegen die Apple-Aktie erfahrungsgemäß kaum.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T05:59:40Z",
+   "reaktion": {
+    "start": 328.73,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "66e42ed4695004:AAPL",
+   "ticker": "AAPL",
+   "titel": "TSMC könnte bereits im dritten Quartal 2027 Land für die 1-nm-Fabrik in Tainan erhalten",
+   "titel_original": "TSMC could receive land for Tainan 1 nm plant as early as Q3 2027",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9JQWs0dWpXSlozYi1ibmF4VF9TX1Z5NTdlRDAtNWJhRWFtclVfWWMzbHU2ZFlYMlNPYkk3ZlpwSGpXQ21LRjdTdmNXSlBGQ1FnRjVobEVlZWk?oc=5",
+   "quelle": "Taiwan News",
+   "zeit": "2026-12-18T05:45:00Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "iphone",
+    "mac",
+    "tsmc"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "langfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "Laut Bericht könnte TSMC schon im dritten Quartal 2027 Land für eine 1-nm-Fertigung in Tainan zugesprochen bekommen. Das wäre ein Schritt zur Erweiterung der Spitzenfertigung.",
+   "wirkung": "Eine Ausweitung der 1-nm-Kapazität bei TSMC stärkt die langfristige Versorgungssicherheit für Apples künftige A- und M-Chips, was positiv gewertet werden kann. Der Zeitpunkt liegt weit in der Zukunft, Verzögerungen sind üblich, und die Meldung ist noch unbestätigt. Ein spürbarer Kurseffekt bei Apple ist kurzfristig nicht zu erwarten.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.5
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T05:59:40Z",
+   "reaktion": {
+    "start": 328.73,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "66e42ed4695004:NVDA",
+   "ticker": "NVDA",
+   "titel": "TSMC könnte bereits im dritten Quartal 2027 Land für die 1-nm-Fabrik in Tainan erhalten",
+   "titel_original": "TSMC could receive land for Tainan 1 nm plant as early as Q3 2027",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9JQWs0dWpXSlozYi1ibmF4VF9TX1Z5NTdlRDAtNWJhRWFtclVfWWMzbHU2ZFlYMlNPYkk3ZlpwSGpXQ21LRjdTdmNXSlBGQ1FnRjVobEVlZWk?oc=5",
+   "quelle": "Taiwan News",
+   "zeit": "2026-12-18T05:45:00Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "nvidia-datacenter",
+    "tsmc"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "langfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "TSMC könnte frühestens im dritten Quartal 2027 Land für eine 1-nm-Fabrik in Tainan zugesprochen bekommen. Die Meldung betrifft den Ausbau der Fertigungskapazität in der Zukunft.",
+   "wirkung": "Ein Ausbau der Fertigung für fortschrittliche Prozesse ist grundsätzlich positiv für die Versorgung von Nvidia-GPUs in den Folgejahren. Der Effekt liegt aber weit in der Zukunft und ist unsicher, da Genehmigungen und Bauzeiten Verzögerungen bringen können.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T05:59:52Z",
+   "reaktion": {
+    "start": 137.77,
+    "seit": 0.0
+   }
+  },
   {
    "key": "c5fc58e2c1d56d:NVDA",
    "ticker": "NVDA",
@@ -30,6 +161,37 @@
    ],
    "methode": "ki",
    "gefunden": "2026-12-18T05:44:47Z",
+   "reaktion": {
+    "start": 137.77,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "eb91f1ef0456c6:NVDA",
+   "ticker": "NVDA",
+   "titel": "Ed Yardeni hält an S&P-500-Ziel von 7.500 fest, da Santa-Rally-Hoffnung zurückkehrt – NVDA und CRWV-Bären machen Gewinne aus KI-Ausverkauf, sagt S3-Gründer",
+   "titel_original": "Ed Yardeni Sticks To S&P 500 Target Of 7,500 As Santa Rally Hopes Return — NVDA And CRWV Bears Profit From AI Rout, Says S3 Founder",
+   "link": "https://stocktwits.com/news-articles/markets/equity/ed-yardeni-sp500-target-7500-santa-rally-nvda-crwv-bears-profit-ai-rout-s3-founder/cNddfpdRaPg?.tsrc=rss",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-18T05:40:48Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "ki-boom"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Der Stratege Ed Yardeni bleibt bei seinem S&P-500-Ziel von 7.500, und S3-Gründer Bob Sloan erwartet, dass Leerverkäufer durch Eindeckungen weitere Kursanstiege verstärken könnten. Die Meldung beschreibt die Stimmung nach einem KI-Ausverkauf.",
+   "wirkung": "Kurzfristig kann Short-Covering den Nvidia-Kurs spürbar stützen, weil Leerverkäufer ihre Positionen zurückkaufen. Das ist aber eine Stimmungs- und Positionierungsfrage und keine fundamentale Verbesserung. Nach einem Ausverkauf kann sich die Erholung schnell wieder umkehren.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    1.0,
+    4.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T05:59:52Z",
    "reaktion": {
     "start": 137.77,
     "seit": 0.0
@@ -321,7 +483,8 @@
    "gefunden": "2026-12-18T05:29:42Z",
    "reaktion": {
     "start": 137.77,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -355,7 +518,8 @@
    "gefunden": "2026-12-18T05:14:53Z",
    "reaktion": {
     "start": 137.77,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -386,7 +550,8 @@
    "gefunden": "2026-12-18T04:59:37Z",
    "reaktion": {
     "start": 137.77,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -5527,6 +5692,38 @@
    }
   },
   {
+   "key": "4eaa9ea5559aa5:NVDA",
+   "ticker": "NVDA",
+   "titel": "US-Börsen legen kräftig zu – Kurssprung bei Nvidia",
+   "titel_original": "US-Börsen legen kräftig zu – Kurssprung bei Nvidia",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOS08tMEhIMldPeWtXbkpwb2Y0OHpiM1o3Ujl6dVdRZmhaeFBwOG54S3o3RDNFc080bi1hSVhUNUN0X0Q2cEVtSTVDUFZTcTk3eDgwM1RXdlcydC0wbnoyNFBBLWlJbXJRcEFxbXkyT0hidnEyM0xPSEJCWE56TGFQQ1FnYVk?oc=5",
+   "quelle": "Presse Augsburg",
+   "zeit": "2026-12-17T21:40:58Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "ki-boom"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Die US-Börsen haben deutlich zugelegt, und die Nvidia-Aktie ist stark gestiegen. Ein genauer Anlass wird in der Kurzmeldung nicht genannt.",
+   "wirkung": "Der Kurssprung zeigt eine kurzfristig positive Marktstimmung für Nvidia. Ohne bekannten Auslöser ist unklar, ob der Anstieg Bestand hat, und er kann nach einem Ausverkauf auch durch Erholung und Eindeckungen getrieben sein.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    3.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T05:59:52Z",
+   "reaktion": {
+    "start": 137.77,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
    "key": "8021939796ab71:NVDA",
    "ticker": "NVDA",
    "titel": "Überblick der US-Indizes am Donnerstag, 17.12.2026",
@@ -9866,6 +10063,41 @@
     "start": 102.89,
     "seit": -0.53,
     "1h": -0.09
+   }
+  },
+  {
+   "key": "8c7551164b146c:NBIS",
+   "ticker": "NBIS",
+   "titel": "CoreWeave schließt 4,3-Mrd.-$-Kredit mit Investment-Grade-Rating ab; Aktienemission zum Preis festgelegt",
+   "titel_original": "CoreWeave Closes $4.3B Investment-Grade Loan; Equity Offering Priced",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWmVVYndjSGh5aGFmTm5oM2VwT0h2MmJGcDdscGNvdnlMc0tJQlVRZ2RvWlFmc3MxXzFobXBrOTRXc1pDZGtEVXlvUTh0UHk2aFZSR3kxbWdCeTg0dTVLeDB0NjBMQXZIeFFnR2Ftam5LNlhpRGNkZHJZcVdlLXByck9aaXN5OW40Y0ZhS2o0eWk4ZlZ3QlZFcGVTajB2NjFMZlpoUXdKcE11WmUyZjJhQVVEOTY?oc=5",
+   "quelle": "scanx.trade",
+   "zeit": "2026-12-17T18:47:29Z",
+   "via": "coreweave",
+   "via_name": "CoreWeave",
+   "knoten": [
+    "coreweave",
+    "finanzierung",
+    "nebius-cloud",
+    "rz-ausbau"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 3,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Kapital",
+   "zusammenfassung": "CoreWeave hat einen Kredit über 4,3 Mrd. $ mit Investment-Grade-Einstufung abgeschlossen und zugleich eine Aktienemission zum Preis festgelegt. Damit finanziert der Konkurrent seinen KI-Rechenzentrumsausbau.",
+   "wirkung": "Ein günstiger Kredit beim Konkurrenten zeigt, dass Kapital für KI-Cloud-Anbieter derzeit verfügbar ist, was den Wettbewerb um Kunden verschärfen kann. Die gleichzeitige Aktienemission verwässert bestehende Aktionäre und signalisiert den hohen Kapitalbedarf der Branche, was auch Nebius' eigene Finanzierungsfragen berührt. Der Nettoeffekt auf Nebius ist ungewiss.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -2.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T05:59:58Z",
+   "reaktion": {
+    "start": 102.97,
+    "1h": 0.12,
+    "seit": -0.61
    }
   },
   {
@@ -31901,7 +32133,8 @@
    "reaktion": {
     "start": 326.57,
     "1h": 0.18,
-    "seit": 0.66
+    "seit": 0.66,
+    "1d": null
    }
   },
   {
@@ -31935,7 +32168,8 @@
    "reaktion": {
     "start": 93.38,
     "1h": 11.06,
-    "seit": 9.6
+    "seit": 9.6,
+    "1d": null
    }
   },
   {
@@ -31968,7 +32202,8 @@
    "reaktion": {
     "start": 326.57,
     "1h": 0.18,
-    "seit": 0.66
+    "seit": 0.66,
+    "1d": null
    }
   },
   {
