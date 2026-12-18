@@ -1,6 +1,71 @@
 {
- "stand": "2026-12-18T09:48:17Z",
+ "stand": "2026-12-18T10:03:34Z",
  "meldungen": [
+  {
+   "key": "a737b4211d5c35:NVDA",
+   "ticker": "NVDA",
+   "titel": "SK hynix Aktie: 5,5% Minus nach Micron - Einstiegschance?",
+   "titel_original": "SK hynix Aktie: 5,5% Minus nach Micron - Einstiegschance?",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcWZkVi1MQ3dnSmw2d1dYVzlfalVyZ2JyckZIU1d5UUhTYmx0WTNKb0VuaERmVVlFRHBjRUQxY2pIb09FWHJZcDlDN3Y4OHl5NERxQzdlbEVPU21QRGZNd1dDZGtKeGhSUkVMYlVtNlJ5VUFrcm10NHNpX3I0dlF1MFA3YkZuX2tIaWZIa042TVdxQU5V?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-18T09:47:29Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "micron",
+    "nvidia-datacenter",
+    "sk-hynix"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Die Aktie von SK Hynix, HBM-Speicherlieferant von Nvidia, fiel um 5,5 Prozent, nachdem Micron im Kurs nachgegeben hatte. Der Artikel selbst enthält kaum Substanz und spricht von einer möglichen Einstiegschance.",
+   "wirkung": "Ein Kursrückgang bei einem zentralen HBM-Zulieferer kann auf Sorgen über Speicherpreise oder Nachfrage hindeuten und damit indirekt Nvidias Margen belasten. Die Ursache ist aber unklar, daher ist der Einfluss auf Nvidia begrenzt und schwer einschätzbar.",
+   "sicherheit": 0.4,
+   "erwartung": [
+    -1.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T10:01:01Z",
+   "reaktion": {
+    "start": 137.77,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "22ae098cb233f8:NVDA",
+   "ticker": "NVDA",
+   "titel": "TSMC Chartanalyse: Rebound nach Death Cross, Test bei 358 Dollar",
+   "titel_original": "TSMC Chartanalyse: Rebound nach Death Cross, Test bei 358 Dollar",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBXUWVmTHdEMjViRzUwOHQ0blhaNWZnM3k1S1JvT2ZSWl9HRlc3Yk1WcFgzQzF5bUlJSTlEeW5xTHJkUEwzOWlmdkJwSExPZjBnWmVKempIcURBOUll?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-18T09:46:55Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "nvidia-datacenter",
+    "tsmc"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Eine technische Chartanalyse sieht bei TSMC eine Erholung nach einem Death Cross und einen Test der Marke von 358 Dollar. Es handelt sich um reine Kursbetrachtung ohne neue Unternehmensinformationen.",
+   "wirkung": "Technische Signale haben nur geringe Aussagekraft für den fundamentalen Wert von Nvidia. TSMC als Fertiger aller Nvidia-GPUs bleibt wichtig, aber dieser Artikel liefert keinen neuen Grund für eine Kursbewegung.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T10:01:01Z",
+   "reaktion": {
+    "start": 137.77,
+    "seit": 0.0
+   }
+  },
   {
    "key": "a8dc71aaf8d6c2:NVDA",
    "ticker": "NVDA",
@@ -356,7 +421,8 @@
    "gefunden": "2026-12-18T09:16:01Z",
    "reaktion": {
     "start": 137.77,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -388,7 +454,8 @@
    "gefunden": "2026-12-18T09:15:49Z",
    "reaktion": {
     "start": 328.73,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -421,7 +488,8 @@
    "gefunden": "2026-12-18T09:00:54Z",
    "reaktion": {
     "start": 328.73,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -2858,6 +2926,40 @@
     "start": 102.34,
     "seit": 0.0,
     "1h": null
+   }
+  },
+  {
+   "key": "0cd9dd04a16642:NVDA",
+   "ticker": "NVDA",
+   "titel": "Morgen-Highlights: Nvidias Kursrally, Japans Zinserhöhung und Micron-Quartalszahlen",
+   "titel_original": "Morning Highlights: Nvidia's Stock Rally, Japan's Rate Hike, and Micron's Earnings Report",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQc3BzbmNPM2ZYMC0tSEoyRS1OMkl5OHhIZjc4eUNCb2ZTaUtoZXo3a191bXp0b2VHT1E3XzFJSEJkSU9rRGN2YWxlSS1jempsRWVZMHNDU2tqX0Y4ZHlRcjEzaVk4UXBuUHNpRjY3eFNMdS1aT3NXdzdCS3VlajJvODVsRS05NDNMTDVLem1qQVJ5Tmt4aXJTYU5HQXc5TTliZDlJYVJZR2Z4Z2VtZ3NCYmhYTGdqYWVuMUE?oc=5",
+   "quelle": "Oninvest",
+   "zeit": "2026-12-18T06:00:14Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "micron",
+    "nvidia-datacenter",
+    "sk-hynix"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Ein Tagesüberblick nennt eine Kursrally bei Nvidia, eine Zinserhöhung in Japan und anstehende Quartalszahlen von Micron. Nvidia wird direkt genannt, konkrete Gründe für die Rally bleiben im Text offen.",
+   "wirkung": "Eine Rally kann positive Stimmung widerspiegeln, ist aber ohne Ursache wenig belastbar. Die Micron-Zahlen sind für den HBM-Markt relevant und könnten die Erwartungen an Nachfrage und Preise beeinflussen. Die Japan-Zinserhöhung wirkt eher indirekt über Finanzierungskosten und Währungen.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -1.0,
+    2.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T10:01:01Z",
+   "reaktion": {
+    "start": 137.77,
+    "1h": null,
+    "seit": 0.0
    }
   },
   {
@@ -33429,7 +33531,8 @@
    "reaktion": {
     "start": 326.57,
     "1h": 0.18,
-    "seit": 0.66
+    "seit": 0.66,
+    "1d": null
    }
   },
   {
@@ -33464,7 +33567,8 @@
    "reaktion": {
     "start": 326.57,
     "1h": 0.18,
-    "seit": 0.66
+    "seit": 0.66,
+    "1d": null
    }
   },
   {
@@ -33496,7 +33600,8 @@
    "reaktion": {
     "start": 93.38,
     "1h": 11.06,
-    "seit": 9.6
+    "seit": 9.6,
+    "1d": null
    }
   },
   {
@@ -33530,7 +33635,8 @@
    "reaktion": {
     "start": 123.06,
     "1h": 8.98,
-    "seit": 11.95
+    "seit": 11.95,
+    "1d": null
    }
   },
   {
@@ -33563,7 +33669,8 @@
    "reaktion": {
     "start": 123.06,
     "1h": 8.98,
-    "seit": 11.95
+    "seit": 11.95,
+    "1d": null
    }
   },
   {
@@ -33595,7 +33702,8 @@
    "reaktion": {
     "start": 93.38,
     "1h": 11.06,
-    "seit": 9.6
+    "seit": 9.6,
+    "1d": null
    }
   },
   {
@@ -33629,7 +33737,8 @@
    "reaktion": {
     "start": 123.06,
     "1h": 8.98,
-    "seit": 11.95
+    "seit": 11.95,
+    "1d": null
    }
   },
   {
@@ -33661,7 +33770,8 @@
    "reaktion": {
     "start": 123.06,
     "1h": 8.98,
-    "seit": 11.95
+    "seit": 11.95,
+    "1d": null
    }
   },
   {
@@ -33694,7 +33804,8 @@
    "reaktion": {
     "start": 123.06,
     "1h": 8.98,
-    "seit": 11.95
+    "seit": 11.95,
+    "1d": null
    }
   },
   {
@@ -34508,6 +34619,42 @@
    }
   },
   {
+   "key": "39d9b9315d753b:NVDA",
+   "ticker": "NVDA",
+   "titel": "Jetzt sind es acht: Microsoft und Amazon schließen sich Trumps KI-Sicherheitspakt an",
+   "titel_original": "Jetzt sind es acht: Microsoft und Amazon schließen sich Trumps KI-Sicherheitspakt an",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQNWVqOEpRU25tZTRwRmtrdFNFbXhxdTh3T2ZmREcyZTNLNEZFV3FDZ0ZLQ2VxY0JWUkdrR3h0Y2dab2VGNGlrNHc5UXdzVGpLNklCaFpSLWppcWZpV2VVLXlVOUxHMV8yVy1kUUxjMVUzdTUtclRxTE1RbzQySTYxajVQQjhaOWxQWnVEM2lHVmxnRjFpVnlpQ1FmUDF3SWZSbjhWTHpvNHFrYUNJYVVKR0VxUVQyWnUxcm1fOWg1WUFXMWhFX0JBR3dnc0tfZGtEbGRGdlR6bGtCd19UOThPTWttSm5uUmlxcXc?oc=5",
+   "quelle": "FinanzNachrichten.de",
+   "zeit": "2026-12-17T08:53:00Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "amazon",
+    "ki-boom",
+    "microsoft",
+    "nvidia-datacenter"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Politik",
+   "zusammenfassung": "Microsoft und Amazon sind einem KI-Sicherheitspakt unter Präsident Trump beigetreten, dem nun acht Unternehmen angehören. Details zu Pflichten und Auswirkungen auf Investitionen gehen aus der Meldung nur begrenzt hervor.",
+   "wirkung": "Ein freiwilliger Sicherheitspakt dürfte kurzfristig kaum Kursauswirkungen haben. Mittelfristig könnten Regeln für KI-Entwicklung und Rechenzentren aber Investitionen der großen Kunden beeinflussen, die Nvidia-GPUs kaufen. Die Unsicherheit über Inhalt und Verbindlichkeit ist hoch.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -1.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T10:01:01Z",
+   "reaktion": {
+    "start": 123.06,
+    "1h": 8.98,
+    "1d": null,
+    "seit": 11.95
+   }
+  },
+  {
    "key": "a8462f6b8f3ee8:IONQ",
    "ticker": "IONQ",
    "titel": "IBM-Entlassungen: Warum der Techkonzern 230 Mitarbeiter in 10 Minuten entlassen hat",
@@ -34773,6 +34920,41 @@
     "1h": 0.18,
     "seit": 0.66,
     "1d": null
+   }
+  },
+  {
+   "key": "57ab34384d6365:NVDA",
+   "ticker": "NVDA",
+   "titel": "TSMC investiert 22,6 Milliarden Dollar in 2-Nanometer-Fabrik in Texas",
+   "titel_original": "TSMC to invest $22.6 billion in 2nm fab in Texas",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVVgyYjFjbGZ0WDB4NWxtQzZrdl9WREhJVUtTOXY2eWtGdDRMN21IdGI2bGkwTlMyS2x4Sk1ab1B5d1VQM1R5M2hkR1JodDFLQW9Ic0x3YnZ5cmYzaVI5Z1VJYzcxV2RlOG82bWJlYzFjd2xOWkxDMkE0eDBvMk9wOUttMUtOSVZvcjVoSw?oc=5",
+   "quelle": "Evertiq",
+   "zeit": "2026-12-17T08:50:00Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "exportverbot",
+    "nvidia-datacenter",
+    "tsmc"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 3,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Zulieferer",
+   "zusammenfassung": "TSMC plant Investitionen von 22,6 Milliarden Dollar in eine 2-Nanometer-Fertigung in Texas. Der Ausbau betrifft den Hauptfertiger aller Nvidia-GPUs.",
+   "wirkung": "Mehr Fertigungskapazität in den USA kann die Lieferkette für Nvidia sichern und die Abhängigkeit von Taiwan verringern. Die Produktion im neuen Werk dürfte aber erst in mehreren Jahren Wirkung zeigen, kurzfristig sind die Effekte gering.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    2.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T10:01:01Z",
+   "reaktion": {
+    "start": 123.06,
+    "1h": 8.98,
+    "1d": null,
+    "seit": 11.95
    }
   },
   {
@@ -35085,6 +35267,41 @@
     "1h": 0.18,
     "seit": 0.66,
     "1d": null
+   }
+  },
+  {
+   "key": "30ab3ba1bc5aa9:NVDA",
+   "ticker": "NVDA",
+   "titel": "TSMC investiert 22,6 Milliarden Dollar in Chipfabriken in Texas",
+   "titel_original": "TSMC investiert 22,6 Milliarden Dollar in Chipfabriken in Texas",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdzNQWjhCZlJud2FlSEdZemlDZG12bDFtMDNVRjVMWFQzTkVETi1mMEdKSEN4anVoalo1US12cHBQcFlaRlN5RWpaNm0tekI4WVdaQU9YLTFjZnYtc1lScm5iYWszQXBQa08zZ213dkxIUTFYcEw2OXpGZmRZcGlKSkhraHFYWlI5LXdnVGR5NA?oc=5",
+   "quelle": "aktien.news",
+   "zeit": "2026-12-17T08:38:17Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "exportverbot",
+    "nvidia-datacenter",
+    "tsmc"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 3,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Zulieferer",
+   "zusammenfassung": "Die gleiche Nachricht zum Ausbau von TSMC in Texas mit 22,6 Milliarden Dollar wird erneut berichtet. Es handelt sich um eine Dublette der Meldung zur 2-Nanometer-Fabrik.",
+   "wirkung": "Inhaltlich wie bei der Parallelmeldung: langfristig stärkere US-Fertigung für Nvidia-Chips, kurzfristig kaum Kursauswirkung. Die Meldung sollte nicht als zusätzliche Bestätigung gewertet werden.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T10:01:01Z",
+   "reaktion": {
+    "start": 123.06,
+    "1h": 8.98,
+    "1d": null,
+    "seit": 11.95
    }
   },
   {
