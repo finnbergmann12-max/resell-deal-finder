@@ -1,6 +1,71 @@
 {
- "stand": "2026-12-18T00:31:30Z",
+ "stand": "2026-12-18T00:46:28Z",
  "meldungen": [
+  {
+   "key": "b5b9f93907a20c:IONQ",
+   "ticker": "IONQ",
+   "titel": "IonQ (IONQ) um 10,3 % gestiegen und weiterhin unterbewertet",
+   "titel_original": "IonQ (IONQ) Up 10.3% and Still Undervalued",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORlhWQ0hOaVUwdnoyenNiSzJMMm90OUhtai01OUJfNzFMY1RxVG1vNG5ad3BVc19DSGw0U2FDSDgyczRjMDhxSzBzNmlyRXdCNFdNMGg0YzVQNkVuSWU0bGZPOE4tRW9mTTg2eXFmY1VJQzVyVjg2dFJielBDWTM3R1RxMA?oc=5",
+   "quelle": "GuruFocus",
+   "zeit": "2026-12-18T00:33:49Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "ionen-fallen",
+    "quanten-thema"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Die IonQ-Aktie hat deutlich zugelegt, und ein Analyseportal sieht die Bewertung weiterhin als niedrig an. Der Artikel enthält keine neuen Unternehmensdaten.",
+   "wirkung": "Kursgewinne aus Stimmung und Bewertungsargumenten können kurzfristig anhalten, sind aber ohne neue Fakten oft schnell wieder verflogen. Die Aussage einer Unterbewertung ist eine subjektive Einschätzung und keine verlässliche Kursprognose.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -2.0,
+    2.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T00:44:02Z",
+   "reaktion": {
+    "start": 33.05,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "2ea23560a55bb8:NVDA",
+   "ticker": "NVDA",
+   "titel": "Nasdaq-Futures geben nach, nachdem Micron-Zahlen nach starker KI-Erholung enttäuschen – NVDA, MU, MRNA, GOOG im Fokus",
+   "titel_original": "Nasdaq Futures Ease After Micron Earnings Fail To Impress Following Strong AI Bounce — NVDA, MU, MRNA, GOOG In Focus",
+   "link": "https://stocktwits.com/news-articles/markets/equity/nasdaq-futures-ease-after-micron-earnings-fail-to-impress-following-strong-ai-bounce-nvda-mu-mrna-goog-in-focus/cNdd5hjRa26?.tsrc=rss",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-18T00:29:22Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "ki-boom",
+    "micron",
+    "nvidia-datacenter"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Prognose",
+   "zusammenfassung": "Micron hat für das laufende zweite Quartal eine Umsatzprognose vorgelegt, die das obere Ende der Analystenerwartungen nicht erreicht. Die Marktreaktion fiel verhalten bis negativ aus.",
+   "wirkung": "Micron ist HBM-Speicherlieferant von Nvidia, eine schwächere Prognose kann auf eine gedämpfte Nachfrage nach KI-Beschleunigern oder Lieferengpässe hindeuten. Der Effekt auf Nvidia dürfte begrenzt und kurzfristig sein, da HBM-Lieferungen nicht allein über den Kurs entscheiden. Unsicher bleibt, ob es sich um eine Momentaufnahme oder einen Trend handelt.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -2.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T00:43:45Z",
+   "reaktion": {
+    "start": 137.77,
+    "seit": 0.0
+   }
+  },
   {
    "key": "dc1fe400069195:NVDA",
    "ticker": "NVDA",
@@ -30,6 +95,39 @@
    ],
    "methode": "ki",
    "gefunden": "2026-12-18T00:28:48Z",
+   "reaktion": {
+    "start": 137.77,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "e38fdc7b733e5e:NVDA",
+   "ticker": "NVDA",
+   "titel": "Könnte Cerebras Systems (CBRS) mit dieser neuen Partnerschaft seine KI-Positionierung verändern?",
+   "titel_original": "Could Cerebras Systems (CBRS) Change Its AI Positioning With This New Partnership?",
+   "link": "https://finance.yahoo.com/technology/ai/articles/could-cerebras-systems-cbrs-change-001453126.html?.tsrc=rss",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-18T00:14:53Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "cuda",
+    "ki-boom",
+    "nvidia-datacenter"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Partnerschaft",
+   "zusammenfassung": "Cerebras Systems und Nvidia haben eine mehrjährige Partnerschaft angekündigt, um ihre Technologien für beschleunigte KI-Workloads zu kombinieren. Gemeinsame Angebote sollen bis Ende 2026 in der Cerebras Cloud verfügbar sein, tiefere Integration ist für 2027 geplant.",
+   "wirkung": "Die Partnerschaft richtet sich an Unternehmenskunden für schnellere KI-Inferenz und kann Nvidias Ökosystem stärken. Gleichzeitig ist Cerebras ein Wettbewerber im Bereich KI-Chips, weshalb der Nettoeffekt unklar ist. Die Auswirkung auf den Nvidia-Kurs dürfte gering sein.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T00:43:45Z",
    "reaktion": {
     "start": 137.77,
     "seit": 0.0
@@ -419,7 +517,8 @@
    "gefunden": "2026-12-17T23:59:17Z",
    "reaktion": {
     "start": 9.32,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -1588,6 +1687,39 @@
     "start": 33.05,
     "seit": 0.0,
     "1h": null
+   }
+  },
+  {
+   "key": "618900fa69a5b0:IONQ",
+   "ticker": "IONQ",
+   "titel": "Quanten-Aktien IONQ und RGTI lösen Ausbrüche aus",
+   "titel_original": "Quantum Stocks IONQ and RGTI Trigger Breakouts",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbWFBd0RQWEtvRDJOQ3RFWXIxckthd0s0eVpkUXJ3Q2gza1BJVHNhUkFNMXhBZWRtNTZFMHliaktodmxBY1hDT1d3OVAwWFNKNUNvUWlROU9kdlV4UklJMERVWm5iODlsS3c3RVc1UE5ITGNEMjZQX2Z5QTJCbGZVNUNUaG1POHhpa214c3I2eVhEUVphYlVoUjl2OUFhUQ?oc=5",
+   "quelle": "FXEmpire",
+   "zeit": "2026-12-17T22:13:58Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "ionen-fallen",
+    "quanten-thema"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "IonQ und Rigetti zeigen technische Ausbruchssignale aus Chartmustern, was auf Momentum im Quantensektor hindeutet. Es werden keine neuen Unternehmensdaten genannt.",
+   "wirkung": "Technische Ausbrüche ziehen oft Trendfolger an und können den Kurs kurzfristig weiter treiben. Gleichzeitig sind solche Bewegungen im Quantensektor stark stimmungsgetrieben und können sich schnell umkehren.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -4.0,
+    3.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T00:44:02Z",
+   "reaktion": {
+    "start": 33.05,
+    "1h": null,
+    "seit": 0.0
    }
   },
   {
@@ -7178,6 +7310,73 @@
    }
   },
   {
+   "key": "d43f6e397cf4ab:NVDA",
+   "ticker": "NVDA",
+   "titel": "Quartalswachstum der Microsoft-365-Copilot-Abonnentenzahl verlangsamt sich deutlich, berichtet The Information",
+   "titel_original": "Quartalswachstum der Microsoft-365-Copilot-Abonnentenzahl verlangsamt sich deutlich, berichtet The Information",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPc3M3QkFuOHNHenRlWjVsXzVHUm8wNVQ3b0FtZ01OMkFNTUMtRDZFRDY3TS1icll4bkwwQXg4aklGYmhkU2xCM1MtRkJtRUVTYlZQZTFOWkJyMHNmVkUxb3k3Q0E0ejJBRjEtS3pEeE11UG9LN08wcEFrVGUyQ21PbWpvanBncnZ0Y3Y2TENhX0tHOVhIMWNUdGNNZVNrRC05aDg3cnBuUzRwZlVPZUk1X3hZclFUTWtWTTcydlhUNlpkLUZtckNESm9ib2tVRG9Rdk9MdGFEandQODN6WWxUS3JtX0VYcnYxbE13X01BYXBrdEZCR3NHWg?oc=5",
+   "quelle": "MarketScreener Schweiz",
+   "zeit": "2026-12-17T18:24:16Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "ki-boom",
+    "microsoft"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Laut The Information hat sich das Wachstum der Abonnentenzahl von Microsoft 365 Copilot im Quartalsvergleich deutlich verlangsamt.",
+   "wirkung": "Ein langsameres Wachstum bei KI-Produkten von Microsoft könnte Zweifel an der Monetarisierung von KI wecken und damit die Investitionsbereitschaft bei großen Kunden dämpfen. Microsoft ist ein sehr großer Nvidia-Kunde, der Effekt auf Nvidia bleibt aber indirekt und unsicher.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -1.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T00:43:45Z",
+   "reaktion": {
+    "start": 138.14,
+    "1h": -0.18,
+    "seit": -0.27
+   }
+  },
+  {
+   "key": "d43f6e397cf4ab:NBIS",
+   "ticker": "NBIS",
+   "titel": "Quartalswachstum der Microsoft-365-Copilot-Abonnentenzahl verlangsamt sich deutlich, berichtet The Information",
+   "titel_original": "Quartalswachstum der Microsoft-365-Copilot-Abonnentenzahl verlangsamt sich deutlich, berichtet The Information",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPc3M3QkFuOHNHenRlWjVsXzVHUm8wNVQ3b0FtZ01OMkFNTUMtRDZFRDY3TS1icll4bkwwQXg4aklGYmhkU2xCM1MtRkJtRUVTYlZQZTFOWkJyMHNmVkUxb3k3Q0E0ejJBRjEtS3pEeE11UG9LN08wcEFrVGUyQ21PbWpvanBncnZ0Y3Y2TENhX0tHOVhIMWNUdGNNZVNrRC05aDg3cnBuUzRwZlVPZUk1X3hZclFUTWtWTTcydlhUNlpkLUZtckNESm9ib2tVRG9Rdk9MdGFEandQODN6WWxUS3JtX0VYcnYxbE13X01BYXBrdEZCR3NHWg?oc=5",
+   "quelle": "MarketScreener Schweiz",
+   "zeit": "2026-12-17T18:24:16Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "ki-boom",
+    "microsoft",
+    "nebius-cloud"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Kunde",
+   "zusammenfassung": "Laut The Information hat sich das Abonnentenwachstum des Copilot-Dienstes von Microsoft im Quartalsvergleich deutlich verlangsamt. Die Meldung betrifft Microsoft als wichtigen Ankerkunden von Nebius.",
+   "wirkung": "Eine langsamere KI-Nachfrage bei Microsoft könnte mittelfristig die Auslastung und Planung von Rechenzentrumskapazitäten belasten, sofern Microsoft seine Ausbaupläne anpasst. Der direkte Effekt auf Nebius ist aber unklar, da der Vertrag über 17,4 Mrd. $ bis 2031 läuft.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -2.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T00:43:57Z",
+   "reaktion": {
+    "start": 102.075,
+    "1h": 0.47,
+    "seit": 0.26
+   }
+  },
+  {
    "key": "1a6b7e548f9e1b:NVDA",
    "ticker": "NVDA",
    "titel": "Quartalswachstum bei Microsoft-365-Copilot-Abonnenten verlangsamt sich deutlich, berichtet „The Information“",
@@ -11784,6 +11983,107 @@
    }
   },
   {
+   "key": "027ae112d21020:IONQ",
+   "ticker": "IONQ",
+   "titel": "IBM-Falcon-Chip erhält Drittanbieter-Steuerung von Quantum Machines",
+   "titel_original": "IBM Falcon Chip Gets Third-party Control From Quantum Machines",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBaWll4VkdEVG9zeGFOcGdSNklJcU82QzhKZWVONm5EdGRlNlQwaWljUG9fQWVKYmFCLWgwVk0wSWZwQ004Rzd4dXNYRTV5S2ZEZ3dVWG1ueE8zXzhoUVhPSkhncjhZUHFZTEtJN0RsdlhzUXd0OUE?oc=5",
+   "quelle": "Quantum Zeitgeist",
+   "zeit": "2026-12-17T16:20:26Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm",
+    "quanten-thema"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "langfristig",
+   "kategorie": "Konkurrenz",
+   "zusammenfassung": "IBM hat für seinen supraleitenden Falcon-Chip eine Steuerungslösung des Drittanbieters Quantum Machines eingebunden. Das ist ein technischer Fortschritt im Ökosystem bei einem Wettbewerber.",
+   "wirkung": "Für IonQ ergibt sich daraus kaum ein direkter Effekt, da IBM eine andere Qubit-Technologie nutzt. Mittelbar zeigt es, dass Steuerungstechnik zunehmend standardisiert wird, was den Wettbewerb um Plattformen verschärfen kann.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T00:44:02Z",
+   "reaktion": {
+    "start": 31.825,
+    "1h": 0.09,
+    "seit": 3.85
+   }
+  },
+  {
+   "key": "027ae112d21020:QBTS",
+   "ticker": "QBTS",
+   "titel": "IBM Falcon-Chip erhält Drittanbieter-Steuerung von Quantum Machines",
+   "titel_original": "IBM Falcon Chip Gets Third-party Control From Quantum Machines",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBaWll4VkdEVG9zeGFOcGdSNklJcU82QzhKZWVONm5EdGRlNlQwaWljUG9fQWVKYmFCLWgwVk0wSWZwQ004Rzd4dXNYRTV5S2ZEZ3dVWG1ueE8zXzhoUVhPSkhncjhZUHFZTEtJN0RsdlhzUXd0OUE?oc=5",
+   "quelle": "Quantum Zeitgeist",
+   "zeit": "2026-12-17T16:20:26Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "dwave-gate",
+    "ibm",
+    "quanten-thema"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "IBM setzt beim Falcon-Quantenchip auf die Steuerungstechnik des Drittanbieters Quantum Machines. Die Meldung betrifft ein Konkurrenzprodukt, nicht D-Wave selbst.",
+   "wirkung": "Für D-Wave ergibt sich daraus kaum eine direkte Änderung. Die Meldung zeigt lediglich, dass die Steuerungsbranche für Quantencomputer wächst. Ein spürbarer Kurseinfluss ist unwahrscheinlich.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T00:44:04Z",
+   "reaktion": {
+    "start": 9.2,
+    "1h": -0.33,
+    "seit": 1.3
+   }
+  },
+  {
+   "key": "027ae112d21020:RGTI",
+   "ticker": "RGTI",
+   "titel": "IBM Falcon-Chip erhält Drittsteuerung durch Quantum Machines",
+   "titel_original": "IBM Falcon Chip Gets Third-party Control From Quantum Machines",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBaWll4VkdEVG9zeGFOcGdSNklJcU82QzhKZWVONm5EdGRlNlQwaWljUG9fQWVKYmFCLWgwVk0wSWZwQ004Rzd4dXNYRTV5S2ZEZ3dVWG1ueE8zXzhoUVhPSkhncjhZUHFZTEtJN0RsdlhzUXd0OUE?oc=5",
+   "quelle": "Quantum Zeitgeist",
+   "zeit": "2026-12-17T16:20:26Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm",
+    "quanten-thema",
+    "rigetti-chips"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Konkurrenz",
+   "zusammenfassung": "Bei IBM wird der Falcon-Quantenchip künftig über die Steuerungstechnik des Drittanbieters Quantum Machines betrieben. Es handelt sich um eine technische Integrationsmeldung ohne unmittelbare Finanzkennzahlen.",
+   "wirkung": "Für Rigetti ist die Meldung vor allem ein Hinweis darauf, dass die Steuerungsebene im Quantenmarkt zunehmend standardisiert und über Zulieferer abgedeckt wird. Ein direkter Kurseffekt ist kaum zu erwarten, eine leichte Verschiebung der Wettbewerbsdynamik bei Hardware-Plattformen ist aber denkbar. Die Einschätzung bleibt unsicher, da die Meldung wenig konkrete Auswirkungen nennt.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T00:44:06Z",
+   "reaktion": {
+    "start": 11.0482,
+    "1h": 0.97,
+    "seit": 1.83
+   }
+  },
+  {
    "key": "271e3a5e0395a6:NBIS",
    "ticker": "NBIS",
    "titel": "InsideNoVa tritt Urheberrechtsklage gegen OpenAI und Microsoft bei",
@@ -14594,6 +14894,40 @@
     "start": 103.745,
     "seit": -1.35,
     "1h": -0.06
+   }
+  },
+  {
+   "key": "235972ae4fe2f3:NVDA",
+   "ticker": "NVDA",
+   "titel": "Howard Lutnick vom Senat zu Nvidia-Chips befragt, die nach China fließen: „Schmuggel passiert eben“",
+   "titel_original": "Howard Lutnick grilled by Senate over Nvidia chips flowing to China: 'Look, smuggling happens'",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUm5WYi1LeDdvSWZycmFqNVRzRV9mV0hkM3NtYTBiTkp1YzFUUTIwemhCdkhXRVZYdFU4X1NfV3BfU2JITV93VlNUNXVqQWVrcU05Z3BOUml1OF9nX1VOYndLMWg4QUJvSUVXMjR2NHRtSXI0MW1YX0xXSi1oZUNoZlNsMG5vLTR2Nlc4cFBGV1B3Y1NKN2dTQWEta0Z3M2JORTJFaVJPbTlIak94X3U4MA?oc=5",
+   "quelle": "Business Insider",
+   "zeit": "2026-12-17T15:14:00Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "china",
+    "exportverbot",
+    "nvidia-datacenter"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 3,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Exportverbot",
+   "zusammenfassung": "US-Handelsminister Howard Lutnick musste sich im Senat zu Nvidia-Chips äußern, die trotz Exportbeschränkungen nach China gelangen. Er räumte ein, dass Schmuggel vorkommt.",
+   "wirkung": "Politischer Druck auf die Exportregeln könnte strengere Beschränkungen für Nvidia-Chips in China nach sich ziehen, was einen wichtigen Absatzmarkt treffen würde. Ob und wann konkrete Verschärfungen kommen, ist offen, daher bleibt die Einschätzung unsicher.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -3.0,
+    -1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T00:43:45Z",
+   "reaktion": {
+    "start": 133.53,
+    "1h": 1.48,
+    "seit": 3.18
    }
   },
   {
@@ -37113,6 +37447,40 @@
    }
   },
   {
+   "key": "51495afad8e278:NBIS",
+   "ticker": "NBIS",
+   "titel": "Die CoreWeave-Aktie (CRWV) nicht ignorieren, sie könnte stark unterbewertet sein",
+   "titel_original": "Don’t Ignore CoreWeave (CRWV) Stock as It Could Be Grossly Undervalued",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1FX0ZVdTRTdHZBdlhvNDh2dG01bGVyMDFaWnNyUmxMNFpDalBURVlCQllGcmtxdkNvU01UemtvMmtWRjdDNEVFVDYyTlNaUS1wU0hlaHp3NWc?oc=5",
+   "quelle": "Webull",
+   "zeit": "2026-12-16T13:57:17Z",
+   "via": "coreweave",
+   "via_name": "CoreWeave",
+   "knoten": [
+    "coreweave",
+    "nebius-cloud"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Konkurrenz",
+   "zusammenfassung": "Ein Webull-Beitrag argumentiert, dass die Aktie des Wettbewerbers CoreWeave unterbewertet sein könnte. Es handelt sich um eine Meinungsmeldung ohne neue Fakten.",
+   "wirkung": "Die Einschätzung zu einem Konkurrenten hat wenig eigenständige Kurswirkung für Nebius. Sie kann aber die allgemeine Stimmung im KI-Cloud-Sektor leicht stützen.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T00:43:57Z",
+   "reaktion": {
+    "start": 85.52,
+    "1h": 3.84,
+    "1d": 21.27,
+    "seit": 19.67
+   }
+  },
+  {
    "key": "7fe0c2d520d123:NBIS",
    "ticker": "NBIS",
    "titel": "Nebius Group N.V. von Robert W. Baird mit neuem Kursziel herabgestuft",
@@ -38058,6 +38426,74 @@
    }
   },
   {
+   "key": "a0351a1da0fce2:NBIS",
+   "ticker": "NBIS",
+   "titel": "Nebius-Aktie von Baird abgestuft, da Risiken beim Rechenzentrumsausbau zunehmen",
+   "titel_original": "Nebius stock downgraded by Baird as data-center risks mount",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNzZyNUNsQVJXcnpGQ19IU09LRUF4eHdJcWFQSE1JQUxaeW9jWWtFS0ppR2cxOV9ILUVkY1BkSXUtYUNqV1U0cFVCdTRjb1l3UkFfdEZVdHJnSzBYQ2NaQlpfZ2kyVEEyT1p1UlRMMjFTZEIzVlMyUm53WkxxNlFKQzFGalhaeGlyTVZDTXZyYnlyN3VnbGhabXNhQU9TRE1xelBmYjM2WU5jR1B6NUx5WmJIcnFWVWVESUtlczFYaw?oc=5",
+   "quelle": "AD HOC NEWS",
+   "zeit": "2026-12-16T12:31:02Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "finanzierung",
+    "nebius-cloud",
+    "rz-ausbau"
+   ],
+   "stimmung": -2,
+   "wichtigkeit": 4,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Die Investmentbank Baird hat Nebius abgestuft und verweist auf wachsende Risiken beim Rechenzentrumsausbau. Die Abstufung ist eine direkte Analystenentscheidung zur Aktie.",
+   "wirkung": "Eine Abstufung durch einen Analysten kann kurzfristig Verkaufsdruck erzeugen, besonders wenn der Markt die Ausbaurisiken bereits als real ansieht. Ob der Kurs nachhaltig reagiert, hängt davon ab, ob sich die Risiken in Zahlen niederschlagen.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    -6.0,
+    -1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T00:43:57Z",
+   "reaktion": {
+    "start": 85.52,
+    "1h": 1.22,
+    "1d": 21.27,
+    "seit": 19.67
+   }
+  },
+  {
+   "key": "326aa22f443689:NBIS",
+   "ticker": "NBIS",
+   "titel": "Nebius-Aktie hat 70 % verloren. Eine goldene Kaufgelegenheit mit 180 % Potenzial voraus.",
+   "titel_original": "Nebius Stock Has Plunged 70%. This is a Golden Buying Opportunity With 180% Upside Ahead.",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMWQ1cUJ5WXhyRW02VjItYmFPMEItRHc4N3lpMUtoUDE5UTI2STdsV1NORDV1Z2tfYWxYbE9RSnVtVi1NWmYtMGdMYVVUV25xT3l4aVdEam9NUlhQWUFFY1Jnb09Hdno2TERRbDZFQ3FDd3VHLS1PcXpmY1QzMVlQOC0wcXNVVDNXQURPWTl5OGtETmpUbWJnMEVKSjhocUF3ekMwb3FhVHBNWGxUTVdUcmJxM2t2Q2FXaTVpYnVyYjgwUnMzdmFRZg?oc=5",
+   "quelle": "Barchart.com",
+   "zeit": "2026-12-16T12:30:03Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "nebius-cloud"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Barchart beschreibt den starken Kursrückgang der Nebius-Aktie um rund 70 % und sieht darin eine Einstiegschance mit hohem Kurspotenzial. Es handelt sich um eine meinungsbasierte Einschätzung ohne neue Unternehmensdaten.",
+   "wirkung": "Solche Artikel sind vor allem Stimmungsindikatoren und können Kaufinteresse bei Privatanlegern wecken. Die Aussage von 180 % Potenzial ist spekulativ und sollte nicht als Prognose gewertet werden.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -2.0,
+    3.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T00:43:57Z",
+   "reaktion": {
+    "start": 85.52,
+    "1h": 1.22,
+    "1d": 21.27,
+    "seit": 19.67
+   }
+  },
+  {
    "key": "ef6c79ab0f807d:AAPL",
    "ticker": "AAPL",
    "titel": "TSMC: Hauptversammlung der Tochtergesellschaft TSMC Arizona – Beschlüsse",
@@ -38123,6 +38559,41 @@
     "1h": 2.41,
     "1d": 7.2,
     "seit": 6.51
+   }
+  },
+  {
+   "key": "861f050e7455b2:NBIS",
+   "ticker": "NBIS",
+   "titel": "Die Schulden von CoreWeave drücken die Aktie, aber das Auftragsvolumen könnte sie noch retten",
+   "titel_original": "CoreWeave’s Debt Is Sinking the Stock, But Its Backlog Could Still Save It",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVlRfRUkyYXRwM0pLenpVcVNqZFkyM0x1VGk5Y3lvSGNFZTIxRHhkd0trZUF5T3BGaXBDdEI0Sno0bmE5X3NwYVRiT3Z6UDBuVS1nQXptR1VUVW05aG13Nk1XS2tQanZfQUpxb2FQcnRNNF8xMGVHRzZxb0tVN1I4YUsyd29zR1Nwb3ZjU0E0a1N4VDZiQlpicjl2emtzUjZ6eHRj?oc=5",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-16T12:24:11Z",
+   "via": "coreweave",
+   "via_name": "CoreWeave",
+   "knoten": [
+    "coreweave",
+    "finanzierung",
+    "nebius-cloud"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Konkurrenz",
+   "zusammenfassung": "Yahoo Finance berichtet, dass die hohe Verschuldung von CoreWeave die Aktie belastet, während das Auftragsvolumen als Gegengewicht gesehen wird. Die Meldung betrifft einen direkten Wettbewerber im KI-Cloud-Geschäft.",
+   "wirkung": "Die Finanzierungssorgen bei CoreWeave lenken den Blick des Marktes auf die Verschuldung der gesamten GPU-Cloud-Branche, auch bei Nebius. Das kann den Sektor insgesamt belasten, solange unklar ist, wie sich die Kapitalkosten entwickeln.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -3.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T00:43:57Z",
+   "reaktion": {
+    "start": 85.52,
+    "1h": 1.22,
+    "1d": 21.27,
+    "seit": 19.67
    }
   },
   {
@@ -38334,6 +38805,40 @@
    }
   },
   {
+   "key": "ed0a9e3c4d5898:NBIS",
+   "ticker": "NBIS",
+   "titel": "Nebius Group A Aktie: Baird senkt Kursziel auf 110 US-Dollar",
+   "titel_original": "Nebius Group A Aktie: Baird senkt Kursziel auf 110 US-Dollar",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeTQyVGhnX09YNExBMWdaamJzX0hzemhlNkhnUk1YQmVRcUk1RzNncUZLY2VneGgtRTdsWU1hb3FqdWRMUHNIS0pQcEZuVjhzWXVYekhrRGl2a24zVm1PRVRGM20wOHM2a1JYYllzc0dPSTNhc0dLWmNySFM2MFN3YjZpYXJoRlZUYWNUajZHNEJkenBRdFE?oc=5",
+   "quelle": "Goldesel.de",
+   "zeit": "2026-12-16T12:06:08Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "nebius-cloud",
+    "rz-ausbau"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Baird hat das Kursziel für die Nebius-Aktie auf 110 US-Dollar gesenkt. Es handelt sich um dieselbe Analystenaktion wie die Abstufung.",
+   "wirkung": "Eine Kurszielsenkung signalisiert geringere erwartete Erträge und kann kurzfristig Druck auf den Kurs ausüben. Da die Aktie laut Meldungen bereits stark gefallen ist, könnte die Reaktion begrenzt bleiben.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    -4.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T00:43:57Z",
+   "reaktion": {
+    "start": 85.52,
+    "1h": 1.22,
+    "1d": 21.27,
+    "seit": 19.67
+   }
+  },
+  {
    "key": "228fd62a2f2f0d:QBTS",
    "ticker": "QBTS",
    "titel": "D-Wave Quantum-Aktie: Keine weiteren Fragen!",
@@ -38364,6 +38869,42 @@
     "1h": 2.41,
     "seit": 6.51,
     "1d": 7.2
+   }
+  },
+  {
+   "key": "83196c5857cd83:NBIS",
+   "ticker": "NBIS",
+   "titel": "Nebius-Aktie: Baird stuft auf Neutral herab, da Genehmigungen in South Carolina die Lücke zwischen Bau und Realisierung zeigen",
+   "titel_original": "Nebius Stock: Baird Cuts to Neutral as South Carolina Permits Highlight the Gap Between Building and",
+   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNeENzUU8xRmdLbElNcERiUGp0OGhNczRGd2tmMnZIWTdmZEltZF9FeVd0UGFoZV9mV0VZdjJoMGl1Nk9YaVFoVmljc3lqemRMMnpRQ1NNT21fXzZLcUZIdGREdEhjS05nM09BdC1KWTgtNUtPT25GSHFBS1R6UTB6NnBUZjU0U25HbTBNM2ZRT3ZZRDBQbjluWFpNbDZIVWpaM3cyaENwQWRjX19JNURkWUNLeUdsT0dfOVdyT0oyNUgxWFEzMzFoSkt1dkUwZ3plVXpORWVtYW5JOGlsNGZONXlFMEtZQ2VaUEh6djZYdThIM0YzY3ctZlZlXzUtSGF3?oc=5",
+   "quelle": "AD HOC NEWS",
+   "zeit": "2026-12-16T12:03:37Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "meta",
+    "microsoft",
+    "nebius-cloud",
+    "rz-ausbau"
+   ],
+   "stimmung": -2,
+   "wichtigkeit": 4,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Baird stuft Nebius auf Neutral herab und verweist auf Genehmigungen in South Carolina, die zeigen, dass der Bau von Rechenzentren langsamer vorankommt als geplant. Das betrifft direkt den Rechenzentrumsausbau von Nebius.",
+   "wirkung": "Verzögerungen beim Ausbau gefährden die Umsetzung bestehender Kundenverträge und damit die erwarteten Umsätze. Der Markt könnte deshalb kurzfristig negativ reagieren, bis klarer wird, ob die Projekte im Zeitplan bleiben.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    -6.0,
+    -1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T00:43:57Z",
+   "reaktion": {
+    "start": 85.52,
+    "1h": 1.22,
+    "1d": 21.27,
+    "seit": 19.67
    }
   },
   {
