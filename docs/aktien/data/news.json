@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-18T01:46:29Z",
+ "stand": "2026-12-18T02:01:39Z",
  "meldungen": [
   {
    "key": "17f2357a5bab51:NVDA",
@@ -159,7 +159,8 @@
    "gefunden": "2026-12-18T01:13:35Z",
    "reaktion": {
     "start": 328.73,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -191,7 +192,8 @@
    "gefunden": "2026-12-18T01:13:44Z",
    "reaktion": {
     "start": 137.77,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -224,7 +226,8 @@
    "gefunden": "2026-12-18T00:58:53Z",
    "reaktion": {
     "start": 137.77,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -257,7 +260,8 @@
    "gefunden": "2026-12-18T01:43:51Z",
    "reaktion": {
     "start": 137.77,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -923,6 +927,102 @@
     "start": 9.32,
     "seit": 0.0,
     "1h": null
+   }
+  },
+  {
+   "key": "a71dd2aedeec25:IONQ",
+   "ticker": "IONQ",
+   "titel": "IBM streicht 230 Stellen im Zuge einer globalen Umstrukturierung",
+   "titel_original": "IBM cuts 230 jobs amid global workforce restructuring",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSDRjZUVXNjhuMGt0bjB4aUFpMmdOZi1qNkNNaVJvUWFJRnZraURHLW1JWi0wdWVhRXdjdDFYMlAxVnZZYmVoTzVTVkk0dUY4R3JKU2IzZi1MQjI2aDJEMURIcFlwX3Y4ZUdUTjR3cXhYVFF5R0k3ZTVJNzRseU9WRXNYRWNTRVE?oc=5",
+   "quelle": "Beinsure",
+   "zeit": "2026-12-17T23:44:35Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Management",
+   "zusammenfassung": "IBM baut 230 Stellen ab, im Rahmen einer weltweiten Neuaufstellung der Belegschaft. Der Meldungstext selbst ist sehr knapp und enthält kaum weitere Details.",
+   "wirkung": "Für IonQ direkt hat der Stellenabbau bei IBM kaum Bedeutung. IBM ist Konkurrent im Quantencomputing, aber 230 Stellen sind bei einem Konzern dieser Größe gering und deuten nicht zwingend auf einen Rückzug aus dem Quantenbereich hin. Mögliche indirekte Wirkung auf die Konkurrenzlage ist unsicher und derzeit nicht erkennbar.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T01:59:12Z",
+   "reaktion": {
+    "start": 33.05,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "a71dd2aedeec25:QBTS",
+   "ticker": "QBTS",
+   "titel": "IBM streicht 230 Stellen im Zuge einer globalen Umstrukturierung",
+   "titel_original": "IBM cuts 230 jobs amid global workforce restructuring",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSDRjZUVXNjhuMGt0bjB4aUFpMmdOZi1qNkNNaVJvUWFJRnZraURHLW1JWi0wdWVhRXdjdDFYMlAxVnZZYmVoTzVTVkk0dUY4R3JKU2IzZi1MQjI2aDJEMURIcFlwX3Y4ZUdUTjR3cXhYVFF5R0k3ZTVJNzRseU9WRXNYRWNTRVE?oc=5",
+   "quelle": "Beinsure",
+   "zeit": "2026-12-17T23:44:35Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Management",
+   "zusammenfassung": "IBM baut im Rahmen einer weltweiten Umstrukturierung 230 Stellen ab. Der Meldetext ist sehr knapp, Details zu Bereichen und Gründen fehlen.",
+   "wirkung": "Ein Stellenabbau bei IBM hat für D-Wave kaum direkte Auswirkungen, da es sich um einen Konkurrenten mit mittlerem Gewicht handelt und 230 Stellen im Konzernmaßstab gering sind. Falls der Abbau Quantenbereiche betrifft, könnte das die Wettbewerbsdynamik leicht verändern, was aber aus dieser Meldung nicht ableitbar ist.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T01:59:14Z",
+   "reaktion": {
+    "start": 9.32,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "a71dd2aedeec25:RGTI",
+   "ticker": "RGTI",
+   "titel": "IBM streicht 230 Stellen im Zuge einer globalen Umstrukturierung",
+   "titel_original": "IBM cuts 230 jobs amid global workforce restructuring",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSDRjZUVXNjhuMGt0bjB4aUFpMmdOZi1qNkNNaVJvUWFJRnZraURHLW1JWi0wdWVhRXdjdDFYMlAxVnZZYmVoTzVTVkk0dUY4R3JKU2IzZi1MQjI2aDJEMURIcFlwX3Y4ZUdUTjR3cXhYVFF5R0k3ZTVJNzRseU9WRXNYRWNTRVE?oc=5",
+   "quelle": "Beinsure",
+   "zeit": "2026-12-17T23:44:35Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Konkurrenz",
+   "zusammenfassung": "IBM baut im Rahmen einer weltweiten Neuaufstellung der Belegschaft 230 Stellen ab. Der Text der Meldung ist nur sehr knapp, weitere Details fehlen.",
+   "wirkung": "Der Stellenabbau betrifft ein Konkurrenzunternehmen und hat für Rigetti voraussichtlich kaum direkte Auswirkungen. Denkbar ist höchstens, dass IBM sich stärker auf Kerngeschäfte konzentriert, was aber rein spekulativ ist. Die Meldung ist eher Rauschen.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T01:59:16Z",
+   "reaktion": {
+    "start": 11.25,
+    "1h": null,
+    "seit": 0.0
    }
   },
   {
@@ -4254,6 +4354,39 @@
     "start": 102.6132,
     "seit": -0.27,
     "1h": null
+   }
+  },
+  {
+   "key": "a696dd65a1b1fb:NVDA",
+   "ticker": "NVDA",
+   "titel": "KI-gestützte Hacker dringen über kritische Microsoft-NemesIIS-Schwachstelle in US-Justizministerium ein",
+   "titel_original": "AI-Powered Hackers Breach US Justice Department Via Critical Microsoft NemesIIS Vulnerability",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQb2NLYWZod29VLW8xalpvZGNXUWdCd1hBSVpmZEh3YUdsZkJSU3RJZzZSYkRhZkFMME0zWkxlcF8xVENicVVDdzVPS09pMWZGODljbVNPMDA5b29idGhEWjZ3ZEd1Y3l6Xzl3Ui01Q0ZQUnZrLTNTMzVqV0syS0lFQUtkOWI5cU9sdzhsNw?oc=5",
+   "quelle": "LinkedIn",
+   "zeit": "2026-12-17T20:30:05Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "ki-boom",
+    "microsoft"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Recht",
+   "zusammenfassung": "Hacker haben mithilfe von KI eine kritische Microsoft-Schwachstelle ausgenutzt und sind ins US-Justizministerium eingedrungen.",
+   "wirkung": "Für Nvidia ist das vor allem ein indirektes Thema: Ein Sicherheitsvorfall bei einem großen Kunden wie Microsoft kann Diskussionen über KI-Risiken und Regulierung verstärken. Direkte Umsatzeffekte sind kaum zu erwarten, die Wirkung auf den Kurs dürfte gering sein.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -0.5,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T01:58:59Z",
+   "reaktion": {
+    "start": 137.88,
+    "1h": null,
+    "seit": -0.08
    }
   },
   {
@@ -16035,6 +16168,38 @@
    }
   },
   {
+   "key": "5279385e2729b4:NVDA",
+   "ticker": "NVDA",
+   "titel": "Wird die Nvidia-Aktie angesichts des jüngsten starken Kursanstiegs den Widerstand bei 138,64 $ überwinden?",
+   "titel_original": "Wird die Nvidia-Aktie angesichts des jüngsten starken Kursanstiegs den Widerstand bei 138,64 $ überwinden?",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTzBCUEF1ZGxCNGV1WnRDdklNMlpGM0dLSjhSWFFaYmpwSGo2VWJkMXJwNW92UlhnMUl3RGFOTWxQUmxPeUp3WHJNVktvLURKVjE3cGlhQm5Qb1hEN3FMd0FkMWlBcEpoYi12VTZGTU5pYllHUUpHT0J4V0d0bUFyNWxIQWJ3aTUtZUxXd09iVTE1TmVKUlE?oc=5",
+   "quelle": "Traders Union",
+   "zeit": "2026-12-17T14:58:00Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "nvidia-datacenter"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Ein technischer Ausblick beschreibt, ob die Nvidia-Aktie nach einem starken Anstieg den Widerstand bei 138,64 Dollar durchbrechen kann.",
+   "wirkung": "Es handelt sich um eine technische Chartbetrachtung ohne neue fundamentale Information. Der Kurs kann kurzfristig von Chartmarken beeinflusst werden, die Aussagekraft ist aber gering.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -2.0,
+    2.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T01:58:59Z",
+   "reaktion": {
+    "start": 133.71,
+    "1h": 0.99,
+    "seit": 3.04
+   }
+  },
+  {
    "key": "336867436989a6:AAPL",
    "ticker": "AAPL",
    "titel": "TSMC plant neue 2-nm-Halbleiterfabrik in Texas",
@@ -18293,6 +18458,40 @@
    }
   },
   {
+   "key": "344c804ad0d4a5:NVDA",
+   "ticker": "NVDA",
+   "titel": "Nvidia-Aktie: Lutnick-Entwarnung schickt Kurs 12 % höher",
+   "titel_original": "Nvidia Aktie: Lutnick-Entwarnung schickt Kurs 12 % höher",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTkhWNFJBNzdGdDdYTjRGZGlNdHczTUlXWEZKY3VQM0x4SW5zYUpib25SXy1tRDRUdXBBWmhVemwtRW9ueXRRcXdIYmRyS193UXlrSlV2akx3UEtBMzNIcVdxSXZaVzN4Z0d1OXVWaFd3QUJidWZzYlNfdjdacFBuQ202QVNrbGFDcHFMV0NXRGtFRkdBZ251QlBKMGpyVnVpbEFZS3VB?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-17T13:53:40Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "china",
+    "exportverbot",
+    "nvidia-datacenter"
+   ],
+   "stimmung": 2,
+   "wichtigkeit": 4,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Exportverbot",
+   "zusammenfassung": "Die Aktie ist nach einer Entwarnung des US-Handelsministers Lutnick zu möglichen Exportbeschränkungen deutlich gestiegen.",
+   "wirkung": "Die Entwarnung zu Chip-Exportregeln beseitigt ein wesentliches Risiko, vor allem für das China-Geschäft. Der starke Kursanstieg zeigt, dass der Markt das Thema hoch gewichtet hat. Ob der Gewinn Bestand hat, hängt davon ab, wie verbindlich die Entwarnung ist.",
+   "sicherheit": 0.75,
+   "erwartung": [
+    -4.0,
+    3.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T01:58:59Z",
+   "reaktion": {
+    "start": 123.06,
+    "1h": 8.51,
+    "seit": 11.95
+   }
+  },
+  {
    "key": "68b6ba49f49839:NVDA",
    "ticker": "NVDA",
    "titel": "Bosch und Microsoft entwickeln Ally.Cockpit: KI-Assistent soll Fahrfunktionen steuern",
@@ -18724,6 +18923,74 @@
    }
   },
   {
+   "key": "f83e519b4a2874:NVDA",
+   "ticker": "NVDA",
+   "titel": "Alibaba, ByteDance und Tencent wollen Menge der bei Samsung und SK Hynix bestellten Speicherchips kürzen, laut The Information",
+   "titel_original": "Alibaba, ByteDance and Tencent are trying to cut the amount of memory chips they agreed to buy from Samsung and SK Hynix, according to The Information",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQcGJwbzJlbVhhWXFFNXVtT1hEZ0xzNy1MSWV1QlgyaDItZlNsMUZ2T3pFNE1iQ2NPR0czdlZ1eHhWeVhBaEN2V08xdm5yYVVMNTZMX1ZzSERsLWE2cWJTNF8tQVltZmZqS0JZb011NkMwZVBLR090RmVPc29OS1FtZEtZQnRJUWladTlWaGo3b2VrM0otcVVncm9YNXQ5NTlGVmliX2pQbnlZQ2Y2RzZId2Q0LTV3LXFEQ2E2R2dWV1pqYW51OVFFRDdqOHV5SGhKdDN0MnJ4Y24xaHdPeVcwUTNkQjRKdw?oc=5",
+   "quelle": "marketscreener.com",
+   "zeit": "2026-12-17T13:38:03Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "china",
+    "nvidia-datacenter",
+    "samsung",
+    "sk-hynix"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 3,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "Chinesische Tech-Konzerne wollen laut Bericht ihre Bestellungen für Speicherchips bei Samsung und SK Hynix reduzieren.",
+   "wirkung": "SK Hynix ist HBM-Zulieferer für Nvidia. Sinkende Nachfrage aus China nach Speicher kann auf die Preise und Mengen bei SK Hynix drücken, was indirekt die Lieferkette und Margen von Nvidia berühren kann. Da der Bericht unbestätigt ist und die Nachfrage nach HBM vor allem aus dem KI-Boom kommt, dürfte der Effekt begrenzt bleiben.",
+   "sicherheit": 0.55,
+   "erwartung": [
+    -1.5,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T01:58:59Z",
+   "reaktion": {
+    "start": 123.06,
+    "1h": 8.65,
+    "seit": 11.95
+   }
+  },
+  {
+   "key": "1afc3faad18f27:NVDA",
+   "ticker": "NVDA",
+   "titel": "Warum steigt die TSMC-Aktie heute?",
+   "titel_original": "Why is TSMC stock surging today?",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWDliaHpoMHRKczd4UEhncHN5Ym1aNXlwMzhUTkh4V3g4ampvVkdRNFlzVGliM0NQN0lOS1lUMF9SWDFpY1RYdlFDYUVleXV1NGRRb3NMalJGckdUUkstMEV6TklkcmFGdVZnWlY0TkNaYnE2dDVVQmJBWHFPaTNIOUo1TWw0WjczR09FeWFvbUpNUEhFOGJycQ?oc=5",
+   "quelle": "Investing.com",
+   "zeit": "2026-12-17T13:37:57Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "nvidia-datacenter",
+    "tsmc"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Zulieferer",
+   "zusammenfassung": "Die TSMC-Aktie legt heute deutlich zu, der genaue Auslöser geht aus der Überschrift nicht hervor.",
+   "wirkung": "TSMC fertigt alle Nvidia-GPUs. Ein Kursanstieg bei TSMC spiegelt meist eine gute Nachfrageerwartung für Halbleiter wider und kann positiv auf die Stimmung für Nvidia abstrahlen. Ursache und Dauer sind ohne Details unklar.",
+   "sicherheit": 0.45,
+   "erwartung": [
+    -1.0,
+    1.5
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T01:58:59Z",
+   "reaktion": {
+    "start": 123.06,
+    "1h": 8.65,
+    "seit": 11.95
+   }
+  },
+  {
    "key": "7735a0f23a92e5:NVDA",
    "ticker": "NVDA",
    "titel": "SK Hynix Aktie: JPMorgan kappt Ziel auf 175 Dollar",
@@ -18754,6 +19021,38 @@
     "start": 123.28,
     "seit": 11.75,
     "1h": 8.39
+   }
+  },
+  {
+   "key": "6b5317318fb2b0:NVDA",
+   "ticker": "NVDA",
+   "titel": "Technik-Kurzmeldungen: Microsoft-Softwarepreisänderung bedeutet höhere Kosten für CIOs",
+   "titel_original": "Tech Bytes: Microsoft software pricing shift means higher costs for CIOs",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNVZMV3FyWG50cmZnaVAyVkphaVVkWk03VDZLNG85Rjlmalh3QUljZGphV291aU5ONXlkUFdkYWxDb1NBbEMtb1VnY2ptRDNVeFF2N2dSdGNxbUhtNndxS214NlJCeUNEaTJYLWowSk5ITDdUQVhOV2dabFdPME5jNTBFTmFrbllpUU1xWHRVWnp6ekJENXFGNlZITE1Mdw?oc=5",
+   "quelle": "CIO Dive",
+   "zeit": "2026-12-17T13:37:14Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "langfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Microsoft ändert seine Softwarepreise, wodurch IT-Verantwortliche in Unternehmen höhere Kosten erwarten.",
+   "wirkung": "Höhere Softwarekosten bei Unternehmen können Budgets an anderer Stelle binden, Effekte auf Nvidia sind aber indirekt und schwer abzuschätzen. Die Meldung hat für den Nvidia-Kurs nur geringes Gewicht.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T01:58:59Z",
+   "reaktion": {
+    "start": 123.06,
+    "1h": 8.65,
+    "seit": 11.95
    }
   },
   {
@@ -29130,7 +29429,8 @@
    "reaktion": {
     "start": 326.49,
     "1h": -0.01,
-    "seit": 0.69
+    "seit": 0.69,
+    "1d": null
    }
   },
   {
@@ -29162,7 +29462,8 @@
    "reaktion": {
     "start": 93.38,
     "1h": 11.06,
-    "seit": 9.6
+    "seit": 9.6,
+    "1d": null
    }
   },
   {
@@ -42921,6 +43222,39 @@
    }
   },
   {
+   "key": "3a46dbb44915df:NBIS",
+   "ticker": "NBIS",
+   "titel": "CoreWeave: CFO Nitin Agrawal veräußert Aktien im Wert von 2,74 Millionen US-Dollar",
+   "titel_original": "CoreWeave: CFO Nitin Agrawal veräußert Aktien im Wert von 2,74 Millionen US-Dollar",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQdUZTLWRjZGZMMFBEU2NQVWFFd2JoTS1BYzNFbjlJWFRoYVVqSzF5WGEtYlhtLUl2NHA5T1AzeHV1U3JfcXVsSUVrWWpHSEh3RnVGNmYzdlUtdDNOWG1FQmxnS25pR2JlYkkzbzV6QTdjeE04VERLeFZGdkJBVm9DdXgtU1BtTVVXOUh3WXZqYWtKLWdOdVRjZFYyS2FnM3ZzYTdQcm9pT3o1TjdVOG9BWFJIMll0c3REY2p0MHJqOExmOTVtb1ZvcDVxNzBsNEMyVkYzMDZFR3RPNTA?oc=5",
+   "quelle": "Investing.com",
+   "zeit": "2026-12-16T04:33:00Z",
+   "via": "coreweave",
+   "via_name": "CoreWeave",
+   "knoten": [
+    "coreweave"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Management",
+   "zusammenfassung": "Der CFO von CoreWeave hat Aktien im Wert von rund 2,74 Millionen US-Dollar verkauft.",
+   "wirkung": "Insiderverkäufe beim direkten Konkurrenten CoreWeave können als Stimmungssignal im KI-Cloud-Sektor gewertet werden, sind aber für sich genommen wenig aussagekräftig und dürften den Kurs von Nebius kaum bewegen.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -1.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T01:59:09Z",
+   "reaktion": {
+    "start": 85.52,
+    "1h": 1.22,
+    "1d": 21.27,
+    "seit": 19.67
+   }
+  },
+  {
    "key": "aeb065ed76669c:QBTS",
    "ticker": "QBTS",
    "titel": "Wachstumschampions 2027? Renk, D-Wave, RE Royalties Aktie",
@@ -42951,6 +43285,73 @@
     "1h": 2.41,
     "1d": 6.63,
     "seit": 6.51
+   }
+  },
+  {
+   "key": "8730593aaf8a1c:NBIS",
+   "ticker": "NBIS",
+   "titel": "CoreWeave wird aus dem Nasdaq-100 gestrichen. Hier stehe ich bei der Aktie",
+   "titel_original": "CoreWeave Is About to Be Dropped From the Nasdaq-100. Here's Where I Stand on the Stock.",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQ09GMUJ6Qm1kTnJJREhtTXBNYTVwZ1hFUXVBUkZ6MkZES2Z3Wnc3d2Q2alpuMG1vTDRrWXNDbnhqakw2NWVBT3ZkTTFaVUhqU05SRElITmZPZ2JRQnp0WGV5N2pkRWRfUVZhZW4yNnBZUG1CMHVZT3Z2b0pmS1NXWXRNMHUwVUdjdE1hSndnblNuVUZmZE05ek1mcw?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-16T03:57:00Z",
+   "via": "coreweave",
+   "via_name": "CoreWeave",
+   "knoten": [
+    "coreweave",
+    "ki-boom"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "CoreWeave steht vor dem Ausschluss aus dem Nasdaq-100-Index, was typischerweise zu Verkaufsdruck durch Indexfonds führt.",
+   "wirkung": "Der Indexausschluss betrifft den Konkurrenten CoreWeave; für Nebius könnte sich eine Stimmungsverschiebung im KI-Cloud-Sektor ergeben, der direkte Effekt auf Nebius ist aber gering und unsicher.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -2.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T01:59:09Z",
+   "reaktion": {
+    "start": 85.52,
+    "1h": 1.22,
+    "1d": 21.27,
+    "seit": 19.67
+   }
+  },
+  {
+   "key": "6f810248804b77:NBIS",
+   "ticker": "NBIS",
+   "titel": "Nasdaq-Composite-Aktie im Fokus: Nebius (NASDAQ:NBIS) geht Partnerschaft mit Cloudflare ein, um seine KI-Cloud zu erweitern",
+   "titel_original": "Nasdaq Composite Stock in Focus: Nebius (NASDAQ:NBIS) Pairs With Cloudflare to Widen Its AI Cloud",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOT0RjQTVBMUdYTFdyVDR3ZHZOSGZuT1VmbXRjMkZ3bG9pVjQ1cXM5Z2hYX2IzSDVEb2ZBbnB5TkNZV2RmcHg5cE01dnR6c2xHbmR1SExJUENjbEZGWDRWNjR1M1U5LTJnTnpaVXhqUW43UkVGQXZ2QXh5UWJFVmhnNEs1cjFyeHVudk04MHVwSmpITUl4ZF9PNWE5TGtzUzUzUkxlTkxuYnpISW96LWc0VHprNzNKVUZtdFZZaVJtVjNXZlhROHZ3cDlMdjdPR29USG5uN0daUk5rT25GMHctcWVQWlU4aTQ?oc=5",
+   "quelle": "Kalkine Media",
+   "zeit": "2026-12-16T03:41:00Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "nebius-cloud"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 3,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Partnerschaft",
+   "zusammenfassung": "Nebius hat eine Partnerschaft mit Cloudflare bekanntgegeben, um das Angebot seiner KI-Cloud zu erweitern.",
+   "wirkung": "Eine neue Partnerschaft kann die Reichweite der KI-Cloud von Nebius erhöhen und das Produktangebot stärken. Der Effekt auf Umsätze ist jedoch noch offen, und ob die Partnerschaft spürbar zum Geschäft beiträgt, bleibt abzuwarten.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    3.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T01:59:09Z",
+   "reaktion": {
+    "start": 85.52,
+    "1h": 1.22,
+    "1d": 21.27,
+    "seit": 19.67
    }
   },
   {
@@ -43057,6 +43458,72 @@
     "1h": -0.73,
     "1d": -0.35,
     "seit": 0.34
+   }
+  },
+  {
+   "key": "4bcb05ed9936f0:NBIS",
+   "ticker": "NBIS",
+   "titel": "Hat die Cloudflare-Partnerschaft die Investmentperspektive für die Nebius Group (NBIS) verändert?",
+   "titel_original": "Hat die Partnerschaft mit Cloudflare gerade die Investitionsperspektive für die Nebius Group (NBIS) verändert?",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRDdrZEtnSjJtaV9pdkNONFdqTXFSTWhGYlMwem9DOW1RUG5FM1p4Rml3cURSWGR1NTlhZ2xyejl6bW1VZ0lRU2ZVbVd6S3NuTTcxaXdKcjlSNXVuamhnd2VWNVRua2x3b0Y2VDRfSzhzZ3o4VEZ4a1pZMlNURHZiZDM2OHN4NjlZQkN3MWlBd2VqME11S1hfTkJHWVhmbnoyNzFfODU0aTdMakNuVnZqblVqa3pYdVpkQ3hnN1lFdDNiampSNm1nUmszaHhrMzjSAdQBQVVfeXFMTU8yTFFlWUFFaUpqajUwUnRDdXlETTlNZjU5ZzN4XzcxWUNmYlhqaTZCanBGV3lMVHdIRTk2QUxXanZPMGVmbFNhOUhMQ2Yxb3VmejIwNllfaGh6aTBBYXA4TVNva1JwWE5IZ0tianFYeDRkTEdWQ195eWR3ODZjell2R2Ewd1ZkYTNacl8zcDUyaERWMUZCWkYxd3pZUTVQRUw5SUNFR04xZl85ajJQdzZyNWFjaXFCUVZ0NmdhZGMzUkFWODhfcTVhek9NS2VncU9nZXM?oc=5",
+   "quelle": "Simply Wall St",
+   "zeit": "2026-12-16T03:13:50Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "nebius-cloud"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Ein Analyseartikel fragt, ob die Cloudflare-Partnerschaft die Anlagethese für Nebius verändert.",
+   "wirkung": "Der Artikel ist eine Einordnung der Partnerschaft ohne neue Fakten; er verstärkt eher die bestehende Diskussion, ohne den Kurs deutlich zu bewegen.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T01:59:09Z",
+   "reaktion": {
+    "start": 85.52,
+    "1h": 1.22,
+    "1d": 21.27,
+    "seit": 19.67
+   }
+  },
+  {
+   "key": "3339f6c1b78873:NBIS",
+   "ticker": "NBIS",
+   "titel": "Hat die Cloudflare-Partnerschaft die Anlagenarrative der Nebius Group (NBIS) verschoben?",
+   "titel_original": "Did Cloudflare Partnership Just Shift Nebius Group (NBIS) Investment Narrative?",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPbHBFamc2c0hsQU9Ec3RtdlpIQTNqOXJkRVpsUlZ0aVJSNTJ6akhUbUpRWExkc0ZOZFduTm81Nm03dUpOMzYwSDVhdW05WW9CRU9TYlZXWFlmTURSeUJjOWxpTUQzSUpiMHpDYWlmemlvWjNFRHRETWxlVFpJSVgtRzcxYmhYT1lIQWstRjZ3WWdJVTlaeURtSmFVT3ZIZFo5Znoxd21MZUt4OUlITlREV0FidWt6Z2kxQzJQUWtMVVU3V3dWWEtrSGdQTdIB0AFBVV95cUxNU29hWkR3UnhpY280OGJlU2tpTVJQMTNNbHZQQ3pqSUNCUWdNUmxtT1plQ25pdTNJQmtDbnJQMWVHcDE5X3IwUHRKMGE3MjJmOGtqWVoyQnFpMnhlTE44S0lWQ2swUXdTejA1UHUtWXZiYXZIUG9tODNpUHNsSVRVWkhIQlF5LXpVb085ZVo3UzBTaVYyODFKODU5UXYtOERfeHpVaWZ3N0wxNHFJckdNVVJLMms3M0YzSHBUalZ5cmV1dW9oSW9SSWtBWHhLX0dv?oc=5",
+   "quelle": "Simply Wall St",
+   "zeit": "2026-12-16T03:13:50Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "nebius-cloud"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Ein weiterer Analyseartikel diskutiert, wie die Cloudflare-Partnerschaft die Anlagenarrative für Nebius beeinflusst.",
+   "wirkung": "Es handelt sich um dieselbe Einordnung wie die Parallelmeldung ohne neue Informationen; ein eigener Kurseffekt ist nicht zu erwarten.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T01:59:09Z",
+   "reaktion": {
+    "start": 85.52,
+    "1h": 1.22,
+    "1d": 21.27,
+    "seit": 19.67
    }
   },
   {
