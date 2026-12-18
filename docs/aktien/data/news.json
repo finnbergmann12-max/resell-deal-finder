@@ -1,6 +1,70 @@
 {
- "stand": "2026-12-18T09:33:44Z",
+ "stand": "2026-12-18T09:48:17Z",
  "meldungen": [
+  {
+   "key": "a8dc71aaf8d6c2:NVDA",
+   "ticker": "NVDA",
+   "titel": "Nvidia Aktie: Huawei greift an",
+   "titel_original": "Nvidia Aktie: Huawei greift an",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9PYUFZZktsXzB2OTQ1UmVGbXJwUHlJa1FlQ3ZKcUxKSDlPVEkwVGNJSVVVUFFRUnZ0cDBIZWhXdnZUaVBBZ1NaSG1PVDA0emNkaVpVaWgzMi1lWDBHOEkzdGtmelhtWE5BWFlpQkRldFdENFk?oc=5",
+   "quelle": "Börse Global",
+   "zeit": "2026-12-18T09:34:20Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "china",
+    "exportverbot",
+    "nvidia-datacenter"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 3,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Konkurrenz",
+   "zusammenfassung": "Die Meldung deutet darauf hin, dass Huawei im KI-Chipmarkt Nvidia stärker angreift. Details zu Produkt und Marktwirkung fehlen im Text.",
+   "wirkung": "Ein stärkerer Huawei-Konkurrent in China könnte Nvidias Marktanteile dort drücken und Erwartungen belasten. Da China für Nvidia wichtig ist und Exportregeln ohnehin eine Rolle spielen, kann das den Kurs belasten. Die Aussage bleibt unsicher, da die Meldung inhaltlich dünn ist.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -3.0,
+    -1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T09:45:48Z",
+   "reaktion": {
+    "start": 137.77,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "08d4a600380078:NBIS",
+   "ticker": "NBIS",
+   "titel": "Nebius Aktie: Mehr Partner für die KI-Cloud!",
+   "titel_original": "Nebius Aktie: Mehr Partner für die KI-Cloud!",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNaWRERUJrZXdja1puWTA4N2FhRzNBaC1BYTB2dVNUb1IzX2NRSDJYTjM1S1FrQUZrNWk5ODBwcExvWlFSYzNZQUZWTjY3amR4WEJJYm5YU19DWnd2Z3NYS3EyZmxvS1RvZ0hGOW15ang3TFRpY3l4SjRLbzZfUFYzM0NHRTVvdzVsWV9Od1pVd2h5c3FXTC1wdDRkNA?oc=5",
+   "quelle": "Börse Express",
+   "zeit": "2026-12-18T09:31:06Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "nebius-cloud"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Partner",
+   "zusammenfassung": "Nebius meldet neue Partner für seine KI-Cloud. Konkrete Vertragsvolumina oder Namen gehen aus dem Titel nicht hervor.",
+   "wirkung": "Neue Partner stützen die Erwartung wachsender Nachfrage nach der KI-Cloud, was den Kurs leicht positiv beeinflussen kann. Ohne Angaben zu Umfang und Finanzwirkung bleibt die Bedeutung aber begrenzt und die Einschätzung unsicher.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    2.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T09:45:54Z",
+   "reaktion": {
+    "start": 102.34,
+    "seit": 0.0
+   }
+  },
   {
    "key": "dd86f68fb335bf:NBIS",
    "ticker": "NBIS",
@@ -130,6 +194,37 @@
    "gefunden": "2026-12-18T09:31:05Z",
    "reaktion": {
     "start": 137.77,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "c636b3f3ed3681:AAPL",
+   "ticker": "AAPL",
+   "titel": "Foxconn entlässt Mitarbeiter nach mutmaßlichem Diebstahl von fast 100 Nvidia-Chips in Taiwan",
+   "titel_original": "Foxconn dismisses staff after nearly 100 Nvidia chips allegedly stolen in Taiwan",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQYTNqOTBxMUdLeXpuOVRjMFdVcWszdVZiNXZrRnVGdjN3dFRJNHhvX0g4NlZHZkpTX0NrNndNVWdoUHJha3RQSDVCSnN0NmJnVzhMRDhpMzB6MlpON25vMHNocFZFRnFXRThoSUR0VkdENDY3UkQ5WHNuT1dhaEY0OUwxZDUwSy1yR3otcUpMdlpLT0FocXNQVHpRYXlpQVd2d1Z4djVZRDRGOE5vN0R6UWM3YTc3Y1JJVHMwR3FoSnNTYzh1U1JfSXJRYmpEdXV5Y0d1aDBTaDNUOHprWWpsUWFEY9IB6AFBVV95cUxOWm5QRnlDRElWbnd1MTVCeWJMMDRaLUdnMlZJc096YkhGR3JrSm9tQ1p3QWk3czlIYzF0T3RyTTZDSVBIZUF4VXV1WnFGYm11ZmNicEJDR1FBSlJDMWZuQTEwbGR1d01WRFJxRHFHdXN2X0hWUFJTamsyWm5yU0k1TG5pUFVQdjY2bmJVdGN0WU01djFnWHdycXFlbzhlS3FBaVNJaWlDeWNjZHM4RTIxTktyZzJXTHFKZnBVYl9TNF9yQjZRNGc4TnJBbUcwX09hUXVfLXQtRENoa2NnYUxVRlJSYkNrOHBM?oc=5",
+   "quelle": "Business Today",
+   "zeit": "2026-12-18T09:13:48Z",
+   "via": "foxconn",
+   "via_name": "Foxconn",
+   "knoten": [
+    "foxconn"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "Bei Foxconn in Taiwan sollen fast 100 Nvidia-Chips gestohlen worden sein, daraufhin wurden Mitarbeiter entlassen. Der Vorfall betrifft den Zulieferer Foxconn, der iPhones montiert, nur indirekt.",
+   "wirkung": "Ein direkter Effekt auf Apple ist unwahrscheinlich, da es um Nvidia-Chips geht und nicht um Apple-Komponenten. Möglich wären aber Nachfragen zu Sicherheits- und Kontrollstandards bei Foxconn, was als kleines Reputationsrisiko gelten könnte. Insgesamt dürfte die Meldung den Kurs kaum bewegen.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T09:45:38Z",
+   "reaktion": {
+    "start": 328.73,
     "seit": 0.0
    }
   },
@@ -359,7 +454,8 @@
    "gefunden": "2026-12-18T09:01:07Z",
    "reaktion": {
     "start": 137.77,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -392,7 +488,8 @@
    "gefunden": "2026-12-18T09:16:01Z",
    "reaktion": {
     "start": 137.77,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -425,7 +522,8 @@
    "gefunden": "2026-12-18T08:52:18Z",
    "reaktion": {
     "start": 9.32,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -458,7 +556,8 @@
    "gefunden": "2026-12-18T08:52:20Z",
    "reaktion": {
     "start": 11.25,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -490,7 +589,8 @@
    "gefunden": "2026-12-18T08:52:15Z",
    "reaktion": {
     "start": 102.34,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -521,7 +621,8 @@
    "gefunden": "2026-12-18T08:52:15Z",
    "reaktion": {
     "start": 102.34,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -553,7 +654,8 @@
    "gefunden": "2026-12-18T08:52:11Z",
    "reaktion": {
     "start": 137.77,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -586,7 +688,8 @@
    "gefunden": "2026-12-18T08:45:40Z",
    "reaktion": {
     "start": 137.77,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -619,7 +722,8 @@
    "gefunden": "2026-12-18T08:45:29Z",
    "reaktion": {
     "start": 328.73,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -651,7 +755,8 @@
    "gefunden": "2026-12-18T08:45:40Z",
    "reaktion": {
     "start": 137.77,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -684,7 +789,8 @@
    "gefunden": "2026-12-18T09:00:54Z",
    "reaktion": {
     "start": 328.73,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -715,7 +821,8 @@
    "gefunden": "2026-12-18T08:45:40Z",
    "reaktion": {
     "start": 137.77,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -747,7 +854,8 @@
    "gefunden": "2026-12-18T08:45:46Z",
    "reaktion": {
     "start": 102.34,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -779,7 +887,8 @@
    "gefunden": "2026-12-18T09:15:49Z",
    "reaktion": {
     "start": 328.73,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -811,7 +920,8 @@
    "gefunden": "2026-12-18T08:45:46Z",
    "reaktion": {
     "start": 102.34,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -1984,6 +2094,38 @@
     "start": 137.77,
     "seit": 0.0,
     "1h": null
+   }
+  },
+  {
+   "key": "a24a9a1746463e:NBIS",
+   "ticker": "NBIS",
+   "titel": "Bosch und Microsoft erweitern Zusammenarbeit, um konversationelle KI in Fahrzeuge zu integrieren",
+   "titel_original": "Bosch, Microsoft expand collaboration to integrate conversational AI into vehicles",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQMFN1NzdyaXdEei1YMzFGeDFuX0hfdElZdWo2T0JfZllsTE56Mzlkb0hoYXBtOGI2V2VFQS01eFJVTDZKbXZVakdlZVFGS1Nac0MzTm11Y3lhcWMxYnkwcDh2T3dTb2VDdjJuT3RpZ3V2LVlkMHg4VlM1dVNkakFIUDVBSl8wbzhQNU9CUGRFbW0tV2RvaHJlek5LRmlqQ09CamlVbjVoLWVRdW9OVWtIUzh4TEYtZFhCSllmbTFEMGYwZDg5R0d2c2szV0hkRlNBV3VsOXM3MGdOaTJPMEZwV1RrdUV4cUo0ZWfSAe8BQVVfeXFMTjF2VnQ3UDRSb1RrdmJrZzdpVWVpMXFEUHJUbEdGcndjZkdMWHAzY2o1M1I0dnJxT0JqUzAxbzJEaHJoa3YxSHozZFVLYnl3b0tWZC0zUS1nQU5QTTZaVlRvTEM0QTdla1dwZHJJeHpoRVdtR1I2a2xrNmVEUlRFN0ZxbWhqbG42YXhfZ0VNWHJQTDFYazd2Q1JjbmlsakZva2NnQ0JSVE5kS3djRm5RamlqSzBtdlFvMV9XNlJPWmhyRDVGOW5VaktnU1I4RUtFcGhMTlJoMkZIaWQtcDJtWEhFclExQ1V1bkhaNmxLWkk?oc=5",
+   "quelle": "ET Auto",
+   "zeit": "2026-12-18T07:16:28Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "langfristig",
+   "kategorie": "Partner",
+   "zusammenfassung": "Bosch und Microsoft vertiefen ihre Kooperation bei konversationeller KI für Fahrzeuge. Die Meldung betrifft Microsofts Automotive-Geschäft, nicht Nebius.",
+   "wirkung": "Für Nebius hat das keinen direkten Effekt. Über Microsoft als Kunden besteht nur eine entfernte Verbindung, die den Kurs kaum bewegen dürfte.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T09:45:54Z",
+   "reaktion": {
+    "start": 102.34,
+    "1h": null,
+    "seit": 0.0
    }
   },
   {
@@ -6912,6 +7054,39 @@
     "start": 137.77,
     "seit": 0.0,
     "1h": null
+   }
+  },
+  {
+   "key": "1a24b09e223753:NVDA",
+   "ticker": "NVDA",
+   "titel": "TSMC wählt Texas-Standort für Chipfabrik-Campus im Wert von 22,6 Mrd. Dollar",
+   "titel_original": "TSMC Selects Texas Site for $22.6 Billion Chip-Making Campus",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdEw1Vmc1NUlEOElJR0JYa1ZHVmdLb3h1VUR1Uno1bUR6bVFmWTBQLVM1aHdmNXZic2hVcTZqUkcyUVlMRzFrNVVRUE9raU9kd2M2WGdyTXhKTkNUV1NRa2FSNmpYb2I2ckdBOVFqOUJJWlA5OGJXNE94Q3NHcHN4eEs3UmVuVHQyMWJRUUcyNV8yQVh2cjFJ?oc=5",
+   "quelle": "WSJ",
+   "zeit": "2026-12-17T23:55:00Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "nvidia-datacenter",
+    "tsmc"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "langfristig",
+   "kategorie": "Investition",
+   "zusammenfassung": "TSMC hat einen Standort in Texas für einen Chipfertigungscampus im Volumen von 22,6 Mrd. Dollar gewählt. Die Fabrik wäre ein langfristiger Ausbau der Fertigungskapazität in den USA.",
+   "wirkung": "Ein zusätzlicher Fertigungsstandort in den USA kann die Lieferkette für Nvidia langfristig diversifizieren und Risiken aus Taiwan verringern. Kurzfristig ändert sich wenig, da die Fabrik erst in Jahren produzieren dürfte. Die Wirkung auf den Kurs ist daher gering und unsicher.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T09:45:48Z",
+   "reaktion": {
+    "start": 137.77,
+    "1h": null,
+    "seit": 0.0
    }
   },
   {
@@ -24305,6 +24480,39 @@
    }
   },
   {
+   "key": "7a6d775e861202:NVDA",
+   "ticker": "NVDA",
+   "titel": "Bürgermeisterin Gallego nimmt am Spatenstich für fünfte TSMC-Fab in Phoenix teil",
+   "titel_original": "Mayor Gallego joins TSMC groundbreaking on fifth Phoenix fab, capping a 6-year effort she helped launch",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUkJqTHdaZ3hFQ1pEM3BiM2VvNC0wY1o5ZF9mSzVxTURMZml6Y21pYXh4RHdaVEl3SHRmVkNrZG0tME5fLW0zYWlWSmZNamdZWGNJQU5UeU0yQ0lCSnlVNGJKRkw3N1pxUGxpSUphTURUNVlvRXpDd3dCekROd0NXTzFMZ2NEZU5KOVl0VDByNklndFZDWDI3cmNrVGtGZmVGeGlKdmhtb2tLNmVGWTJ1WTZ2ZjlqcW5KRlNCYkRn?oc=5",
+   "quelle": "City of Phoenix (.gov)",
+   "zeit": "2026-12-17T14:26:44Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "nvidia-datacenter",
+    "tsmc"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "langfristig",
+   "kategorie": "Investition",
+   "zusammenfassung": "Bei TSMC in Phoenix hat der Bau einer fünften Chipfabrik begonnen. Die Bürgermeisterin war beim Spatenstich dabei.",
+   "wirkung": "Der Ausbau in Arizona stärkt die künftige Kapazität und Lieferkettensicherheit für Nvidia-Chips. Die Auswirkung auf den Kurs ist langfristig und eher gering, da der Ausbau weitgehend erwartet war.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T09:45:48Z",
+   "reaktion": {
+    "start": 123.06,
+    "1h": 8.71,
+    "seit": 11.95
+   }
+  },
+  {
    "key": "2ad2f11ac6ef18:AAPL",
    "ticker": "AAPL",
    "titel": "Nvidia & TSMC – Wer fasst die gefallenen Chip-Engel an?",
@@ -33521,7 +33729,8 @@
    "reaktion": {
     "start": 326.57,
     "1h": 0.18,
-    "seit": 0.66
+    "seit": 0.66,
+    "1d": null
    }
   },
   {
@@ -33555,7 +33764,8 @@
    "reaktion": {
     "start": 123.06,
     "1h": 8.98,
-    "seit": 11.95
+    "seit": 11.95,
+    "1d": null
    }
   },
   {
@@ -33588,7 +33798,8 @@
    "reaktion": {
     "start": 123.06,
     "1h": 8.98,
-    "seit": 11.95
+    "seit": 11.95,
+    "1d": null
    }
   },
   {
