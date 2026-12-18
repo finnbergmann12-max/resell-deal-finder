@@ -1,6 +1,73 @@
 {
- "stand": "2026-12-18T02:01:39Z",
+ "stand": "2026-12-18T02:16:23Z",
  "meldungen": [
+  {
+   "key": "0aa4d1451dedd7:NVDA",
+   "ticker": "NVDA",
+   "titel": "Nicht Jensen Huang, nicht China: Das ist das größte Risiko für die Nvidia-Aktie 2027",
+   "titel_original": "Not Jensen Huang. Not China. This Is the Biggest Risk for Nvidia Stock in 2027.",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRTRXeGlzc2k4OTdBVGRkUTA0Q3ZNZnhCbEdWSjV5eGZlRkU1T21YcmdkQ1RVczhpZGZ3SjYzQjhlTG1mZEFYMlVVUWFxcXpDRHFQcnBNelpWakU1aWg4U2hsODdrbE51ekVlSDJUZDBybkRGVm5UbjFHOFhxdExvcnRYYVk0bURLRDlNT050bW9JMkRMamVKSlczN2Q0N0tXeU84WVA4OEFyNGl4OWt4R1VmVURndkQ2dzVR?oc=5",
+   "quelle": "The Motley Fool",
+   "zeit": "2026-12-18T02:00:00Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "china",
+    "jensen-huang",
+    "nvidia-datacenter"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "langfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Ein Meinungsbeitrag nennt ein anderes Risiko als Jensen Huang oder China als größte Gefahr für die Nvidia-Aktie im Jahr 2027. Die Argumentation wird im Artikel selbst entwickelt.",
+   "wirkung": "Meinungsartikel dieser Art bewegen den Kurs meist kaum, da sie keine neuen Fakten liefern. Sie können aber die Stimmung unter Anlegern kurzfristig etwas eintrüben, wenn das genannte Risiko breit aufgegriffen wird.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -1.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T02:13:59Z",
+   "reaktion": {
+    "start": 137.77,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "bb7e8e5ce7a0e2:NVDA",
+   "ticker": "NVDA",
+   "titel": "Samsung und SK Hynix treiben Gewinne der koreanischen Industrie um 29 Prozent nach oben",
+   "titel_original": "Samsung, SK hynix drive 29% jump in Korea’s manufacturing profits",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8yVDFiSzRVSGYyeldYUkp0UUg3MnJsRDlIZElBRW9qN05vMVdyNGtwUTBjb3FmZVZtY0FYTm9Dbno0SzVBdFFYektHenZiXzJ5ZlE?oc=5",
+   "quelle": "매일경제",
+   "zeit": "2026-12-18T01:25:53Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "ki-boom",
+    "nvidia-datacenter",
+    "samsung",
+    "sk-hynix"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Zahlen",
+   "zusammenfassung": "Die Gewinne der koreanischen Industrie sind um 29 Prozent gestiegen, vor allem getrieben durch Samsung und SK Hynix. Das deutet auf starke Nachfrage nach Speicherchips hin.",
+   "wirkung": "SK Hynix ist HBM-Lieferant für Nvidia-GPUs. Hohe Gewinne bei den Speicherherstellern sprechen für eine anhaltend starke KI-Nachfrage und können indirekt positiv auf Nvidia wirken. Die Aussagekraft für Nvidia selbst bleibt begrenzt.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T02:13:59Z",
+   "reaktion": {
+    "start": 137.77,
+    "seit": 0.0
+   }
+  },
   {
    "key": "17f2357a5bab51:NVDA",
    "ticker": "NVDA",
@@ -93,7 +160,8 @@
    "gefunden": "2026-12-18T01:43:41Z",
    "reaktion": {
     "start": 328.73,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -125,7 +193,8 @@
    "gefunden": "2026-12-18T01:28:45Z",
    "reaktion": {
     "start": 137.77,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -327,6 +396,39 @@
     "start": 137.77,
     "seit": 0.0,
     "1h": null
+   }
+  },
+  {
+   "key": "adb163ff3d1571:NVDA",
+   "ticker": "NVDA",
+   "titel": "[Foto] Samsung Electronics und SK Hynix eröffnen ebenfalls niedriger",
+   "titel_original": "[Photo] Samsung Electronics and SK hynix Also Open Lower",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1VOVdXMG04T3VRN2tyS2xudjhxb1lsYWRXWm9sYnZ1V1JSZmd3X1VRX3dHT2FNUDE3bjJMRnNzYUdZTXZ4QkI3Mm1nTDA4QkNnZnlPdDlCUGZUcHViRUNFY3pmWm8?oc=5",
+   "quelle": "아시아경제",
+   "zeit": "2026-12-18T00:34:57Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "samsung",
+    "sk-hynix"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Die Aktien von Samsung Electronics und SK Hynix öffnen an der koreanischen Börse im Minus. Es handelt sich um eine reine Kursmeldung ohne Ursache.",
+   "wirkung": "Ein schwacher Handelsstart bei SK Hynix kann auf eine Verunsicherung bei Speicherwerten hindeuten. Für Nvidia ist das nur ein schwaches Signal, da die Ursache unbekannt ist.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T02:13:59Z",
+   "reaktion": {
+    "start": 137.77,
+    "1h": null,
+    "seit": 0.0
    }
   },
   {
@@ -19188,6 +19290,42 @@
    }
   },
   {
+   "key": "35b8339ddfb4aa:NVDA",
+   "ticker": "NVDA",
+   "titel": "Chinesische KI-Firmen suchen kleinere Speicherchip-Deals mit Samsung und SK Hynix",
+   "titel_original": "Chinese AI firms seek smaller memory chip deals with Samsung and SK Hynix, The Information reports",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9hVzk1cXg5OFJaaFE3T240aTBoMUtHclkyaVRfMXBXX0QtN01IdEs0TUJ6ZzZobGJxR1ZpbUpEMG5fSzV2Ukx4djJzWVphd1V5V0FXN05ZNjlISUpBaTEwRlF5V3VEUFB6ZFBkZVEzV25LWThzNFJEalVR?oc=5",
+   "quelle": "Crypto Briefing",
+   "zeit": "2026-12-17T13:35:03Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "china",
+    "exportverbot",
+    "nvidia-datacenter",
+    "samsung",
+    "sk-hynix"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 3,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Kunden",
+   "zusammenfassung": "Laut The Information fragen chinesische KI-Unternehmen nach kleineren Speicherchip-Verträgen bei Samsung und SK Hynix. Das deutet auf gedrosselte Bestellungen oder Exportbeschränkungen hin.",
+   "wirkung": "SK Hynix liefert HBM an Nvidia, daher können schwächere Speicherbestellungen Lieferkapazitäten für KI-Chips betreffen. Zusätzlich zeigt die Meldung, dass China als Absatzmarkt unter Druck stehen könnte, was Nvidia treffen kann. Die Auswirkung hängt davon ab, ob es sich um einen Trend handelt.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -3.0,
+    -1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T02:13:59Z",
+   "reaktion": {
+    "start": 123.06,
+    "1h": 8.65,
+    "seit": 11.95
+   }
+  },
+  {
    "key": "fd91c64b116d65:NVDA",
    "ticker": "NVDA",
    "titel": "Microsoft führt Ausfall des Azure-Speichers auf eigenen Sicherheitsscan zurück",
@@ -19785,6 +19923,40 @@
     "start": 326.49,
     "1h": -0.01,
     "seit": 0.69
+   }
+  },
+  {
+   "key": "de6618111ac499:NVDA",
+   "ticker": "NVDA",
+   "titel": "Strengere Kontrollen: Wie gefährdet ist die NVIDIA-Aktie?",
+   "titel_original": "Strengere Kontrollen: Wie gefährdet ist die NVIDIA-Aktie?",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdmpsa190Umhia3JqYVJvSl9UY0taT0dkMjRUdmJqZ2JSeUlIREdwWUVGT2lOQ3laTFozTXBOYXlQQnJ5RTBOZWdqTFFSQXFEWnlCTFZyYXBfQVRSejNKZmttS1Fla1pOTTNHV1FlRGlIQk5BYzNzWi1JaGtJOXBQS0ZOUGw3dExZeTBjbktEanIwSVlGVE5QRkZTOEgtLVBlNjE0eDhJRXJ3SEs0QVE?oc=5",
+   "quelle": "finanzen.ch",
+   "zeit": "2026-12-17T13:17:00Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "china",
+    "exportverbot",
+    "nvidia-datacenter"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 3,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Politik",
+   "zusammenfassung": "Ein Artikel befasst sich mit strengeren Exportkontrollen für Chips und der Frage, wie stark Nvidia davon betroffen sein könnte. Konkrete neue Regeln werden im Titel nicht genannt.",
+   "wirkung": "Verschärfte Chip-Exportregeln betreffen vor allem das China-Geschäft von Nvidia und können die Umsatzerwartungen dämpfen. Ob und in welchem Umfang neue Regeln kommen, ist unsicher, daher ist die Einschätzung vorsichtig.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -4.0,
+    -1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T02:13:59Z",
+   "reaktion": {
+    "start": 123.06,
+    "1h": 8.98,
+    "seit": 11.95
    }
   },
   {
@@ -29361,7 +29533,8 @@
    "reaktion": {
     "start": 8.69,
     "1h": 7.94,
-    "seit": 7.25
+    "seit": 7.25,
+    "1d": null
    }
   },
   {
@@ -29395,7 +29568,8 @@
    "reaktion": {
     "start": 326.49,
     "1h": -0.01,
-    "seit": 0.69
+    "seit": 0.69,
+    "1d": null
    }
   },
   {
@@ -36350,6 +36524,42 @@
    }
   },
   {
+   "key": "2dab1b9f1ce045:AAPL",
+   "ticker": "AAPL",
+   "titel": "Samsung, TSMC und SpaceX starten einen KI-Chip-Hub in Texas im Wert von 172 Milliarden Dollar",
+   "titel_original": "Samsung, TSMC and SpaceX Launch a $172 Billion AI Chip Hub in Texas",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZEdZWGotUV9lUGpzbXdOVFJkSnpWMXdzMzV2bXlpbEFsU1kzSVNqRUZKZFZHN0M2NVFubFdvVWlISVM1Wk4tSmhpQlNiNnBwamFGcXpnSml1cklVSEFaeGJ5UXQ4b2k1T3J6WVphZWw2YVQzaGdfRGZrYXZmbkI1T1Q5Wmx0ajItRUE2QlNiZUJDV21OMmx3V0tR?oc=5",
+   "quelle": "Coinpaper",
+   "zeit": "2026-12-16T16:11:56Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "iphone",
+    "mac",
+    "samsung",
+    "tsmc"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 2,
+   "zeitraum": "langfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "Samsung, TSMC und SpaceX planen gemeinsam einen großen KI-Chip-Standort in Texas mit einem Volumen von rund 172 Milliarden Dollar. Die Meldung stammt von einem Krypto-Portal und enthält kaum Details zu Zeitplan und Struktur.",
+   "wirkung": "Für Apple ist TSMC als Fertiger der eigenen A- und M-Chips der relevante Bezugspunkt. Ein zusätzlicher Chip-Hub in den USA kann die Versorgung langfristig stabilisieren und politisch gut ankommen, dürfte den Apple-Kurs aber kurzfristig kaum bewegen. Die Angaben sind unsicher und müssen bestätigt werden.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T02:13:48Z",
+   "reaktion": {
+    "start": 324.13,
+    "1h": 0.15,
+    "1d": 1.14,
+    "seit": 1.42
+   }
+  },
+  {
    "key": "5748a34392523f:NBIS",
    "ticker": "NBIS",
    "titel": "Nebius bei Baird abgestuft, Bank bevorzugt DigitalOcean und CoreWeave",
@@ -37517,6 +37727,42 @@
     "1h": -1.26,
     "1d": 19.65,
     "seit": 18.03
+   }
+  },
+  {
+   "key": "b2eed2923968e9:AAPL",
+   "ticker": "AAPL",
+   "titel": "'Enorme Marktnachfrage nach fortschrittlichem Silizium', sagt TSMC-Chef C.C. Wei. Taiwan Semiconductor stieg um 3 %, nachdem Goldman Sachs das Kursziel auf 700 anhob",
+   "titel_original": "'Immense Market Demand for Advanced Silicon,' Says TSMC CEO C.C. Wei. Taiwan Semiconductor Just Rose 3% as Goldman Sachs Lifts Its Target to $700",
+   "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxORFFqd0pIcFJ6VFdrZ2UxZ0VCTzV5LTdtTk5XZ3U1WWlRUVY3NTJjUGRWdnlaSFF5el9PQXZmTEdLYURWaTBLanpXbXlncmlxOXcwODdZVXlBc3dTbExqcElacVlvb3FQWHFEWEpJQVZsZU0xQUtzUkh2d1FpLUlKb1cwMHpvQ2lHWVViSlQ0cGtZMkhaZ0NNSnZ6THRMb05tUjlWc2Z5QmI2U0poLS02Y0U4UGdadk5haUtEQ1hwc0JhejNsUjF6ajdROHBFWW5kd2Z2bGkwMTdwMmFKYk9ic29KbDBLa1JYa0pNY1RBdnNEaFJDaTRKUWdtbWVaNGVCQmRYMGZXWUlxNXNxN1E0?oc=5",
+   "quelle": "24/7 Wall St.",
+   "zeit": "2026-12-16T14:57:00Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "apple-intelligence",
+    "iphone",
+    "mac",
+    "tsmc"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "TSMC-Chef C.C. Wei bezeichnet die Nachfrage nach fortschrittlichen Chips als enorm, die TSMC-Aktie legte um 3 % zu. Goldman Sachs hob das Kursziel auf 700 an.",
+   "wirkung": "Eine starke Chipnachfrage und höhere Analystenziele bei TSMC sind ein gutes Zeichen für die Versorgung mit Apple-Chips, da TSMC alle A- und M-Chips fertigt. Ein direkter Effekt auf den Apple-Kurs ist aber begrenzt, und Kapazitätsengpässe oder höhere Preise könnten die Margen belasten.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    0.5
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T02:13:48Z",
+   "reaktion": {
+    "start": 324.07,
+    "1h": 0.02,
+    "1d": 0.9,
+    "seit": 1.44
    }
   },
   {
