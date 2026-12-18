@@ -1,6 +1,103 @@
 {
- "stand": "2026-12-18T22:05:47Z",
+ "stand": "2026-12-18T22:21:20Z",
  "meldungen": [
+  {
+   "key": "9be40fe1fcd4f7:AAPL",
+   "ticker": "AAPL",
+   "titel": "Apple Aktienanalyse: Rekordjahr, Micron-Deal, Marge unter Druck – wie viel Zukunft zahlt die Apple Aktie schon?",
+   "titel_original": "Apple Aktienanalyse: Rekordjahr, Micron-Deal, Marge unter Druck – wie viel Zukunft zahlt die Apple Aktie schon?",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcjVWU3dIU3cxZFVRdGhyRXFMVEpvM2piMXRxcktzZS00UkFpZTBTeDFzYjZkeUFMR1JTWHIyeEhpNDFxdnNRaDJmRDlJTDFpY2hHMTRaWS01bHUxbkZ0SmUzRHp2TkZZNkh4aWxiX0FLVzNkclBrUUdMNzZSS19yRzR0bG14dHIzUGE1TUJwOTFuRXNqOGVhc2JWdlMyWXY0aWNuV1haMUhVSWFh?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-18T22:17:00Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "apple-services",
+    "iphone",
+    "tsmc"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Ein Analysebeitrag von AktienCheck.de bewertet Apple nach einem Rekordjahr, einer Vereinbarung mit Micron und einem unter Druck geratenen Margenausblick. Die Frage ist, wie viel zukünftiges Wachstum der aktuelle Kurs bereits einpreist.",
+   "wirkung": "Die Analyse selbst liefert keine neuen Fakten, kann aber Anleger zu einer Neubewertung bewegen. Der Margendruck ist der kritische Punkt, da er die Gewinnentwicklung bremsen könnte, während der Micron-Deal als Lieferkettenthema positiv gewertet werden kann. Der Effekt auf den Kurs dürfte gering und stark von der allgemeinen Marktstimmung abhängig sein.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -1.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T22:18:41Z",
+   "reaktion": {
+    "start": 337.76,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "948ca330dcd4f7:NVDA",
+   "ticker": "NVDA",
+   "titel": "Microsoft beschleunigt Sicherheits-Upgrade, da KI schneller voranschreitet als erwartet",
+   "titel_original": "Microsoft speeds up security upgrade as AI advances faster than expected",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5UMTlmblFtdXJyQnZYTFpnRW1BcDBLR2Z6LXZSZDAwQUU3SjNlNjlET0lpLTUxcWNjQkZvUks2UWVvMTZ5eTBsTDJscFo0ZTA3cUZEYU9MaFlYTXc?oc=5",
+   "quelle": "Fox Business",
+   "zeit": "2026-12-18T22:04:24Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "ki-boom",
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "Microsoft treibt ein Sicherheitsupgrade schneller voran, begründet mit dem rascheren Fortschritt bei KI. Es geht um Sicherheitsmaßnahmen, nicht um Investitionen in Rechenleistung.",
+   "wirkung": "Eine schnellere KI-Entwicklung kann mittelbar die Nachfrage nach KI-Infrastruktur stützen, der Effekt auf Nvidia ist aber gering und schwer abzuschätzen. Die Meldung ist eher Rauschen.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.5
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T22:18:53Z",
+   "reaktion": {
+    "start": 141.22,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "948ca330dcd4f7:NBIS",
+   "ticker": "NBIS",
+   "titel": "Microsoft beschleunigt Sicherheits-Upgrade, da KI schneller voranschreitet als erwartet",
+   "titel_original": "Microsoft speeds up security upgrade as AI advances faster than expected",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5UMTlmblFtdXJyQnZYTFpnRW1BcDBLR2Z6LXZSZDAwQUU3SjNlNjlET0lpLTUxcWNjQkZvUks2UWVvMTZ5eTBsTDJscFo0ZTA3cUZEYU9MaFlYTXc?oc=5",
+   "quelle": "Fox Business",
+   "zeit": "2026-12-18T22:04:24Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "ki-boom",
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "Microsoft treibt ein Sicherheits-Upgrade schneller voran, weil die Entwicklung von KI schneller verläuft als erwartet. Die Meldung betrifft vor allem die Sicherheitsstrategie des Konzerns.",
+   "wirkung": "Für Nebius ist das nur ein indirektes Signal, dass Microsoft KI-Themen hohe Priorität gibt, was die Nachfrage nach Rechenkapazität langfristig stützen könnte. Konkrete Auswirkungen auf den Kurs sind nicht erkennbar.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T22:18:58Z",
+   "reaktion": {
+    "start": 106.17,
+    "seit": 0.0
+   }
+  },
   {
    "key": "4764b77bf26e11:AAPL",
    "ticker": "AAPL",
@@ -31,6 +128,39 @@
    "gefunden": "2026-12-18T22:03:10Z",
    "reaktion": {
     "start": 337.76,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "f8943a3327da98:NVDA",
+   "ticker": "NVDA",
+   "titel": "Nvidias Preissetzungsmacht schwindet „vor unseren Augen“, erwarten Investoren; AMD und Broadcom profitieren",
+   "titel_original": "Nvidia’s Pricing Power Is “Shrinking Before Our Eyes,” Investors Expect. AMD and Broadcom Get the Opening",
+   "link": "https://www.tikr.com/blog/nvidias-pricing-power-is-shrinking-before-our-eyes-investors-expect-amd-and-broadcom-get-the-opening?ref=yahoofinance&tlnk=yf-261218-hfph6rrw&.tsrc=rss",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-18T21:50:22Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "amd",
+    "broadcom",
+    "nvidia-datacenter"
+   ],
+   "stimmung": -2,
+   "wichtigkeit": 4,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Konkurrenz",
+   "zusammenfassung": "Nvidia erwartet für das Quartal bis Januar eine Bruttomarge von nur 71 bis 72 Prozent, nach 74,8 Prozent im letzten Quartal. Investoren sehen Nvidias Preismacht schwinden, während Konkurrenten wie AMD und Broadcom Chancen wittern.",
+   "wirkung": "Ein sinkender Margenausblick ist ein klares Warnsignal, weil die hohe Marge ein zentraler Bewertungstreiber ist. Gleichzeitig ist die Erwartung teils schon bekannt; das Ausmaß des Margendrucks und die Konkurrenzdynamik bleiben unsicher.",
+   "sicherheit": 0.75,
+   "erwartung": [
+    -6.0,
+    -2.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T22:18:53Z",
+   "reaktion": {
+    "start": 141.22,
     "seit": 0.0
    }
   },
@@ -449,7 +579,8 @@
    "gefunden": "2026-12-18T21:48:34Z",
    "reaktion": {
     "start": 10.42,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -480,7 +611,8 @@
    "gefunden": "2026-12-18T21:33:25Z",
    "reaktion": {
     "start": 36.72,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -512,7 +644,8 @@
    "gefunden": "2026-12-18T21:33:20Z",
    "reaktion": {
     "start": 106.17,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -549,7 +682,8 @@
    "gefunden": "2026-12-18T21:33:12Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -580,7 +714,8 @@
    "gefunden": "2026-12-18T21:33:12Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -612,7 +747,8 @@
    "gefunden": "2026-12-18T21:33:31Z",
    "reaktion": {
     "start": 35.11,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -1018,6 +1154,38 @@
     "start": 12.95,
     "seit": 2.01,
     "1h": null
+   }
+  },
+  {
+   "key": "51009d92815f3f:NBIS",
+   "ticker": "NBIS",
+   "titel": "Microsoft setzt Ziel für Post-Quanten-Sicherheit bis 2027",
+   "titel_original": "Microsoft Sets 2027 Post-Quantum Security Goal",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9mbjhCQ1lNdjdqNUlSLUtJWWRqWmVBc3F3ZzAxMGlmbTBXOUlUZ2ptQk54VXFvT2lsNjhKZ0VRMVVjcGlMMkNUUWZzYkZkZXdPMkZWRi1wVnhjNTd3R043aXlvQ1JKZ2lOUDRwZDVFMzR1czdJZ3pz?oc=5",
+   "quelle": "Oz Arab Media",
+   "zeit": "2026-12-18T20:30:35Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "langfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "Microsoft hat sich das Ziel gesetzt, bis 2027 post-quantensichere Verschlüsselung einzuführen. Es handelt sich um eine strategische Ankündigung im Sicherheitsbereich.",
+   "wirkung": "Auf den Kurs von Nebius dürfte diese Meldung kaum Einfluss haben, da sie keine Auftrags- oder Umsatzwirkung hat. Sie zeigt lediglich, dass Microsoft langfristig in Infrastruktur investiert.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T22:18:58Z",
+   "reaktion": {
+    "start": 105.69,
+    "1h": null,
+    "seit": 0.45
    }
   },
   {
@@ -12677,6 +12845,38 @@
    }
   },
   {
+   "key": "f26dde51b74c5f:NVDA",
+   "ticker": "NVDA",
+   "titel": "Microsoft: Citi senkt Kursziel auf 650 US-Dollar, bleibt aber bei „Buy“",
+   "titel_original": "Microsoft: Citi kappt Kursziel auf 650 US-Dollar, bleibt aber bei „Buy“",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPZ2FnUVZ1U3NpaG5ncXpHRktQZTBKTnloVVMzZGlEYzFyTlFKVkJkTmd3V2o2YTNwS1FIUk5kc01RMVNEeS1oWW1hcXNORUNrMXJiWDdoUTJIRVJYR0tReGFyVVNuQjVPbGUwcTc2RkJnU2hsVmN2Ry1ERlhyWHhlbzNwXzJOb3NIS2pGQlBHWUw0QWs1WFBmcUxxRDVfM1RiUnZKZVFxUmJzbzhrT3ZtZDZScTI3RmZUczVtcUdIX25iMGNvalZQT1k3UkNnTGJvWG5uSXRpaS0xRHd0WFNJUA?oc=5",
+   "quelle": "Investing.com Deutsch",
+   "zeit": "2026-12-18T12:45:00Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Citi reduziert das Kursziel für Microsoft auf 650 US-Dollar und behält die Kaufempfehlung bei. Es geht um eine Analystenbewertung eines Kunden von Nvidia.",
+   "wirkung": "Die Analystenänderung betrifft Microsoft direkt, für Nvidia ist sie nur mittelbar relevant. Ein Effekt auf den Nvidia-Kurs ist eher unwahrscheinlich.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T22:18:53Z",
+   "reaktion": {
+    "start": 137.949,
+    "1h": -1.17,
+    "seit": 2.37
+   }
+  },
+  {
    "key": "848e11ff2834c4:NVDA",
    "ticker": "NVDA",
    "titel": "Chip-Exportgesetze: Abstimmung im US-Repräsentantenhaus am Montag – Was heißt das für Nvidia-Aktie?",
@@ -13475,6 +13675,39 @@
    ],
    "methode": "ki",
    "gefunden": "2026-12-18T15:32:53Z",
+   "reaktion": {
+    "start": 137.949,
+    "1h": -1.17,
+    "seit": 2.37
+   }
+  },
+  {
+   "key": "7321e1b526159e:NVDA",
+   "ticker": "NVDA",
+   "titel": "ChatGPT steuert den Mac, Nvidia vermietet KI-Rechner und Kodiak fährt für IKEA | Tech-Woche",
+   "titel_original": "ChatGPT steuert den Mac, Nvidia vermietet KI-Rechner und Kodiak fährt für IKEA | Tech-Woche",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNWnVEM3ZTNVhXMkR2VUFjUlBrckRpbldmMVlaa0dHZTNpWGtqNGJ1eGdfQUNPWTFiRnhWQ2lNSVNIajQzbm5DMzhpNnAwcEtrMzI4NFp3bjlvNGJfWjJ6V09PSktsS2dIc1dNVl85ejlvZWVOUDYyWXNaei1sU3NKUm9WN1BsMW1Ga01jaF9SX3VkLUdnbkg4QTR3WWdTTnZwUDRjbGVTX0t2THhYWFhyNXZDbGIzUzN5Ri11cVMxRS1xRXY1YVlLSnpRLUtSZklnMmZuYUVYNlpiX2dHYnF3TDFsdG05cnFVeUxr?oc=5",
+   "quelle": "Der Aktionär",
+   "zeit": "2026-12-18T11:58:14Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "ki-boom",
+    "nvidia-datacenter"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "In einer Tech-Wochenübersicht wird genannt, dass Nvidia KI-Rechner vermietet. Das Thema ist Teil eines Wochenrückblicks mit mehreren nicht zusammenhängenden Meldungen.",
+   "wirkung": "Die Vermietung von KI-Rechenleistung zeigt eine Nachfrage nach Nvidia-Hardware über Cloud-Modelle, ist aber kein neuer Impuls. Der Kurseffekt dürfte gering und kaum messbar sein.",
+   "sicherheit": 0.55,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T22:18:53Z",
    "reaktion": {
     "start": 137.949,
     "1h": -1.17,
@@ -14452,6 +14685,41 @@
     "start": 137.77,
     "seit": 2.5,
     "1h": -1.28
+   }
+  },
+  {
+   "key": "ce75641ea91d1d:NVDA",
+   "ticker": "NVDA",
+   "titel": "SK Hynix schwankt nach Micron-Rekordquartal von 63,6 Milliarden US-Dollar",
+   "titel_original": "SK Hynix Stock Swings After Micron’s Record $63.6 Billion Quarter",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5RRkI4VmJ6WTRoMkZBZWp0MW9wTkpXNUhWMF9wcFlyQU55ZFlQcFctZFI5cU9FbjlQcGRJenQ2aHlSUkhqQU01ellhdXRoOWc0TWJ1cHQxQUlwUUFqMzAxUFFYWXRTaUxTUUY0bjJ1aw?oc=5",
+   "quelle": "FinanceFeeds",
+   "zeit": "2026-12-18T11:29:57Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "ki-boom",
+    "micron",
+    "nvidia-datacenter",
+    "sk-hynix"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Zulieferer",
+   "zusammenfassung": "Micron meldet ein Rekordquartal mit 63,6 Milliarden US-Dollar Umsatz, woraufhin die Aktie von SK Hynix schwankt. Da HBM-Speicher von beiden Herstellern kommt, betrifft das die Nachfrage nach KI-Chips.",
+   "wirkung": "Starke HBM-Zahlen bei Micron signalisieren eine hohe KI-Nachfrage und stützen tendenziell Nvidias Lieferkette. Die Schwankung bei SK Hynix deutet aber auch auf Unsicherheit hin, daher bleibt der Effekt für Nvidia eher moderat und unsicher.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -1.0,
+    2.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T22:18:53Z",
+   "reaktion": {
+    "start": 137.949,
+    "1h": -1.17,
+    "seit": 2.37
    }
   },
   {
@@ -25297,7 +25565,8 @@
    "reaktion": {
     "start": 102.34,
     "1h": 1.9,
-    "seit": 3.74
+    "seit": 3.74,
+    "1d": null
    }
   },
   {
@@ -25330,7 +25599,8 @@
    "reaktion": {
     "start": 137.77,
     "seit": 2.5,
-    "1h": -1.28
+    "1h": -1.28,
+    "1d": null
    }
   },
   {
@@ -25364,7 +25634,8 @@
    "reaktion": {
     "start": 102.34,
     "1h": 1.9,
-    "seit": 3.74
+    "seit": 3.74,
+    "1d": null
    }
   },
   {
@@ -25398,7 +25669,8 @@
    "reaktion": {
     "start": 137.77,
     "1h": -1.28,
-    "seit": 2.5
+    "seit": 2.5,
+    "1d": null
    }
   },
   {
@@ -25431,7 +25703,8 @@
    "reaktion": {
     "start": 33.05,
     "seit": 11.1,
-    "1h": 2.21
+    "1h": 2.21,
+    "1d": null
    }
   },
   {
@@ -25464,7 +25737,8 @@
    "reaktion": {
     "start": 33.05,
     "1h": 2.21,
-    "seit": 11.1
+    "seit": 11.1,
+    "1d": null
    }
   },
   {
@@ -25499,7 +25773,8 @@
    "reaktion": {
     "start": 137.77,
     "seit": 2.5,
-    "1h": -1.28
+    "1h": -1.28,
+    "1d": null
    }
   },
   {
@@ -25532,7 +25807,8 @@
    "reaktion": {
     "start": 137.77,
     "seit": 2.5,
-    "1h": -1.28
+    "1h": -1.28,
+    "1d": null
    }
   },
   {
@@ -25567,7 +25843,8 @@
    "reaktion": {
     "start": 137.77,
     "seit": 2.5,
-    "1h": -1.28
+    "1h": -1.28,
+    "1d": null
    }
   },
   {
@@ -25601,7 +25878,8 @@
    "reaktion": {
     "start": 137.77,
     "1h": -1.28,
-    "seit": 2.5
+    "seit": 2.5,
+    "1d": null
    }
   },
   {
@@ -25634,7 +25912,8 @@
    "reaktion": {
     "start": 102.34,
     "1h": 1.9,
-    "seit": 3.74
+    "seit": 3.74,
+    "1d": null
    }
   },
   {
