@@ -1,6 +1,171 @@
 {
- "stand": "2026-12-18T22:35:59Z",
+ "stand": "2026-12-18T22:51:08Z",
  "meldungen": [
+  {
+   "key": "ea26e8b8826023:NVDA",
+   "ticker": "NVDA",
+   "titel": "Nvidia: Ärger im Senat ja, Nachfrageproblem nein",
+   "titel_original": "Nvidia: Senats-Ärger ja, Nachfrageproblem nein",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUnBtZmxKdDV3MTUwNDhXeHQ2MXpacEVYdkNKeThhUERxTWY2aE9mdUI0NkFyRFNGMUhfVVJ1b05YS2I3aXktZVRwV213RFh2bzhYdno0OTAtdE9aZmg3Y2Ewb3BfZXpkc1h0WDZWSHAxcEV2ZGVHcG5zRDJNNFhVZUdB?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-18T22:39:58Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "china",
+    "exportverbot",
+    "nvidia-datacenter"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Politik",
+   "zusammenfassung": "Im US-Senat gibt es offenbar Kritik an Nvidia, die Analysten-Einschätzung sieht aber keine nachlassende Nachfrage. Der Artikel selbst bleibt laut Titel bei der politischen Seite des Themas.",
+   "wirkung": "Politischer Gegenwind bei Chip-Exporten oder Regulierung kann den Kurs belasten, falls daraus neue Auflagen folgen. Die Aussage zur intakten Nachfrage wirkt eher stützend. Die Unsicherheit über den Ausgang der politischen Debatte bleibt hoch.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -2.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T22:48:27Z",
+   "reaktion": {
+    "start": 141.22,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "439a53d4d5e31a:AAPL",
+   "ticker": "AAPL",
+   "titel": "Was bei TSMCs (TSM) Umsatzsprung um 63,5 % auffällt",
+   "titel_original": "What Stands Out in TSMC’s (TSM) 63.5% Sales Jump",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQzhHRGc1MHo3YmswMy1DZ29TRWVkY1RqbDVaeXNBWlpqT1dxVUpaX29jRFA3UWFsYy1fTEFXT1ZaMzQwVGpjMDltRjRQYzRlal9QU0FjVjlyZHRUeS1oYzBFWUNnVU8wcUtFeWYzSmtENTU2NnRmbzM2cGRQeGl4RXZDR3I3MkJjakxGeUxn?oc=5",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-18T22:37:36Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "ipad",
+    "iphone",
+    "mac",
+    "tsmc"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Zulieferer",
+   "zusammenfassung": "Der Chipfertiger TSMC meldet einen sehr starken Umsatzanstieg um 63,5 %. TSMC fertigt alle A- und M-Chips von Apple, starkes Wachstum dort spricht für hohe Nachfrage und stabile Versorgung.",
+   "wirkung": "Ein kräftiger Umsatzsprung beim Hauptlieferanten deutet auf gute Chipverfügbarkeit und eventuell steigende Stückzahlen bei Apple hin, was die Margen stützen kann. Unklar bleibt, wie stark TSMCs Wachstum auf Apple entfällt und ob Preise oder Kapazitätsengpässe bereits eingepreist sind.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T22:48:17Z",
+   "reaktion": {
+    "start": 337.76,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "439a53d4d5e31a:NVDA",
+   "ticker": "NVDA",
+   "titel": "Was an TSMCs Umsatzsprung von 63,5 % auffällt",
+   "titel_original": "What Stands Out in TSMC’s (TSM) 63.5% Sales Jump",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQzhHRGc1MHo3YmswMy1DZ29TRWVkY1RqbDVaeXNBWlpqT1dxVUpaX29jRFA3UWFsYy1fTEFXT1ZaMzQwVGpjMDltRjRQYzRlal9QU0FjVjlyZHRUeS1oYzBFWUNnVU8wcUtFeWYzSmtENTU2NnRmbzM2cGRQeGl4RXZDR3I3MkJjakxGeUxn?oc=5",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-18T22:37:36Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "ki-boom",
+    "nvidia-datacenter",
+    "tsmc"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Zulieferer",
+   "zusammenfassung": "TSMC, der Fertiger aller Nvidia-GPUs, hat einen starken Umsatzsprung von 63,5 % gemeldet. Das deutet auf hohe Nachfrage nach fortschrittlichen Chips hin.",
+   "wirkung": "Ein so starkes Wachstum beim Hauptfertiger spricht für anhaltend volle Auslastung im KI-Chipgeschäft, was Nvidia zugutekommt. Ob die Nvidia-Stückzahlen daran den größten Anteil haben, ist aus der Meldung nicht ersichtlich.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    2.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T22:48:27Z",
+   "reaktion": {
+    "start": 141.22,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "f6d8235229bf14:NBIS",
+   "ticker": "NBIS",
+   "titel": "CoreWeave (NASDAQ:CRWV) Aktie steigt um 7,6% – das ist passiert",
+   "titel_original": "CoreWeave (NASDAQ:CRWV) Stock Price Up 7.6% - Here's What Happened",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWUZmbHJaWkhxaDNTMndTalJLZVhsTFB0RlhGWTBuUktqVmFNcktQU2UxODh5aDBBOHFOdmJJczhZSmxPSFM1djd0bFdJS2pJSjZON2ppNnNpS2QzTTVWV2RQQ0dlMzR4LTVJX2t1ZXI3U01SVDBmM2lIaHBsczN1RWRPNFFnaEd5bXEyM3JiTFJHMnRJeV9UbzUxZFZidElhYnNxemZ2dlR1dDEtLTdqeHhyeThheVQwMHlz?oc=5",
+   "quelle": "MarketBeat",
+   "zeit": "2026-12-18T22:33:35Z",
+   "via": "coreweave",
+   "via_name": "CoreWeave",
+   "knoten": [
+    "coreweave",
+    "ki-boom",
+    "nebius-cloud"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Konkurrenz",
+   "zusammenfassung": "Die Aktie des direkten Konkurrenten CoreWeave hat deutlich zugelegt. Ein konkreter Auslöser wird im Kurzbericht nicht genannt.",
+   "wirkung": "Kursbewegungen bei CoreWeave strahlen oft auf Nebius ab, da beide im selben KI-Cloud-Markt tätig sind. Die Wirkung ist aber gering und kann auch rein stimmungsgetrieben sein.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T22:48:37Z",
+   "reaktion": {
+    "start": 106.17,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "2dbee30a46a1d3:NBIS",
+   "ticker": "NBIS",
+   "titel": "Nebius Group (NASDAQ:NBIS) Aktie springt um 3,7% – das ist passiert",
+   "titel_original": "Nebius Group (NASDAQ:NBIS) Stock Jumps 3.7% - Here's What Happened",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQOERhdzFjcE92cnpiLUl2V2tza1pwWGQ4M0o4OWJWbE83ZlY0Vm1uTmJ0OFpHTEY3TWUtQXE5VWlieTBQUDc0bzVmTzg4bmQ1djZXNXQtVFBzRnpVT0o3RVhzNXUwQi1POEZLeGpLN3BjNEllTWZBQXpvcmZXOEFEY2pLb3BMc0xEbnpYNHhFUDhMU3V1N0I2LWlmUDJ3V2s1Y09tZTFhVGV5Sl9WeWs3aVNBSU96eHhBQzBN?oc=5",
+   "quelle": "MarketBeat",
+   "zeit": "2026-12-18T22:26:33Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "ki-boom",
+    "nebius-cloud"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Die Nebius-Aktie hat an diesem Tag um 3,7% zugelegt. Die Meldung nennt keinen konkreten Auslöser.",
+   "wirkung": "Ein reiner Kurssprung ohne Nachricht sagt wenig über die Fundamentaldaten aus. Er kann Teil einer Sektorbewegung sein; Nachhaltigkeit ist unklar.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -2.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T22:48:37Z",
+   "reaktion": {
+    "start": 106.17,
+    "seit": 0.0
+   }
+  },
   {
    "key": "9be40fe1fcd4f7:AAPL",
    "ticker": "AAPL",
@@ -226,7 +391,8 @@
    "gefunden": "2026-12-18T22:18:53Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -257,7 +423,8 @@
    "gefunden": "2026-12-18T22:03:20Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -289,7 +456,8 @@
    "gefunden": "2026-12-18T22:03:25Z",
    "reaktion": {
     "start": 106.17,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -320,7 +488,8 @@
    "gefunden": "2026-12-18T22:33:19Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -352,7 +521,8 @@
    "gefunden": "2026-12-18T22:03:20Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -383,7 +553,8 @@
    "gefunden": "2026-12-18T22:03:10Z",
    "reaktion": {
     "start": 337.76,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -416,7 +587,8 @@
    "gefunden": "2026-12-18T22:03:20Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -448,7 +620,8 @@
    "gefunden": "2026-12-18T21:48:15Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -482,7 +655,8 @@
    "gefunden": "2026-12-18T22:33:27Z",
    "reaktion": {
     "start": 106.17,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -513,7 +687,8 @@
    "gefunden": "2026-12-18T21:48:15Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -781,6 +956,39 @@
     "start": 106.17,
     "seit": 0.0,
     "1h": null
+   }
+  },
+  {
+   "key": "c436b64c097701:NBIS",
+   "ticker": "NBIS",
+   "titel": "Ungewöhnliche Optionsaktivität: CoreWeave steigt um 8,1%, aktivster Call-Kontrakt legt um 46% zu",
+   "titel_original": "Unusual Options Activity: CoreWeave up 8.1%. The Most Active Call Contract Surges 46%, With 2,806 Contracts Traded.",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNQWJFX3BkZ1d2SEF1N0ZGMmNKTXlhQW9tZEtqTVF5aGxpUEN4cW1UUGhqVHpVcW5KUU5rOEs2QUxEWGM2cWhkUXJIVDhBVkhNSTZDdG5UY0d2dUh2QXRDNTBHNS1YTFdsSkpISExFdTN2Uzg5b2hFaHZmVjJBMktEbFU0MTFJcWluZzd3YXJwYUR0NnZCQnBBYVZaYkoxWURVQllj?oc=5",
+   "quelle": "Moomoo",
+   "zeit": "2026-12-18T21:14:09Z",
+   "via": "coreweave",
+   "via_name": "CoreWeave",
+   "knoten": [
+    "coreweave",
+    "nebius-cloud"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Konkurrenz",
+   "zusammenfassung": "Bei CoreWeave gab es starke Call-Optionsaktivität bei einem Kursanstieg von 8,1%. Das deutet auf spekulative Erwartungen hin, ohne konkrete Nachricht.",
+   "wirkung": "Optionsflüsse sind kurzfristige Stimmungsindikatoren. Für Nebius ist der Effekt indirekt und vermutlich begrenzt, da der Sektor insgesamt mitschwingen kann.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T22:48:37Z",
+   "reaktion": {
+    "start": 106.17,
+    "1h": null,
+    "seit": 0.0
    }
   },
   {
@@ -5933,6 +6141,73 @@
     "start": 106.32,
     "seit": -0.14,
     "1h": -0.52
+   }
+  },
+  {
+   "key": "374b086cb479eb:NVDA",
+   "ticker": "NVDA",
+   "titel": "Microsoft wegen einer Technologie verklagt, die in KI-Verarbeitungschips verwendet wird",
+   "titel_original": "Microsoft poursuivi en justice pour une technologie utilisée dans les puces de traitement de l'IA",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBUdzNxYWt6QnVRTWhDbUg4RURtUUpEaE95QWYzV2lqS1JZOHhjeFZHR0ZxVHF3T2pOZGVMa2ZUYWwwTTF6SmN5dmVmTVVIdlI3Zmt3SWZTaE1Sb18wcWVLMnlaMkVrNUZneWVsbFl4S3F1QTRjSDNF?oc=5",
+   "quelle": "TradingView",
+   "zeit": "2026-12-18T17:09:21Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft",
+    "nvidia-datacenter"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Recht",
+   "zusammenfassung": "Microsoft wurde verklagt, weil eine Technologie in KI-Chips betroffen sein soll. Es ist unklar, ob Nvidia-Produkte davon berührt sind.",
+   "wirkung": "Ein Rechtsstreit über Chiptechnologie kann Kunden wie Microsoft belasten und könnte bei Nvidia Nachfragefragen oder Lizenzrisiken auslösen. Die Reichweite auf Nvidia ist derzeit unklar, daher nur leicht negativ.",
+   "sicherheit": 0.4,
+   "erwartung": [
+    -1.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T22:48:27Z",
+   "reaktion": {
+    "start": 139.01,
+    "1h": 0.11,
+    "seit": 1.59
+   }
+  },
+  {
+   "key": "374b086cb479eb:NBIS",
+   "ticker": "NBIS",
+   "titel": "Microsoft wegen einer Technologie in KI-Chips verklagt",
+   "titel_original": "Microsoft poursuivi en justice pour une technologie utilisée dans les puces de traitement de l'IA",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBUdzNxYWt6QnVRTWhDbUg4RURtUUpEaE95QWYzV2lqS1JZOHhjeFZHR0ZxVHF3T2pOZGVMa2ZUYWwwTTF6SmN5dmVmTVVIdlI3Zmt3SWZTaE1Sb18wcWVLMnlaMkVrNUZneWVsbFl4S3F1QTRjSDNF?oc=5",
+   "quelle": "TradingView",
+   "zeit": "2026-12-18T17:09:21Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "NVDA",
+    "microsoft",
+    "nebius-cloud"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Recht",
+   "zusammenfassung": "Gegen Microsoft wurde eine Klage wegen einer Technologie eingereicht, die in KI-Verarbeitungschips genutzt wird. Details zu Umfang und Schadenshöhe fehlen in der Meldung.",
+   "wirkung": "Ein Rechtsstreit bei einem Großkunden könnte mittelfristig Unsicherheit bringen, falls Lieferungen oder Ausbauplanung betroffen wären. Aktuell ist der Einfluss auf Nebius vermutlich gering.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -1.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T22:48:37Z",
+   "reaktion": {
+    "start": 106.32,
+    "1h": -0.4,
+    "seit": -0.14
    }
   },
   {
@@ -16965,6 +17240,40 @@
    }
   },
   {
+   "key": "ee4edfff6c5d77:NVDA",
+   "ticker": "NVDA",
+   "titel": "Verrät Bessent Trumps Endspiel für die Nvidia-Aktie?",
+   "titel_original": "Did Bessent Let Slip Trump’s Endgame For Nvidia Stock?",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbkFuTmo5bDdvcEJaUzFacHJ2dnQ5c1FpdmFPVGxvT0YydzZicnNpdlZkS0UzVGsyZnpVeHFlOElqdlJIb29HM3NwWVhxWVlzaFNnU3lZX1R0bzZoOW1nLUhCd0MxdzlFSURLXzZ0RE5WTGh4X095ODVaa2t5UU5oU0JzQ05FTUVmSVBxWlNQRmV5M2U1eGQzVW1SSTVRdUk3WnA4NW8yVWsxdm5L?oc=5",
+   "quelle": "Forbes",
+   "zeit": "2026-12-18T09:02:30Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "china",
+    "exportverbot",
+    "nvidia-datacenter"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Politik",
+   "zusammenfassung": "Ein Forbes-Beitrag spekuliert, ob Finanzminister Bessent eine Linie der US-Regierung zu Nvidia andeutet. Die Aussagen sind laut Titel eher Interpretation als konkrete Entscheidung.",
+   "wirkung": "Mögliche politische Weichenstellungen bei Chip-Exporten könnten den Kurs bewegen, sind hier aber nur spekulativ. Die Unsicherheit ist hoch, daher bleibt die Einschätzung neutral.",
+   "sicherheit": 0.4,
+   "erwartung": [
+    -1.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T22:48:27Z",
+   "reaktion": {
+    "start": 137.97,
+    "1h": -1.18,
+    "seit": 2.36
+   }
+  },
+  {
    "key": "7ffa9751bdb440:AAPL",
    "ticker": "AAPL",
    "titel": "Foxconn entlässt Mitarbeiter wegen mutmaßlichen Diebstahls von Nvidia-B200-Chips",
@@ -18269,6 +18578,38 @@
     "start": 102.34,
     "1h": 1.9,
     "seit": 3.74
+   }
+  },
+  {
+   "key": "fca2139cb00ed0:NBIS",
+   "ticker": "NBIS",
+   "titel": "CoreWeave (CRWV) zum Wochenschluss",
+   "titel_original": "$CoreWeave (CRWV.US)$ Closing the week.",
+   "link": "https://news.google.com/rss/articles/CBMi4wJBVV95cUxNaVFpZ1Y2aFFCYjdwRDFPU1JHNnBMaHBrZDlBZEoxZml6b1FqT3RRRm1VLWxPX25TX2xCVDRyemZJVW9TSVhkTjU4UUd0UFJWQUpYaXlGa0dFNGR5N2s1cDZtbzRCWVBGX3VMZWM5Z3QyZnJEU0tCN0t1M1NaYk1waHN3QnJLM2wxS3JkUFRlLXl0WEVkWDJyRlNyNVhfdy14MTRYeVNNekxhREVEUWU1M0dKWTF2ZmdMU1JVdXVwZk80YndaN19YVUdkM1p2bnoyREFCMmh4RGc2b01UbEpYVVNqNXdMbXN2Q2thcVl2TWhtVy1EWWF6eklXWEU5LTZYUEEzb1JYUnBjQW8zMkFlekhDREphT2Q0WndmTXdyZmlTNU1TeE9YUHJHUW5GQ280QXVyV2toYnMwLV9GVk1CaUs0Yk5oc3JVeWw4c19DRjl5SnFWNVM4c0thVGtUZGVRYUlv?oc=5",
+   "quelle": "Moomoo",
+   "zeit": "2026-12-18T08:00:00Z",
+   "via": "coreweave",
+   "via_name": "CoreWeave",
+   "knoten": [
+    "coreweave"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Ein kurzer Beitrag zum Wochenschluss der CoreWeave-Aktie ohne neue Information.",
+   "wirkung": "Keine substanzielle Information für Nebius. Relevanz nur über allgemeine Sektorstimmung.",
+   "sicherheit": 0.9,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T22:48:37Z",
+   "reaktion": {
+    "start": 102.3,
+    "1h": 3.84,
+    "seit": 3.78
    }
   },
   {
@@ -25232,7 +25573,8 @@
    "reaktion": {
     "start": 328.73,
     "seit": 2.75,
-    "1h": 0.32
+    "1h": 0.32,
+    "1d": null
    }
   },
   {
@@ -25265,7 +25607,8 @@
    "reaktion": {
     "start": 137.77,
     "1h": -1.28,
-    "seit": 2.5
+    "seit": 2.5,
+    "1d": null
    }
   },
   {
@@ -25297,7 +25640,8 @@
    "reaktion": {
     "start": 9.32,
     "seit": 11.8,
-    "1h": 2.84
+    "1h": 2.84,
+    "1d": null
    }
   },
   {
@@ -25331,7 +25675,8 @@
    "reaktion": {
     "start": 137.77,
     "seit": 2.5,
-    "1h": -1.28
+    "1h": -1.28,
+    "1d": null
    }
   },
   {
@@ -25363,7 +25708,8 @@
    "reaktion": {
     "start": 102.34,
     "seit": 3.74,
-    "1h": 1.9
+    "1h": 1.9,
+    "1d": null
    }
   },
   {
@@ -25398,7 +25744,8 @@
    "reaktion": {
     "start": 137.77,
     "seit": 2.5,
-    "1h": -1.28
+    "1h": -1.28,
+    "1d": null
    }
   },
   {
@@ -25433,7 +25780,8 @@
    "reaktion": {
     "start": 137.77,
     "seit": 2.5,
-    "1h": -1.28
+    "1h": -1.28,
+    "1d": null
    }
   },
   {
@@ -56612,6 +56960,39 @@
     "1h": -0.01,
     "seit": 3.45,
     "1d": 1.01
+   }
+  },
+  {
+   "key": "70618b8efc14ac:AAPL",
+   "ticker": "AAPL",
+   "titel": "Dell-Technologies-Aktien legen nach Abschluss eines AI-Cluster-Deals mit Foxconn um mehr als 7 % zu",
+   "titel_original": "Dell-Technologies-Aktien legen nach Abschluss eines AI-Cluster-Deals mit Foxconn um mehr als 7 % zu",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNczRndVRFOGhGZFo1X0JuYm05MWVmVUlQZmx5THFBb3E3MVRvbEpmZUdINnlLdVYwZDdPZTZHSHpwVklxRnpVOVpoTzkzNURnbFQ0eDFTYm4yQVZQbkZBdVVSelhHdUtpcXRmRmcyVVZvWEU0ZWJpQjVvYjhIZHJqb3h4SHdnR1NLV0tVN2JYcm14aDdvNklWTG03aHM?oc=5",
+   "quelle": "Traders Union",
+   "zeit": "2026-12-17T03:40:24Z",
+   "via": "foxconn",
+   "via_name": "Foxconn",
+   "knoten": [
+    "foxconn"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Auftrag",
+   "zusammenfassung": "Dell hat einen AI-Cluster-Deal mit Foxconn abgeschlossen, und die Dell-Aktie stieg daraufhin um über 7 %. Der Auftrag betrifft Server-Infrastruktur und nicht Apples Produktlinien.",
+   "wirkung": "Für Apple hat der Deal kaum direkte Auswirkungen, da es um KI-Server und nicht um iPhones geht. Indirekt könnte Foxconn als Fertiger ausgelastet sein, was für Apple aber nur eine geringe Rolle spielt.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T22:48:17Z",
+   "reaktion": {
+    "start": 326.49,
+    "1h": -0.01,
+    "1d": 0.26,
+    "seit": 3.45
    }
   },
   {
