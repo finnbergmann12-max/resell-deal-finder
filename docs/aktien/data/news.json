@@ -1,6 +1,69 @@
 {
- "stand": "2026-12-18T01:16:28Z",
+ "stand": "2026-12-18T01:31:21Z",
  "meldungen": [
+  {
+   "key": "17f2357a5bab51:NVDA",
+   "ticker": "NVDA",
+   "titel": "Morgan Stanley überdenkt Nvidia-Aktie nach wichtiger Meldung",
+   "titel_original": "Morgan Stanley rethinks Nvidia stock after key filing",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNEJ6NzViR3VYYVZCZDJNLVVyQ2s4cnZJSFRJbnEyM0ZzMTZMd0djTUgtbE1vdWhzeEgxcFZvMEMzRXdCT0MzdW5TbWZVenFhcEI0VzQxTWdDUWZVOU8tVXlfMlQ0MERndnNXZFk2SW5OU0VoLTlBSm1yN1RYbk5xZERUOV9qQ0VOZFhlOFMwMVYzSkxLUXNEV0F5Mkw?oc=5",
+   "quelle": "TheStreet",
+   "zeit": "2026-12-18T01:17:00Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "nvidia-datacenter"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Morgan Stanley hat seine Einschätzung zur Nvidia-Aktie nach einer neuen Einreichung überarbeitet. Der genaue Inhalt der Einreichung geht aus der Meldung nicht hervor.",
+   "wirkung": "Analystenbewertungen können kurzfristig Kursbewegungen auslösen, je nachdem ob die Einschätzung positiv oder negativ ausfällt. Ohne Details zur Änderung ist die Richtung unklar. Die Wirkung dürfte begrenzt bleiben, sofern keine neuen Zahlen oder Prognosen enthalten sind.",
+   "sicherheit": 0.4,
+   "erwartung": [
+    -1.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T01:28:45Z",
+   "reaktion": {
+    "start": 137.77,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "11f6c55c5ad288:NVDA",
+   "ticker": "NVDA",
+   "titel": "Top-Aktieninvestoren: SK Hynix führt Käufe an, Samsung führt Verkäufe an",
+   "titel_original": "Top Stock Investors Now: SK Hynix Tops Buys, Samsung Tops Sells, Daou Data Rises 22%",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBJR3hXQnAtZElUdGZmZkxoSXMzc1BNQ01pMEEwc000dU1lWWx4cHp0TGo0MVhlN3ZJSEY4Ri14MWM1TzNKVTJicGltbjdjS0U?oc=5",
+   "quelle": "매일경제",
+   "zeit": "2026-12-18T01:01:56Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "samsung",
+    "sk-hynix"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "In Südkorea wurden SK Hynix stark gekauft und Samsung stark verkauft, laut einem Marktbericht über Investorenbewegungen. Die Meldung betrifft Nvidias Speicherzulieferer SK Hynix indirekt.",
+   "wirkung": "Starke Käufe bei SK Hynix deuten auf Zuversicht bei HBM-Speicher hin, was indirekt die Liefersicherheit für Nvidia-GPUs stützt. Der Effekt auf die Nvidia-Aktie ist jedoch gering und kurzlebig.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T01:28:45Z",
+   "reaktion": {
+    "start": 137.77,
+    "seit": 0.0
+   }
+  },
   {
    "key": "99a2d983ecd961:AAPL",
    "ticker": "AAPL",
@@ -132,6 +195,38 @@
    }
   },
   {
+   "key": "54a394024ebec9:NVDA",
+   "ticker": "NVDA",
+   "titel": "Nvidia-Aktie: Zwölf Prozent Erleichterung",
+   "titel_original": "Nvidia Aktie: Zwölf Prozent Erleichterung",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1OWDNHU0RyQ0hNaEtsWEwxV1lpYndmeEd2MTJVeHh6Y2M3eGhHZFNPai16NWgtb2ZIWE42X19EWDA0RWdOV09hMVpWLVVLZ0Rzb3V2Q2JUOVhUN1IzOUh4NHRPMHRNQmhtOEJadHBVekJGc3l1ZE5CbnFueS0?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-18T00:38:06Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "ki-boom",
+    "nvidia-datacenter"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Die Nvidia-Aktie hat offenbar deutlich zugelegt, die Überschrift spricht von zwölf Prozent Erleichterung. Die Ursache des Anstiegs geht aus dem Titel nicht hervor.",
+   "wirkung": "Ein solcher Kursanstieg kann auf Entlastung durch bessere Erwartungen oder den Wegfall eines Belastungsfaktors hindeuten. Da die Ursache unklar ist, kann sich die Bewegung schnell wieder umkehren. Die Lage sollte anhand des Originalartikels geprüft werden.",
+   "sicherheit": 0.4,
+   "erwartung": [
+    -3.0,
+    3.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T01:28:45Z",
+   "reaktion": {
+    "start": 137.77,
+    "seit": 0.0
+   }
+  },
+  {
    "key": "b5b9f93907a20c:IONQ",
    "ticker": "IONQ",
    "titel": "IonQ (IONQ) um 10,3 % gestiegen und weiterhin unterbewertet",
@@ -225,7 +320,8 @@
    "gefunden": "2026-12-18T00:43:45Z",
    "reaktion": {
     "start": 137.77,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -259,7 +355,8 @@
    "gefunden": "2026-12-18T00:28:48Z",
    "reaktion": {
     "start": 137.77,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -16616,6 +16713,42 @@
    }
   },
   {
+   "key": "3be62559755497:NVDA",
+   "ticker": "NVDA",
+   "titel": "Alibaba, ByteDance, Tencent wollen Speicherchip-Bestellungen bei Samsung und SK Hynix kürzen",
+   "titel_original": "Alibaba, ByteDance, Tencent Seek to Cut Memory Chip Orders From Samsung, SK Hynix",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNVDRlbTlBZnV5Znp3ZzJHd0NCRXczNXl4bXBLaTc0LXlrQm1MNlMtbUxuaGplNmJfWW95bDFmUlhrV0J6TnFHRUFOYzdPQlE2ZTZ4S19NZjVsMG1RQjRDQ1VzSTZKM2NKMnJvd01jN3YtOWdsd3RCMy00VW1WOEZyYUpWQlh2Q1JDVGE5N0pocEJwekZ4emxNSk1BcmptY2JnZUY2ZXB5SzRHY1FSdzktUnQ5X0tFTUhnU2tXRzVydTdVdENGbzNtSE9jdw?oc=5",
+   "quelle": "marketscreener.com",
+   "zeit": "2026-12-17T14:34:24Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "china",
+    "ki-boom",
+    "micron",
+    "samsung",
+    "sk-hynix"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 3,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "Chinesische Technologiekonzerne wollen laut Bericht ihre Bestellungen für Speicherchips bei Samsung und SK Hynix reduzieren. Das betrifft den Speichermarkt, der für KI-Beschleuniger wichtig ist.",
+   "wirkung": "Sinkende Nachfrage nach Speicherchips könnte bei SK Hynix und Micron auf die HBM-Versorgung und Preise drücken. Für Nvidia ist das vor allem relevant, wenn Lieferengpässe entfallen oder Speicherpreise fallen; kurzfristig dürfte der Effekt gemischt sein. China-Exposition und Exportregeln erhöhen die Unsicherheit.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -2.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T01:28:45Z",
+   "reaktion": {
+    "start": 134.1089,
+    "1h": 0.03,
+    "seit": 2.73
+   }
+  },
+  {
    "key": "81f40772803cee:NVDA",
    "ticker": "NVDA",
    "titel": "Weißes Haus unter Vorwurf eines “dreisten” Vertuschungsversuchs zugunsten von Jensen Huang",
@@ -29331,7 +29464,8 @@
    "reaktion": {
     "start": 93.38,
     "1h": 11.06,
-    "seit": 9.6
+    "seit": 9.6,
+    "1d": null
    }
   },
   {
@@ -29365,7 +29499,8 @@
    "reaktion": {
     "start": 123.28,
     "seit": 11.75,
-    "1h": 8.43
+    "1h": 8.43,
+    "1d": null
    }
   },
   {
@@ -29398,7 +29533,8 @@
    "reaktion": {
     "start": 93.38,
     "1h": 11.06,
-    "seit": 9.6
+    "seit": 9.6,
+    "1d": null
    }
   },
   {
@@ -29433,7 +29569,8 @@
    "reaktion": {
     "start": 123.28,
     "seit": 11.75,
-    "1h": 8.43
+    "1h": 8.43,
+    "1d": null
    }
   },
   {
@@ -40556,6 +40693,42 @@
    }
   },
   {
+   "key": "3b00c683451e3a:NBIS",
+   "ticker": "NBIS",
+   "titel": "Vertiv verliert 8 %, Nebius im Minus, da Nvidia vor Verzögerungen bei KI-Rechenzentrumsbauern warnt",
+   "titel_original": "Vertiv Sinks 8%, Nebius Down as Nvidia Warns of Delays at AI Data Center Builders",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdXJudUxyN3d1SEVMcmZJRW44YzdYZDB1YXhGTE1ublRHNVFCakQxY2lCZEVMMk5hZ0oyeXQ1VGQtNVV4REFTN0JuTWY3R21hVGVMVVRIZGIycjVfNWgyQkdCeHY2aXJrU1NvVnlKeFBvemRGa01TQks5NG1lV3p6RTFOQ0ZMcXE1YTR3eWhveXBnY2lvTE1Jd1RDV3E3azZWVWlpQVlMekg?oc=5",
+   "quelle": "TIKR.com",
+   "zeit": "2026-12-16T09:04:29Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "NVDA",
+    "ki-boom",
+    "nebius-cloud",
+    "rz-ausbau"
+   ],
+   "stimmung": -2,
+   "wichtigkeit": 4,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "Nvidia hat laut Meldung vor Verzögerungen beim Bau von KI-Rechenzentren gewarnt, woraufhin der Infrastrukturzulieferer Vertiv deutlich fiel und auch Nebius nachgab. Die Quelle ist eine Kurzmeldung ohne Details zur Größenordnung der Verzögerungen.",
+   "wirkung": "Verzögerungen beim Rechenzentrums-Ausbau würden die Inbetriebnahme von Nebius-Kapazitäten und damit die Umsatzentwicklung verschieben. Da Nvidia zugleich Zulieferer und Aktionär von Nebius ist, hat die Warnung besonderes Gewicht. Unklar bleibt, wie stark Nebius selbst betroffen ist.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -6.0,
+    -2.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T01:28:57Z",
+   "reaktion": {
+    "start": 85.52,
+    "1h": 1.22,
+    "1d": 21.27,
+    "seit": 19.67
+   }
+  },
+  {
    "key": "7d8ceafba576aa:AAPL",
    "ticker": "AAPL",
    "titel": "TSMC wählt Texas für neues Chipwerk im Wert von 22,6 Mrd. US-Dollar",
@@ -40660,6 +40833,41 @@
     "1h": 2.41,
     "1d": 6.63,
     "seit": 6.51
+   }
+  },
+  {
+   "key": "4c6d490a26eec5:NBIS",
+   "ticker": "NBIS",
+   "titel": "Nebius-Aktie: Genehmigungen in South Carolina nehmen eine Hürde, während Wall Street auf das Finanzierungsgesetz schaut",
+   "titel_original": "Nebius Stock: South Carolina Permits Clear One Hurdle While Wall Street Focuses on the Funding Bill",
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxORnRkZDBPUUpxcTBMdXBYNk44dFRKdWFHZVd3OGh5Z1NzMUhBV1ZZSGM1YVBpb3d5d25oc1JBQWtMQ0gwbDZjM0NidDZVN28teTdlYl9kTmxYTUk2bnc4eGk3dDZ0UHhtakhVa1ZOTUdSZ0ZscGpyOXRTanpUaEpyaUlmZ0VnZHhNV213dmQxUkk1cHU0Q0JwaDlZVzJnZkk1M2NGYTE4dVpPV3dUb094LTlhazcyNy05ZmluMC1jbklVeTVoTjhNSW1lSk9sNlVRRldQMUxHWGhHV1VlOE9SdFJHcWZZZ3BCeUFRci04Nm5GRDlJNm9pbG03UFB6c0k?oc=5",
+   "quelle": "AD HOC NEWS",
+   "zeit": "2026-12-16T08:53:02Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "finanzierung",
+    "nebius-cloud",
+    "rz-ausbau"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Rechenzentrum",
+   "zusammenfassung": "In South Carolina wurde laut Meldung eine behördliche Hürde für einen Rechenzentrumsstandort genommen. Parallel beobachtet der Markt ein Finanzierungsgesetz, dessen Inhalt in der Meldung nicht näher erläutert wird.",
+   "wirkung": "Genehmigungsfortschritte stützen den geplanten Rechenzentrums-Ausbau und damit die Kapazitätserweiterung von Nebius. Ein mögliches Finanzierungsgesetz könnte je nach Ausgestaltung die Kapitalkosten beeinflussen, die Richtung ist offen.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -1.0,
+    2.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T01:28:57Z",
+   "reaktion": {
+    "start": 85.52,
+    "1h": 1.22,
+    "1d": 21.27,
+    "seit": 19.67
    }
   },
   {
@@ -40796,6 +41004,40 @@
    }
   },
   {
+   "key": "2883d10d578004:NBIS",
+   "ticker": "NBIS",
+   "titel": "CoreWeave fliegt aus dem Nasdaq-100: Was Anleger jetzt wissen müssen",
+   "titel_original": "CoreWeave fliegt aus dem Nasdaq-100: Was Anleger jetzt wissen müssen",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQW84anM5UGJpOEhGU0x0MFJDb0M2WmI1UjRneERwNDU2QjBya2xfNUtYOGg4Q2RtN1hIZzhIbzhHenlSUXMxT0RlRGMxNllmZ256NlFRNGJzMUZjR0JUYno3YV9nUldHbThXTG5iSno5Z2xmWUczV1JHYk5OUEQtMnpYSlZSSTc5Zk5VNS03S1AwZkFNRXc?oc=5",
+   "quelle": "aktien.news",
+   "zeit": "2026-12-16T08:34:16Z",
+   "via": "coreweave",
+   "via_name": "CoreWeave",
+   "knoten": [
+    "coreweave",
+    "ki-boom"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Konkurrenz",
+   "zusammenfassung": "CoreWeave, ein direkter Wettbewerber von Nebius im KI-Cloud-Markt, wird aus dem Nasdaq-100 entfernt. Der Index-Ausschluss erzwingt Verkäufe durch passive Fonds.",
+   "wirkung": "Ein Abverkauf bei CoreWeave kann die Stimmung im gesamten KI-Cloud-Sektor belasten und damit auch Nebius mitziehen. Der Effekt auf Nebius selbst ist indirekt und dürfte begrenzt bleiben, da Nebius nicht betroffen ist.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -3.0,
+    -1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T01:28:57Z",
+   "reaktion": {
+    "start": 85.52,
+    "1h": 1.22,
+    "1d": 21.27,
+    "seit": 19.67
+   }
+  },
+  {
    "key": "0ec97611c133e7:IONQ",
    "ticker": "IONQ",
    "titel": "Welches IBM-Geschäft sollten Investoren im Blick behalten?",
@@ -40924,6 +41166,75 @@
     "1h": -0.73,
     "1d": -0.35,
     "seit": 0.34
+   }
+  },
+  {
+   "key": "785df7f2e45e77:NBIS",
+   "ticker": "NBIS",
+   "titel": "CoreWeave fliegt nach nur sechs Monaten aus dem Nasdaq 100",
+   "titel_original": "CoreWeave fliegt nach nur sechs Monaten aus dem Nasdaq 100",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPR0JtcEhDb3Z5NS02blZRTC1uZlE3QXR1VlBmQU44aUpsbkpTVzdzWEdlM0w3ZmoxTmV2ZmdDWUI4cjhubDF0LUkzMmpmM1d5TTBZV2VmTjQ0dzUxUjdPUjRBd1YyeVBiSmxCeWNNNmhKMFJJVGU4b1ZySTRwblhCMnM4U2ZxRFNkN0E?oc=5",
+   "quelle": "aktien.news",
+   "zeit": "2026-12-16T08:16:15Z",
+   "via": "coreweave",
+   "via_name": "CoreWeave",
+   "knoten": [
+    "coreweave",
+    "ki-boom"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Konkurrenz",
+   "zusammenfassung": "Dieselbe Indexentfernung von CoreWeave wird in einer weiteren Meldung berichtet, diesmal mit dem Hinweis auf die kurze Verweildauer von sechs Monaten. Es handelt sich um die gleiche Nachricht wie zuvor.",
+   "wirkung": "Wie bei der Parallelmeldung wirkt die Entfernung über den Sektor-Sentiment indirekt auf Nebius. Da es sich um eine Wiederholung handelt, ist kein zusätzlicher Kurseffekt zu erwarten.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T01:28:57Z",
+   "reaktion": {
+    "start": 85.52,
+    "1h": 1.22,
+    "1d": 21.27,
+    "seit": 19.67
+   }
+  },
+  {
+   "key": "90579eb7b19702:NBIS",
+   "ticker": "NBIS",
+   "titel": "CoreWeave-Schuldenbedenken vertiefen sich: CDS-Spreads steigen um 149 Basispunkte trotz 4,3-Milliarden-Kreditlinie",
+   "titel_original": "CoreWeave Debt Concerns Deepen as CDS Spreads Jump 149 Basis Points Despite a $4.3 Billion Loan Facility",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOOGo4NWtnX1FPMjlRdVFudVlEZ3Z3dVhscC0wRFNnamgzelluZXVDM2dDQUplVjZlTV9hbkhPSEZFNFBJN0sxTzBuR2NwRng4dGtGRVpDSzR3NGctVGkxZVdoSVhvc0RhRVdhb2wtUVRQTThudF9oUXh5Y1c5SF9GZjlpUURwaXl4TTRIVjFoUDFDY3pob3JkWXc4NWRsa0JKNGs0cTZ2NkY2b0hjam5fRmUxZkk1NnpyZTFubV9LSnFtR3lIWGxsVnppOHB5bkF5a1RqZHMyWUVjT2VDZmxiSnB3?oc=5",
+   "quelle": "Kotak Neo",
+   "zeit": "2026-12-16T08:04:14Z",
+   "via": "coreweave",
+   "via_name": "CoreWeave",
+   "knoten": [
+    "coreweave",
+    "finanzierung",
+    "ki-boom"
+   ],
+   "stimmung": -2,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Finanzierung",
+   "zusammenfassung": "Die Kreditausfallabsicherungen (CDS) auf CoreWeave sind um 149 Basispunkte gestiegen, obwohl das Unternehmen eine Kreditlinie über 4,3 Mrd. $ gesichert hat. Der Markt preist damit höhere Ausfallrisiken für den Schuldner ein.",
+   "wirkung": "Steigende Finanzierungskosten bei einem Wettbewerber signalisieren, dass Kapitalgeber die Schuldenlast der KI-Cloud-Anbieter kritischer sehen. Nebius, das ebenfalls stark auf Fremd- und Eigenkapital angewiesen ist, könnte damit ähnlichen Sentiment-Druck erfahren.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -5.0,
+    -1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T01:28:57Z",
+   "reaktion": {
+    "start": 85.52,
+    "1h": 1.22,
+    "1d": 21.27,
+    "seit": 19.67
    }
   },
   {
@@ -41192,6 +41503,43 @@
     "1h": -0.73,
     "1d": -0.35,
     "seit": 0.34
+   }
+  },
+  {
+   "key": "f02e7315ccff99:NBIS",
+   "ticker": "NBIS",
+   "titel": "Oracle- und CoreWeave-Anleihen: Der Kreditmarkt prüft den KI-Boom – wer zahlt die Rechnung für die Rechenzentren?",
+   "titel_original": "Oracle-Anleihen und CoreWeave-Anleihen: Der Kreditmarkt prüft den KI-Boom – Wer zahlt die Rechnung für die Rechenzentren?",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQb2tSeWhTczBPRU1NM0lLWHNnOFdfMDBDV2R3eDhZS296YXpVc3k4RGJNQklMOHNhSTNxaU9iczVaSWVMbmdVYlJOLWFJbUs0R2pjbWdyOVpNVFhXb29Nc2VZQmVOUGVsQmdpQ0wzTDJIdFdGN2hva2tIMUtUN1NwLS1TNUp4aWU3OHF5Vnd3?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-16T07:14:37Z",
+   "via": "coreweave",
+   "via_name": "CoreWeave",
+   "knoten": [
+    "coreweave",
+    "finanzierung",
+    "ki-boom",
+    "oracle",
+    "rz-ausbau"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 3,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Finanzierung",
+   "zusammenfassung": "Anleihen von Oracle und CoreWeave werden laut Meldung kritisch vom Kreditmarkt geprüft, weil die Finanzierung der KI-Rechenzentren immer schwieriger wird. Die Frage nach der Refinanzierung des Ausbaus steht im Raum.",
+   "wirkung": "Wenn Kapitalgeber bei großen Rechenzentrumsfinanzierungen zurückhaltender werden, steigen die Kosten für den Ausbau und die Investitionskapazität von Nebius könnte leiden. Oracle als großer Sektorakteur kann mit seinen Zahlen zusätzlich auf den ganzen Sektor ausstrahlen.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -4.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T01:28:57Z",
+   "reaktion": {
+    "start": 85.52,
+    "1h": 1.22,
+    "1d": 21.27,
+    "seit": 19.67
    }
   },
   {
