@@ -1,6 +1,69 @@
 {
- "stand": "2026-12-18T04:47:22Z",
+ "stand": "2026-12-18T05:02:03Z",
  "meldungen": [
+  {
+   "key": "dfbb7da954789b:NVDA",
+   "ticker": "NVDA",
+   "titel": "Nvidia-Aktie: Rettung an der 200-Wochen-Linie – wie 2022?",
+   "titel_original": "Nvidia-Aktie: Rettung an der 200-Wochen-Linie – wie 2022?",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMGUyblJmWlJjRjU5WXJBTkdXR05zdEpPRDFqOGh6Vld0TmlzV1VnbEk4cEZsMndjOGFYYjVxNGpqMndZMU5yRndRRUZlOFdmd3UyTlRLTWgtNkxFcldzZmYzbmh3aXV2R0s0cEtPLTRxVHhqalBIbnV2cDRMaVFMYzNyTmtRanZHZkdxelFqTGxURUpKMlljaEJGQ0E?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-18T04:47:38Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "nvidia-datacenter"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Ein Analysebeitrag von AktienCheck.de vergleicht die aktuelle Kursbewegung der Nvidia-Aktie an der 200-Wochen-Linie mit der Situation im Jahr 2022. Der Text selbst enthält kaum belastbare Fakten.",
+   "wirkung": "Technische Chartanalysen dieser Art haben wenig eigenständige Aussagekraft für den Kurs. Ein möglicher Halt an der langfristigen Linie könnte Käufer anziehen, ein Bruch könnte Verkäufe auslösen, die Wirkung bleibt aber unsicher.",
+   "sicherheit": 0.4,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T04:59:37Z",
+   "reaktion": {
+    "start": 137.77,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "2e31df6d168b0e:NVDA",
+   "ticker": "NVDA",
+   "titel": "SK Hynix verlegt Abwasserleitung des Chipwerks wegen Bedenken von Landwirten",
+   "titel_original": "SK hynix to Reroute Chip Plant Wastewater on Farmers' Concerns",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbzViNzhxWWF4eXpPYVZKM2RvUmo3ekZ5QWh6UmRQV0xJelhXRHJqblhVdUhES2NMNnBTT0Njc2J1VlctS1VXS2p5WVE3S0I0My1YWW9HaHF6YklSazlrTGxWX29xcVdQNHcwbjlKOE1sSlBuVzR6OGp2TVdhV1M5R3BEMDJ6V2NCbmFpdTY1U0V5bEthQ1Q3eXBB?oc=5",
+   "quelle": "Seoul Economic Daily",
+   "zeit": "2026-12-18T04:30:16Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "nvidia-datacenter",
+    "sk-hynix"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Produktion",
+   "zusammenfassung": "SK Hynix will das Abwasser eines Chipwerks umleiten, nachdem Landwirte Bedenken geäußert haben. Es geht um eine lokale Umweltfrage.",
+   "wirkung": "Der Vorgang ist für die Produktion von HBM-Speicher voraussichtlich unbedeutend, sofern das Werk nicht ausgebremst wird. Ein Risiko besteht nur, wenn sich der Konflikt ausweitet und Bauverzögerungen entstehen.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T04:59:37Z",
+   "reaktion": {
+    "start": 137.77,
+    "seit": 0.0
+   }
+  },
   {
    "key": "11e271640f7757:NVDA",
    "ticker": "NVDA",
@@ -740,7 +803,8 @@
    "gefunden": "2026-12-18T04:14:32Z",
    "reaktion": {
     "start": 328.73,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -773,7 +837,8 @@
    "gefunden": "2026-12-18T04:29:44Z",
    "reaktion": {
     "start": 137.77,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -805,7 +870,8 @@
    "gefunden": "2026-12-18T04:29:44Z",
    "reaktion": {
     "start": 137.77,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -838,6 +904,42 @@
    "gefunden": "2026-12-18T04:14:53Z",
    "reaktion": {
     "start": 9.32,
+    "seit": 0.0,
+    "1h": null
+   }
+  },
+  {
+   "key": "5ee39d1f08fd1e:NBIS",
+   "ticker": "NBIS",
+   "titel": "Microsoft und NVIDIA entwickeln flüssigkeitsgekühlte Rechenzentren für KI-Skalierung",
+   "titel_original": "Microsoft and NVIDIA engineer liquid-cooled data centers for AI scale",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPYjNZLXhpaGR0NURPV2FubUh2OGs0djVrUjJ4d1B1eUw1aDRpN2dfT1ZIU29uVnJrRm1zZEl0ZW41VGtqLU5LYmY4NmhvOVNPU25kYmY1SENRZmcyUjA2S244UzF3TlhiWXNxMUw5d2szQ3FSa3NQZnJEU2ktNUFTUjZmV1pvNXBlUnAydWd1RDJRRG8zb09nMG5JZGxkUGNrVjV6TE9UcFdvTE9GMHNSSFYyYkJwMlhUcjVsX2FSNm5uSzFnamtpcTNNLUhuQVQzTnBsbVdwWkphQTBwLWZmWU9UaXBaT2FWd1U3RURSNm3SAfYBQVVfeXFMTWI3Mlo2aTNHNTdSeWRhaHBkbEtiazhSR0xHZDZMS2xmVWJSeU5BV1hMV2V4VFF1SjdjY1JrT0pGMnltUGp1ZjFhMVhwdUg2RllhbGpUcjFwVC1Fbk1jZkpwbTF1U21rcGRGZ1dmVlVTUW5XYzhVeWJGTlZpQXR6aTB1aDNCNWZKVDB2RFU0eUdvUUFncUxhZlRoY2hxR1M4WEl4cG10am1zZzNYRVFNb3diZENjc1lNNmlxc21HTjF6QjZQdXk3bDRXOUpmNk1COW9MYzBrNDlKU3doeVg0S29YbDBId2llelRKT3QyckFfZWhvQlhR?oc=5",
+   "quelle": "ET Datacenters",
+   "zeit": "2026-12-18T03:45:00Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "NVDA",
+    "microsoft",
+    "nebius-cloud",
+    "rz-ausbau"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "Microsoft und NVIDIA arbeiten an flüssigkeitsgekühlten Rechenzentren, die auf den Betrieb großer KI-Cluster ausgelegt sind. Der Artikel ist kurz und enthält wenig konkrete Zahlen.",
+   "wirkung": "Nebius betreibt GPU-Cloud-Infrastruktur auf NVIDIA-Hardware und ist mit Microsoft als Großkunde verbunden, daher kann eine effizientere Kühlung für Rechenzentrumsausbau und KI-Nachfrage leicht positiv sein. Der direkte Effekt auf Nebius ist aber gering und unsicher, da es sich eher um Branchenentwicklung als um einen konkreten Auftrag handelt.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T04:59:41Z",
+   "reaktion": {
+    "start": 102.34,
+    "1h": null,
     "seit": 0.0
    }
   },
@@ -1211,6 +1313,40 @@
    }
   },
   {
+   "key": "e3d4bc7f13ba4c:NVDA",
+   "ticker": "NVDA",
+   "titel": "Zwei Szenarien für TSMC-ADR in drei Jahren: Ausländische Medien sehen 450 Dollar Potenzial, Worst Case Rückfall auf 300 Dollar bei KI-Abkühlung",
+   "titel_original": "Two Scenarios for TSMC ADR in Three Years: Foreign Media Sees $450 Upside, Worst Case a Drop Back to $300 if AI Cools",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBHMHVJZExrdC1URkFKNzJGVzlsRmJ4R0FNcHRqRGE1ajBzbXp5SkF4QmNXVF91T1VvWXBRZ3hsZFJidTNFRHpwZEJvX2FuZmlhZktheFVLbmlHZHJic2UtSzVXSFBQTkJJUmkxV1B2Ni1TNzlCMGc?oc=5",
+   "quelle": "BigGo Finance",
+   "zeit": "2026-12-18T03:05:00Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "ki-boom",
+    "nvidia-datacenter",
+    "tsmc"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 2,
+   "zeitraum": "langfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Ein Finanzbeitrag skizziert zwei Kursszenarien für den TSMC-ADR über drei Jahre: deutlicher Anstieg bei anhaltendem KI-Boom und Rückgang bei Abkühlung der KI-Nachfrage.",
+   "wirkung": "TSMC fertigt alle Nvidia-GPUs, daher hängt die Nvidia-Nachfrage indirekt von TSMC-Kapazitäten ab. Ein KI-Abkühlungsszenario würde auch die Erwartungen an Nvidia belasten. Es handelt sich um spekulative Szenarien ohne neue Fakten.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -2.0,
+    2.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T04:59:37Z",
+   "reaktion": {
+    "start": 137.77,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
    "key": "bd3f3034ea07ee:NVDA",
    "ticker": "NVDA",
    "titel": "SK Hynix arbeitet mit Regierung zusammen, um Branche der CO₂-Entfernung zu stärken",
@@ -1236,6 +1372,38 @@
    ],
    "methode": "ki",
    "gefunden": "2026-12-18T04:29:44Z",
+   "reaktion": {
+    "start": 137.77,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "d116ea3b25bc4a:NVDA",
+   "ticker": "NVDA",
+   "titel": "SK Hynix kooperiert mit Ministerium für Planung und Haushalt zur Unterstützung KI-getriebener Klimatech-Firmen",
+   "titel_original": "SK hynix partners with Ministry of Planning and Budget to support AI-driven climate tech firms",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9XNGZBWl9UWGRjV2VpSzI0VDZKWE80bnFESE5GTmZxaE5MRTg0LTdSbGlxZGpHMTR2MFVPVW1OWUNUdlpEUE4wTlREYzRPMnloZ2theDY0RQ?oc=5",
+   "quelle": "헤럴드경제",
+   "zeit": "2026-12-18T03:00:00Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "sk-hynix"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Management",
+   "zusammenfassung": "SK Hynix arbeitet mit einem südkoreanischen Ministerium zusammen, um Klimatechnologie-Unternehmen mit KI-Bezug zu fördern.",
+   "wirkung": "Die Kooperation hat keinen erkennbaren direkten Einfluss auf Geschäftszahlen oder die Nvidia-Aktie. Es handelt sich um eine PR-nahe Meldung ohne Kursrelevanz.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T04:59:37Z",
    "reaktion": {
     "start": 137.77,
     "1h": null,
@@ -1275,6 +1443,42 @@
     "start": 137.77,
     "seit": 0.0,
     "1h": null
+   }
+  },
+  {
+   "key": "9a76c0069a7fb8:NVDA",
+   "ticker": "NVDA",
+   "titel": "Wie lange hält der Boom bei Samsung Electronics und SK Hynix? … „Sorgen vor einem Angebotsüberschuss 2028 sind verfrüht“",
+   "titel_original": "How Long Will the Boom for Samsung Electronics and SK hynix Last? ... “Fears of a 2028 Supply Glut Are Premature”",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE84b0pxellyUzM3eVJzdE10cU1HYjVZLTM2dUtPcm5Ld25RRDRzaUJHOUFaM1lJa1A5TjF4Tm9meUJnb1I0N1JORGxhRGpQOC04cnNwdkVTYlA?oc=5",
+   "quelle": "파이낸셜뉴스",
+   "zeit": "2026-12-18T02:55:28Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "ki-boom",
+    "micron",
+    "nvidia-datacenter",
+    "samsung",
+    "sk-hynix"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Ein Analyst hält Befürchtungen eines Speicher-Überangebots im Jahr 2028 für verfrüht. Der Boom bei den Speicherherstellern dürfte demnach länger anhalten.",
+   "wirkung": "Eine anhaltende HBM-Nachfrage stützt die Versorgung von Nvidia-GPUs mit Speicher und damit die Nachfrage im Rechenzentrumsgeschäft. Die Einschätzung ist eine Meinung, keine gesicherte Prognose.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T04:59:37Z",
+   "reaktion": {
+    "start": 137.77,
+    "1h": null,
+    "seit": 0.0
    }
   },
   {
@@ -14222,6 +14426,40 @@
    }
   },
   {
+   "key": "2397fa219fbe2b:NVDA",
+   "ticker": "NVDA",
+   "titel": "Verzögerungen bei HBM-Auslieferungen und Mobil-Produktmix belasten SK Hynix (SKHY)",
+   "titel_original": "HBM Shipment Delays and Mobile Product Mix Pressured SK hynix (SKHY)",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQMFRObTFSdGdEeGtWRkhoZjZ0OHNPTi1aWnJhclpkdnV4TnBqVDMzLWw5TVQzTzB5WDR4NlZWVHJKa2RqUjVvX1ZHVG9PQUc5UmVjMGcyVE1OcnJnMjB6ZGMwUVg3YlVCMFM3Y2hPbVJrTVlQejFBeW53bjhVeTN1ampTMXFCdzBKTVRHNGYtenBzOUtoSThoamJVNHp5WnNI?oc=5",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-17T16:30:48Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "micron",
+    "nvidia-datacenter",
+    "sk-hynix"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "SK Hynix hat Verzögerungen bei HBM-Auslieferungen und einen ungünstigen Produktmix bei Mobilprodukten gemeldet, was den Titel unter Druck setzt.",
+   "wirkung": "HBM-Verzögerungen können Nvidia-Lieferungen an Rechenzentrumskunden bremsen, sofern SK Hynix ein Hauptlieferant für die betroffenen Chips ist. Der Effekt auf Nvidia dürfte begrenzt und kurzfristig sein, wenn andere HBM-Lieferanten einspringen.",
+   "sicherheit": 0.55,
+   "erwartung": [
+    -2.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T04:59:37Z",
+   "reaktion": {
+    "start": 135.915,
+    "1h": 0.39,
+    "seit": 1.36
+   }
+  },
+  {
    "key": "d30f259dec7db8:NVDA",
    "ticker": "NVDA",
    "titel": "„Raus aus NVIDIA und Micron!“ – Jim Cramer rechnet mit dem AI-Trade ab",
@@ -16864,6 +17102,38 @@
    ],
    "methode": "ki",
    "gefunden": "2026-12-18T00:14:06Z",
+   "reaktion": {
+    "start": 132.89,
+    "1h": 2.28,
+    "seit": 3.67
+   }
+  },
+  {
+   "key": "edca71312c7759:NVDA",
+   "ticker": "NVDA",
+   "titel": "NVIDIA Aktie News: NVIDIA steigt am Nachmittag stark",
+   "titel_original": "NVIDIA Aktie News: NVIDIA steigt am Nachmittag stark",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQUVlajFKWnEyMWpYWjg1RC1BVzY3MWxPeEE2Vm9LeWpubW03OFE3aGI4WG9VMVh2OEZPSU5ROVRqVEMyLUc1TmlGbkVkb0gxWGdfWjlLTnNIc1BVdzBWUkhpTHNoVk5PREdPdk9ZRUhlLXRQdTc2R2xiVmVUZGtHdXlydnZTUmdaVmJLRlFya3RvendZ?oc=5",
+   "quelle": "finanzen.ch",
+   "zeit": "2026-12-17T15:29:00Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "nvidia-datacenter"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Die Nvidia-Aktie hat am Nachmittag deutlich zugelegt. Die Meldung beschreibt eine Kursbewegung, nennt aber keine neuen Ursachen.",
+   "wirkung": "Ein starker Tagesanstieg ohne erkennbaren Nachrichtenauslöser deutet auf Stimmungsumschwung oder Positionierung hin. Ob die Bewegung Bestand hat, ist unklar.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    2.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T04:59:37Z",
    "reaktion": {
     "start": 132.89,
     "1h": 2.28,
@@ -26562,6 +26832,38 @@
    }
   },
   {
+   "key": "e86218bf4fae4e:NVDA",
+   "ticker": "NVDA",
+   "titel": "SK Hynix Aktie: Zweiter Rückkauf ist im Kasten",
+   "titel_original": "SK Hynix Aktie: Zweiter Rückkauf ist im Kasten",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOa3hfNkVROXZ3dXNuaVZZNWJGTzBSVndkbENRRlBBYVFyWGJPMWFhY01ZZnFyTGRCN1QtRDNhMW9xcEt1YXBmS2U4MHQzTjl3TUZ3Ny1WSjFzaTdSWFhNNGlrcE4ydm5iT0hsV2s5T3hwc0d2QWVsMGhicFgxZUFreHBB?oc=5",
+   "quelle": "Finanztrends",
+   "zeit": "2026-12-17T11:13:05Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "sk-hynix"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Kapital",
+   "zusammenfassung": "SK Hynix hat einen zweiten Aktienrückkauf abgeschlossen. Aktienrückkäufe reduzieren die Anzahl der ausstehenden Aktien.",
+   "wirkung": "Der Rückkauf ist für SK Hynix positiv, hat aber nur geringen Einfluss auf Nvidia. Die Wirkung auf die Nvidia-Aktie ist praktisch nicht vorhanden.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T04:59:37Z",
+   "reaktion": {
+    "start": 123.06,
+    "1h": 8.98,
+    "seit": 11.95
+   }
+  },
+  {
    "key": "138196e75c03c6:AAPL",
    "ticker": "AAPL",
    "titel": "Meinung: „Apple underperformt“ 2027, laut Ed Elson – ist das hohe Bewertungs-Premium nun das Problem?",
@@ -31481,7 +31783,8 @@
    "reaktion": {
     "start": 326.49,
     "1h": 0.2,
-    "seit": 0.69
+    "seit": 0.69,
+    "1d": null
    }
   },
   {
@@ -32229,6 +32532,39 @@
     "1h": -0.01,
     "seit": 0.69,
     "1d": null
+   }
+  },
+  {
+   "key": "f1974cce489707:AAPL",
+   "ticker": "AAPL",
+   "titel": "Foxconn investiert 600 Millionen Euro in Polens EMP Auto für Minderheitsbeteiligung",
+   "titel_original": "Foxconn to Invest 600 Million Euros in Poland's EMP Auto for Minority Stake",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObERjVmt0V0otcjFBam5DVWZaVnZtbExtSzB6RFBXZVNiYlZzRDZmX0xJeEUzbkxEMmFlRTZ4V3FiWkpHcGFWNHpieVNmcXMyb2FiWW40RFhfSlVfdGZiWmYwRVpHODNGbkhQS3pzdTZHRUdUbkFFUHN4OWxTZloxTkVIUnZaVFYwanBzdk5TY0pBbWJiZzFqa1NVc2NzWDY2dEZuYmpyQ3hCOUtoZmk0VjBQT1JxOXo1cXo2aTkxSjR0S3hSMFJJ?oc=5",
+   "quelle": "marketscreener.com",
+   "zeit": "2026-12-17T02:52:13Z",
+   "via": "foxconn",
+   "via_name": "Foxconn",
+   "knoten": [
+    "foxconn"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "langfristig",
+   "kategorie": "Kapital",
+   "zusammenfassung": "Foxconn, der Hauptmontagepartner von Apple, will rund 600 Millionen Euro in den polnischen Autozulieferer EMP Auto für eine Minderheitsbeteiligung investieren. Die Meldung betrifft das Automobilgeschäft von Foxconn und nicht die iPhone-Fertigung.",
+   "wirkung": "Für den Apple-Kurs ist das kaum direkt relevant, da es um ein Engagement im Automobilbereich geht und nicht um Apple-Produkte. Mittelbar könnte eine stärkere Diversifizierung von Foxconn Kapital binden, das sonst in die Fertigungskapazitäten für Apple fließen könnte, was aber sehr unsicher und gering ist.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T04:59:25Z",
+   "reaktion": {
+    "start": 326.49,
+    "1h": -0.01,
+    "1d": null,
+    "seit": 0.69
    }
   },
   {
