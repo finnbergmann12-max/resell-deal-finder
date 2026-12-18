@@ -1,6 +1,70 @@
 {
- "stand": "2026-12-18T00:46:28Z",
+ "stand": "2026-12-18T01:01:29Z",
  "meldungen": [
+  {
+   "key": "1f9531f000cfc8:NVDA",
+   "ticker": "NVDA",
+   "titel": "Kospi erobert 5.200 zurück, da Samsung Electronics und SK Hynix trotz ausländischer Verkäufe erholt",
+   "titel_original": "Kospi Reclaims 5,200 as Samsung Electronics, SK Hynix Rebound Despite Foreign Selling",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBWdzQyUVdvVTdzTko5RW96bzBCTXJoSEFUblpvY25zRm03NEhXQnNUZ1djLW1Ibm4yMk4zam95MG5iTkcya3VqNzJiU09FV3hXUUktVg?oc=5",
+   "quelle": "bloomingbit",
+   "zeit": "2026-12-18T00:53:49Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "nvidia-datacenter",
+    "samsung",
+    "sk-hynix"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Der südkoreanische Leitindex Kospi hat die Marke von 5.200 Punkten zurückerobert, getragen von Erholungen bei Samsung Electronics und SK Hynix. Ausländische Investoren verkauften dennoch.",
+   "wirkung": "SK Hynix ist HBM-Speicherzulieferer für Nvidia; eine Erholung des Zulieferers spricht für stabile Lieferkette, hat aber nur mittelbaren Einfluss auf den Nvidia-Kurs. Der Effekt dürfte gering und kurzlebig sein.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.5
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T00:58:53Z",
+   "reaktion": {
+    "start": 137.77,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "93b5929a46c187:MP",
+   "ticker": "MP",
+   "titel": "MP Materials Corp. beruft Joseph W. Gorder in den Verwaltungsrat",
+   "titel_original": "MP Materials Corp. Appoints Joseph W. Gorder to Board of Directors",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQUg3RlZDbVl0VzhUTktPMXREOEtic0JkZmxDWlhaUjNwUE4wcGJxNC1sTGdqdjJuRmRhUEcwOWk1ZU9nMUJBNW5vZlhuU1FNenRoM3YxVVJ2T1FENkVBUW5pRnBBcXVoR0FCRFN4Wk51Y0JCS2J2U0FsM014NVZxMEh2dlZOVnJmdGl4al9VejZnTS12?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-18T00:39:00Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "mp-magnete"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Management",
+   "zusammenfassung": "MP Materials hat Joseph W. Gorder in den Verwaltungsrat berufen. Die Meldung betrifft eine personelle Besetzung auf Vorstandsebene.",
+   "wirkung": "Eine Berufung in den Verwaltungsrat hat in der Regel nur geringen direkten Einfluss auf den Aktienkurs. Relevant wäre sie vor allem, falls Gorder eine besondere Branchen- oder Kundenerfahrung mitbringt, die neue Impulse setzt. Der Nachrichtenlage nach ist das derzeit nicht erkennbar.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T00:59:07Z",
+   "reaktion": {
+    "start": 33.2,
+    "seit": 0.0
+   }
+  },
   {
    "key": "b5b9f93907a20c:IONQ",
    "ticker": "IONQ",
@@ -30,6 +94,38 @@
    "gefunden": "2026-12-18T00:44:02Z",
    "reaktion": {
     "start": 33.05,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "8b42f904fa2883:AAPL",
+   "ticker": "AAPL",
+   "titel": "Foxconn baut Elektroauto-Fertigung in Europa mit 1,8 Milliarden Euro schwerem Joint Venture in Polen",
+   "titel_original": "Foxconn takes EV manufacturing to Europe with EUR1.8 billion Polish joint venture",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcEtGZWtZZ2lvVTRpdlROOExsZk5NREVJLUtocmNRYmo2ZllxeHVBcWFwQzEzNHRyNmZOcVB0aW04YjlEdTVITU1SVjE0S0tzbTZPYS10Yk05OVVFSm54ekJvZlVKRnVSMWt3V2MxRWpacTlSR1E3aTl6ZTJyUDlvVFB0QlVRTWNHdVNnMU9YNE5LOGFaRDcwYVFDVnppQ0pFa1E?oc=5",
+   "quelle": "digitimes",
+   "zeit": "2026-12-18T00:31:45Z",
+   "via": "foxconn",
+   "via_name": "Foxconn",
+   "knoten": [
+    "foxconn",
+    "iphone"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "langfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "Foxconn investiert zusammen mit einem Partner rund 1,8 Milliarden Euro in ein Joint Venture in Polen, das Elektroautos fertigen soll. Es geht um ein neues Geschäftsfeld des Zulieferers, nicht um iPhone-Produktion.",
+   "wirkung": "Für Apple ist die Meldung kaum direkt relevant, da Foxconn hier Kapazität und Management in ein Autoprojekt lenkt. Denkbar ist eine leichte Bindung von Ressourcen oder Kapital weg von der Elektronikfertigung, was jedoch nur sehr indirekt und langfristig wirken würde. Ein klarer Kursimpuls ist nicht zu erwarten.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T00:58:42Z",
+   "reaktion": {
+    "start": 328.73,
     "seit": 0.0
    }
   },
@@ -324,7 +420,8 @@
    "gefunden": "2026-12-18T00:28:48Z",
    "reaktion": {
     "start": 137.77,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -356,7 +453,8 @@
    "gefunden": "2026-12-17T23:58:58Z",
    "reaktion": {
     "start": 137.77,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -387,7 +485,8 @@
    "gefunden": "2026-12-18T00:14:25Z",
    "reaktion": {
     "start": 11.25,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -419,7 +518,8 @@
    "gefunden": "2026-12-17T23:59:17Z",
    "reaktion": {
     "start": 9.32,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -453,7 +553,8 @@
    "gefunden": "2026-12-17T23:59:21Z",
    "reaktion": {
     "start": 11.25,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -485,7 +586,8 @@
    "gefunden": "2026-12-18T00:14:06Z",
    "reaktion": {
     "start": 137.77,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -13824,6 +13926,40 @@
    }
   },
   {
+   "key": "d2bedb2262e071:NVDA",
+   "ticker": "NVDA",
+   "titel": "Micron-Geschäftszahlen beeinflussen Aktien in Japan und Südkorea; Nikkei steigt um über 1 %, Kospi gewinnt 0,19 %, während SK Hynix und Kioxia fallen",
+   "titel_original": "Micron-Geschäftszahlen beeinflussen Aktien in Japan, Südkorea; Nikkei steigt um über 1 %, Kospi gewinnt 0,19 % während SK Hynix, Kioxia fallen",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNbEtXeXFRZmROb19MU29USmlrSE8ydEdlRzRVV0YzUWVzS2d0ekg4U1F6M3c0OW11bE1lVTZ3U0dUREdHaEt4S2dwRjI2ckJ1UlhKOU1NdHR0VUt1YzVINUlCTzB0NFJXMzlhMnhacGMzU2hTTEZ5aTBzYm5fajcxZFpUa3VkR2p5R1BZMnpETllVVl9YRlM3eWViWW1oaG5rZzVPYWNYRUQ5SkpTMWtsUnhJeGNJcnJRZzJHVFk4LUNqX1c3cHpjQkZDUlp4M1pMN2twd2g4TmMtTmdYVHFyRw?oc=5",
+   "quelle": "TradingKey",
+   "zeit": "2026-12-17T15:32:00Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "micron",
+    "nvidia-datacenter",
+    "sk-hynix"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Zahlen",
+   "zusammenfassung": "Die Geschäftszahlen von Micron haben asiatische Speicherwerte bewegt: SK Hynix und Kioxia fielen, während der Nikkei und der Kospi insgesamt leicht zulegten.",
+   "wirkung": "Micron ist ein weiterer HBM-Lieferant für Nvidia; Zahlen des Konkurrenten zu HBM-Nachfrage und Preisen können Signalwirkung für die Lieferkette haben. Für den Nvidia-Kurs ist der Effekt indirekt und unsicher.",
+   "sicherheit": 0.55,
+   "erwartung": [
+    -0.5,
+    0.5
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T00:58:53Z",
+   "reaktion": {
+    "start": 133.78,
+    "1h": 1.85,
+    "seit": 2.98
+   }
+  },
+  {
    "key": "cb31009ac46ace:NVDA",
    "ticker": "NVDA",
    "titel": "Tech-Verkaufswelle: Amazon und Microsoft als Kaufkandidaten bis 2027",
@@ -13955,6 +14091,39 @@
     "start": 133.4393,
     "seit": 3.25,
     "1h": 1.69
+   }
+  },
+  {
+   "key": "6cf22317ae4a33:NVDA",
+   "ticker": "NVDA",
+   "titel": "Nvidias Aktie ist auf dem Weg zum größten Gewinn seit dem Tag von Jensen Huangs Rückkehr",
+   "titel_original": "Nvidia’s stock is on track for its biggest gain since the day of Jensen Huang’s return",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZS1BSkVPa2FmOXZTY3RhZkVVckV4NVFaWWFsZThlNFRUT2dHQTkxTHFTQnZkRGpLQlZjd0RKTndSUldDYll0TFdkRmRvNC1JaXIyODlDTzA4aW1rYU04bHBXTS1Oa1cwQVozOUhudUhWT2NLUnFTdklMWl8xYi1aR3VCUlZTSVJrN0t0Yk4xa09rV2s1bE81ZEZkSFdHNUs3RFBTUHBPUnpuZXh5eGtncHlmRTNoVThWWk41SkJXZzVadllSRWN0ZWdJdUx6SGxKZHFSQ2V3?oc=5",
+   "quelle": "MarketWatch",
+   "zeit": "2026-12-17T15:30:00Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "jensen-huang",
+    "nvidia-datacenter"
+   ],
+   "stimmung": 2,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Die Nvidia-Aktie steigt an diesem Tag deutlich und könnte den größten Tagesgewinn seit der Rückkehr von Jensen Huang verzeichnen.",
+   "wirkung": "Ein starker Kurssprung zeigt kurzfristig hohes Anlegerinteresse, kann aber bereits Erwartungen einpreisen. Die Nachhaltigkeit ist ungewiss; nach größeren Tagesgewinnen sind Gewinnmitnahmen häufig.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    -2.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T00:58:53Z",
+   "reaktion": {
+    "start": 133.78,
+    "1h": 1.6,
+    "seit": 2.98
    }
   },
   {
@@ -14727,6 +14896,40 @@
    }
   },
   {
+   "key": "d759cf5f167de1:NVDA",
+   "ticker": "NVDA",
+   "titel": "Lutnick-Anhörung heute: Die 17-monatige Megaspeed-Lücke und ihre Bedeutung für die Nvidia-Aktie",
+   "titel_original": "Lutnick-Anhörung heute: Die 17-monatige Megaspeed-Lücke und ihre Bedeutung für die Nvidia Aktie",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNYURQRUk2LUh0SDk1RnZvcXZDZTJUbTExWFB4cmo3NHVOdUt6eXpTNVJzeEFTSzVfekY2aE1xc1hEVVJQY09rMkM5RUV1T1lIc045cUNWaWNTQmRsTC1uLTk3SFpOdEVQdW12OFBNMC1wYnY3VXBfNE5EMkRIOXp5YkRR?oc=5",
+   "quelle": "FinanceFeeds",
+   "zeit": "2026-12-17T15:15:21Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "china",
+    "exportverbot",
+    "nvidia-datacenter"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Politik",
+   "zusammenfassung": "Vor einer Anhörung von US-Handelsminister Lutnick wird eine 17-monatige Lücke im Zusammenhang mit Megaspeed und Nvidia thematisiert. Der Fokus liegt auf Exportkontrollen und Chipgeschäften.",
+   "wirkung": "Anhörungen zu Exportregeln können Verschärfungen oder Klarstellungen für China-Geschäfte nach sich ziehen. Das Ergebnis ist ungewiss, daher ist eine negative Tendenz möglich, aber nicht sicher.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -3.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T00:58:53Z",
+   "reaktion": {
+    "start": 132.89,
+    "1h": 2.28,
+    "seit": 3.67
+   }
+  },
+  {
    "key": "b772fac83bd153:AAPL",
    "ticker": "AAPL",
    "titel": "Foxconn entlässt Mitarbeiter einer Tochtergesellschaft wegen Diebstahls von Nvidia-B200-GPUs",
@@ -15033,6 +15236,39 @@
    }
   },
   {
+   "key": "5c22395dec95f1:NVDA",
+   "ticker": "NVDA",
+   "titel": "Nvidia vor möglichem Aufschwung: Warum ein US-Regierungsauftrag den nächsten Kurstreiber liefern könnte",
+   "titel_original": "Nvidia vor möglichem Aufschwung: Warum ein US-Regierungsauftrag den nächsten Kurstreiber liefern könnte",
+   "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNUUNqSEpaTUotSmNrY2hlYUtleDVQSEktMzY2cEFvRE1tSzlZTFpwWjNsOEhwMlZiY2ltMU5aaktyYlpnbFEteFo3NUVRVFg4MFRMZksyVVJwbnUydzFLQWI1QmlxMlNPRlhXbEZlaU91dWFYMVd0ZHlPVEVjMHJwN1NId2Nyamo3WGVNTzZXalZpM3RVS2RCY0otTjlGUVpOa1ZfTl9EeVJfVWU4elQwQXM3ck1ZMjBmSUljY2N0Sk51SzFZYm5iQmZ5cWhQMnhzcmVrVTcwQV9ERG9CeWtDd29FNGFIaXdtUHBOSjZIMm1oT044WFZZd09QeEZZM0dpdldjWWFR?oc=5",
+   "quelle": "FinanzNachrichten.de",
+   "zeit": "2026-12-17T15:11:00Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "ki-boom",
+    "nvidia-datacenter"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Auftrag",
+   "zusammenfassung": "Es wird spekuliert, dass ein Auftrag der US-Regierung an Nvidia ein neuer Kurstreiber sein könnte. Konkrete Bestätigung fehlt bisher.",
+   "wirkung": "Ein Regierungsauftrag wäre ein positiver Nachfrageimpuls, ist aber bislang nur Spekulation. Ohne offizielle Bestätigung ist der Kurseffekt begrenzt und unsicher.",
+   "sicherheit": 0.45,
+   "erwartung": [
+    0.0,
+    2.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T00:58:53Z",
+   "reaktion": {
+    "start": 133.53,
+    "1h": 1.48,
+    "seit": 3.18
+   }
+  },
+  {
    "key": "83d4557d2d6d52:RGTI",
    "ticker": "RGTI",
    "titel": "Erweiterter Zugang zu Quanten-Hardware für die Forschung",
@@ -15197,6 +15433,72 @@
     "start": 103.745,
     "seit": -1.35,
     "1h": -0.76
+   }
+  },
+  {
+   "key": "f80713e9e75f1d:NVDA",
+   "ticker": "NVDA",
+   "titel": "Der Börsen-Tag: Nvidia-Aktie sehr stark",
+   "titel_original": "Der Börsen-Tag: Nvidia-Aktie sehr stark",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdTFiYlZoV240VHdkUzY2Z3IzNkFabnpxY2V2TnZjQWd3OVUwbTlLOWd4U3lxd2t2MFlrVFhEMGxZSnRrcWZFRHRJeExwNmJIQkZZOFFGRnpaNEgtTVQ0Vm5SNnNnMW5nTHZXbDVOZmt4c2FhM0c4VGVTRVVFYmRqZFhUSEJKRzVHS0hMX2dFZw?oc=5",
+   "quelle": "n-tv.de",
+   "zeit": "2026-12-17T15:03:24Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "nvidia-datacenter"
+   ],
+   "stimmung": 2,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Die Nvidia-Aktie zeigt an diesem Börsentag eine sehr starke Kursentwicklung.",
+   "wirkung": "Starke Tagesbewegungen signalisieren kurzfristig Nachfrage, sagen aber wenig über die mittelfristige Entwicklung. Nach starken Kursen ist Rücksetzer möglich.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -1.5,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T00:58:53Z",
+   "reaktion": {
+    "start": 133.53,
+    "1h": 1.48,
+    "seit": 3.18
+   }
+  },
+  {
+   "key": "32b206d3f26cde:NVDA",
+   "ticker": "NVDA",
+   "titel": "Warum steigt die Microsoft-Aktie heute?",
+   "titel_original": "Why is Microsoft stock rallying today?",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWXRRbDNKS0RncjJLcmdIaVFsN01udUdFNThHZVNZLTdPZzYzVnZjMXN5Z3J3OFFib2sweUFTOHpyaWVFXzFSNF9uZ0ZLZTV4RzV0S2FmWG9SVy1MU0VTckc4Z3JoQUs2UU5jRDVPV19pcVFoQlh5blRpWXJYSklocmUwd2ItWjI3R2tXSlh3OC12NXFQVGZJU1lsWFBkUjRS?oc=5",
+   "quelle": "Investing.com",
+   "zeit": "2026-12-17T15:02:59Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "ki-boom",
+    "microsoft",
+    "nvidia-datacenter"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Die Microsoft-Aktie steigt an diesem Tag; die Ursache wird in einer Meldung des Anbieters Investing.com erläutert.",
+   "wirkung": "Microsoft ist ein großer Nvidia-Kunde; ein Kursanstieg dort kann auf gute KI-Erwartungen hindeuten, der direkte Effekt auf Nvidia ist jedoch gering und unsicher.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    0.5
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T00:58:53Z",
+   "reaktion": {
+    "start": 133.53,
+    "1h": 1.48,
+    "seit": 3.18
    }
   },
   {
@@ -29125,7 +29427,8 @@
    "reaktion": {
     "start": 326.57,
     "seit": 0.66,
-    "1h": 0.18
+    "1h": 0.18,
+    "1d": null
    }
   },
   {
@@ -29157,7 +29460,8 @@
    "reaktion": {
     "start": 326.57,
     "seit": 0.66,
-    "1h": 0.18
+    "1h": 0.18,
+    "1d": null
    }
   },
   {
@@ -35421,6 +35725,41 @@
    }
   },
   {
+   "key": "7cc24a0e0f3222:QBTS",
+   "ticker": "QBTS",
+   "titel": "D-Wave verkauft erstmals Gate-Model-System an QuantumCT: Signal für die Wende",
+   "titel_original": "D-Wave verkauft erstmals Gate-Model-System an QuantumCT: Signal für die Wende",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPN1YyS0U0aXh4b1A0TTBmUU00OV8yazh4UWxuSVBMWHVvbk5EZ0pGbmRTOGVmTkVTRnR3NGZrek5iZDB1T1NsQ2ZseVkteGNja1ZtdG1WSUVGNUhjR0liZFNmbWVsSExMa25tYk9iN3p2Qk40akY4cC1lRGhuYnNRWVJGVksyR1FseEh5Mi14MlI5azc5RkRuMUZ2ZFpVR25Ga1RzRmpnMlFQaWNxZnc?oc=5",
+   "quelle": "it boltwise",
+   "zeit": "2026-12-16T15:54:58Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "annealing",
+    "dwave-gate",
+    "quanten-thema"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "D-Wave soll erstmals ein Gate-Modell-System an den Kunden QuantumCT verkauft haben. Der Meldungstext ist allerdings inhaltlich dürftig und besteht nur aus einem Quellenhinweis.",
+   "wirkung": "Ein erster Verkauf des Gate-Modell-Systems wäre ein Hinweis auf kommerzielle Nachfrage außerhalb des Annealing-Geschäfts und könnte den Kurs leicht stützen. Da der Text kaum Details liefert, ist die Aussagekraft gering und die Einschätzung unsicher.",
+   "sicherheit": 0.4,
+   "erwartung": [
+    0.0,
+    3.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T00:59:05Z",
+   "reaktion": {
+    "start": 8.67,
+    "1h": -0.4,
+    "1d": 5.82,
+    "seit": 7.5
+   }
+  },
+  {
    "key": "a4638443357ce3:AAPL",
    "ticker": "AAPL",
    "titel": "Microsoft, Apple und Alphabet brauchen neue Dividendenstrategien für das KI-Zeitalter",
@@ -39009,6 +39348,40 @@
    }
   },
   {
+   "key": "4f030844e55bd8:NBIS",
+   "ticker": "NBIS",
+   "titel": "Bronstein, Gewirtz & Grossman, LLC kündigt Untersuchung gegen Nebius Group N.V. (NBIS) an und ermutigt Aktionäre, sich zu informieren",
+   "titel_original": "2026-12-16 | Bronstein, Gewirtz & Grossman, LLC Announces an Investigation Against Nebius Group N.V. (NBIS) and Encourages Stockholders to Learn More About the Investigation | NDAQ:NBIS | Press Release",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNM1kzbVF1U0dHLUJXcTdjUkNUSG5UUHRQekFIcHRKbjhGcmltNjhnekxjYzZlSFZJa2Q4Nk9IRWpkLXc2TnF2Rk5RLXVMV1hESE5iSkxaNjdJb3FtSnhNZl9tZ2U1VDd2aU0zeU4tbzZFeGhPemFwdkpadUNZZFBaT3k0MGFzMXFTb3Vud21LMjJfbzNuMnlTWkt6VFdRaHFqd0F6bTVIRXc0clNEb1FFQ2N2SXZwRVM5cDFYQmVMb0Y3YU5FNzcyb1BDVVpnczg?oc=5",
+   "quelle": "Stockhouse",
+   "zeit": "2026-12-16T12:00:00Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "finanzierung",
+    "nebius-cloud"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Recht",
+   "zusammenfassung": "Eine US-Kanzlei kündigt eine Untersuchung gegen Nebius an und fordert Aktionäre zur Teilnahme auf. Typischerweise folgt solchen Ankündigungen eine Sammelklage-Vorbereitung, konkrete Vorwürfe werden in der Mitteilung nicht genannt.",
+   "wirkung": "Solche Pressemitteilungen sind häufig Routine von Kanzleien und haben meist nur geringen Kurseinfluss. Sollten daraus tatsächlich Klagen mit Vorwürfen zu Offenlegung oder Bilanzierung entstehen, könnte das die Aktie zusätzlich belasten. Die Unsicherheit ist hoch, da keine Details genannt werden.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -2.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T00:59:03Z",
+   "reaktion": {
+    "start": 85.52,
+    "1h": 1.22,
+    "1d": 21.27,
+    "seit": 19.67
+   }
+  },
+  {
    "key": "16e8d79d6255c7:MP",
    "ticker": "MP",
    "titel": "MP Materials-Aktie 65 % unter Hoch – starke Fundamentaldaten befeuern Debatte über antizyklisches Investment",
@@ -39177,6 +39550,43 @@
     "1h": 0.09,
     "seit": 5.29,
     "1d": 5.38
+   }
+  },
+  {
+   "key": "9f970984abc13d:NBIS",
+   "ticker": "NBIS",
+   "titel": "maydornsmeinung: Moderna, SanDisk, Nvidia, Oracle, Anthropic, SpaceX, Nebius, IREN, Lumentum, Credo Technology",
+   "titel_original": "maydornsmeinung: Moderna, SanDisk, Nvidia, Oracle, Anthropic, SpaceX, Nebius, IREN, Lumentum, Credo Technology",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOT1daTVdvcUI1aTFEN2VBNE1hZUs4dUllUmpKaVpBOTQ4ZFhPQkhyQ0p1SXhwMUdfaFI0MXVUcF9oaV9FanNOQUtjQmpnOWRjN19yVXlBbFpuZGlaWndvLWFfTEZPN1ZvaFozVmUzdWd0SmdBRFh0WVBLVHoyWkNORkNERmJhVEhWaW9aT3hWTm1POFhGUGZ5RC11UHpRX2FRamJhb0QzRENBVTdtbVZtQjFxN2lYX0l1eDh5QWJyZlI5dE9TNnVVbGxQTHh6QklNak9Da0ZLVi0zTDNSYTlhcU5TcUk2d05qdWZrNUhXSUJnRFRPYVVUcA?oc=5",
+   "quelle": "Der Aktionär",
+   "zeit": "2026-12-16T11:27:01Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "NVDA",
+    "iren",
+    "ki-boom",
+    "nebius-cloud",
+    "oracle"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Sammelbeitrag mit Meinungen zu mehreren Technologie- und KI-Werten, darunter Nebius, Nvidia, Oracle und IREN. Der Beitrag nennt keine neuen Unternehmensfakten.",
+   "wirkung": "Sammelbeiträge dieser Art haben meist nur geringen Einfluss auf den Kurs. Mögliche Wirkung ergibt sich nur indirekt über die allgemeine Stimmung zu KI-Werten und Nvidia als Zulieferer.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    -1.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T00:59:03Z",
+   "reaktion": {
+    "start": 85.52,
+    "1h": 1.22,
+    "1d": 21.27,
+    "seit": 19.67
    }
   },
   {
@@ -39417,6 +39827,40 @@
     "1h": -0.73,
     "1d": -0.35,
     "seit": 0.34
+   }
+  },
+  {
+   "key": "a32a5591f220fc:NBIS",
+   "ticker": "NBIS",
+   "titel": "Formular 4 CoreWeave Inc: Margaret C. Whitman (Direktorin) am 14. Dezember",
+   "titel_original": "Form 4 CoreWeave Inc: Margaret C. Whitman (Director) For: 14 December",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVTN6SDYyeXg5NUt0alZqdGFLN1A5ckQ1V0FsWFpaX0V3XzFvbm5BNDMxS2c3ZGdvMG9OT3VWT1ZNT2dORkNQeE9sanpIOVJjYktpYzd0LS1NalB2bGdRbFpOcjJEOXR2SXZZa1BUd3NoWDhWa3YyT0t6QWxsby1CQkZWeHpPQVdLLV9FY3g3anlSc1ZRUHcyTU8yVzVNcWRYbFB5dldrRDd0aGpiTmR6YlZiT1l6NndScWJvNEk0eHBkTm8?oc=5",
+   "quelle": "Investing.com Canada",
+   "zeit": "2026-12-16T11:02:46Z",
+   "via": "coreweave",
+   "via_name": "CoreWeave",
+   "knoten": [
+    "coreweave",
+    "nebius-cloud"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Management",
+   "zusammenfassung": "Die CoreWeave-Direktorin Margaret Whitman hat eine Insider-Transaktion gemeldet. Details zu Umfang und Richtung sind dem Titel nicht zu entnehmen.",
+   "wirkung": "Eine einzelne Insider-Meldung bei einem Konkurrenten hat kaum direkte Wirkung auf Nebius. Relevant wäre sie nur, falls sie als Signal für die Stimmung im KI-Cloud-Sektor gelesen wird.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T00:59:03Z",
+   "reaktion": {
+    "start": 85.52,
+    "1h": 1.22,
+    "1d": 21.27,
+    "seit": 19.67
    }
   },
   {
