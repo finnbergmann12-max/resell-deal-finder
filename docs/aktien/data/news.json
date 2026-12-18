@@ -1,6 +1,132 @@
 {
- "stand": "2026-12-18T23:26:20Z",
+ "stand": "2026-12-18T23:36:22Z",
  "meldungen": [
+  {
+   "key": "27e77167533eea:NVDA",
+   "ticker": "NVDA",
+   "titel": "Microsoft beschleunigt Sicherheit aus Sorge, KI könnte Verschlüsselung knacken",
+   "titel_original": "Microsoft Fast-Tracks Security Over Fears AI Could Crack Encryption",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUnpzYWpXUi1wRjl3NVN6NjRTbi1sOGNxckFFYWZxVTNKXzlGZlpjTUJud3lnWFNybGlwaXhHRloxaVNPRFhMRTNuTUdXS0ZYUkVhdFJvZ1lLTzJmUWxNQ1Q0ejhvS3F5SW1qZVJxLUhGQjhwWDVEZUduTVZ3aDJQZU54ZGx0WGhJcy1MQm1ZdTIxbkFwQXdlM3dDS3NVc3F4Z0xr?oc=5",
+   "quelle": "Newsweek",
+   "zeit": "2026-12-18T23:28:00Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft",
+    "nvidia-datacenter"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "Microsoft setzt Maßnahmen zur post-quantum bzw. KI-resistenten Verschlüsselung priorisiert um. Es geht um Sicherheitsarchitektur, nicht um Hardware-Aufträge.",
+   "wirkung": "Für Nvidia kaum direkte Auswirkung. Denkbar ist mittelfristig eine Nachfrage nach Sicherheits- und Rechenkapazität, die aber rein spekulativ ist.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T23:33:54Z",
+   "reaktion": {
+    "start": 141.22,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "27e77167533eea:NBIS",
+   "ticker": "NBIS",
+   "titel": "Microsoft beschleunigt Sicherheit wegen Sorgen, KI könnte Verschlüsselung knacken",
+   "titel_original": "Microsoft Fast-Tracks Security Over Fears AI Could Crack Encryption",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUnpzYWpXUi1wRjl3NVN6NjRTbi1sOGNxckFFYWZxVTNKXzlGZlpjTUJud3lnWFNybGlwaXhHRloxaVNPRFhMRTNuTUdXS0ZYUkVhdFJvZ1lLTzJmUWxNQ1Q0ejhvS3F5SW1qZVJxLUhGQjhwWDVEZUduTVZ3aDJQZU54ZGx0WGhJcy1MQm1ZdTIxbkFwQXdlM3dDS3NVc3F4Z0xr?oc=5",
+   "quelle": "Newsweek",
+   "zeit": "2026-12-18T23:28:00Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft",
+    "rz-ausbau"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "Microsoft priorisiert Sicherheitsmaßnahmen, weil die Sorge besteht, dass KI die Verschlüsselung brechen könnte. Die Meldung beschreibt eine interne Prioritätsverschiebung.",
+   "wirkung": "Für Nebius ist das eine indirekte Nachricht: Höhere Sicherheitsausgaben bei einem Großkunden könnten mittelfristig Investitionen in Infrastruktur beeinflussen, die Auswirkung auf den Rechenzentrumsbedarf ist aber nicht absehbar. Kurzfristig dürfte der Kurs kaum reagieren.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -0.5,
+    0.5
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T23:34:01Z",
+   "reaktion": {
+    "start": 106.17,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "ef2144ab8b0634:NVDA",
+   "ticker": "NVDA",
+   "titel": "Microsoft-Aktie: Verschlüsselung bis 2027",
+   "titel_original": "Microsoft Aktie: Verschlüsselung bis 2027",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbEtiY3pNRm13Wm9FTDIxRTFtRWdlQ2FoVXN0dTRhcDcwMzBIVWxJRGptY2F3bFcwMm04U1A5clk2VE95WEowWEZFNnVWci1EMDZ6VDk2M2ZzN3U4Tld0UHljMDZnWEJhSnBSNGw5UWgtYkNyX0liRzZhaWNIemhLb0YwQ09HVWkyR2RQa0gyRDNVMkNlYjVlYw?oc=5",
+   "quelle": "Börse Express",
+   "zeit": "2026-12-18T23:24:09Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "Berichterstattung über Microsofts Zeitplan für kryptografische Umstellungen bis 2027. Inhaltlich eine Wiederholung der Meldung zur Sicherheitsbeschleunigung.",
+   "wirkung": "Ohne direkten Bezug zu Nvidia-Umsätzen. Kursrelevanz für Nvidia praktisch nicht gegeben.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T23:33:54Z",
+   "reaktion": {
+    "start": 141.22,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "ef2144ab8b0634:NBIS",
+   "ticker": "NBIS",
+   "titel": "Microsoft Aktie: Verschlüsselung bis 2027",
+   "titel_original": "Microsoft Aktie: Verschlüsselung bis 2027",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbEtiY3pNRm13Wm9FTDIxRTFtRWdlQ2FoVXN0dTRhcDcwMzBIVWxJRGptY2F3bFcwMm04U1A5clk2VE95WEowWEZFNnVWci1EMDZ6VDk2M2ZzN3U4Tld0UHljMDZnWEJhSnBSNGw5UWgtYkNyX0liRzZhaWNIemhLb0YwQ09HVWkyR2RQa0gyRDNVMkNlYjVlYw?oc=5",
+   "quelle": "Börse Express",
+   "zeit": "2026-12-18T23:24:09Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "Ein Börsenmagazin berichtet über Microsofts Zeitplan für Verschlüsselungsmaßnahmen bis 2027. Es ist eine Wiederaufbereitung der Sicherheitsmeldung ohne neue Fakten.",
+   "wirkung": "Die Meldung enthält keine neue Information zu Umsatz, Aufträgen oder Kapazitäten bei Microsoft. Für Nebius ergibt sich daraus praktisch keine Kursrelevanz.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T23:34:01Z",
+   "reaktion": {
+    "start": 106.17,
+    "seit": 0.0
+   }
+  },
   {
    "key": "8b3d4f72cd566c:AAPL",
    "ticker": "AAPL",
@@ -321,7 +447,8 @@
    "gefunden": "2026-12-18T23:23:28Z",
    "reaktion": {
     "start": 337.76,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -354,7 +481,8 @@
    "gefunden": "2026-12-18T22:48:37Z",
    "reaktion": {
     "start": 106.17,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -388,7 +516,8 @@
    "gefunden": "2026-12-18T23:03:22Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -420,7 +549,8 @@
    "gefunden": "2026-12-18T22:48:37Z",
    "reaktion": {
     "start": 106.17,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -18371,6 +18501,71 @@
     "start": 137.77,
     "seit": 2.5,
     "1h": -1.28
+   }
+  },
+  {
+   "key": "a3011ca5839515:NVDA",
+   "ticker": "NVDA",
+   "titel": "Nvidia-Aktie: Lohnt sich der Einstieg im Monat Dezember?",
+   "titel_original": "Nvidia-Aktie: Lohnt sich der Einstieg im Monat Dezember?",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNOWxSZGFHYnIwbTRxdHFxUVJQaTM1TUNZbFF5czRSR2c3OUJVdkdvRUJPTHV0c0JtemRBMDNGeTN0anB4d0Q2RjloNnVzaW51YVctLXRRMmx1SVlfSEl2UGR4cHFfSWxhWkgxeDltX1cxR21lbnY2NkFKSE1ka0hFNXk4QmQzZGVpR1M0RFp5Nk9qckhwc0dXSzc3d2ZEd9IBowFBVV95cUxQT25TTWQtRWJhMGJFUlE2bTllTjFSOVB6Tm5YQjRiX3lCSzlvcXN5SUdWZ0tIVk5yX0FiVk1QUWhjbmRRUUF2R2RaT1JaajNIY2NIck5kUkcwd2VhSExkcGJvR0YySlBXdEE3ZWxQdHU4SkV6bXAxSno3Y0k1NGM0aGh1Mko1NjBqd2VfLTQ0WmFrNWdOd0xFRzEwbVpUM3Bxbmxj?oc=5",
+   "quelle": "boerse.de",
+   "zeit": "2026-12-18T08:42:00Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "nvidia-datacenter"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Allgemeiner Meinungsartikel zum Einstiegszeitpunkt bei Nvidia. Enthält keine neuen Unternehmensdaten.",
+   "wirkung": "Meinungsbeiträge dieser Art haben in der Regel kaum eigenständigen Kurseinfluss. Die Einschätzung bleibt unsicher und ist keine Handlungsempfehlung.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T23:33:54Z",
+   "reaktion": {
+    "start": 137.97,
+    "1h": -1.18,
+    "seit": 2.36
+   }
+  },
+  {
+   "key": "a714a22af2aeb7:NVDA",
+   "ticker": "NVDA",
+   "titel": "TSMC-Aktie: Champions-Check im Monat Dezember",
+   "titel_original": "TSMC-Aktie: Champions-Check im Monat Dezember",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNajZSQWd5Yy1sMEIycWpzeUpLNElYYnJyMWRrR2Nocm5LSUo1R29UQ2ZpWDlLWUxQTGRPS2RiS29lb3NoeHBxTWRaSjh6Ukw3bXpxZnNZWWdaazd4ZkVTQ05PeEpreVVSSUNGSVFsSk9FV3ZJWnBJcHhvclF2NEFqUjJ6VDM2QTRTMHlSdnctSzbSAZYBQVVfeXFMTTFoNmdScGdPWjRxdUg2NXBPbk1QMUt4enFhSTRaVzFlQTNDYU4zNnFCbUlHQzhjVWVHMVhoaks3c0JuYWZTeWpUeWFRYXc4SmpvV1BoWEdHR3NIMThjUFBSTF83LWZFeEFmc3NZRWo2c1UxenNrTENQNTJyR2thY1lPQ081RTEwWUFnVFRZektXUHlPcGZB?oc=5",
+   "quelle": "boerse.de",
+   "zeit": "2026-12-18T08:42:00Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "nvidia-datacenter",
+    "tsmc"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Allgemeiner Meinungsartikel zur TSMC-Aktie. Keine neuen Fakten zu Fertigungskapazität oder Aufträgen.",
+   "wirkung": "TSMC fertigt alle Nvidia-GPUs, daher ist der Zulieferer hoch gewichtet. Dieser Artikel enthält jedoch keine neuen Informationen, die den Nvidia-Kurs bewegen würden.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T23:33:54Z",
+   "reaktion": {
+    "start": 137.97,
+    "1h": -1.18,
+    "seit": 2.36
    }
   },
   {
@@ -59639,6 +59834,42 @@
     "1h": 11.06,
     "seit": 13.7,
     "1d": 11.68
+   }
+  },
+  {
+   "key": "572908fedf3249:AAPL",
+   "ticker": "AAPL",
+   "titel": "TSMC bestätigt neue Fabrik in Texas für 22,6 Milliarden US-Dollar",
+   "titel_original": "TSMC confirms new $22.6 billion factory in Texas By Reuters",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWlFzSlRiWHVFVnBBYlNNVWNVcTRnTTM3VGdxak5EZ2FwdWNEYnp2a1hJMlY1NmRER1JRUkJiOXVuOWp3cWtEclM5TUN1djBpS1ZZRWxBa29yV0FzRXU4UldyckZiNGkxeTg5THR2Q3lieThnZ3QwU05WaWFxOFhVQUZXOFd3WWxPYXllNlI5U091Um43bWJSMUxNV2l0Yy1PeExoM1ZR?oc=5",
+   "quelle": "Investing.com",
+   "zeit": "2026-12-16T23:41:14Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "iphone",
+    "mac",
+    "tsmc",
+    "zoelle"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "langfristig",
+   "kategorie": "Zulieferer",
+   "zusammenfassung": "TSMC, der Fertiger aller A- und M-Chips für Apple, bestätigt eine neue Fabrik in Texas im Umfang von 22,6 Milliarden US-Dollar. Die Investition betrifft die Chipproduktion in den USA.",
+   "wirkung": "Die US-Fertigung könnte die Lieferkette für Apple resilienter gegenüber Zöllen und Handelsstreit machen, was langfristig positiv wirkt. Kurzfristig ändert sich am Produktionsvolumen wenig, da die Fabrik erst aufgebaut wird.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T23:33:44Z",
+   "reaktion": {
+    "start": 326.49,
+    "1h": -0.01,
+    "1d": 0.26,
+    "seit": 3.45
    }
   },
   {
