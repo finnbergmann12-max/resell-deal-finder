@@ -1,6 +1,136 @@
 {
- "stand": "2026-12-17T23:46:22Z",
+ "stand": "2026-12-18T00:01:43Z",
  "meldungen": [
+  {
+   "key": "b0cd2ab8fa1895:NVDA",
+   "ticker": "NVDA",
+   "titel": "Die Schwankungen der Nvidia-Aktie folgten auf den Austritt und die Rückkehr von Jensen Huang als CEO.",
+   "titel_original": "Die Schwankungen der Nvidia-Aktie folgten auf den Austritt und die Rückkehr von Jensen Huang als CEO.",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPLURUUW40RElDRGFZSExvaXRNc1lGcUlNcWIxazBzTXZzbGYzcmw0VG5sel9DLU9rVjRHTnFBUjRSY2J1VFdqVTNINDg4RUhKNGMxV0pLamxjSmxvMDRVNW9FcngzXzlIOWJzVDlyakxQS2tFUW1CejA5X01vVDZjNEJWQUR0M2lDVWp4aEp3?oc=5",
+   "quelle": "de.qz.com",
+   "zeit": "2026-12-17T23:55:01Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "jensen-huang",
+    "nvidia-datacenter"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Management",
+   "zusammenfassung": "Die Nvidia-Aktie hat nach einem kurzen Austritt und der Rückkehr von CEO Jensen Huang deutlich geschwankt. Der Artikel nennt keine konkreten Hintergründe oder Details zum Ablauf.",
+   "wirkung": "Personalunsicherheit an der Spitze kann kurzfristig Verunsicherung auslösen, die sich nach der Rückkehr des CEO aber oft wieder legt. Da die Details fehlen, bleibt die Einschätzung unsicher.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -2.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T23:58:58Z",
+   "reaktion": {
+    "start": 137.77,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "0da3e760a5997f:QBTS",
+   "ticker": "QBTS",
+   "titel": "IBM Aktie: Quantenrechner trifft auf Go",
+   "titel_original": "IBM Aktie: Quantenrechner trifft auf Go",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPeG5qWkxuWGZYMC1KMXhNN3d3a0R0eW1VTnRuSFZUbnA0MjZJekJCSDFiVkhVVkNnOWZCWGlNbGx2R0FyZDJLUDFkUHI2dW90RTVzQ3V6Mkx2ZHpSNkt5RWlTX3ZFR2trVnY1NGI2Wm1PVlRraTNURkZrQnZrMURYdHJBbWVGbElQbFdQVldxQ29EWUJH?oc=5",
+   "quelle": "Börse Express",
+   "zeit": "2026-12-17T23:54:08Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm",
+    "quanten-thema"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Konkurrenz",
+   "zusammenfassung": "Ein Artikel verknüpft IBM-Quantenrechner mit dem Brettspiel Go, ohne neue Unternehmensdaten zu nennen. Der Inhalt wirkt eher wie ein Stimmungsbericht.",
+   "wirkung": "Für D-Wave dürfte das kaum einen direkten Kurseffekt haben. Mögliche Wirkung entsteht nur indirekt über das allgemeine Interesse am Quantencomputing-Hype und den Wettbewerb mit IBM. Die Aussagekraft der Meldung ist gering.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T23:59:17Z",
+   "reaktion": {
+    "start": 9.32,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "0da3e760a5997f:RGTI",
+   "ticker": "RGTI",
+   "titel": "IBM Aktie: Quantenrechner trifft auf Google",
+   "titel_original": "IBM Aktie: Quantenrechner trifft auf Go",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPeG5qWkxuWGZYMC1KMXhNN3d3a0R0eW1VTnRuSFZUbnA0MjZJekJCSDFiVkhVVkNnOWZCWGlNbGx2R0FyZDJLUDFkUHI2dW90RTVzQ3V6Mkx2ZHpSNkt5RWlTX3ZFR2trVnY1NGI2Wm1PVlRraTNURkZrQnZrMURYdHJBbWVGbElQbFdQVldxQ29EWUJH?oc=5",
+   "quelle": "Börse Express",
+   "zeit": "2026-12-17T23:54:08Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "alphabet",
+    "ibm",
+    "quanten-thema",
+    "rigetti-chips"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Konkurrenz",
+   "zusammenfassung": "Ein Artikel vergleicht Quantenrechner von IBM mit Entwicklungen bei Google. Es wird keine neue konkrete Unternehmensentscheidung genannt.",
+   "wirkung": "Für Rigetti ist der Artikel vor allem ein Hinweis auf den Wettbewerb im Quantencomputing mit IBM und Alphabet, der zusätzlich den Quanten-Hype anfacht. Ein direkter Kurseffekt ist kaum zu erwarten, die Wirkung hängt von der Stimmung am Markt ab.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -1.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T23:59:21Z",
+   "reaktion": {
+    "start": 11.25,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "6daadc0177141b:QBTS",
+   "ticker": "QBTS",
+   "titel": "IBM streicht 230 Stellen in Costa Rica im Rahmen einer globalen Umstrukturierung",
+   "titel_original": "IBM cuts 230 jobs in Costa Rica amid global workforce restructuring",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSDRjZUVXNjhuMGt0bjB4aUFpMmdOZi1qNkNNaVJvUWFJRnZraURHLW1JWi0wdWVhRXdjdDFYMlAxVnZZYmVoTzVTVkk0dUY4R3JKU2IzZi1MQjI2aDJEMURIcFlwX3Y4ZUdUTjR3cXhYVFF5R0k3ZTVJNzRseU9WRXNYRWNTRVE?oc=5",
+   "quelle": "Beinsure",
+   "zeit": "2026-12-17T23:44:35Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm",
+    "quanten-thema"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Management",
+   "zusammenfassung": "IBM baut in Costa Rica 230 Stellen ab, als Teil einer weltweiten Neuaufstellung der Belegschaft. Es handelt sich um eine Meldung über einen Konkurrenten, nicht über D-Wave selbst.",
+   "wirkung": "Ein Stellenabbau bei IBM kann auf Kostendruck oder einen Strategiewechsel hindeuten, wirkt sich aber nur indirekt auf D-Wave aus. Ein direkter Kurseinfluss auf QBTS ist unwahrscheinlich, da es um Restrukturierung im Gesamtkonzern geht.",
+   "sicherheit": 0.65,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T23:59:17Z",
+   "reaktion": {
+    "start": 9.32,
+    "seit": 0.0
+   }
+  },
   {
    "key": "9772c8963bc0a7:NVDA",
    "ticker": "NVDA",
@@ -389,7 +519,8 @@
    "gefunden": "2026-12-17T23:13:40Z",
    "reaktion": {
     "start": 137.77,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -421,7 +552,8 @@
    "gefunden": "2026-12-17T23:14:04Z",
    "reaktion": {
     "start": 9.32,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -453,7 +585,8 @@
    "gefunden": "2026-12-17T23:14:04Z",
    "reaktion": {
     "start": 9.32,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -485,7 +618,8 @@
    "gefunden": "2026-12-17T23:13:40Z",
    "reaktion": {
     "start": 137.77,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -517,7 +651,8 @@
    "gefunden": "2026-12-17T23:14:04Z",
    "reaktion": {
     "start": 9.32,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -549,7 +684,8 @@
    "gefunden": "2026-12-17T23:14:04Z",
    "reaktion": {
     "start": 9.32,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -581,7 +717,8 @@
    "gefunden": "2026-12-17T22:58:24Z",
    "reaktion": {
     "start": 328.73,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -3846,6 +3983,38 @@
     "start": 138.215,
     "seit": -0.32,
     "1h": null
+   }
+  },
+  {
+   "key": "1110776305dc7d:NVDA",
+   "ticker": "NVDA",
+   "titel": "Morgan Stanley sieht Microsoft als möglichen Favoriten im Softwaresektor",
+   "titel_original": "Morgan Stanley Sees Microsoft as a Possible Standout in Software Sector",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOS2wwNlJ3UG1IYnluTkxoSDNwWU1qcDRsdzEzSUFiakNJcEFKX0Z2bHcxeUg2bnR0TmtrWUFLc2E3cDRaeTVVM1BHdGZxT0dCc0U1Vkh2RUx6LWxWa1dKQTJYS3I2bThUamw3ZHlmMWNHa3lRNWZ0YzRZWnhRa1B5NndLTUN1N1ZJcTREcHk0aXlBd1AxZ18wOTg3Z0UzVWc?oc=5",
+   "quelle": "PrimeXBT",
+   "zeit": "2026-12-17T20:01:53Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Morgan Stanley hebt Microsoft im Softwaresektor positiv hervor. Es handelt sich um eine Analysteneinschätzung ohne neue Fakten zu Nvidia.",
+   "wirkung": "Als Kunde von Nvidia ist Microsoft relevant, doch eine allgemeine Softwareeinschätzung hat kaum direkten Einfluss auf die Nvidia-Aktie.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T23:58:58Z",
+   "reaktion": {
+    "start": 138.26,
+    "1h": null,
+    "seit": -0.35
    }
   },
   {
@@ -12585,6 +12754,73 @@
     "start": 133.78,
     "seit": 2.98,
     "1h": 1.46
+   }
+  },
+  {
+   "key": "e166349d38fa03:NVDA",
+   "ticker": "NVDA",
+   "titel": "NVIDIA Aktie: Lutnick erwartet Anklage im Chip-Schmuggel-Fall",
+   "titel_original": "NVIDIA Aktie: Lutnick erwartet Anklage im Chip-Schmuggel-Fall",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNU3BBX0hSWERhT2tzQURkVmh6LVhpNVVsWEdJWWs1SEZ4LXZqcHZra3ROWjdoQi1hcXBwbXFuNmZSRmctRWZBVzJNSjlDOHJXRVZKNEd2UG1ad0paQm80YlVfU2g5TGI4MmVQTkFzSzNvSEFobjRZUTRFdmsxZEZ2TVIzLTN2aXd0UTFfV0lZeklLYVdGaFpB?oc=5",
+   "quelle": "Goldesel.de",
+   "zeit": "2026-12-17T15:36:20Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "china",
+    "exportverbot",
+    "nvidia-datacenter"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 4,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Recht",
+   "zusammenfassung": "US-Handelsminister Lutnick erwartet eine Anklage im Zusammenhang mit dem Schmuggel von Nvidia-Chips. Es geht um mögliche Verstöße gegen die Exportregeln.",
+   "wirkung": "Ein Strafverfahren rund um Chip-Schmuggel kann Reputationsrisiken und Druck auf die Exportkontrollen erhöhen, was das China-Geschäft belasten könnte. Das Ausmaß für Nvidia ist derzeit schwer abzuschätzen.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -4.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T23:58:58Z",
+   "reaktion": {
+    "start": 133.78,
+    "1h": 1.85,
+    "seit": 2.98
+   }
+  },
+  {
+   "key": "4f4ddc149ceb3e:NVDA",
+   "ticker": "NVDA",
+   "titel": "Am Tag, an dem der südkoreanische KOSPI die 5.000 verteidigte, geraten Samsung Electronics und SK Hynix wegen Dividendenflüssen zum Jahresende erneut in den Fokus",
+   "titel_original": "On the Day South Korea's KOSPI Defended 5,000, Samsung Electronics and SK Hynix Draw Fresh Scrutiny Over Year-End Dividend Flows",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE15cVNMS0VPR3ZhVENvcnF3YTdNN2pQQ0paaDhuRHJDTnhIbmRzcFZKM2pVd2t1OFBKOUU1QVRZMWQtYzNpaEQwT21jMDQzR2R2YnNIUkl2aTFZdENGY0tVVGJqbktIdTAwNnVvbndGTkJsa09QSUE?oc=5",
+   "quelle": "BigGo Finance",
+   "zeit": "2026-12-17T15:35:00Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "samsung",
+    "sk-hynix"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Samsung und SK Hynix stehen wegen möglicher Dividendenflüsse zum Jahresende im Blickpunkt des südkoreanischen Marktes. Es geht um Kapitalbewegungen, nicht um operative Neuigkeiten.",
+   "wirkung": "Die Meldung betrifft Zulieferer nur indirekt über Kapitalflüsse und hat wenig Bezug zum operativen Geschäft von Nvidia.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T23:58:58Z",
+   "reaktion": {
+    "start": 133.78,
+    "1h": 1.85,
+    "seit": 2.98
    }
   },
   {
@@ -27920,7 +28156,8 @@
    "reaktion": {
     "start": 326.49,
     "1h": -0.01,
-    "seit": 0.69
+    "seit": 0.69,
+    "1d": null
    }
   },
   {
@@ -27954,7 +28191,8 @@
    "reaktion": {
     "start": 326.49,
     "1h": -0.01,
-    "seit": 0.69
+    "seit": 0.69,
+    "1d": null
    }
   },
   {
@@ -27988,7 +28226,8 @@
    "reaktion": {
     "start": 326.49,
     "1h": -0.01,
-    "seit": 0.69
+    "seit": 0.69,
+    "1d": null
    }
   },
   {
@@ -28022,7 +28261,8 @@
    "reaktion": {
     "start": 93.38,
     "1h": 11.06,
-    "seit": 9.6
+    "seit": 9.6,
+    "1d": null
    }
   },
   {
@@ -28056,7 +28296,8 @@
    "reaktion": {
     "start": 326.49,
     "1h": -0.01,
-    "seit": 0.69
+    "seit": 0.69,
+    "1d": null
    }
   },
   {
@@ -28089,7 +28330,8 @@
    "reaktion": {
     "start": 93.38,
     "1h": 11.06,
-    "seit": 9.6
+    "seit": 9.6,
+    "1d": null
    }
   },
   {
@@ -35003,6 +35245,40 @@
    }
   },
   {
+   "key": "6256ad2903c69c:NBIS",
+   "ticker": "NBIS",
+   "titel": "Warum steigt die CoreWeave-Aktie heute?",
+   "titel_original": "Why is CoreWeave stock rallying today?",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYjRveDhtYUhZZk02eHZfUW5iUEVMcGJsNk5oYWhFMHYwUS1sSFRSMDctc2YwNUhCcTlkdllHV2JYYTFSRE9jdnJtdDVZbWFNN0dhVnNOOElFV1QtNUZUN3NCa05aR0I4XzRSYUVhNWVhdGE1U2t0LXhVdU5qWXVVUld4Yld1eXdiYlhnLTRhcVBCSWJmVThBQ3gxVGMwdW55?oc=5",
+   "quelle": "Investing.com",
+   "zeit": "2026-12-16T14:57:21Z",
+   "via": "coreweave",
+   "via_name": "CoreWeave",
+   "knoten": [
+    "coreweave",
+    "ki-boom"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Konkurrenz",
+   "zusammenfassung": "Die CoreWeave-Aktie legt an diesem Tag deutlich zu, die Ursachen werden in der Meldung nur angerissen.",
+   "wirkung": "Als direkter Konkurrent im Markt für KI-Cloud zeigt die Kursbewegung, dass die Anleger die Branche derzeit positiv sehen. Das kann Nebius mitziehen, ein Automatismus ist es aber nicht.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -1.0,
+    2.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T23:59:08Z",
+   "reaktion": {
+    "start": 86.71,
+    "1h": -1.26,
+    "1d": 19.65,
+    "seit": 18.03
+   }
+  },
+  {
    "key": "a78a497f0aec43:AAPL",
    "ticker": "AAPL",
    "titel": "Micron und Apple schließen 8,5-Mrd.-USD-Vertrag über in den USA gefertigten Speicher, Produktion ab 2028 geplant",
@@ -35208,6 +35484,41 @@
    }
   },
   {
+   "key": "3b593e5bd80b38:NBIS",
+   "ticker": "NBIS",
+   "titel": "CoreWeave-Aktie steigt nach Abschluss eines 4,3-Mrd.-$-Kreditdeals",
+   "titel_original": "CoreWeave stock rises after $4.3B loan deal closes",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPLU50ZThHaUV4dEtxQkRoYmNBMW9xSUgybmgzVXhIVnhoTjRhc1JodmNiQ05QVlFXU3lhZGhRZU9xTVVONjBnUFI3akJZcU5DWDNmT3N5NG1uVlpLTWxuUTI5VzRXOXhrWmZhbi00YXprVzNJU0hRV0ZkMWtOWFBFTzliZjBxVXpibmFuSTdxWjduYjV1eVVFcHNOUGR1NHcwS1A5TzV1NTZ2UQ?oc=5",
+   "quelle": "StreetInsider",
+   "zeit": "2026-12-16T14:49:41Z",
+   "via": "coreweave",
+   "via_name": "CoreWeave",
+   "knoten": [
+    "coreweave",
+    "finanzierung",
+    "rz-ausbau"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Finanzierung",
+   "zusammenfassung": "CoreWeave hat eine Kreditvereinbarung über 4,3 Mrd. $ abgeschlossen, woraufhin die Aktie steigt.",
+   "wirkung": "Ein großer Kredit zeigt, dass Finanzierung für KI-Rechenzentren am Kapitalmarkt verfügbar ist. Das spricht indirekt für den Sektor und damit für Nebius, zugleich zeigt es den hohen Kapitalbedarf der Branche.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    -1.0,
+    2.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T23:59:08Z",
+   "reaktion": {
+    "start": 86.71,
+    "1h": -1.26,
+    "1d": 19.65,
+    "seit": 18.03
+   }
+  },
+  {
    "key": "1e3f0070fd5d47:AAPL",
    "ticker": "AAPL",
    "titel": "Apple Aktie: 8,5-Milliarden-Deal sichert US-Speicherchips von Micron",
@@ -35239,6 +35550,78 @@
     "1h": 0.02,
     "1d": 0.91,
     "seit": 1.44
+   }
+  },
+  {
+   "key": "58b2fb885c36dd:NBIS",
+   "ticker": "NBIS",
+   "titel": "CoreWeave-Aktie legt kräftig zu: Neue Milliardenfazilität und KI-Boom treiben Erholung",
+   "titel_original": "CoreWeave-Aktie legt kräftig zu: Neue Milliardenfazilität und KI-Boom treiben Erholung",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQdU9Uak9BMkJQWVVWX19mN3ZEVWhzU3dGaktoMWV4RTZnMWp6cDdPV3k3ckRfWk1Rczg3YkI5eDl6SWVidk0tNFllb2ZpVTF5eTNqUTlfcVNtcGs5NVhacmxkVklEWWdDcTlMMXJfVTJuLWJOLVU2QU55ZDlFRXJZcEx3dXJmVjdvSnNzdGJUeXBnVWg4OGZ3alZfNTVJaGtOSldvSHk0N1lVX3E2WXJveEk5NWJ2OEVaXzQ4LWtFeEhHb2gyWjctUHhvb2VQc1FnZ0s2dHdBcjNWT1NL?oc=5",
+   "quelle": "Investing.com Deutsch",
+   "zeit": "2026-12-16T14:48:00Z",
+   "via": "coreweave",
+   "via_name": "CoreWeave",
+   "knoten": [
+    "coreweave",
+    "finanzierung",
+    "ki-boom"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Finanzierung",
+   "zusammenfassung": "Die CoreWeave-Aktie erholt sich deutlich, getrieben von einer neuen Milliardenfazilität und allgemeiner KI-Euphorie.",
+   "wirkung": "Die Meldung ist eine Doppelung der CoreWeave-Kreditnachricht und stützt die Stimmung im KI-Cloud-Sektor. Für Nebius eher ein Mitläufereffekt mit Unsicherheit.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -1.0,
+    2.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T23:59:08Z",
+   "reaktion": {
+    "start": 86.71,
+    "1h": -1.26,
+    "1d": 19.65,
+    "seit": 18.03
+   }
+  },
+  {
+   "key": "79a96f09c3e1d0:NBIS",
+   "ticker": "NBIS",
+   "titel": "Nebius-Aktie: Baird senkt Kursziel auf 110 $, während Genehmigungen vorankommen und der Investitionsbedarf wächst",
+   "titel_original": "Nebius Stock: Baird Slashes Target to $110 as Permits Advance and the Capex Bill Looms",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPV2MxN3J3bG5DNTMzY0M2T3NLalJubFczdDBXODBRRzhEU2wzaUFBVXpSUzVYMGhDX05fUktWVUE1VThmM1c1SVNscmhmSi1vMmdBZGVrdGtmallBQjhWVVNobWthempsQlZCeDBPZFVyN2VZNzdkVXI1WjNWZzlrOG12U0RyOEVJd3lBZDFNaHU5ZE9xQWRoYUExd2NwbmxRX3ZiQ1dNcHhEejJuM0FseUVibXJ1RDc5RVdzRVVkNmVKeWdOaEpEVUQzSVR1b1hxaF95YUFIeWtHcXJEbkI3VFJJdHM4ZU5vZk1iaw?oc=5",
+   "quelle": "AD HOC NEWS",
+   "zeit": "2026-12-16T14:43:35Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "NVDA",
+    "finanzierung",
+    "ki-boom",
+    "nebius-cloud",
+    "rz-ausbau"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 4,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Baird senkt das Kursziel für Nebius auf 110 $. Gleichzeitig kommen Genehmigungen für Rechenzentren voran, der hohe Investitionsbedarf bleibt aber ein Belastungsfaktor.",
+   "wirkung": "Eine Kurszielsenkung durch einen Analysten wirkt direkt auf die Stimmung zur Aktie. Der Fortschritt bei Genehmigungen ist positiv für den Rechenzentrums-Ausbau, der wachsende Kapitalbedarf verstärkt aber die Sorge vor Verwässerung und Verschuldung.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -4.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T23:59:08Z",
+   "reaktion": {
+    "start": 86.56,
+    "1h": 0.01,
+    "1d": 20.25,
+    "seit": 18.23
    }
   },
   {
@@ -35678,6 +36061,42 @@
     "1h": -0.91,
     "1d": -0.35,
     "seit": 0.34
+   }
+  },
+  {
+   "key": "22e0a1815ccd7b:NBIS",
+   "ticker": "NBIS",
+   "titel": "CoreWeave hat den Auftragsbestand vorn, Nebius den Hebel: Wer gewinnt die nächsten 100 Mrd. $?",
+   "titel_original": "CoreWeave Has the Backlog Lead, Nebius Has the Leverage Edge: Who Wins the Next $100B?",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdDVZVW1pOC1MdXJwaVRfeXRkWTBBaS1xX3ZwSUhQcmo3UTZsa0RBa2JyQ0Vubkx5V0EzdExFZFdNWloxbVFJTi1sSk1haXpBUi1GMGV3cnlhOWkxd0YwaU1DX0d1MDhwMmZ5ZGMyQTRxWEpENTVNMFJqMlVJLWNZZGk0am9pRVZ0RzJSQnVrVG83SXpPbG1DTDc3aGFNdnBkWjBVZFE3MVVsTTM3enAtcE13TjdFTVRyVzh6ZTMySGo1YWZFRHJV?oc=5",
+   "quelle": "24/7 Wall St.",
+   "zeit": "2026-12-16T14:19:00Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "coreweave",
+    "finanzierung",
+    "ki-boom",
+    "nebius-cloud"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Ein Marktkommentar vergleicht CoreWeave und Nebius hinsichtlich Auftragsbestand und finanziellem Hebel im KI-Cloud-Markt.",
+   "wirkung": "Der Vergleich macht die Schwäche von Nebius bei der Verschuldung sichtbar und den Rückstand beim Auftragsbestand. Das ist eine Meinungsäußerung ohne neue Fakten und daher eher ein Hinweis auf Risiken als auf einen konkreten Kursimpuls.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -2.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-17T23:59:08Z",
+   "reaktion": {
+    "start": 85.52,
+    "1h": 0.88,
+    "1d": 21.27,
+    "seit": 19.67
    }
   },
   {
