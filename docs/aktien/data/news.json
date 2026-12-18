@@ -1,6 +1,166 @@
 {
- "stand": "2026-12-18T06:32:42Z",
+ "stand": "2026-12-18T06:47:37Z",
  "meldungen": [
+  {
+   "key": "5fb6aba6dab057:NVDA",
+   "ticker": "NVDA",
+   "titel": "Nvidia-Aktie mit 12-Prozent-Kurssprung – geht's jetzt weiter?",
+   "titel_original": "Nvidia-Aktie mit 12-Prozent-Kurssprung – geht's jetzt weiter?",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQW1TaE5LVWtWM1ZGTWJXWG1JbV9iTnpBWVVITE5wOUZ4S0Uwc3ZiZkJ1dHhrOFV0cGsxZzF1cEVocjZEc2t6enc1UExlRGItZGpFdFN4V3pnTEZqYkVockRzNHViaU5sYkROTmNacFkxOGpGVjFnR1cwVkJLUlExbklvaV85RC1YQXFMT0pHZUsyRjJvOEowU3ZaM3FaNDlPSXR5aG5RMzdRNG5GWk9YUWZLcXc?oc=5",
+   "quelle": "Der Aktionär",
+   "zeit": "2026-12-18T06:38:29Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "nvidia-datacenter"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Die Nvidia-Aktie ist laut Bericht um rund 12 Prozent gestiegen. Die Quelle nennt keine konkrete Ursache im Textauszug.",
+   "wirkung": "Ein starker Kurssprung zeigt kurzfristig hohes Anlegerinteresse, kann aber auch schon Erwartungen einpreisen. Ohne bekannten Auslöser ist die Nachhaltigkeit unklar, daher ist die Richtung für die nächsten Tage offen.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -4.0,
+    3.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T06:45:11Z",
+   "reaktion": {
+    "start": 137.77,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "6b7815df46ad90:NVDA",
+   "ticker": "NVDA",
+   "titel": "Barracuda-E-Mail-Gateways ausgenutzt, Drupal-Core-Lücke unter Angriff und Microsoft bestätigt IIS2Bleed-Ausnutzung",
+   "titel_original": "Barracuda Email Gateways Exploited, Drupal Core Flaw Under Attack, and Microsoft Confirms IIS2Bleed Exploitation as Node.js 26 Gets a 9.8 — ervik.as",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5sajFSS2R0SnVTcHNqMUtfUWtZeXA1bWZVZWJOUWRsbHV6NlhSTE5aSzNwMm05czZWU2VF?oc=5",
+   "quelle": "Howl.Link",
+   "zeit": "2026-12-18T06:33:41Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Sicherheit",
+   "zusammenfassung": "Mehrere Sicherheitslücken werden aktiv ausgenutzt, darunter eine bei Microsoft IIS. Microsoft ist als Kunde von Nvidia verbunden, die Meldung betrifft Nvidia nicht direkt.",
+   "wirkung": "Für Nvidia ergibt sich praktisch kein direkter Kurseffekt. Nur wenn Microsoft-Kunden in größerem Umfang ihre Investitionspläne ändern, wäre ein indirekter Einfluss denkbar, was aber sehr unwahrscheinlich ist.",
+   "sicherheit": 0.8,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T06:45:11Z",
+   "reaktion": {
+    "start": 137.77,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "5e420c2266f12c:NVDA",
+   "ticker": "NVDA",
+   "titel": "Huawei strebt Verdopplung der KI-Chip-Auslieferungen 2027 an, berichtet Reuters",
+   "titel_original": "Huawei targets doubling AI chip shipments in 2027, Reuters reports",
+   "link": "https://finance.yahoo.com/technology/ai/articles/huawei-targets-doubling-ai-chip-063224588.html?.tsrc=rss",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-18T06:32:24Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "china",
+    "exportverbot",
+    "nvidia-datacenter"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 3,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Konkurrenz",
+   "zusammenfassung": "Huawei will seine KI-Chip-Auslieferungen 2027 auf über 2 Millionen Einheiten mehr als verdoppeln, um Marktanteile von Nvidia in China zu gewinnen. Die Angabe stammt aus Reuters-Informationen von Personen, die mit der Sache vertraut sind.",
+   "wirkung": "Ein wachsender Konkurrent in China könnte Nvidias Absatz und Marktanteil in einem wichtigen Markt belasten. Da Exportbeschränkungen den Zugang Nvidias zu China ohnehin einschränken, ist der Effekt auf den Kurs wegen der Unsicherheit der Umsetzung schwer abzuschätzen.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -2.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T06:45:11Z",
+   "reaktion": {
+    "start": 137.77,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "35ecb5695e525a:AAPL",
+   "ticker": "AAPL",
+   "titel": "Foxconn und EMP: E-Auto-Werk in Polen soll Ende 2029 starten",
+   "titel_original": "Foxconn und EMP: E-Auto-Werk in Polen soll Ende 2029 starten",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQzdmZDhTYjcyNUczTnJEbm9IS0VmN2JZLTJSekJVSjJfM1E1ZEhoMDR3VF9iU3NoSkJZSExOUEl4YVpPMlhiQTdYNWZqM2FwMk1MdjM0OHlzQnZQTUlia19JQXRsTDd5a0dRSDVpOFA2YjZNUGJuWHo1U3RGeHliMDcwcTluVng3OFZBYXVKamZ2TUt6NHpEemZVbmN5UUNSUVRMVDF3?oc=5",
+   "quelle": "Golem.de",
+   "zeit": "2026-12-18T06:28:02Z",
+   "via": "foxconn",
+   "via_name": "Foxconn",
+   "knoten": [
+    "foxconn"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "langfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "Der Apple-Zulieferer Foxconn plant zusammen mit EMP ein Elektroauto-Werk in Polen, das laut Meldung Ende 2029 starten soll. Apple ist daran nicht beteiligt.",
+   "wirkung": "Für Apple hat das kaum direkten Einfluss, da es sich um ein Projekt außerhalb des iPhone-Geschäfts handelt. Der Schritt zeigt allenfalls, dass Foxconn sein Geschäft diversifiziert, was langfristig die Abhängigkeit vom Apple-Auftragsvolumen etwas verringern könnte. Die Auswirkung auf den Aktienkurs dürfte vernachlässigbar sein.",
+   "sicherheit": 0.8,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T06:45:00Z",
+   "reaktion": {
+    "start": 328.73,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "7a2d5fe309fcaf:NBIS",
+   "ticker": "NBIS",
+   "titel": "Nebius-Aktie: Jabils erhöhte KI-Umsatzprognose und eine Finanzierungslinie von 4,3 Mrd. $ bei CoreWeave sorgen für Auftrieb",
+   "titel_original": "Nebius Stock: Jabil's Raised AI Revenue Forecast and a $4.3 Billion CoreWeave Financing Line Spark 9",
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOSkYyQ1BmOUtaUlVNQmRMb3NGcTR4RzFpSG8wY3hIdGx5Rko3X0hEOE4yYk02ZWduMDctZXJDX0pPX1BtVU53VW5lV1Z2S1lkNmJzSzNTVXkzTXpQeXNub0p2WkFiSU8xOVl3YjN5alFlM2l1c1dKaV9qMGIwYUJkZ1JHMU90SzV3OWkwb0J2czZKQ2RQOXRsRXdvR2NjNGVGb1UzZUV2Q2V1ZjZlQXlEV1lXeU43aVdmUDdZOXNXYXVnWWFiMXU0emxGVlFyUnFDdmJBRWl4cmFjdlRibHVqb1ZOdGgwX3ZNb293cHpBVUdhQ2dvTE4wS1ljVzhIazQ?oc=5",
+   "quelle": "AD HOC NEWS",
+   "zeit": "2026-12-18T06:24:03Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "coreweave",
+    "finanzierung",
+    "ki-boom",
+    "nebius-cloud"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Der Zulieferer Jabil hat seine KI-bezogene Umsatzprognose angehoben, und CoreWeave hat eine Finanzierungslinie über 4,3 Mrd. $ erhalten. Beides wird als Rückenwind für den KI-Infrastruktursektor gewertet.",
+   "wirkung": "Die höhere KI-Nachfrage bei Jabil und die Finanzierung beim Konkurrenten CoreWeave deuten auf anhaltende Investitionen in KI-Infrastruktur hin, was Nebius indirekt stützen kann. Der Effekt ist jedoch mittelbar und möglicherweise schon eingepreist; Nebius bleibt zudem von Finanzierungsbedarf und Zinsen abhängig.",
+   "sicherheit": 0.55,
+   "erwartung": [
+    0.0,
+    2.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T06:45:15Z",
+   "reaktion": {
+    "start": 102.34,
+    "seit": 0.0
+   }
+  },
   {
    "key": "87b1de73c0cb2e:AAPL",
    "ticker": "AAPL",
@@ -407,7 +567,8 @@
    "gefunden": "2026-12-18T06:15:05Z",
    "reaktion": {
     "start": 137.77,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -440,7 +601,8 @@
    "gefunden": "2026-12-18T05:59:40Z",
    "reaktion": {
     "start": 328.73,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -472,7 +634,8 @@
    "gefunden": "2026-12-18T05:59:52Z",
    "reaktion": {
     "start": 137.77,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -506,7 +669,8 @@
    "gefunden": "2026-12-18T05:44:47Z",
    "reaktion": {
     "start": 137.77,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -537,7 +701,8 @@
    "gefunden": "2026-12-18T05:59:52Z",
    "reaktion": {
     "start": 137.77,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -570,7 +735,8 @@
    "gefunden": "2026-12-18T05:44:47Z",
    "reaktion": {
     "start": 137.77,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -603,7 +769,8 @@
    "gefunden": "2026-12-18T05:44:55Z",
    "reaktion": {
     "start": 102.34,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -636,7 +803,8 @@
    "gefunden": "2026-12-18T05:44:47Z",
    "reaktion": {
     "start": 137.77,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -29065,6 +29233,70 @@
    }
   },
   {
+   "key": "88d114dfd57f6b:NVDA",
+   "ticker": "NVDA",
+   "titel": "Microsoft 365 von Störung betroffen, Nutzer haben Probleme mit mehreren Apps",
+   "titel_original": "Microsoft 365 hit by outage, users struggle to access multiple apps",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPS3NXU3o2b3FwUXlGQU5JZVN5SG5zNDF3WTNCQ3dTQlJXTlVJdjVqdk5QWnZsZ1VqUHE5SnhEM2F3X19sQ2ZFbzI0VjdkZVNHS0FfYjBkSUI5bTQxS0ZWOXFpeUxRQnIwMDYyUHFUbS16SVJkY3FUdGZSSUZRWXMwS0dNUkxwaGV0azM2V2g3LUZkQjQxQVBMczZUTjlQR2Y5MDJCbEYzOTZ5QXBBOFQyU0w1a25HeFFZMjkw0gHCAUFVX3lxTE0wMkZ2Vkhud2o4QndVX3VuY3d3ZkZvTzhrYXBfR0YzYXNZbzBtOHZqLXU1M0RIQWM4cDFJRno2LXYweHpZS1N0enlSUEZ6VVZ4TDFuSVhJNE55QUFLcWNWQ3R5NG42WTA2czNLWHk1XzMwYmlhR2piTGI4amFpMjNfWWVwREVVc0pvSGk5ZmI4REFLNUpQUDZVSHhvLUxaaUF5MDFnaF9MMGJQR0R1MkxYaEpVUS1zZ3BjNmY0WkpKWVF3?oc=5",
+   "quelle": "The Indian Express",
+   "zeit": "2026-12-17T10:51:23Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "Microsoft 365 war gestört, Nutzer konnten nicht auf mehrere Apps zugreifen. Die Meldung betrifft Nvidia nur über die Kundenbeziehung zu Microsoft.",
+   "wirkung": "Eine reine Software-Störung hat kaum Einfluss auf die Nachfrage nach Nvidia-GPUs. Der Effekt auf den Kurs dürfte vernachlässigbar sein.",
+   "sicherheit": 0.8,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T06:45:11Z",
+   "reaktion": {
+    "start": 123.06,
+    "1h": 8.98,
+    "seit": 11.95
+   }
+  },
+  {
+   "key": "4b4e18c6c3e47d:NVDA",
+   "ticker": "NVDA",
+   "titel": "Nvidia wieder gecrasht – so reagierte die Börse",
+   "titel_original": "Nvidia wieder gecrasht – so reagierte die Börse",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUF9MbTl1cjZ4MFZ1X1lDa3BVQkdHV3RWOF9vTUp2WnBMaU9QY0R2NEFFZWJIZGtXVnhTdkhBbUdlMWQxSVAtN0NwMm1WX01vNVcwQzVySElGTkZTV2xqOGN1WjhVLU1ib25XVVhZeDVTZUs1U0QtaXFEaEJfSUxJWF9DUTRfUGJkWkozRXBrUTdqMV9EdXlCWEtYeWxoNFd6RjdITzNNQ0Npd2RpWVJWd1VmWQ?oc=5",
+   "quelle": "Der Aktionär",
+   "zeit": "2026-12-17T10:50:00Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "nvidia-datacenter"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Die Nvidia-Aktie ist laut Bericht erneut stark gefallen. Der Textauszug nennt keine konkrete Ursache.",
+   "wirkung": "Ein starker Kursrückgang kann Verunsicherung und Gewinnmitnahmen anzeigen, aber ohne Ursache bleibt die weitere Entwicklung offen. Die Meldung widerspricht zeitlich dem Kurssprung vom selben Tag, was auf hohe Volatilität hindeutet.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -4.0,
+    2.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T06:45:11Z",
+   "reaktion": {
+    "start": 123.06,
+    "1h": 8.98,
+    "seit": 11.95
+   }
+  },
+  {
    "key": "ef68d5f0ce243e:NBIS",
    "ticker": "NBIS",
    "titel": "Warum die Neocloud-Aktien CoreWeave und Nebius im vorbörslichen Handel am 17. Dezember steigen",
@@ -29127,6 +29359,38 @@
     "start": 93.38,
     "1h": 11.06,
     "seit": 9.6
+   }
+  },
+  {
+   "key": "d95cc829322277:NVDA",
+   "ticker": "NVDA",
+   "titel": "Microsoft 365 erneut gestört, Nutzer können sich nicht bei Apps anmelden (Update: Wiederherstellung läuft)",
+   "titel_original": "Microsoft 365 is down again, preventing users from signing in to apps (Update: Recovery underway)",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNRUNpSDRZOGZ6NlhtWVhNLXNLNURoNXc0YVlVSE1yVXR0NWZKb0JWMWNuZkhFMV9LYWl5SHBFdTdWWGZYZktoRnhZRXJPTjdTRy12Q3U0ZnIxdkMwWXAwd1U5TG5HYXBlc0tmeVpZMEtqWm1ramc0bmJoN0dkZnpYUUd3?oc=5",
+   "quelle": "Android Authority",
+   "zeit": "2026-12-17T10:49:00Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "Eine zweite Störung bei Microsoft 365 verhindert die Anmeldung bei Apps, eine Wiederherstellung ist im Gang. Die Meldung betrifft Nvidia nur indirekt über Microsoft als Kunden.",
+   "wirkung": "Die Störung ist laut Meldung vorübergehend und betrifft keine Infrastruktur, die Nvidia-GPUs direkt nutzt. Ein relevanter Kurseinfluss ist nicht zu erwarten.",
+   "sicherheit": 0.8,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T06:45:11Z",
+   "reaktion": {
+    "start": 123.06,
+    "1h": 8.98,
+    "seit": 11.95
    }
   },
   {
@@ -29193,6 +29457,40 @@
     "start": 93.38,
     "1h": 11.06,
     "seit": 9.6
+   }
+  },
+  {
+   "key": "a77726a6537ce1:NVDA",
+   "ticker": "NVDA",
+   "titel": "Broadcom, Cisco und Microsoft zählen zu den Top-Favoriten dieses KI-Analysten",
+   "titel_original": "Broadcom, Cisco, and Microsoft Are Among This AI Analyst’s Top Stock Picks",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYlVzOWFETnRleDVMWm1hVEQ4MVV6YWFveG5xczdhYkZGT3k0UWlYR2gyUkJUOWRpclE4WElTSmMwcnVVdGJrR0RJUjBxUlpRVDVXZVlEUS05cjc5eThheXBqcVA5TmlLMGdCYjgxRGN4NE5MdGpuM21BdlZzVXd4UWFEWnlPNHlGbUY4cDZqbw?oc=5",
+   "quelle": "Barron's",
+   "zeit": "2026-12-17T10:45:00Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "broadcom",
+    "ki-boom",
+    "microsoft"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Ein KI-Analyst nennt Broadcom, Cisco und Microsoft als Top-Aktien. Nvidia wird in der Meldung nicht genannt.",
+   "wirkung": "Die Empfehlung betrifft andere Firmen und hat für Nvidia nur indirekt Bedeutung, etwa als Hinweis auf die allgemeine KI-Stimmung. Der Einfluss auf den Nvidia-Kurs ist gering.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T06:45:11Z",
+   "reaktion": {
+    "start": 123.06,
+    "1h": 8.98,
+    "seit": 11.95
    }
   },
   {
@@ -29289,6 +29587,39 @@
     "start": 326.57,
     "1h": 0.18,
     "seit": 0.66
+   }
+  },
+  {
+   "key": "194dd5030c3e48:NVDA",
+   "ticker": "NVDA",
+   "titel": "TSMC legt zu nach Anhebung des Kursziels auf 700 Dollar, Erholung im Blick",
+   "titel_original": "TSMC Advances on $700 Target Hike, Eyes Recovery",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNUFRRnJBdjJuR2FOb2R1YVFEWnNsa2wycjVvdlEyOTd1TkdRd0l1OVp1eTY0OXM5U0FCMUJnS2UwNVNxbmZqQzJTRUdjVktGam9lS1VlM185ZjBreWFyZEJEWk4ybjZJSkx2T0RvSDBYdzlRZ1YtZE82SnlHbHBYLWlpWGRUWnc2S3BuQ3VzTkc?oc=5",
+   "quelle": "TradingPedia",
+   "zeit": "2026-12-17T10:40:04Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "nvidia-datacenter",
+    "tsmc"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Ein Analyst hat das Kursziel für TSMC auf 700 Dollar angehoben, die Aktie ist gestiegen. TSMC fertigt alle Nvidia-GPUs.",
+   "wirkung": "Ein stärkeres TSMC-Umfeld spricht für eine stabile Fertigung und Lieferfähigkeit von Nvidia, was positiv wirkt. Der direkte Effekt auf den Nvidia-Kurs ist aber begrenzt, da es sich um eine Analystenmeinung zu TSMC handelt.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T06:45:11Z",
+   "reaktion": {
+    "start": 123.06,
+    "1h": 8.98,
+    "seit": 11.95
    }
   },
   {
@@ -32460,7 +32791,8 @@
    "reaktion": {
     "start": 29.97,
     "1h": 8.24,
-    "seit": 10.28
+    "seit": 10.28,
+    "1d": null
    }
   },
   {
@@ -32494,7 +32826,8 @@
    "reaktion": {
     "start": 326.57,
     "1h": 0.18,
-    "seit": 0.66
+    "seit": 0.66,
+    "1d": null
    }
   },
   {
@@ -32527,7 +32860,8 @@
    "reaktion": {
     "start": 29.97,
     "1h": 8.24,
-    "seit": 10.28
+    "seit": 10.28,
+    "1d": null
    }
   },
   {
@@ -32560,7 +32894,8 @@
    "reaktion": {
     "start": 10.42,
     "1h": 8.06,
-    "seit": 7.97
+    "seit": 7.97,
+    "1d": null
    }
   },
   {
@@ -32594,7 +32929,8 @@
    "reaktion": {
     "start": 8.69,
     "1h": 7.94,
-    "seit": 7.25
+    "seit": 7.25,
+    "1d": null
    }
   },
   {
