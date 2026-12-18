@@ -1,6 +1,324 @@
 {
- "stand": "2026-12-18T13:04:36Z",
+ "stand": "2026-12-18T13:18:59Z",
  "meldungen": [
+  {
+   "key": "8fdaec2efab15b:NBIS",
+   "ticker": "NBIS",
+   "titel": "CoreWeave fällt vorbörslich um 2,3 %: 676 Mio. $, 18 % des Q3-Umsatzes",
+   "titel_original": "CoreWeave Falls 2.3% Premarket: $676M, 18% of Its Q3 Sales",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTDZUX1QxUGVvMEM4VEZZa0pPZHFLY2Z1LTg5bjZqLWp6cXphWGNDdnBvTFVRNk0wNElIT3RUSm9yZ25BcHpMdlBCRnhER3NnVm1pbVRXb1RLdm55QTNQb0xWV3FPbjAxWDRZa3hMTkFTQjc4UzI5VldWSGRUVDBhUTF2UFR0d1Y3?oc=5",
+   "quelle": "FourWeekMBA",
+   "zeit": "2026-12-18T13:10:46Z",
+   "via": "coreweave",
+   "via_name": "CoreWeave",
+   "knoten": [
+    "coreweave",
+    "ki-boom",
+    "nebius-cloud"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Konkurrenz",
+   "zusammenfassung": "Die Aktie des GPU-Cloud-Konkurrenten CoreWeave gibt vorbörslich nach. Genannt werden Zahlen von 676 Mio. $, entsprechend 18 % des Q3-Umsatzes, wobei der genaue Hintergrund aus dem Titel nicht klar hervorgeht.",
+   "wirkung": "Schwäche bei CoreWeave kann auf den Sektor abfärben, da Nebius im selben Markt der KI-Cloud tätig ist. Der Effekt dürfte gering bleiben, sofern es sich um eine reine Sektorbewegung handelt; ein belastbares Signal für Nebius ist daraus nicht ableitbar.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -1.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T13:16:27Z",
+   "reaktion": {
+    "start": 102.34,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "cab59d2a454537:NBIS",
+   "ticker": "NBIS",
+   "titel": "Caspian-Raven-Spionagekampagne zielt auf Microsoft-365-Konten in Bangladesch",
+   "titel_original": "Caspian Raven Espionage Campaign Targets Microsoft 365 Accounts in Bangladesh",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9QNE1sLW03ekRwV1o2b1R5aXRIMzV2R0ViWXpNWkRETmo1MG5SbVZMQUVjbVlPWWMzNDRSTndiSFpZMTZKeWxtdTRlakg4dnNFN1dCaUZSVndVRm51RVFER1FZenZZclBzTlpnZjNGdXVadmQ4?oc=5",
+   "quelle": "International Business Times",
+   "zeit": "2026-12-18T13:10:27Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Recht",
+   "zusammenfassung": "Eine Spionagekampagne mit dem Namen Caspian Raven richtet sich gegen Microsoft-365-Konten in Bangladesch. Es handelt sich um eine regional begrenzte Sicherheitsmeldung.",
+   "wirkung": "Für den Kurs von Nebius ist die Meldung praktisch ohne Bedeutung, da Microsoft nur als Kunde betroffen ist und das Thema keine Vertragsfrage berührt. Ein Reputationsrisiko für Microsoft als Kunden besteht höchstens marginal.",
+   "sicherheit": 0.8,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T13:16:27Z",
+   "reaktion": {
+    "start": 102.34,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "bfff34e8005fbe:NVDA",
+   "ticker": "NVDA",
+   "titel": "Ist die SK-Hynix-Aktie ein Kauf? Analysten senken Kursziele, sehen aber trotz HBM-Risiken 2028 Potenzial",
+   "titel_original": "Is SK hynix Stock a Buy? Analysts Cut Targets but See Upside Despite 2028 HBM Risks",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5tZzQydUVybzlPN1ZJTk5iTkJyel9iYXpsdDRGUUhIRnJvZ1dWbTB0RXJ4aGp3dktGcmRpRDBIYU9BRGFrdGtzMHpMaVRBNlFYdDhMM1NuNURMZ2tkTlBuZHJnN1poOHFfcUZEOWZR?oc=5",
+   "quelle": "International Business Times",
+   "zeit": "2026-12-18T13:08:53Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "nvidia-datacenter",
+    "sk-hynix"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Analysten haben die Kursziele für SK Hynix gesenkt, sehen aber weiter Aufwärtspotenzial. Als Risiko werden HBM-Themen ab 2028 genannt.",
+   "wirkung": "SK Hynix ist HBM-Zulieferer von Nvidia, eine Abwärtsrevision beim Speicherlieferanten kann auf Lieferkette und Margen ausstrahlen. Da die Analysten aber weiter positiv bleiben, ist der direkte Effekt auf Nvidia begrenzt.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -1.0,
+    0.5
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T13:16:14Z",
+   "reaktion": {
+    "start": 137.77,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "d5b2e3acaa29f6:NVDA",
+   "ticker": "NVDA",
+   "titel": "Rund 40 Abgeordnete halten Nvidia-Aktien im Wert von bis zu 62 Millionen Dollar, während der Kongress das Unternehmen prüft",
+   "titel_original": "About 40 lawmakers hold up to $62 million in Nvidia stock as Congress probes the company",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQallsd25OYkZZczE4NHV5XzdQbnUtVUlyTTBhLTJZb1pIMVc5cENtYTFta0I3MFdjLThGMGpuSGJaSG1fbGJIRFJOLW1Dd0ZLUVZiOXRQZ290X0RpVmxIeE9vRzNqcDE5ZHI1RnF4R1lXTDJsVFNJbnJ3cVlSTXNwWkF3?oc=5",
+   "quelle": "Quartz",
+   "zeit": "2026-12-18T13:07:13Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "exportverbot"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Politik",
+   "zusammenfassung": "Etwa 40 US-Abgeordnete besitzen Nvidia-Aktien, während der Kongress das Unternehmen untersucht. Das Thema verbindet Aktienbesitz mit politischer Kontrolle.",
+   "wirkung": "Politischer Druck und mögliche Regulierung können Unsicherheit schaffen und Schlagzeilen erzeugen. Eine direkte Umsatzwirkung ist unwahrscheinlich, die Stimmung könnte aber kurzfristig belasten.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -2.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T13:16:14Z",
+   "reaktion": {
+    "start": 137.77,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "c340dea4e384af:IONQ",
+   "ticker": "IONQ",
+   "titel": "IBM entlässt 230 Beschäftigte in Costa Rica in einem 10-minütigen Anruf, Mitarbeiter berichten von Verlagerung nach Indien",
+   "titel_original": "IBM Lays Off 230 Costa Rica Workers in 10-Minute Call as Staff Report India Shift, Some With 15 Years' Service",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQ0pYRTdLRV9hVVNoMTIyNU1MN01HaDIxZ2lXb0dKbGJDN1VSM09PejdoYTJIa1B3aVlxYUhMWXltN0VhaUctaWd1S3ZzU09oZ3RVbVpvdkIzZDFSbE1ndkZTbE9GTHB4MVdKMTNtb2Q3ejhwV2x6SU5FUDhvc2R0NFpwZnFraU1oSW5feA?oc=5",
+   "quelle": "www.techtimes.co.uk",
+   "zeit": "2026-12-18T13:05:08Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Konkurrenz",
+   "zusammenfassung": "IBM hat in Costa Rica 230 Stellen gestrichen, teils bei langjährigen Mitarbeitern mit 15 Dienstjahren, offenbar mit Verlagerung der Arbeit nach Indien. Die Meldung betrifft IBM als Konkurrenten, nicht IonQ direkt.",
+   "wirkung": "Für IonQ ist das praktisch ohne direkte Wirkung auf den Kurs. Kostensenkungen bei IBM könnten allenfalls die Wettbewerbsdynamik im Quantencomputing-Umfeld leicht berühren, falls IBM dadurch Ressourcen umschichtet. Die Auswirkung ist sehr unsicher und dürfte gering bleiben.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T13:16:30Z",
+   "reaktion": {
+    "start": 33.05,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "c340dea4e384af:QBTS",
+   "ticker": "QBTS",
+   "titel": "IBM entlässt 230 Mitarbeiter in Costa Rica in einem 10-minütigen Anruf, Personal berichtet über Verlagerung nach Indien",
+   "titel_original": "IBM Lays Off 230 Costa Rica Workers in 10-Minute Call as Staff Report India Shift, Some With 15 Years' Service",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQ0pYRTdLRV9hVVNoMTIyNU1MN01HaDIxZ2lXb0dKbGJDN1VSM09PejdoYTJIa1B3aVlxYUhMWXltN0VhaUctaWd1S3ZzU09oZ3RVbVpvdkIzZDFSbE1ndkZTbE9GTHB4MVdKMTNtb2Q3ejhwV2x6SU5FUDhvc2R0NFpwZnFraU1oSW5feA?oc=5",
+   "quelle": "www.techtimes.co.uk",
+   "zeit": "2026-12-18T13:05:08Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Management",
+   "zusammenfassung": "IBM hat laut Bericht 230 Beschäftigte in Costa Rica entlassen, teils mit bis zu 15 Jahren Betriebszugehörigkeit. Mitarbeiter sprechen von einer Verlagerung der Arbeit nach Indien.",
+   "wirkung": "Für D-Wave hat die Meldung nur indirekte Bedeutung: IBM ist Konkurrent im Quantencomputing, aber Personalabbau in einem Servicebereich sagt wenig über die Quantensparte aus. Mögliche Kostensenkungen bei IBM könnten langfristig den Wettbewerb beeinflussen, eine direkte Kursreaktion bei QBTS ist unwahrscheinlich.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T13:16:32Z",
+   "reaktion": {
+    "start": 9.32,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "c340dea4e384af:RGTI",
+   "ticker": "RGTI",
+   "titel": "IBM entlässt 230 Beschäftigte in Costa Rica in einem 10-minütigen Anruf – Mitarbeiter berichten von Verlagerung nach Indien",
+   "titel_original": "IBM Lays Off 230 Costa Rica Workers in 10-Minute Call as Staff Report India Shift, Some With 15 Years' Service",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQ0pYRTdLRV9hVVNoMTIyNU1MN01HaDIxZ2lXb0dKbGJDN1VSM09PejdoYTJIa1B3aVlxYUhMWXltN0VhaUctaWd1S3ZzU09oZ3RVbVpvdkIzZDFSbE1ndkZTbE9GTHB4MVdKMTNtb2Q3ejhwV2x6SU5FUDhvc2R0NFpwZnFraU1oSW5feA?oc=5",
+   "quelle": "www.techtimes.co.uk",
+   "zeit": "2026-12-18T13:05:08Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "cdac",
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Konkurrenz",
+   "zusammenfassung": "IBM soll in Costa Rica 230 Mitarbeiter, teils mit 15 Jahren Betriebszugehörigkeit, in einem kurzen Telefonat entlassen haben. Beschäftigte berichten, dass Aufgaben nach Indien verlagert werden.",
+   "wirkung": "Die Meldung betrifft einen Konkurrenten im Quantencomputing-Umfeld nur indirekt, es geht um Personalabbau und Kostenverlagerung. Direkte Auswirkungen auf Rigetti sind nicht erkennbar; die Meldung ist eher Stimmungsrauschen. Eine mögliche Verbindung über Indien als Markt (Kunde C-DAC) ist rein spekulativ.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T13:16:36Z",
+   "reaktion": {
+    "start": 11.25,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "d49abe313a8af8:NBIS",
+   "ticker": "NBIS",
+   "titel": "Nebius-Aktie: CLT1-Genehmigungen erteilt, Cloudflare-Partnerschaft unterzeichnet, Rückgang von 1,7 % auf Tradegate",
+   "titel_original": "Nebius Stock: CLT1 Permits Cleared, Cloudflare Tie-Up Signed, and a 1.7% Pullback on Tradegate",
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQejJTWlBzeHUwRklWWHhmOVlHei1SVEg1Vk9VZV9KbXJGbnJhZEdlYmFvOTZHU0RPdnZ1WXlkdzE4a2pGZDNpT0Rvb081QlItclY3QXJ2UFNINEpTU3lBT1Q2anYzTGpJX09XZTFnRnhidzY0QVI0YXBlS19zNnYzY1I2VzdRREx2cGdWVjUtQnZMWGtUalJBMkJmUjhOZHBodTVvcjc3aUh1VGxVV1VmY2VCNkU0dGVrelNlenUxRHBGZnZlbjAxUWhaaEZjRjZsRWVpV2JQZ0hQZ1hmdG9HcFctVTFyX1lEXzROeXNodDMwcEFiMEVmRXk4V3VKRm8?oc=5",
+   "quelle": "AD HOC NEWS",
+   "zeit": "2026-12-18T13:04:08Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "ki-boom",
+    "nebius-cloud",
+    "rz-ausbau"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 3,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Auftrag",
+   "zusammenfassung": "Für den Rechenzentrumsstandort CLT1 wurden Genehmigungen erteilt und eine Partnerschaft mit Cloudflare unterzeichnet. Die Aktie verlor gleichzeitig 1,7 % auf Tradegate.",
+   "wirkung": "Die Genehmigungen sind ein wichtiger Schritt beim Rechenzentrums-Ausbau und schaffen Kapazität für künftiges Wachstum. Der Cloudflare-Vertrag ist positiv, dürfte aber kleiner ausfallen als die großen Kundenverträge; der kurzfristige Kursrückgang zeigt, dass die Nachricht nur begrenzt überzeugt.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -1.0,
+    3.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T13:16:27Z",
+   "reaktion": {
+    "start": 102.34,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "f4db1eef7b8435:NVDA",
+   "ticker": "NVDA",
+   "titel": "Sicherheitsscan von Microsoft löste großflächigen Azure-Ausfall aus",
+   "titel_original": "Microsoft Security Scan Triggered Major Azure Outage",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSThwVjE3RDd6VGFIRkY4c2ZyZjlrSVVXZ3lJbTNacDhJMVlsWVk2Vm11aGFsX3ZGbUFpVXJ0SkI1SDc0Mk1kLWtwUV9ZUG01UjhHdDNmMGhBYjBaX043N2FERlZyZXN4cUN3S1hTRkRvaEFmSnByM2k0d2p1Vnc5S05aYUNEdUZkLXfSAY8BQVVfeXFMTlFmeGNZeDd5ZmZVTGVfTW1GOVd4ZVZqeXBnVjRvNEJoZHRNUm0ydldwMmlPeHl3YmFrMVhXS3lmMzRoUkxDcG1FUHVUNDlPcERrQS1pQmExLVc3RWFpNkZUVm1YQ0w3eGh1RVBEOGZSNkZCNmRBRUYzaXlCNVc2Zk9HUm95enc4clVxWUtvUFU?oc=5",
+   "quelle": "SecurityWeek",
+   "zeit": "2026-12-18T12:53:57Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft",
+    "nvidia-datacenter"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "Ein Sicherheitsscan bei Microsoft hat einen größeren Ausfall der Cloud-Plattform Azure verursacht. Betroffen sind Kunden, die auf diese Infrastruktur setzen.",
+   "wirkung": "Ein Azure-Ausfall kann Microsoft kurzfristig Vertrauen und Umsatz kosten. Für Nvidia ist der Effekt indirekt, da Microsoft ein wichtiger GPU-Kunde ist, eine Verzögerung bei Rechenzentrumsausbauten wäre aber nur ein mögliches Szenario.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -1.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T13:16:14Z",
+   "reaktion": {
+    "start": 137.77,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "f4db1eef7b8435:NBIS",
+   "ticker": "NBIS",
+   "titel": "Sicherheitsscan von Microsoft löst massiven Azure-Ausfall aus",
+   "titel_original": "Microsoft Security Scan Triggered Major Azure Outage",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSThwVjE3RDd6VGFIRkY4c2ZyZjlrSVVXZ3lJbTNacDhJMVlsWVk2Vm11aGFsX3ZGbUFpVXJ0SkI1SDc0Mk1kLWtwUV9ZUG01UjhHdDNmMGhBYjBaX043N2FERlZyZXN4cUN3S1hTRkRvaEFmSnByM2k0d2p1Vnc5S05aYUNEdUZkLXfSAY8BQVVfeXFMTlFmeGNZeDd5ZmZVTGVfTW1GOVd4ZVZqeXBnVjRvNEJoZHRNUm0ydldwMmlPeHl3YmFrMVhXS3lmMzRoUkxDcG1FUHVUNDlPcERrQS1pQmExLVc3RWFpNkZUVm1YQ0w3eGh1RVBEOGZSNkZCNmRBRUYzaXlCNVc2Zk9HUm95enc4clVxWUtvUFU?oc=5",
+   "quelle": "SecurityWeek",
+   "zeit": "2026-12-18T12:53:57Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft",
+    "nebius-cloud"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Kunde",
+   "zusammenfassung": "Ein Sicherheitsscan bei Microsoft hat einen größeren Ausfall der Cloud-Plattform Azure ausgelöst. Details zur Dauer und zum Umfang sind dem Titel nach nicht bekannt.",
+   "wirkung": "Ein Ausfall bei Microsoft Azure kann Vertrauensfragen aufwerfen, betrifft Nebius aber nur indirekt, da Microsoft ein wichtiger Kunde ist. Sollte der Vorfall die Nachfrage nach Kapazität oder die Verlässlichkeit des Kundenverhältnisses berühren, wäre das relevant; kurzfristig ist der Effekt wahrscheinlich gering.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -1.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T13:16:27Z",
+   "reaktion": {
+    "start": 102.34,
+    "seit": 0.0
+   }
+  },
   {
    "key": "1c2c10cd4adee2:NVDA",
    "ticker": "NVDA",
@@ -94,6 +412,39 @@
    ],
    "methode": "ki",
    "gefunden": "2026-12-18T13:01:53Z",
+   "reaktion": {
+    "start": 137.77,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "65005b71feda67:NVDA",
+   "ticker": "NVDA",
+   "titel": "Erholungsrallye im Big-Tech-Ausverkauf: Welche Signale echte Böden anzeigen",
+   "titel_original": "Big Tech Relief Rallies Inside a Selloff Usually Go One of Two Ways",
+   "link": "https://247wallst.com/investing/2026/12/18/big-tech-relief-rallies-inside-a-selloff-usually-go-one-of-two-ways/?.tsrc=rss",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-18T12:48:47Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "broadcom",
+    "ki-boom",
+    "nvidia-datacenter"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Broadcom legte in einer Woche um 19 Prozent zu, Nvidia um 8 Prozent. Der Artikel analysiert, ob die Erholung ein echter Boden oder eine Falle ist.",
+   "wirkung": "Die Erholung zeigt, dass die Stimmung bei Halbleitertiteln kurzfristig gedreht hat. Ob sie nachhaltig ist, lässt sich aus der Meldung nicht ableiten, daher bleibt die Richtung unklar.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -2.0,
+    2.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T13:16:14Z",
    "reaktion": {
     "start": 137.77,
     "seit": 0.0
@@ -231,6 +582,37 @@
    }
   },
   {
+   "key": "837ff407a60f54:NBIS",
+   "ticker": "NBIS",
+   "titel": "Klassisches Outlook: Microsoft verlängert Support bis mindestens 2035",
+   "titel_original": "Klassisches Outlook: Microsoft verlängert den Support bis mindes­tens 2035",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbDEySHNPWXlEcEljNTFfeGJXNEdZaE55b2xBd1gtdEU5TGRabjlaNHR2TEhzOHI3ajJIZ2tNelNWTzIzTDVYUWhyMUZmMmNyTExhX05TUjRmdkN6bWs0MWU4d0t3LWZDX3JFaEwzaTNYUUxzUTBUcWVvY2pWaFdOTlpWaXhuN1p6Y2JyLWhEWjBrY3NQSVVYV1JEM1pvcEN6NThQMWJfaE1Ka0FIVlI5MEdMVlpmNFRxWWM0?oc=5",
+   "quelle": "ComputerBase",
+   "zeit": "2026-12-18T12:25:00Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "langfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "Microsoft verlängert den Support für das klassische Outlook bis mindestens 2035. Die Meldung betrifft ein Desktop-Produkt ohne direkten Bezug zu Cloud-Infrastruktur.",
+   "wirkung": "Für Nebius hat die Nachricht praktisch keine Bedeutung, da es um Software für Endanwender geht und nicht um GPU-Miete oder Rechenzentren. Eine Auswirkung auf den Kurs ist nicht erkennbar.",
+   "sicherheit": 0.9,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T13:16:27Z",
+   "reaktion": {
+    "start": 102.34,
+    "seit": 0.0
+   }
+  },
+  {
    "key": "aac32b2d574046:NVDA",
    "ticker": "NVDA",
    "titel": "Dow Jones Futures: Techs fallen nach Micron-Zahlen, nachdem Nvidia-getriebene Rally; Palantir unter fünf KI-Käufen",
@@ -358,7 +740,8 @@
    "gefunden": "2026-12-18T12:32:34Z",
    "reaktion": {
     "start": 33.05,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -391,7 +774,8 @@
    "gefunden": "2026-12-18T12:32:31Z",
    "reaktion": {
     "start": 102.34,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -422,7 +806,8 @@
    "gefunden": "2026-12-18T12:46:08Z",
    "reaktion": {
     "start": 328.73,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -454,7 +839,8 @@
    "gefunden": "2026-12-18T12:16:13Z",
    "reaktion": {
     "start": 137.77,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -487,7 +873,8 @@
    "gefunden": "2026-12-18T12:32:27Z",
    "reaktion": {
     "start": 137.77,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -518,7 +905,8 @@
    "gefunden": "2026-12-18T12:16:13Z",
    "reaktion": {
     "start": 137.77,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -785,6 +1173,41 @@
     "start": 137.77,
     "seit": 0.0,
     "1h": null
+   }
+  },
+  {
+   "key": "f6b9b7871ea6c1:NBIS",
+   "ticker": "NBIS",
+   "titel": "CoreWeave stützt den KI-Boom. Was, wenn es zusammenbricht?",
+   "titel_original": "CoreWeave Is Propping Up the A.I. Boom. What if It Collapses?",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5iTFBTVUVtYy1XYm4tSHg2ODE2bVg2X3NkMEg2cUhBbTB2WFNUUUljOXBVdy04QVY3TXZXSHFuQ0V2Tkt1dm1QcWdJcVU3RnQ3ZjRMMTFldk5LRXdzcTRKLWk1TVg5S1dxNDVub1J3ckF1SjFx?oc=5",
+   "quelle": "The New York Times",
+   "zeit": "2026-12-18T11:54:01Z",
+   "via": "coreweave",
+   "via_name": "CoreWeave",
+   "knoten": [
+    "coreweave",
+    "finanzierung",
+    "ki-boom",
+    "nebius-cloud"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Ein Meinungsartikel der New York Times thematisiert die Abhängigkeit des KI-Booms von CoreWeave und die Folgen eines möglichen Zusammenbruchs des Unternehmens. Es handelt sich um eine Analyse und keine neue Unternehmensnachricht.",
+   "wirkung": "Der Artikel verstärkt die Debatte über Risiken bei GPU-Cloud-Anbietern, die auch Nebius betrifft. Kursrelevant wird das vor allem, wenn sich die Sorgen um Finanzierung und Schulden im Sektor verdichten; als reine Analyse hat er begrenzte unmittelbare Wirkung.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -1.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T13:16:27Z",
+   "reaktion": {
+    "start": 102.34,
+    "1h": null,
+    "seit": 0.0
    }
   },
   {
@@ -1829,6 +2252,40 @@
    ],
    "methode": "ki",
    "gefunden": "2026-12-18T12:46:19Z",
+   "reaktion": {
+    "start": 137.77,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "f83bb4c65f070f:NVDA",
+   "ticker": "NVDA",
+   "titel": "Nvidia-Skandal sorgt für offenen Streit in der US-Regierung",
+   "titel_original": "Nvidia-Skandal sorgt für offenen Streit in US-Regierung",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZWpJNVZEQWV5NEhLYlZYOVhjUVlJd0N1VjhBMXhDXy00NmZ6VTNLQTFrUnQwR19hbFVGaEJEWURDWWZtbGRqS2RYUWJYeXRuSkkxYVlVU0Q4cjd1cm5tOXBLSnJvdmNUdUtBNlRsT3Q0SG1lLW10VDhnX1JBMlcwMHY4VjdJdTR1MWxEaUxYd194b0lnckVaRGdpX25RNzEyV25YcmlB?oc=5",
+   "quelle": "derStandard.de",
+   "zeit": "2026-12-18T10:49:00Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "china",
+    "exportverbot",
+    "nvidia-datacenter"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Politik",
+   "zusammenfassung": "Ein Skandal um Nvidia führt zu einem offenen Streit innerhalb der US-Regierung. Details zum Skandal liefert die Meldung nur am Rand.",
+   "wirkung": "Politische Auseinandersetzungen um Nvidia können die Chance auf strengere Exportregeln erhöhen, die China-Geschäft und Kursstimmung belasten. Die Unsicherheit ist hoch, da der Ausgang offen ist.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -4.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T13:16:14Z",
    "reaktion": {
     "start": 137.77,
     "1h": null,
@@ -30143,7 +30600,8 @@
    "reaktion": {
     "start": 326.57,
     "seit": 0.66,
-    "1h": 0.18
+    "1h": 0.18,
+    "1d": null
    }
   },
   {
@@ -30176,7 +30634,8 @@
    "reaktion": {
     "start": 326.57,
     "1h": 0.18,
-    "seit": 0.66
+    "seit": 0.66,
+    "1d": null
    }
   },
   {
@@ -30209,7 +30668,8 @@
    "reaktion": {
     "start": 123.28,
     "seit": 11.75,
-    "1h": 8.43
+    "1h": 8.43,
+    "1d": null
    }
   },
   {
@@ -30242,7 +30702,8 @@
    "reaktion": {
     "start": 93.4,
     "seit": 9.57,
-    "1h": 10.63
+    "1h": 10.63,
+    "1d": null
    }
   },
   {
@@ -30276,7 +30737,8 @@
    "reaktion": {
     "start": 93.4,
     "seit": 9.57,
-    "1h": 10.63
+    "1h": 10.63,
+    "1d": null
    }
   },
   {
@@ -30309,7 +30771,8 @@
    "reaktion": {
     "start": 326.49,
     "1h": -0.01,
-    "seit": 0.69
+    "seit": 0.69,
+    "1d": null
    }
   },
   {
@@ -30343,7 +30806,8 @@
    "reaktion": {
     "start": 123.06,
     "1h": 8.98,
-    "seit": 11.95
+    "seit": 11.95,
+    "1d": null
    }
   },
   {
@@ -30375,7 +30839,8 @@
    "reaktion": {
     "start": 123.28,
     "seit": 11.75,
-    "1h": 8.43
+    "1h": 8.43,
+    "1d": null
    }
   },
   {
@@ -30407,7 +30872,8 @@
    "reaktion": {
     "start": 93.4,
     "seit": 9.57,
-    "1h": 10.63
+    "1h": 10.63,
+    "1d": null
    }
   },
   {
@@ -30442,7 +30908,8 @@
    "reaktion": {
     "start": 93.4,
     "seit": 9.57,
-    "1h": 10.63
+    "1h": 10.63,
+    "1d": null
    }
   },
   {
@@ -30475,7 +30942,8 @@
    "reaktion": {
     "start": 123.28,
     "seit": 11.75,
-    "1h": 8.43
+    "1h": 8.43,
+    "1d": null
    }
   },
   {
@@ -30508,7 +30976,8 @@
    "reaktion": {
     "start": 93.4,
     "seit": 9.57,
-    "1h": 10.63
+    "1h": 10.63,
+    "1d": null
    }
   },
   {
@@ -30541,7 +31010,8 @@
    "reaktion": {
     "start": 326.57,
     "seit": 0.66,
-    "1h": 0.18
+    "1h": 0.18,
+    "1d": null
    }
   },
   {
@@ -30573,7 +31043,8 @@
    "reaktion": {
     "start": 326.57,
     "seit": 0.66,
-    "1h": 0.18
+    "1h": 0.18,
+    "1d": null
    }
   },
   {
@@ -30606,7 +31077,8 @@
    "reaktion": {
     "start": 123.06,
     "1h": 8.98,
-    "seit": 11.95
+    "seit": 11.95,
+    "1d": null
    }
   },
   {
@@ -30640,7 +31112,8 @@
    "reaktion": {
     "start": 29.97,
     "seit": 10.28,
-    "1h": 8.24
+    "1h": 8.24,
+    "1d": null
    }
   },
   {
@@ -30674,7 +31147,8 @@
    "reaktion": {
     "start": 326.57,
     "1h": 0.18,
-    "seit": 0.66
+    "seit": 0.66,
+    "1d": null
    }
   },
   {
@@ -30707,7 +31181,8 @@
    "reaktion": {
     "start": 123.28,
     "seit": 11.75,
-    "1h": 8.43
+    "1h": 8.43,
+    "1d": null
    }
   },
   {
@@ -30740,7 +31215,8 @@
    "reaktion": {
     "start": 93.4,
     "seit": 9.57,
-    "1h": 10.63
+    "1h": 10.63,
+    "1d": null
    }
   },
   {
@@ -30773,7 +31249,8 @@
    "reaktion": {
     "start": 123.28,
     "seit": 11.75,
-    "1h": 8.43
+    "1h": 8.43,
+    "1d": null
    }
   },
   {
@@ -45598,6 +46075,40 @@
     "seit": 7.25,
     "1h": 7.94,
     "1d": null
+   }
+  },
+  {
+   "key": "14b71a98ddc011:NBIS",
+   "ticker": "NBIS",
+   "titel": "CoreWeave (CRWV) Termine der Quartalszahlen, Call-Zusammenfassung und Berichte",
+   "titel_original": "CoreWeave (CRWV) Earnings Dates, Call Summary & Reports",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB1LUlDQ2Qyby1HUzhwZFBlMFBja3VFNlU1Q0Q2eW1WbG5PLWRJYUNiaWdPczlkLVVQa0VSblVyU3hacUNCbnlBcW5FX1N5clE0Q3F6VFJnaXM?oc=5",
+   "quelle": "TipRanks",
+   "zeit": "2026-12-16T21:00:00Z",
+   "via": "coreweave",
+   "via_name": "CoreWeave",
+   "knoten": [
+    "coreweave",
+    "nebius-cloud"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Zahlen",
+   "zusammenfassung": "Die Meldung bündelt Termine und Zusammenfassungen der Quartalszahlen von CoreWeave. Eine neue inhaltliche Aussage geht daraus nicht hervor.",
+   "wirkung": "Quartalszahlen von CoreWeave sind ein Stimmungsindikator für den GPU-Cloud-Sektor und können Nebius indirekt bewegen. Da hier nur ein Terminüberblick vorliegt, ist die Kursrelevanz für den Moment gering.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T13:16:27Z",
+   "reaktion": {
+    "start": 93.38,
+    "1h": 11.06,
+    "1d": 9.6,
+    "seit": 9.6
    }
   },
   {
