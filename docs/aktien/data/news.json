@@ -1,6 +1,259 @@
 {
- "stand": "2026-12-18T14:05:18Z",
+ "stand": "2026-12-18T14:20:09Z",
  "meldungen": [
+  {
+   "key": "ded96aca10853c:NBIS",
+   "ticker": "NBIS",
+   "titel": "Oppenheimer sieht 218% Kurspotenzial bei CoreWeave-Aktie",
+   "titel_original": "Oppenheimer Sees 218% Upside for CoreWeave Stock",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZG1PZ1l4TnEyNEVlYXhHTmJfeXVLMjFiNXdkc1JYUjlxbjMxY05ORVdsd2taNHFjWERGVk5lOWV4UThrTnBBSmQxTlBQVjd6Mmx1eTJsb05XWHdaNXprQkRJZUd2WXh0UElDa0o4MDdMMVNNbzVMRkxWWnYzV1JPT1ZSeDFLMmhYODBDbEw1WQ?oc=5",
+   "quelle": "GuruFocus",
+   "zeit": "2026-12-18T14:11:52Z",
+   "via": "coreweave",
+   "via_name": "CoreWeave",
+   "knoten": [
+    "coreweave",
+    "nebius-cloud"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Die Investmentbank Oppenheimer sieht laut GuruFocus ein sehr hohes Kurspotenzial bei CoreWeave, dem direkten Wettbewerber von Nebius im KI-Cloud-Geschäft.",
+   "wirkung": "Eine optimistische Analystenstimme zum Konkurrenten kann den Sektor insgesamt stützen, da Anleger KI-Cloud-Werte oft gemeinsam bewerten. Für Nebius selbst ist der Effekt indirekt und wahrscheinlich gering; Kursziele einzelner Analysten sind mit Unsicherheit behaftet.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T14:17:38Z",
+   "reaktion": {
+    "start": 102.34,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "4f747742e753e7:NVDA",
+   "ticker": "NVDA",
+   "titel": "Citi senkt Kursziel für Microsoft auf 650 $, sieht trotz kurzfristiger KI-Sorgen Aufwärtspotenzial bis 2027",
+   "titel_original": "Citi Trims Microsoft Price Target to $650, Still Sees 2027 Upside Despite Near-Term AI Worries",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0tYTdRY2hBZ2hvUmdsRlpPQlZyY1BEdHY5YlZET2ZKbUZiRzJ5UkZ5dTdBa0Fsc0lhSURpczZYU2VZbndhRG1SRWRTVlREaHBERkV4R3VYU0ZwblZacnJJTlFBN2NfSVYwcU5EaG1XdHViZnhaU3c?oc=5",
+   "quelle": "BigGo Finance",
+   "zeit": "2026-12-18T14:05:00Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft",
+    "nvidia-datacenter"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Citi hat das Kursziel für Microsoft gesenkt, hält die Aktie aber mit Blick auf 2027 für aussichtsreich. Die Meldung betrifft Nvidia nur indirekt, da Microsoft ein großer Kunde für GPUs ist.",
+   "wirkung": "Eine Kurszielsenkung bei einem großen Kunden kann die Erwartungen an KI-Investitionen leicht dämpfen. Da Citi langfristig weiter positiv bleibt, dürfte der Effekt auf Nvidia gering und kurzlebig sein.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -0.5,
+    0.3
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T14:17:26Z",
+   "reaktion": {
+    "start": 137.77,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "4f747742e753e7:NBIS",
+   "ticker": "NBIS",
+   "titel": "Citi senkt Kursziel für Microsoft auf 650 $, sieht 2027 weiter Potenzial trotz kurzfristiger KI-Sorgen",
+   "titel_original": "Citi Trims Microsoft Price Target to $650, Still Sees 2027 Upside Despite Near-Term AI Worries",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0tYTdRY2hBZ2hvUmdsRlpPQlZyY1BEdHY5YlZET2ZKbUZiRzJ5UkZ5dTdBa0Fsc0lhSURpczZYU2VZbndhRG1SRWRTVlREaHBERkV4R3VYU0ZwblZacnJJTlFBN2NfSVYwcU5EaG1XdHViZnhaU3c?oc=5",
+   "quelle": "BigGo Finance",
+   "zeit": "2026-12-18T14:05:00Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "ki-boom",
+    "microsoft",
+    "nebius-cloud"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Citi hat das Kursziel für Microsoft gesenkt, bleibt aber für 2027 optimistisch. Kurzfristige Sorgen rund um KI werden als Grund für die Anpassung genannt.",
+   "wirkung": "Microsoft ist ein wichtiger Kunde von Nebius mit einem großen Rechenzentrumsvertrag. Kurzfristige Zweifel an den KI-Ausgaben von Microsoft könnten die Nachfrage-Erwartung leicht dämpfen, die langfristige Einschätzung bleibt aber positiv. Die Auswirkung auf Nebius ist eher gering.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -1.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T14:17:38Z",
+   "reaktion": {
+    "start": 102.34,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "786426e6301f8f:AAPL",
+   "ticker": "AAPL",
+   "titel": "DZP und SSW beraten bei Joint Venture von ElectroMobility Poland mit Foxconn",
+   "titel_original": "DZP and SSW Advise on ElectroMobility Poland’s Joint Venture with Foxconn",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQWhIY2tfUWxFb1poV2tPUGdzR0FkMmRxbTQzbTlTTFZmZThQWjFpWlI4U25ZT1B3N2M2eFk3eVl3eXpjbFA0VHN4d2lIZE9pNUNkZVlmWXNMTkl3eFRNWktsenJjZE0zaFNGek16UmVGWjdlcXpuVXl0ZkszdWtEVTJlM0FPeWQxNWt2SzVQUDI3SVVaYmt5N25nczBPOFFVOFNtWmVTQi1tV0ZmOHQ2UUdkVmtQcjVMVHc?oc=5",
+   "quelle": "CEE Legal Matters",
+   "zeit": "2026-12-18T14:04:18Z",
+   "via": "foxconn",
+   "via_name": "Foxconn",
+   "knoten": [
+    "foxconn"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "langfristig",
+   "kategorie": "Management",
+   "zusammenfassung": "Die Anwaltskanzleien DZP und SSW haben das Joint Venture zwischen ElectroMobility Poland und Foxconn rechtlich begleitet. Es geht um Elektromobilität in Polen, nicht um Apple-Produkte.",
+   "wirkung": "Das Joint Venture hat für den Apple-Kurs kaum direkte Bedeutung, da es sich um ein Elektromobilitätsprojekt handelt. Foxconn ist als iPhone-Montagepartner wichtig, eine Ausweitung auf andere Geschäftsfelder beeinflusst die Apple-Lieferkette aber nicht spürbar.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T14:17:15Z",
+   "reaktion": {
+    "start": 328.73,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "3a22ce4486e3f0:NBIS",
+   "ticker": "NBIS",
+   "titel": "Klassisches Outlook: Microsoft verlängert Support bis mindestens 2035",
+   "titel_original": "Klassisches Outlook: Microsoft verlängert Support bis mindestens 2035",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOck5lMktCOFUtWUZhVjYtcVRjZVM0N0pPU015S0kxYUhtSXdlWVRBM2VTN19pamRyb3M3d2hCZzFSOGRDTlNMYzVZSTJDNHVTbDcybV9xalhPaThhS1EyLVk4MG94Wmw5VGxLRkd3SXBQTnFCQndCYXFoTHZMdFdCSm10LUo4R2xBcFY4ZlkwLWotSkdYLWtIMmRDSnE?oc=5",
+   "quelle": "BornCity",
+   "zeit": "2026-12-18T14:04:07Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "langfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "Microsoft verlängert den Support für ein klassisches Office-Produkt bis mindestens 2035. Es handelt sich um eine Produktpflege-Meldung ohne direkten KI- oder Cloud-Bezug.",
+   "wirkung": "Die Meldung hat keinen erkennbaren Einfluss auf das Geschäft von Nebius. Sie betrifft Microsofts Softwarekunden, nicht den Bedarf an GPU-Rechenleistung.",
+   "sicherheit": 0.8,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T14:17:38Z",
+   "reaktion": {
+    "start": 102.34,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "5de1ef98dd4667:NBIS",
+   "ticker": "NBIS",
+   "titel": "Value-Aktien für 2027, die JPMorgan mag: Microsoft, Broadcom, CVS und weitere",
+   "titel_original": "Value Stocks to buy in 2027 that JPMorgan likes: Microsoft, Broadcom, CVS and more",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPckF1Vk1OcnhFeVBZRTNOOUdWLTJRcXlhRzNSNzBRRUNHTm9Jb3BSZC0zUFNUYVlBUHZ3b291d2lNSHZIR3FwQzNGcjJBamotdFZveVAxenJOZE9HbUVGNmx1RnE0dW4yQXo3OVVReXJJdnRXeWV6NW9VeHVFXzJCamQ2cHNYaVpnV2NSWnMwLUZDcHBJeG9tSTlSR3R6cHJKYnN1WHNRWktKa2FXZEtaM1FhekR3UQ?oc=5",
+   "quelle": "Invezz",
+   "zeit": "2026-12-18T14:03:33Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Ein Artikel nennt Aktien, die JPMorgan für 2027 favorisiert, darunter Microsoft. Es handelt sich um eine allgemeine Auswahlliste.",
+   "wirkung": "Eine allgemeine Empfehlungsliste hat für Nebius kaum Relevanz. Microsoft wird nur als eine Aktie unter vielen genannt.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T14:17:38Z",
+   "reaktion": {
+    "start": 102.34,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "2007c7d2d304e5:AAPL",
+   "ticker": "AAPL",
+   "titel": "Untergewichtung in Apple (AAPL) bremst, da Aktie auf starke Nachfrage hin steigt",
+   "titel_original": "Underweight Position in Apple (AAPL) Detracts as Stock Rallies on Strong Demand",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORERiS3hMVXBUdVBXWlE3aXcxenhGRWJ3V3ozODJITER5UmQxdUxzMlVhZDNfQjhqcks2aDgxTXVLc25pS0pWQ0lJamw5NURYaVJ0UXYtVmNxVmRfR2tMVkpKWmljd1RWRTNjUWhsN0h3aGFEN2xmMGpQTHY3aTFRbzgzUVF4R1BtR2ZWWmlyZ1VGYlE5N205Rm1zVkFuR1NITjY5NF82ZnM?oc=5",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-18T14:03:26Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "apple-services",
+    "iphone"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Ein Fonds mit Untergewichtung in Apple verzeichnet Verluste, weil die Aktie auf starke Nachfrage hin steigt. Der Artikel betrifft die Positionierung eines Investors, nicht ein neues Unternehmensereignis.",
+   "wirkung": "Die Meldung zeigt, dass die Nachfrage nach Apple-Produkten zuletzt als stark wahrgenommen wird, was positiv gewertet werden kann. Sie ist aber eine Momentaufnahme zur Kursentwicklung, die bereits eingepreist sein dürfte, und liefert keinen neuen Fundamentalimpuls.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T14:17:15Z",
+   "reaktion": {
+    "start": 328.73,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "dceaf24423f94b:NBIS",
+   "ticker": "NBIS",
+   "titel": "Bill Ackman hat eine klare Botschaft an Microsoft-Aktionäre",
+   "titel_original": "Bill Ackman has a bold message for Microsoft stock investors",
+   "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQX284c1paOEtXMUp2TU9YMk5WdmlWaVBDdm03Z0xYMEN4QWU4RzdQUTVmQWh3dzVuQ2NBcVJlb3JUNmdkbFNoSDFrUnQ4SUhLaFRtdnJ1OTVpbmZKeGpQdEpZRjJWZHZCdk92c1RUaG9WclRoTzZLTE51dzRtREZ4T2VuRkNua1lWUmVJbFV5Qm9ZVDdmWGtmS0o4RTRNdGtUeVdLRmFEYm1kUU5KS0pOd2M4M3hpZG05ejFwWlFSREMxaUNfNExibXhvUWQ1eGVZU3RtT1R3cTFKUGt3SC1lMHBfMFAtWDAxc1pENkxXV2NuV21BSHp4OS1PWDByOHFQZ0U4MGtEZTUycG1vTjJLOWJST3loTUZDM0FnWml5dk9XLUJKeldIRjVoa2Zhdw?oc=5",
+   "quelle": "GuruFocus",
+   "zeit": "2026-12-18T14:02:16Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Management",
+   "zusammenfassung": "Investor Bill Ackman äußert sich laut GuruFocus öffentlich zu Microsoft, ohne dass ein konkretes neues Ereignis genannt wird.",
+   "wirkung": "Meinungsäußerungen eines bekannten Investors über Microsoft haben für Nebius nur sehr geringen direkten Einfluss.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T14:17:38Z",
+   "reaktion": {
+    "start": 102.34,
+    "seit": 0.0
+   }
+  },
   {
    "key": "411fd143f11084:NBIS",
    "ticker": "NBIS",
@@ -130,6 +383,103 @@
    }
   },
   {
+   "key": "c78db9b630544d:NVDA",
+   "ticker": "NVDA",
+   "titel": "Cathie Wood gibt Nvidia-Anlegern ein Warnsignal",
+   "titel_original": "Cathie Wood sends wake-up call to Nvidia stock investors",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-sends-wake-call-134925253.html?.tsrc=rss",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-18T13:49:25Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "amd",
+    "nvidia-datacenter"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Cathie Wood verkauft seit drei Tagen Nvidia-Aktien, was Anleger verunsichert. Ein Konkurrenz-Wettbewerb habe zudem die Lage verändert.",
+   "wirkung": "Verkäufe bekannter Investoren können kurzfristig Druck auf den Kurs ausüben, besonders nach einem starken Anstieg. Die tatsächlichen Zahlen werden als weniger beunruhigend beschrieben, daher ist der Effekt wahrscheinlich begrenzt.",
+   "sicherheit": 0.55,
+   "erwartung": [
+    -2.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T14:17:26Z",
+   "reaktion": {
+    "start": 137.77,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "a18a15cf33cb1f:AAPL",
+   "ticker": "AAPL",
+   "titel": "TSMC-Aktie steigt, da Goldman das Kursziel auf 700 USD anhebt",
+   "titel_original": "TSMC Stock Gains as Goldman Raises Price Target to $700",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOY3RwOXhhc01RQlpwVjdlblZXNHZ6RllDbXlhN3V6eHk1RjJhZWUzaWpKNUVteXByWXppSHZrcVNNR3dUWEtadGZlM2FsUDZzNVlOTmpkRG9NV3g1R0EtemNxWnNpbnRWUEwyVHFjU2lOcGI4ZEtpTTF0bXVTNGxmX3loenJiejJvVFlfTzdwNTVacG51WWpMeWRpQlRDYWxONUM0b3gzSDRXUFR0bzNta0pJejI?oc=5",
+   "quelle": "TradingView",
+   "zeit": "2026-12-18T13:49:09Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "iphone",
+    "mac",
+    "tsmc"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Goldman Sachs hat das Kursziel für TSMC auf 700 US-Dollar angehoben, woraufhin die TSMC-Aktie zulegte. TSMC fertigt alle A- und M-Chips von Apple.",
+   "wirkung": "Als alleiniger Chipfertiger für Apple-Prozessoren ist eine positive Einschätzung von TSMC indirekt gut für die Apple-Lieferkette und signalisiert Vertrauen in die Halbleiternachfrage. Die Wirkung auf den Apple-Kurs ist aber gering und hängt von der weiteren Entwicklung der Analystenerwartungen ab.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T14:17:15Z",
+   "reaktion": {
+    "start": 328.73,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "a18a15cf33cb1f:NVDA",
+   "ticker": "NVDA",
+   "titel": "TSMC-Aktie legt zu, nachdem Goldman das Kursziel auf 700 $ angehoben hat",
+   "titel_original": "TSMC Stock Gains as Goldman Raises Price Target to $700",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOY3RwOXhhc01RQlpwVjdlblZXNHZ6RllDbXlhN3V6eHk1RjJhZWUzaWpKNUVteXByWXppSHZrcVNNR3dUWEtadGZlM2FsUDZzNVlOTmpkRG9NV3g1R0EtemNxWnNpbnRWUEwyVHFjU2lOcGI4ZEtpTTF0bXVTNGxmX3loenJiejJvVFlfTzdwNTVacG51WWpMeWRpQlRDYWxONUM0b3gzSDRXUFR0bzNta0pJejI?oc=5",
+   "quelle": "TradingView",
+   "zeit": "2026-12-18T13:49:09Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "nvidia-datacenter",
+    "tsmc"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Goldman Sachs hat das Kursziel für TSMC angehoben, was die Aktie steigen ließ. TSMC fertigt alle Nvidia-GPUs.",
+   "wirkung": "Eine positive Einschätzung des Fertigungspartners spricht für stabile Lieferfähigkeit und starke Nachfrage nach Chips. Das kann die Stimmung für Nvidia leicht stützen, direkte Kursfolgen sind aber begrenzt.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T14:17:26Z",
+   "reaktion": {
+    "start": 137.77,
+    "seit": 0.0
+   }
+  },
+  {
    "key": "5901eb2758d69c:NBIS",
    "ticker": "NBIS",
    "titel": "SpaceX, IonQ und CoreWeave unter den meistgehandelten US-Werten: Wo Spekulanten vor 15:30 Uhr wetten",
@@ -222,6 +572,71 @@
    "gefunden": "2026-12-18T14:02:35Z",
    "reaktion": {
     "start": 137.77,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "3e31cad963a775:NVDA",
+   "ticker": "NVDA",
+   "titel": "Nvidia stieg am Donnerstag um 12 %. Die Hälfte der früheren Kursgewinne ist wieder verpufft",
+   "titel_original": "Nvidia Jumped 12% Thursday. Half Its Past Jumps Faded",
+   "link": "https://www.trefis.com/stock/nvda/articles/636161/nvidia-stock-jumped-12-thursday-8-of-its-last-16-big-jumps-were-gone-within-a-month/2026-12-18?.tsrc=rss",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-18T13:46:33Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "china",
+    "exportverbot",
+    "nvidia-datacenter"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Die Nvidia-Aktie legte am Donnerstag stark zu, doch etwa die Hälfte früherer Sprünge ging wieder verloren. Parallel gab es eine Meldung über ein Verbot chinesischer Autos im US-Kongress.",
+   "wirkung": "Starke Tagesbewegungen mit teilweisem Rückgang deuten auf hohe Volatilität und Unsicherheit hin. Die Meldung zu chinesischen Autos betrifft Nvidia nur mittelbar; eine Verschärfung der China-Handelsbeziehungen könnte aber das Chipgeschäft belasten.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -3.0,
+    2.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T14:17:26Z",
+   "reaktion": {
+    "start": 137.77,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "73ef1883364bef:IONQ",
+   "ticker": "IONQ",
+   "titel": "IonQ-Aktie steht vor einem wichtigen Wachstumstest bis 2027",
+   "titel_original": "IonQ Stock Faces Major Growth Test Heading Into 2027",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPOTdiLWZCZFNCMk4xMzZsWnhXR3FPUV9WOFhmbFl0Z000ZXlqUFp2VlRYODhDS2FQOHBTVjRYckN1YV9ybkhuM0dlLXd0OWN5bXZzZkhRbnk5M3hLWDVFOWNuZi00TWxBVXZXRWtiYTBhNUlhUTREbVd2dFhnTnBLMlVlWnRoSG5zTWllMjBXMnh3M2g0bmxMQjRfMWZFc2hLdXZILWRRcW95Y0tCcDNWdUhB?oc=5",
+   "quelle": "TradingView",
+   "zeit": "2026-12-18T13:45:20Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "ionen-fallen",
+    "quanten-thema"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Prognose",
+   "zusammenfassung": "Ein TradingView-Beitrag beschreibt, dass IonQ vor einem wesentlichen Wachstumstest bis 2027 steht. Der Text selbst liefert keine konkreten Zahlen oder neuen Fakten.",
+   "wirkung": "Die Meldung ist allgemein gehalten und enthält keine neue Information zu Umsatz, Auftragslage oder Finanzierung. Ein Einfluss auf den Kurs ist kurzfristig kaum zu erwarten; der Wachstumstest verweist auf die hohen Erwartungen rund um das Quanten-Thema und die Umsetzungsrisiken. Die Einschätzung bleibt unsicher.",
+   "sicherheit": 0.4,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T14:17:41Z",
+   "reaktion": {
+    "start": 33.05,
     "seit": 0.0
    }
   },
@@ -514,6 +929,40 @@
    "gefunden": "2026-12-18T13:31:29Z",
    "reaktion": {
     "start": 328.73,
+    "seit": 0.0,
+    "1h": null
+   }
+  },
+  {
+   "key": "80c01afe64ef89:NBIS",
+   "ticker": "NBIS",
+   "titel": "Salesforce-CEO Marc Benioff richtet eine Botschaft an Microsofts Brad Smith und andere, die Bremsen bei KI fordern",
+   "titel_original": "Salesforce CEO Marc Benioff has a message for Microsoft's Brad Smith and others calling for brakes on AI:",
+   "link": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxNMEdDRTA4elItLVBTenhDYmdHZ1VDaHBKb2t5TUxabE96SmlZUHFVTi1tbHFvQ0JsTVZhZFU5MjNmTGZVWm1SQ1hMU1k1TU9fYzZTMEtMckpWa2VqdGNnWG8yU092Vm45MUhCTmQtSEtlYXNOOUVMY3dqZ0wxOWhQdDFTODlnUmphZG9YMXpxR2xNOTZsRG9hZTEtU0FKU2RvblVvNUVFWDJfZzVCcFBjQXlLYUtoTzhhWHJPSTRHUDFyV1B2QXFERllJa280Yjg0amc0UzBqb25YWlpUc3huYkdSa3JRajZUWVBjNTZVRE93VFRZNS1ubHRnSHg4R1h2Z3pMVG8tZ05ETERrNXVxMm1vSHVYNUdmaC1jZkdKSGFhWHpHRGFfV0M4V2lwYV9ycjNEOTNYcGpicE1hZHhkWTZWc9IByAJBVV95cUxQSlAybkk1TW5oVHF0NU5xVUlMUUJ1aF91Y1ljM2JwcHhPczZRRVBZUzFoVHJOM2NyU0FMbnRZUzFBZVl6YmgybFp3T2tBdmg3c0lYcjJPdGh4QXM0U3NuZ3pjVERpWjFEdjcyRzJSMTBHS1dEa0JoYXFlT3RsU210Nm1DTDdQUk5hU0ZKdTRxS2gtR0I1QmswUGM2NHlKRDlwYWtzVjVoZzZPWTYwd2FiV1paV1ZnVHN1eS1RY3ZqVzctTTFXMTEyVjlFMGQtcGg4ZnpZXzBReHRqRG1ZNjN0Q0htN05jMHFZZGNqVl9JVzVVODlWdDEyQVQxb0FmeGZaVmY4MUptOXEtZFdhaGFzdXc4ckw3aFBKa0hPSGowb1NPUzhNX0VnWUtBLWpyUDRpR3gtS0tHSkI0Tzd4eXBOemtjVkhUVlNv?oc=5",
+   "quelle": "The Times of India",
+   "zeit": "2026-12-18T13:17:00Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "ki-boom",
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Politik",
+   "zusammenfassung": "Salesforce-Chef Benioff äußert sich zur Forderung nach stärkerer KI-Regulierung, unter anderem von Microsoft-Präsident Brad Smith. Es handelt sich um eine politische Debatte ohne konkrete Entscheidung.",
+   "wirkung": "Eine Debatte über KI-Regulierung kann langfristig das Wachstum von KI-Investitionen dämpfen und damit indirekt Nebius betreffen. Konkrete Auswirkungen sind derzeit nicht absehbar.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T14:17:38Z",
+   "reaktion": {
+    "start": 102.34,
+    "1h": null,
     "seit": 0.0
    }
   },
@@ -545,7 +994,8 @@
    "gefunden": "2026-12-18T13:31:41Z",
    "reaktion": {
     "start": 137.77,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -579,7 +1029,8 @@
    "gefunden": "2026-12-18T13:31:41Z",
    "reaktion": {
     "start": 137.77,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -612,7 +1063,8 @@
    "gefunden": "2026-12-18T13:31:29Z",
    "reaktion": {
     "start": 328.73,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -645,7 +1097,8 @@
    "gefunden": "2026-12-18T13:47:16Z",
    "reaktion": {
     "start": 137.77,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -677,7 +1130,8 @@
    "gefunden": "2026-12-18T13:47:23Z",
    "reaktion": {
     "start": 102.34,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -710,7 +1164,8 @@
    "gefunden": "2026-12-18T13:16:27Z",
    "reaktion": {
     "start": 102.34,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -741,6 +1196,39 @@
    "gefunden": "2026-12-18T13:16:27Z",
    "reaktion": {
     "start": 102.34,
+    "seit": 0.0,
+    "1h": null
+   }
+  },
+  {
+   "key": "c8541acba72dc9:NBIS",
+   "ticker": "NBIS",
+   "titel": "REG - Leverage Shares PLC LS 3X LONG NEBIUS $ LS 3X NBIS ETP £ - Einladung zur vertagten Versammlung - 3x Nebius",
+   "titel_original": "REG - Leverage Shares PLC LS 3X LONG NEBIUS $ LS 3X NBIS ETP £ - Notice of Adjourned Meeting - 3x Nebius",
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPRFdtaEIwZENPQXgtRlJIX2lmREJnRTE2NzVpLXlqQ1N4Y3NJc2xMTks1V19tcFZTQV9ubHhwU0NkMmNwcE1Zc0U5QkEybHVWTUxtV3pfSHRhTk52WlVoLUVPSF82YncyelpFQzlia0REM1BDNDdrNzNPbC1ROGJ3bEpIazVhYjgyQjdhb3pCZWl0dk5QVTlLWTBOaXBBZThQdTViU1Y4X1lRQnRFV1ZjLWZGcnpDaDFBRU9KQThCYzg3czdqUzJwZDF5SFVZVnNVTTlSNGo1UlpkeTFweVU4WEoyVV9tWmVKX3ppVnh5d280WnczMHJzeTh3d1dibmM?oc=5",
+   "quelle": "TradingView",
+   "zeit": "2026-12-18T13:09:04Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "nebius-cloud"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Kapital",
+   "zusammenfassung": "Der Emittent eines dreifach gehebelten Nebius-Zertifikats lädt zu einer vertagten Gesellschafterversammlung ein. Es handelt sich um eine formale Mitteilung ohne Inhalt zum Unternehmen Nebius.",
+   "wirkung": "Die Mitteilung betrifft ein Finanzprodukt eines Dritten und hat keinen direkten Einfluss auf den Kurs von Nebius.",
+   "sicherheit": 0.9,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T14:17:38Z",
+   "reaktion": {
+    "start": 102.34,
+    "1h": null,
     "seit": 0.0
    }
   },
@@ -773,7 +1261,8 @@
    "gefunden": "2026-12-18T13:16:14Z",
    "reaktion": {
     "start": 137.77,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -805,7 +1294,8 @@
    "gefunden": "2026-12-18T13:31:51Z",
    "reaktion": {
     "start": 102.34,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -836,7 +1326,8 @@
    "gefunden": "2026-12-18T13:16:14Z",
    "reaktion": {
     "start": 137.77,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -1902,6 +2393,70 @@
     "start": 137.77,
     "seit": 0.0,
     "1h": null
+   }
+  },
+  {
+   "key": "38d1a16a9896b4:QBTS",
+   "ticker": "QBTS",
+   "titel": "IBM-Entlassungen: 230 Beschäftigte in Costa Rica entlassen",
+   "titel_original": "IBM layoffs: 230 employees sacked in Costa Rica",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSFJxOWVoWXk0U25ON0lxVVdZVkRtTGhmMjYwT0M3NkxZQ19QdXF0RFM2c2Vtdk9lczN5Umt2ZC1zdGJ5MWhtc0RXbmY5ekxMVUhxQ29kS21BQ0t5dmNlb0J5QzNCbnJGeWNhSlFKbE1oMHFnVlhpLXc4Qmhkcy1RQm5LaHpOVlRiOHQ2aWluNWRYS3RO?oc=5",
+   "quelle": "Indiablooms",
+   "zeit": "2026-12-18T11:55:05Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Konkurrenz",
+   "zusammenfassung": "IBM entlässt laut Indiablooms 230 Mitarbeiter in Costa Rica. Die Meldung ist kurz und enthält kaum Details zu Hintergrund oder Umfang im Gesamtkonzern.",
+   "wirkung": "IBM ist ein Konkurrent im Quantencomputing, aber Stellenabbau in einer Niederlassung hat für D-Wave kaum direkten Einfluss. Möglich wäre eine indirekte Lesart als Kostendruck oder Umbau bei einem Wettbewerber, was aber rein spekulativ ist. Der Kurs dürfte kaum reagieren.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T14:17:44Z",
+   "reaktion": {
+    "start": 9.32,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "38d1a16a9896b4:RGTI",
+   "ticker": "RGTI",
+   "titel": "IBM streicht 230 Stellen in Costa Rica",
+   "titel_original": "IBM layoffs: 230 employees sacked in Costa Rica",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSFJxOWVoWXk0U25ON0lxVVdZVkRtTGhmMjYwT0M3NkxZQ19QdXF0RFM2c2Vtdk9lczN5Umt2ZC1zdGJ5MWhtc0RXbmY5ekxMVUhxQ29kS21BQ0t5dmNlb0J5QzNCbnJGeWNhSlFKbE1oMHFnVlhpLXc4Qmhkcy1RQm5LaHpOVlRiOHQ2aWluNWRYS3RO?oc=5",
+   "quelle": "Indiablooms",
+   "zeit": "2026-12-18T11:55:05Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Konkurrenz",
+   "zusammenfassung": "IBM entlässt laut Bericht 230 Beschäftigte in Costa Rica. Die Meldung betrifft einen Konkurrenten im Quantencomputing-Umfeld nur indirekt.",
+   "wirkung": "Der Stellenabbau bei IBM hat für Rigetti voraussichtlich kaum direkte Auswirkungen, da es sich um eine kleine Restrukturierung handelt. Mögliche Signalwirkung auf die Investitionsbereitschaft im Sektor ist unsicher und dürfte gering bleiben.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T14:17:45Z",
+   "reaktion": {
+    "start": 11.25,
+    "1h": null,
+    "seit": 0.0
    }
   },
   {
@@ -29384,7 +29939,8 @@
    "reaktion": {
     "start": 326.49,
     "seit": 0.69,
-    "1h": 0.23
+    "1h": 0.23,
+    "1d": null
    }
   },
   {
@@ -29418,7 +29974,8 @@
    "reaktion": {
     "start": 123.06,
     "seit": 11.95,
-    "1h": 7.99
+    "1h": 7.99,
+    "1d": null
    }
   },
   {
@@ -29453,7 +30010,8 @@
    "reaktion": {
     "start": 123.06,
     "seit": 11.95,
-    "1h": 7.99
+    "1h": 7.99,
+    "1d": null
    }
   },
   {
@@ -29488,7 +30046,8 @@
    "reaktion": {
     "start": 93.38,
     "seit": 9.6,
-    "1h": 9.62
+    "1h": 9.62,
+    "1d": null
    }
   },
   {
@@ -29520,7 +30079,8 @@
    "reaktion": {
     "start": 123.06,
     "seit": 11.95,
-    "1h": 7.99
+    "1h": 7.99,
+    "1d": null
    }
   },
   {
@@ -29553,7 +30113,8 @@
    "reaktion": {
     "start": 123.06,
     "seit": 11.95,
-    "1h": 7.99
+    "1h": 7.99,
+    "1d": null
    }
   },
   {
@@ -29585,7 +30146,8 @@
    "reaktion": {
     "start": 123.28,
     "seit": 11.75,
-    "1h": 7.84
+    "1h": 7.84,
+    "1d": null
    }
   },
   {
@@ -29619,7 +30181,8 @@
    "reaktion": {
     "start": 123.28,
     "seit": 11.75,
-    "1h": 7.84
+    "1h": 7.84,
+    "1d": null
    }
   },
   {
@@ -29652,7 +30215,8 @@
    "reaktion": {
     "start": 123.28,
     "seit": 11.75,
-    "1h": 8.71
+    "1h": 8.71,
+    "1d": null
    }
   },
   {
@@ -29685,7 +30249,8 @@
    "reaktion": {
     "start": 123.06,
     "1h": 8.91,
-    "seit": 11.95
+    "seit": 11.95,
+    "1d": null
    }
   },
   {
@@ -29718,7 +30283,8 @@
    "reaktion": {
     "start": 123.06,
     "1h": 8.91,
-    "seit": 11.95
+    "seit": 11.95,
+    "1d": null
    }
   },
   {
@@ -29753,7 +30319,8 @@
    "reaktion": {
     "start": 123.28,
     "seit": 11.75,
-    "1h": 8.71
+    "1h": 8.71,
+    "1d": null
    }
   },
   {
@@ -29788,7 +30355,8 @@
    "reaktion": {
     "start": 123.28,
     "seit": 11.75,
-    "1h": 8.71
+    "1h": 8.71,
+    "1d": null
    }
   },
   {
@@ -29821,7 +30389,8 @@
    "reaktion": {
     "start": 93.38,
     "seit": 9.6,
-    "1h": 9.93
+    "1h": 9.93,
+    "1d": null
    }
   },
   {
@@ -29855,7 +30424,8 @@
    "reaktion": {
     "start": 123.06,
     "1h": 8.91,
-    "seit": 11.95
+    "seit": 11.95,
+    "1d": null
    }
   },
   {
