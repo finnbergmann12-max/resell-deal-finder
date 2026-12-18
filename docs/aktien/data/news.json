@@ -1,6 +1,40 @@
 {
- "stand": "2026-12-18T02:47:06Z",
+ "stand": "2026-12-18T03:01:49Z",
  "meldungen": [
+  {
+   "key": "c2c615c628b0ce:NVDA",
+   "ticker": "NVDA",
+   "titel": "Chinesische Big-Tech-Konzerne wollen langfristige Speicherverträge mit Samsung und SK Hynix kürzen, da DRAM-Spotpreise fallen",
+   "titel_original": "Chinese Big Tech Moves to Cut Long-Term Memory Contracts with Samsung, SK Hynix as DRAM Spot Prices Plunge",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1RaE1CUWZVeDBYdmtKTjZOUE50NnI4SXJhTUw3ZDdnbTBIY0FxLVQzLW5iUXJhMEk2S3ZzcHJBUjZfUFJ3VG1nOW0tT09JNUNLSG1TRVNIczhzZVNmNlZtZ1pmNGhWOGlCUkRQbVZ0dDdULWptYlE?oc=5",
+   "quelle": "BigGo Finance",
+   "zeit": "2026-12-18T02:35:00Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "china",
+    "nvidia-datacenter",
+    "samsung",
+    "sk-hynix"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "Chinesische Großkunden wollen laufende Langfristverträge für DRAM-Speicher bei Samsung und SK Hynix reduzieren, während die Spotpreise für DRAM deutlich nachgeben.",
+   "wirkung": "Für SK Hynix, den HBM-Lieferanten von Nvidia, kann das auf sinkende Preisspielräume und geringere Planungssicherheit hindeuten. Für Nvidia ist der Effekt indirekt: Fallende Speicherpreise können die Kosten senken, eine Abschwächung der Nachfrage aus China wäre aber negativ. Die Auswirkung auf den Nvidia-Kurs dürfte gering bleiben.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -1.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T02:59:27Z",
+   "reaktion": {
+    "start": 137.77,
+    "seit": 0.0
+   }
+  },
   {
    "key": "72aab0caec8aca:NVDA",
    "ticker": "NVDA",
@@ -289,7 +323,8 @@
    "gefunden": "2026-12-18T02:13:59Z",
    "reaktion": {
     "start": 137.77,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -24019,6 +24054,38 @@
    }
   },
   {
+   "key": "9317e9865f403c:NVDA",
+   "ticker": "NVDA",
+   "titel": "SK Hynix: Noch keine Entscheidung über ein Chipwerk in Japan",
+   "titel_original": "SKHY: SK hynix says no decision yet on a Japan chip plant",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPOVRzMnRxQk1CRFZnVWowWVJscmpHNzU0X19iYk1XWnVsazBJUnFtRHlRVFhBY3lPR2ZELUg0WFpEeXlCZG5BNl9saWJmLU5ldUhubkdpMFdLMnUtdHFwLXlOWGM0ckV2NWZPTDR1bHI5YlFOanVZMU5KeGoxR0FTM096MA?oc=5",
+   "quelle": "Quantisnow",
+   "zeit": "2026-12-17T11:34:16Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "sk-hynix"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Produktion",
+   "zusammenfassung": "SK Hynix hat laut Bericht noch keine Entscheidung zum Bau eines Chipwerks in Japan getroffen.",
+   "wirkung": "Eine offene Standortfrage ohne unmittelbare Folgen. Für Nvidia ergibt sich daraus kein klarer Kurseinfluss, allenfalls langfristig über die HBM-Kapazität.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T02:59:27Z",
+   "reaktion": {
+    "start": 123.06,
+    "1h": 8.98,
+    "seit": 11.95
+   }
+  },
+  {
    "key": "297eac1a879b07:QBTS",
    "ticker": "QBTS",
    "titel": "IBM entlässt 230 Mitarbeiter in Costa Rica bei kurzer Morgenbesprechung",
@@ -24048,6 +24115,105 @@
     "start": 8.69,
     "seit": 7.25,
     "1h": 7.94
+   }
+  },
+  {
+   "key": "ccee201441319a:NVDA",
+   "ticker": "NVDA",
+   "titel": "Chipwerte steigen vor der Anhörung von Lutnick zu Nvidia",
+   "titel_original": "Chip stocks rally ahead of Lutnick's Nvidia grilling",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUmxjQWNDazBJSEhvVVRXbTBueHM2WVV5b2M4V0lubzcxTUFJc010b0VMbTZ4c0tpQTFHNWctd2NwRWxaQm9SejhZTl9MZlgwV0dkYWxuZndMb2M4Vzg4MDlPdW9udnpCUEY3dmJ0VVRKTUNFeUVGTC13OV8xVXM5dnc4RS1seDjSAYwBQVVfeXFMTXdNNDU5MTJLTWZYX19RTGMxek5RVmlKM1JJQUlWQWtnc2I2NXdlVVE2SE9DMnZlRDJ5QXludkhiaUQxR0xVOWw5dzJCQTBOSzVkcFJKQ19aVlBxMEluRjRvREktUXdMdHlnOXM0cXlXUktOUmtwYzhaTHh5N3c1ZGo2d005bjktR2VHZE4?oc=5",
+   "quelle": "CNBC",
+   "zeit": "2026-12-17T11:30:09Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "china",
+    "exportverbot",
+    "nvidia-datacenter"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Politik",
+   "zusammenfassung": "Chipaktien haben vor einer Anhörung von US-Handelsminister Lutnick zu Nvidia zugelegt. Es geht vermutlich um Exportfragen.",
+   "wirkung": "Die Anhörung kann Hinweise auf Exportregeln für Nvidia-Chips nach China liefern. Das Ergebnis ist offen, daher ist die Richtung unklar und das Kursrisiko kurzfristig erhöht.",
+   "sicherheit": 0.55,
+   "erwartung": [
+    -3.0,
+    3.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T02:59:27Z",
+   "reaktion": {
+    "start": 123.06,
+    "1h": 8.98,
+    "seit": 11.95
+   }
+  },
+  {
+   "key": "ecb696a64e7994:NVDA",
+   "ticker": "NVDA",
+   "titel": "TSMC-Aktie: Startet jetzt die große Aufholjagd?",
+   "titel_original": "TSMC-Aktie: Startet jetzt die große Aufholjagd?",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5QZ2ZtY0MxOU84Z3kxMi1jdnVBeVFuRFVxMUZUcGtpWmhCM0ZXMjhFektncElFSVcyRWVzX19vUTF6OVBpT2pJM0NmT1FURXpPdmt3a2YyVk00VEprSUhtRXpjZVU4Y0NwWHpoOEhKd1RmQWlIRE54RE5yTHNmUQ?oc=5",
+   "quelle": "sharedeals.de",
+   "zeit": "2026-12-17T11:29:34Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "tsmc"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Ein Artikel spekuliert über eine mögliche Erholung der TSMC-Aktie.",
+   "wirkung": "Meinungsbeitrag ohne neue Fakten. Für Nvidia als Kunde von TSMC gibt es daraus keinen belastbaren Kurseinfluss.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T02:59:27Z",
+   "reaktion": {
+    "start": 123.06,
+    "1h": 8.98,
+    "seit": 11.95
+   }
+  },
+  {
+   "key": "74a5080d5cdaec:NVDA",
+   "ticker": "NVDA",
+   "titel": "TSMC-Aktie: Drittes US-Werk in Texas geplant",
+   "titel_original": "TSMC Aktie: Drittes US-Werk in Texas geplant",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNcDNuY0pvaUhXRUt3VmZfT1ZzOTRleDJvaUljZ0xNVTFWSHhTQWNNOU9wNC1jZXBLMDlFMTdWeEsyWE9sTzF1eGZpLXhNSlhJTVVOZW5teXhDVV9IUkR3b1dlM0d4VWYyRElxYkc1ZmdhRkFJQV9RaF9HbGhRZUpwRUNJOA?oc=5",
+   "quelle": "Finanztrends",
+   "zeit": "2026-12-17T11:29:10Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "nvidia-datacenter",
+    "tsmc"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "langfristig",
+   "kategorie": "Produktion",
+   "zusammenfassung": "TSMC plant laut Bericht ein drittes Werk in den USA in Texas.",
+   "wirkung": "Ausbau der US-Fertigung kann die Abhängigkeit von Taiwan verringern und die Lieferrisiken für Nvidia langfristig senken. Der kurzfristige Kurseinfluss auf Nvidia dürfte gering sein.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T02:59:27Z",
+   "reaktion": {
+    "start": 123.06,
+    "1h": 8.98,
+    "seit": 11.95
    }
   },
   {
@@ -29927,7 +30093,8 @@
    "reaktion": {
     "start": 93.38,
     "1h": 11.06,
-    "seit": 9.6
+    "seit": 9.6,
+    "1d": null
    }
   },
   {
@@ -29961,7 +30128,8 @@
    "reaktion": {
     "start": 326.49,
     "1h": -0.01,
-    "seit": 0.69
+    "seit": 0.69,
+    "1d": null
    }
   },
   {
