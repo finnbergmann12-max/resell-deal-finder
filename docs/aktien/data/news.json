@@ -1,6 +1,171 @@
 {
- "stand": "2026-12-18T10:34:18Z",
+ "stand": "2026-12-18T10:48:32Z",
  "meldungen": [
+  {
+   "key": "b1ac792c81209b:NVDA",
+   "ticker": "NVDA",
+   "titel": "SK Hynix unter Druck: Enttäuschende Micron-Prognose und Ende des Rückkaufprogramms belasten",
+   "titel_original": "SK hynix unter Druck: Enttäuschende Micron-Prognose und Ende des Rückkaufprogramms belasten",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNT3loZTJCUE54TkFtT0lEdjg5S3FFb0haMHFaNXFUYVlFSFNwcks0eHJPUmRXUXRnZlFiWFR1S2JqR2lJcFpxQ2FuQ0p2TFN5T0d2cDJKZTMwTHJpY3cwbkFkQTN3MExaUW1ma1hsbXZtRE53LVJqRVBLVHA4cjZWUjhYSkxPMXdILW9iZUc0amxyblBvX1VnYzUxSURNc2RiXzFuMFI4UWtQUVBMUEttMk5JOEQxNDg4Z0tsQ3hSMncxcnJERmJWaHlkcy13N0F1aFU4aEhyU3QxbHRGUHNxRXNMNFY?oc=5",
+   "quelle": "Investing.com Deutsch",
+   "zeit": "2026-12-18T10:36:00Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "ki-boom",
+    "micron",
+    "nvidia-datacenter",
+    "sk-hynix"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Zulieferer",
+   "zusammenfassung": "SK Hynix fällt, nachdem Micron eine enttäuschende Prognose abgegeben hat und ein Aktienrückkaufprogramm endet.",
+   "wirkung": "Eine schwache Micron-Prognose deutet auf eine mögliche Abkühlung der HBM-Nachfrage hin, was Nvidias Datacenter-Geschäft als wichtigen Abnehmer betreffen könnte. Das Ende des Rückkaufs ist für Nvidia direkt unerheblich. Die Auswirkung auf Nvidia bleibt unsicher und dürfte eher begrenzt sein.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -1.5,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T10:46:02Z",
+   "reaktion": {
+    "start": 137.77,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "1547f06f3fa9b9:NVDA",
+   "ticker": "NVDA",
+   "titel": "Micron-Umsatz steigt, aber Aktie fällt … Was ist mit Samsung und SK Hynix?",
+   "titel_original": "Micron's Sales Surge, But Shares Drop… What About Samsung and SK Hynix?",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE83YVhZRWkydk13NlN6elRMdFpBaHFJcjdhbExfUzhWb0pzSkJ0N0I3U1lhakVwZ0tiWEpsc0huWk5yVmVnTG01OG92aHVxaHpSRkR5aVFPV0lMdFdsbnVYLWlqWTFEUmF2TXZ3b0ZB0gFmQVVfeXFMUENlRnVlMVB4WWVqb3lQd1ZvM2tOZG1Ba2h0dkpvUUYtbkJjbzBNcEw5NkN6elNLZl90WHU2cXpBUkZTeVdzWnlCVDVXeEl3NjQ0T05TSmx2NzJzR0NNQ3Z3cEdIbGR3?oc=5",
+   "quelle": "SBS 뉴스",
+   "zeit": "2026-12-18T10:32:56Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "micron",
+    "nvidia-datacenter",
+    "samsung",
+    "sk-hynix"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Zulieferer",
+   "zusammenfassung": "Micron meldet steigende Umsätze, die Aktie fällt trotzdem; die Meldung wirft die Frage nach den Folgen für Samsung und SK Hynix auf.",
+   "wirkung": "Steigende Speicherumsätze sprechen für eine weiterhin starke HBM-Nachfrage, was Nvidia tendenziell stützt. Der Kursrückgang trotz guter Zahlen zeigt aber, dass die Erwartungen hoch sind. Die Wirkung auf Nvidia ist gering und unsicher.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -0.5,
+    0.5
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T10:46:02Z",
+   "reaktion": {
+    "start": 137.77,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "1870b13db29b58:NVDA",
+   "ticker": "NVDA",
+   "titel": "Intels 14A-Produktion laut Bericht \"intakt\" für 2028, Ausbeuten verbessern sich, TSMC hat keinen \"Grund\", als Backup einzuspringen",
+   "titel_original": "Intel's 14A Production Progress 'Intact' for 2028 as Yields Improve, TSMC Has No 'Reason' to Act as Backu",
+   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOLU9Ga0QzcUJNM1p2LTViVUxVOXM3RjVSV1VUdGdFbllMbDA5OEI5NE1sQnBfSmY4Mmdpc0tFRVJKWktuLUJTMzZ2X1haVFFaN1pmU1h6bnZUcEkwRXlOUktuM283Qng5c1UzRzNtcUZzdDJrSFFRdEl1T0IwM3BlQ0MxM2VhdXZ0TGpHMDA2Wk9IcWMzb0JjYld2UUV2SHpmYjhsLUpQc2Z4dkplYVd5emExSmJBUWdsZlNNbl9vdkFBTXNMeWNyNzEzZktyVEF0OGhhTWk0Z3ViUG5fQmhOaTR2YXYycl9na2F2TjNhR2dVS3RZQmxuem9sQWQ4Q01Fb3JORHVsZkJXZFU?oc=5",
+   "quelle": "Benzinga",
+   "zeit": "2026-12-18T10:29:39Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "intel",
+    "nvidia-datacenter",
+    "tsmc"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Konkurrenz",
+   "zusammenfassung": "Intel meldet Fortschritte bei seinem 14A-Fertigungsprozess für 2028; der Bericht sieht daher keinen Bedarf für TSMC als Ausweichlösung.",
+   "wirkung": "Ein erstarkender Intel-Foundry-Prozess könnte mittelfristig die Abhängigkeit von TSMC verringern und damit die Verhandlungsposition der Fertigungsseite stärken. Für Nvidia wäre das eine langfristige Option, kurzfristig ändert sich wenig. Die Relevanz ist unsicher.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -0.5,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T10:46:02Z",
+   "reaktion": {
+    "start": 137.77,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "c70ccf7651b55a:NVDA",
+   "ticker": "NVDA",
+   "titel": "Nvidia hat seit Oktober 2,8 Billionen Dollar an Wert verloren. Was 10.000 Dollar heute bis 2029 wert sein könnten.",
+   "titel_original": "Nvidia Has Lost $2.8 Trillion in Value Since October. Here's What $10,000 Invested Now Could Be Worth by 2029.",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPX1ZPT1NILXRTVFRDRmZNUnpwSHVDV0pSVGluejBlZFctQmV2b0lDSWhBLUl3b2RqUjNKX1hVeldWaU9CT3NxYVoxamloemxWTW1DX1BOdzBkYXhVNFlhQVhIS1BBQUoydml4UnNnbUdTRkRtaktnSXFWVGJ6TTRrN1JtUm1kQmpTLWpaaUtnM0hqWHM?oc=5",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-18T10:26:02Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "nvidia-datacenter"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Ein Meinungsartikel stellt den Kursrückgang der Nvidia-Aktie seit Oktober dar und spekuliert über zukünftige Renditen.",
+   "wirkung": "Der Artikel beschreibt einen bereits eingetretenen Kursverlust und enthält keine neue Unternehmensinformation. Er kann die Stimmung der Anleger beeinflussen, ohne den Kurs fundamental zu verändern.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -1.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T10:46:02Z",
+   "reaktion": {
+    "start": 137.77,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "f358c8e1e59c90:NBIS",
+   "ticker": "NBIS",
+   "titel": "Nebius Aktie: Herabstufung auf \"neutral\"! Drohen weitere Verzögerungen beim KI-Ausbau?",
+   "titel_original": "Nebius Aktie: Herabstufung auf \"neutral\"! Drohen weitere Verzögerungen beim KI-Ausbau?",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZ05Hbjk0VHhyOGlpU3pURkxEbzhfNTdhLXgwTHRxYkVYa2NpdzZkTk9oQ0ktVWRDNHVHTUNDUmFfeFEwWWVXdS1Ob3ZWV0VUemdVM0VJZHVKc0pqOHJJaHdjNWdpS2M0QU9UZHptQmVvWWI1QUdFOFVFTmVLTHducVRtZXFSak9mZzI4SFNrT3gxWnVjRW1fSGlXbHBDWmctZUgxNnJDekZlZw?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-18T10:25:59Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "ki-boom",
+    "nebius-cloud",
+    "rz-ausbau"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Eine Analystenstufe wurde für Nebius auf neutral herabgestuft, verbunden mit der Frage, ob sich der KI-Ausbau verzögert. Die Nachricht betrifft die Aktie direkt.",
+   "wirkung": "Eine Herabstufung kann kurzfristig Verkaufsdruck erzeugen, besonders wenn Verzögerungen beim Rechenzentrumsausbau drohen. Ob die Sorge begründet ist, bleibt unklar, und die Kursreaktion hängt davon ab, wie viel davon bereits eingepreist ist.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -6.0,
+    -1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T10:46:07Z",
+   "reaktion": {
+    "start": 102.34,
+    "seit": 0.0
+   }
+  },
   {
    "key": "be602059d1d075:AAPL",
    "ticker": "AAPL",
@@ -29,6 +194,39 @@
    ],
    "methode": "ki",
    "gefunden": "2026-12-18T10:31:26Z",
+   "reaktion": {
+    "start": 328.73,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "8631f67e356f03:AAPL",
+   "ticker": "AAPL",
+   "titel": "Foxconn-Tochter entlässt Mitarbeiter wegen Diebstahls von Nvidia-KI-Chips im Wert von 600.000 US-Dollar, die nach China geschmuggelt wurden",
+   "titel_original": "Foxconn subsidiary fires workers over theft of $600,000 in Nvidia AI chips that were smuggled into China",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNa1VEUmo2dnMtcVpXNGItVF9xUkY0aDFXYy1JRF9fcTRXaTNOUVMyNlR1dkFrUm9fVkNBMW9FeDJ5akVwcl9hOVpFSzlyTVFzdUtzbU9YU2VUTHFfekZDLVd6MWxUOEVzTEpGVnVVNXhsVG9mVnJHaHY3cy1NVHlfaEZRaUVsSW9YLXY5eDRnUDZTZk9FU0pPOUdEb1hZeVpP?oc=5",
+   "quelle": "TechSpot",
+   "zeit": "2026-12-18T10:17:00Z",
+   "via": "foxconn",
+   "via_name": "Foxconn",
+   "knoten": [
+    "china",
+    "foxconn",
+    "zoelle"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "Eine Tochtergesellschaft von Foxconn hat Mitarbeiter entlassen, die KI-Chips von Nvidia im Wert von rund 600.000 US-Dollar entwendet haben sollen. Die Chips sollen illegal nach China gebracht worden sein.",
+   "wirkung": "Der Vorfall bringt Foxconn in ein Compliance- und Reputationsproblem und könnte die Kontrollen in der Lieferkette in den Fokus rücken. Da Foxconn iPhones montiert und viel in China tätig ist, könnte das Sorgen über Exportkontrollen und Handelsspannungen verstärken. Die direkte Auswirkung auf Apple dürfte aber gering sein.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -0.5,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T10:45:50Z",
    "reaktion": {
     "start": 328.73,
     "seit": 0.0
@@ -229,6 +427,37 @@
    }
   },
   {
+   "key": "eb8cb275938e38:NVDA",
+   "ticker": "NVDA",
+   "titel": "Michael Burry nennt Nvidia \"einen antizyklischen Value-Titel\". Er hat seine letzten Puts gegen Calls getauscht",
+   "titel_original": "Michael Burry Calls Nvidia “a Contrarian Value Play.” He Just Swapped His Last Puts for Calls",
+   "link": "https://www.tikr.com/blog/michael-burry-calls-nvidia-a-contrarian-value-play-he-just-swapped-his-last-puts-for-calls?ref=yahoofinance&tlnk=yf-261218-8mqxphq7&.tsrc=rss",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-18T10:10:44Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "nvidia-datacenter"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Investor Michael Burry hat seine Nvidia-Put-Optionen durch langfristige Call-Optionen ersetzt und bezeichnet die Aktie als antizyklischen Value-Titel; die Aktie stieg daraufhin um 11 Prozent.",
+   "wirkung": "Die Positionierung eines bekannten Investors kann kurzfristig Kaufinteresse auslösen und die Stimmung stützen. Der Effekt ist jedoch meist vorübergehend und nicht fundamental begründet.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -2.0,
+    3.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T10:46:02Z",
+   "reaktion": {
+    "start": 137.77,
+    "seit": 0.0
+   }
+  },
+  {
    "key": "d0e2faeb30e71a:NBIS",
    "ticker": "NBIS",
    "titel": "Nebius-Aktie: 9 % Erholung, 4,3 Mrd. $ Finanzierungslinie und der Cloudflare-Faktor",
@@ -324,7 +553,8 @@
    "gefunden": "2026-12-18T10:01:01Z",
    "reaktion": {
     "start": 137.77,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -356,7 +586,8 @@
    "gefunden": "2026-12-18T10:01:01Z",
    "reaktion": {
     "start": 137.77,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -388,7 +619,8 @@
    "gefunden": "2026-12-18T10:15:56Z",
    "reaktion": {
     "start": 137.77,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -421,7 +653,8 @@
    "gefunden": "2026-12-18T09:45:48Z",
    "reaktion": {
     "start": 137.77,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -521,6 +754,40 @@
     "start": 102.34,
     "seit": 0.0,
     "1h": null
+   }
+  },
+  {
+   "key": "586dd524aac563:NVDA",
+   "ticker": "NVDA",
+   "titel": "Jason Katz reagiert auf Nvidia-Aktie im Zusammenhang mit Lutnick-Aussage: Mehrere Faktoren spielen hier eine Rolle",
+   "titel_original": "Watch Jason Katz reacts to Nvidia stock amid Lutnick testimony: There's a few things at play here - FBN",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVl8ybWZUOUlqTHdtWlMxMy1TOGdubHJSM1R3N3ZHVFNKYnZIYmo4R2tWQWdpYjJGNElSa1BiSGc3OE56dXJTYmRwOTlwdEprMUc5d1lfcHNIRUhhcWQ2bjRXc2ZLX2ZOM01sVm83TnRnV2tPQ2YyTzdUQWFKMkk1WEFNSzdvczM3R01ZRUI4S0prVDNocFNhZVBRX3lvd0ZhRll1RmJIazBvbDdJaHdNN2o2bEJWdjJlejBKLUV2Tkk3dGpmVzJCSS15Q3VxcTg1?oc=5",
+   "quelle": "FOX One",
+   "zeit": "2026-12-18T09:19:45Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "china",
+    "exportverbot",
+    "nvidia-datacenter"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Politik",
+   "zusammenfassung": "Ein Kommentar zu Nvidia-Kursbewegungen im Zusammenhang mit einer Aussage von Handelsminister Lutnick, deren genauer Inhalt aus der Meldung nicht hervorgeht.",
+   "wirkung": "Falls die Aussage Exportregeln oder China betrifft, könnte das relevant sein. Ohne Details bleibt die Einschätzung unsicher, die Wirkung dürfte aber eher kurzfristig und begrenzt sein.",
+   "sicherheit": 0.4,
+   "erwartung": [
+    -1.5,
+    1.5
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T10:46:02Z",
+   "reaktion": {
+    "start": 137.77,
+    "1h": null,
+    "seit": 0.0
    }
   },
   {
@@ -33204,7 +33471,8 @@
    "reaktion": {
     "start": 93.38,
     "1h": 11.06,
-    "seit": 9.6
+    "seit": 9.6,
+    "1d": null
    }
   },
   {
@@ -33238,7 +33506,8 @@
    "reaktion": {
     "start": 93.38,
     "1h": 11.06,
-    "seit": 9.6
+    "seit": 9.6,
+    "1d": null
    }
   },
   {
@@ -33272,7 +33541,8 @@
    "reaktion": {
     "start": 123.06,
     "1h": 8.98,
-    "seit": 11.95
+    "seit": 11.95,
+    "1d": null
    }
   },
   {
@@ -33304,7 +33574,8 @@
    "reaktion": {
     "start": 93.38,
     "1h": 11.06,
-    "seit": 9.6
+    "seit": 9.6,
+    "1d": null
    }
   },
   {
@@ -33336,7 +33607,8 @@
    "reaktion": {
     "start": 123.06,
     "1h": 8.98,
-    "seit": 11.95
+    "seit": 11.95,
+    "1d": null
    }
   },
   {
@@ -33366,7 +33638,8 @@
    "reaktion": {
     "start": 326.57,
     "1h": 0.18,
-    "seit": 0.66
+    "seit": 0.66,
+    "1d": null
    }
   },
   {
@@ -33400,7 +33673,8 @@
    "reaktion": {
     "start": 326.57,
     "1h": 0.18,
-    "seit": 0.66
+    "seit": 0.66,
+    "1d": null
    }
   },
   {
@@ -33433,7 +33707,8 @@
    "reaktion": {
     "start": 123.06,
     "1h": 8.98,
-    "seit": 11.95
+    "seit": 11.95,
+    "1d": null
    }
   },
   {
@@ -33465,7 +33740,8 @@
    "reaktion": {
     "start": 93.38,
     "1h": 11.06,
-    "seit": 9.6
+    "seit": 9.6,
+    "1d": null
    }
   },
   {
@@ -33497,7 +33773,8 @@
    "reaktion": {
     "start": 93.38,
     "1h": 11.06,
-    "seit": 9.6
+    "seit": 9.6,
+    "1d": null
    }
   },
   {
@@ -33530,7 +33807,8 @@
    "reaktion": {
     "start": 326.57,
     "1h": 0.18,
-    "seit": 0.66
+    "seit": 0.66,
+    "1d": null
    }
   },
   {
@@ -33562,7 +33840,8 @@
    "reaktion": {
     "start": 29.97,
     "1h": 7.57,
-    "seit": 10.28
+    "seit": 10.28,
+    "1d": null
    }
   },
   {
