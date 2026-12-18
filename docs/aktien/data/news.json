@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-18T23:46:27Z",
+ "stand": "2026-12-18T23:51:25Z",
  "meldungen": [
   {
    "key": "70808c43dd7c1f:QBTS",
@@ -351,7 +351,8 @@
    "gefunden": "2026-12-18T23:03:41Z",
    "reaktion": {
     "start": 13.21,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -383,7 +384,8 @@
    "gefunden": "2026-12-18T23:23:41Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -1656,6 +1658,73 @@
    }
   },
   {
+   "key": "e46e9c75621a5a:NVDA",
+   "ticker": "NVDA",
+   "titel": "Microsoft: KI-Befürworter verlassen das Unternehmen",
+   "titel_original": "Microsoft: AI Advocates Choose to Leave",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZ3BnXzBYZGFkbWE3bnpVdXR3azROcmtrS0M4XzlpVm1JcTJmSUtJY0VjQ0d2bEdTRV9GeVpfR2hxb0pxR0h6Ymxua2hsRkltOTYxVnF6RWVKeExTU3l4ZW1URG9DaUZJYTNnTkNyTUZSYkJwaHh3bzNmSV8wSERvQ2I1dVJiNXAyNHdGaklocUQzQQ?oc=5",
+   "quelle": "Brief IA",
+   "zeit": "2026-12-18T21:07:02Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft",
+    "nvidia-datacenter"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Management",
+   "zusammenfassung": "Laut einer Meldung verlassen KI-Befürworter bei Microsoft das Unternehmen. Der Text ist nur ein Kurzhinweis ohne Details zu Umfang oder Gründen.",
+   "wirkung": "Für Nvidia dürfte das kaum Kursrelevanz haben, solange Microsoft seine GPU-Investitionen nicht ändert. Die Meldung ist dünn und unklar, daher nur geringe Aussagekraft.",
+   "sicherheit": 0.3,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T23:48:59Z",
+   "reaktion": {
+    "start": 141.22,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "e46e9c75621a5a:NBIS",
+   "ticker": "NBIS",
+   "titel": "Microsoft: KI-Befürworter verlassen das Unternehmen",
+   "titel_original": "Microsoft: AI Advocates Choose to Leave",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZ3BnXzBYZGFkbWE3bnpVdXR3azROcmtrS0M4XzlpVm1JcTJmSUtJY0VjQ0d2bEdTRV9GeVpfR2hxb0pxR0h6Ymxua2hsRkltOTYxVnF6RWVKeExTU3l4ZW1URG9DaUZJYTNnTkNyTUZSYkJwaHh3bzNmSV8wSERvQ2I1dVJiNXAyNHdGaklocUQzQQ?oc=5",
+   "quelle": "Brief IA",
+   "zeit": "2026-12-18T21:07:02Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "ki-boom",
+    "microsoft",
+    "nebius-cloud"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Management",
+   "zusammenfassung": "Laut Meldung verlassen Befürworter von KI das Unternehmen Microsoft. Der Text ist sehr knapp, Details zu Anzahl, Rollen und Gründen fehlen.",
+   "wirkung": "Für Nebius ist Microsoft ein wichtiger Kunde mit einem Vertrag über ca. 17,4 Mrd. $. Ein Signal aus der KI-Abteilung könnte Zweifel an der künftigen KI-Strategie wecken, ein direkter Einfluss auf bestehende Verträge ist aber nicht erkennbar. Die Aussagekraft der dünnen Meldung ist gering.",
+   "sicherheit": 0.35,
+   "erwartung": [
+    -1.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T23:49:01Z",
+   "reaktion": {
+    "start": 106.17,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
    "key": "a73a2fbc1d10da:MP",
    "ticker": "MP",
    "titel": "MP Materials-Aktie: Ehemaliger Valero-CEO wird in den Verwaltungsrat aufgenommen",
@@ -2295,6 +2364,40 @@
     "start": 140.105,
     "seit": 0.8,
     "1h": null
+   }
+  },
+  {
+   "key": "3612da17e0f3c1:IONQ",
+   "ticker": "IONQ",
+   "titel": "IonQ schließt Vereinbarung mit BridgeStateU zur Einführung quantensicherer Kommunikation – Aktie steigt um 9,8 %",
+   "titel_original": "IonQ schließt Vereinbarung mit BridgeStateU zur Einführung quantensicherer Kommunikation – Aktie steigt um 9,8 %",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdExxUm84UjhIcFp2OGVQZzV5Y2t2UnlfbWZsV1VPbG1pYWF2RV9VMEROb3JPUFRWWjZIeExxUzRZUERYbDVPVmQ1UG0xVE8ya2FBZmdfeFVjNlFOYjJIZ01RN1M2aWR2cGhZOG8wNThhRDY3aW5DY0QycFZwTDFaVHh6THlVRHZoMHFxSmMwd0EwTFhj?oc=5",
+   "quelle": "Traders Union",
+   "zeit": "2026-12-18T20:26:15Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "ionq-netz",
+    "pqc",
+    "quanten-thema"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Auftrag",
+   "zusammenfassung": "IonQ hat eine Vereinbarung mit BridgeStateU geschlossen, um quantensichere Kommunikation einzuführen. Die Aktie legte daraufhin laut Meldung um 9,8 % zu.",
+   "wirkung": "Die Vereinbarung stärkt das Narrativ rund um Quanten-Netzwerke und Quantensicherheit, dürfte finanziell aber zunächst begrenzt sein. Der Kursanstieg kann teilweise auf Stimmung und Hype statt auf fundamentale Veränderungen zurückgehen, daher ist eine Gegenbewegung möglich.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -3.0,
+    2.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T23:49:03Z",
+   "reaktion": {
+    "start": 36.4109,
+    "1h": null,
+    "seit": 0.85
    }
   },
   {
@@ -25840,7 +25943,8 @@
    "reaktion": {
     "start": 137.77,
     "seit": 2.5,
-    "1h": -1.28
+    "1h": -1.28,
+    "1d": null
    }
   },
   {
@@ -59694,6 +59798,41 @@
     "seit": 3.43,
     "1h": 0.18,
     "1d": 0.98
+   }
+  },
+  {
+   "key": "5e5f75f782e559:AAPL",
+   "ticker": "AAPL",
+   "titel": "So könnte die Taiwan-Semiconductor-Aktie in drei Jahren stehen",
+   "titel_original": "Here's Where I Think Taiwan Semiconductor Stock Will Be in 3 Years",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPSG1Sa2J3T2NOa1RhbEh1Nm5NNlBTaUVaTEZ6VzE5cWw4enRidVRMVHJXUlkxZS1EVDhOTWhCLXREYVlYSDYtVGhSYTFiQnZVNng0cDJ5a3F1cGJtZG1md1FYZTB4YklyeFRqcFR2YVlGSzFTRE53eERZSk9KSndBb3lyaFNqOHgycUpfUk01WmhINkRxMjBuZk9PZEZYT3hURUNXWnZSSGtvMm5CRXc?oc=5",
+   "quelle": "The Motley Fool",
+   "zeit": "2026-12-17T00:32:00Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "iphone",
+    "mac",
+    "tsmc"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "langfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Ein Meinungsbeitrag von The Motley Fool schätzt die künftige Entwicklung der TSMC-Aktie in drei Jahren ein. Es handelt sich um eine allgemeine Spekulation ohne neue Unternehmensdaten.",
+   "wirkung": "Für Apple ergibt sich daraus kaum eine direkte Kursbewegung, da es sich um eine Meinung und keine neue Information handelt. TSMC fertigt jedoch alle A- und M-Chips, weshalb eine langfristig starke Position des Zulieferers grundsätzlich positiv für die Versorgungssicherheit von Apple wäre. Die Aussage bleibt unsicher und ist nur ein schwaches Signal.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T23:48:51Z",
+   "reaktion": {
+    "start": 326.49,
+    "1h": -0.01,
+    "1d": 0.26,
+    "seit": 3.45
    }
   },
   {
