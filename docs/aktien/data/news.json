@@ -1,6 +1,72 @@
 {
- "stand": "2026-12-18T01:01:29Z",
+ "stand": "2026-12-18T01:16:28Z",
  "meldungen": [
+  {
+   "key": "99a2d983ecd961:AAPL",
+   "ticker": "AAPL",
+   "titel": "TSMC verpflichtet sich zu Werk in Texas; Umsatzprognose für Q4 und Investitionsplanung für 2026",
+   "titel_original": "Key facts: TSMC commits to Texas fab; sets Q4 revenue guidance; expects 2026 capital spending",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNQy1Cb1ctaktRZVBwNm1ZaHU1am1HNmVwRVc0VGJxdTYzYzYybUxnbU1KTW4yem1CVEZOcW44WHpGQXEzcGpyTERkU1FZcGozQlRWcWFmaDZ4RFR4VUJmWm1QWDdZaUo1MTEtSEluc0Zud2p3a1ViekN5M1VjZmlZOFJiLXMyeUdGdURHdkszTURxTjFyS2FRV0JDcF9CRm1tQTNhUy1aV1JoNlZMVWlfMm8xUzdhbGthcXhPcng5dXVTN1lxSWNBZUtOV2ZhZzRUTXBFVmo2WnpIWHlaaVRDU2FROFAwZ3c?oc=5",
+   "quelle": "TradingView",
+   "zeit": "2026-12-18T01:00:00Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "apple-intelligence",
+    "iphone",
+    "mac",
+    "tsmc"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Zulieferer",
+   "zusammenfassung": "TSMC hat eine Verpflichtung für ein Werk in Texas bekanntgegeben, einen Umsatzausblick für das vierte Quartal gegeben und höhere Kapitalausgaben für 2026 angekündigt.",
+   "wirkung": "Da TSMC alle A- und M-Chips für Apple fertigt, ist eine sichere Versorgung positiv für Apple. Der Ausbau in den USA kann zudem die Abhängigkeit von Taiwan verringern und Zollrisiken abfedern. Höhere Investitionen können aber auf Margen drücken; ob das bei Apple ankommt, ist unsicher.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -0.5,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T01:13:35Z",
+   "reaktion": {
+    "start": 328.73,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "99a2d983ecd961:NVDA",
+   "ticker": "NVDA",
+   "titel": "Key facts: TSMC commits to Texas fab; sets Q4 revenue guidance; expects 2026 capital spending",
+   "titel_original": "Key facts: TSMC commits to Texas fab; sets Q4 revenue guidance; expects 2026 capital spending",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNQy1Cb1ctaktRZVBwNm1ZaHU1am1HNmVwRVc0VGJxdTYzYzYybUxnbU1KTW4yem1CVEZOcW44WHpGQXEzcGpyTERkU1FZcGozQlRWcWFmaDZ4RFR4VUJmWm1QWDdZaUo1MTEtSEluc0Zud2p3a1ViekN5M1VjZmlZOFJiLXMyeUdGdURHdkszTURxTjFyS2FRV0JDcF9CRm1tQTNhUy1aV1JoNlZMVWlfMm8xUzdhbGthcXhPcng5dXVTN1lxSWNBZUtOV2ZhZzRUTXBFVmo2WnpIWHlaaVRDU2FROFAwZ3c?oc=5",
+   "quelle": "TradingView",
+   "zeit": "2026-12-18T01:00:00Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "nvidia-datacenter",
+    "tsmc"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 3,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Zulieferer",
+   "zusammenfassung": "TSMC bestätigt den Bau einer Fabrik in Texas, gibt eine Umsatzprognose für das vierte Quartal aus und plant hohe Investitionen für 2026. Die Meldung betrifft den Fertiger aller Nvidia-GPUs.",
+   "wirkung": "Hohe Investitionen und ein optimistischer Ausblick sind für Nvidia grundsätzlich positiv, da sie Kapazität für KI-Chips sichern. Die Verlagerung nach Texas könnte die Lieferkette stabilisieren, Kostenfolgen und Unsicherheit bleiben aber offen.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    1.5
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T01:13:44Z",
+   "reaktion": {
+    "start": 137.77,
+    "seit": 0.0
+   }
+  },
   {
    "key": "1f9531f000cfc8:NVDA",
    "ticker": "NVDA",
@@ -226,7 +292,8 @@
    "gefunden": "2026-12-18T00:43:45Z",
    "reaktion": {
     "start": 137.77,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -258,7 +325,8 @@
    "gefunden": "2026-12-18T00:13:55Z",
    "reaktion": {
     "start": 328.73,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -290,7 +358,8 @@
    "gefunden": "2026-12-18T00:28:48Z",
    "reaktion": {
     "start": 137.77,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -323,7 +392,8 @@
    "gefunden": "2026-12-18T00:14:20Z",
    "reaktion": {
     "start": 33.05,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -355,7 +425,8 @@
    "gefunden": "2026-12-18T00:14:22Z",
    "reaktion": {
     "start": 9.32,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -387,7 +458,8 @@
    "gefunden": "2026-12-18T00:14:25Z",
    "reaktion": {
     "start": 11.25,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -15667,6 +15739,39 @@
    }
   },
   {
+   "key": "24b01f029054f5:NVDA",
+   "ticker": "NVDA",
+   "titel": "Microsoft-Aktie steigt 2,9 %: Morgan Stanley nennt Software-Favoriten 2027",
+   "titel_original": "Microsoft-Aktie steigt 2,9 %: Morgan Stanley nennt Software-Favoriten 2027",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOb2MtdGtHeGtCTjNva21CQnZlQlZOV0VKTzYxbm5iZzVacXBSOWJSUGtaZXhvQmF4X2VPbHRrTzREaTEwbzVNTmZHNG10X09rWlpXQ094UVcwaDExbnQ3RXNaSlZXMVBVMGlRbUZqYTV6aHJ2R0tWdUowdGhsSFdzSDJhWFotb0xEazhuX3dKeGtYZzctQ1c4enQ1UWl6TjRpbjMyQ0s0cE40Zw?oc=5",
+   "quelle": "Investing.com Deutsch",
+   "zeit": "2026-12-17T14:58:00Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "ki-boom",
+    "microsoft"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Die Microsoft-Aktie legt um 2,9 Prozent zu, nachdem Morgan Stanley Software-Favoriten für 2027 benennt. Microsoft ist einer der größten Nvidia-Kunden.",
+   "wirkung": "Ein starker Microsoft-Kurs signalisiert allgemein gute Stimmung bei Tech-Werten und Vertrauen in KI-Investitionen, was indirekt auch Nvidia stützen kann. Der Effekt auf Nvidia dürfte aber gering und kurzlebig sein.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T01:13:44Z",
+   "reaktion": {
+    "start": 133.71,
+    "1h": 0.99,
+    "seit": 3.04
+   }
+  },
+  {
    "key": "336867436989a6:AAPL",
    "ticker": "AAPL",
    "titel": "TSMC plant neue 2-nm-Halbleiterfabrik in Texas",
@@ -16137,6 +16242,41 @@
     "start": 326.47,
     "1h": 0.03,
     "seit": 0.69
+   }
+  },
+  {
+   "key": "9b8a045269e132:NVDA",
+   "ticker": "NVDA",
+   "titel": "US-Aktienmarkt: Micron-Zahlen nach Börsenschluss treiben Speicherchip-Aktien an; SK Hynix und Micron steigen jeweils über 2 %",
+   "titel_original": "US Stock Market Movement | Micron’s Earnings Release After Hours Drives Surge in Memory Chip Stocks; SK Hynix and Micron Both Rise Over 2%",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWS1idkswakpGQ184MGtQaFF5d21Ca0oxRER4Nl9rY01mRVU5VG1IMThXbEpxc2pqY2pCT1U1cHA2TlQ1cWNhdFZZa2ZzLVFNdTJrTlJ4aWwwOWRQM09hUkliY09MWjIxYVZhZTM5OC1mZmZXSk16ckp5MDdKWnJCWnJhWVF3ODJySFlSSzJuUFFSdlp5d0VYcW1Kem16TXh4TDA1ZDhWWUk?oc=5",
+   "quelle": "富途牛牛",
+   "zeit": "2026-12-17T14:44:06Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "ki-boom",
+    "micron",
+    "nvidia-datacenter",
+    "sk-hynix"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Zulieferer",
+   "zusammenfassung": "Nach den Zahlen von Micron nach Börsenschluss steigen Speicherchip-Werte wie SK Hynix und Micron jeweils um mehr als 2 Prozent. Die Speicherbranche profitiert offenbar von starker Nachfrage.",
+   "wirkung": "Starke Zahlen bei HBM-Speicher-Lieferanten deuten auf anhaltend hohe KI-Nachfrage hin, was für Nvidia positiv ist, da HBM ein Engpassfaktor für Rechenzentrums-GPUs ist. Die Reaktion war kurzfristig und die Nachricht dürfte teilweise eingepreist sein.",
+   "sicherheit": 0.65,
+   "erwartung": [
+    0.0,
+    1.5
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T01:13:44Z",
+   "reaktion": {
+    "start": 134.1089,
+    "1h": 0.03,
+    "seit": 2.73
    }
   },
   {
@@ -29328,7 +29468,8 @@
    "reaktion": {
     "start": 326.49,
     "1h": -0.01,
-    "seit": 0.69
+    "seit": 0.69,
+    "1d": null
    }
   },
   {
@@ -29360,7 +29501,8 @@
    "reaktion": {
     "start": 93.38,
     "1h": 11.06,
-    "seit": 9.6
+    "seit": 9.6,
+    "1d": null
    }
   },
   {
@@ -29393,7 +29535,8 @@
    "reaktion": {
     "start": 326.57,
     "seit": 0.66,
-    "1h": 0.18
+    "1h": 0.18,
+    "1d": null
    }
   },
   {
@@ -40070,6 +40213,40 @@
    }
   },
   {
+   "key": "06638025948831:NBIS",
+   "ticker": "NBIS",
+   "titel": "Nebius von Baird auf Neutral von Outperform abgestuft",
+   "titel_original": "Nebius downgraded to Neutral from Outperform at Baird",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObGVlSVlEWW9uTUtWZEs4MVpjNFFEU2hRc21tUDY1NkNDU1dpRFhac0x4dzdOZUFQSjdvNkkwQnZSYXFicEJ6bWZ2SnU3cG5DMDEtdjEyT0daZ2lIUVJxdGJTbHBpNlJqSnVpUHpjTnRhSWNXYWEtZEFPbWxWQy13MF9hSU5UNWFlai11Snd3WVFDdUw0YjlZY2tWWk1nVmQyN055N0pB?oc=5",
+   "quelle": "TipRanks",
+   "zeit": "2026-12-16T09:55:26Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "nebius-cloud",
+    "rz-ausbau"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Die Investmentbank Baird senkt ihre Einstufung der Nebius-Aktie von Outperform auf Neutral. Die Begründung bezieht sich auf Risiken beim Rechenzentrumsausbau.",
+   "wirkung": "Herabstufungen durch Analysten können kurzfristig Verkaufsdruck auslösen, besonders wenn das Kursziel gesenkt wurde. Da die Abstufung auf Risiken im Rechenzentrumsausbau verweist, trifft sie den Kern des Geschäftsmodells. Ob der Markt das bereits eingepreist hat, ist unklar.",
+   "sicherheit": 0.8,
+   "erwartung": [
+    -4.0,
+    -1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T01:13:55Z",
+   "reaktion": {
+    "start": 85.52,
+    "1h": 1.22,
+    "1d": 21.27,
+    "seit": 19.67
+   }
+  },
+  {
    "key": "9e8ba296731391:RGTI",
    "ticker": "RGTI",
    "titel": "IBM treibt Quantencomputing voran (Wall Street Journal)",
@@ -40135,6 +40312,109 @@
     "1h": 0.7,
     "seit": 11.0,
     "1d": 8.95
+   }
+  },
+  {
+   "key": "531e5794d452b5:NBIS",
+   "ticker": "NBIS",
+   "titel": "Baird senkt Nebius-Group-Rating wegen Rechenzentrumsrisiken auf Neutral",
+   "titel_original": "Baird downgrades Nebius Group stock rating to Neutral on data center risks",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQeDl6S2wwU3RnbTZkWFJkZllqb3dXdXJjLTV0eXhZb1Z0TzRJZWt0Qy1oQ0ZndlZsMGRJRHNYS2NvOFJTN2hWNzhFaXo2X01PSndwd2hVWWRBWnNzSGJudXc2SXZadTlldGZIRXhudEsxYTVfd1Radng1MnlwWmFXNDQxV1ZIZ1BhTXVfRnNIdElYN0RWU0ZTYjNpb004WTUtUzJaRnBIOG13ZG01dUZ3dGxTTnM2czFka2ZwNFc0NmFUci0wd2NSMGk1aGk2dG8?oc=5",
+   "quelle": "Investing.com",
+   "zeit": "2026-12-16T09:53:10Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "ki-boom",
+    "nebius-cloud",
+    "rz-ausbau"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Baird stuft Nebius auf Neutral herab und nennt als Grund Risiken beim Bau und Betrieb der Rechenzentren. Es handelt sich um dieselbe Analystenaktion in englischer Berichterstattung.",
+   "wirkung": "Die Abstufung kann die Stimmung der Anleger eintrüben und den Kurs kurzfristig belasten. Die Rechenzentrumsrisiken sind für ein KI-Cloud-Geschäft zentral, deshalb ist die Wirkung plausibel. Der Umfang der Kursreaktion hängt davon ab, wie viel davon schon bekannt war.",
+   "sicherheit": 0.8,
+   "erwartung": [
+    -4.0,
+    -1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T01:13:55Z",
+   "reaktion": {
+    "start": 85.52,
+    "1h": 1.22,
+    "1d": 21.27,
+    "seit": 19.67
+   }
+  },
+  {
+   "key": "e9efb1aa58c997:NBIS",
+   "ticker": "NBIS",
+   "titel": "Baird stuft Nebius Group wegen Risiken bei Rechenzentren auf „Neutral“ ab",
+   "titel_original": "Baird stuft Nebius Group wegen Risiken bei Rechenzentren auf „Neutral“ ab",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPVVVORU50VHlMYVZXam1WaXhhLXlESFRqbGNDd1RNbjR5Y0Q5WU5kaXVLSVZvYjV5VGI0a2xTNzQyenhrOXJfWTE0eG5ybk1ZWG9ESTlyYmNLeHhwdzRhNHI5UkhSdXgyRUQ5azRLUDNNMzVob0M3ZEktUkVzaGlGV01kZTdocng0el8zQ3BjQ2lhQ3prcGJsS292X0wxd3JIWFE0elUtUmNzQ2JVRzFPZ0hsUjJUbFdLb29aYXBuV2JMMzVrYWxjelZR?oc=5",
+   "quelle": "Investing.com",
+   "zeit": "2026-12-16T09:46:00Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "ki-boom",
+    "nebius-cloud",
+    "rz-ausbau"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Baird senkt die Bewertung von Nebius auf Neutral wegen Risiken beim Rechenzentrumsausbau. Diese Meldung ist eine deutsche Fassung derselben Analystenaktion.",
+   "wirkung": "Eine Abstufung durch eine bekannte Bank kann kurzfristig Kursdruck erzeugen. Der Rechenzentrumsbezug macht die Meldung für das Kerngeschäft relevant. Es bleibt unsicher, ob die Abstufung zu einer dauerhaften Neubewertung führt.",
+   "sicherheit": 0.8,
+   "erwartung": [
+    -4.0,
+    -1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T01:13:55Z",
+   "reaktion": {
+    "start": 85.52,
+    "1h": 1.22,
+    "1d": 21.27,
+    "seit": 19.67
+   }
+  },
+  {
+   "key": "76552f7632cc90:NBIS",
+   "ticker": "NBIS",
+   "titel": "CoreWeave-Insider verkaufte Aktien im Wert von 2,74 Mio. $",
+   "titel_original": "Coreweave Insider Sold Shares Worth $2,741,272, According to a Recent SEC Filing",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZFM0TzVmdGM5WTJXNUg3RERaOHdkdnEtTDl2b1lPR3dLUFFNMkMzeFp1eWVQdWJQLXlPV1FoSXo1bGw4Y2VnY3RrUTlKcjBYeXQxcVB2akpTZVh2MEV0TXNSS1JPZ2dqamMwdXRFa09ZTUhOQnVKbHdBTVpxT25qbTdYUWpDN0xZOU5YWDVHb2Y5ZE16TF9aTTJiMFBfZGN2V1U2MWgzOHduU2pSUWc?oc=5",
+   "quelle": "Moomoo",
+   "zeit": "2026-12-16T09:43:52Z",
+   "via": "coreweave",
+   "via_name": "CoreWeave",
+   "knoten": [
+    "coreweave"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Konkurrenz",
+   "zusammenfassung": "Ein Insider von CoreWeave hat Aktien im Wert von rund 2,74 Mio. $ verkauft, wie aus einer SEC-Meldung hervorgeht. Die Meldung betrifft den Wettbewerber CoreWeave.",
+   "wirkung": "Insiderverkäufe bei einem Konkurrenten haben für Nebius nur geringe Aussagekraft. Die Summe ist im Verhältnis zur Größe von CoreWeave klein, ein Einfluss auf Nebius ist kaum zu erwarten.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T01:13:55Z",
+   "reaktion": {
+    "start": 85.52,
+    "1h": 1.22,
+    "1d": 21.27,
+    "seit": 19.67
    }
   },
   {
@@ -40240,6 +40520,39 @@
     "1h": 0.09,
     "seit": 5.29,
     "1d": 5.38
+   }
+  },
+  {
+   "key": "c5e23a6787cfe1:NBIS",
+   "ticker": "NBIS",
+   "titel": "CoreWeave-Insider verkaufte Aktien im Wert von 2,74 Mio. $ laut SEC-Meldung",
+   "titel_original": "Coreweave-Insider verkaufte Aktien im Wert von 2.741.272 USD, wie aus einer aktuellen SEC-Meldung hervorgeht",
+   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOVDZsbWR2Wk9fc25FNEotYnp2c0pUT2xXUncybVI4Zy13cWsyLWtzOEpyNWlHS0VGUXo5NTgwMmdNa1lCLXBsSVlEcE5BMWh1TzhmZDFSSzNXVUI4dTY2R0FpaGhrNzZycVA2SC1ORTFHdFFqUjlDOVN5WjlsYWxrRWRDcU45WlZrZDczOVVfT2ZvR3llMU91c0RlWENmS1lvWHV5NS0xQV9aUHd1RlFTaGkyMU5Ga2YyOEVfei1wTGlNbkRmanB3eEJCVVcxT0JpNGFDQWZRX2J5a0ZET2s3WDBPcUR5Tnhqdkp3d1A0aEZTT1pHYzFHcQ?oc=5",
+   "quelle": "MarketScreener Deutschland",
+   "zeit": "2026-12-16T09:07:32Z",
+   "via": "coreweave",
+   "via_name": "CoreWeave",
+   "knoten": [
+    "coreweave"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Konkurrenz",
+   "zusammenfassung": "Ein Insider von CoreWeave hat Aktien im Wert von rund 2,74 Mio. $ verkauft. Dies ist dieselbe Meldung in deutscher Berichterstattung.",
+   "wirkung": "Auch hier gilt: Der Verkauf beim Konkurrenten CoreWeave ist klein und hat für Nebius kaum Aussagekraft.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T01:13:55Z",
+   "reaktion": {
+    "start": 85.52,
+    "1h": 1.22,
+    "1d": 21.27,
+    "seit": 19.67
    }
   },
   {
