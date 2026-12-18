@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-18T01:31:21Z",
+ "stand": "2026-12-18T01:46:29Z",
  "meldungen": [
   {
    "key": "17f2357a5bab51:NVDA",
@@ -29,6 +29,70 @@
    "gefunden": "2026-12-18T01:28:45Z",
    "reaktion": {
     "start": 137.77,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "4cc0fe4638a032:NVDA",
+   "ticker": "NVDA",
+   "titel": "Was baut SK Hynix (NasdaqGS:SKHY) mit seiner neuen KI-Speicherplattform?",
+   "titel_original": "What Is SK Hynix (NasdaqGS:SKHY) Building With Its New AI Memory Platform?",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbWFwVDBQOHotRlBSMWlPQ1lzUjFDRXVha2l5eGo5MmtnLVpzWktZdmtEMzZWcFRLbHU4RGlWUzFGQjk2TTBjNm55T19ESWxDdTE4LWZXMzJVNGRZQUZxRUhuTXZMM3Q5X1BiU2JTNDFyRnQ4cjN4SE5MUWpaeGRGbGFLcVRiUUw4Q2I4ZFBXZXp6NlhQeTZvQ0c5aw?oc=5",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-18T01:17:00Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "nvidia-datacenter",
+    "sk-hynix"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "SK Hynix stellt eine neue Speicherplattform für KI vor, die offenbar auf HBM-Speicher setzt. Die Meldung selbst ist ein allgemeiner Artikel ohne konkrete Zahlen.",
+   "wirkung": "HBM-Speicher ist ein Engpassfaktor für Nvidia-Rechenzentrums-GPUs; stärkere Position von SK Hynix stützt die Liefersicherheit, kann aber auch Preisdruck bedeuten. Der Einfluss auf den Nvidia-Kurs dürfte gering und unsicher sein.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    0.5
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T01:43:51Z",
+   "reaktion": {
+    "start": 137.77,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "14ee8003d160de:AAPL",
+   "ticker": "AAPL",
+   "titel": "Foxconn-Tochter genehmigt Gerätekauf von Dell für 27,326 Mrd. NT$",
+   "titel_original": "Foxconn Subsidiary Approves NT$27.326 Billion Dell Equipment Purchase",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB0bDNiNkhxakFDZ0Y5ek9BdUFrQXZCRlVLV0t5cjdQZVZLbDdlaERWc3E0WmYyWjFsbXZxQXV5Ymxodmdlb3EyQWN2Z2doUUcwbjBTSWYzQW8?oc=5",
+   "quelle": "www.tokenpost.com",
+   "zeit": "2026-12-18T01:09:00Z",
+   "via": "foxconn",
+   "via_name": "Foxconn",
+   "knoten": [
+    "foxconn",
+    "iphone"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Zulieferer",
+   "zusammenfassung": "Eine Tochtergesellschaft von Foxconn hat den Kauf von Dell-Ausrüstung im Volumen von rund 27,3 Mrd. NT$ genehmigt. Die Meldung betrifft eine Investitionsentscheidung innerhalb des Foxconn-Konzerns, nicht direkt Apple.",
+   "wirkung": "Ein solcher Investitionsbeschluss hat für Apple kaum direkte Auswirkungen auf den Kurs, da keine Produktion oder Auftragslage für iPhones genannt wird. Mittelbar könnte er auf die Kapazitätsplanung bei Foxconn hindeuten, was sich aber nicht belastbar einschätzen lässt.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T01:43:41Z",
+   "reaktion": {
+    "start": 328.73,
     "seit": 0.0
    }
   },
@@ -164,6 +228,39 @@
    }
   },
   {
+   "key": "3451c8665fe993:NVDA",
+   "ticker": "NVDA",
+   "titel": "Nvidias Verwaltungsratschef und Direktoren vor öffentliche Senatsanhörung geladen – und die Aktie steigt?",
+   "titel_original": "Nvidia's Board Chair and Directors Summoned for Public Senate Hearing, and Its Stock Price Is… Soaring?",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZGd6STJsU1dHZUpwbFZ1alZEa1NHYUVycG9YV3pqWFh5MFpDYnQyaHJuZ1dvMG9JNW9BbG1LcVN1S0hteHhXV3ZfeURmcWllTU90UW9KNHFvWUl3X2RWZEN1aUtDZlJqNTFVTDJmM09ReFlaZ1dnRlhXVVFXeTBGMDRmdWpubnJCSnJYWjA5RXhlV1lOcS1NNDZNNkFNNThmLTVVM2N4ajVRSFFTa1RScG9YTEtRWi1BRjRvLTItZENvZlF2dUUyRjdR?oc=5",
+   "quelle": "Gizmodo",
+   "zeit": "2026-12-18T00:48:46Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "exportverbot",
+    "jensen-huang",
+    "nvidia-datacenter"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Recht",
+   "zusammenfassung": "Der Verwaltungsratschef und Direktoren von Nvidia sollen vor einem Senatsausschuss aussagen. Der Kursanstieg wird in der Meldung mit der Anhörung in Verbindung gebracht, Details zum Anlass fehlen.",
+   "wirkung": "Politische Untersuchungen können Rechts- und Reputationsrisiken erhöhen und die Debatte über Exportregeln befeuern. Ob die Anhörung negativ oder positiv ausgeht, ist offen; der Kursanstieg kann auch durch andere Faktoren getrieben sein.",
+   "sicherheit": 0.4,
+   "erwartung": [
+    -3.0,
+    2.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T01:43:51Z",
+   "reaktion": {
+    "start": 137.77,
+    "seit": 0.0
+   }
+  },
+  {
    "key": "93b5929a46c187:MP",
    "ticker": "MP",
    "titel": "MP Materials Corp. beruft Joseph W. Gorder in den Verwaltungsrat",
@@ -191,7 +288,8 @@
    "gefunden": "2026-12-18T00:59:07Z",
    "reaktion": {
     "start": 33.2,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -223,7 +321,8 @@
    "gefunden": "2026-12-18T01:28:45Z",
    "reaktion": {
     "start": 137.77,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -255,6 +354,39 @@
    "gefunden": "2026-12-18T00:44:02Z",
    "reaktion": {
     "start": 33.05,
+    "seit": 0.0,
+    "1h": null
+   }
+  },
+  {
+   "key": "bcf6815b145fff:NVDA",
+   "ticker": "NVDA",
+   "titel": "Suze Orman sieht Nvidia-Investoren vor einem S&P-500-Problem",
+   "titel_original": "Suze Orman sees Nvidia stock investors facing an S&P 500 problem",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcWZ6MVVEVWJCQjhvSVliMGtZWXE1QzlWNDlkdm5aWThwZ1dudldVemttdjdyZWotRk5LMVZxanlhVmRHY0ZFZGdvNDVUS2ZsbE80aWhuYndVY3oxdGFNQ21BN0o3VkFqeVNFeG02Sk1CLUNSa3BWQTQ2Q1dqYW1xNkQ0ZHJzV1VkUk92dDlJbG1UdzZLQ29DcHg1LXBsbm9tNXFzS3FR?oc=5",
+   "quelle": "TheStreet",
+   "zeit": "2026-12-18T00:33:00Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "nvidia-datacenter"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Die Finanzexpertin Suze Orman äußert sich kritisch zu Nvidia-Investoren im Kontext des S&P 500. Es handelt sich um eine allgemeine Meinungsäußerung.",
+   "wirkung": "Meinungsbeiträge prominenter Persönlichkeiten haben meist nur geringen und kurzlebigen Einfluss auf den Kurs. Konkrete Fundamentaldaten werden nicht genannt.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T01:43:51Z",
+   "reaktion": {
+    "start": 137.77,
+    "1h": null,
     "seit": 0.0
    }
   },
@@ -287,7 +419,8 @@
    "gefunden": "2026-12-18T00:58:42Z",
    "reaktion": {
     "start": 328.73,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -2886,6 +3019,39 @@
     "start": 137.77,
     "seit": 0.0,
     "1h": null
+   }
+  },
+  {
+   "key": "c28c1ed4ee3a47:QBTS",
+   "ticker": "QBTS",
+   "titel": "D-Wave Quantum Aktie: Chefs haben eine Sammelklage am Hals (17.12.2026)",
+   "titel_original": "D-Wave Quantum Aktie: Chefs haben eine Sammelklage am Hals (17.12.2026)",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNR21SakVKX2ZGSjlWbk9ubFFkMU9yYnBvMDN0YmN6LXkwQTF6VTF1aFNhTzBJWF90cFhYVTdPUTRpNDI2b0lfQ2JEblhjM3pONGg2VGN1ZzByZHc0R3IxNzBLWFp4Q0xNOHYxdkh6NnJaeVppSWlVQlRSMGFucjhVRkZFUmFHczhGZndsdEFsSjFIWk40T1J5X0hHN3lxakU5TTNjY3lfTHNhZl9GUjltVU9tVm1oeUY5OWlWWDlVMjBsS3ptTmtr?oc=5",
+   "quelle": "www.sharewise.com",
+   "zeit": "2026-12-17T21:20:18Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "insider",
+    "quanten-thema"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Recht",
+   "zusammenfassung": "Gegen die Führungskräfte von D-Wave wird laut Titel eine Sammelklage geführt. Der Text der Meldung ist allerdings nur ein Verweis ohne Details zu Klägern, Vorwürfen oder Streitwert.",
+   "wirkung": "Sammelklagen gegen das Management belasten typischerweise die Stimmung und können Rechtskosten sowie Reputationsrisiken nach sich ziehen. Ohne konkrete Angaben zu Umfang und Substanz der Vorwürfe ist die Kursauswirkung schwer abzuschätzen und dürfte begrenzt sein, sofern die Klage nicht Insiderthemen betrifft, die mit den Insiderverkäufen zusammenhängen.",
+   "sicherheit": 0.4,
+   "erwartung": [
+    -3.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T01:44:06Z",
+   "reaktion": {
+    "start": 9.32,
+    "1h": null,
+    "seit": 0.0
    }
   },
   {
@@ -18092,6 +18258,41 @@
    }
   },
   {
+   "key": "6f6fe09e9da80f:NVDA",
+   "ticker": "NVDA",
+   "titel": "Nvidia-Aktie: Anthropic-Bericht und China-Hoffnung beflügeln",
+   "titel_original": "Nvidia Aktie: Anthropic-Bericht und China-Hoffnung beflügeln",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTkhWNFJBNzdGdDdYTjRGZGlNdHczTUlXWEZKY3VQM0x4SW5zYUpib25SXy1tRDRUdXBBWmhVemwtRW9ueXRRcXdIYmRyS193UXlrSlV2akx3UEtBMzNIcVdxSXZaVzN4Z0d1OXVWaFd3QUJidWZzYlNfdjdacFBuQ202QVNrbGFDcHFMV0NXRGtFRkdBZ251QlBKMGpyVnVpbEFZS3VB?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-17T13:53:40Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "china",
+    "exportverbot",
+    "ki-boom",
+    "nvidia-datacenter"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Ein Bericht über Anthropic sowie Hoffnung auf eine Lockerung im China-Geschäft treiben den Nvidia-Kurs an. Die genaue Substanz des Anthropic-Berichts bleibt in der Meldung unklar.",
+   "wirkung": "Ein möglicher Großauftrag oder Nachfrage von KI-Unternehmen sowie ein besserer Zugang zum China-Markt wären positiv, sind aber noch nicht bestätigt. Bei Enttäuschung oder neuen Exportbeschränkungen kann der Kurs schnell zurückfallen.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -2.0,
+    4.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T01:43:51Z",
+   "reaktion": {
+    "start": 123.06,
+    "1h": 8.51,
+    "seit": 11.95
+   }
+  },
+  {
    "key": "68b6ba49f49839:NVDA",
    "ticker": "NVDA",
    "titel": "Bosch und Microsoft entwickeln Ally.Cockpit: KI-Assistent soll Fahrfunktionen steuern",
@@ -28993,7 +29194,8 @@
    "reaktion": {
     "start": 326.49,
     "1h": -0.01,
-    "seit": 0.69
+    "seit": 0.69,
+    "1d": null
    }
   },
   {
@@ -29025,7 +29227,8 @@
    "reaktion": {
     "start": 326.49,
     "1h": -0.01,
-    "seit": 0.69
+    "seit": 0.69,
+    "1d": null
    }
   },
   {
@@ -29060,7 +29263,8 @@
    "reaktion": {
     "start": 326.49,
     "1h": -0.01,
-    "seit": 0.69
+    "seit": 0.69,
+    "1d": null
    }
   },
   {
@@ -29094,7 +29298,8 @@
    "reaktion": {
     "start": 123.28,
     "seit": 11.75,
-    "1h": 8.43
+    "1h": 8.43,
+    "1d": null
    }
   },
   {
@@ -29128,7 +29333,8 @@
    "reaktion": {
     "start": 123.28,
     "seit": 11.75,
-    "1h": 8.43
+    "1h": 8.43,
+    "1d": null
    }
   },
   {
@@ -29163,7 +29369,8 @@
    "reaktion": {
     "start": 326.49,
     "1h": -0.01,
-    "seit": 0.69
+    "seit": 0.69,
+    "1d": null
    }
   },
   {
@@ -29198,7 +29405,8 @@
    "reaktion": {
     "start": 326.57,
     "seit": 0.66,
-    "1h": 0.18
+    "1h": 0.18,
+    "1d": null
    }
   },
   {
@@ -29231,7 +29439,8 @@
    "reaktion": {
     "start": 123.28,
     "seit": 11.75,
-    "1h": 8.43
+    "1h": 8.43,
+    "1d": null
    }
   },
   {
@@ -29265,7 +29474,8 @@
    "reaktion": {
     "start": 326.49,
     "1h": -0.01,
-    "seit": 0.69
+    "seit": 0.69,
+    "1d": null
    }
   },
   {
@@ -29298,7 +29508,8 @@
    "reaktion": {
     "start": 93.38,
     "1h": 11.06,
-    "seit": 9.6
+    "seit": 9.6,
+    "1d": null
    }
   },
   {
@@ -29332,7 +29543,8 @@
    "reaktion": {
     "start": 123.28,
     "seit": 11.75,
-    "1h": 8.43
+    "1h": 8.43,
+    "1d": null
    }
   },
   {
@@ -29366,7 +29578,8 @@
    "reaktion": {
     "start": 123.28,
     "seit": 11.75,
-    "1h": 8.43
+    "1h": 8.43,
+    "1d": null
    }
   },
   {
@@ -29400,7 +29613,8 @@
    "reaktion": {
     "start": 93.38,
     "1h": 11.06,
-    "seit": 9.6
+    "seit": 9.6,
+    "1d": null
    }
   },
   {
@@ -29432,7 +29646,8 @@
    "reaktion": {
     "start": 93.38,
     "1h": 11.06,
-    "seit": 9.6
+    "seit": 9.6,
+    "1d": null
    }
   },
   {
@@ -38066,6 +38281,39 @@
    }
   },
   {
+   "key": "410041827fe77f:NBIS",
+   "ticker": "NBIS",
+   "titel": "Microsoft verlängert die Unterstützung für klassisches Outlook bis mindestens 2035",
+   "titel_original": "Microsoft extends classic Outlook's life support to at least 2035",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMWtHZVRCOGY0Y0FnVngxckpYLWZOalQ0THNOMTN6MFd2RWFubmJEbnVDdlJrdzZ2ODFHME1uazJTOGQ0OEZaTGR5MmVWa1FQb2pGM3FNMFFBczYyeFYzRnVFOE0tTlREOGR4UDJCUWNLMjRrRmg0N29HLUxBTHZZWm5kQTFncjRCYkt4Mmtyc1BwU2sxQ1BlRzdnRWNXMkljM3NLTHJXeWQwVEVrZmx0V25kLTBYMFk?oc=5",
+   "quelle": "The Register",
+   "zeit": "2026-12-16T14:00:00Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "langfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "Microsoft verlängert den Support für das klassische Outlook bis mindestens 2035. Es handelt sich um eine Produktpflegeentscheidung ohne direkten Bezug zu Nebius.",
+   "wirkung": "Für Nebius hat diese Meldung kaum Relevanz, da Microsoft hier nur als Kunde betroffen ist und das Produkt nichts mit dem Cloud-Geschäft von Nebius zu tun hat. Ein Einfluss auf den Kurs ist praktisch nicht zu erwarten.",
+   "sicherheit": 0.8,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T01:44:04Z",
+   "reaktion": {
+    "start": 85.52,
+    "1h": 3.84,
+    "1d": 21.27,
+    "seit": 19.67
+   }
+  },
+  {
    "key": "51495afad8e278:NBIS",
    "ticker": "NBIS",
    "titel": "Die CoreWeave-Aktie (CRWV) nicht ignorieren, sie könnte stark unterbewertet sein",
@@ -41543,6 +41791,110 @@
    }
   },
   {
+   "key": "118955cc6ee005:NBIS",
+   "ticker": "NBIS",
+   "titel": "CoreWeave: Drei Gründer kontrollieren 66 % der Stimmrechte durch Mehrstimmrechtsaktien",
+   "titel_original": "CoreWeave’s Three Founders Control 66% of Votes Through Supervoting Shares",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNemxST0Y3TjdtN2RSTW1GcmwtcXNqVkNsUEJ3eUgyZ0x6S0U3ek1KOGN4cm9yX0tUbjZ0Yl9YSkQyTGNMWm80VTJzNHFYSF9KaE02WHdBTjRudE1wMEl2RGNseUpvWEpwOUt2aTR2VkRyMmJQamtLZTVRenRYLWV0VDBlZ2FmdG5POHVSaHNPeGVMaFRmZGRvaUpOaU05bGZUV3E2MzBlTHo?oc=5",
+   "quelle": "CEOWORLD magazine",
+   "zeit": "2026-12-16T07:11:50Z",
+   "via": "coreweave",
+   "via_name": "CoreWeave",
+   "knoten": [
+    "coreweave"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Management",
+   "zusammenfassung": "Die drei Gründer von CoreWeave halten laut Bericht rund 66 % der Stimmrechte über Mehrstimmrechtsaktien. Das betrifft die Governance des größten direkten Konkurrenten.",
+   "wirkung": "Die Stimmrechtskonzentration bei CoreWeave ist eine Governance-Frage, die Investoren im Sektor beschäftigen kann. Für Nebius ergibt sich daraus eher indirekt ein Stimmungseffekt im Konkurrenzumfeld; eine klare Kursbewegung ist daraus nicht abzuleiten.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -0.5,
+    0.5
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T01:44:04Z",
+   "reaktion": {
+    "start": 85.52,
+    "1h": 1.22,
+    "1d": 21.27,
+    "seit": 19.67
+   }
+  },
+  {
+   "key": "c9c8f22e3694e3:NBIS",
+   "ticker": "NBIS",
+   "titel": "CoreWeave: Schuldenabsicherung steigt auf 1.300 Basispunkte, während Big Tech sich entspannt",
+   "titel_original": "CoreWeave Debt Insurance Hits 1,300 bp as Big Tech Eases",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNR3h3ZkJfOGFMR1hiV3NfdGtVT3J0LVlpY0MzZ052RGh2VEVEaWhCY19aeDZtVEZUdzRaMnktNmx3bDZ0Tkh1Vy1MQ1R4Y0h5aG5fUmFONXRuUjJmWkwyUTNSWE1OT0R2emgycEgtSEN6cWVtdU1qQzVzZHVDRzFkZ1dTM1NFV1pCcEVjOE9MSF9zMUQ0MzhpNVVqWmw?oc=5",
+   "quelle": "shattered.io",
+   "zeit": "2026-12-16T07:06:50Z",
+   "via": "coreweave",
+   "via_name": "CoreWeave",
+   "knoten": [
+    "coreweave",
+    "finanzierung",
+    "nebius-cloud"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Finanzierung",
+   "zusammenfassung": "Die Kreditausfallabsicherung (CDS) für CoreWeave-Schulden liegt bei 1.300 Basispunkten, während sich die Lage bei Big-Tech-Schuldnern entspannt. Der Markt bewertet das Kreditrisiko der KI-Cloud-Anbieter also höher.",
+   "wirkung": "Steigende Kosten der Schuldenabsicherung bei einem Konkurrenten signalisieren, dass Kapitalgeber die Finanzierung von GPU-Clouds skeptischer sehen. Das kann auch Nebius treffen, da es ebenfalls stark fremdfinanziert wächst; der Effekt bleibt aber indirekt und unsicher.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -3.0,
+    -0.5
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T01:44:04Z",
+   "reaktion": {
+    "start": 85.52,
+    "1h": 1.22,
+    "1d": 21.27,
+    "seit": 19.67
+   }
+  },
+  {
+   "key": "5658a58defa062:NBIS",
+   "ticker": "NBIS",
+   "titel": "CoreWeave-Aktie: Zinsaufwand übersteigt das operative Ergebnis",
+   "titel_original": "CoreWeave Aktie: Zinsaufwand schlägt das operative Ergebnis",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUTVyUUdZcnJNU282NWZkc0h2djdDNGJ0ZWJZbFZvWjRYNGxpVFpMaUtEM0ZQalR3bHZ2WWRZVlJUc0Z3SWk1MWFKbG5FWXJjVU4xSVoxcFR1WGxrNlIzS3J0ZUJXTFlpWElDejhoM1Y2bDlLZFRwamhBUUZRN2VaQnRVQzR4MnV1cWxkN1dmT0dDOHlCNFFOaXNpeEttNXkwdDhTTFZCaHI2Tm9YTUo0aQ?oc=5",
+   "quelle": "Börse Express",
+   "zeit": "2026-12-16T07:03:05Z",
+   "via": "coreweave",
+   "via_name": "CoreWeave",
+   "knoten": [
+    "coreweave",
+    "finanzierung",
+    "nebius-cloud",
+    "zinsen"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Zahlen",
+   "zusammenfassung": "Bei CoreWeave übersteigt der Zinsaufwand das operative Ergebnis, was die hohe Verschuldung des Konkurrenten zeigt. Die Meldung betrifft die Ertragskraft der Schuldenfinanzierung im GPU-Cloud-Geschäft.",
+   "wirkung": "Die Zinslast bei CoreWeave ist ein Warnsignal für das Geschäftsmodell schuldenfinanzierter GPU-Clouds, zu dem auch Nebius gehört. Nebius könnte durch den Vergleich ähnlichen Druck erfahren, wenn Zinsen hoch bleiben; die direkte Auswirkung ist aber unsicher.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -3.0,
+    -0.5
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T01:44:04Z",
+   "reaktion": {
+    "start": 85.52,
+    "1h": 1.22,
+    "1d": 21.27,
+    "seit": 19.67
+   }
+  },
+  {
    "key": "0e16fe1b7d0626:IONQ",
    "ticker": "IONQ",
    "titel": "IonQ-Aktie über 50-Tage-Linie",
@@ -41780,6 +42132,41 @@
    }
   },
   {
+   "key": "62c469d98c5332:NBIS",
+   "ticker": "NBIS",
+   "titel": "CoreWeave fliegt aus dem Nasdaq 100: Alarm für die KI-Branche",
+   "titel_original": "CoreWeave fliegt aus dem Nasdaq 100: Alarm für die KI-Branche",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPLUhVSWxITF9meVd2eFF4MGl6Y2JCZUhRa1hycHRkWkIwcWZqS3NDVmVvaUFNN19xZmF5cURlaWZtclBTbkVUU3dXZ2wyTUkwNi1UY0FGNGZ1NVFETmFzV256bEgtOXExREVzOWxuZFRJcVhRRlZLTDlaMWhXdG1IV0J1TEJmV2FjZ3RGZTJWSTEzaEVDUTRqNHlrVlN6cjlnOHJSSDNkZDlJYUN0UGxFR2lB?oc=5",
+   "quelle": "WirtschaftsWoche",
+   "zeit": "2026-12-16T06:22:00Z",
+   "via": "coreweave",
+   "via_name": "CoreWeave",
+   "knoten": [
+    "coreweave",
+    "ki-boom",
+    "nebius-cloud"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "CoreWeave wird aus dem Nasdaq 100 entfernt, was als Warnsignal für die KI-Infrastrukturwerte gewertet wird. Passive Indexfonds müssen ihre Positionen entsprechend anpassen.",
+   "wirkung": "Der Indexausschluss des Konkurrenten kann kurzfristig Verkaufsdruck im Sektor erzeugen und die Stimmung für KI-Cloud-Werte belasten. Nebius ist ebenfalls ein wachstumsstarker KI-Infrastrukturwert, daher kann die Sektorstimmung auf die Aktie abfärben, ohne dass ein direkter Zusammenhang besteht.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -3.0,
+    -0.5
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T01:44:04Z",
+   "reaktion": {
+    "start": 85.52,
+    "1h": 1.22,
+    "1d": 21.27,
+    "seit": 19.67
+   }
+  },
+  {
    "key": "3dbc52a3799484:AAPL",
    "ticker": "AAPL",
    "titel": "Taiwan-Börse dreht ins Plus, TSMC-Aktien steigen nach Bericht über Käufe durch Stabilisierungsfonds",
@@ -41812,6 +42199,42 @@
     "1h": -0.73,
     "1d": -0.35,
     "seit": 0.34
+   }
+  },
+  {
+   "key": "135f3d6f315c7d:NBIS",
+   "ticker": "NBIS",
+   "titel": "Nebius-Aktie: Höhere Verlustprognosen rücken die Finanzierungsfrage vor die Wachstumsgeschichte",
+   "titel_original": "Nebius Stock: Wider Loss Forecasts Put the Funding Question Ahead of the Growth Story",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOMkUyUl9NMGFuaEo5aF8tUTVNZjFybGNVSUZrVEpkUHRDSl8tRlc1ZmtfbnVqVGdIT1dDdVBmYm9GSF9Mb1lUeXZ5anBuVkt6SEx3a2ZfNGE1SVc4VTF5aDBwTmpIeXhVdXJPNEZWNmZXTE5aTElCRVAyck1qc3FTOGZlVmlqVEYwcmFZVDRJQVVVV2hudGJVb1A3MkNvQjk2VUR3b1k1d3c0aFdDQjFIMV9FNTYzRkExMmZQeEd3X2pIQTZEU2JhN2tPT0dxVVBrMVRVMG9SWER6T2tsWkF2UTA3TEpYRjRDVm0zVQ?oc=5",
+   "quelle": "AD HOC NEWS",
+   "zeit": "2026-12-16T06:12:47Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "finanzierung",
+    "nebius-cloud",
+    "rz-ausbau",
+    "zinsen"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 4,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Prognose",
+   "zusammenfassung": "Nebius muss laut Bericht höhere Verlustprognosen erwarten, wodurch die Frage der Finanzierung stärker in den Vordergrund rückt als das Wachstum. Die Meldung betrifft direkt die Ertragslage und den Kapitalbedarf der Aktie.",
+   "wirkung": "Steigende Verlustprognosen bei gleichzeitig hohem Kapitalbedarf für den Rechenzentrumsausbau können Kapitalerhöhungen oder teure Schulden nach sich ziehen und so den Kurs belasten. Ob der Markt das bereits eingepreist hat, ist unklar; Wachstumsaussichten könnten die Reaktion abfedern.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    -5.0,
+    -1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T01:44:04Z",
+   "reaktion": {
+    "start": 85.52,
+    "1h": 1.22,
+    "1d": 21.27,
+    "seit": 19.67
    }
   },
   {
@@ -42051,6 +42474,42 @@
     "1h": -0.73,
     "1d": -0.35,
     "seit": 0.34
+   }
+  },
+  {
+   "key": "4e3bd99dc96063:NBIS",
+   "ticker": "NBIS",
+   "titel": "Anthropic auf Rekord, Nvidia auf Mehrjahrestief, CoreWeave fliegt raus: Die KI-Börse sortiert sich neu",
+   "titel_original": "Anthropic auf Rekord, Nvidia auf Mehrjahrestief, CoreWeave fliegt raus: Die KI-Börse sortiert sich neu",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZWlNTzlyVm5XNGZrTUVTWktiX2JFMDZJTEdTaXlFNG5FRnFFR2U2eGZMRHZHV1dXaG9tdlhNVVR3OXFETmRhbEpFbUxmN192ckZoT3ZQQ1NySHlwN1UtaFRNZk9QS3loc0Z6aF9BQlA0WFZ1MmtQQzJ4LWlKeVA2LW9jcW5RRlBrOHlBcXZwUGVSNTlTYVUyTEpZNG1PY3ZFRWtCWUt4QXZ0dw?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-16T05:36:02Z",
+   "via": "coreweave",
+   "via_name": "CoreWeave",
+   "knoten": [
+    "NVDA",
+    "coreweave",
+    "ki-boom",
+    "nebius-cloud"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Im KI-Sektor verschieben sich Gewichtungen: Anthropic erreicht Rekorde, Nvidia notiert im Mehrjahrestief und CoreWeave verliert seinen Index-Platz. Die Meldung beschreibt eine Neusortierung der KI-Börse.",
+   "wirkung": "Die schwache Nvidia-Aktie, die Nebius als GPU-Lieferant und Aktionär nahesteht, sowie der Abstieg des Konkurrenten belasten die Stimmung im Sektor. Der Rekordkurs bei Anthropic, einem KI-Modellanbieter, zeigt aber auch anhaltende Nachfrage nach KI-Rechenleistung.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -3.0,
+    0.5
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T01:44:04Z",
+   "reaktion": {
+    "start": 85.52,
+    "1h": 1.22,
+    "1d": 21.27,
+    "seit": 19.67
    }
   },
   {
@@ -42426,6 +42885,39 @@
     "1h": -0.73,
     "1d": -0.35,
     "seit": 0.34
+   }
+  },
+  {
+   "key": "5aa1cf06ee67ab:NBIS",
+   "ticker": "NBIS",
+   "titel": "CoreWeave-Finanzchef Nitin Agrawal verkauft Aktien für 2,74 Mio. $",
+   "titel_original": "CoreWeave CFO Nitin Agrawal sells $2.74 million in stock",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZ0J6dVpsM0NqS2p1ZmFQTE80X0FWNndNQ0VFS2QwY2dYTnE3WmRCMm9nbDM2aTF5WnZ6aV83blNPUkRnMkpDeWFZYlRnM3BUdlNpdm9GVmY1Y3E5OXlGSDUzTzdaRHhNMWxQNC1YcTNhTnlmd1psLTRKNFNWSjhobFFNbEFTeFg5UHNpUGVjU1RBRnB4djFwUEZYbjQ5TkdVVEdOTVY5bTkzU1pmenplc3YyS2lqWEpYM2dR?oc=5",
+   "quelle": "Investing.com",
+   "zeit": "2026-12-16T04:35:00Z",
+   "via": "coreweave",
+   "via_name": "CoreWeave",
+   "knoten": [
+    "coreweave"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Management",
+   "zusammenfassung": "Der CFO von CoreWeave hat Aktien im Wert von rund 2,74 Mio. $ verkauft. Solche Insiderverkäufe sind üblich und betreffen den Konkurrenten, nicht Nebius.",
+   "wirkung": "Ein Insiderverkauf in dieser Größenordnung hat für Nebius kaum direkte Bedeutung. Er kann allenfalls die Stimmung im Konkurrenzumfeld leicht trüben, ist aber im Gesamtbild wenig aussagekräftig.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    -0.5,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T01:44:04Z",
+   "reaktion": {
+    "start": 85.52,
+    "1h": 1.22,
+    "1d": 21.27,
+    "seit": 19.67
    }
   },
   {
