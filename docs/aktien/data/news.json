@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-18T22:21:20Z",
+ "stand": "2026-12-18T22:35:59Z",
  "meldungen": [
   {
    "key": "9be40fe1fcd4f7:AAPL",
@@ -31,6 +31,71 @@
    "gefunden": "2026-12-18T22:18:41Z",
    "reaktion": {
     "start": 337.76,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "c3f12e29039186:NVDA",
+   "ticker": "NVDA",
+   "titel": "Microsoft-Aktie: Kurs bei 452 Dollar, Analysten im Schnitt bei rund 635 – wie viel Luft nach dem Dezember-Absturz?",
+   "titel_original": "Microsoft Aktie Prognose: Kurs bei 452 Dollar, Analysten im Schnitt bei rund 635 – wie viel Luft sehen die Häuser nach dem Dezember-Absturz?",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQckdKTFk0WjNzVl9mck1wb2cxUzRkeTM2SkpWRzE0ZEtBbVF1NU91dU5TV3FXZndzUnBDTUJzaTMzMjQwZzcxS3R0dzZQT0pJUlkzeGRWT3U3QkIyYVFSTWQzaWdBOVFiaU55eEdBRlZvSUtGcmJBbTZ5Nk5RbTlTOU9mdTMzZzhwT01wdEMwSzlRaHhhY2NMTXJ4dnAtbndIZ1ZOVmM3cGVFVmM?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-18T22:16:58Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "ki-boom",
+    "microsoft",
+    "nvidia-datacenter"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Ein Finanzportal bewertet die Microsoft-Aktie nach einem Kursrückgang im Dezember und nennt das durchschnittliche Analystenziel. Es ist eine Kursbetrachtung ohne neue Fakten.",
+   "wirkung": "Da Microsoft einer der größten Nvidia-Kunden ist, könnte eine schwache Microsoft-Aktie auf Sorgen über KI-Investitionen hindeuten. Der Effekt auf Nvidia bleibt aber gering und unsicher.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -1.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T22:33:19Z",
+   "reaktion": {
+    "start": 141.22,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "2bfebacdec9e0f:NVDA",
+   "ticker": "NVDA",
+   "titel": "Wie nutzt Goldman Sachs GPU-besicherte Kredite zur Finanzierung des KI-Wachstums?",
+   "titel_original": "How Is Goldman Sachs Group (GS) Using GPU Backed Loans To Fund AI Growth?",
+   "link": "https://finance.yahoo.com/technology/ai/articles/goldman-sachs-group-gs-using-221019268.html?.tsrc=rss",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-18T22:10:19Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "ki-boom",
+    "nvidia-datacenter"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 3,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Kapital",
+   "zusammenfassung": "Goldman Sachs und Apollo planen eine Finanzierung, bei der Nvidia-GPUs als Sicherheit für KI-Kreditnehmer dienen. Nvidia ist laut Bericht an der Risikoverteilung der Kredite beteiligt, die mit Anthropics geplanter Schuldenaufnahme für große Chipkäufe verknüpft sind.",
+   "wirkung": "Eine solche Finanzierung könnte die Nachfrage nach Nvidia-Chips stützen, weil KI-Firmen leichter an Kapital für Käufe kommen. Gleichzeitig steigt die Abhängigkeit des KI-Booms von Schulden und Nvidia trägt Risiko aus den Krediten, was die Unsicherheit erhöht.",
+   "sicherheit": 0.55,
+   "erwartung": [
+    -1.0,
+    2.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T22:33:19Z",
+   "reaktion": {
+    "start": 141.22,
     "seit": 0.0
    }
   },
@@ -228,6 +293,37 @@
    }
   },
   {
+   "key": "305daf024ab41b:NVDA",
+   "ticker": "NVDA",
+   "titel": "NVIDIA-Aktie: Vorstand begründet Huangs Rückkehr mit fehlendem Ersatz",
+   "titel_original": "NVIDIA Aktie: Vorstand begründet Huangs Rückkehr mit fehlendem Ersatz",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVTJtLW12cmNpc3BMNENldW54R29YMmZuaDdrZUZFOF9vbjN5MXUzWk1KTDdHbF9jTjBkRHRKZzRscTdsZ2pjVGRWZDdjYm1VRVI4bnZESk1MQTl0NE1SVE5RTV9QeVFZRUVBdE5fUlJvR0RsTElPOVRSY1h2UGdlUzhQeDhtbk5oRlNCaHFNLXNNdFBkdWF0eGhtY1M4RkpDenc?oc=5",
+   "quelle": "Goldesel.de",
+   "zeit": "2026-12-18T21:48:03Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "jensen-huang"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Management",
+   "zusammenfassung": "Der Vorstand erklärt, warum Jensen Huang zurückgekehrt ist: Es habe keinen geeigneten Nachfolger gegeben. Die Meldung deutet auf eine Führungslücke oder Unruhe im Management hin.",
+   "wirkung": "Eine ungeplante Führungsrückkehr kann Anleger verunsichern, weil die Nachfolge unklar wirkt. Die Wirkung hängt davon ab, ob Huang operativ stabil bleibt; hier bleibt viel unklar.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -3.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T22:33:19Z",
+   "reaktion": {
+    "start": 141.22,
+    "seit": 0.0
+   }
+  },
+  {
    "key": "d2841600c1ae5b:NVDA",
    "ticker": "NVDA",
    "titel": "Wie Nvidias Aktie vom heißesten KI-Titel des Marktes zu einem der größten Nachzügler wurde",
@@ -356,6 +452,40 @@
    }
   },
   {
+   "key": "104ee2cb057645:NBIS",
+   "ticker": "NBIS",
+   "titel": "GPU-Miete: Anzahlungen von 40 bis 50 Prozent – schlechte Nachricht für CoreWeave",
+   "titel_original": "Renting GPUs Now Means Paying “as Much as 40% or 50%” Upfront. That’s Bad News for CoreWeave",
+   "link": "https://www.tikr.com/blog/renting-gpus-now-means-paying-as-much-as-40-or-50-upfront-thats-bad-news-for-coreweave?ref=yahoofinance&tlnk=yf-261218-8j55hqmm&.tsrc=rss",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-18T21:36:39Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "coreweave",
+    "finanzierung",
+    "ki-boom",
+    "nebius-cloud"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 3,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Konkurrenz",
+   "zusammenfassung": "Neocloud-Anbieter verlangen bei Drei-Jahres-GPU-Mieten inzwischen 40 bis 50 Prozent Anzahlung, nach rund 30 Prozent vor sechs Monaten. Laut Modal-CEO macht das den Kauf eigener GPUs attraktiver, was das Mietgeschäft belastet.",
+   "wirkung": "Die Meldung nennt Nebius ausdrücklich als Betroffenen, da dessen Wachstum auf langen Mietverträgen beruht. Strengere Konditionen können Kunden zum Eigenkauf bewegen und die Nachfrage dämpfen, wobei unklar bleibt, wie stark der Effekt tatsächlich ausfällt.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -4.0,
+    -1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T22:33:27Z",
+   "reaktion": {
+    "start": 106.17,
+    "seit": 0.0
+   }
+  },
+  {
    "key": "806415885ccc96:NVDA",
    "ticker": "NVDA",
    "titel": "Microsoft bestätigt Windows-11-Update 2027 zur erneuten Reduzierung des RAM-Verbrauchs, Tester erhalten es im Januar",
@@ -414,7 +544,8 @@
    "gefunden": "2026-12-18T21:48:15Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -448,7 +579,8 @@
    "gefunden": "2026-12-18T21:48:29Z",
    "reaktion": {
     "start": 36.72,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -481,7 +613,8 @@
    "gefunden": "2026-12-18T21:48:15Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -513,7 +646,8 @@
    "gefunden": "2026-12-18T21:48:24Z",
    "reaktion": {
     "start": 106.17,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -546,7 +680,8 @@
    "gefunden": "2026-12-18T21:33:25Z",
    "reaktion": {
     "start": 36.72,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -2384,6 +2519,38 @@
     "start": 105.24,
     "seit": 0.88,
     "1h": 0.55
+   }
+  },
+  {
+   "key": "f53e694684518c:IONQ",
+   "ticker": "IONQ",
+   "titel": "Nach Korrekturmaßnahmen vergibt FAA IBM Rahmenvertrag über 488 Mio. $ zur Modernisierung von Altanwendungen",
+   "titel_original": "Following corrective action, FAA awards $488M ATLAS legacy application modernization IDIQ to IBM",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZU5iWm1EWlFSZjlELXotTFBkUkxVZEQ1YXZud2FNVHJVQ0pIMXB1Zi1ka0xwN0NWWXJtbVJzV3pkRWFRSHRFNzBLQVg4dDFwVDRsZU5DaVA1MUprMS1rYy1GZTF2SVdyaEN3MEJQeDV3dGR1dVRfdE9VcDAtWnNWOGRacmp6WUowZlJ2SmFFTHpKd0E1c2preklxV20?oc=5",
+   "quelle": "OrangeSlices AI",
+   "zeit": "2026-12-18T19:10:53Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Auftrag",
+   "zusammenfassung": "Die US-Luftfahrtbehörde FAA hat IBM einen Rahmenauftrag über 488 Mio. $ für die Modernisierung der ATLAS-Altanwendungen erteilt. Es handelt sich um einen Auftrag an einen Konkurrenten.",
+   "wirkung": "Der Auftrag betrifft klassische IT-Modernisierung und nicht Quantencomputing. Für IonQ ist er nur insofern relevant, als IBM im Staatsgeschäft stark vertreten ist. Der direkte Kurseffekt dürfte gering sein.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T22:33:31Z",
+   "reaktion": {
+    "start": 36.24,
+    "1h": 0.47,
+    "seit": 1.32
    }
   },
   {
@@ -4927,6 +5094,40 @@
     "start": 139.3072,
     "seit": 1.37,
     "1h": -0.07
+   }
+  },
+  {
+   "key": "5c4dfc7af7bb82:NVDA",
+   "ticker": "NVDA",
+   "titel": "Nvidia-Aktie fällt auf neues 52-Wochen-Tief – der letzte Tiefstand lag nach Jensen Huangs Rücktritt als CEO",
+   "titel_original": "Nvidia Stock Just Plunged to a New 52-Week Low. The Last Low It Set Was After Jensen Huang Resigned as CEO.",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5YUUpPdy03TzFTb2hSSDIzcUJQQ1I4aXk0ek5pS2EzSWFVdWtxV1M4ZEowSUU1a3FPbk03ejFNamtORm1XNnFZengtNnY4RDFyVV8zSng0NFE?oc=5",
+   "quelle": "Webull",
+   "zeit": "2026-12-18T17:43:35Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "jensen-huang",
+    "ki-boom",
+    "nvidia-datacenter"
+   ],
+   "stimmung": -2,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Die Nvidia-Aktie hat ein neues 52-Wochen-Tief erreicht. Der bisherige Tiefpunkt stammte aus der Zeit nach Huangs Rücktritt als CEO.",
+   "wirkung": "Ein neues Jahrestief signalisiert negative Marktstimmung und mögliche Sorgen um KI-Nachfrage oder Führung. Der Kursrückgang kann sich fortsetzen, aber auch eine Bodenbildung ist möglich; die Ursache ist aus der Meldung nicht eindeutig.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -4.0,
+    -1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T22:33:19Z",
+   "reaktion": {
+    "start": 139.3072,
+    "1h": -0.07,
+    "seit": 1.37
    }
   },
   {
@@ -25266,7 +25467,8 @@
    "reaktion": {
     "start": 137.77,
     "1h": -1.28,
-    "seit": 2.5
+    "seit": 2.5,
+    "1d": null
    }
   },
   {
@@ -25299,7 +25501,8 @@
    "reaktion": {
     "start": 102.34,
     "seit": 3.74,
-    "1h": 1.9
+    "1h": 1.9,
+    "1d": null
    }
   },
   {
@@ -25332,7 +25535,8 @@
    "reaktion": {
     "start": 102.34,
     "seit": 3.74,
-    "1h": 1.9
+    "1h": 1.9,
+    "1d": null
    }
   },
   {
@@ -25364,7 +25568,8 @@
    "reaktion": {
     "start": 33.05,
     "seit": 11.1,
-    "1h": 2.21
+    "1h": 2.21,
+    "1d": null
    }
   },
   {
@@ -25397,7 +25602,8 @@
    "reaktion": {
     "start": 33.05,
     "1h": 2.21,
-    "seit": 11.1
+    "seit": 11.1,
+    "1d": null
    }
   },
   {
@@ -25431,7 +25637,8 @@
    "reaktion": {
     "start": 9.32,
     "1h": 2.84,
-    "seit": 11.8
+    "seit": 11.8,
+    "1d": null
    }
   },
   {
@@ -25465,7 +25672,8 @@
    "reaktion": {
     "start": 11.25,
     "1h": 2.84,
-    "seit": 17.42
+    "seit": 17.42,
+    "1d": null
    }
   },
   {
@@ -25497,7 +25705,8 @@
    "reaktion": {
     "start": 137.77,
     "seit": 2.5,
-    "1h": -1.28
+    "1h": -1.28,
+    "1d": null
    }
   },
   {
@@ -25532,7 +25741,8 @@
    "reaktion": {
     "start": 102.34,
     "seit": 3.74,
-    "1h": 1.9
+    "1h": 1.9,
+    "1d": null
    }
   },
   {
