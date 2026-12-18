@@ -1,6 +1,171 @@
 {
- "stand": "2026-12-18T05:32:05Z",
+ "stand": "2026-12-18T05:47:19Z",
  "meldungen": [
+  {
+   "key": "c5fc58e2c1d56d:NVDA",
+   "ticker": "NVDA",
+   "titel": "Micron-Zahlen werfen neues Risiko für Samsung- und SK-Hynix-Aktien auf",
+   "titel_original": "Micron’s earnings expose a new risk for Samsung and SK Hynix stocks",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObTVaT19FdjRxZ1FuYkdGZ3dBVkJfQUgtRmFMOFpPaG1RXzRiQXhuUWN2VGFvWUYxNS03Nl9jaTVZYk1CdngwY1hmeGwyZUE5WWw1UEdmTzNtQWE2aVBLald1ekw3SmtFeDR1eXM5TEcxd0FnVTBBdWFnNTVGeWh4UnZOeUp5dzhEbC1sTmxfOTRIZ0o0VlgwZFRDMFA1azFHdTRUR2UwcTM?oc=5",
+   "quelle": "Invezz",
+   "zeit": "2026-12-18T05:41:23Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "micron",
+    "nvidia-datacenter",
+    "samsung",
+    "sk-hynix"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Konkurrenz",
+   "zusammenfassung": "Ein Bericht von Invezz sieht nach Micron-Zahlen ein neues Risiko für die Aktien von Samsung und SK Hynix, den HBM-Speicherlieferanten von Nvidia.",
+   "wirkung": "Wenn Micron bei HBM-Speicher stärker wird oder Preise unter Druck setzt, könnte das die Margen von SK Hynix belasten und indirekt die Lieferkette für Nvidia-GPUs beeinflussen. Die Aussage ist eine Analystenmeinung ohne konkrete neue Fakten zu Nvidia, die Wirkung auf den Nvidia-Kurs dürfte gering sein.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -0.5,
+    0.2
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T05:44:47Z",
+   "reaktion": {
+    "start": 137.77,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "70493cbf7081ca:NVDA",
+   "ticker": "NVDA",
+   "titel": "Texas genehmigt Luftgenehmigungen für Gaskraftwerk im Permian Basin zur Stromversorgung eines Microsoft-Rechenzentrums",
+   "titel_original": "Texas approves air permits for Permian Basin gas plant to power Microsoft data center",
+   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPWXpOa3Uzb0hpbVloMnZ1UEdHQ0VlbmRqaXVGS3Z0bjdta0VxNEcxNC1HYmdNVEloUXpFZzhpT21WSEI4NzdfQmJwblNZcldEakRwQ1l0c1ItVl8xdHNUQnBIT0xvTk5zODRTUDlKeG5xaHFzdXdOa2FXR1RtWUtyMWx1UFhvRVdGVHlYcERFYmhLa0FOaDFIbFJWRlFRMF9WT2xDVy1tejdTMTZqZDhFSHREd1g3a1Rid1hkSF9kYVdPY3pvUVZvZW8yTHZUQ2pMR18ydU5XY2hHTm90QnFNZFlraFlmemJ0YzFfT2ZQN3JfT0N0VzVuMUJzc0xOMmpKRzRjTEVZemp1Sjg?oc=5",
+   "quelle": "newswest9.com",
+   "zeit": "2026-12-18T05:39:04Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "ki-boom",
+    "microsoft",
+    "nvidia-datacenter"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 1,
+   "zeitraum": "langfristig",
+   "kategorie": "Kunde",
+   "zusammenfassung": "Die Behörden in Texas haben Luftgenehmigungen für ein Gaskraftwerk erteilt, das ein Microsoft-Rechenzentrum mit Strom versorgen soll.",
+   "wirkung": "Der Ausbau von Rechenzentren bei Microsoft, einem großen GPU-Kunden, deutet auf anhaltende KI-Infrastrukturinvestitionen hin. Der direkte Effekt auf den Nvidia-Kurs ist aber gering und indirekt.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.3
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T05:44:47Z",
+   "reaktion": {
+    "start": 137.77,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "70493cbf7081ca:NBIS",
+   "ticker": "NBIS",
+   "titel": "Texas erteilt Luftgenehmigungen für Gaskraftwerk im Permian Basin zur Stromversorgung eines Microsoft-Rechenzentrums",
+   "titel_original": "Texas approves air permits for Permian Basin gas plant to power Microsoft data center",
+   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPWXpOa3Uzb0hpbVloMnZ1UEdHQ0VlbmRqaXVGS3Z0bjdta0VxNEcxNC1HYmdNVEloUXpFZzhpT21WSEI4NzdfQmJwblNZcldEakRwQ1l0c1ItVl8xdHNUQnBIT0xvTk5zODRTUDlKeG5xaHFzdXdOa2FXR1RtWUtyMWx1UFhvRVdGVHlYcERFYmhLa0FOaDFIbFJWRlFRMF9WT2xDVy1tejdTMTZqZDhFSHREd1g3a1Rid1hkSF9kYVdPY3pvUVZvZW8yTHZUQ2pMR18ydU5XY2hHTm90QnFNZFlraFlmemJ0YzFfT2ZQN3JfT0N0VzVuMUJzc0xOMmpKRzRjTEVZemp1Sjg?oc=5",
+   "quelle": "newswest9.com",
+   "zeit": "2026-12-18T05:39:04Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "ki-boom",
+    "microsoft",
+    "rz-ausbau"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "Im Permian Basin in Texas wurden Luftgenehmigungen für ein Gaskraftwerk erteilt, das ein Rechenzentrum von Microsoft mit Strom versorgen soll. Es geht um die Energieinfrastruktur für KI-Rechenzentren, nicht direkt um Nebius.",
+   "wirkung": "Der Ausbau der Stromversorgung für Hyperscaler-Rechenzentren zeigt, dass die Nachfrage nach KI-Infrastruktur weiter wächst, was dem Thema Rechenzentrums-Ausbau zugutekommt. Der direkte Einfluss auf Nebius ist gering, da es sich um ein Microsoft-Projekt in Texas handelt und nicht um Nebius' eigene Standorte.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.5
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T05:44:55Z",
+   "reaktion": {
+    "start": 102.34,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "31de721016100a:NVDA",
+   "ticker": "NVDA",
+   "titel": "SK-Hynix-Halbleiterwerk soll nächstes Jahr in Betrieb gehen, Bypass-Pipeline 2031",
+   "titel_original": "SK Hynix Semiconductor Plant to Operate Next Year, Bypass Pipeline in 2031",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNT2Ffc0ZFeXJzLVQ0OU50TjJxNzZOZ2FQbnBWZ0JselplMm42cnQ1Z1lVa29IMklxVkx0aDdkSl9OTzJYLU11YlRHZHRXXzBpRFdXMGhlQ3VtVml2RV8zcTFNbm40bHlmWjFxbHBGSDVhNGVyeVdUNDZhbEhnU01oQ1Z3dFJFeGRK?oc=5",
+   "quelle": "조선일보",
+   "zeit": "2026-12-18T05:34:58Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "ki-boom",
+    "nvidia-datacenter",
+    "sk-hynix"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Zulieferer",
+   "zusammenfassung": "Laut koreanischer Berichterstattung soll ein neues SK-Hynix-Halbleiterwerk im nächsten Jahr den Betrieb aufnehmen. Eine Bypass-Pipeline ist für 2031 geplant.",
+   "wirkung": "Mehr Produktionskapazität bei SK Hynix, dem wichtigen HBM-Lieferanten, kann die Versorgung mit Speicher für Nvidia-GPUs verbessern und Engpässe mildern. Das ist positiv für die Lieferfähigkeit, der Kurseffekt ist aber schwer abzuschätzen.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.4
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T05:44:47Z",
+   "reaktion": {
+    "start": 137.77,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "f1604edb0dcefa:IONQ",
+   "ticker": "IONQ",
+   "titel": "IonQ Aktie: Donnerstagsplus von 9,8 Prozent",
+   "titel_original": "IonQ Aktie: Donnerstagsplus von 9,8 Prozent",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1xbG5TRmRrX3cwNGlGdjdBbTFkWDBzcWU3WnFuRjBhUDFJM0NXbzQ3MkxtZnRiOEFvVHRyM3hQQ0xQd3ZrTGZnMnlhNmhJTXJIaU1PQkFyM19GZG9lTTJNeTE3N1ZKZlEwcG80NEZuRm5VUnBhVGZhOHUxRmg?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-18T05:30:08Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "ionen-fallen",
+    "quanten-thema"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Die IonQ-Aktie hat am Donnerstag laut AktienCheck.de um 9,8 Prozent zugelegt. Der Text liefert keine Ursache für den Kursanstieg.",
+   "wirkung": "Ein solcher Tagesgewinn spiegelt oft kurzfristige Stimmung oder Momentum im volatilen Quantencomputing-Sektor wider. Ohne erkennbaren Auslöser ist unklar, ob der Anstieg Bestand hat. Die Meldung allein rechtfertigt keine Einschätzung der fundamentalen Lage.",
+   "sicherheit": 0.4,
+   "erwartung": [
+    -3.0,
+    2.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T05:44:57Z",
+   "reaktion": {
+    "start": 33.05,
+    "seit": 0.0
+   }
+  },
   {
    "key": "4d2c7560dd0c7e:NVDA",
    "ticker": "NVDA",
@@ -31,6 +196,68 @@
    "gefunden": "2026-12-18T05:29:42Z",
    "reaktion": {
     "start": 137.77,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "ca93f50f639685:NVDA",
+   "ticker": "NVDA",
+   "titel": "Microsoft-IIS-Sicherheitslücke: US-Außenministerium nimmt Netzwerksysteme offline",
+   "titel_original": "Microsoft IIS Vulnerability Fallout Continues: U.S. State Department Takes Some Network Systems Offline Over \"Potential Security Incident\"",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5nSjZ0Z1BmVnVmcXN1dFZOemdzUnFFZnBwRXlsQUJUWmlyU1gwaUd3WmNZZmdmQU1MVmkwMEx5VkQ5c2VlUGNJQ2VLV2c0R2lfNFN0cGQ1WjJPcmlWdzRoaUlYUEhzQU1UVU9SUE5RR3hyZENZZ1E?oc=5",
+   "quelle": "BigGo Finance",
+   "zeit": "2026-12-18T05:25:00Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Recht",
+   "zusammenfassung": "Nach einer Sicherheitslücke in Microsofts IIS nimmt das US-Außenministerium einige Netzwerksysteme wegen eines möglichen Sicherheitsvorfalls offline.",
+   "wirkung": "Sicherheitsvorfälle bei Microsoft können Vertrauen und Reputation belasten, betreffen Nvidia aber nur mittelbar als Kunde. Der Einfluss auf den Nvidia-Kurs dürfte gering bleiben.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -0.2,
+    0.1
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T05:44:47Z",
+   "reaktion": {
+    "start": 137.77,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "ca93f50f639685:NBIS",
+   "ticker": "NBIS",
+   "titel": "Microsoft-IIS-Schwachstelle: US-Außenministerium nimmt Netzwerksysteme wegen möglichen Sicherheitsvorfalls vom Netz",
+   "titel_original": "Microsoft IIS Vulnerability Fallout Continues: U.S. State Department Takes Some Network Systems Offline Over \"Potential Security Incident\"",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5nSjZ0Z1BmVnVmcXN1dFZOemdzUnFFZnBwRXlsQUJUWmlyU1gwaUd3WmNZZmdmQU1MVmkwMEx5VkQ5c2VlUGNJQ2VLV2c0R2lfNFN0cGQ1WjJPcmlWdzRoaUlYUEhzQU1UVU9SUE5RR3hyZENZZ1E?oc=5",
+   "quelle": "BigGo Finance",
+   "zeit": "2026-12-18T05:25:00Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Recht",
+   "zusammenfassung": "Nach einer Sicherheitslücke in Microsofts IIS-Webserver hat das US-Außenministerium einige Netzwerksysteme vorsorglich offline genommen. Es handelt sich um einen Sicherheitsvorfall bei einer Behörde.",
+   "wirkung": "Für Nebius und seine GPU-Cloud hat das nur indirekte Relevanz, am ehesten als Reputationsthema für Microsoft. Eine größere Kursbewegung ist unwahrscheinlich, sofern sich der Vorfall nicht auf Cloud-Kunden ausweitet.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T05:44:55Z",
+   "reaktion": {
+    "start": 102.34,
     "seit": 0.0
    }
   },
@@ -159,6 +386,41 @@
    "gefunden": "2026-12-18T04:59:37Z",
    "reaktion": {
     "start": 137.77,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "1e3bf2704973c1:NVDA",
+   "ticker": "NVDA",
+   "titel": "Nvidia-Optionen stark gehandelt bei Lutnicks Senatsanhörung, ein Verkäufer kassierte 13 Millionen Dollar",
+   "titel_original": "Nvidia Options Went Wild During Howard Lutnick’s Senate Grilling and One Seller Collected $13 Million: Report",
+   "link": "https://finance.yahoo.com/markets/options/articles/nvidia-options-went-wild-during-043546698.html?.tsrc=rss",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-18T04:35:46Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "china",
+    "exportverbot",
+    "jensen-huang",
+    "nvidia-datacenter"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Das Options-Handelsvolumen auf Nvidia stieg während der Senatsanhörung von Handelsminister Lutnick deutlich über den Durchschnitt, die Aktie legte im regulären Handel fast 12 Prozent zu.",
+   "wirkung": "Die Anhörung von Lutnick dürfte mit Exportregeln für Chips zusammenhängen, was für Nvidia wichtig ist. Der Kursanstieg zeigt starkes Interesse, aber die Ursache bleibt unklar; die Meldung allein ist kein verlässliches Signal für die weitere Entwicklung.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -1.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T05:44:47Z",
+   "reaktion": {
+    "start": 137.77,
+    "1h": null,
     "seit": 0.0
    }
   },
@@ -4497,6 +4759,39 @@
     "start": 102.34,
     "seit": 0.0,
     "1h": null
+   }
+  },
+  {
+   "key": "84a290063546dd:NBIS",
+   "ticker": "NBIS",
+   "titel": "Microsoft meldet 1 Milliarde monatliche Bing-Nutzer nach größerem KI-Suche-Update",
+   "titel_original": "Microsoft says Bing hit 1 billion monthly users as AI search gets a major upgrade",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSWNlak9ENXJxTDdYeXJDNHltUnhyS3pYN284VWRiVDFONF9WUEZhU2tVNzB6QjZMakIzWjl4UFpRaVFIQm9CUzFmNWZVQUpqM09xbkFCZWNKSVFYdDBOZmdvS0xRTFlpN21VTmxsMzEzZEltemdaYjJzZTIyREtVb05ORHF0NlYtVzM3czZPTU1Cck1CZjRYUm5SRk4wMm1FVkY1QnJwYWhXWEhs?oc=5",
+   "quelle": "Windows Report",
+   "zeit": "2026-12-17T22:20:59Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "ki-boom",
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "Microsoft meldet, dass Bing eine Milliarde monatliche Nutzer erreicht hat, und kündigt ein großes Update der KI-Suche an. Das betrifft die Consumer-Sparte von Microsoft.",
+   "wirkung": "Für Nebius ist das wenig relevant, da es um Such-Endkunden geht. Mittelbar könnte mehr KI-Suche auch den Bedarf an Rechenkapazität bei Microsoft erhöhen, der Effekt auf den Kurs ist aber gering und schwer abzuschätzen.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    0.3
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T05:44:55Z",
+   "reaktion": {
+    "start": 102.34,
+    "1h": null,
+    "seit": 0.0
    }
   },
   {
@@ -31707,7 +32002,8 @@
    "reaktion": {
     "start": 93.38,
     "1h": 11.06,
-    "seit": 9.6
+    "seit": 9.6,
+    "1d": null
    }
   },
   {
@@ -31742,7 +32038,8 @@
    "reaktion": {
     "start": 326.57,
     "1h": 0.18,
-    "seit": 0.66
+    "seit": 0.66,
+    "1d": null
    }
   },
   {
@@ -43777,6 +44074,39 @@
    ],
    "methode": "ki",
    "gefunden": "2026-12-18T00:43:57Z",
+   "reaktion": {
+    "start": 85.52,
+    "1h": 1.22,
+    "1d": 21.27,
+    "seit": 19.67
+   }
+  },
+  {
+   "key": "1817d20b24889c:NBIS",
+   "ticker": "NBIS",
+   "titel": "Windows-11-Update bremst PCs beim Start aus: Microsoft bestätigt TPM-Probleme",
+   "titel_original": "Windows-11-Update bremst PCs beim Start aus: Microsoft bestätigt TPM-Probleme - diese Versionen sind betroffen",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNUM0RVJFRFN2ZzBFbG1ST1VvMkM4d2sxcEpscHdjZmcyWU13bFBPTzc3LVBhSjFuTGVuTTR2SjFrSGVkR0F6ajFrLVZYU0Z5S3ZiQW9jWDk0eXdlMG4tcnhrSTJGanJJTXdhcXdGRHRWdVpTOEhLZ0dJRDhKSTY2aXA5cDViOU9IOWxIRE41TG54eFhkd2Q4T3NVZlNxZGV0NVZZbmFsTmdhTDJnRzlnV2dfSjVqMnlYYUpETEVZRWU3QnZUcWRRYw?oc=5",
+   "quelle": "Netzwelt",
+   "zeit": "2026-12-16T12:30:00Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "Ein Windows-11-Update verlangsamt bei einigen PCs den Start, Microsoft hat TPM-Probleme bestätigt. Betroffen sind bestimmte Versionen.",
+   "wirkung": "Die Meldung betrifft Endgeräte und hat keinen direkten Bezug zu Nebius oder dessen Kernmarkt. Kein relevanter Kurseinfluss zu erwarten.",
+   "sicherheit": 0.8,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T05:44:55Z",
    "reaktion": {
     "start": 85.52,
     "1h": 1.22,
