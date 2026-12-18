@@ -1,6 +1,106 @@
 {
- "stand": "2026-12-18T07:02:36Z",
+ "stand": "2026-12-18T07:17:45Z",
  "meldungen": [
+  {
+   "key": "d89f11248a0717:AAPL",
+   "ticker": "AAPL",
+   "titel": "JPMorgan zu TSMC: CoWoS-Kapazitätsausbau bis 2028, Kursziel NT$3.300",
+   "titel_original": "JPMorgan on TSMC: CoWoS Capacity Expansion to Continue Through 2028, Target Price NT$3,300",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5PaFJIbEd3NmN4TEFWYmp2blZTc2RUSFhldUgzMjdvMUtCWGY1RHVkdVZOdGJBRmhxVWNaX1Z3NXQxRDg0RENKWFhicEExRmZuYVZjTkl2cFJ5RGRWRzF5ME4xa09IWThrNEw3ZkhpR2xuMzBCRHc?oc=5",
+   "quelle": "BigGo Finance",
+   "zeit": "2026-12-18T07:10:17Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "iphone",
+    "mac",
+    "tsmc"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "JPMorgan erwartet, dass TSMC seine CoWoS-Kapazitäten (Chip-Verpackung für KI-Beschleuniger) bis 2028 weiter ausbaut, und hat ein Kursziel von NT$3.300 genannt.",
+   "wirkung": "Ein robuster Kapazitätsausbau bei TSMC signalisiert eine stabile Versorgung mit fortschrittlichen Chips, die Apple für seine A- und M-Prozessoren braucht. Der direkte Effekt auf den Apple-Kurs ist gering und mittelbar, da die Analystenmeinung zu TSMC bereits teilweise eingepreist sein dürfte.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T07:15:03Z",
+   "reaktion": {
+    "start": 328.73,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "d89f11248a0717:NVDA",
+   "ticker": "NVDA",
+   "titel": "JPMorgan zu TSMC: CoWoS-Kapazitätsausbau läuft bis 2028, Kursziel NT$3.300",
+   "titel_original": "JPMorgan on TSMC: CoWoS Capacity Expansion to Continue Through 2028, Target Price NT$3,300",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5PaFJIbEd3NmN4TEFWYmp2blZTc2RUSFhldUgzMjdvMUtCWGY1RHVkdVZOdGJBRmhxVWNaX1Z3NXQxRDg0RENKWFhicEExRmZuYVZjTkl2cFJ5RGRWRzF5ME4xa09IWThrNEw3ZkhpR2xuMzBCRHc?oc=5",
+   "quelle": "BigGo Finance",
+   "zeit": "2026-12-18T07:10:17Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "nvidia-datacenter",
+    "tsmc"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 3,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "JPMorgan erwartet, dass TSMC seine CoWoS-Verpackungskapazität bis 2028 weiter ausbaut, und nennt ein Kursziel von NT$3.300 für die TSMC-Aktie.",
+   "wirkung": "CoWoS ist der Engpass für Nvidia-GPUs mit HBM-Speicher; mehr Kapazität stützt die Lieferfähigkeit und damit die Umsatzerwartungen für Nvidia. Ob die Ausbaupläne wie geplant umgesetzt werden, bleibt unsicher, und die Meldung ist eine Analystenmeinung ohne neue Fakten zu Nvidia.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T07:15:13Z",
+   "reaktion": {
+    "start": 137.77,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "8726eef62f4c1b:NBIS",
+   "ticker": "NBIS",
+   "titel": "CoreWeave-CDS-Spread fällt um 105 Basispunkte, da Sorgen über KI-Schulden nachlassen; Spreads von Oracle und Nvidia sinken ebenfalls",
+   "titel_original": "CoreWeave CDS spread plunges 105 bps as AI debt concerns ease; Oracle, Nvidia spreads decline",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQcFN1YzloQnBwallKMTJfcmVncEI1UWN2V1lGVVMzcy1jaXRRVkRPa2tZbUZHUDNCSXlEY2tWVktMcHVtYlhEcTZjMDBlaTJlZE1pcHdDN1A4MXphSFlERnZEYjJKOExfZmJTbXN1SmhOUExXd3pJUjZjbGt2Q29qdG5GRFF4U2w0WkxJNmotWUd5d1N6aVFJcHUwY3Y1aHkxMzFVZElEYmpyOEhWb2JvcnA3UWFfaHl3RDhVUkc0NlFhUDB3VFNRZy1TZWFrTENhWjdRM0JfdzVzeE9GeVZkdmlxdWZKam9lM3dYVg?oc=5",
+   "quelle": "Moneycontrol.com",
+   "zeit": "2026-12-18T07:08:06Z",
+   "via": "coreweave",
+   "via_name": "CoreWeave",
+   "knoten": [
+    "NVDA",
+    "coreweave",
+    "finanzierung",
+    "ki-boom",
+    "oracle"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Kapital",
+   "zusammenfassung": "Die Kreditausfallabsicherung (CDS) auf CoreWeave ist deutlich gesunken, was auf nachlassende Sorgen über die Verschuldung der KI-Cloud-Anbieter hinweist. Auch die Spreads für Oracle und Nvidia gehen zurück.",
+   "wirkung": "Der Rückgang der CDS-Spreads deutet auf eine entspannte Stimmung bei den Kreditgebern für den KI-Cloud-Sektor hin, was die Finanzierungskosten für Wettbewerber wie CoreWeave und indirekt auch für Nebius senken könnte. Ob sich das im Aktienkurs niederschlägt, ist unsicher, da CDS-Bewegungen stark von der Gesamtstimmung am Markt abhängen.",
+   "sicherheit": 0.55,
+   "erwartung": [
+    0.0,
+    2.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T07:15:15Z",
+   "reaktion": {
+    "start": 102.34,
+    "seit": 0.0
+   }
+  },
   {
    "key": "79e4a87097e591:NVDA",
    "ticker": "NVDA",
@@ -99,6 +199,38 @@
    "gefunden": "2026-12-18T07:00:08Z",
    "reaktion": {
     "start": 102.34,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "aaab6717f66bd8:NVDA",
+   "ticker": "NVDA",
+   "titel": "SK Hynix: Werk Yongin startet nächstes Jahr, Bypass-Pipeline 2031",
+   "titel_original": "SK Hynix Yongin Plant Starts Next Year, Bypass Pipeline in 2031",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNT2Ffc0ZFeXJzLVQ0OU50TjJxNzZOZ2FQbnBWZ0JselplMm42cnQ1Z1lVa29IMklxVkx0aDdkSl9OTzJYLU11YlRHZHRXXzBpRFdXMGhlQ3VtVml2RV8zcTFNbm40bHlmWjFxbHBGSDVhNGVyeVdUNDZhbEhnU01oQ1Z3dFJFeGRK?oc=5",
+   "quelle": "조선일보",
+   "zeit": "2026-12-18T06:44:18Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "nvidia-datacenter",
+    "sk-hynix"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 3,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Kapital",
+   "zusammenfassung": "SK Hynix plant, das Werk Yongin im nächsten Jahr in Betrieb zu nehmen, und eine Bypass-Pipeline soll 2031 folgen.",
+   "wirkung": "Mehr HBM-Kapazität von SK Hynix, dem wichtigen HBM-Lieferanten von Nvidia, kann die Versorgung entspannen und die Abhängigkeit von Engpässen mindern. Die Wirkung auf den Nvidia-Kurs ist aber eher langfristig und hängt vom Zeitplan ab.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T07:15:13Z",
+   "reaktion": {
+    "start": 137.77,
     "seit": 0.0
    }
   },
@@ -322,7 +454,8 @@
    "gefunden": "2026-12-18T06:15:05Z",
    "reaktion": {
     "start": 137.77,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -353,7 +486,8 @@
    "gefunden": "2026-12-18T06:29:59Z",
    "reaktion": {
     "start": 328.73,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -386,7 +520,8 @@
    "gefunden": "2026-12-18T07:00:02Z",
    "reaktion": {
     "start": 137.77,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -418,7 +553,8 @@
    "gefunden": "2026-12-18T07:00:08Z",
    "reaktion": {
     "start": 102.34,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -6318,6 +6454,39 @@
    }
   },
   {
+   "key": "5cf4912c238b57:NVDA",
+   "ticker": "NVDA",
+   "titel": "Asiatische Börsen uneinheitlich: Nikkei +1,20 %, Kospi -0,06 %; Samsung und SK Hynix geben nach",
+   "titel_original": "Börsen in Japan und Südkorea schließen uneinheitlich; Nikkei schließt 1,20 % im Plus, Kospi 0,06 % im Minus; Samsung, SK Hynix geben nach",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOFNHeWRxVUIwUzZqaEhYYTV3WE1HWnJua0wyTzlSQ3k2OFdLZHJ6ZUw5YlVucWh5UXJsNVNMX0pjQXFBRC1rVk1RZmFJbGpIeHBlcHM3d184eTBrcVAtSGhabnRQYTR1aEZHS3ZQM1ZqYjlOWEk3TDJGaUh5c2dqSHpEdzlHaDBlUEpkUU43dzM2OGV4QWhaUTk3d0xBREtZdHB6b083bmkyTXhVbDN1eVlEeXFtUF82a1kwOFlwUzNPbW1fV1M5UFZxWjBBOThrM2lpTDh6LVRCZw?oc=5",
+   "quelle": "TradingKey",
+   "zeit": "2026-12-17T22:00:00Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "samsung",
+    "sk-hynix"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Der Nikkei schloss leicht im Plus, der Kospi leicht im Minus, Samsung und SK Hynix verloren an Wert.",
+   "wirkung": "Tagesbewegung ohne Unternehmensnachricht; für Nvidia sind nur die Speicherwerte als Stimmungsindikator am Rand relevant.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    -0.5,
+    0.5
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T07:15:13Z",
+   "reaktion": {
+    "start": 137.77,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
    "key": "22a741383bede9:MP",
    "ticker": "MP",
    "titel": "MP Materials: Aktie ist stark gefallen, aber noch kein Kauf (NYSE:MP)",
@@ -6448,6 +6617,38 @@
     "start": 137.77,
     "seit": 0.0,
     "1h": null
+   }
+  },
+  {
+   "key": "867ecfaf98c48d:AAPL",
+   "ticker": "AAPL",
+   "titel": "Foxconn und EMP planen E-Auto-Fertigung im polnischen Jaworzno",
+   "titel_original": "Foxconn und EMP planen E-Auto-Fertigung im polnischen Jaworzno",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxON1pSS0NmdjZMWWtZcHNMamVYVGVfTVQ5Uzl3bnIxeS05OW9MMkVBbjlLZU5wMHZNcDJsc0puZEhFcWlWV3VPMmJiUGgwZVE1N1hHRzhsZy1neEphWGVfVVVUUlZYUzV5ZlAxY2p0OVNEMUs4LW5sSUZkZnRqXzc2c0IyUmpIdDJOekg1cU45OTZTRzNSdGd1RTIwbXpKWGppZk9nZ0JiTzI?oc=5",
+   "quelle": "Dosya Haber",
+   "zeit": "2026-12-17T21:50:00Z",
+   "via": "foxconn",
+   "via_name": "Foxconn",
+   "knoten": [
+    "foxconn"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "langfristig",
+   "kategorie": "Kapital",
+   "zusammenfassung": "Foxconn und EMP planen laut Bericht eine Elektroauto-Fertigung im polnischen Jaworzno. Es handelt sich um eine Diversifizierung außerhalb der Elektronikfertigung.",
+   "wirkung": "Ein Engagement Foxconns im Automobilbereich kann Kapazitäten und Management-Aufmerksamkeit binden, hat aber für die iPhone-Fertigung von Apple voraussichtlich nur geringe Auswirkungen. Die Wirkung auf den Apple-Kurs bleibt sehr begrenzt und unsicher.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T07:15:03Z",
+   "reaktion": {
+    "start": 328.73,
+    "1h": null,
+    "seit": 0.0
    }
   },
   {
@@ -32799,7 +33000,8 @@
    "reaktion": {
     "start": 326.57,
     "seit": 0.66,
-    "1h": 0.18
+    "1h": 0.18,
+    "1d": null
    }
   },
   {
@@ -32832,7 +33034,8 @@
    "reaktion": {
     "start": 326.57,
     "1h": 0.18,
-    "seit": 0.66
+    "seit": 0.66,
+    "1d": null
    }
   },
   {
@@ -32865,7 +33068,8 @@
    "reaktion": {
     "start": 326.57,
     "1h": 0.18,
-    "seit": 0.66
+    "seit": 0.66,
+    "1d": null
    }
   },
   {
@@ -32900,7 +33104,8 @@
    "reaktion": {
     "start": 93.38,
     "1h": 11.06,
-    "seit": 9.6
+    "seit": 9.6,
+    "1d": null
    }
   },
   {
@@ -32930,7 +33135,8 @@
    "reaktion": {
     "start": 326.57,
     "1h": 0.18,
-    "seit": 0.66
+    "seit": 0.66,
+    "1d": null
    }
   },
   {
@@ -32964,7 +33170,8 @@
    "reaktion": {
     "start": 8.69,
     "1h": 7.36,
-    "seit": 7.25
+    "seit": 7.25,
+    "1d": null
    }
   },
   {
@@ -32996,7 +33203,8 @@
    "reaktion": {
     "start": 93.38,
     "1h": 11.06,
-    "seit": 9.6
+    "seit": 9.6,
+    "1d": null
    }
   },
   {
