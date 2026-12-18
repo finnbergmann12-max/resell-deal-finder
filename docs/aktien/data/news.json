@@ -1,6 +1,104 @@
 {
- "stand": "2026-12-18T03:16:53Z",
+ "stand": "2026-12-18T03:32:00Z",
  "meldungen": [
+  {
+   "key": "f2486e88bf7686:NVDA",
+   "ticker": "NVDA",
+   "titel": "Dow Jones-Futures fallen, Micron bricht ein, nachdem Nvidia den Nasdaq-Anstieg anführt",
+   "titel_original": "Dow Jones Futures Fall, Micron Tumbles After Nvidia Leads Nasdaq Surge",
+   "link": "https://finance.yahoo.com/m/9fb619af-df1b-3b63-a8a9-e50c60331585/dow-jones-futures-fall%2C.html?.tsrc=rss",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-18T03:18:11Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "ki-boom",
+    "micron",
+    "nvidia-datacenter"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Nvidia war am Donnerstag Treiber einer starken Nasdaq-Erholung. Micron übertraf die Erwartungen bei den Zahlen, die Aktie gab aber spät am Tag nach.",
+   "wirkung": "Die Nasdaq-Stärke stützt die Stimmung rund um Nvidia kurzfristig. Die Schwäche bei Micron kann auf Druck im HBM-Speichersegment hindeuten, ist aber aus dieser Meldung allein nicht sicher abzuleiten.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T03:29:35Z",
+   "reaktion": {
+    "start": 137.77,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "87a14ac291cb60:AAPL",
+   "ticker": "AAPL",
+   "titel": "Foxconn entlässt Ingrasys-Mitarbeiter wegen mutmaßlichen Nvidia-Diebstahls",
+   "titel_original": "Foxconn Fires Ingrasys Staff Over Alleged Nvidia Theft",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObHd5N00xRUtVN0t5UDdQNG95RzF4bGQ2eURSS3VycUpQMmZYdGQ2b3RVVldVQlIxdlFtNDFwTXpxWEVKM0UtZS1peWwxM3AycUhoOHA0VU9ZcWVsQ21ZeWZfT3F1LWp2R3BoUERrRkpjWlNNR1U3bHc0TUNlOGRtWnUzdHBLTjFMOEFUOUtrZzZGdw?oc=5",
+   "quelle": "Briefs Finance",
+   "zeit": "2026-12-18T03:16:00Z",
+   "via": "foxconn",
+   "via_name": "Foxconn",
+   "knoten": [
+    "foxconn"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "Foxconn soll Mitarbeiter seiner Tochter Ingrasys entlassen haben, denen Diebstahl von Nvidia-Technologie vorgeworfen wird. Der Vorfall betrifft vor allem einen Auftragsfertiger für Server und nicht die iPhone-Montage.",
+   "wirkung": "Für Apple dürfte das kaum direkte Auswirkungen haben, da es um Serverhardware und einen Konflikt zwischen Foxconn und Nvidia geht. Ein Reputationsrisiko für Foxconn als Hauptmontagepartner ist theoretisch denkbar, aber derzeit nicht erkennbar kursrelevant. Die Einschätzung ist mit hoher Unsicherheit behaftet, da Details fehlen.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T03:29:24Z",
+   "reaktion": {
+    "start": 328.73,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "2877a8269e98dc:NVDA",
+   "ticker": "NVDA",
+   "titel": "NVIDIA Aktie: Lutnick weist Huang Schuld am Chip-Schmuggel zurück",
+   "titel_original": "NVIDIA Aktie: Lutnick weist Huang Schuld am Chip-Schmuggel zurück",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSmN2dGNWcXI2M09oSmlEZU1mal93SnNocWN2SE5zWHV4QUN6UFAzLXJCWlEzdGhjT290bVp6ck5TNzZtcEZwYS1MemJ3QnVnaGhVMjNKa09rbUZPdGZpVm10QWE0b2hRYy1lSHNBS1NuU2J2Q0JIZ0VkUzVEc3pOTlVLQlRfUHRzMkplbTJ5eWhxVVlnY01iS1dEcUk?oc=5",
+   "quelle": "Goldesel.de",
+   "zeit": "2026-12-18T03:09:07Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "china",
+    "exportverbot",
+    "jensen-huang",
+    "nvidia-datacenter"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 3,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Exportverbot",
+   "zusammenfassung": "Im Zusammenhang mit Chip-Schmuggel nach China wird die Verantwortung von Jensen Huang diskutiert. Handelsminister Lutnick weist laut Bericht eine Schuld zurück.",
+   "wirkung": "Politische Debatten über Chip-Schmuggel können die Exportregeln verschärfen und das China-Geschäft belasten. Der Ausgang ist offen, die Meldung ist eher eine Schlagzeile als eine konkrete Maßnahme.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -2.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T03:29:35Z",
+   "reaktion": {
+    "start": 137.77,
+    "seit": 0.0
+   }
+  },
   {
    "key": "9e06bff961768a:NVDA",
    "ticker": "NVDA",
@@ -164,7 +262,8 @@
    "gefunden": "2026-12-18T02:29:24Z",
    "reaktion": {
     "start": 102.34,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -729,6 +828,39 @@
    ],
    "methode": "ki",
    "gefunden": "2026-12-18T02:29:20Z",
+   "reaktion": {
+    "start": 137.77,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "a90fab3f559051:NVDA",
+   "ticker": "NVDA",
+   "titel": "Südkoreas KOSPI nähert sich dem Ende einer sechsmonatigen Korrektur; Samsung Electronics und SK Hynix mit 20 % Erholungspotenzial, Ziel 6.000",
+   "titel_original": "South Korea's KOSPI Nears End of Six-Month Correction; Samsung Electronics, SK Hynix Seen With 20% Rebound Potential, Target 6,000",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE95UlJYYmstOWhPSXVSVm1PSzFEek9kWElnX1Q0QklHbk9TRDVSMHlnNG9EVmZOdlFxaEQwTHFDTWdGajEwZm1YT2FZR1hDak0xR25taUJmNTJBclVZYmNzV3VoYVhvWlEwSFBTYkFNWHNNaWdWRlE?oc=5",
+   "quelle": "BigGo Finance",
+   "zeit": "2026-12-18T00:55:00Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "samsung",
+    "sk-hynix"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 1,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Eine Finanzseite sieht im koreanischen Markt und bei Samsung sowie SK Hynix Erholungspotenzial von rund 20 Prozent. Es handelt sich um eine Einschätzung, nicht um eine neue Unternehmensnachricht.",
+   "wirkung": "Positive Stimmung bei den Speicherwerten kann auf die HBM-Nachfrage ausstrahlen. Da es nur eine Prognose einer Quelle ist, ist der Einfluss auf Nvidia gering.",
+   "sicherheit": 0.4,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T03:29:35Z",
    "reaktion": {
     "start": 137.77,
     "1h": null,
@@ -15936,6 +16068,39 @@
    }
   },
   {
+   "key": "b4449dcfd9f178:NBIS",
+   "ticker": "NBIS",
+   "titel": "Warum schießt die Nebius-Aktie heute nach oben?",
+   "titel_original": "Why is Nebius stock surging today? By Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZktlbHJBbGdSMlBrNlZ5Yld3amF5b1VtQmJIa3pteURDWkRnNnlmVnRFalpyMTdSTVBSamJkU3Exc3FoRGpGcEgtV1pBRjR4T0swRDhUVTFJWW9NUlFkMkRVV3RZME5rcUlQZ0RTdU95Y3pMYU5XOG9Lc1FBTU5RRzV4U2pJTEh3QVVINzhyTkJzSldvWWVGaWh3?oc=5",
+   "quelle": "Investing.com UK",
+   "zeit": "2026-12-17T15:16:00Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "ki-boom",
+    "nebius-cloud"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Die Nebius-Aktie legt laut Investing.com deutlich zu. Der Artikel selbst liefert im vorliegenden Text jedoch keine konkreten Ursachen.",
+   "wirkung": "Ohne nachvollziehbaren Auslöser ist unklar, ob der Anstieg auf Nachrichten zu Kunden wie Microsoft oder Meta, auf Sektorbewegungen bei KI-Infrastruktur oder auf reine Spekulation zurückgeht. Kurzfristige Kursspitzen dieser Art können schnell wieder abgegeben werden. Die Meldung ist eher ein Hinweis auf erhöhte Aufmerksamkeit als eine inhaltliche Neuigkeit.",
+   "sicherheit": 0.3,
+   "erwartung": [
+    -2.0,
+    2.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T03:29:38Z",
+   "reaktion": {
+    "start": 102.45,
+    "1h": 1.26,
+    "seit": -0.11
+   }
+  },
+  {
    "key": "d759cf5f167de1:NVDA",
    "ticker": "NVDA",
    "titel": "Lutnick-Anhörung heute: Die 17-monatige Megaspeed-Lücke und ihre Bedeutung für die Nvidia-Aktie",
@@ -24523,6 +24688,70 @@
    }
   },
   {
+   "key": "94bb7afc25ec6a:NVDA",
+   "ticker": "NVDA",
+   "titel": "SK Hynix sagt, es habe noch nicht über eine Chipfabrik in Japan entschieden",
+   "titel_original": "SK Hynix says it has not decided on a Japan chip facility",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE11OW5OYUFzN3Y1VDcwZ0g0cWFmQU1XRmtPUmFNTUhJOUg0SW85RFZDODB6YVNJbzFxNXlxdEo0bXJBTDl4dWY4OGNBOURxQnljdkN2eEkzVWJZQ0VobWhjUFROZmlRSExKZDd6dWhGUDFrWGNM?oc=5",
+   "quelle": "Crypto Briefing",
+   "zeit": "2026-12-17T11:26:24Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "sk-hynix"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Kapital",
+   "zusammenfassung": "SK Hynix hat laut Meldung noch keine Entscheidung über eine mögliche Chipfabrik in Japan getroffen.",
+   "wirkung": "Eine offene Standortentscheidung hat für Nvidia keine direkte Kursrelevanz. Sie könnte langfristig die Speicherversorgung betreffen, ist aber noch unkonkret.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T03:29:35Z",
+   "reaktion": {
+    "start": 123.06,
+    "1h": 8.98,
+    "seit": 11.95
+   }
+  },
+  {
+   "key": "f2e16bec227148:NVDA",
+   "ticker": "NVDA",
+   "titel": "Ist die Nvidia-Aktie jetzt eine Kaufgelegenheit?",
+   "titel_original": "Is Nvidia Stock Worth Buying Right Now?",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcU94T21vUloyQzhqeHFVN05IUzIxRzF1VWN5T0hINXJ4by16Z1NXRlRqMTd6RERHTEpIdnUtcTUtblFNcDBGYXVyVU9PVVNJUjFRNGRzTF9tcy0wRnpNR3pST1d4N0hneE5SejcxcHYtQ3JpNllXWmNZS0tCOHdRcG9lWUdxWGJF?oc=5",
+   "quelle": "The Motley Fool",
+   "zeit": "2026-12-17T11:25:02Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "nvidia-datacenter"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Ein Meinungsbeitrag fragt, ob sich der Kauf der Nvidia-Aktie lohnt. Neue Fakten werden laut Titel nicht geliefert.",
+   "wirkung": "Meinungsartikel dieser Art haben in der Regel geringen Kurseinfluss. Sie spiegeln eher bereits bekannte Argumente wider.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T03:29:35Z",
+   "reaktion": {
+    "start": 123.06,
+    "1h": 8.98,
+    "seit": 11.95
+   }
+  },
+  {
    "key": "3de5224c962708:AAPL",
    "ticker": "AAPL",
    "titel": "TSMC kündigt 22,6-Milliarden-Dollar-Fabrik für 2nm in Texas an",
@@ -24555,6 +24784,39 @@
     "start": 326.57,
     "1h": 0.18,
     "seit": 0.66
+   }
+  },
+  {
+   "key": "3de5224c962708:NVDA",
+   "ticker": "NVDA",
+   "titel": "TSMC kündigt eine 22,6 Mrd. Dollar teure, 2-nm-fähige Fabrik in Texas an – dritte US-Anlage von TSMC nur rund 50 km von Elon Musks Terafab entfernt",
+   "titel_original": "TSMC announces a $22.6 billion 2nm-capable fab in Texas — third TSMC US facility is around 30 miles from Elon Musk's Terafab",
+   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOeko0anFsNEw4dlVvdlV5VWczWEdEUnZYOURGNFNSVjJNVFpNTzFiNEhuR2NfbWdfTUpNUW5uRVR1MzdEQmdyejVuOEw5YkYxWThKZDJNaF9JSXE2ZmNyT3E2ZGl3WkYyRzIxRFAwOTRrTDlYMEpjcFM3YklpOHVHck9ncDN4b0J5a0owMFlJaTYwc1I3THh2Z2NqT3FGMExSdW9JX1FVajl4M3NSTS1YQUJhWUg0OU9rLVpySkVzTlhWdW5ZNElKLVU5Wmg3SEp0MnVNY25wQlJUOE8wbjlNblBBTjhnenNzZDVONmdzQmpsQkw2WWk3al84SXhTcWxiQ0tfWGstcVZKM2RwN1E?oc=5",
+   "quelle": "Tom's Hardware",
+   "zeit": "2026-12-17T11:25:00Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "nvidia-datacenter",
+    "tsmc"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 3,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "TSMC plant eine große 2-nm-fähige Fabrik in Texas mit 22,6 Mrd. Dollar Investition. Damit wird die US-Fertigungsbasis ausgebaut.",
+   "wirkung": "Mehr Fertigungskapazität in den USA kann die Lieferkette für Nvidia-GPUs langfristig stabilisieren und Exportrisiken etwas abfedern. Ein Effekt auf Liefermengen kommt jedoch erst in Jahren.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    2.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T03:29:35Z",
+   "reaktion": {
+    "start": 123.06,
+    "1h": 8.98,
+    "seit": 11.95
    }
   },
   {
@@ -30170,7 +30432,8 @@
    "reaktion": {
     "start": 93.38,
     "1h": 11.06,
-    "seit": 9.6
+    "seit": 9.6,
+    "1d": null
    }
   },
   {
@@ -30203,7 +30466,8 @@
    "reaktion": {
     "start": 29.97,
     "1h": 8.24,
-    "seit": 10.28
+    "seit": 10.28,
+    "1d": null
    }
   },
   {
