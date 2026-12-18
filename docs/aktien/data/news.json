@@ -1,6 +1,137 @@
 {
- "stand": "2026-12-18T12:18:45Z",
+ "stand": "2026-12-18T12:34:55Z",
  "meldungen": [
+  {
+   "key": "aac32b2d574046:NVDA",
+   "ticker": "NVDA",
+   "titel": "Dow Jones Futures: Techs fallen nach Micron-Zahlen, nachdem Nvidia-getriebene Rally; Palantir unter fünf KI-Käufen",
+   "titel_original": "Dow Jones Futures: Techs Fall On Micron Earnings After Nvidia-Led Rally; Palantir Among Five AI Buys",
+   "link": "https://finance.yahoo.com/m/9fb619af-df1b-3b63-a8a9-e50c60331585/dow-jones-futures%3A-techs-fall.html?.tsrc=rss",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-18T12:24:51Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "ki-boom",
+    "micron",
+    "nvidia-datacenter"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Nvidia führte eine starke Nasdaq-Rally an. Micron hat die Erwartungen übertroffen, die Aktie gab aber spät am Tag nach.",
+   "wirkung": "Die Rally stützt den Kurs kurzfristig. Micron ist HBM-Zulieferer und seine guten Zahlen zeigen eine anhaltend hohe KI-Nachfrage, was positiv für Nvidia ist. Der späte Rückgang bei Micron deutet auf bereits eingepreiste Erwartungen hin.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -1.0,
+    2.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T12:32:27Z",
+   "reaktion": {
+    "start": 137.77,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "1c76fd8c6ce570:AAPL",
+   "ticker": "AAPL",
+   "titel": "Apple liegt bei KI laut Mark Gurman „ein Jahr plus“ hinter der Konkurrenz zurück – die Premium-Bewertung lässt dafür keinen Spielraum",
+   "titel_original": "Apple Is “a Year Plus Behind” in AI, per Mark Gurman. Its Premium Multiple Doesn’t Leave Room for That",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPaVVrV1BfVGU5bmRCRUxxcW85U3hiYUxtTzVCeElzYUVOVW9nWF9FaEdwQ2p6MkdGZWt5TzVhRkhEakl5ZGVzM3d2Sl8wc1JXSS1oRlVHeUxVV0dqWEpEa0cyMEtnVTNPblNldmxZMkJJcTJ5OWdmbFpieHhpNmxWYzZkczlFYXlLR1poLWtwTmF5Qms0WUF6SndSTlY5QU9GNTJXTVJUSmhlOUhUOGFGbnJ5SW91QlFvX0gzcmI5LS1iZFFMWWJqZ002NjVyamlVUWp5ZXN5elJHVFRWQXY0eXZoN3lsb0pocEJYVXV6RVUyejlSUmhv?oc=5",
+   "quelle": "TIKR.com",
+   "zeit": "2026-12-18T12:23:30Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "apple-intelligence",
+    "apple-services",
+    "iphone"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Ein Analysebericht unter Berufung auf Mark Gurman stellt fest, dass Apple bei Künstlicher Intelligenz rund ein Jahr hinter Wettbewerbern liegt. Gleichzeitig wird argumentiert, dass die hohe Bewertung der Aktie wenig Raum für diesen Rückstand lasse.",
+   "wirkung": "Die Meldung ist eher eine Meinung als eine neue Tatsache, dürfte aber die Diskussion über die Bewertung belasten. Sollte der KI-Rückstand im Kurs stärker bepreist werden, könnte die Aktie unter Druck geraten. Unsicher bleibt, wie stark Anleger diese Einschätzung tatsächlich gewichten.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -2.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T12:32:16Z",
+   "reaktion": {
+    "start": 328.73,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "fa5e9c23eb9af1:IONQ",
+   "ticker": "IONQ",
+   "titel": "IonQ-Aktie und die indische Quantencomputing-Partnerschaft: Was Anleger beachten sollten",
+   "titel_original": "IonQ Stock And The India Quantum Computing Partnership Investors Should Watch",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdUJJenhuVU13elZjLXRjeHJHQmVWRUxBenZzUFVfTHg1NUVLTmxYaTN0dFRMY045TUtJU3V3MHdCcGVCbElLRmlQOXo3c19HelZBUGZYdTQ2ZFBPRU5GNVJ6UlA1R3N4amtnU2k2OWg1TkNDNHlQb0c1WTVzNTNMQm5GUDMzelNzQ1lZbDR3TG4yMnBoV0pJcHJ3VEFOWU9xbm5KWk54Vlh5MXVVTmlQM2tkT0s5aVJLZFFkYmQ5RHA3bVdaUHfSAcsBQVVfeXFMTk9qbDZZMmpmY3pnSmFQcGtPU0h4bmxQNnkwYmhhSENfQ3RvS3dIU0VNV3NDUGFwbGZKS1hlV3pkRGRPaXpnSFcyMUp1V3NXMmZnX2hHRkFYUXhnT0ZmVk5YeVhUWmVJaFJyelBILUpaU3F4WXA0ejdrdHdoTzM1cU1pOUZiNlA5MHNaa09KR3VLRUM0Zk9KX2cxTGRsR0lfQWVBZUMwRjRqU3p3Y1NuQVY1cmJ3ZjNBa1MyTEhYSXVmV3RDbks0ZGhsRTA?oc=5",
+   "quelle": "Simply Wall St",
+   "zeit": "2026-12-18T12:15:04Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "ionq-netz",
+    "quanten-thema"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Partnerschaft",
+   "zusammenfassung": "Ein Finanzportal beleuchtet eine Quantencomputing-Partnerschaft von IonQ mit Indien. Der Artikel selbst enthält nur die Überschrift und keine konkreten Vertragsdetails oder Zahlen.",
+   "wirkung": "Eine neue internationale Partnerschaft kann das Interesse an der Aktie stützen und Vertrauen in die Expansion signalisieren. Da keine Volumina oder finanziellen Eckdaten genannt werden, ist der Effekt wahrscheinlich gering und kurzlebig. Unklar bleibt, ob die Partnerschaft neu oder bereits bekannt ist.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    2.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T12:32:34Z",
+   "reaktion": {
+    "start": 33.05,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "2ed5507c0302c1:NBIS",
+   "ticker": "NBIS",
+   "titel": "CoreWeave Aktie: Analysten trotzen dem Abverkauf",
+   "titel_original": "CoreWeave Aktie: Analysten trotzen dem Abverkauf",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVTZNaXVfUDRINElkS0VkV3NVcjNBLVg3bFI3cUtWaWEwYXRCaFFPeEpwbUVzZC0ycURNZU5IanpLRTBTQzRhbnZQWXNzYWp5eDBxUUkzRV9QTUYwRzhCOF9lWlJwcUFfb3pYYncyU0RTS2tEbGwxV2JQbkVsX1c1V2Z6OHlKeUxZb3hHVy1mOFFraWVWS1lxNjV6REhiSHByNVhzMmVFcmtBY1pmRUd1N2NqU3F3ZU5MZnFj?oc=5",
+   "quelle": "AD HOC NEWS",
+   "zeit": "2026-12-18T12:14:28Z",
+   "via": "coreweave",
+   "via_name": "CoreWeave",
+   "knoten": [
+    "coreweave",
+    "ki-boom",
+    "nebius-cloud"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Die Meldung berichtet, dass Analysten die CoreWeave-Aktie trotz eines Kursrückgangs weiterhin positiv einschätzen. Der Inhalt ist nur ein Ad-hoc-Teaser ohne konkrete Zahlen.",
+   "wirkung": "CoreWeave ist direkter Konkurrent von Nebius im Markt für KI-Cloud-Kapazität. Positive Analystenstimmen können den Sektor kurzfristig stützen, die Aussagekraft für Nebius ist aber gering und die Quelle wenig detailliert.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T12:32:31Z",
+   "reaktion": {
+    "start": 102.34,
+    "seit": 0.0
+   }
+  },
   {
    "key": "6cfac0064d4f3c:NVDA",
    "ticker": "NVDA",
@@ -28,6 +159,39 @@
    ],
    "methode": "ki",
    "gefunden": "2026-12-18T12:16:13Z",
+   "reaktion": {
+    "start": 137.77,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "beaf61e103810c:NVDA",
+   "ticker": "NVDA",
+   "titel": "NVIDIA Aktie: Lutnick verlangt mehr Einsatz gegen Chip-Schmuggel",
+   "titel_original": "NVIDIA Aktie: Lutnick verlangt mehr Einsatz gegen Chip-Schmuggel",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTHZITUR3T3JIazlMc0JBWUJ0VkNfdUx2T0FUWFRaazRtaS1ydmVZWlpHNG45T2ZhNTFJNWt2Q0dTdEROdEU1VzFtUXJLMC01emp1ZDgwdXRTczRUSjlVZ0hQLTN5bDE3RUdLMVFyZDA3WWV2MVN0RjNxWXkxOW9JWUFCYnl3ckZDb3k2WlJQY1VaYzJ3bkFVOUhIRQ?oc=5",
+   "quelle": "Goldesel.de",
+   "zeit": "2026-12-18T12:06:18Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "china",
+    "exportverbot",
+    "nvidia-datacenter"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 3,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Politik",
+   "zusammenfassung": "US-Handelsminister Lutnick fordert verstärkte Maßnahmen gegen den Schmuggel von Nvidia-Chips, vermutlich in Richtung China.",
+   "wirkung": "Strengere Kontrollen oder Exportregeln könnten den Zugang zu China und die Verkäufe in Teilen des Marktes einschränken. Der Umfang ist unklar, eine konkrete Verschärfung ist noch nicht beschlossen.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -3.0,
+    -1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T12:32:27Z",
    "reaktion": {
     "start": 137.77,
     "seit": 0.0
@@ -190,6 +354,39 @@
    ],
    "methode": "ki",
    "gefunden": "2026-12-18T12:16:13Z",
+   "reaktion": {
+    "start": 137.77,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "a7250815f763d2:NVDA",
+   "ticker": "NVDA",
+   "titel": "Was kommt als Nächstes für Nvidia nach Lutnicks Befragung im Kongress",
+   "titel_original": "What’s next for Nvidia after Lutnick’s grilling in Congress",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9iYURudTNSMllkY1F6OHZrV0hJUEJSV0dBbXBrVVNzNmZmSWRuaWR3aE9JcVRrbVM5THlMMS1hcXFpM1pzLVZCSzRJM21sbXFOTjVGVjhaSXZxYlZQOGlydkdkdlZJZFZYWVZ4N1dobHBQR3lJV3ExSHBfZ9IBgAFBVV95cUxOcFRZR2ctU2RDVkVIbFdmTENaNU56NGRudkh6OHRZdnB6WWVIY1JNcWJEVlJYTkhhZ1NlU2V0cl9OZXlZZVpFUzdjNUc2dlo1UWpEU2tiY2VnZTBWbUlOX3o5bWxPMkUxX0RsSlJ4dWxtU0NpTHdqaWgxclpMdks3Wg?oc=5",
+   "quelle": "CNBC",
+   "zeit": "2026-12-18T12:00:01Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "china",
+    "exportverbot",
+    "nvidia-datacenter"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 3,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Politik",
+   "zusammenfassung": "Handelsminister Lutnick wurde im Kongress zu Chip-Exporten befragt. Der Artikel fragt, welche Folgen das für Nvidia hat.",
+   "wirkung": "Eine verschärfte Haltung im Kongress kann Exportbeschränkungen nach China wahrscheinlicher machen. Das wäre ein Risiko für den China-Umsatz, dessen Höhe aber unklar bleibt.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -3.0,
+    -1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T12:32:27Z",
    "reaktion": {
     "start": 137.77,
     "seit": 0.0
@@ -811,7 +1008,8 @@
    "gefunden": "2026-12-18T11:46:07Z",
    "reaktion": {
     "start": 137.77,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -844,7 +1042,8 @@
    "gefunden": "2026-12-18T11:46:07Z",
    "reaktion": {
     "start": 137.77,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -876,7 +1075,8 @@
    "gefunden": "2026-12-18T11:46:15Z",
    "reaktion": {
     "start": 102.34,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -907,7 +1107,8 @@
    "gefunden": "2026-12-18T11:46:07Z",
    "reaktion": {
     "start": 137.77,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -941,7 +1142,8 @@
    "gefunden": "2026-12-18T12:02:19Z",
    "reaktion": {
     "start": 137.77,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -973,7 +1175,8 @@
    "gefunden": "2026-12-18T11:31:49Z",
    "reaktion": {
     "start": 137.77,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -1006,7 +1209,8 @@
    "gefunden": "2026-12-18T11:31:49Z",
    "reaktion": {
     "start": 137.77,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -1039,7 +1243,8 @@
    "gefunden": "2026-12-18T11:31:49Z",
    "reaktion": {
     "start": 137.77,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -31410,7 +31615,8 @@
    "reaktion": {
     "start": 93.4,
     "1h": 10.63,
-    "seit": 9.57
+    "seit": 9.57,
+    "1d": null
    }
   },
   {
@@ -31442,7 +31648,8 @@
    "reaktion": {
     "start": 8.69,
     "1h": 7.36,
-    "seit": 7.25
+    "seit": 7.25,
+    "1d": null
    }
   },
   {
@@ -31474,7 +31681,8 @@
    "reaktion": {
     "start": 123.28,
     "seit": 11.75,
-    "1h": 8.43
+    "1h": 8.43,
+    "1d": null
    }
   },
   {
@@ -31506,7 +31714,8 @@
    "reaktion": {
     "start": 93.38,
     "1h": 11.06,
-    "seit": 9.6
+    "seit": 9.6,
+    "1d": null
    }
   },
   {
@@ -31534,7 +31743,8 @@
    "reaktion": {
     "start": 8.69,
     "1h": 7.36,
-    "seit": 7.25
+    "seit": 7.25,
+    "1d": null
    }
   },
   {
@@ -31566,7 +31776,8 @@
    "reaktion": {
     "start": 93.4,
     "1h": 10.63,
-    "seit": 9.57
+    "seit": 9.57,
+    "1d": null
    }
   },
   {
@@ -31598,7 +31809,8 @@
    "reaktion": {
     "start": 326.57,
     "seit": 0.66,
-    "1h": 0.18
+    "1h": 0.18,
+    "1d": null
    }
   },
   {
@@ -31631,7 +31843,8 @@
    "reaktion": {
     "start": 93.4,
     "seit": 9.57,
-    "1h": 10.63
+    "1h": 10.63,
+    "1d": null
    }
   },
   {
@@ -31665,7 +31878,8 @@
    "reaktion": {
     "start": 93.4,
     "1h": 10.63,
-    "seit": 9.57
+    "seit": 9.57,
+    "1d": null
    }
   },
   {
@@ -31700,7 +31914,8 @@
    "reaktion": {
     "start": 123.06,
     "1h": 8.98,
-    "seit": 11.95
+    "seit": 11.95,
+    "1d": null
    }
   },
   {
@@ -31734,7 +31949,8 @@
    "reaktion": {
     "start": 123.06,
     "1h": 8.98,
-    "seit": 11.95
+    "seit": 11.95,
+    "1d": null
    }
   },
   {
@@ -31768,7 +31984,8 @@
    "reaktion": {
     "start": 123.06,
     "1h": 8.98,
-    "seit": 11.95
+    "seit": 11.95,
+    "1d": null
    }
   },
   {
@@ -31800,7 +32017,8 @@
    "reaktion": {
     "start": 123.28,
     "seit": 11.75,
-    "1h": 8.43
+    "1h": 8.43,
+    "1d": null
    }
   },
   {
@@ -31834,7 +32052,8 @@
    "reaktion": {
     "start": 326.49,
     "1h": -0.01,
-    "seit": 0.69
+    "seit": 0.69,
+    "1d": null
    }
   },
   {
@@ -31869,7 +32088,8 @@
    "reaktion": {
     "start": 123.28,
     "seit": 11.75,
-    "1h": 8.43
+    "1h": 8.43,
+    "1d": null
    }
   },
   {
@@ -31903,7 +32123,8 @@
    "reaktion": {
     "start": 93.4,
     "seit": 9.57,
-    "1h": 10.63
+    "1h": 10.63,
+    "1d": null
    }
   },
   {
@@ -31935,7 +32156,8 @@
    "reaktion": {
     "start": 123.28,
     "seit": 11.75,
-    "1h": 8.43
+    "1h": 8.43,
+    "1d": null
    }
   },
   {
@@ -31968,7 +32190,8 @@
    "reaktion": {
     "start": 326.57,
     "seit": 0.66,
-    "1h": 0.18
+    "1h": 0.18,
+    "1d": null
    }
   },
   {
@@ -32004,7 +32227,8 @@
    "reaktion": {
     "start": 123.06,
     "1h": 8.98,
-    "seit": 11.95
+    "seit": 11.95,
+    "1d": null
    }
   },
   {
@@ -32036,7 +32260,8 @@
    "reaktion": {
     "start": 93.4,
     "1h": 10.63,
-    "seit": 9.57
+    "seit": 9.57,
+    "1d": null
    }
   },
   {
@@ -32068,7 +32293,8 @@
    "reaktion": {
     "start": 123.06,
     "1h": 8.98,
-    "seit": 11.95
+    "seit": 11.95,
+    "1d": null
    }
   },
   {
@@ -32102,7 +32328,8 @@
    "reaktion": {
     "start": 123.28,
     "seit": 11.75,
-    "1h": 8.43
+    "1h": 8.43,
+    "1d": null
    }
   },
   {
