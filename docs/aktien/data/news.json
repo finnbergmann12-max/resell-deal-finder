@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-18T02:40:59Z",
+ "stand": "2026-12-18T02:47:06Z",
  "meldungen": [
   {
    "key": "72aab0caec8aca:NVDA",
@@ -22339,6 +22339,40 @@
    }
   },
   {
+   "key": "4d51d3340cbf05:NVDA",
+   "ticker": "NVDA",
+   "titel": "SK hynix stellt STCO-Plattform für 16-Hi-HBM und KI-Dienstoptimierung vor",
+   "titel_original": "SK hynix Presents STCO Platform for 16-Hi HBM and AI Service Optimization",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNXhHb1ZmOHpNaGh4b1FvYVF1MGpvN2h2VTkzZ1NiNlVVOGxoUmtLUWY0MFd2Z2czOUFueHd4cmRGNU80RktWTW8xaU5JRlBwdDFXRHJQNXIweUQwSTFGdG9LckkyWFNRQ2lFVndCREJRaWtEUEdSa3VhVE5GSDkteldCOGIyM3JvQmFLZVBLdURXNlJWSG9GSm85azdZbGs0R0gyaA?oc=5",
+   "quelle": "EEHerald",
+   "zeit": "2026-12-17T12:23:45Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "ki-boom",
+    "nvidia-datacenter",
+    "sk-hynix"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "SK Hynix hat eine Plattform (STCO) vorgestellt, die den Einsatz von 16-Hi-HBM-Speicher für KI-Dienste optimieren soll. Der Artikel enthält kaum Details.",
+   "wirkung": "Fortschritte bei HBM-Speicher mit höherer Stapelhöhe sind für Nvidias KI-Beschleuniger relevant, da SK Hynix ein Hauptlieferant ist. Die Meldung ist aber technisch und kurzfristig ohne direkte Kursbedeutung; eine Bewegung der Nvidia-Aktie ist unwahrscheinlich.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T02:44:45Z",
+   "reaktion": {
+    "start": 123.06,
+    "1h": 8.98,
+    "seit": 11.95
+   }
+  },
+  {
    "key": "8051a7bb07a8b4:NVDA",
    "ticker": "NVDA",
    "titel": "Warum steigt die Nvidia-Aktie heute?",
@@ -22604,6 +22638,38 @@
     "start": 93.4,
     "1h": 10.63,
     "seit": 9.57
+   }
+  },
+  {
+   "key": "ff2348f2af3450:NVDA",
+   "ticker": "NVDA",
+   "titel": "Microsoft untersucht Anmeldeprobleme bei 365 in Europa",
+   "titel_original": "Microsoft Investigates 365 Sign-In Problems in Europe",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbVF5djAyeXlDYnpUdGRaaDZndW5heXd6SUk2em9LQzBCV1A1ZzBwNW92X1BHMGt2MVF6T0xUZ0tzUDhhTEoyVm96Wm1hbDNsQkJjTktCaWliU0xkUmhLOEtIVERnN21kWDlGbmtMM1lTalFJNXBTRFFYa2NhdnlHdmt6SGIxWnB0dlNXaUxvTUt5Ui1nU0FuRnB3aXdjRU5h?oc=5",
+   "quelle": "The Defiant",
+   "zeit": "2026-12-17T12:19:33Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "Microsoft prüft Störungen bei der Anmeldung zu Microsoft 365 in Europa.",
+   "wirkung": "Eine Dienststörung bei Microsoft betrifft Nvidia nicht direkt. Allenfalls indirekt, falls Kunden Cloud-Projekte verzögern, was aber unwahrscheinlich und unbedeutend für den Nvidia-Kurs ist.",
+   "sicherheit": 0.8,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T02:44:45Z",
+   "reaktion": {
+    "start": 123.06,
+    "1h": 8.98,
+    "seit": 11.95
    }
   },
   {
@@ -22997,6 +23063,38 @@
    }
   },
   {
+   "key": "a370d981fac1e6:NVDA",
+   "ticker": "NVDA",
+   "titel": "Microsoft-365-Störung löst wiederholte Anmeldeaufforderungen und HTTP-503-Fehler aus",
+   "titel_original": "Microsoft 365 Outage Triggers Repeated Login Prompts and HTTP 503 Errors",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcld0QmE2dXM2RlVoQ0h3TWFDYXNnS0daeWpxSFZJbTEzbmpQM1REcHJCTVN1TzNqV2JXb2ZGeFFFZjIzWGxCcV9Cak4xVzdYU3RIMGFIejhBOHRWaDhJcUEzalhTaFdMVmpOZGpZQmdpZ1VXb013cC1pNGQ3cTI2UTdNWjZZNjM5TTh1MXJYUFpyQ0dpakZXM1dFSdIBoAFBVV95cUxPa0VTeUhOVjBYbVBXUWlsY1RXVTFjMjlkSTZaSnpTc2RkeG14SWpxNWtfZUo1YlZLOGNxeFN0NkhiV2JRUFFad2h4T0FkYUJ5OEtreC1SbTh1Y0FPd3ZReFczem5Qek5IQlhFbUtkWG9CX3NNZmdiRnY2YmI5ZFpEQWtyNUxaWWltZkFVRXlxVFV1Ny1ROXBlUVJRcmJZSk11?oc=5",
+   "quelle": "GBHackers News",
+   "zeit": "2026-12-17T12:05:44Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "Eine Störung bei Microsoft 365 verursacht wiederholte Login-Abfragen und HTTP-503-Fehler.",
+   "wirkung": "Technische Störung beim Kunden Microsoft ohne erkennbare Auswirkung auf Nvidias Geschäft oder Bewertung. Kein relevanter Kurseinfluss erwartet.",
+   "sicherheit": 0.8,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T02:44:45Z",
+   "reaktion": {
+    "start": 123.06,
+    "1h": 8.98,
+    "seit": 11.95
+   }
+  },
+  {
    "key": "a2f50b4ca33850:QBTS",
    "ticker": "QBTS",
    "titel": "IBM-Aktie: Stifel hebt Kursziel nach Quantum Day deutlich an",
@@ -23061,6 +23159,38 @@
     "start": 123.28,
     "seit": 11.75,
     "1h": 8.43
+   }
+  },
+  {
+   "key": "adc28425187052:NVDA",
+   "ticker": "NVDA",
+   "titel": "SK Hynix schließt zweite Runde des Aktienrückkaufs über 20 Billionen KRW ab",
+   "titel_original": "SK Hynix Completes Second Round of KRW 20 Trillion Share Buyback",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQXzdkZFhqM3ZRYmY3TlRCQ1I0dm9SVUM3cGp1VVhUVk44R2E4cTZpQ1k1LUtWdUNDSHNQMGF1M29HMHZ6bDF1XzBFS2t1ZVJGYlhBYUpVellvby1DWTN5bVFjeHgtZTl0SUluckNYUkZVS0lieDk1UVktVUdJeU4xd21nbHdwN2IwVlQycldnTF8wRWhKUUVRbVpRRXhsTGJ5?oc=5",
+   "quelle": "富途牛牛",
+   "zeit": "2026-12-17T12:03:27Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "sk-hynix"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Kapital",
+   "zusammenfassung": "SK Hynix hat die zweite Tranche seines Aktienrückkaufs im Umfang von 20 Billionen Won abgeschlossen.",
+   "wirkung": "Ein Aktienrückkauf beim Zulieferer SK Hynix stärkt dessen Finanzlage und Kursstützung, hat aber nur indirekte Wirkung auf Nvidia. Der Effekt auf den Nvidia-Kurs dürfte gering sein.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T02:44:45Z",
+   "reaktion": {
+    "start": 123.06,
+    "1h": 8.98,
+    "seit": 11.95
    }
   },
   {
@@ -23129,6 +23259,38 @@
    }
   },
   {
+   "key": "43e1db973cf6f7:NVDA",
+   "ticker": "NVDA",
+   "titel": "Cathie Wood verkauft weiter Nvidia-Aktien, Bill Ackman sagt, sie passt nicht zu seinen Kriterien: Ark verkauft weitere 5,3 Mio. US-Dollar an Aktien",
+   "titel_original": "Cathie Wood Keeps Selling Nvidia Stock as Bill Ackman Says It 'Doesn't Fit Our Criteria': Ark Dumps Another $5.3 Million Worth of Shares",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQelRLQzh6NldQYjlOYWVsbzlGZTFUamRDZ2hWTzM2ckdmejZrLU1ZVFdDb3BrTVBQMFZ6Xzl4dlkxQjVOQXUtbEFwZUVXZUptTVhDUDhSR0FNTmZEbEpJNnNfWDFTM1FoY1hGWks1cW91cXV0d081UlZremF6RV84UnliLWx0NnBMeURlRWFxNG1wNEZqYzJ0VkVoc1Bydw?oc=5",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-17T12:00:06Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "nvidia-datacenter"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Ark Invest von Cathie Wood hat weitere Nvidia-Aktien im Wert von 5,3 Millionen US-Dollar verkauft. Bill Ackman bewertet die Aktie als nicht passend zu seinen Kriterien.",
+   "wirkung": "Verkäufe bekannter Investoren können die Stimmung belasten, besonders wenn sie als Signal gelesen werden. Der Betrag ist im Verhältnis zu Nvidias Marktkapitalisierung gering, daher ist der Kurseffekt wahrscheinlich klein und kurzlebig.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -1.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T02:44:45Z",
+   "reaktion": {
+    "start": 123.06,
+    "1h": 8.98,
+    "seit": 11.95
+   }
+  },
+  {
    "key": "b3a84acececd98:NVDA",
    "ticker": "NVDA",
    "titel": "Schirmt Nvidia Führungskräfte mit einmaligen Aktienzuteilungen vor dem jüngsten Kursverfall ab?",
@@ -23192,6 +23354,40 @@
     "start": 123.28,
     "seit": 11.75,
     "1h": 8.43
+   }
+  },
+  {
+   "key": "5a273e2bb15a76:NVDA",
+   "ticker": "NVDA",
+   "titel": "TSMC kündigt Bau und Betrieb einer fortschrittlichen Halbleiterfabrik in Texas an",
+   "titel_original": "TSMC Announces Plan to Build and Operate an Advanced Semiconductor Fab in Texas",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE81dGMzcHkwTnZHX2w0SzlOUV9vRVprMHpINlJiRGNlQkthZDlKZFVsYjZUdHRXZDJUbkhqdWZDczY0OVFvR0JMNXFISjRPZw?oc=5",
+   "quelle": "TSMC",
+   "zeit": "2026-12-17T12:00:00Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "exportverbot",
+    "nvidia-datacenter",
+    "tsmc"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 3,
+   "zeitraum": "langfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "TSMC plant den Bau und Betrieb einer fortschrittlichen Halbleiterfabrik in Texas.",
+   "wirkung": "Da TSMC alle Nvidia-GPUs fertigt, kann eine zusätzliche Fertigung in den USA die Lieferkette diversifizieren und Exportrisiken mindern. Der Nutzen zeigt sich aber erst in Jahren, die Kursbewegung dürfte moderat sein.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T02:44:45Z",
+   "reaktion": {
+    "start": 123.06,
+    "1h": 8.98,
+    "seit": 11.95
    }
   },
   {
@@ -23330,6 +23526,38 @@
     "start": 123.28,
     "seit": 11.75,
     "1h": 8.43
+   }
+  },
+  {
+   "key": "d62497e18d365c:NVDA",
+   "ticker": "NVDA",
+   "titel": "Microsoft meldet aktive Ausnutzung der IIS2Bleed-Schwachstelle",
+   "titel_original": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcDRCUUhrMFZ6T2g1VGI5bjJwcldIbEg5am10ZjktVVRSdjgyVXBrci03MnV4YUpaTzZxb3BkZnU2djdMMzBYNW5ha1pudXM2Q3VfSnJwNV9nOEEzVlRSOWVSRHRYa0VjejJiWGVkbUJyZmVvQS1NbGt3MjVNZjdhWmJUNjFxeElZdzVkcWZDc09oVjJULWk2cEFrTW9pQdIBowFBVV95cUxPQWoyZE5FWnFtUVZEMzAtSUV0cWhDZDloZWROcUtHWDVscGtJNmRxZzBhVnQyMGkwU2NqcXp6MHFZbjMxT1RiUXdSLWtXWXI4dVBfWkxZZllJNm1JbWlKaEh4R0hJS3J1Nk5qU0hVNzh1N3hpZ3VBbWJJT19DYTRMMEgtdGR6MnFBV0l2Z0YyOE9INDhlNTVnZHFjV2RzUGhzNWM4?oc=5",
+   "quelle": "SecurityWeek",
+   "zeit": "2026-12-17T11:53:15Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Recht",
+   "zusammenfassung": "Microsoft bestätigt, dass die Sicherheitslücke IIS2Bleed in freier Wildbahn ausgenutzt wird.",
+   "wirkung": "Eine Sicherheitslücke bei Microsoft-Software betrifft Nvidia nicht direkt. Kein erkennbarer Einfluss auf Umsatz oder Kurs.",
+   "sicherheit": 0.8,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T02:44:45Z",
+   "reaktion": {
+    "start": 123.06,
+    "1h": 8.98,
+    "seit": 11.95
    }
   },
   {
@@ -23495,6 +23723,41 @@
     "start": 326.57,
     "seit": 0.66,
     "1h": 0.18
+   }
+  },
+  {
+   "key": "060e8f10f1b5b8:NVDA",
+   "ticker": "NVDA",
+   "titel": "NVIDIA Aktie: US-Senatsausschuss will Verwaltungsratschef anhören",
+   "titel_original": "NVIDIA Aktie: US-Senatsausschuss will Verwaltungsratschef anhören",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOd2tPX3JJZ1lWUlFWRzBPTlk3bjlYeHNpTV9SNTQwYlN0RjhtTk8zTFJTeEhEQ3R1S3oza1FzcTJnUG5iNy1PblNteElOSnBJaUpha012bWlOeVdQUjBQd0NhbkhTcVN1dmJCUjVJVHhKbDlicEctaUJtbVVpX3RoZXpFZzJEQ25kSDhCSDd0OVZWMEZXSktpUTBFVU0?oc=5",
+   "quelle": "Goldesel.de",
+   "zeit": "2026-12-17T11:45:24Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "china",
+    "exportverbot",
+    "jensen-huang",
+    "nvidia-datacenter"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Politik",
+   "zusammenfassung": "Ein US-Senatsausschuss möchte den Verwaltungsratschef von Nvidia, Jensen Huang, anhören. Die Gründe sind dem Artikel nach noch nicht klar erkennbar.",
+   "wirkung": "Eine politische Anhörung kann Unsicherheit schaffen, etwa zu Exportregeln oder Marktmacht, und die Aktie kurzfristig belasten. Der Ausgang ist offen, daher bleibt die Einschätzung unsicher.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -3.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T02:44:45Z",
+   "reaktion": {
+    "start": 123.06,
+    "1h": 8.98,
+    "seit": 11.95
    }
   },
   {
@@ -29731,7 +29994,8 @@
    "reaktion": {
     "start": 8.69,
     "1h": 7.94,
-    "seit": 7.25
+    "seit": 7.25,
+    "1d": null
    }
   },
   {
@@ -29765,7 +30029,8 @@
    "reaktion": {
     "start": 326.49,
     "1h": -0.01,
-    "seit": 0.69
+    "seit": 0.69,
+    "1d": null
    }
   },
   {
@@ -29800,7 +30065,8 @@
    "reaktion": {
     "start": 326.49,
     "1h": -0.01,
-    "seit": 0.69
+    "seit": 0.69,
+    "1d": null
    }
   },
   {
@@ -29828,7 +30094,8 @@
    "reaktion": {
     "start": 326.49,
     "1h": -0.01,
-    "seit": 0.69
+    "seit": 0.69,
+    "1d": null
    }
   },
   {
