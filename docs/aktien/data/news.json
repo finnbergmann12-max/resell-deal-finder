@@ -1,6 +1,38 @@
 {
- "stand": "2026-12-18T02:31:45Z",
+ "stand": "2026-12-18T02:40:59Z",
  "meldungen": [
+  {
+   "key": "72aab0caec8aca:NVDA",
+   "ticker": "NVDA",
+   "titel": "Microsoft Aktie: Am Donnerstag ging’s kräftig rauf!",
+   "titel_original": "Microsoft Aktie: Am Donnerstag ging’s kräftig rauf!",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPX3E3RHpEdDV0Y3ozdnQ0Z2lTbkpSel9Wem12WlNKVVZXLWc2ZmlxN05YMWdkUWtBSVZndlRFRFRIYXhmSzJ2bTZndWxueXlua01CMUFLanV2Nm12VWd4RXotU0laVnBoTzlPRWYyLXpfTTB1WWtxbTVfR0tDY0dYWHRvMkJPY2FaaEVMbUtB?oc=5",
+   "quelle": "Börse Global",
+   "zeit": "2026-12-18T02:32:23Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft",
+    "nvidia-datacenter"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Die Microsoft-Aktie ist am Donnerstag deutlich gestiegen. Die Meldung nennt keine konkreten Ursachen.",
+   "wirkung": "Als Kunde mit hohem Gewicht für Nvidia-GPUs könnte eine positive Stimmung bei Microsoft leicht auf das KI-Umfeld abstrahlen. Der direkte Effekt auf Nvidia dürfte gering sein, da Ursache und Hintergrund unklar sind.",
+   "sicherheit": 0.4,
+   "erwartung": [
+    0.0,
+    0.5
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T02:38:24Z",
+   "reaktion": {
+    "start": 137.77,
+    "seit": 0.0
+   }
+  },
   {
    "key": "c0a65afff463c0:NBIS",
    "ticker": "NBIS",
@@ -197,6 +229,37 @@
    }
   },
   {
+   "key": "8e7a5c76dbf37d:NVDA",
+   "ticker": "NVDA",
+   "titel": "Koreanisches Ministerium und SK hynix kooperieren für Industrie zur CO2-Entnahme",
+   "titel_original": "Korean ministry and SK hynix partner to foster carbon removal industry",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1JNnRWTHJLWDA4MEdkS25faUVPVHRLVUlOT3QyeHlHYUF5dlNqRTVvR0xKa0JZRGY5OWRMNXpYckZRMTg5RFUzZWJXaTlqcTFxcmVtbm1XeHpCRTI4dnN0cnk2S2YxdWJCcjFzcnR5TW5Ra2g2NkZ2RGVWRjk1dnfSAZMBQVVfeXFMTnk4ektnRFJDVnhBTnJSVDhoQklzb2NRdVhxMlZLVmNjTnc0TWpxR2xmQ0pwcnhwcEF2U2IxSVM0S2cyVVNLYjVodFU3VzljeEQwbEtrTmtkNTR4aEtFNTVDdThFbnNpWjZKWEh3OU56LVVhUFhBdkJYU1ROREVMY1p1UmlZa0ROblh4anByR3FTckNj?oc=5",
+   "quelle": "Chosunbiz",
+   "zeit": "2026-12-18T02:08:00Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "sk-hynix"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "langfristig",
+   "kategorie": "Kooperation",
+   "zusammenfassung": "Das koreanische Ministerium und SK hynix wollen gemeinsam die Industrie zur Entnahme von CO2 fördern. Es handelt sich um eine Initiative außerhalb des Kerngeschäfts mit Speicherchips.",
+   "wirkung": "Für den Kurs von Nvidia hat die Meldung praktisch keine Relevanz, da sie das HBM-Kerngeschäft von SK hynix nicht berührt. Auswirkungen auf die Lieferkette sind nicht erkennbar.",
+   "sicherheit": 0.85,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T02:38:24Z",
+   "reaktion": {
+    "start": 137.77,
+    "seit": 0.0
+   }
+  },
+  {
    "key": "0aa4d1451dedd7:NVDA",
    "ticker": "NVDA",
    "titel": "Nicht Jensen Huang, nicht China: Das ist das größte Risiko für die Nvidia-Aktie 2027",
@@ -259,7 +322,8 @@
    "gefunden": "2026-12-18T02:29:20Z",
    "reaktion": {
     "start": 137.77,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -22241,6 +22305,40 @@
    }
   },
   {
+   "key": "51c7ab8c220ce1:NVDA",
+   "ticker": "NVDA",
+   "titel": "NVIDIA Aktie: Lutnick muss zu Chip-Exporten nach China aussagen",
+   "titel_original": "NVIDIA Aktie: Lutnick muss zu Chip-Exporten nach China aussagen",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcDdsa0lyb2xBbGctWVZFbWF3aWVkb0RKZnRBV3B5TXhlbnpQdnBYbnZHeEt3QlRPU0hSamNDM183UUdDNUZaaWktWWhhVDBaV0NsRnphUEhRdU1UeTJHYndTb3BINHJzaldBNURFenh6SzNnRG1XOHVmU2dwV1ZYMjNyc2tBckpwTjg3QldadkVKaU9MNTJfWnVR?oc=5",
+   "quelle": "Goldesel.de",
+   "zeit": "2026-12-17T12:24:24Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "china",
+    "exportverbot",
+    "nvidia-datacenter"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Politik",
+   "zusammenfassung": "Der US-Handelsminister Lutnick muss zu Chip-Exporten nach China Stellung nehmen. Das deutet auf eine politische Prüfung der Exportregeln für Nvidia-Chips hin.",
+   "wirkung": "Verschärfte oder neu bewertete Exportregeln könnten Nvidias Geschäft in China einschränken, einem wichtigen Markt. Der Ausgang der Befragung ist offen, daher bleibt die Unsicherheit hoch.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -4.0,
+    -1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T02:38:24Z",
+   "reaktion": {
+    "start": 123.06,
+    "1h": 8.98,
+    "seit": 11.95
+   }
+  },
+  {
    "key": "8051a7bb07a8b4:NVDA",
    "ticker": "NVDA",
    "titel": "Warum steigt die Nvidia-Aktie heute?",
@@ -22438,6 +22536,42 @@
     "start": 326.57,
     "seit": 0.66,
     "1h": 0.18
+   }
+  },
+  {
+   "key": "abdc7d0938d298:NVDA",
+   "ticker": "NVDA",
+   "titel": "Google und Amazon bitten Samsung und SK hynix um HBM-Speicherkonfigurationen mit niedrigeren Schichten zur Kostensenkung",
+   "titel_original": "Google and Amazon Ask Samsung and SK hynix to Provide Low-Layer High-Bandwidth Memory Configurations to Lower Costs",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Hc2FROHR2QXNyWk5QM2dDSDdQUzQzQ2tGTFpMcUV1clZCUEtkVE93aTllSmRvam9HdnFHdktRNzl5eDRDVzBGQ3pMT3pSVVRmYkY4TF8yU2FDQUpJTEhxdDZHbjJxZw?oc=5",
+   "quelle": "TechRitual",
+   "zeit": "2026-12-17T12:20:30Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "alphabet",
+    "amazon",
+    "nvidia-datacenter",
+    "samsung",
+    "sk-hynix"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 3,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "Google und Amazon fragen bei Samsung und SK hynix nach HBM-Speicher mit weniger Schichten an, um Kosten zu senken. Die Kunden suchen also nach günstigeren Speicherlösungen.",
+   "wirkung": "Sollten Hyperscaler kostengünstigere HBM-Varianten bevorzugen, könnte der Preisdruck auf die Speicherpreise steigen und die Margen der Speicherlieferanten belasten. Für Nvidia kann es bedeuten, dass Kunden stärker auf Kosten achten, während eigene Chips von Google und Amazon an Bedeutung gewinnen. Die Auswirkung ist noch unklar.",
+   "sicherheit": 0.55,
+   "erwartung": [
+    -3.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T02:38:24Z",
+   "reaktion": {
+    "start": 123.06,
+    "1h": 8.98,
+    "seit": 11.95
    }
   },
   {
@@ -29727,7 +29861,8 @@
    "reaktion": {
     "start": 8.69,
     "1h": 7.94,
-    "seit": 7.25
+    "seit": 7.25,
+    "1d": null
    }
   },
   {
@@ -41273,6 +41408,105 @@
    }
   },
   {
+   "key": "1753bd085cb38c:IONQ",
+   "ticker": "IONQ",
+   "titel": "IBM-Stellenabbau: Konzern streicht angeblich 230 Stellen in zwei Geschäftsbereichen",
+   "titel_original": "IBM layoffs: Company reportedly cuts 230 jobs across two business units; employees claim notified via 9 AM Teams meeting",
+   "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQdUtOci13QUNMQTdQMTdUNDNCUS03RGwxMFhkdHR1NVFUeS1MTDNvSGRteldRNGdmOXZjSG1TeVNnRGhHVnU0cUpDTEpfUGhNLVVzLTBQUHU2YzBYbENZdTJra0NielNYSDUzNDVsaG9nQlpJenU4T1ljWUgzbV9oTEdrcXlaS24zRnVGYXhOOUNGT3pnd1Z1bTkzM29vazk1LVlCWEd1dUl6SnFSRG1TYjEwbXpBQ0l6SVAwbVZ3ck81OUlEbTZzeTBsVEsya3VLU3JFWjNnRFRxZlVHNGJid2RoZ0MwVHk5Y3lJc0NoekNMal9obV9KLW9zV0ZYMmtVX0tpa0NUdklFU2lVWmRlZk9NMjNWN05IaW5ZV1dYaDhnam1MdWlVNg?oc=5",
+   "quelle": "The Times of India",
+   "zeit": "2026-12-16T11:08:00Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Management",
+   "zusammenfassung": "Laut Berichten der Times of India baut IBM in zwei Geschäftseinheiten rund 230 Stellen ab. Die Betroffenen seien per Teams-Meeting am Morgen informiert worden.",
+   "wirkung": "Für IonQ ist das eher indirekt relevant, da IBM als Konkurrent im Quantencomputing gilt. Ein Stellenabbau in anderen Bereichen von IBM sagt wenig über dessen Quantenprogramm aus. Der Effekt auf den IonQ-Kurs dürfte gering und unsicher sein.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T02:38:30Z",
+   "reaktion": {
+    "start": 29.775,
+    "1h": 0.7,
+    "1d": 8.28,
+    "seit": 11.0
+   }
+  },
+  {
+   "key": "1753bd085cb38c:QBTS",
+   "ticker": "QBTS",
+   "titel": "IBM-Entlassungen: Konzern soll 230 Stellen in zwei Geschäftsbereichen streichen",
+   "titel_original": "IBM layoffs: Company reportedly cuts 230 jobs across two business units; employees claim notified via 9 AM Teams meeting",
+   "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQdUtOci13QUNMQTdQMTdUNDNCUS03RGwxMFhkdHR1NVFUeS1MTDNvSGRteldRNGdmOXZjSG1TeVNnRGhHVnU0cUpDTEpfUGhNLVVzLTBQUHU2YzBYbENZdTJra0NielNYSDUzNDVsaG9nQlpJenU4T1ljWUgzbV9oTEdrcXlaS24zRnVGYXhOOUNGT3pnd1Z1bTkzM29vazk1LVlCWEd1dUl6SnFSRG1TYjEwbXpBQ0l6SVAwbVZ3ck81OUlEbTZzeTBsVEsya3VLU3JFWjNnRFRxZlVHNGJid2RoZ0MwVHk5Y3lJc0NoekNMal9obV9KLW9zV0ZYMmtVX0tpa0NUdklFU2lVWmRlZk9NMjNWN05IaW5ZV1dYaDhnam1MdWlVNg?oc=5",
+   "quelle": "The Times of India",
+   "zeit": "2026-12-16T11:08:00Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Management",
+   "zusammenfassung": "Berichten zufolge streicht IBM 230 Stellen in zwei Geschäftsbereichen; betroffene Mitarbeiter sollen per Teams-Meeting am Morgen informiert worden sein. Es handelt sich um eine Meldung über einen Konkurrenten ohne Angaben zu Umfang oder Ursache im Gesamtkonzern.",
+   "wirkung": "Stellenabbau bei IBM ist für D-Wave kaum direkt relevant, da es sich um einen vergleichsweise kleinen Umbau handelt. Mögliche indirekte Wirkung: Ein Signal, dass große Quantum- und Computing-Anbieter ihre Kostenbasis anpassen, was den Wettbewerb um Kunden und Talente beeinflussen könnte. Die Auswirkung auf den D-Wave-Kurs dürfte gering und unsicher sein.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T02:38:33Z",
+   "reaktion": {
+    "start": 8.75,
+    "1h": 2.41,
+    "1d": 6.63,
+    "seit": 6.51
+   }
+  },
+  {
+   "key": "1753bd085cb38c:RGTI",
+   "ticker": "RGTI",
+   "titel": "IBM-Stellenabbau: Konzern soll 230 Stellen in zwei Geschäftsbereichen streichen",
+   "titel_original": "IBM layoffs: Company reportedly cuts 230 jobs across two business units; employees claim notified via 9 AM Teams meeting",
+   "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQdUtOci13QUNMQTdQMTdUNDNCUS03RGwxMFhkdHR1NVFUeS1MTDNvSGRteldRNGdmOXZjSG1TeVNnRGhHVnU0cUpDTEpfUGhNLVVzLTBQUHU2YzBYbENZdTJra0NielNYSDUzNDVsaG9nQlpJenU4T1ljWUgzbV9oTEdrcXlaS24zRnVGYXhOOUNGT3pnd1Z1bTkzM29vazk1LVlCWEd1dUl6SnFSRG1TYjEwbXpBQ0l6SVAwbVZ3ck81OUlEbTZzeTBsVEsya3VLU3JFWjNnRFRxZlVHNGJid2RoZ0MwVHk5Y3lJc0NoekNMal9obV9KLW9zV0ZYMmtVX0tpa0NUdklFU2lVWmRlZk9NMjNWN05IaW5ZV1dYaDhnam1MdWlVNg?oc=5",
+   "quelle": "The Times of India",
+   "zeit": "2026-12-16T11:08:00Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Konkurrenz",
+   "zusammenfassung": "Laut Berichten der Times of India streicht IBM rund 230 Stellen in zwei Geschäftsbereichen. Mitarbeiter sollen per Teams-Meeting am Morgen informiert worden sein.",
+   "wirkung": "Der Stellenabbau bei einem Konkurrenten im Quantencomputing-Umfeld dürfte für Rigetti kaum direkte Auswirkungen haben, da es um einen überschaubaren Umfang geht. Falls der Abbau Hinweise auf Umstrukturierungen im Quantenbereich von IBM gibt, könnte das den Wettbewerb indirekt beeinflussen; dafür fehlen aber belastbare Informationen.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T02:38:35Z",
+   "reaktion": {
+    "start": 10.685,
+    "1h": 0.09,
+    "1d": 4.87,
+    "seit": 5.29
+   }
+  },
+  {
    "key": "d377a74e3e390c:AAPL",
    "ticker": "AAPL",
    "titel": "TSMC wählt Brazos County in Texas für 22,6 Milliarden US-Dollar Halbleiterfabrik",
@@ -44000,6 +44234,43 @@
     "1h": 1.22,
     "1d": 21.27,
     "seit": 19.67
+   }
+  },
+  {
+   "key": "6af440cbf9426f:AAPL",
+   "ticker": "AAPL",
+   "titel": "TSMC baut Chipfabrik in Texas für 22 Milliarden Dollar",
+   "titel_original": "TSMC to build $22 billion chip factory in Texas",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQLXJMckJOQmx2ZkM0Q1RUMzR1UmkyLWZwU1NSaWV1cS1WNEFXOGo3bG1DMTFCSWNFNkd6SFRjSUJ1MmdOLTBsa2FvaDMwaXppallrX3JEcFplMWRuMkdoX2h1WE1ISnFYWUFyWGk5SlZSMFlheW9JZXBaTjVsNjZmcTluRkxEcFVmX3kxYlF4cmk?oc=5",
+   "quelle": "Hürriyet Daily News",
+   "zeit": "2026-12-16T03:36:41Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "apple-intelligence",
+    "iphone",
+    "mac",
+    "tsmc",
+    "zoelle"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "langfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "TSMC, der Hauptfertiger der A- und M-Chips von Apple, plant laut Meldung eine Chipfabrik in Texas mit einem Investitionsvolumen von rund 22 Milliarden Dollar. Die Meldung betrifft den Zulieferer direkt, Apple nur indirekt.",
+   "wirkung": "Eine zusätzliche US-Fertigung von TSMC kann die Abhängigkeit von Taiwan verringern und Risiken aus Handelskonflikten und Zöllen mindern, was für Apple langfristig eher positiv ist. Der Effekt auf den Kurs dürfte gering und erst in Jahren spürbar sein, da die Fabrik erst gebaut werden muss.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.5
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T02:38:14Z",
+   "reaktion": {
+    "start": 327.63,
+    "1h": -0.73,
+    "1d": -0.35,
+    "seit": 0.34
    }
   },
   {
