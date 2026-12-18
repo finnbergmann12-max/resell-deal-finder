@@ -1,6 +1,138 @@
 {
- "stand": "2026-12-18T09:18:37Z",
+ "stand": "2026-12-18T09:33:44Z",
  "meldungen": [
+  {
+   "key": "dd86f68fb335bf:NBIS",
+   "ticker": "NBIS",
+   "titel": "Warum die Microsoft-Aktie 2027 zum Liebling der Wall Street wird",
+   "titel_original": "Why Microsoft stock is becoming a Wall Street favourite for 2027",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNa3Z1aVNvOTM5VzQyU3BxN3lvYkNnWEQxNEgtaFRtT0FXUjlxbnliTGN0ck91bzBiSWNyQ1ZueXR1eVhsZTBPNHNFcEJsUTFIbkFwUnJ3M3JtVkRXRWx3MjNOTV9PeDZ4bS1OcDdjZ1VPbmMyVVA2aVY5NW4yWEhsdHozb2wwZTgtdUFubGJOaVR5eFlOQTlaUWZOVUZ6UnRYUno4ZE9n?oc=5",
+   "quelle": "Invezz",
+   "zeit": "2026-12-18T09:28:17Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "ki-boom",
+    "microsoft"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 1,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Ein Online-Finanzmagazin beschreibt Microsoft als wachsenden Favoriten von Analysten für 2027. Der Artikel nennt keine neuen Zahlen oder Fakten.",
+   "wirkung": "Meinungsartikel dieser Art haben meist geringen Einfluss auf den Kurs. Für Nebius ist die Meldung nur indirekt relevant, da Microsoft ein wichtiger Kunde ist; eine positive Stimmung zu Microsoft kann das Vertrauen in den KI-Infrastrukturmarkt leicht stützen, ohne konkrete Wirkung.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T09:31:15Z",
+   "reaktion": {
+    "start": 102.34,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "89d1cd780d6c53:NBIS",
+   "ticker": "NBIS",
+   "titel": "„The Old College Try“ in KI. Lutnick, Nvidia & Microsoft. ARD #231",
+   "titel_original": "‘The Old College Try’ in AI. Lutnick, Nvidia & Microsoft. ARD #231",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9UTExyMFdGMnZ5b3VTWkVpYk8tQ1pueFg0NEZlWng0b3BCbFE4VEhfWGxnRlF1TU1EbzVpNGczamRyWnZNaHVkVlNqM0VLZ004dXY4WThtZTlVZkZKY2NXeDdkVEEtN0I5S0lvZ3FGVjBOS1o5eEs0X1Zn?oc=5",
+   "quelle": "AI: Reset to Zero",
+   "zeit": "2026-12-18T09:19:50Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "NVDA",
+    "ki-boom",
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Politik",
+   "zusammenfassung": "Ein Podcast-Beitrag behandelt das Zusammenspiel von Politik, Nvidia und Microsoft im KI-Bereich. Es werden keine neuen konkreten Entscheidungen genannt.",
+   "wirkung": "Allgemeine Diskussion über KI-Politik und die großen Akteure. Ohne neue Fakten ist kein klarer Effekt auf den Kurs von Nebius erkennbar; die Nennung von Nvidia als GPU-Lieferant und Aktionär zeigt nur bekannte Abhängigkeiten.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T09:31:15Z",
+   "reaktion": {
+    "start": 102.34,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "a442f6e885dc40:AAPL",
+   "ticker": "AAPL",
+   "titel": "Asiens KI-Chipwerte legen um 36 Mrd. US-Dollar zu; TSMC gewinnt 27 Mrd. US-Dollar zum Handelsschluss",
+   "titel_original": "Asia’s AI Chip Stocks Add $36B; TSMC Gains $27B at the Close",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNM09yMTBSckY5YnNiUTZiRFE5WTlhYWUycHBzdDF5eGRWQ0hWUm1OMFlpaHA0MUJqQ2hiS0h2cktjZGExWGRrVDFKengtNTJLR3ptdWNQNURTTTk4dE1wdUkxTHR3Zm9nYnRfR2JjdHVHNjhaSE5KQ3NOMkhuWlZqV2tlcGthZw?oc=5",
+   "quelle": "FourWeekMBA",
+   "zeit": "2026-12-18T09:15:38Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "apple-intelligence",
+    "iphone",
+    "mac",
+    "tsmc"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Die Börsenwerte asiatischer KI-Chipwerte sind deutlich gestiegen, TSMC allein gewann rund 27 Mrd. US-Dollar. TSMC fertigt alle A- und M-Chips von Apple, daher hängt Apples Lieferkette direkt daran.",
+   "wirkung": "Ein starkes Sentiment bei TSMC spricht für stabile Chip-Versorgung und Nachfrage nach Apples eigenen Chips. Der Effekt auf den Apple-Kurs ist allerdings indirekt und meist schon eingepreist. Es handelt sich um eine Marktbewegung, nicht um eine Apple-spezifische Nachricht.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T09:30:54Z",
+   "reaktion": {
+    "start": 328.73,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "a442f6e885dc40:NVDA",
+   "ticker": "NVDA",
+   "titel": "Asiatische KI-Chipaktien legen um 36 Mrd. USD zu; TSMC gewinnt 27 Mrd. USD zum Handelsschluss",
+   "titel_original": "Asia’s AI Chip Stocks Add $36B; TSMC Gains $27B at the Close",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNM09yMTBSckY5YnNiUTZiRFE5WTlhYWUycHBzdDF5eGRWQ0hWUm1OMFlpaHA0MUJqQ2hiS0h2cktjZGExWGRrVDFKengtNTJLR3ptdWNQNURTTTk4dE1wdUkxTHR3Zm9nYnRfR2JjdHVHNjhaSE5KQ3NOMkhuWlZqV2tlcGthZw?oc=5",
+   "quelle": "FourWeekMBA",
+   "zeit": "2026-12-18T09:15:38Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "ki-boom",
+    "nvidia-datacenter",
+    "tsmc"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Die Börsenwerte asiatischer KI-Chipwerte sind deutlich gestiegen, TSMC allein um rund 27 Mrd. USD. Das spiegelt die allgemeine Stimmung im KI-Sektor wider.",
+   "wirkung": "TSMC fertigt alle Nvidia-GPUs, daher spricht der Kursanstieg für eine positive Sektorstimmung. Ob das neue Nvidia-Aufträge bedeutet, ist aus der Meldung nicht ableitbar, und der Kursgewinn könnte bereits eingepreist sein.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T09:31:05Z",
+   "reaktion": {
+    "start": 137.77,
+    "seit": 0.0
+   }
+  },
   {
    "key": "6146329d6a5cf8:NVDA",
    "ticker": "NVDA",
@@ -62,6 +194,38 @@
    ],
    "methode": "ki",
    "gefunden": "2026-12-18T09:15:49Z",
+   "reaktion": {
+    "start": 328.73,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "703603d01b2ebb:AAPL",
+   "ticker": "AAPL",
+   "titel": "Apple: Ein sicherer Hafen zu unsicherer Bewertung (Herabstufung)",
+   "titel_original": "Apple: A Safe Haven At An Unsafe Valuation (Rating Downgrade)",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUkk2ajU5SkVhaTBxR3J4eWljUjlEU0Y5RzVrbXg4TWZHM0xfOHhjSEFIbUxLQldweVdxRF82N3FMblV4TjdWR1J6WWluNXRhdlVuanpMUDBIcFBWUWtvT0xKTm1DX0xDVUhIZWZEdVRJOUp3dE9UR21PV1BnbnVoOTFKR1lVanROT25ielJ0ZG9Gc1N0RTU1Yk9ZUllqZ2tn?oc=5",
+   "quelle": "Seeking Alpha",
+   "zeit": "2026-12-18T09:03:46Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "apple-services",
+    "iphone"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Ein Analyst hat Apple abgestuft und die Bewertung als zu hoch eingeschätzt, obwohl das Unternehmen als defensiver Wert gilt. Die Aktie wird also als teuer für das erwartete Wachstum bewertet.",
+   "wirkung": "Herabstufungen können kurzfristig Verkaufsdruck auslösen, besonders wenn der Markt dem Analysten folgt. Die Wirkung ist meist begrenzt, da Apples Geschäftszahlen davon unberührt bleiben. Die Bewertungsdebatte kann die Aktie aber für einige Tage belasten.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -2.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T09:30:54Z",
    "reaktion": {
     "start": 328.73,
     "seit": 0.0
@@ -680,7 +844,8 @@
    "gefunden": "2026-12-18T08:30:49Z",
    "reaktion": {
     "start": 137.77,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -714,7 +879,8 @@
    "gefunden": "2026-12-18T08:30:49Z",
    "reaktion": {
     "start": 137.77,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -747,7 +913,8 @@
    "gefunden": "2026-12-18T08:30:49Z",
    "reaktion": {
     "start": 137.77,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -780,7 +947,8 @@
    "gefunden": "2026-12-18T08:30:49Z",
    "reaktion": {
     "start": 137.77,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -3776,6 +3944,39 @@
    }
   },
   {
+   "key": "8a88a6ac96e319:NVDA",
+   "ticker": "NVDA",
+   "titel": "Globale Börsen meist im Plus nach KI-Rally an der Wall Street",
+   "titel_original": "Global benchmarks mostly rise after an AI stock rally sent Wall Street higher",
+   "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-benchmarks-mostly-rise-ai-042327101.html?.tsrc=rss",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-18T04:23:27Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "ki-boom",
+    "nvidia-datacenter"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Nach einer starken Rally an der Wall Street sind die Kurse von Nvidia und anderen KI-Unternehmen deutlich gestiegen. Die globalen Börsen folgten am Freitag überwiegend mit Gewinnen.",
+   "wirkung": "Der Kursanstieg zeigt eine starke Nachfrage nach KI-Werten, was für Nvidia positiv ist. Ein Teil der Bewegung dürfte aber Stimmung sein, und eine Umkehr ist möglich, wenn die Euphorie nachlässt.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    -1.0,
+    2.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T09:31:05Z",
+   "reaktion": {
+    "start": 137.77,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
    "key": "1128c49e3bf9a1:IONQ",
    "ticker": "IONQ",
    "titel": "IBM und Zahlungsabwickler setzen auf hybride Großrechner-Systeme",
@@ -5584,6 +5785,38 @@
     "start": 137.77,
     "seit": 0.0,
     "1h": null
+   }
+  },
+  {
+   "key": "db19df0641b206:QBTS",
+   "ticker": "QBTS",
+   "titel": "D-Wave Quantum (QBTS) Marktkapitalisierung: 3,51 Mrd. $",
+   "titel_original": "D-Wave Quantum (QBTS) market cap: $3.51B",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9aRjFtTnlyeXQ3N2JNU2U0aENVT281Q3NUYm5xY1JVMUNIeXJPSFo2TEZ6aDRYbkVZM281cXp5OVhvSFFuUzZOQmE3bV9xLWNUWFJER1FTeElQb1RtY1ow?oc=5",
+   "quelle": "Quantisnow",
+   "zeit": "2026-12-18T01:59:05Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "quanten-thema"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Ein Kursbericht nennt eine Marktkapitalisierung von rund 3,51 Mrd. US-Dollar für D-Wave. Neue Unternehmensinformationen enthält die Meldung nicht.",
+   "wirkung": "Die Meldung ist reine Kursbeschreibung ohne neue Fakten und dürfte den Kurs kaum bewegen. Sie spiegelt lediglich den aktuellen Bewertungsstand wider, der bereits eingepreist ist.",
+   "sicherheit": 0.8,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T09:31:20Z",
+   "reaktion": {
+    "start": 9.32,
+    "1h": null,
+    "seit": 0.0
    }
   },
   {
@@ -9539,6 +9772,39 @@
     "start": 33.2,
     "seit": 0.0,
     "1h": null
+   }
+  },
+  {
+   "key": "24536f067ae4e3:NBIS",
+   "ticker": "NBIS",
+   "titel": "Nebius-Aktie steigt im Rally bei KI-Infrastruktur",
+   "titel_original": "Nebius Group stock jumps on AI infrastructure rally",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUTVxQVVNMkF3UUl5cnI3UmhJeDlYNVU5OWt0QWpJSi1KNU82cDFrM1gzN0s2SUhvRzNMeGlkRFRtZHd4V2VrVUhveWdaQmozYzNrWEpUUEZ2cDh3eWtTc3V2SzBfdGYxa2cwSll0dGNLRk1GV3ZuTVJXbEptSC04Y3h3Q21xTjlYTGx5R25rVzZ2eVFHMjc2bG55aFZYOWYya1ZIY0YxZmY?oc=5",
+   "quelle": "StreetInsider",
+   "zeit": "2026-12-17T21:16:30Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "ki-boom",
+    "nebius-cloud"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Die Nebius-Aktie legte im Zuge einer allgemeinen Rally bei KI-Infrastruktur-Werten zu. Eine unternehmensspezifische Neuigkeit wird nicht genannt.",
+   "wirkung": "Der Kursanstieg spiegelt vor allem die Stimmung im Sektor wider und nicht neue Fakten zu Nebius. Solche Sektorbewegungen können sich schnell umkehren, besonders bei hoher Volatilität und Abhängigkeit von KI-Investitionen.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -3.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T09:31:15Z",
+   "reaktion": {
+    "start": 102.34,
+    "1h": null,
+    "seit": 0.0
    }
   },
   {
@@ -33354,7 +33620,8 @@
    "reaktion": {
     "start": 123.06,
     "1h": 8.98,
-    "seit": 11.95
+    "seit": 11.95,
+    "1d": null
    }
   },
   {
@@ -33386,7 +33653,8 @@
    "reaktion": {
     "start": 29.97,
     "1h": 8.24,
-    "seit": 10.28
+    "seit": 10.28,
+    "1d": null
    }
   },
   {
@@ -33419,7 +33687,8 @@
    "reaktion": {
     "start": 8.69,
     "1h": 7.94,
-    "seit": 7.25
+    "seit": 7.25,
+    "1d": null
    }
   },
   {
@@ -33451,7 +33720,8 @@
    "reaktion": {
     "start": 10.42,
     "1h": 8.06,
-    "seit": 7.97
+    "seit": 7.97,
+    "1d": null
    }
   },
   {
@@ -33486,7 +33756,8 @@
    "reaktion": {
     "start": 326.57,
     "1h": 0.18,
-    "seit": 0.66
+    "seit": 0.66,
+    "1d": null
    }
   },
   {
@@ -33518,7 +33789,8 @@
    "reaktion": {
     "start": 123.06,
     "1h": 8.98,
-    "seit": 11.95
+    "seit": 11.95,
+    "1d": null
    }
   },
   {
@@ -33551,7 +33823,8 @@
    "reaktion": {
     "start": 123.06,
     "1h": 8.98,
-    "seit": 11.95
+    "seit": 11.95,
+    "1d": null
    }
   },
   {
@@ -33583,7 +33856,8 @@
    "reaktion": {
     "start": 123.06,
     "1h": 8.98,
-    "seit": 11.95
+    "seit": 11.95,
+    "1d": null
    }
   },
   {
