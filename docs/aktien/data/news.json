@@ -1,6 +1,104 @@
 {
- "stand": "2026-12-18T07:47:50Z",
+ "stand": "2026-12-18T08:02:40Z",
  "meldungen": [
+  {
+   "key": "cd91c353eabd3e:NVDA",
+   "ticker": "NVDA",
+   "titel": "Azure Storage Probleme vom 13.12.2026 durch eigene Sicherheitsscans",
+   "titel_original": "Azure Storage Probleme vom 13.12.2026 durch eigene Sicherheitsscans",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPa0c5c01qaWxxeFhvSTkxS01YTFRfaWlnVjBrSTB4T1dYTHFHazFPVV9BRGlrdVZSWnNOQ0lVX2o5aGg2NHI4WjZROEtXZ3NmYktBa1VRRTRVWXItdEc0bU81aDgxbUxNSkVPTE55N0NWN3NPZGRVRENTX1BrWkxEeDcta0F0T1pzTENDREtuRkFybmlRb01MbEpqWHFvSFgxQndrZVNDclY?oc=5",
+   "quelle": "BornCity",
+   "zeit": "2026-12-18T07:52:14Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "Microsoft hatte im Dezember 2026 Störungen beim Azure Storage Dienst, ausgelöst durch eigene Sicherheitsscans. Die Quelle ist knapp und nennt keine Details zu Dauer oder Umfang.",
+   "wirkung": "Für Nvidia ist das kaum relevant, da die Störung Speicherdienste betrifft und nicht direkt GPU-Nachfrage. Ein Ausfall dieser Art zeigt höchstens, dass Cloud-Kunden Betriebsrisiken haben, was keine spürbare Kursbewegung erwarten lässt.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T08:00:09Z",
+   "reaktion": {
+    "start": 137.77,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "cd91c353eabd3e:NBIS",
+   "ticker": "NBIS",
+   "titel": "Azure Storage Probleme vom 13.12.2026 durch eigene Sicherheitsscans",
+   "titel_original": "Azure Storage Probleme vom 13.12.2026 durch eigene Sicherheitsscans",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPa0c5c01qaWxxeFhvSTkxS01YTFRfaWlnVjBrSTB4T1dYTHFHazFPVV9BRGlrdVZSWnNOQ0lVX2o5aGg2NHI4WjZROEtXZ3NmYktBa1VRRTRVWXItdEc0bU81aDgxbUxNSkVPTE55N0NWN3NPZGRVRENTX1BrWkxEeDcta0F0T1pzTENDREtuRkFybmlRb01MbEpqWHFvSFgxQndrZVNDclY?oc=5",
+   "quelle": "BornCity",
+   "zeit": "2026-12-18T07:52:14Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft",
+    "nebius-cloud"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "Microsoft hatte am 13.12.2026 Störungen bei Azure Storage, ausgelöst durch eigene Sicherheitsscans. Der Vorfall liegt inzwischen mehrere Tage zurück.",
+   "wirkung": "Für Nebius ist das nur indirekt relevant, da Microsoft ein großer Kunde ist. Eine kurze Störung bei einem Cloud-Anbieter hat für die Nebius-Aktie vermutlich kaum Kursbedeutung. Falls sich daraus Zweifel an der Zuverlässigkeit großer Cloud-Kunden ergeben, wäre das eine geringe negative Stimmung.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T08:00:17Z",
+   "reaktion": {
+    "start": 102.34,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "a46f41aa38af5f:NBIS",
+   "ticker": "NBIS",
+   "titel": "CoreWeave-CDS fällt um 105 Basispunkte, da KI-Schuldensorgen nachlassen; Spreads von Oracle und Nvidia sinken",
+   "titel_original": "CoreWeave CDS drops 105 bps as AI debt worries fade; Oracle, Nvidia spreads fall",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNaEk3a2tKbktoaXQ0RENScTA4OEJHZmc0UWtpZGE4UjlrVWdBdnFhWUJKYV9FV2R1RWZ2cUJMYzQxQ0d6ajJnTWNQOFFhT2xJblBEUlZFTVhwSjRwdkhtOVJOeG5HdkxRSGM4Rkl5d1dIMUpkbkhuWEZZSnRhenFIQTVqMThIV1FZRFFGTF80bGZQc052VzJqSVhmdkc1aFlzUW90UDd1Q0Q?oc=5",
+   "quelle": "FlipItMoney",
+   "zeit": "2026-12-18T07:45:11Z",
+   "via": "coreweave",
+   "via_name": "CoreWeave",
+   "knoten": [
+    "NVDA",
+    "coreweave",
+    "finanzierung",
+    "ki-boom",
+    "oracle"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Finanzierung",
+   "zusammenfassung": "Die Kreditausfallversicherungen (CDS) von CoreWeave sind deutlich gefallen, ebenso die Spreads von Oracle und Nvidia. Die Sorgen über die Verschuldung im KI-Sektor scheinen nachzulassen.",
+   "wirkung": "CoreWeave ist der direkteste Konkurrent von Nebius, und sinkende Risikoaufschläge deuten auf günstigere Finanzierungsbedingungen für die gesamte KI-Cloud-Branche hin. Das kann Nebius bei künftigen Kapitalerhöhungen oder Krediten helfen und stützt die Stimmung im Sektor. Ob dies nachhaltig ist, bleibt unsicher.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    2.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T08:00:17Z",
+   "reaktion": {
+    "start": 102.34,
+    "seit": 0.0
+   }
+  },
   {
    "key": "ccaa0cb9749ecb:NVDA",
    "ticker": "NVDA",
@@ -31,6 +129,103 @@
    "gefunden": "2026-12-18T07:45:09Z",
    "reaktion": {
     "start": 137.77,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "73a8b870f052b2:NVDA",
+   "ticker": "NVDA",
+   "titel": "NVIDIA Aktie: Cloud-Anbieter sollen 5 Dollar je GPU-Stunde abgeben",
+   "titel_original": "NVIDIA Aktie: Cloud-Anbieter sollen 5 Dollar je GPU-Stunde abgeben",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNT0Y2bjd0bVpScC1Wc2hfTVVyeHliQXJKdmNod251QjZ2ZGNJeHprdGxPRmZkU3dlaGhrRjVVS1FpakJKeXloV2VQYU1pUVhCalY4ZHlCdkYySHNIQ2thQVVMT3kxdUk0ZkRnRUxBS1JnSzdKOV82RWFDM1diX0FpSVpSQWxkYzEwa3NHMm0xRjlCVjl5TzZsSlNFWUpiZw?oc=5",
+   "quelle": "Goldesel.de",
+   "zeit": "2026-12-18T07:42:15Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "amazon",
+    "ki-boom",
+    "microsoft",
+    "nvidia-datacenter"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Laut Bericht sollen Cloud-Anbieter Preise von 5 Dollar je GPU-Stunde an Kunden weitergeben. Die Meldung wirkt wie eine Marktpreisbeobachtung und ist nicht durch eine offizielle Nvidia-Aussage belegt.",
+   "wirkung": "Ein hoher GPU-Stundenpreis kann auf eine knappe Nachfrage hindeuten, was für Nvidia positiv wäre. Gleichzeitig könnten hohe Mietpreise Kunden zu eigenen Chips oder sparsameren Modellen treiben. Die Aussagekraft ist unsicher, da die Quelle wenig Substanz bietet.",
+   "sicherheit": 0.4,
+   "erwartung": [
+    -2.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T08:00:09Z",
+   "reaktion": {
+    "start": 137.77,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "fbb5be0a379e0c:NVDA",
+   "ticker": "NVDA",
+   "titel": "„Maschinen können nicht leiden“: Microsoft-KI-Chef weist Behauptungen über KI-Bewusstsein zurück",
+   "titel_original": "‘Machines cannot suffer’: Microsoft AI CEO dismisses claims of AI consciousness",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbEllTG5ob2NQOVBGd1VibEs1WTRFZGpYR1VoNzVUdlVUUVBFU01ORi1abGhpTVBXR2gzVDIyQXNLd0trakpPNnpWTGFhRUlGcDRDSk11Y2JOcmZKTjlYdTFXQXpTb0h1bTk2NHdxSlhCaEc5X3NyVVd5elJfWnFEWjYtWXQyb1FrQzExanlDNFRGdFROTVBYRjlUZGgxQXlSS0VUX0JKT1B5Y0NjSnFKNW5EbEYtZ1Y4ODJna2xR0gHDAUFVX3lxTE1renQxbHVPZGJ5YXRaeUlrOFlLRUZDWmlIVVFQbmJ4UVo4d3F2bEtlNG5sbDM0cG9hSTJpUU5EejNYRXJHbC1FVXV2UnNkcDNxc2FadTB0dWxIeVAzcXhNTk5Gb1FoT3U0QzZFLTlOS3FTeFNOQk5ocGU5Vkk4R1NPVmZlRlUzbjJBN0dRZ0NSTThZSGdaUGR6XzkyMTJKclNUczJ6MGR3QVp5TnFQLUV5bWhNZWZyRDJxZ054ZXdDN0E3UQ?oc=5",
+   "quelle": "Firstpost",
+   "zeit": "2026-12-18T07:37:20Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "ki-boom",
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Management",
+   "zusammenfassung": "Der KI-Chef von Microsoft äußert sich zur philosophischen Debatte über ein mögliches Bewusstsein von KI-Systemen. Es geht um Meinung, nicht um Geschäftszahlen oder Produkte.",
+   "wirkung": "Die Aussage hat keinen direkten Bezug zu Umsatz oder Nachfrage nach Nvidia-Chips. Für den Kurs ist sie praktisch ohne Gewicht.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T08:00:09Z",
+   "reaktion": {
+    "start": 137.77,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "fbb5be0a379e0c:NBIS",
+   "ticker": "NBIS",
+   "titel": "„Maschinen können nicht leiden“: Microsoft-KI-Chef weist Behauptungen über KI-Bewusstsein zurück",
+   "titel_original": "‘Machines cannot suffer’: Microsoft AI CEO dismisses claims of AI consciousness",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbEllTG5ob2NQOVBGd1VibEs1WTRFZGpYR1VoNzVUdlVUUVBFU01ORi1abGhpTVBXR2gzVDIyQXNLd0trakpPNnpWTGFhRUlGcDRDSk11Y2JOcmZKTjlYdTFXQXpTb0h1bTk2NHdxSlhCaEc5X3NyVVd5elJfWnFEWjYtWXQyb1FrQzExanlDNFRGdFROTVBYRjlUZGgxQXlSS0VUX0JKT1B5Y0NjSnFKNW5EbEYtZ1Y4ODJna2xR0gHDAUFVX3lxTE1renQxbHVPZGJ5YXRaeUlrOFlLRUZDWmlIVVFQbmJ4UVo4d3F2bEtlNG5sbDM0cG9hSTJpUU5EejNYRXJHbC1FVXV2UnNkcDNxc2FadTB0dWxIeVAzcXhNTk5Gb1FoT3U0QzZFLTlOS3FTeFNOQk5ocGU5Vkk4R1NPVmZlRlUzbjJBN0dRZ0NSTThZSGdaUGR6XzkyMTJKclNUczJ6MGR3QVp5TnFQLUV5bWhNZWZyRDJxZ054ZXdDN0E3UQ?oc=5",
+   "quelle": "Firstpost",
+   "zeit": "2026-12-18T07:37:20Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Management",
+   "zusammenfassung": "Der KI-Chef von Microsoft hat Berichte zurückgewiesen, wonach KI-Systeme ein Bewusstsein besitzen könnten. Es handelt sich um eine philosophische Debatte ohne unmittelbaren Geschäftsbezug.",
+   "wirkung": "Die Meldung hat keinen erkennbaren Einfluss auf Geschäftszahlen oder Nachfrage nach GPU-Cloud-Kapazität. Für den Kurs von Nebius ist sie praktisch irrelevant.",
+   "sicherheit": 0.8,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T08:00:17Z",
+   "reaktion": {
+    "start": 102.34,
     "seit": 0.0
    }
   },
@@ -358,6 +553,38 @@
    }
   },
   {
+   "key": "e3d542093730f0:NVDA",
+   "ticker": "NVDA",
+   "titel": "Advantest Aktie: Nvidia-Sprung hievt den Chiptester an",
+   "titel_original": "Advantest Aktie: Nvidia-Sprung hievt den Chiptester an",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZHBjRFNQLUFwLVNNZXlUMTZrWGR1MW91WkU4WkZHclBPVTFqcTllRFl5bTBZaHhjOTFMM3RmVFNWRnRqSGpGNXhPZDlVVTRaWWtZcVRiYWJ5Z1BQYXpWNTB0elZlSHd2RHg0bHhkMEtvcFFnWXNtbUNQbXVRVVppY3NTdGZoZ25OdkE?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-18T07:19:47Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "ki-boom",
+    "nvidia-datacenter"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Zulieferer",
+   "zusammenfassung": "Der japanische Chiptester Advantest legte kräftig zu, nachdem Nvidia-Aktien gestiegen waren. Advantest testet Halbleiter, die auch für Nvidia-Produkte benötigt werden.",
+   "wirkung": "Der Kursanstieg bei einem Zulieferer spiegelt die gute Stimmung rund um Nvidia und KI-Chips wider. Für Nvidia selbst ist es eher ein Indiz für anhaltende Nachfrage im Halbleiterumfeld, ohne neue Fakten zu liefern.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T08:00:09Z",
+   "reaktion": {
+    "start": 137.77,
+    "seit": 0.0
+   }
+  },
+  {
    "key": "e734e21a71b811:NVDA",
    "ticker": "NVDA",
    "titel": "Samsung soll bei DRAM-Umsatz 2026 wieder Platz 1 zurückerobern, SK Hynix auf Platz 2",
@@ -519,7 +746,8 @@
    "gefunden": "2026-12-18T07:30:01Z",
    "reaktion": {
     "start": 137.77,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -553,7 +781,8 @@
    "gefunden": "2026-12-18T07:00:02Z",
    "reaktion": {
     "start": 137.77,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -586,7 +815,8 @@
    "gefunden": "2026-12-18T07:00:02Z",
    "reaktion": {
     "start": 137.77,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -620,7 +850,8 @@
    "gefunden": "2026-12-18T07:00:08Z",
    "reaktion": {
     "start": 102.34,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -752,6 +983,72 @@
     "start": 137.77,
     "seit": 0.0,
     "1h": null
+   }
+  },
+  {
+   "key": "cfe40734cbd87a:NVDA",
+   "ticker": "NVDA",
+   "titel": "Microsoft untersucht sieben große KI-Fragen für 2027",
+   "titel_original": "Microsoft Explores Seven Big AI Questions for 2027",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOb1lyVTJmUWJ4OVhNbk0tdURFTlJfdkFVS1k5WFItS2xDYXIxYU0yelBvN0VRb2tzYWwxd1pzSEprTDZ2ZFg2Y2pQZlJPTm9CVURORWEzNHZ4TmtCMGRuaTBuV1lpLS1oOVNfNUtGSDZONmNOQ2pVLTk4SmpSSHgxa1ZRSkpuOW5KVFZuOXRRRXFZQm9adzAxc2tSLVRsZnRMNTdwNFRwOTgzX05BZGc?oc=5",
+   "quelle": "Microsoft Source",
+   "zeit": "2026-12-18T06:30:07Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "ki-boom",
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Analysen",
+   "zusammenfassung": "Microsoft veröffentlicht einen Ausblick mit sieben offenen Fragen zur KI-Entwicklung im Jahr 2027. Es handelt sich um eine strategische Betrachtung ohne konkrete Zahlen oder Entscheidungen.",
+   "wirkung": "Der Ausblick ist eher allgemein und enthält keine neuen Investitionszusagen. Für den Nvidia-Kurs ist er ohne unmittelbare Bedeutung, kann aber die allgemeine KI-Stimmung leicht prägen.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T08:00:09Z",
+   "reaktion": {
+    "start": 137.77,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "cfe40734cbd87a:NBIS",
+   "ticker": "NBIS",
+   "titel": "Microsoft untersucht sieben große KI-Fragen für 2027",
+   "titel_original": "Microsoft Explores Seven Big AI Questions for 2027",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOb1lyVTJmUWJ4OVhNbk0tdURFTlJfdkFVS1k5WFItS2xDYXIxYU0yelBvN0VRb2tzYWwxd1pzSEprTDZ2ZFg2Y2pQZlJPTm9CVURORWEzNHZ4TmtCMGRuaTBuV1lpLS1oOVNfNUtGSDZONmNOQ2pVLTk4SmpSSHgxa1ZRSkpuOW5KVFZuOXRRRXFZQm9adzAxc2tSLVRsZnRMNTdwNFRwOTgzX05BZGc?oc=5",
+   "quelle": "Microsoft Source",
+   "zeit": "2026-12-18T06:30:07Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "ki-boom",
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Microsoft hat einen Ausblick mit sieben zentralen Fragen zur KI-Entwicklung im Jahr 2027 veröffentlicht. Es handelt sich um eine allgemeine Einschätzung ohne konkrete Zahlen oder Vertragsneuigkeiten.",
+   "wirkung": "Die Meldung enthält keine neuen Informationen zu Aufträgen oder Investitionen von Microsoft bei Nebius. Sie kann die allgemeine KI-Stimmung leicht beeinflussen, eine direkte Kursauswirkung ist aber unwahrscheinlich.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T08:00:17Z",
+   "reaktion": {
+    "start": 102.34,
+    "1h": null,
+    "seit": 0.0
    }
   },
   {
@@ -3441,6 +3738,39 @@
    ],
    "methode": "ki",
    "gefunden": "2026-12-18T04:59:37Z",
+   "reaktion": {
+    "start": 137.77,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "ea07727775613e:NVDA",
+   "ticker": "NVDA",
+   "titel": "Citi senkt Kursziel für SK Hynix auf 2,1 Mio. KRW und reduziert Prognose des operativen Gewinns",
+   "titel_original": "Citi Cuts SK hynix (000660.KS) TP to KRW2.1M, Lowers Operating Profit Forecast",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUE1NcWR2SF9YdmJaemRtTFFCYndQNXR2V3JOUng0MGs5NGw5cU50dFplQWVJcl9sXzE4X2tMX1QzZllqdUxnd05CS2t6TnVjQTFnX0pZNkhaNDNGV0c2QmxFRk5nazdfQm1POEJOS3JOS2M5SWIzWXRBeXlONFdvTXZjQjlBQ0U?oc=5",
+   "quelle": "AAstocks",
+   "zeit": "2026-12-18T03:00:00Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "nvidia-datacenter",
+    "sk-hynix"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 3,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Citi hat das Kursziel für SK Hynix gesenkt und die Prognose für den operativen Gewinn zurückgenommen. SK Hynix ist ein wichtiger HBM-Speicherlieferant für Nvidia.",
+   "wirkung": "Eine schwächere Gewinnerwartung beim HBM-Lieferanten kann auf Engpässe, Preisdruck oder geringere Nachfrageerwartungen hinweisen. Für Nvidia könnte das Risiken bei Liefermengen oder Kosten andeuten, die Auswirkung auf den Konzern ist aber indirekt und unsicher.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -2.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T08:00:09Z",
    "reaktion": {
     "start": 137.77,
     "1h": null,
@@ -6543,6 +6873,40 @@
    "gefunden": "2026-12-18T07:45:18Z",
    "reaktion": {
     "start": 102.34,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "0295673c651f90:NVDA",
+   "ticker": "NVDA",
+   "titel": "Morgan Stanley kürt Microsoft zum Top-Software-Pick für 2027 mit Kursziel von 650 Dollar",
+   "titel_original": "Morgan Stanley kürt Microsoft zum Top-Software-Pick für 2027 mit Kursziel von 650 Dollar",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQajJXaFdFYnBiU2EtQ2Q2ZUN4bUdramo4OF8ybmpnc053OW16eFVwOGFSRUJjTUliUTIwTEpsUTZmWUpWQUF1R0k0dkZzdjVuTnVzcjMzTFRTMVNBZzQ0NVlXZ0VBd1ZuX3BycEcyRGVHaGZSUFpxMXFIUnlkSVBZT2plQ0g0a1VZYzFzQTA2S1pQakItWXpVS1VtUU1SeDk5a2piWDd1enFHUXk3Y1NncjMwajlhLXJWNmhUYzJiczFqVVk1RzV4YkVYOHpBeDJLaDA2R2ZtWG1ISldxd2dr?oc=5",
+   "quelle": "TradingKey",
+   "zeit": "2026-12-17T22:18:00Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "ki-boom",
+    "microsoft",
+    "nvidia-datacenter"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Morgan Stanley empfiehlt Microsoft als bevorzugten Softwarewert für 2027 mit einem Kursziel von 650 Dollar. Die Einschätzung betrifft Microsoft als Softwareunternehmen.",
+   "wirkung": "Eine positive Analystenmeinung zu einem großen GPU-Kunden stärkt indirekt die Erwartung an dessen weiterhin hohe KI-Investitionen. Der Effekt auf Nvidia ist mittelbar und dürfte gering ausfallen.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T08:00:09Z",
+   "reaktion": {
+    "start": 137.77,
     "1h": null,
     "seit": 0.0
    }
@@ -31259,6 +31623,40 @@
    }
   },
   {
+   "key": "5dd64ab7413e65:NVDA",
+   "ticker": "NVDA",
+   "titel": "TSMC investiert 22,6 Mrd. Dollar in neue Halbleiterfabrik in Texas",
+   "titel_original": "TSMC To Invest $22.6 Bln In New Texas Semiconductor Fabrication Plant",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPN2pvMDc1LXdFVTdLdWE0QmJFVzB2LWRVVExQellBMzE3Z2JjRG1oWXNNUlVlX3AzTHFGUUZiU1F2ZzZDS3cyX2RvNHpDZGR3Wmw5VEVWQWZrQnR3NG8tNERaWU9Qaml0b0FsRTlwcHZJcFQxblZNNHBrQU93UTNpOFo0ak5WOUYtbC1XUHAxcDIzNlVIVkxMdw?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-17T09:56:00Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "exportverbot",
+    "nvidia-datacenter",
+    "tsmc"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 3,
+   "zeitraum": "langfristig",
+   "kategorie": "Produktion",
+   "zusammenfassung": "TSMC kündigt eine Investition von 22,6 Milliarden Dollar in eine neue Halbleiterfabrik in Texas an. TSMC fertigt alle Nvidia-GPUs.",
+   "wirkung": "Die Fabrik in den USA kann die Fertigungskapazität und die Lieferkettensicherheit für Nvidia langfristig verbessern, insbesondere mit Blick auf Exportrisiken und geopolitische Abhängigkeiten. Der Effekt wird aber erst in Jahren spürbar und ist für den Kurs kurzfristig kaum relevant.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T08:00:09Z",
+   "reaktion": {
+    "start": 123.06,
+    "1h": 8.98,
+    "seit": 11.95
+   }
+  },
+  {
    "key": "aef8b9bdb77b36:NBIS",
    "ticker": "NBIS",
    "titel": "Nutzer sollten ältere Windows-PCs prüfen: Microsoft startet neue Hardware-Pflicht 2027",
@@ -32772,7 +33170,8 @@
    "reaktion": {
     "start": 93.38,
     "1h": 11.06,
-    "seit": 9.6
+    "seit": 9.6,
+    "1d": null
    }
   },
   {
@@ -32806,7 +33205,8 @@
    "reaktion": {
     "start": 123.28,
     "seit": 11.75,
-    "1h": 8.43
+    "1h": 8.43,
+    "1d": null
    }
   },
   {
@@ -32838,7 +33238,8 @@
    "reaktion": {
     "start": 29.97,
     "1h": 8.24,
-    "seit": 10.28
+    "seit": 10.28,
+    "1d": null
    }
   },
   {
@@ -32870,7 +33271,8 @@
    "reaktion": {
     "start": 8.69,
     "1h": 7.94,
-    "seit": 7.25
+    "seit": 7.25,
+    "1d": null
    }
   },
   {
@@ -32902,7 +33304,8 @@
    "reaktion": {
     "start": 10.42,
     "1h": 8.06,
-    "seit": 7.97
+    "seit": 7.97,
+    "1d": null
    }
   },
   {
@@ -32934,7 +33337,8 @@
    "reaktion": {
     "start": 123.28,
     "seit": 11.75,
-    "1h": 8.43
+    "1h": 8.43,
+    "1d": null
    }
   },
   {
@@ -32968,7 +33372,8 @@
    "reaktion": {
     "start": 326.57,
     "seit": 0.66,
-    "1h": 0.18
+    "1h": 0.18,
+    "1d": null
    }
   },
   {
@@ -33003,7 +33408,8 @@
    "reaktion": {
     "start": 123.28,
     "seit": 11.75,
-    "1h": 8.43
+    "1h": 8.43,
+    "1d": null
    }
   },
   {
