@@ -1,6 +1,201 @@
 {
- "stand": "2026-12-18T02:16:23Z",
+ "stand": "2026-12-18T02:31:45Z",
  "meldungen": [
+  {
+   "key": "c0a65afff463c0:NBIS",
+   "ticker": "NBIS",
+   "titel": "Nebius Aktie: CoreWeave verschafft der Branche Luft",
+   "titel_original": "Nebius Aktie: CoreWeave verschafft der Branche Luft",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRkVSN3VucW9rN3FwNmVwb19hVUlvbmZPNVF3ald5SU56T3JRUDBkMkdZUThfLXUxS2hoNkMwR0o5Z2w3dm5fMDJndF9ZeFQyYlF4a0pDRFIwcWpYNFE5MGprcWttaDVBdlRQUmlvNUpsb0Z1QmNTMGFXeDVLQTd4dE5OS3BBeXgxTXNFaEtvNWpPZDdXejR3QjVqYVJVeFFqMHNlSQ?oc=5",
+   "quelle": "Börse Express",
+   "zeit": "2026-12-18T02:22:07Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "coreweave",
+    "ki-boom",
+    "nebius-cloud"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Konkurrenz",
+   "zusammenfassung": "Die Überschrift deutet darauf hin, dass CoreWeave der GPU-Cloud-Branche Entlastung verschafft hat, vermutlich durch Zahlen, einen Auftrag oder eine Finanzierung. Der Meldungstext ist allerdings nur eine Quellenangabe, der Inhalt ist nicht prüfbar.",
+   "wirkung": "Ein positiver Impuls für Nebius wäre möglich, wenn sich die Nachfrage nach KI-Cloud-Kapazität bestätigt oder die Stimmung im Sektor sich aufhellt. Da die Meldung dünn ist und der Zusammenhang nur über den Konkurrenten CoreWeave läuft, bleibt die Wirkung unsicher und dürfte begrenzt sein.",
+   "sicherheit": 0.35,
+   "erwartung": [
+    0.0,
+    2.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T02:29:24Z",
+   "reaktion": {
+    "start": 102.34,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "745b906de4a8ce:AAPL",
+   "ticker": "AAPL",
+   "titel": "11 Mitarbeiter einer Foxconn-Tochter in Untersuchungshaft wegen mutmaßlichen Schmuggels von High-End-Nvidia-Chips nach China und Hongkong",
+   "titel_original": "11 employees of Foxconn subsidiary remanded over suspected smuggling of high-end Nvidia chips to mainland China and Hong Kong",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOQUtscFVoenZaQ2dTU0JxeWFSWERJTEZMaFNFSHFwdTNKemJUMGNTZ1h2cW9YVUE2aXI5ek4wUGNYUGt2TDNLMUpkSWJHQUkwUTFMUV95NVJwV2t4ZElhZEJfVFI4TS01TUtCNWkzM25WVlZfdUVsWFlfRnhIWUpxaG40MGtNR3BqY1gxYUhETEFmdDRJN1JSWG9VVXFJWWFRMW5uVkRaOUR6ZkFGeU1hSEF6Z3h6V0RBOU9RNUN6bTFDSlhwWlFIUm1DeV9MYlFBM3c?oc=5",
+   "quelle": "联合早报",
+   "zeit": "2026-12-18T02:15:52Z",
+   "via": "foxconn",
+   "via_name": "Foxconn",
+   "knoten": [
+    "china",
+    "foxconn",
+    "iphone",
+    "zoelle"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "Elf Beschäftigte einer Foxconn-Tochter sollen hochwertige Nvidia-Chips illegal nach China und Hongkong geschmuggelt haben. Die Verfahren laufen, die Untersuchungshaft wurde verlängert.",
+   "wirkung": "Für Apple ist die Meldung vor allem ein Reputations- und Compliance-Thema bei Foxconn, dem wichtigsten iPhone-Montagepartner. Direkte Produktionsausfälle sind nicht erkennbar, eine verschärfte Exportkontrolle oder Prüfungen in Foxconn-Werken wären aber denkbar. Der Kurseffekt dürfte gering und kurzlebig sein.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -0.5,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T02:29:09Z",
+   "reaktion": {
+    "start": 328.73,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "03830734dc72c8:AAPL",
+   "ticker": "AAPL",
+   "titel": "Foxconn und der mutmaßliche Diebstahl von Nvidia-B200-KI-Chips",
+   "titel_original": "Foxconn and the suspected theft of Nvidia B200 AI chips",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOOENkVHFVLS1iYy1OWWhLNG0tM1FiQkpsa2JQYWpFaHFPZThETzIyeVYza0lqa2lxV2twVC03SDRqMHd3ZHRnQzRqUy1EZEJpN2RQOTZKSmUzLWlIdTlwVlhJLXBPdUdXdjBwZ1o4UnVvN3g5V2F1WlBCQUpFcC1uZUxOMU5ZRVJQbFJwU3NDZ08tM212V0ZsTWdNbVE3bE1haDYyU1FPbEMzSkJ1MkxabUNWUVBJeUpUWlVySHBR?oc=5",
+   "quelle": "KarloBag.eu",
+   "zeit": "2026-12-18T02:13:32Z",
+   "via": "foxconn",
+   "via_name": "Foxconn",
+   "knoten": [
+    "foxconn",
+    "iphone"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "Im Zusammenhang mit Foxconn wird der mutmaßliche Diebstahl von Nvidia-B200-KI-Chips untersucht. Es handelt sich um Berichterstattung über denselben Vorfall.",
+   "wirkung": "Die Meldung betrifft Foxconn indirekt und verstärkt das Bild möglicher Compliance-Probleme beim Zulieferer. Für Apple ergibt sich daraus kein unmittelbares Geschäftsrisiko, nur ein leichter Imageeffekt. Die Nachricht ist größtenteils schon bekannt.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -0.3,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T02:29:09Z",
+   "reaktion": {
+    "start": 328.73,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "33054a757b6137:AAPL",
+   "ticker": "AAPL",
+   "titel": "Foxconn und der mutmaßliche Diebstahl von Nvidia-B200-Chips",
+   "titel_original": "Foxconn und der mutmaßliche Diebstahl von Nvidia-B200-Chips",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMHhRakFGbEJPeVVzUUhBZHIxZWljZGNQekpuZGRMWWw4RzltSXB4eGp5c0ZDcklzWVVXMjdpWDVweEtTQUhlenZjd1VOZ0E5bUgzN1RqZExrLTB2TGZYelNEN2pGNGlORElndkNVbWdvMDdha3QteFZqQ0Z0MGhxeUMyd3pONUpYdkRscHMtM19ybjluNnRYRy1tclZUTlhKdWxnRGpUc08yVU8zVkFwbjMwaDgwSUNYQVE?oc=5",
+   "quelle": "KarloBag.eu",
+   "zeit": "2026-12-18T02:13:32Z",
+   "via": "foxconn",
+   "via_name": "Foxconn",
+   "knoten": [
+    "foxconn",
+    "iphone"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "Im Zusammenhang mit Foxconn wird der mutmaßliche Diebstahl von Nvidia-B200-Chips untersucht. Es handelt sich um Berichterstattung über denselben Vorfall.",
+   "wirkung": "Die Meldung betrifft Foxconn indirekt und verstärkt das Bild möglicher Compliance-Probleme beim Zulieferer. Für Apple ergibt sich daraus kein unmittelbares Geschäftsrisiko, nur ein leichter Imageeffekt. Die Nachricht ist größtenteils schon bekannt.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -0.3,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T02:29:09Z",
+   "reaktion": {
+    "start": 328.73,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "65760e1b1807cd:AAPL",
+   "ticker": "AAPL",
+   "titel": "Foxconn entlässt Mitarbeiter von Ingrasys wegen mutmaßlichen Diebstahls von Nvidia-Chips",
+   "titel_original": "Foxconn Dismisses Ingrasys Employees Over Alleged Nvidia Chip Theft",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPWThYOEY0dGJRekhGTVdkMTY4bE0ydnQ2cVV4RVItTHJUMEdOZ01IQmxCamZGVGNQbjVHUUNaUlp1bUlJVUt3aTYtajdYclJBUEg0RmtCLWxWUnNLVUFfclg0N1BWZ214czZRVlBWNkRzcEtXUm84cWRIUDM0Z0Z4LWgxWkhSd2VEbkpkVV9RcVBLVlNhRjkzTmZXdGlkdzZ0LVk2SXRwSWZReEZaOUNMUFRleXA0d25QV0FxWg?oc=5",
+   "quelle": "marketscreener.com",
+   "zeit": "2026-12-18T02:12:15Z",
+   "via": "foxconn",
+   "via_name": "Foxconn",
+   "knoten": [
+    "foxconn",
+    "iphone"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "Foxconn hat Mitarbeiter der Tochter Ingrasys wegen des mutmaßlichen Diebstahls von Nvidia-Chips entlassen. Der Vorfall betrifft Personal und Compliance beim Zulieferer.",
+   "wirkung": "Die Entlassungen zeigen, dass Foxconn auf den Vorfall reagiert, was Risiken begrenzen kann. Für Apple bleibt die Auswirkung auf iPhone-Produktion und Kurs voraussichtlich gering, sofern keine Lieferunterbrechungen folgen.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -0.3,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T02:29:09Z",
+   "reaktion": {
+    "start": 328.73,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "d6e28b1087649f:AAPL",
+   "ticker": "AAPL",
+   "titel": "Foxconn entlässt Mitarbeiter von Ingrasys wegen mutmaßlichen Diebstahls von Nvidia-Chips",
+   "titel_original": "Foxconn entlässt Mitarbeiter von Ingrasys wegen mutmaßlichen Diebstahls von Nvidia-Chips",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOSlh5cGxPeXVtTXc1Z0o4eGhKU0FZU2lNY0xfWlhXSGtKXy1OdzNnOFJCOVNHc1I5ZXBKY25BMXVXZnpmTmUyMjF3ZE1uUGRma2FjREFpTFF4cUtNb0RjazB2U3hZcU95NUtKZEF2eVp1MGpXZmlQRXNsSklmdWxLODkwS2VjTy1yb1NKOF93Q1lHR3JmYnZjVEdfZEdsM20yWFhteGhjelpWcFJkOFRHdklkNWQ0ekVIQnFibnVOeXpGRVVudGhNZDBJamo2a3lTZWFsLTZ2Z0xXZGl5YlFXa2huXy1GMjBFaVlaOA?oc=5",
+   "quelle": "MarketScreener Schweiz",
+   "zeit": "2026-12-18T02:12:15Z",
+   "via": "foxconn",
+   "via_name": "Foxconn",
+   "knoten": [
+    "foxconn",
+    "iphone"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "Foxconn hat Mitarbeiter der Tochter Ingrasys wegen des mutmaßlichen Diebstahls von Nvidia-Chips entlassen. Der Vorfall betrifft Personal und Compliance beim Zulieferer.",
+   "wirkung": "Die Entlassungen zeigen, dass Foxconn auf den Vorfall reagiert, was Risiken begrenzen kann. Für Apple bleibt die Auswirkung auf iPhone-Produktion und Kurs voraussichtlich gering, sofern keine Lieferunterbrechungen folgen.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -0.3,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T02:29:09Z",
+   "reaktion": {
+    "start": 328.73,
+    "seit": 0.0
+   }
+  },
   {
    "key": "0aa4d1451dedd7:NVDA",
    "ticker": "NVDA",
@@ -29,6 +224,39 @@
    ],
    "methode": "ki",
    "gefunden": "2026-12-18T02:13:59Z",
+   "reaktion": {
+    "start": 137.77,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "153f0fa8d10299:NVDA",
+   "ticker": "NVDA",
+   "titel": "Lutnick verteidigt sich bei Senatsanhörung zu Nvidia-Chips in China",
+   "titel_original": "Lutnick Defiant During Senate Hearing on Nvidia Chips in China",
+   "link": "https://finance.yahoo.com/video/lutnick-defiant-during-senate-hearing-013200283.html?.tsrc=rss",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-18T01:32:00Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "china",
+    "exportverbot",
+    "nvidia-datacenter"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Politik",
+   "zusammenfassung": "Handelsminister Howard Lutnick musste sich stundenlang vor Senatoren beider Parteien verantworten. Es geht um die Frage, welche Rolle die Trump-Regierung dabei spielte, dass China Zugang zu Nvidias fortschrittlichen Chips erhielt, was der Senatsausschuss für Banken untersucht.",
+   "wirkung": "Die Untersuchung rückt Exportregeln für KI-Chips in den Fokus und erhöht das Risiko strengerer Beschränkungen für Lieferungen nach China. Ein Verbot oder strengere Auflagen könnten Nvidias Umsatz in China belasten. Wie weit der Ausgang der Untersuchung geht, ist derzeit offen.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -3.0,
+    -0.5
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T02:29:20Z",
    "reaktion": {
     "start": 137.77,
     "seit": 0.0
@@ -65,7 +293,8 @@
    "gefunden": "2026-12-18T02:13:59Z",
    "reaktion": {
     "start": 137.77,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -96,7 +325,8 @@
    "gefunden": "2026-12-18T01:28:45Z",
    "reaktion": {
     "start": 137.77,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -128,7 +358,8 @@
    "gefunden": "2026-12-18T01:43:51Z",
    "reaktion": {
     "start": 137.77,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -263,6 +494,39 @@
     "start": 137.77,
     "seit": 0.0,
     "1h": null
+   }
+  },
+  {
+   "key": "87f7e16df4cc0c:NVDA",
+   "ticker": "NVDA",
+   "titel": "Südkoreas KOSPI vor Erholung; Samsung Electronics und SK Hynix sollen 20 Prozent gewinnen",
+   "titel_original": "South Korea's KOSPI Poised for Rebound; Samsung Electronics, SK Hynix Seen Gaining 20%",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE95UlJYYmstOWhPSXVSVm1PSzFEek9kWElnX1Q0QklHbk9TRDVSMHlnNG9EVmZOdlFxaEQwTHFDTWdGajEwZm1YT2FZR1hDak0xR25taUJmNTJBclVZYmNzV3VoYVhvWlEwSFBTYkFNWHNNaWdWRlE?oc=5",
+   "quelle": "BigGo Finance",
+   "zeit": "2026-12-18T00:55:00Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "samsung",
+    "sk-hynix"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Der südkoreanische Leitindex KOSPI könnte sich erholen, Samsung Electronics und SK Hynix werden von Analysten mit möglichen Kursgewinnen von 20 Prozent genannt. Die Quelle ist knapp und enthält kaum Begründung.",
+   "wirkung": "SK Hynix ist HBM-Speicherlieferant für Nvidia, daher könnte eine Erholung der Speicherwerte indirekt positiv wirken. Die Aussage ist allerdings unspezifisch und ohne Begründung, weshalb der Einfluss auf Nvidia gering und unsicher bleibt.",
+   "sicherheit": 0.4,
+   "erwartung": [
+    0.0,
+    0.5
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T02:29:20Z",
+   "reaktion": {
+    "start": 137.77,
+    "1h": null,
+    "seit": 0.0
    }
   },
   {
@@ -20190,6 +20454,39 @@
    }
   },
   {
+   "key": "1a01e29705bbab:NVDA",
+   "ticker": "NVDA",
+   "titel": "3 ETFs zum Halten von SK Hynix, während Chipaktien sich erholen",
+   "titel_original": "3 ETFs For Owning SK hynix As Chip Stocks Rebound",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVGZDbHRQNkMxZnlpQ3Y3LWROZ1VRWVFFbW5VX2l5T190Rm5aYlRabUw0WkNtN2pySUxmVEdYWllFRmpfaENvZm0tbWIwYk1rWVVlWnpKOS1FU3JlU0lCN2d6bC1xNllsTlBMejhVeGY3YjRSMDBkYTRydF9nNzNOYXVRSzJ6WUV4Q1BrN3Q2MUg?oc=5",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-17T13:11:10Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "nvidia-datacenter",
+    "sk-hynix"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Ein Artikel nennt drei ETFs, über die man an SK Hynix beteiligt sein kann, während sich Chipwerte erholen. Es handelt sich um eine Anlageidee ohne neue Unternehmensdaten.",
+   "wirkung": "Die Meldung spiegelt eine allgemeine Erholung im Chipsektor wider, hat aber kaum eigenständigen Einfluss auf Nvidia. Ein Sektortrend kann Nvidia mitziehen, der Effekt ist jedoch gering.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    0.5
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T02:29:20Z",
+   "reaktion": {
+    "start": 123.06,
+    "1h": 8.98,
+    "seit": 11.95
+   }
+  },
+  {
    "key": "713a8463b21273:IONQ",
    "ticker": "IONQ",
    "titel": "IonQ Aktie: Honeywell will Navigation ohne GPS",
@@ -20652,6 +20949,38 @@
    }
   },
   {
+   "key": "5fba44d8289ea1:NVDA",
+   "ticker": "NVDA",
+   "titel": "CERENCE Aktie: Neue AI Box kombiniert xUI mit NVIDIA DRIVE AGX Thor",
+   "titel_original": "CERENCE Aktie: Neue AI Box kombiniert xUI mit NVIDIA DRIVE AGX Thor",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaTNBc2Mya0cyMlZnY3VzZ1FOalVHeFdfWFRrVFBrMGFOSVczM2VOQzlUZmV3OEx4cEM2SzdKSXIxUUR3a05KUGhkOEYtV1FNbE1VTnVidXVydXRueFB5Z1l1VGZqMXFYZEtiLWkxMzItZ0UwcHVwdUVRVnRHSjFqdHVXZzZseE5zQnpOMkkxcm9Ecmk5eW9iWWJFSXdGUzg?oc=5",
+   "quelle": "Goldesel.de",
+   "zeit": "2026-12-17T13:00:00Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "nvidia-auto"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "Cerence stellt eine neue KI-Box vor, die seine Software mit Nvidias Automotive-Plattform DRIVE AGX Thor kombiniert. Es handelt sich um eine Partnerschaft im Automobilbereich.",
+   "wirkung": "Die Integration in Nvidias Auto-Plattform stärkt das Ökosystem von DRIVE, ist finanziell für Nvidia aber derzeit klein. Der Kurseinfluss dürfte gering bleiben.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    0.3
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T02:29:20Z",
+   "reaktion": {
+    "start": 123.06,
+    "1h": 8.98,
+    "seit": 11.95
+   }
+  },
+  {
    "key": "3c17ae9f134bb9:NVDA",
    "ticker": "NVDA",
    "titel": "Von Sprache zu Bewegung: Bosch und Microsoft erweitern Zusammenarbeit für KI im Fahrzeug",
@@ -21020,6 +21349,39 @@
     "start": 326.49,
     "1h": -0.01,
     "seit": 0.69
+   }
+  },
+  {
+   "key": "14f5f66e4f990a:NVDA",
+   "ticker": "NVDA",
+   "titel": "TSMC plant 22,6-Milliarden-Dollar-Chipwerk in Texas",
+   "titel_original": "Taiwan's TSMC plans $22.6 billion Texas chip plant",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSTU3UFZxejZfeEJEanQwT2JfMmVjSnNHV005bU9FaWhrTlluZS1QSmU5YmQ2Q29pc2dPZDNSQVdLdHFyZTJPZ2E1ZjItTlgxWVpCZmFIdjJoRjlpendpeEJ1T212S19EaXd3Q2ZQSEtEWk8zWFQ1T0gyUmhDaXB0SkVfdzBaeFgzeGpuQg?oc=5",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-17T12:49:13Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "nvidia-datacenter",
+    "tsmc"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "Der Chipfertiger TSMC plant eine Fabrik in Texas im Umfang von 22,6 Milliarden Dollar. Der Ausbau soll die US-Produktion stärken.",
+   "wirkung": "TSMC fertigt alle Nvidia-GPUs, eine zusätzliche Kapazität in den USA kann die Lieferkette stabilisieren und geopolitische Risiken mindern. Die Wirkung auf den Kurs ist positiv, aber erst langfristig spürbar.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T02:29:20Z",
+   "reaktion": {
+    "start": 123.06,
+    "1h": 8.98,
+    "seit": 11.95
    }
   },
   {
@@ -21841,6 +22203,41 @@
     "start": 93.4,
     "1h": 10.63,
     "seit": 9.57
+   }
+  },
+  {
+   "key": "4bc03bac79ad78:NVDA",
+   "ticker": "NVDA",
+   "titel": "Trump: Amazon und Microsoft können Abkommen zur 'Super-Intelligenz' im Weißen Haus unterzeichnen",
+   "titel_original": "Trump says Amazon, Microsoft can sign White House 'Super Intelligence' accord",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMDhmaGhCZk9PZjUzQlpVc3dFWFRHQlgzMVJ4QnBXa0huWmlSOEpnRmVleUJDdmJYUGZKYzBzc29lU2drTVpYRUhWb04zOTE3dWx0d2Fod1ItclZZY0xIZU55Rl9zUFVHQmRJc2M1YUN0RkF3dmc3d1BaZmFZS3RXemtKblJDZWVKN1d1em9RSFR0LVlmeHFKR2RCdmlmakNabEx0aGtQeTVhX1lxTzdPOWJ30gG3AUFVX3lxTFAyR2l6WmhQc1duaTFrVTE1bFM2ZWY5X2hkeFZzZktwUmNidl9zeEo0cFJkb2xINHk2VkY5aGl6WXZLSjluS1lBcDB1eHlNZ1ctUEpvMGo1MXlwRy16dk9DVmFKRTZKUHVrREJqMFQ1S1kxOUxQbXpjTnVfRGhjSzllRUc0RmpKa0hSTmpSZzNKUUItRW5zcVdDNnpzSmNWdFlUeEE4TmNud0VNdkQ1eXp0R3lfYXBHMA?oc=5",
+   "quelle": "Fox Business",
+   "zeit": "2026-12-17T12:28:00Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "amazon",
+    "ki-boom",
+    "microsoft",
+    "nvidia-datacenter"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Politik",
+   "zusammenfassung": "Präsident Trump sagt, dass Amazon und Microsoft ein Abkommen zur KI-'Super-Intelligenz' im Weißen Haus unterzeichnen können. Details zum Inhalt fehlen.",
+   "wirkung": "Ein staatlich begleitetes KI-Programm mit großen Cloud-Anbietern könnte die Nachfrage nach KI-Rechenleistung und damit nach Nvidia-GPUs stützen. Da Details fehlen und die Aussage politisch ist, bleibt der Effekt unsicher.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T02:29:20Z",
+   "reaktion": {
+    "start": 123.06,
+    "1h": 8.98,
+    "seit": 11.95
    }
   },
   {
@@ -29362,7 +29759,8 @@
    "reaktion": {
     "start": 93.38,
     "1h": 11.06,
-    "seit": 9.6
+    "seit": 9.6,
+    "1d": null
    }
   },
   {
@@ -29395,7 +29793,8 @@
    "reaktion": {
     "start": 93.38,
     "1h": 11.06,
-    "seit": 9.6
+    "seit": 9.6,
+    "1d": null
    }
   },
   {
@@ -29431,7 +29830,8 @@
    "reaktion": {
     "start": 326.49,
     "1h": -0.01,
-    "seit": 0.69
+    "seit": 0.69,
+    "1d": null
    }
   },
   {
@@ -29465,7 +29865,8 @@
    "reaktion": {
     "start": 326.49,
     "1h": -0.01,
-    "seit": 0.69
+    "seit": 0.69,
+    "1d": null
    }
   },
   {
@@ -29500,7 +29901,8 @@
    "reaktion": {
     "start": 326.49,
     "1h": -0.01,
-    "seit": 0.69
+    "seit": 0.69,
+    "1d": null
    }
   },
   {
