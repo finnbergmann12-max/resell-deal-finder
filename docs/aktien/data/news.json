@@ -1,6 +1,263 @@
 {
- "stand": "2026-12-18T04:02:03Z",
+ "stand": "2026-12-18T04:17:19Z",
  "meldungen": [
+  {
+   "key": "77c03cda6e2f65:IONQ",
+   "ticker": "IONQ",
+   "titel": "IBM streicht 230 Stellen in Costa Rica im Zuge einer neuen Personalstrategie",
+   "titel_original": "IBM Cuts 230 Jobs in Costa Rica as Workforce Strategy Shifts",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE52eUQ1Q0Frc1hESWRhMGVvdS1CWXVZQXZPemJNbUF2MTljaEIzX1hkRnFTU0Y1YTV2RnBQSWc1OHdBUVo5Yncxb2FCekRvUjJMYjhkcGtCeXBlOC13Yl9wVEdMOFNsUFJzTTQxYkVqaVh4SEloWWc?oc=5",
+   "quelle": "BigGo Finance",
+   "zeit": "2026-12-18T04:09:55Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Konkurrenz",
+   "zusammenfassung": "IBM baut in Costa Rica 230 Stellen ab, weil sich die Personalstrategie des Konzerns verschiebt. Der Text der Meldung ist sehr knapp, weitere Details fehlen.",
+   "wirkung": "Für IonQ ist das nur mittelbar relevant: IBM ist Konkurrent im Quantencomputing, aber Personalabbau in einer Nicht-Quantensparte sagt wenig über dessen Quantenambitionen aus. Eine spürbare Kursbewegung bei IonQ ist daraus voraussichtlich nicht abzuleiten; eventuell lässt sich eine leichte Kostendisziplin-Signalwirkung im Sektor interpretieren.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T04:14:48Z",
+   "reaktion": {
+    "start": 33.05,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "77c03cda6e2f65:QBTS",
+   "ticker": "QBTS",
+   "titel": "IBM streicht 230 Stellen in Costa Rica im Zuge einer Neuausrichtung der Personalstrategie",
+   "titel_original": "IBM Cuts 230 Jobs in Costa Rica as Workforce Strategy Shifts",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE52eUQ1Q0Frc1hESWRhMGVvdS1CWXVZQXZPemJNbUF2MTljaEIzX1hkRnFTU0Y1YTV2RnBQSWc1OHdBUVo5Yncxb2FCekRvUjJMYjhkcGtCeXBlOC13Yl9wVEdMOFNsUFJzTTQxYkVqaVh4SEloWWc?oc=5",
+   "quelle": "BigGo Finance",
+   "zeit": "2026-12-18T04:09:55Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Management",
+   "zusammenfassung": "IBM baut in Costa Rica 230 Stellen ab, was Teil einer veränderten Personalstrategie des Konzerns ist. Die Meldung stammt von einem Finanzaggregator ohne weitere Details.",
+   "wirkung": "Für D-Wave dürfte der Stellenabbau bei IBM kaum direkte Auswirkungen haben, da es sich um einen Kostenschritt im Personalbereich handelt und nicht um eine Veränderung im Quantencomputing-Geschäft. Ein indirekter Effekt auf die Konkurrenzdynamik im Quantenbereich ist denkbar, aber nicht belegbar.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T04:14:53Z",
+   "reaktion": {
+    "start": 9.32,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "77c03cda6e2f65:RGTI",
+   "ticker": "RGTI",
+   "titel": "IBM streicht 230 Stellen in Costa Rica im Zuge neuer Personalstrategie",
+   "titel_original": "IBM Cuts 230 Jobs in Costa Rica as Workforce Strategy Shifts",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE52eUQ1Q0Frc1hESWRhMGVvdS1CWXVZQXZPemJNbUF2MTljaEIzX1hkRnFTU0Y1YTV2RnBQSWc1OHdBUVo5Yncxb2FCekRvUjJMYjhkcGtCeXBlOC13Yl9wVEdMOFNsUFJzTTQxYkVqaVh4SEloWWc?oc=5",
+   "quelle": "BigGo Finance",
+   "zeit": "2026-12-18T04:09:55Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm",
+    "quanten-thema"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Konkurrenz",
+   "zusammenfassung": "IBM baut in Costa Rica 230 Stellen ab, da sich die Personalstrategie des Konzerns verschiebt. Die Meldung betrifft einen Wettbewerber im Quantencomputing, nicht Rigetti selbst.",
+   "wirkung": "Direkte Auswirkungen auf Rigetti sind kaum zu erwarten, da es um operative Umstrukturierung bei IBM geht und keine Quantentechnik betroffen ist. Eine Umstrukturierung bei einem Konkurrenten kann allenfalls als Zeichen gelesen werden, dass IBM Kosten senkt und Ressourcen neu ausrichtet; ob das den Wettbewerb um Quantenkunden verändert, ist unklar.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T04:14:55Z",
+   "reaktion": {
+    "start": 11.25,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "f120eef29682a8:NBIS",
+   "ticker": "NBIS",
+   "titel": "Warum fallen die Neocloud-Aktien CoreWeave und Nebius im nachbörslichen Handel am 17. Dezember?",
+   "titel_original": "Why Are Neocloud Stocks CoreWeave and Nebius Falling in Overnight Trading on December 17?",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVjRLazJwZEYtOEpxcnYzUmdRNGNyNUlwZGdWZHotNTZmdmc0YlF4R202eWZiQklmS1dleVZURWNZYmVKMjBuelV6VUFIZXB2RHdnRGJnTWl6d1lqOWpvVDF4SEE0NHBrOElvQ2pnQ250OGZ4dlFHUlJnUklSeWpJZXdqclJQX3RGMGVkbHJFc0M2dXJTdi1JOEVHbC1jSzJPVEJ5Z1NOVm1MelVmSzRocm1EdWp3NFdDM3c?oc=5",
+   "quelle": "TipRanks",
+   "zeit": "2026-12-18T04:07:43Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "coreweave",
+    "ki-boom",
+    "nebius-cloud"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Die Aktien der Neocloud-Anbieter CoreWeave und Nebius haben im nachbörslichen Handel am 17. Dezember nachgegeben. Die Meldung nennt keine konkreten Auslöser, sondern beschreibt nur die Kursbewegung.",
+   "wirkung": "Der Kursrückgang spiegelt vermutlich eine allgemeine Stimmung gegenüber dem Sektor wider, die auf CoreWeave und Nebius gemeinsam wirkt. Da der Artikel keine Ursache liefert, ist unklar, ob es sich um eine kurzfristige Schwankung oder eine Neubewertung handelt. Die Wirkung auf Nebius dürfte gering bis moderat und vorübergehend sein.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -3.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T04:14:46Z",
+   "reaktion": {
+    "start": 102.34,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "6a5f83d2331e46:AAPL",
+   "ticker": "AAPL",
+   "titel": "Apple Aktie: Supreme Court lässt die Beschwerde abblitzen",
+   "titel_original": "Apple Aktie: Supreme Court lässt die Beschwerde abblitzen",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOR0NGS25EWXdLTHJ2THpEcGNoSGxYdjNMU1BoUUU1VTlUcFdvaTUzaW9wVUFZZDg0cXVQX2dQbFZyY2E2Smw1TDYzTHlwNjFjYVZkcXVsRFByRjZkZ1dacGZNS0ZwdW5ERzZqUnpkeWktZnE0aXFZdlZUWU1Ca05TcWNDdU5Za1JtS3gwTkIzRGFuUmVlU0pnVA?oc=5",
+   "quelle": "Börse Global",
+   "zeit": "2026-12-18T04:03:20Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "apple-services"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Recht",
+   "zusammenfassung": "Der Oberste Gerichtshof der USA hat eine Beschwerde gegen Apple abgewiesen. Der genaue Inhalt der Beschwerde geht aus der Meldung nicht hervor.",
+   "wirkung": "Eine abgelehnte Beschwerde beendet einen Rechtsstreit ohne neue Belastung, was den Kurs kaum bewegen dürfte. Die Meldung enthält zu wenig Details, um die Tragweite sicher einzuschätzen.",
+   "sicherheit": 0.4,
+   "erwartung": [
+    0.0,
+    0.5
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T04:14:32Z",
+   "reaktion": {
+    "start": 328.73,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "d16f9ef7ef5ab6:NVDA",
+   "ticker": "NVDA",
+   "titel": "Foxconn kooperiert bei Untersuchung nach Bericht über Diebstahl von Nvidia-Chips",
+   "titel_original": "Foxconn cooperating with probe after report of Nvidia chip theft",
+   "link": "https://finance.yahoo.com/technology/ai/articles/foxconn-cooperating-probe-report-nvidia-040237510.html?.tsrc=rss",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-18T04:02:37Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "china",
+    "exportverbot",
+    "nvidia-datacenter",
+    "tsmc"
+   ],
+   "stimmung": -2,
+   "wichtigkeit": 4,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Recht",
+   "zusammenfassung": "Laut einem Medienbericht sollen Foxconn-Mitarbeiter fortschrittliche Nvidia-Chips gestohlen und nach China umgeleitet haben. Foxconn erklärt, den Fall sofort der Polizei gemeldet zu haben und voll zu kooperieren.",
+   "wirkung": "Ein Chip-Diebstahl mit Umleitung nach China könnte Exportkontrollen verschärfen und Nvidia unter politischen Druck setzen. Foxconn ist als Fertiger und Zulieferer relevant. Der Umfang des Falls ist noch unklar, daher bleibt die Kursauswirkung ungewiss.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -2.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T04:14:41Z",
+   "reaktion": {
+    "start": 137.77,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "d16f9ef7ef5ab6:AAPL",
+   "ticker": "AAPL",
+   "titel": "Foxconn kooperiert mit Untersuchung nach Bericht über Diebstahl von Nvidia-Chips",
+   "titel_original": "Foxconn Cooperating With Probe After Report Of Nvidia Chip Theft",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNODhJMW1OUHZkOXFTTjBkNEtaS053YnljY2o2REZlQ19IbjFGWk5Lcy1ZUGJDQXpUWTBIR2VTcjRXaHlPSW5GcGFYNjI4RTJZam55Y21KV09EZ1lOR3BBUTU1dmNNc3JCbVlOTUxWX29sVWFFZExMM080YTZ1NzZDRXlLWkwxQ2RxMFZVU1J6akh4RV9xVG54V2xsLU9lUWh6WHVTQw?oc=5",
+   "quelle": "Barron's",
+   "zeit": "2026-12-18T04:02:00Z",
+   "via": "foxconn",
+   "via_name": "Foxconn",
+   "knoten": [
+    "foxconn",
+    "iphone"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "Foxconn, der wichtigste iPhone-Montagepartner von Apple, kooperiert mit den Behörden nach einem Bericht über den Diebstahl von Nvidia-Chips. Der Vorfall betrifft direkt Nvidia, nicht Apple.",
+   "wirkung": "Ein Ermittlungsverfahren bei Foxconn kann Unsicherheit über die Zuverlässigkeit des Zulieferers schaffen und im Extremfall Produktionsabläufe stören. Solange keine Auswirkungen auf die iPhone-Fertigung bekannt sind, dürfte der Effekt auf den Apple-Kurs gering bleiben.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -1.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T04:14:32Z",
+   "reaktion": {
+    "start": 328.73,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "07650e5d4910d5:QBTS",
+   "ticker": "QBTS",
+   "titel": "D-Wave steigt im KI-getriebenen Rally, 15-Mio.-$-Verkauf von Gate-Modell und Davidson-Übernahme konkurrieren mit Sammelklage",
+   "titel_original": "D-Wave Rides AI-Led Rally as $15 Million Gate-Model Sale and Davidson Takeover Vie With Class-Action",
+   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNcjJ5UWl5ODA3R0pCU1VzVGprSUtxR0M2cFFBT2lmZkx6T1hyUFk5cDMxWm0zVE1JYWFUSFNRTVEtMjAwaV92OWVvNExibUp2ZjhZMUhhckFEZ1ZaNGkzd0p1YTg0ZXF6TjY5QmJITnhEeXpnLUVmVjVOc1FJU0xQX1Z4aVFmMEZNRFNTNEtTcUR4UFI2MVFISF9VVzdvU2hraF9tWjVWRjNiZG5wcnplUGRZUDdBNVBwcFlpRnhwdS1BckdXZWU2R2c2S2JiLVUtQTU0elV5WTlHSmdkdDlnTWhBUlh1VjlNcWdULTFnQm90QlNJbjBOa00yYkt3d19n?oc=5",
+   "quelle": "AD HOC NEWS",
+   "zeit": "2026-12-18T03:52:33Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "dwave-gate",
+    "finanzierung",
+    "quanten-thema"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Auftrag",
+   "zusammenfassung": "Die D-Wave-Aktie profitiert laut Bericht von einer allgemeinen KI-Kursrally und einem Verkauf von Gate-Modell-Systemen im Wert von 15 Mio. $. Zugleich werden eine Übernahme von Davidson sowie eine Sammelklage genannt, deren Gewicht die Meldung nicht klar beziffert.",
+   "wirkung": "Der Auftrag über 15 Mio. $ im Gate-Modell-Bereich ist für D-Wave ein spürbarer, aber im Verhältnis zur Marktkapitalisierung moderater Umsatzimpuls und stützt die Stimmung. Die Sammelklage kann Kursdruck erzeugen, und die Übernahme bringt Integrationsrisiken und mögliche Finanzierungsfragen mit sich. Der Nettoeffekt ist unsicher, weil die Rally vor allem durch den allgemeinen KI-Hype getragen sein dürfte.",
+   "sicherheit": 0.55,
+   "erwartung": [
+    -4.0,
+    6.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T04:14:53Z",
+   "reaktion": {
+    "start": 9.32,
+    "seit": 0.0
+   }
+  },
   {
    "key": "7e4d66bf351d2a:NVDA",
    "ticker": "NVDA",
@@ -29,6 +286,39 @@
    ],
    "methode": "ki",
    "gefunden": "2026-12-18T03:44:32Z",
+   "reaktion": {
+    "start": 137.77,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "2d0ba8b8b989d9:NVDA",
+   "ticker": "NVDA",
+   "titel": "Cramer: Jensen Huang nach Lutnick-Anhörung aus dem Schneider, Senatoren wollen mehr",
+   "titel_original": "Cramer Says Jensen Huang Is Home Free After Lutnick Hearing, but Senators Want More",
+   "link": "https://beincrypto.com/cramer-nvidia-jensen-huang-lutnick-hearing/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-18T03:30:00Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "china",
+    "exportverbot",
+    "jensen-huang"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Politik",
+   "zusammenfassung": "Jim Cramer sieht CEO Jensen Huang nach der Senatsanhörung von Handelsminister Lutnick als entlastet. Einzelne Senatoren fordern jedoch weiterhin Antworten von Nvidia.",
+   "wirkung": "Die politische Aufmerksamkeit auf Nvidia bleibt hoch, was das Risiko verschärfter Exportregeln offen hält. Die Entwarnung durch Cramer ist eine Meinung und keine rechtliche Klärung, daher dürfte der Effekt gering bleiben.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -1.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T04:14:41Z",
    "reaktion": {
     "start": 137.77,
     "seit": 0.0
@@ -225,7 +515,8 @@
    "gefunden": "2026-12-18T03:29:24Z",
    "reaktion": {
     "start": 328.73,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -259,7 +550,8 @@
    "gefunden": "2026-12-18T03:29:35Z",
    "reaktion": {
     "start": 137.77,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -25453,6 +25745,38 @@
    }
   },
   {
+   "key": "58f5a9d617e324:NVDA",
+   "ticker": "NVDA",
+   "titel": "Star-Investor setzt auf große Nvidia-Position",
+   "titel_original": "Star-Investor jetzt mit krasser Wette auf Nvidia",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQYmJiUDVuWnZIcTFCV21CY3d2OW5uV1g3SmZGa0lQb3lLcVpacEZYU2p6US1oZkN1cnJQZTBQd3ZVQkNlVjk5Qm5fQ1RpZ1pTWHJlN2c1ZnNJMXpLVDVmbnR0cF9GSkoyZ2NoRklYR3Fqc0VWSG5GNzBwekJ0RjRoSW9lOG91T1gtRGt6ekhfbTg1dTQ2X3VfYlBLM2pEbVgwRlB1OWEzVWgyZlpIaGhB?oc=5",
+   "quelle": "Börse Online",
+   "zeit": "2026-12-17T11:15:00Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "nvidia-datacenter"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Ein bekannter Investor hat eine größere Nvidia-Position aufgebaut oder erhöht. Details zur Höhe und Begründung fehlen.",
+   "wirkung": "Investorenzukäufe können kurzfristig Aufmerksamkeit erzeugen, haben aber meist nur geringen und schnell verpuffenden Einfluss auf den Kurs.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-18T04:14:41Z",
+   "reaktion": {
+    "start": 123.06,
+    "1h": 8.98,
+    "seit": 11.95
+   }
+  },
+  {
    "key": "138196e75c03c6:AAPL",
    "ticker": "AAPL",
    "titel": "Meinung: „Apple underperformt“ 2027, laut Ed Elson – ist das hohe Bewertungs-Premium nun das Problem?",
@@ -30604,7 +30928,8 @@
    "reaktion": {
     "start": 326.49,
     "1h": -0.01,
-    "seit": 0.69
+    "seit": 0.69,
+    "1d": null
    }
   },
   {
@@ -30636,7 +30961,8 @@
    "reaktion": {
     "start": 326.49,
     "1h": -0.01,
-    "seit": 0.69
+    "seit": 0.69,
+    "1d": null
    }
   },
   {
