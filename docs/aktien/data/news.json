@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-19T09:22:30Z",
+ "stand": "2026-12-19T09:37:58Z",
  "meldungen": [
   {
    "key": "ff3ac91972c509:NVDA",
@@ -30,6 +30,38 @@
    "gefunden": "2026-12-19T09:20:07Z",
    "reaktion": {
     "start": 141.22,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "4b63b6e3fd7336:AAPL",
+   "ticker": "AAPL",
+   "titel": "Hon Hai-Aktie unter Druck: Chip-Untersuchung nach Bericht über Foxconn-Tochter",
+   "titel_original": "Hon Hai stock faces chip probe after Foxconn unit report",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNalN2cHllbENNeF81NlZ0WHo5TUZ3R0ZEci1JbE5LX3pYQml6ZjVlQkVWNWhKam1sLTRDQllQZm5Zcnl0QV9vZTRfWDlscWplamw5eUhmdk1DdU0yMVd3TFdyWjFCUjRfeFRiMlVvSU02QU5iR29MQjlWa0IxLTJGdS1sSlN5NWJ3ZmItMzROYWQxLTlIUXdMZTk4Z3Zla3RrZVhrbkk1dDZYR3MzMG9jdW9TalpCY3ZpSGNJ?oc=5",
+   "quelle": "AD HOC NEWS",
+   "zeit": "2026-12-19T09:17:11Z",
+   "via": "foxconn",
+   "via_name": "Foxconn",
+   "knoten": [
+    "foxconn",
+    "iphone"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "Nach einem Bericht über eine Tochter von Foxconn (Hon Hai) wird die Aktie des Konzerns im Zusammenhang mit einer Chip-Untersuchung unter Beobachtung gestellt. Der Vorgang ist laut Meldung noch unklar.",
+   "wirkung": "Foxconn ist Apples wichtigster Montagepartner für das iPhone. Ermittlungen rund um Chips können Lieferketten verzögern oder Rechtsrisiken auslösen, die Apple indirekt treffen. Die Auswirkung auf Apple dürfte begrenzt bleiben, solange kein konkreter Produktionsausfall bekannt wird.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -1.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T09:35:17Z",
+   "reaktion": {
+    "start": 337.76,
     "seit": 0.0
    }
   },
@@ -161,6 +193,37 @@
    }
   },
   {
+   "key": "605cd8b9354af0:AAPL",
+   "ticker": "AAPL",
+   "titel": "Fast 100 Nvidia-KI-Chips aus einer Foxconn-Fabrik gestohlen",
+   "titel_original": "Nearly 100 Nvidia AI chips were stolen from a Foxconn factory.",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPR0JNOWVPTngteXpJbEp3ai1FNmxSUFh3eEp5Sm5YMmxrY3hlMmJWN25PZWRjakJ3Zy1yMHptM19tejQ0S1VMM2IxTlhJUGpPRy1ncHNfQXB6a2JVRThOSmtMTE9KZ1Bfd1NxazV1YUJrOXg1UVdNU1doaW80V0ltMGJWUnNDWU0?oc=5",
+   "quelle": "Vietnam.vn",
+   "zeit": "2026-12-19T08:40:18Z",
+   "via": "foxconn",
+   "via_name": "Foxconn",
+   "knoten": [
+    "foxconn"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "In einer Foxconn-Fabrik wurden laut Bericht fast 100 Nvidia-KI-Chips gestohlen. Der Vorfall betrifft ein Werk des Zulieferers, nicht Apples eigene Produktion.",
+   "wirkung": "Der Diebstahl betrifft vor allem Nvidia-Hardware und hat keinen direkten Bezug zu iPhone-Produktion. Er kann aber Sicherheitsfragen bei Foxconn aufwerfen und ist ein Warnsignal für die Lieferkette. Der Kurseffekt für Apple dürfte gering sein.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T09:35:17Z",
+   "reaktion": {
+    "start": 337.76,
+    "seit": 0.0
+   }
+  },
+  {
    "key": "e5ffa44f79aab8:NVDA",
    "ticker": "NVDA",
    "titel": "\"Wo ist das Geld?\" Meta und Microsoft brauchen mehr Cash für den KI-Ausbau",
@@ -191,7 +254,8 @@
    "gefunden": "2026-12-19T08:42:16Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -226,7 +290,8 @@
    "gefunden": "2026-12-19T08:42:22Z",
    "reaktion": {
     "start": 106.17,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -259,7 +324,8 @@
    "gefunden": "2026-12-19T08:50:16Z",
    "reaktion": {
     "start": 10.42,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -292,7 +358,8 @@
    "gefunden": "2026-12-19T08:35:02Z",
    "reaktion": {
     "start": 106.17,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -325,7 +392,8 @@
    "gefunden": "2026-12-19T08:42:22Z",
    "reaktion": {
     "start": 106.17,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -356,7 +424,8 @@
    "gefunden": "2026-12-19T09:20:01Z",
    "reaktion": {
     "start": 337.76,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -388,7 +457,8 @@
    "gefunden": "2026-12-19T08:35:04Z",
    "reaktion": {
     "start": 36.72,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -744,6 +814,39 @@
    }
   },
   {
+   "key": "a702103fb9fb1d:AAPL",
+   "ticker": "AAPL",
+   "titel": "Apple (AAPL): Kurs erholt sich auf 340,58 $, Citi hebt Kursziel auf 400 $ an, iPhone-Nachfrage bleibt stabil",
+   "titel_original": "Apple (AAPL) Stock Price Prediction: Price rebounds to $340.58 as Citi lifts target to $400 and iPhone demand stays firm",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQ1MxVkYxQ0pnMUwyQVpwblVhRVBjZEZXM2FfUk5VTmFWRHpXN0NlekhUU3pQVDlRdU5nLW5CSkNNVVViQlFlSHhrblBLTXNEVDNpTDVnbzF4RkJwTFhWYmZqcjVWdTV5OTlIN2xiNlF5Qno3MG8xQ21Nb3pwcG9SY2Q2ZHluZzdlbU1GYkZWUTJFTGFEUjB4WDhCWnQ5bkhRUXVpM0NQdw?oc=5",
+   "quelle": "Blockchain News",
+   "zeit": "2026-12-19T07:25:00Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "apple-services",
+    "iphone"
+   ],
+   "stimmung": 2,
+   "wichtigkeit": 3,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Citi hat das Kursziel für Apple auf 400 Dollar angehoben und sieht die iPhone-Nachfrage weiterhin stabil. Die Aktie hat sich zuvor auf rund 340 Dollar erholt.",
+   "wirkung": "Eine Kurszielanhebung durch eine große Bank und stabile iPhone-Nachfrage stützen die Stimmung und können Kaufinteresse anregen. Die Prognose ist aber eine Einschätzung einzelner Analysten und kann sich ändern, wenn Quartalszahlen oder Zölle enttäuschen.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    1.0,
+    4.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T09:35:17Z",
+   "reaktion": {
+    "start": 337.76,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
    "key": "0c1b6bb2d720f9:NVDA",
    "ticker": "NVDA",
    "titel": "Nvidia-Schock: Anleger schauen auf Okta, Datadog und MongoDB",
@@ -841,6 +944,39 @@
     "start": 337.76,
     "seit": 0.0,
     "1h": null
+   }
+  },
+  {
+   "key": "30e341d3530388:NVDA",
+   "ticker": "NVDA",
+   "titel": "Microsoft treibt Pläne für post-quantensichere Verschlüsselung voran nach NSA-Warnung zu KI-Bedrohungen",
+   "titel_original": "Microsoft advances post-quantum encryption plans after NSA warning on AI threats",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNSF84aWQyNVNXY29Tb3hoenlySUt5Y1lFc0V3S29jUGpxYVJuVC1vek14S3dRUGpUZ21CcVloYkF4UTUxeWJTYUJ3eWRaS29uODZ4RXBST1V5OUpIVVBXOVdtTXU1TUJ2SUszcENtTl9jVG1RdDJWVjljT3JDaU95NGxEa1d6bElIcENwRW9zS1c1SGJTYlhkUnJtNjkxdFhSbzh5YjBYakY0NlNNRkNKRWdtN0Z2bmNadjA3RzFtd2RVdGlCY1800gHMAUFVX3lxTE9udW1ERTZ0eU5ENVpEemhaZDFCcFY4UDI0cWFIT3d2ZFlqNHdxMzFJZXRJbWdkZGVkNENJYzFSOXBDMVQ5MjN5MWlCTWNhMkUwVGgwRXZpWHR2MWdSZjQ3YkZxM2lvRWdwUEIzLURucTNLV2ZMYkhoaDVQd3VtRy1kdkZZVEo4N0d2YlBmRnFra0twN01nS1I5c3R3LTNHQjR1Mi11V3NjejVuYi1tSU4xaXY5cHZZdzFNU0J4VjYwT3EwSEh4ZkJva3V5RQ?oc=5",
+   "quelle": "Storyboard18",
+   "zeit": "2026-12-19T07:01:02Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft",
+    "nvidia-datacenter"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "Microsoft kündigt an, seine Verschlüsselungsverfahren auf post-quantensichere Standards umzustellen, nachdem die NSA vor Risiken durch KI gewarnt hat. Der Text der Meldung ist nur eine Quellenangabe, die Einschätzung stützt sich daher auf die Überschrift.",
+   "wirkung": "Für Nvidia ergibt sich aus diesem Schritt von Microsoft kaum ein direkter Effekt auf Umsatz oder Kurs. Mittelbar könnte mehr Sicherheitsfokus bei Kunden die Nachfrage nach Infrastruktur leicht beeinflussen, das ist aber sehr unsicher und eher Rauschen.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T09:35:21Z",
+   "reaktion": {
+    "start": 141.22,
+    "1h": null,
+    "seit": 0.0
    }
   },
   {
@@ -3623,6 +3759,110 @@
     "start": 141.22,
     "seit": 0.0,
     "1h": null
+   }
+  },
+  {
+   "key": "f0885de4d0bc7e:IONQ",
+   "ticker": "IONQ",
+   "titel": "IBM-Aktie gewinnt an Zuversicht durch 30 Mrd. $ Quanten-Umsatzpotenzial – Jefferies sieht Chancen durch Kryptografie",
+   "titel_original": "IBM Stock Draws Optimism On $30B Quantum Revenue Potential — Jefferies Sees Cryptography Offers Opportunity",
+   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNZ09obVNSMGVPTTRzVl9ZRjZqSHdfdm8tdWhIZG1jTXI1NHF5bnMzTkJhbjJ5a1FlOV9FaWQ5WFJEdVdnQmtuaG56WnVXX09OdHdlMFEzTVluTlZ1T3Y3QmhzT1NWLV9VNklUR1d6WjZDaFVqaU54SEhBOFdHdlFiNUlHS3lneXVrLW1DUDg5Wm5mT2s2OFZ0UHI2TU56SVNVbHNnSUxmY2lZdEYxQncya1l2d3Rwc3B4S3ZSWFBXWWgwM1lkWVVPbE0wTVdESkVQLVA1UUJIdjZxQ0t5bUhvbzhXYWszdHJfb3pYUWdkMk1Qd0RpRy0tYVZhcW9kZw?oc=5",
+   "quelle": "Stocktwits",
+   "zeit": "2026-12-18T23:54:07Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm",
+    "pqc",
+    "quanten-thema"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Jefferies sieht für IBM ein Umsatzpotenzial von rund 30 Mrd. $ im Quantencomputing und Chancen im Bereich Kryptografie. Die Einschätzung bezieht sich auf einen Wettbewerber.",
+   "wirkung": "Ein starkes Umsatzpotenzial beim Konkurrenten IBM kann das allgemeine Interesse am Quanten-Thema stützen und IonQ indirekt mitziehen. Gleichzeitig verstärkt es den Wettbewerbsdruck, da IBM als etablierter Anbieter mit großen Ressourcen auftritt. Die Wirkung auf IonQ bleibt insgesamt unsicher und eher gering.",
+   "sicherheit": 0.55,
+   "erwartung": [
+    -0.5,
+    1.5
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T09:35:27Z",
+   "reaktion": {
+    "start": 36.72,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "f0885de4d0bc7e:QBTS",
+   "ticker": "QBTS",
+   "titel": "IBM-Aktie gewinnt an Zuversicht durch 30 Mrd. $ Quanten-Umsatzpotenzial – Jefferies sieht Chancen durch Kryptografie",
+   "titel_original": "IBM Stock Draws Optimism On $30B Quantum Revenue Potential — Jefferies Sees Cryptography Offers Opportunity",
+   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNZ09obVNSMGVPTTRzVl9ZRjZqSHdfdm8tdWhIZG1jTXI1NHF5bnMzTkJhbjJ5a1FlOV9FaWQ5WFJEdVdnQmtuaG56WnVXX09OdHdlMFEzTVluTlZ1T3Y3QmhzT1NWLV9VNklUR1d6WjZDaFVqaU54SEhBOFdHdlFiNUlHS3lneXVrLW1DUDg5Wm5mT2s2OFZ0UHI2TU56SVNVbHNnSUxmY2lZdEYxQncya1l2d3Rwc3B4S3ZSWFBXWWgwM1lkWVVPbE0wTVdESkVQLVA1UUJIdjZxQ0t5bUhvbzhXYWszdHJfb3pYUWdkMk1Qd0RpRy0tYVZhcW9kZw?oc=5",
+   "quelle": "Stocktwits",
+   "zeit": "2026-12-18T23:54:07Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "annealing",
+    "ibm",
+    "pqc",
+    "quanten-thema"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 3,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Konkurrenz",
+   "zusammenfassung": "Jefferies bewertet das mögliche Quanten-Umsatzpotenzial von IBM auf etwa 30 Mrd. $ und sieht Chancen im Bereich Kryptografie. Die Meldung bezieht sich auf einen Konkurrenten im Quantencomputing.",
+   "wirkung": "Ein wachsender Quantenmarkt mit großem Umsatzpotenzial bei IBM stützt tendenziell das Gesamtthema Quantencomputing und damit die Stimmung für D-Wave. Gleichzeitig verstärkt starker Wettbewerb durch IBM das Risiko, dass D-Wave Marktanteile verliert. Die Prognose von Jefferies ist eine Analystenschätzung und mit Unsicherheit behaftet.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    2.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T09:35:31Z",
+   "reaktion": {
+    "start": 10.42,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "f0885de4d0bc7e:RGTI",
+   "ticker": "RGTI",
+   "titel": "IBM-Aktie gewinnt an Zuversicht durch 30-Mrd.-$-Umsatzpotenzial im Quantenbereich – Jefferies sieht Chancen durch Kryptografie",
+   "titel_original": "IBM Stock Draws Optimism On $30B Quantum Revenue Potential — Jefferies Sees Cryptography Offers Opportunity",
+   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNZ09obVNSMGVPTTRzVl9ZRjZqSHdfdm8tdWhIZG1jTXI1NHF5bnMzTkJhbjJ5a1FlOV9FaWQ5WFJEdVdnQmtuaG56WnVXX09OdHdlMFEzTVluTlZ1T3Y3QmhzT1NWLV9VNklUR1d6WjZDaFVqaU54SEhBOFdHdlFiNUlHS3lneXVrLW1DUDg5Wm5mT2s2OFZ0UHI2TU56SVNVbHNnSUxmY2lZdEYxQncya1l2d3Rwc3B4S3ZSWFBXWWgwM1lkWVVPbE0wTVdESkVQLVA1UUJIdjZxQ0t5bUhvbzhXYWszdHJfb3pYUWdkMk1Qd0RpRy0tYVZhcW9kZw?oc=5",
+   "quelle": "Stocktwits",
+   "zeit": "2026-12-18T23:54:07Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm",
+    "pqc",
+    "quanten-thema",
+    "rigetti-chips"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Ein Analysehaus (Jefferies) sieht für IBM ein Umsatzpotenzial von etwa 30 Mrd. $ im Quantencomputing und nennt Kryptografie als Chance. Die Meldung betrifft IBM direkt und den Quantenmarkt insgesamt.",
+   "wirkung": "Die Einschätzung stärkt das Quantenthema allgemein und kann Anleger auch bei Rigetti positiv stimmen, da IBM als Konkurrent den Markt validiert. Gleichzeitig sind die 30 Mrd. $ eine langfristige Schätzung, und IBM als Wettbewerber kann Marktanteile binden, die Rigetti sonst gewinnen würde.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T09:35:36Z",
+   "reaktion": {
+    "start": 13.21,
+    "1h": null,
+    "seit": 0.0
    }
   },
   {
@@ -23052,7 +23292,8 @@
    "reaktion": {
     "start": 137.77,
     "seit": 2.5,
-    "1h": -1.28
+    "1h": -1.28,
+    "1d": null
    }
   },
   {
@@ -23084,7 +23325,8 @@
    "reaktion": {
     "start": 102.34,
     "seit": 3.74,
-    "1h": 1.9
+    "1h": 1.9,
+    "1d": null
    }
   },
   {
@@ -23117,7 +23359,8 @@
    "reaktion": {
     "start": 102.34,
     "seit": 3.74,
-    "1h": 1.9
+    "1h": 1.9,
+    "1d": null
    }
   },
   {
@@ -23151,7 +23394,8 @@
    "reaktion": {
     "start": 328.73,
     "1h": 0.32,
-    "seit": 2.75
+    "seit": 2.75,
+    "1d": null
    }
   },
   {
@@ -45901,6 +46145,40 @@
    ],
    "methode": "ki",
    "gefunden": "2026-12-19T09:05:08Z",
+   "reaktion": {
+    "start": 135.03,
+    "1h": 0.48,
+    "1d": 1.78,
+    "seit": 4.58
+   }
+  },
+  {
+   "key": "52090c10f6a6bd:NVDA",
+   "ticker": "NVDA",
+   "titel": "Top 5 globale Währungs- und Aktien-Schlagzeilen: vom Greenback und Yen bis TSMC (NYSE:TSM), welche Bewegungen zählen am meisten?",
+   "titel_original": "Top 5 Global Currency and Equity Headlines: From the Greenback and Yen Through to TSMC (NYSE:TSM), Which Moves Count Most?",
+   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPQVJ3M0QyWjEyZ0RJR1oydFlGS1RWWmRuX3BmTnJPVVdzZ05nVDdtbGJxTUlvNHU3ZDkwN3VzQ2tnb3dmcldRR2FDQ3lXV0RRZ0JsVUxpczNZSGhtRzFpVVpxNFNxYWt3VDVwMjdzaVF1bWZyUTFPNWhScmNGNXJzNEpqVWp1TlRnc3ZnZk5Pem14RGZ4d19TTXFIbk91aDQxUDRFME1iUE1wak8zYmFNanNuY2UtUS14eTQ0X1U2YV83aWxZdU9rS2hSam5ZSmJ0Y056cFF3OFdlOUQyNkV1dFVjQl92NmI0WTFsZTQ4cw?oc=5",
+   "quelle": "Kalkine",
+   "zeit": "2026-12-17T16:08:00Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "nvidia-datacenter",
+    "tsmc"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Ein allgemeiner Marktüberblick nennt TSMC unter mehreren Schlagzeilen zu Währungen und Aktien. Der Text der Meldung ist nur eine Quellenangabe, konkrete neue Fakten zu TSMC fehlen.",
+   "wirkung": "Da TSMC alle Nvidia-GPUs fertigt, ist die Firma für Nvidia wichtig, diese Meldung enthält aber keine neue Information zu Produktion, Preisen oder Kapazitäten. Der Effekt auf den Nvidia-Kurs wird deshalb als gering und unsicher eingeschätzt.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T09:35:21Z",
    "reaktion": {
     "start": 135.03,
     "1h": 0.48,
