@@ -1,6 +1,105 @@
 {
- "stand": "2026-12-19T19:09:11Z",
+ "stand": "2026-12-19T19:24:43Z",
  "meldungen": [
+  {
+   "key": "9b86491fa44a4b:AAPL",
+   "ticker": "AAPL",
+   "titel": "Wie TSMC Phoenix zur Mikrochip-Hauptstadt der USA macht",
+   "titel_original": "How TSMC is turning Phoenix into nation's microchip capital",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5zcDNmWTNpZ2ktcHFLMGtYOFFodm5iY0tELWVYQm9QNVNqbmQweTI2RWhEX3o3YmJqYjhCLUt2TmVPSXgtZG5DVEFrRElsaU02VzJOMWh3Ym9EVVowd1BaZndZcjVjZlJZSnpRMm80MGt3Vzl0NWlGdEtqTQ?oc=5",
+   "quelle": "Axios",
+   "zeit": "2026-12-19T19:15:02Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "iphone",
+    "mac",
+    "tsmc",
+    "zoelle"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 1,
+   "zeitraum": "langfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "Der Chipfertiger TSMC baut seinen Standort in Phoenix (Arizona) weiter aus und will dort eine größere Chipproduktion in den USA aufbauen. Die Meldung beschreibt den Ausbau als Teil einer Strategie, die Fertigung näher an den US-Markt zu holen.",
+   "wirkung": "Für Apple kann die verstärkte Fertigung in den USA die Abhängigkeit von Taiwan langfristig verringern und Lieferrisiken senken, etwa bei Spannungen im Handelsstreit. Der direkte Kurseinfluss ist gering, da der Ausbau Jahre dauert und Apple-Chips heute schon bei TSMC gefertigt werden.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T19:22:05Z",
+   "reaktion": {
+    "start": 337.76,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "9b86491fa44a4b:NVDA",
+   "ticker": "NVDA",
+   "titel": "Wie TSMC Phoenix zur Mikrochip-Hauptstadt der USA macht",
+   "titel_original": "How TSMC is turning Phoenix into nation's microchip capital",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5zcDNmWTNpZ2ktcHFLMGtYOFFodm5iY0tELWVYQm9QNVNqbmQweTI2RWhEX3o3YmJqYjhCLUt2TmVPSXgtZG5DVEFrRElsaU02VzJOMWh3Ym9EVVowd1BaZndZcjVjZlJZSnpRMm80MGt3Vzl0NWlGdEtqTQ?oc=5",
+   "quelle": "Axios",
+   "zeit": "2026-12-19T19:15:02Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "nvidia-datacenter",
+    "tsmc"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "langfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "Ein Bericht von Axios beschreibt den Ausbau der TSMC-Fertigung in Phoenix (Arizona) zu einem großen Chip-Standort in den USA. TSMC fertigt alle Nvidia-GPUs, der Ausbau betrifft also indirekt die Lieferkette von Nvidia.",
+   "wirkung": "Ein größerer US-Fertigungsstandort kann die Abhängigkeit von Taiwan verringern und die Lieferkette für Nvidia langfristig stabiler machen. Kurzfristig ist kaum ein Effekt auf den Aktienkurs zu erwarten, da die Kapazitäten erst in Jahren wirksam werden.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T19:22:11Z",
+   "reaktion": {
+    "start": 141.22,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "d7eb3dbfed289c:NVDA",
+   "ticker": "NVDA",
+   "titel": "Nvidia-Aktiensuche steigt, da US-Chippolitik den Fokus auf KI-Infrastruktur legt",
+   "titel_original": "Nvidia Stock Search Surges As US Chip Policy Shifts Attention To AI Infrastructure",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOMmd5VEZCVnpRbnRKb2JQOGRsYl9FeUhYTmFQUzRqbkktS1JGRjNhYTM4RUZKczBOM1AzNF9NTDdJZEVOQ0pscloxTVJHM1VnbVRmandNV2RXN2luMkRuQkdJbUlpa0lIc0tTcXYxWjczRnJOOFcyUFlHNnozRldyeXRFQTczeXlka3FxNDVWWTEwNmlJWUJhdDc1bmwtQ1hjWm43VFJ6MFhNeHk1SFNZdHMxZms3TmtKM0ZPOW1tR0g5eTd5bVQ3alZlR0ZLLTY0ZWQ3Z3QtSzZpcTTSAeABQVVfeXFMTkJpTUJNZ21zSnI3Q2tVazdqbTBPd2k5RjBGWmlLYVM3eXZXUEpYNnJUTU9oYjFjZksxRVNmQUlRdmhlNDY3UTRiMEE3TGROZnhnOFIwWGd6RllCT2M0YzFMYkc5RE52eldlZHZmVXJINUxsX2hBcFVMaVpUdHFqTGZjMG5FU0dXUTRpV29qRnRZNTZrNHpxZDFPQjRVQm5LX3lMT3gyc0I0MVRIdlFRQWdieDNaY2ZES1V2WlBZM2lKZVV3aVljaVUta1ZlTWZjMmVtWGQ3RzhrSUJJOHB0S0I?oc=5",
+   "quelle": "Simply Wall St",
+   "zeit": "2026-12-19T19:12:59Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "exportverbot",
+    "ki-boom",
+    "nvidia-datacenter"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Politik",
+   "zusammenfassung": "Laut Simply Wall St ist das Interesse an der Nvidia-Aktie gestiegen, nachdem sich die US-Chippolitik stärker auf KI-Infrastruktur ausrichtet. Die Meldung beschreibt vor allem Aufmerksamkeit, kein konkretes neues Ereignis.",
+   "wirkung": "Eine politische Förderung von KI-Infrastruktur kann die Nachfrage nach Rechenzentrum-GPUs stützen und ist daher grundsätzlich positiv. Da der Artikel eher Stimmung als Fakten beschreibt, ist der Effekt auf den Kurs unsicher und wahrscheinlich gering.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T19:22:11Z",
+   "reaktion": {
+    "start": 141.22,
+    "seit": 0.0
+   }
+  },
   {
    "key": "317308391e7c85:NBIS",
    "ticker": "NBIS",
@@ -129,7 +228,8 @@
    "gefunden": "2026-12-19T18:21:56Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -162,7 +262,8 @@
    "gefunden": "2026-12-19T18:21:56Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -194,7 +295,8 @@
    "gefunden": "2026-12-19T18:22:02Z",
    "reaktion": {
     "start": 106.17,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -225,7 +327,8 @@
    "gefunden": "2026-12-19T18:21:56Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -256,7 +359,8 @@
    "gefunden": "2026-12-19T18:22:02Z",
    "reaktion": {
     "start": 106.17,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -13218,7 +13322,8 @@
    "reaktion": {
     "start": 105.19,
     "seit": 0.93,
-    "1h": 0.98
+    "1h": 0.98,
+    "1d": null
    }
   },
   {
@@ -13250,7 +13355,8 @@
    "reaktion": {
     "start": 139.2,
     "seit": 1.45,
-    "1h": 0.7
+    "1h": 0.7,
+    "1d": null
    }
   },
   {
@@ -13282,7 +13388,8 @@
    "reaktion": {
     "start": 105.19,
     "seit": 0.93,
-    "1h": 0.98
+    "1h": 0.98,
+    "1d": null
    }
   },
   {
@@ -13315,7 +13422,8 @@
    "reaktion": {
     "start": 36.3601,
     "1h": 0.18,
-    "seit": 0.99
+    "seit": 0.99,
+    "1d": null
    }
   },
   {
@@ -13348,7 +13456,8 @@
    "reaktion": {
     "start": 10.175,
     "1h": 0.64,
-    "seit": 2.41
+    "seit": 2.41,
+    "1d": null
    }
   },
   {
@@ -13382,7 +13491,8 @@
    "reaktion": {
     "start": 12.825,
     "1h": 0.97,
-    "seit": 3.0
+    "seit": 3.0,
+    "1d": null
    }
   },
   {
@@ -13415,7 +13525,8 @@
    "reaktion": {
     "start": 105.19,
     "seit": 0.93,
-    "1h": 0.5
+    "1h": 0.5,
+    "1d": null
    }
   },
   {
@@ -13448,7 +13559,8 @@
    "reaktion": {
     "start": 138.78,
     "seit": 1.76,
-    "1h": 0.99
+    "1h": 0.99,
+    "1d": null
    }
   },
   {
@@ -13480,7 +13592,8 @@
    "reaktion": {
     "start": 138.78,
     "seit": 1.76,
-    "1h": 0.99
+    "1h": 0.99,
+    "1d": null
    }
   },
   {
@@ -13513,7 +13626,8 @@
    "reaktion": {
     "start": 337.655,
     "seit": 0.03,
-    "1h": -0.04
+    "1h": -0.04,
+    "1d": null
    }
   },
   {
@@ -13548,7 +13662,8 @@
    "reaktion": {
     "start": 105.24,
     "seit": 0.88,
-    "1h": 0.55
+    "1h": 0.55,
+    "1d": null
    }
   },
   {
@@ -13580,7 +13695,8 @@
    "reaktion": {
     "start": 36.24,
     "1h": 0.47,
-    "seit": 1.32
+    "seit": 1.32,
+    "1d": null
    }
   },
   {
@@ -13613,7 +13729,8 @@
    "reaktion": {
     "start": 138.78,
     "seit": 1.76,
-    "1h": 0.99
+    "1h": 0.99,
+    "1d": null
    }
   },
   {
@@ -13647,7 +13764,8 @@
    "reaktion": {
     "start": 105.24,
     "1h": 0.75,
-    "seit": 0.88
+    "seit": 0.88,
+    "1d": null
    }
   },
   {
