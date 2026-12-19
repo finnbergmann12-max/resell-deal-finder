@@ -1,6 +1,69 @@
 {
- "stand": "2026-12-19T23:40:23Z",
+ "stand": "2026-12-19T23:55:15Z",
  "meldungen": [
+  {
+   "key": "57c4ff5b6fb92f:NVDA",
+   "ticker": "NVDA",
+   "titel": "Wells Fargo passt Kursziel für Nvidia-Aktie an",
+   "titel_original": "Wells Fargo resets Nvidia stock price target",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRnNoQ1dYeFA4bzRuVkFoMTdtb0l3eTJJSVJQSzV3R0VxVzNzTmhkNi03VE41WFJLLVplWi1UbHpNTFZLYkxSZFlPeTFhd28wdThpTWdtZTFSTUtoczFyY2s3Nk5UTzlUNDlxeVYyUGEyOUVVaW41U1ExRUktbDFfTnJfV2VsbEFGbnpiVDg4TFc?oc=5",
+   "quelle": "TheStreet",
+   "zeit": "2026-12-19T23:47:00Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "nvidia-datacenter"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Die Bank Wells Fargo hat das Kursziel für die Nvidia-Aktie neu festgelegt. Der Meldungstext liefert keine Details zur Höhe oder Begründung.",
+   "wirkung": "Kursziel-Anpassungen von Analysten wirken meist kurzfristig und sind oft schon eingepreist. Die Richtung der Anpassung ist aus der Meldung nicht erkennbar, daher bleibt die Einschätzung unsicher.",
+   "sicherheit": 0.4,
+   "erwartung": [
+    -1.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T23:52:48Z",
+   "reaktion": {
+    "start": 141.22,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "317c7f907086ce:NVDA",
+   "ticker": "NVDA",
+   "titel": "Microsoft-Aktie handelt auf Fünf-Jahres-Bewertungstief, Citi sieht 44% Aufwärtspotenzial auf 650 Dollar",
+   "titel_original": "Microsoft (NASDAQ: MSFT) Stock Price Trades At A Five-Year Valuation Low Even As Citi Sees 44% Upside To $650",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNVFZ2X19zQjcwSGFjeWtmRXJCcDZZNkZZQjRWZ0NEUmh1c3BQLXg0OGxxUVpnMTdOSXd6VEx6RmZjRDJrUlM5Nnc3VE91TEhkWGcyTkg4YXdtUWpoNFJMMW1DMTA4aU9GX1Zib3E2TTkwTk1hWHR0aTh0WFBrQ29Eb1I5dFpZdWNMUGhpSmVCSjVPR3BfMDdIQVNhTzNpekZraERsYXhPUHVRUGlneENMSkx4bEJzMnNlOUhGTmlFX2M0bmpGb0FqNW1uOGZmRlI0Slk0dGZkaXRBcmx6S1o0TkI2WUdscmgw?oc=5",
+   "quelle": "Foreign Policy Journal",
+   "zeit": "2026-12-19T23:35:00Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft",
+    "nvidia-datacenter"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Die Microsoft-Aktie wird laut Bericht mit einer Bewertung auf dem niedrigsten Stand seit fünf Jahren gehandelt. Citi sieht ein Kursziel von 650 Dollar, was rund 44 Prozent Potenzial bedeutet.",
+   "wirkung": "Microsoft ist einer der größten GPU-Käufer von Nvidia. Eine gute Stimmung rund um Microsoft und seine KI-Investitionen kann die Nachfrage nach Nvidia-Chips stützen, der Effekt auf den Nvidia-Kurs ist aber indirekt und unsicher.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T23:52:48Z",
+   "reaktion": {
+    "start": 141.22,
+    "seit": 0.0
+   }
+  },
   {
    "key": "08a36bc3648942:NVDA",
    "ticker": "NVDA",
@@ -36,6 +99,39 @@
    }
   },
   {
+   "key": "bc7d198914197c:NVDA",
+   "ticker": "NVDA",
+   "titel": "Broadcom-CEO warnt Nvidia-Investoren deutlich",
+   "titel_original": "Broadcom CEO sends a strong warning to Nvidia investors",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUXhJVjA3WmdzLVh0OVhZeWEyMEpyUVgtdlNXMFZnRUlEX0djdkZKUncxdGZnM1d4LVhpZkhIMGJ1RVU3VlJKTUVVNUN1OHpDN0o4dUp0SWZyWTJneFQ4d19iZjAtU2ItNDdQWm54SFBrYnhycUpVWkctanZkMlRjc0pLZHpjRFh6WGVqTk1aS1VwVlV6OUVwNnNCLW0wSUU?oc=5",
+   "quelle": "TheStreet",
+   "zeit": "2026-12-19T23:03:00Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "broadcom",
+    "ki-boom",
+    "nvidia-datacenter"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Konkurrenz",
+   "zusammenfassung": "Broadcom-Chef hat laut Bericht eine deutliche Warnung an Nvidia-Anleger gerichtet. Die genaue Begründung geht aus der Meldung nicht hervor.",
+   "wirkung": "Broadcom baut Spezialchips für Google und andere Kunden und ist damit ein Konkurrent im KI-Markt. Eine Warnung des Broadcom-Chefs kann Zweifel an der Nachfrage oder Marktstellung von Nvidia auslösen, das Ausmaß ist ohne Details unklar.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -3.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T23:52:48Z",
+   "reaktion": {
+    "start": 141.22,
+    "seit": 0.0
+   }
+  },
+  {
    "key": "2160f85e3a1978:NVDA",
    "ticker": "NVDA",
    "titel": "Die bessere KI-Aktie für 2027: Nvidia vs. Anthropic",
@@ -64,7 +160,8 @@
    "gefunden": "2026-12-19T22:52:30Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -10669,7 +10766,8 @@
    "reaktion": {
     "start": 36.72,
     "1h": null,
-    "seit": 0.0
+    "seit": 0.0,
+    "1d": null
    }
   },
   {
@@ -10704,7 +10802,8 @@
    "reaktion": {
     "start": 10.42,
     "1h": null,
-    "seit": 0.0
+    "seit": 0.0,
+    "1d": null
    }
   },
   {
@@ -10739,7 +10838,8 @@
    "reaktion": {
     "start": 13.21,
     "1h": null,
-    "seit": 0.0
+    "seit": 0.0,
+    "1d": null
    }
   },
   {
@@ -10771,7 +10871,8 @@
    "reaktion": {
     "start": 36.72,
     "seit": 0.0,
-    "1h": null
+    "1h": null,
+    "1d": null
    }
   },
   {
@@ -10803,7 +10904,8 @@
    "reaktion": {
     "start": 10.42,
     "seit": 0.0,
-    "1h": null
+    "1h": null,
+    "1d": null
    }
   },
   {
