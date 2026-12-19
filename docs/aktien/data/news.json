@@ -1,6 +1,75 @@
 {
- "stand": "2026-12-19T08:37:27Z",
+ "stand": "2026-12-19T08:44:46Z",
  "meldungen": [
+  {
+   "key": "e5ffa44f79aab8:NVDA",
+   "ticker": "NVDA",
+   "titel": "\"Wo ist das Geld?\" Meta und Microsoft brauchen mehr Cash für den KI-Ausbau",
+   "titel_original": "“Where Is the Money?” Meta and Microsoft Need More Cash to Fund the AI Buildout",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUV9ydEczcTV5QjRuTVZTaXZBQmdPcVU1OF9WajJJWW5ySk1WcVVxVmN3YXI0eDY3S1N4MXhYWjFqZWVKZC1OS2U0VHVyVHBJM1RlMW9VaGdpT0p0ODViOEVrY28tQ0ladnRMSlRnTXNmZG9VVGRkM2gzN0JrekxseW1yQzZHZHVad1RyamFEeWRuSUVXX25JeFVFMy1ISkNZWEVMMWxrUGc?oc=5",
+   "quelle": "TIKR.com",
+   "zeit": "2026-12-19T08:34:03Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "ki-boom",
+    "meta",
+    "microsoft",
+    "nvidia-datacenter"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Kapital",
+   "zusammenfassung": "Ein Bericht thematisiert, dass Meta und Microsoft zur Finanzierung ihres massiven KI-Rechenzentrumsausbaus zusätzliche Mittel benötigen. Die Meldung ist allgemein gehalten und nennt keine konkreten neuen Zahlen oder Entscheidungen.",
+   "wirkung": "Steigende Investitionsausgaben der Kunden sind für Nvidia grundsätzlich positiv, da sie die Nachfrage nach GPUs stützen. Gleichzeitig könnten Zweifel an der Finanzierbarkeit solcher Ausgaben die Erwartungen an künftige Bestellungen dämpfen und die Stimmung am KI-Thema belasten. Die Auswirkung auf den Nvidia-Kurs bleibt unsicher und dürfte gering sein.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -1.0,
+    0.5
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T08:42:16Z",
+   "reaktion": {
+    "start": 141.22,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "e5ffa44f79aab8:NBIS",
+   "ticker": "NBIS",
+   "titel": "„Wo ist das Geld?“ Meta und Microsoft brauchen mehr Geld, um den KI-Ausbau zu finanzieren",
+   "titel_original": "“Where Is the Money?” Meta and Microsoft Need More Cash to Fund the AI Buildout",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUV9ydEczcTV5QjRuTVZTaXZBQmdPcVU1OF9WajJJWW5ySk1WcVVxVmN3YXI0eDY3S1N4MXhYWjFqZWVKZC1OS2U0VHVyVHBJM1RlMW9VaGdpT0p0ODViOEVrY28tQ0ladnRMSlRnTXNmZG9VVGRkM2gzN0JrekxseW1yQzZHZHVad1RyamFEeWRuSUVXX25JeFVFMy1ISkNZWEVMMWxrUGc?oc=5",
+   "quelle": "TIKR.com",
+   "zeit": "2026-12-19T08:34:03Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "finanzierung",
+    "ki-boom",
+    "meta",
+    "microsoft",
+    "nebius-cloud"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Finanzierung",
+   "zusammenfassung": "Ein Analysebeitrag thematisiert, dass Meta und Microsoft für den KI-Ausbau erheblich mehr Kapital benötigen. Der Text stammt von TIKR.com und enthält keine neuen Unternehmenszahlen.",
+   "wirkung": "Wachsender Finanzierungsbedarf der großen Kunden kann auf deren Investitionsbereitschaft in Rechenzentren drücken und Zweifel an der Nachhaltigkeit der KI-Nachfrage schüren. Für Nebius ist das ein indirektes Risiko, da Meta und Microsoft zentrale Vertragspartner sind; eine konkrete Auswirkung ist aus dem Beitrag allein nicht ableitbar.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -1.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T08:42:22Z",
+   "reaktion": {
+    "start": 106.17,
+    "seit": 0.0
+   }
+  },
   {
    "key": "f4acb0cacc0647:NBIS",
    "ticker": "NBIS",
@@ -29,6 +98,39 @@
    ],
    "methode": "ki",
    "gefunden": "2026-12-19T08:35:02Z",
+   "reaktion": {
+    "start": 106.17,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "0edece7d8ee884:NBIS",
+   "ticker": "NBIS",
+   "titel": "CoreWeave: Verbrennt viel Cash, leiht sich aber klüger",
+   "titel_original": "CoreWeave: Burning Cash But Borrowing Smarter",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTVZLVnoxZlNTWkFzWEcxQjFXSnRTNnNnTjVEWWNjUFppenFhYjVjaFJBR2Fmb09kUmxkaHVkN0UzSGZia090aE1XTUhqNHZvclZ6dTY5SjFUcUxnVUp2cGhNQ3pidE1uM3R3NGtNUjdSaWw1WmNfbDVjQzBMT0dYOEpYYUVKTkxaVjRlYWln?oc=5",
+   "quelle": "Seeking Alpha",
+   "zeit": "2026-12-19T08:27:47Z",
+   "via": "coreweave",
+   "via_name": "CoreWeave",
+   "knoten": [
+    "coreweave",
+    "finanzierung",
+    "nebius-cloud"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Konkurrenz",
+   "zusammenfassung": "Ein Seeking-Alpha-Beitrag beschreibt, dass CoreWeave trotz hohen Cash-Verbrauchs seine Finanzierung verbessert. Der Konkurrent ist mit Nebius im GPU-Cloud-Markt direkt vergleichbar.",
+   "wirkung": "Die Finanzierungsbedingungen beim direkten Wettbewerber sind ein Vergleichsmaßstab für Nebius und für die Kapitalkosten der Branche. Bessere Konditionen bei CoreWeave können Sentiment im Sektor stützen, sind für Nebius aber nur indirekt relevant.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -1.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T08:42:22Z",
    "reaktion": {
     "start": 106.17,
     "seit": 0.0
@@ -287,7 +389,8 @@
    "gefunden": "2026-12-19T08:04:52Z",
    "reaktion": {
     "start": 337.76,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -314,7 +417,8 @@
    "gefunden": "2026-12-19T07:50:01Z",
    "reaktion": {
     "start": 106.17,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -23492,7 +23596,8 @@
    "reaktion": {
     "start": 102.34,
     "seit": 3.74,
-    "1h": 1.9
+    "1h": 1.9,
+    "1d": null
    }
   },
   {
@@ -23526,7 +23631,8 @@
    "reaktion": {
     "start": 137.949,
     "1h": -1.17,
-    "seit": 2.37
+    "seit": 2.37,
+    "1d": null
    }
   },
   {
@@ -23559,7 +23665,8 @@
    "reaktion": {
     "start": 137.77,
     "seit": 2.5,
-    "1h": -1.28
+    "1h": -1.28,
+    "1d": null
    }
   },
   {
@@ -23591,7 +23698,8 @@
    "reaktion": {
     "start": 137.97,
     "1h": -1.18,
-    "seit": 2.36
+    "seit": 2.36,
+    "1d": null
    }
   },
   {
@@ -23624,7 +23732,8 @@
    "reaktion": {
     "start": 137.97,
     "1h": -1.18,
-    "seit": 2.36
+    "seit": 2.36,
+    "1d": null
    }
   },
   {
@@ -23658,7 +23767,8 @@
    "reaktion": {
     "start": 137.77,
     "seit": 2.5,
-    "1h": -1.28
+    "1h": -1.28,
+    "1d": null
    }
   },
   {
@@ -23694,7 +23804,8 @@
    "reaktion": {
     "start": 328.73,
     "1h": 0.32,
-    "seit": 2.75
+    "seit": 2.75,
+    "1d": null
    }
   },
   {
@@ -23728,7 +23839,8 @@
    "reaktion": {
     "start": 137.97,
     "1h": -1.18,
-    "seit": 2.36
+    "seit": 2.36,
+    "1d": null
    }
   },
   {
@@ -23762,7 +23874,8 @@
    "reaktion": {
     "start": 328.73,
     "seit": 2.75,
-    "1h": 0.32
+    "1h": 0.32,
+    "1d": null
    }
   },
   {
@@ -23795,7 +23908,8 @@
    "reaktion": {
     "start": 137.77,
     "seit": 2.5,
-    "1h": -1.28
+    "1h": -1.28,
+    "1d": null
    }
   },
   {
