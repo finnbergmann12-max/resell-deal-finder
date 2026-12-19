@@ -1,6 +1,135 @@
 {
- "stand": "2026-12-19T12:38:23Z",
+ "stand": "2026-12-19T12:53:21Z",
  "meldungen": [
+  {
+   "key": "5b7baf9b6fe5e4:NVDA",
+   "ticker": "NVDA",
+   "titel": "Morgan Stanley kürt Microsoft zum Top-Pick für 2027",
+   "titel_original": "Morgan Stanley kürt Microsoft zum Top-Pick für 2027",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPREx1WXItUUdzODZfRkw2LVpmeUZGbnNoWnJGNjBNNUF4Z3M2SnlWU3BTTThIdkUzRGI5NG00Nk9QYXlYTGFCOV9ZbWhMUVpSaWJ6QmV4QmtXeXZ1UW9GaGRLcXNGUXNKV0Q4UGZDU2lCQkxXMkduSHRiSF9iVmp3aQ?oc=5",
+   "quelle": "aktien.news",
+   "zeit": "2026-12-19T12:42:08Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "ki-boom",
+    "microsoft"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Morgan Stanley empfiehlt Microsoft als bevorzugte Aktie für 2027. Die Einschätzung betrifft den Kunden Microsoft, nicht Nvidia direkt.",
+   "wirkung": "Eine positive Analystenstimme zu Microsoft kann die Ausgabenbereitschaft für KI-Infrastruktur indirekt stützen, wenn Microsoft als großer GPU-Käufer wächst. Der direkte Effekt auf Nvidia dürfte gering sein.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.5
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T12:50:53Z",
+   "reaktion": {
+    "start": 141.22,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "5b7baf9b6fe5e4:NBIS",
+   "ticker": "NBIS",
+   "titel": "Morgan Stanley kürt Microsoft zum Top-Pick für 2027",
+   "titel_original": "Morgan Stanley kürt Microsoft zum Top-Pick für 2027",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPREx1WXItUUdzODZfRkw2LVpmeUZGbnNoWnJGNjBNNUF4Z3M2SnlWU3BTTThIdkUzRGI5NG00Nk9QYXlYTGFCOV9ZbWhMUVpSaWJ6QmV4QmtXeXZ1UW9GaGRLcXNGUXNKV0Q4UGZDU2lCQkxXMkduSHRiSF9iVmp3aQ?oc=5",
+   "quelle": "aktien.news",
+   "zeit": "2026-12-19T12:42:08Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft",
+    "nebius-cloud"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Morgan Stanley empfiehlt Microsoft als bevorzugte Aktie für 2027. Die Analystenempfehlung bezieht sich auf den Konzern insgesamt.",
+   "wirkung": "Eine positive Analystenmeinung zu Microsoft, einem großen Kunden von Nebius, kann die Stimmung im Cloud- und KI-Sektor leicht stützen. Der direkte Effekt auf Nebius dürfte gering sein, da Microsoft-Bewertungen nicht unmittelbar die Auftragslage von Nebius verändern.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    0.5
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T12:50:59Z",
+   "reaktion": {
+    "start": 106.17,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "ef5c60c1e58467:NVDA",
+   "ticker": "NVDA",
+   "titel": "Warum Berkshire Nvidia immer noch nicht besitzt und was CEO Greg Abel stattdessen sagte",
+   "titel_original": "Why Berkshire Still Doesn't Own Nvidia, and What CEO Greg Abel Said Instead",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaWgyT0ViSUk2TW9LMFFvZzAyaW1Md2kxTXZYQ2VWMmZxM1lDRzB2U00tcURmdnhfd0FHMnZTTklYQ2tRZWR5amM0Yy1rY2Fna1JnSjZVcGFCdWRQdFF5eXBCeVA3RVlvZ09xSUFDOTJYZExvdmZfYjhJVlFGWGEyUGIxVXFSajZfdVY4eWlNX0pFYjNUMHo3bklsQ1JHMTEzM2tHTS04cFZBeFN0M29rb2Q5NzE5ZzBV?oc=5",
+   "quelle": "The Motley Fool",
+   "zeit": "2026-12-19T12:30:02Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "nvidia-datacenter"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Ein Meinungsartikel erklärt, weshalb Berkshire Hathaway nicht in Nvidia investiert ist. Es werden keine neuen Fakten zu Nvidia genannt.",
+   "wirkung": "Meinungsbeiträge dieser Art haben kaum Kursrelevanz. Sie spiegeln eine vorsichtige Haltung eines Value-Investors wider, ohne neue Information.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T12:50:53Z",
+   "reaktion": {
+    "start": 141.22,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "ccd815869d5dc8:NVDA",
+   "ticker": "NVDA",
+   "titel": "Howard Lutnick unter Druck wegen Nvidia-Chipverkäufen nach China; Jassy warnt vor NYC-Abgang, Musk stellt Grok-Modelle vor",
+   "titel_original": "Howard Lutnick Grilled Over Nvidia’s China Chip Sales, Jassy Warns Of NYC Exit, Musk Maps Out Grok’s Next Models: Mag 7 Voices This Week",
+   "link": "https://stocktwits.com/news-articles/markets/equity/howard-lutnick-grilled-over-nvidia-china-chip-sales-jassy-warns-of-nyc-exit-musk-maps-out-grok-s-next-models-mag-7-voices-this-week/cNdIMtaRad4?.tsrc=rss",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-19T12:30:00Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "china",
+    "exportverbot",
+    "jensen-huang",
+    "nvidia-datacenter"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 3,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Exportverbot",
+   "zusammenfassung": "US-Handelsminister Lutnick wurde im Senat zu Nvidia-Chipverkäufen nach China befragt. Jensen Huang habe sich beschwert, dass Exportlizenzen das Unternehmen 40 Milliarden Dollar Umsatz gekostet hätten.",
+   "wirkung": "Die Diskussion zeigt, dass die Exportregeln für China weiterhin politisch umstritten sind und sich verschärfen oder lockern können. Verschärfungen würden den China-Umsatz belasten, Lockerungen wären positiv. Die Richtung ist derzeit offen.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    -2.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T12:50:53Z",
+   "reaktion": {
+    "start": 141.22,
+    "seit": 0.0
+   }
+  },
   {
    "key": "6b8547602df99b:NVDA",
    "ticker": "NVDA",
@@ -131,6 +260,70 @@
    }
   },
   {
+   "key": "74c344cc2e39eb:NVDA",
+   "ticker": "NVDA",
+   "titel": "Anthropic-Nvidia-Deal stützt Chipaktien und beruhigt Marktsorgen",
+   "titel_original": "Anthropic-Nvidia deal rescues chip stocks, easing market worries",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTnBvNnNEZXVCU3B0SC1KVXNrT2RWT2ozaXFpLUFiT3lEQzlycWNzUVpKVkhseFl0T0pEYXhrcERnZDUwZURScFF6TlBZRXhMVzF0SloxRmZiSTZOUy1Ia0RNbHZpUkZzRXFfa0VIOVkxMXdOaTNXRDNnWUtPNDU2elJNSDEyTTBKdTctOXpMZ0pOREJqU3o5YVFYbzU1SWIxeEVYQ005VGtyQXJHcUpBWVBZQUJwM1RxTnBRTEhjZWFCYTlfQmlLeGlPNA?oc=5",
+   "quelle": "Detroit Free Press",
+   "zeit": "2026-12-19T12:04:00Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "ki-boom",
+    "nvidia-datacenter"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Auftrag",
+   "zusammenfassung": "Ein Abkommen zwischen Anthropic und Nvidia hat Chipaktien gestützt und Sorgen am Markt gedämpft. Details zum Umfang werden in der Meldung nicht genannt.",
+   "wirkung": "Ein neuer großer KI-Kunde mit Nvidia-Hardware stützt die Erwartung weiter steigender Rechenzentrums-Nachfrage. Da der Umfang unklar ist und die Nachricht bereits im Kurs wirkt, ist der weitere Effekt begrenzt.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.5,
+    2.5
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T12:50:53Z",
+   "reaktion": {
+    "start": 141.22,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "64806783afbdfe:NVDA",
+   "ticker": "NVDA",
+   "titel": "Michael Burry findet in günstigen Nvidia-Calls einen 'Contrarian Value Play'",
+   "titel_original": "Michael Burry Finds a 'Contrarian Value Play' in Cheap Nvidia Calls",
+   "link": "https://finance.yahoo.com/markets/options/articles/michael-burry-finds-contrarian-value-114504174.html?.tsrc=rss",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-19T11:45:04Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "nvidia-datacenter"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Der bekannte Investor Michael Burry hat seine Nvidia-Put-Optionen geschlossen und langfristige Call-Optionen gekauft. Damit wechselt er von einer bärischen zu einer bullischen Position.",
+   "wirkung": "Die Positionsänderung eines prominenten Skeptikers kann Stimmung und Kurs kurzfristig beeinflussen. Ob dies nachhaltig wirkt, ist unsicher, da es sich um eine einzelne Position handelt.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -0.5,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T12:50:53Z",
+   "reaktion": {
+    "start": 141.22,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
    "key": "cf3adf91e4f566:NVDA",
    "ticker": "NVDA",
    "titel": "Microsoft zieht Post-Quanten-Frist auf 2027 vor, nach KI-Fortschritten in der Mathematik",
@@ -160,7 +353,8 @@
    "gefunden": "2026-12-19T12:05:51Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -192,7 +386,8 @@
    "gefunden": "2026-12-19T12:05:57Z",
    "reaktion": {
     "start": 106.17,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -224,7 +419,8 @@
    "gefunden": "2026-12-19T12:20:56Z",
    "reaktion": {
     "start": 106.17,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -257,7 +453,8 @@
    "gefunden": "2026-12-19T12:05:57Z",
    "reaktion": {
     "start": 106.17,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -290,7 +487,8 @@
    "gefunden": "2026-12-19T11:50:43Z",
    "reaktion": {
     "start": 106.17,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -321,7 +519,8 @@
    "gefunden": "2026-12-19T12:20:51Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -13430,6 +13629,71 @@
    }
   },
   {
+   "key": "ad156a15d6544f:NVDA",
+   "ticker": "NVDA",
+   "titel": "Microsoft beschleunigt Zeitplan für post-quantum Kryptografie als Reaktion auf KI-Fortschritte",
+   "titel_original": "Microsoft responds to AI advances with an accelerated post-quantum cryptography timeline",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPeVp0b1dzNnpxVFQ1eE92RW1YUXZDSndTdEVMRGtmMDdPQUR3VVN2dUJQUzJuQ1RMRm16VV9CLWp0OXhQZ01WVHliQWRFZ2FDV05DMHFjalBYejBqQmtwTVY0bHFiOVFwZVQwMmZPcm1hODVaa1l3N0QzQkxreHQxUzdVX19KN3FmNlRXY0pKWWpfYmZ3aS1mUkhjbmt2S0RiUk5XRmoxdFdVYmNNdzZDRlYwci1ucGVVX3JqZmFsYUZ6dFdHNV9PeXozVFIwWTF0b05DR1hEdnBxX3I4R2M4?oc=5",
+   "quelle": "Microsoft Source",
+   "zeit": "2026-12-18T17:17:54Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "langfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "Microsoft kündigt an, den Zeitplan für post-quantensichere Verschlüsselung zu beschleunigen. Der Schritt wird mit Fortschritten bei KI begründet.",
+   "wirkung": "Betrifft vor allem Sicherheitstechnik und hat keinen erkennbaren direkten Einfluss auf den Nvidia-Kurs.",
+   "sicherheit": 0.8,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T12:50:53Z",
+   "reaktion": {
+    "start": 139.4495,
+    "1h": -0.3,
+    "seit": 1.27
+   }
+  },
+  {
+   "key": "ad156a15d6544f:NBIS",
+   "ticker": "NBIS",
+   "titel": "Microsoft beschleunigt Zeitplan für Post-Quanten-Kryptografie als Reaktion auf KI-Fortschritte",
+   "titel_original": "Microsoft responds to AI advances with an accelerated post-quantum cryptography timeline",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPeVp0b1dzNnpxVFQ1eE92RW1YUXZDSndTdEVMRGtmMDdPQUR3VVN2dUJQUzJuQ1RMRm16VV9CLWp0OXhQZ01WVHliQWRFZ2FDV05DMHFjalBYejBqQmtwTVY0bHFiOVFwZVQwMmZPcm1hODVaa1l3N0QzQkxreHQxUzdVX19KN3FmNlRXY0pKWWpfYmZ3aS1mUkhjbmt2S0RiUk5XRmoxdFdVYmNNdzZDRlYwci1ucGVVX3JqZmFsYUZ6dFdHNV9PeXozVFIwWTF0b05DR1hEdnBxX3I4R2M4?oc=5",
+   "quelle": "Microsoft Source",
+   "zeit": "2026-12-18T17:17:54Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft",
+    "nebius-cloud"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "langfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "Microsoft kündigt an, den Zeitplan für die Umstellung auf post-quantensichere Verschlüsselung zu beschleunigen, da KI-Fortschritte das Risiko durch Quantencomputer früher erscheinen lassen. Die Ankündigung betrifft Sicherheitsstandards.",
+   "wirkung": "Für Nebius ergibt sich daraus kein direkter Geschäftseffekt. Mittelbar könnte der Trend zu höheren Sicherheitsanforderungen in Cloud-Infrastruktur langfristig eine Rolle spielen, das ist aber sehr spekulativ und kaum kursrelevant.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T12:50:59Z",
+   "reaktion": {
+    "start": 105.49,
+    "1h": 0.44,
+    "seit": 0.64
+   }
+  },
+  {
    "key": "f70f275c1027e9:NVDA",
    "ticker": "NVDA",
    "titel": "Micron übertrifft Quartalsschätzungen, Aktie fällt; US-Justiz wollte Handelsbeamten zu mutmaßlichem Nvidia-Chip-Schmuggel nach China befragen",
@@ -21494,7 +21758,8 @@
    "reaktion": {
     "start": 137.77,
     "seit": 2.5,
-    "1h": -1.28
+    "1h": -1.28,
+    "1d": null
    }
   },
   {
@@ -21529,7 +21794,8 @@
    "reaktion": {
     "start": 102.3,
     "1h": 3.84,
-    "seit": 3.78
+    "seit": 3.78,
+    "1d": null
    }
   },
   {
@@ -21562,7 +21828,8 @@
    "reaktion": {
     "start": 102.34,
     "seit": 3.74,
-    "1h": 1.9
+    "1h": 1.9,
+    "1d": null
    }
   },
   {
@@ -21596,7 +21863,8 @@
    "reaktion": {
     "start": 137.77,
     "seit": 2.5,
-    "1h": -1.28
+    "1h": -1.28,
+    "1d": null
    }
   },
   {
@@ -21629,7 +21897,8 @@
    "reaktion": {
     "start": 102.3,
     "1h": 3.84,
-    "seit": 3.78
+    "seit": 3.78,
+    "1d": null
    }
   },
   {
@@ -21663,7 +21932,8 @@
    "reaktion": {
     "start": 137.77,
     "seit": 2.5,
-    "1h": -1.28
+    "1h": -1.28,
+    "1d": null
    }
   },
   {
@@ -21696,7 +21966,8 @@
    "reaktion": {
     "start": 102.34,
     "seit": 3.74,
-    "1h": 1.9
+    "1h": 1.9,
+    "1d": null
    }
   },
   {
@@ -21729,7 +22000,8 @@
    "reaktion": {
     "start": 102.3,
     "1h": 3.84,
-    "seit": 3.78
+    "seit": 3.78,
+    "1d": null
    }
   },
   {
@@ -21761,7 +22033,8 @@
    "reaktion": {
     "start": 137.949,
     "1h": -1.17,
-    "seit": 2.37
+    "seit": 2.37,
+    "1d": null
    }
   },
   {
