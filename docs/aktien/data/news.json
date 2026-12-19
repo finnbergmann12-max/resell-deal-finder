@@ -1,6 +1,227 @@
 {
- "stand": "2026-12-19T01:06:31Z",
+ "stand": "2026-12-19T01:21:26Z",
  "meldungen": [
+  {
+   "key": "ebb9d9124175d9:NVDA",
+   "ticker": "NVDA",
+   "titel": "Microsoft bestätigt aktive Angriffe auf neue IIS-Sicherheitslücke",
+   "titel_original": "Microsoft confirms active attacks on new IIS flaw as federal patch deadline hits",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVUNNQk1uQmdiQ3g5Nzk3S3ZlWDY2bjFoeDdyU29xLTlnN05HNVo3SE9FTE56aFpqcVJKRUFBc0VOcFhuLUQyRF9DM0JGWkQxdUVYOEZtelFLTHRtT3pRaE5zTXo3eGdCV0xpR25aUzBRbVBSaV9zYk1LN3EtZ3NURVRSc3V6cHY5QkFvZHRfVGdnY0tPRi1JSHR6dkxVTVhNMDVZ?oc=5",
+   "quelle": "CEO Economy",
+   "zeit": "2026-12-19T01:07:02Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Recht",
+   "zusammenfassung": "Microsoft bestätigt, dass Angreifer eine neue Sicherheitslücke im Webserver IIS aktiv ausnutzen, kurz vor einer behördlichen Patchfrist. Nvidia ist nur indirekt betroffen, da Microsoft ein großer Kunde ist.",
+   "wirkung": "Die Meldung betrifft Nvidia nur mittelbar über den Kunden Microsoft und dürfte den Kurs kaum bewegen. Ein Reputationsschaden beim Kunden ist möglich, aber wahrscheinlich gering.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T01:18:55Z",
+   "reaktion": {
+    "start": 141.22,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "ebb9d9124175d9:NBIS",
+   "ticker": "NBIS",
+   "titel": "Microsoft bestätigt aktive Angriffe auf neue IIS-Sicherheitslücke, Frist für Bundes-Patches läuft ab",
+   "titel_original": "Microsoft confirms active attacks on new IIS flaw as federal patch deadline hits",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVUNNQk1uQmdiQ3g5Nzk3S3ZlWDY2bjFoeDdyU29xLTlnN05HNVo3SE9FTE56aFpqcVJKRUFBc0VOcFhuLUQyRF9DM0JGWkQxdUVYOEZtelFLTHRtT3pRaE5zTXo3eGdCV0xpR25aUzBRbVBSaV9zYk1LN3EtZ3NURVRSc3V6cHY5QkFvZHRfVGdnY0tPRi1JSHR6dkxVTVhNMDVZ?oc=5",
+   "quelle": "CEO Economy",
+   "zeit": "2026-12-19T01:07:02Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Recht",
+   "zusammenfassung": "Microsoft bestätigt aktive Angriffe auf eine neue Sicherheitslücke im Webserver IIS, während die Frist für Sicherheitsupdates von US-Bundesbehörden abläuft.",
+   "wirkung": "Für Nebius ist das nur indirekt relevant, da Microsoft ein wichtiger Kunde ist, aber kein direkter Effekt auf Umsatz oder Vertrag erkennbar. Der Kurs dürfte kaum reagieren.",
+   "sicherheit": 0.8,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T01:19:04Z",
+   "reaktion": {
+    "start": 106.17,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "141438f19cf5c1:NVDA",
+   "ticker": "NVDA",
+   "titel": "UNM und Microsoft Partnerschaft über 40 Mio. $ für Quantencomputer in New Mexico",
+   "titel_original": "UNM, Microsoft partnership tops $40M for New Mexico quantum computer",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdktzQjRMQVQyR0J3WF9sS0FuVnJDZFBBQzR2RG5nUjloV3gtME41VFQtbkNWdzZ6b0IzeWlaLXIzdEc3VlFaRVQyUW5qdGIxMXRzM0VxdXptTVhxUzRrQ0k2eF9kS05JRWhtemQwYWl1NTRHZlg5MThrdjdEbURYS1pOVlR3Z2NfOUZiRUd5ZG1wQnM3Q2RHYUVZT0c0QU0?oc=5",
+   "quelle": "KOB 4",
+   "zeit": "2026-12-19T01:00:30Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Kunde",
+   "zusammenfassung": "Die Universität New Mexico und Microsoft haben eine Partnerschaft über mehr als 40 Mio. Dollar für einen Quantencomputer vereinbart. Es handelt sich um eine regionale Meldung ohne direkten Bezug zu Nvidia.",
+   "wirkung": "Für Nvidia hat die Meldung kaum Relevanz, da es um Quantencomputing und nicht um GPUs geht. Ein Einfluss auf den Kurs ist praktisch nicht zu erwarten.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T01:18:55Z",
+   "reaktion": {
+    "start": 141.22,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "141438f19cf5c1:NBIS",
+   "ticker": "NBIS",
+   "titel": "Partnerschaft UNM und Microsoft erreicht über 40 Mio. $ für Quantencomputer in New Mexico",
+   "titel_original": "UNM, Microsoft partnership tops $40M for New Mexico quantum computer",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdktzQjRMQVQyR0J3WF9sS0FuVnJDZFBBQzR2RG5nUjloV3gtME41VFQtbkNWdzZ6b0IzeWlaLXIzdEc3VlFaRVQyUW5qdGIxMXRzM0VxdXptTVhxUzRrQ0k2eF9kS05JRWhtemQwYWl1NTRHZlg5MThrdjdEbURYS1pOVlR3Z2NfOUZiRUd5ZG1wQnM3Q2RHYUVZT0c0QU0?oc=5",
+   "quelle": "KOB 4",
+   "zeit": "2026-12-19T01:00:30Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Kapital",
+   "zusammenfassung": "Die Universität von New Mexico und Microsoft haben eine Partnerschaft für einen Quantencomputer mit einem Volumen von über 40 Mio. $ vereinbart.",
+   "wirkung": "Die Meldung betrifft Microsoft im Quantenbereich und hat keinen erkennbaren Bezug zum GPU-Cloud-Geschäft von Nebius. Die Auswirkung auf den Kurs wird als gering eingeschätzt.",
+   "sicherheit": 0.8,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T01:19:04Z",
+   "reaktion": {
+    "start": 106.17,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "23dfb567b5147c:AAPL",
+   "ticker": "AAPL",
+   "titel": "TSMC bestätigt Campus in Texas, erhält Rekord-Subventionen; Goldman hebt Kursziel auf 700 Dollar an",
+   "titel_original": "Key facts: TSMC confirms Texas campus; gets record subsidies; Goldman raises target to $700",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPQTlnbjVzanMzNmo4RFlvTnVEcXhxUmczdDZnaDFqeXp2bjRDMFZRRFFvMTlac2pWeGhNTkJTVk83X0JHQ2VqQ2dRaVZJcFZYTFZUNnpPRnAzdFJTVWxmVzJjM3Z0Zm56a0pyT2t1eFZyRUxXeTJIZHdnRUc1WFhGa0JtOVlqRFdxbjNJTnFOSXJ6Qkh5ejQ3SUZEQ3pEanMtajA3Nml2X1ZTLV9ndGNMSkRUdjVMb0pWUzlsSFlOQ3ZJdGZyT3lhTVB0UzktOHJ5bWNZeEs2bzZoWXZmNHZZYnRiMA?oc=5",
+   "quelle": "TradingView",
+   "zeit": "2026-12-19T01:00:00Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "apple-intelligence",
+    "iphone",
+    "mac",
+    "tsmc"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "TSMC bestätigt den Bau eines Campus in Texas und erhält dafür Rekord-Subventionen. Goldman Sachs hebt sein Kursziel für TSMC auf 700 Dollar an.",
+   "wirkung": "Die US-Fertigung von TSMC stärkt die Lieferkette für Apples A- und M-Chips und mindert das Risiko geopolitischer Engpässe in Taiwan. Die Wirkung auf den Apple-Kurs ist indirekt und langfristig; kurzfristige Effekte sind gering. Unsicher bleibt, wie schnell der Standort tatsächlich Chips liefert.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T01:18:45Z",
+   "reaktion": {
+    "start": 337.76,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "23dfb567b5147c:NVDA",
+   "ticker": "NVDA",
+   "titel": "Wichtige Fakten: TSMC bestätigt Texas-Campus, erhält Rekordsubventionen, Goldman hebt Kursziel auf 700 $",
+   "titel_original": "Key facts: TSMC confirms Texas campus; gets record subsidies; Goldman raises target to $700",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPQTlnbjVzanMzNmo4RFlvTnVEcXhxUmczdDZnaDFqeXp2bjRDMFZRRFFvMTlac2pWeGhNTkJTVk83X0JHQ2VqQ2dRaVZJcFZYTFZUNnpPRnAzdFJTVWxmVzJjM3Z0Zm56a0pyT2t1eFZyRUxXeTJIZHdnRUc1WFhGa0JtOVlqRFdxbjNJTnFOSXJ6Qkh5ejQ3SUZEQ3pEanMtajA3Nml2X1ZTLV9ndGNMSkRUdjVMb0pWUzlsSFlOQ3ZJdGZyT3lhTVB0UzktOHJ5bWNZeEs2bzZoWXZmNHZZYnRiMA?oc=5",
+   "quelle": "TradingView",
+   "zeit": "2026-12-19T01:00:00Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "nvidia-datacenter",
+    "tsmc"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Zulieferer",
+   "zusammenfassung": "TSMC bestätigt einen Campus in Texas, erhält Rekordsubventionen, und Goldman Sachs hebt das Kursziel für TSMC auf 700 $. Nvidia lässt seine GPUs bei TSMC fertigen.",
+   "wirkung": "Ein Ausbau der Fertigungskapazität in den USA und sichere Subventionen stärken die Lieferkette für Nvidia-GPUs mittelfristig. Der Kurs von Nvidia dürfte nur leicht positiv reagieren, da der Effekt indirekt und bereits teilweise bekannt ist.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T01:18:55Z",
+   "reaktion": {
+    "start": 141.22,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "7ce5dc56da026c:NBIS",
+   "ticker": "NBIS",
+   "titel": "Magnetar Financial: 22 CoreWeave-Call-Optionen verfallen am 18. Dezember 2026 wertlos",
+   "titel_original": "Magnetar Financial's 22 CoreWeave Call Options Expire Worthless on December 18, 2026",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQVlFWYmFWenBUU1JzcE1yQVpVUEdpOWxiUkpVTkUzLWpTUUtsaGRMVzRGdDhCY25zQ3RqQXdNNGRCMENvWEF5QnlIVEVKb2RSajZhc2YzbXdVVHhCZHdULWkzRUVVQUs0V2pNMkF3VFNLel9sVnR4VWx1OUhxSG9zSWY5bm04V0JUR2hvV3V2dmgyM1BBY1hCckIzVkV0cm5pTkNWOVpzUEdaYUxVMU5pMHhreERhMU83OFVoenBaUnFocjRzaTI4Wg?oc=5",
+   "quelle": "Kalkine Media",
+   "zeit": "2026-12-19T00:55:42Z",
+   "via": "coreweave",
+   "via_name": "CoreWeave",
+   "knoten": [
+    "coreweave"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Kapital",
+   "zusammenfassung": "Ein Großaktionär von CoreWeave meldet, dass 22 Call-Optionen am 18. Dezember 2026 wertlos verfallen sind.",
+   "wirkung": "Es handelt sich um eine routinemäßige Meldung zu Optionsgeschäften bei einem Konkurrenten. Ein Effekt auf Nebius ist kaum zu erwarten, höchstens eine geringe Stimmungsübertragung im KI-Cloud-Sektor.",
+   "sicherheit": 0.85,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T01:19:04Z",
+   "reaktion": {
+    "start": 106.17,
+    "seit": 0.0
+   }
+  },
   {
    "key": "014d8393134561:NBIS",
    "ticker": "NBIS",
@@ -27,6 +248,37 @@
    ],
    "methode": "ki",
    "gefunden": "2026-12-19T01:03:59Z",
+   "reaktion": {
+    "start": 106.17,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "c036f3430f37a7:NBIS",
+   "ticker": "NBIS",
+   "titel": "Magnetar meldet Verfall von CoreWeave-Call-Optionen",
+   "titel_original": "Magnetar Reports CoreWeave Call Option Expirations",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQXlvVEk1eTEwZlh0c09Bbnd4Z2tDR3NGNW5teGlwNTdrd2pvUEw2Tlg0MXlpbHY4aE9SVFJZVVUxZGRRVE1fRzVXTmdJaTFPQlcwcldIc3dwWUJjdlRlWE84aXZzY1ZWdF9iWHl6RzQzbFp4ZkVSU2RaUVo4WFVsZjhOa0l1NFVlVTVDcW03TnJTUm9jc3BpWVM0OFJjYXVaRElLM3BMcFZnZ2JY?oc=5",
+   "quelle": "StockTitan",
+   "zeit": "2026-12-19T00:50:00Z",
+   "via": "coreweave",
+   "via_name": "CoreWeave",
+   "knoten": [
+    "coreweave"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Kapital",
+   "zusammenfassung": "Magnetar meldet den Verfall von CoreWeave-Call-Optionen, eine rein formale Transaktionsmeldung.",
+   "wirkung": "Die Meldung ist eine Wiederholung derselben Information über einen Konkurrenten und hat praktisch keine Wirkung auf den Kurs von Nebius.",
+   "sicherheit": 0.85,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T01:19:04Z",
    "reaktion": {
     "start": 106.17,
     "seit": 0.0
@@ -60,6 +312,99 @@
    "gefunden": "2026-12-19T01:03:53Z",
    "reaktion": {
     "start": 141.22,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "9d72c9f987761a:NBIS",
+   "ticker": "NBIS",
+   "titel": "CoreWeave-Großaktionäre melden 22 verfallene Short-Call-Positionen",
+   "titel_original": "CoreWeave 10% Owners Report 22 Short Call Positions Expired",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNajNibkx5RU5KYklJTWRaSkdSMW9rVGhiTHJrWEdLU1NlMDNsN3BBSEk2VHRiVmNEU09xMUpTX012bWotWmwwTjBveTRsLUdULUo5Y3FhOHBFS0d6OFkwMnd1WW5nOEZlMy1STFFyMVJsZlEwUU9vM1g4YXVNQjJ2UGktSjJjOW9BOXlvX3VNc3VraWtWZWo1eUdDVXRjaVU3d1RwVkRYVVFfdEp3?oc=5",
+   "quelle": "StockTitan",
+   "zeit": "2026-12-19T00:49:00Z",
+   "via": "coreweave",
+   "via_name": "CoreWeave",
+   "knoten": [
+    "coreweave"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Kapital",
+   "zusammenfassung": "Großaktionäre von CoreWeave melden, dass 22 Short-Call-Positionen verfallen sind.",
+   "wirkung": "Es handelt sich um eine formale Meldung ohne neue Information zum Geschäft. Für Nebius ergibt sich daraus keine erkennbare Kursbewegung.",
+   "sicherheit": 0.85,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T01:19:04Z",
+   "reaktion": {
+    "start": 106.17,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "3db4c404da0d9d:NBIS",
+   "ticker": "NBIS",
+   "titel": "CoreWeave-Großaktionäre: Call-Optionen verfallen",
+   "titel_original": "CoreWeave 10% Owners’ Affiliated Funds’ Call Options Expire",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRjhNZXY5ZjBFMmFUODdGWmMzT195Wm5ZY1VGQWlwM1RYeVhEQm5yWGVJeUNQeTVtWWtJR3JGajdpdFBrLWZCN2JnUTRBaE5JNlV1RWlTNXJnS05qOWFfY2hvLVhlTkZwUDd0eU1XNE5mRVpkWG1XY0w2THdZMnI2bk15YzdwTHM4OW41T0dibktxbEtPZmJ0RnFPUWNNa0xtLVRuQVh6Y1pKWUxU?oc=5",
+   "quelle": "StockTitan",
+   "zeit": "2026-12-19T00:48:00Z",
+   "via": "coreweave",
+   "via_name": "CoreWeave",
+   "knoten": [
+    "coreweave"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Kapital",
+   "zusammenfassung": "Mit CoreWeave verbundene Fonds melden den Verfall ihrer Call-Optionen.",
+   "wirkung": "Routinemeldung zu Derivatepositionen bei einem Konkurrenten ohne Bezug zum operativen Geschäft. Kaum Einfluss auf den Kurs von Nebius.",
+   "sicherheit": 0.85,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T01:19:04Z",
+   "reaktion": {
+    "start": 106.17,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "aa8e00c89a2828:NBIS",
+   "ticker": "NBIS",
+   "titel": "Magnetar meldet wertlosen Verfall von CoreWeave-Call-Optionen",
+   "titel_original": "Magnetar Reports CoreWeave Call Options Expired Worthless",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQ2hGUnZJYzNIOEk3ZDNpOURPR3l2TU9nU0RrV2VZMnBVeDdUSU9zWDI3S2xTak82UjBvdFdvRVRMSHNIdTF6RkNGekdmMlhoZDhQcXkxaTNoMlNKeWtoVzBKTDRKTXdTemxoSVhCTTR0LVZqOEh5R2ZFUkZlSGdmcUFXdThfQTlvUkJqdVhqZ3dUZlBtZGZKN2EwdWFCMDl1X1dwOVctVTMyU3hl?oc=5",
+   "quelle": "StockTitan",
+   "zeit": "2026-12-19T00:47:00Z",
+   "via": "coreweave",
+   "via_name": "CoreWeave",
+   "knoten": [
+    "coreweave"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Kapital",
+   "zusammenfassung": "Magnetar meldet, dass CoreWeave-Call-Optionen wertlos verfallen sind.",
+   "wirkung": "Reine Transaktionsmeldung ohne operative Neuigkeiten zu einem Konkurrenten. Erwartet wird keine spürbare Kursreaktion bei Nebius.",
+   "sicherheit": 0.85,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T01:19:04Z",
+   "reaktion": {
+    "start": 106.17,
     "seit": 0.0
    }
   },
@@ -225,7 +570,8 @@
    "gefunden": "2026-12-19T00:34:29Z",
    "reaktion": {
     "start": 13.21,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -25678,7 +26024,8 @@
    "reaktion": {
     "start": 137.77,
     "seit": 2.5,
-    "1h": -1.28
+    "1h": -1.28,
+    "1d": null
    }
   },
   {
@@ -25711,7 +26058,8 @@
    "reaktion": {
     "start": 137.77,
     "seit": 2.5,
-    "1h": -1.28
+    "1h": -1.28,
+    "1d": null
    }
   },
   {
@@ -25744,7 +26092,8 @@
    "reaktion": {
     "start": 328.73,
     "seit": 2.75,
-    "1h": 0.32
+    "1h": 0.32,
+    "1d": null
    }
   },
   {
@@ -56702,6 +57051,39 @@
    }
   },
   {
+   "key": "b1933fd354ea3a:NVDA",
+   "ticker": "NVDA",
+   "titel": "Windows 11: Aus nach nur gut einem Jahr – Microsoft stellt Companion Apps ein",
+   "titel_original": "Windows 11: Aus nach nur gut 1 Jahr - Microsoft killt Companion Apps",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5mNW0tYVpvVkR1WTI0T1FnMXo1bzVHVHpOYnVBMUt0QXkxRFlETVpWQW4tWDQ4SWcxUUVNT2Q0dWU3OWVWX0ZpQ0VwMWVHQQ?oc=5",
+   "quelle": "WinFuture",
+   "zeit": "2026-12-17T07:48:00Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "Microsoft stellt die Companion Apps für Windows 11 nach nur gut einem Jahr wieder ein. Es handelt sich um eine Produktentscheidung im Softwarebereich.",
+   "wirkung": "Für Nvidia hat die Einstellung dieser Apps keine erkennbare Auswirkung auf Umsatz oder Kurs. Die Meldung ist für die Aktie praktisch irrelevant.",
+   "sicherheit": 0.8,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T01:18:55Z",
+   "reaktion": {
+    "start": 123.06,
+    "1h": 8.98,
+    "1d": 10.79,
+    "seit": 14.76
+   }
+  },
+  {
    "key": "b404adb90c0a8e:NBIS",
    "ticker": "NBIS",
    "titel": "CoreWeave-Aktie über 20-Tage-Linie",
@@ -56763,6 +57145,40 @@
     "seit": 3.43,
     "1h": 0.18,
     "1d": 0.98
+   }
+  },
+  {
+   "key": "03adecc4c4855d:NVDA",
+   "ticker": "NVDA",
+   "titel": "Nvidia-Aktie: Trotz Rekordgewinnen und niedrigem KGV – dieses 118-Milliarden-Dollar-Risiko solltest du kennen",
+   "titel_original": "Nvidia-Aktie: Trotz Rekordgewinnen und niedrigem KGV – dieses 118-Milliarden-Dollar-Risiko solltest du kennen!",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNaW9zVUhWMXpEMXB1WDhnaGVFWEk1ZUZ5d3dqRVU1UmxHLVY2Z194eXNPTkp2aDJUVy1WYkQ2Q01fY0hBSFFzUlNnaGdYRWZSQkZGUEJmcm1TM0k3NThWVmZ3VjdLZURZOHg0MjRqbzRMcU0xY2M2TjgzelZqaEJiMW8tTUNyREdVMU44OERmd0pMSmFtY3BCUkRGTDlaZjBh?oc=5",
+   "quelle": "Yahoo! Finanzen Deutschland",
+   "zeit": "2026-12-17T07:45:00Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "exportverbot",
+    "nvidia-datacenter"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Ein Finanzartikel verweist auf Rekordgewinne und ein niedriges KGV von Nvidia, nennt aber ein Risiko im Umfang von 118 Mrd. Dollar. Die genaue Natur des Risikos geht aus der Überschrift nicht hervor.",
+   "wirkung": "Die Meldung ist eher Meinungsartikel als neue Information. Das genannte Risiko, vermutlich Abhängigkeiten oder Exportfragen, könnte Anleger leicht verunsichern. Ein klarer Kursimpuls ist aber nicht zu erwarten.",
+   "sicherheit": 0.4,
+   "erwartung": [
+    -1.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T01:18:55Z",
+   "reaktion": {
+    "start": 123.06,
+    "1h": 8.98,
+    "1d": 10.79,
+    "seit": 14.76
    }
   },
   {
@@ -56870,6 +57286,41 @@
    }
   },
   {
+   "key": "ce6d0ffec15b42:NVDA",
+   "ticker": "NVDA",
+   "titel": "Samsung und TSMC kündigen Investitionen in Chipfabrik in Texas an",
+   "titel_original": "Samsung, TSMC announce Texas chip factory investments",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1HdFdpck5Udk4yTWxqemNRY2dObk5IVnRQSFBpalVUbi16dHhObUxVZ2hERW5EVzhKRkxHZ2hKVWFmeEo2LW9Rb2VUMDlYV0xHUmtKQjRuMm9TUm1kUXMzaU9aMXdQMjUwMmpHb1lMaVVDYnhNWnRIUVZ3?oc=5",
+   "quelle": "qz.com",
+   "zeit": "2026-12-17T07:33:04Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "nvidia-datacenter",
+    "samsung",
+    "tsmc"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Zulieferer",
+   "zusammenfassung": "Samsung und TSMC kündigen Investitionen in Chipfabriken in Texas an. Der Ausbau erhöht die Fertigungskapazität in den USA.",
+   "wirkung": "Mehr Fertigungskapazität bei TSMC und zusätzliche Konkurrenz durch Samsung im Speichersegment können die Lieferkette stärken, aber auch den Preisdruck erhöhen. Der Effekt auf den Nvidia-Kurs ist moderat und unsicher.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T01:18:55Z",
+   "reaktion": {
+    "start": 123.06,
+    "1h": 8.98,
+    "1d": 10.79,
+    "seit": 14.76
+   }
+  },
+  {
    "key": "50a1c2f638259c:AAPL",
    "ticker": "AAPL",
    "titel": "SK Hynix schließt sich TSMC und ASML bei 12-Zoll-EUV-Masken an",
@@ -56900,6 +57351,41 @@
     "seit": 3.43,
     "1h": 0.18,
     "1d": 0.98
+   }
+  },
+  {
+   "key": "50a1c2f638259c:NVDA",
+   "ticker": "NVDA",
+   "titel": "SK Hynix schließt sich TSMC und ASML bei 12-Zoll-EUV-Masken an",
+   "titel_original": "SK Hynix joins TSMC, ASML push for 12-inch EUV masks",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbUo4TDJpdmJFNE9TcE9mZnA1eTlyTHdWSUJIeGNCOEZRcXhOMWlfOHg3anZHdG1qcWR0emdGaTFLcGdJemVIR1k1cG5lMHBqSU5tUUxOdWVtVWlnLXBqdUhRblM5TnloMnVTb2x3YWhMNkN6Nk9aTVIxZnNRZmgyNXpGQ2FjZHVy?oc=5",
+   "quelle": "digitimes",
+   "zeit": "2026-12-17T07:31:48Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "nvidia-datacenter",
+    "sk-hynix",
+    "tsmc"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Zulieferer",
+   "zusammenfassung": "SK Hynix arbeitet mit TSMC und ASML an der Entwicklung von 12-Zoll-EUV-Masken zusammen. Das Projekt betrifft Fertigungstechnik für künftige Chipgenerationen.",
+   "wirkung": "SK Hynix ist HBM-Lieferant für Nvidia, und technische Fortschritte in der Lithografie können die Leistungsfähigkeit künftiger Chips verbessern. Der Kurseffekt ist langfristig und eher gering.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T01:18:55Z",
+   "reaktion": {
+    "start": 123.06,
+    "1h": 8.98,
+    "1d": 10.79,
+    "seit": 14.76
    }
   },
   {
@@ -57001,6 +57487,41 @@
     "seit": 3.43,
     "1h": 0.18,
     "1d": 0.98
+   }
+  },
+  {
+   "key": "734a9ebc1b0abc:NVDA",
+   "ticker": "NVDA",
+   "titel": "Samsung investiert 133 Mrd. $ in Chip-Ausbau in Texas, während TSMC und Tesla den Wettbewerb verschärfen",
+   "titel_original": "Samsung commits $133 billion to Texas chip expansion as TSMC, Tesla ramp up competition",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQM0MwTkxLclVlRXFWeDhQWlQ2UVR2OGlnWW52VDNhZGtzckVWT0NEellUeHlNWXVnUEQ1dVRfYzhIYm1ROFd2MHBSSHBmVnNybE05aERvWmZKSFJoX2RTT1dCZWJXOWlPa2FQWVhOOUpnTmt2NXlhaUpMOGJiUXV0SDV1OFB3YzF1b1p0TENFSi1heVNTa2NNdkFzRWtzTHR1dG9JRzAyTFlkbkFxT25VLU03bnBMZlpiWEo4TUhxUHZzSnloVUtMWFdsQ2l1Zkc5WXJNWg?oc=5",
+   "quelle": "Korea JoongAng Daily",
+   "zeit": "2026-12-17T07:30:16Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "nvidia-datacenter",
+    "samsung",
+    "tsmc"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Konkurrenz",
+   "zusammenfassung": "Samsung kündigt eine Investition von 133 Mrd. Dollar in einen Chip-Ausbau in Texas an. Gleichzeitig verschärfen TSMC und Tesla den Wettbewerb in der Chipfertigung.",
+   "wirkung": "Der großvolumige Ausbau erhöht die Kapazität und könnte mittelfristig den Preisdruck auf Chips erhöhen, was für Nvidia ambivalent ist. Positiv wäre mehr Lieferfähigkeit, negativ eine Abschwächung der Margen. Die Wirkung bleibt unsicher.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -1.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T01:18:55Z",
+   "reaktion": {
+    "start": 123.06,
+    "1h": 8.98,
+    "1d": 10.79,
+    "seit": 14.76
    }
   },
   {
