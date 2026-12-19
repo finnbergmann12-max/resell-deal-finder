@@ -1,6 +1,40 @@
 {
- "stand": "2026-12-19T17:24:36Z",
+ "stand": "2026-12-19T17:39:35Z",
  "meldungen": [
+  {
+   "key": "85290d9fc2ee22:NVDA",
+   "ticker": "NVDA",
+   "titel": "HBM soll 2027 gegenüber dem Vorjahr verdreifacht werden, sagt Micron-CEO. Ausverkauft, Micron überlässt den Überhang SK Hynix",
+   "titel_original": "HBM Will “Triple Year-Over-Year” in 2027, Says Micron’s CEO. Sold Out, Micron Leaves the Overflow to SK Hynix",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdEk1SDExRVlVdDJKZzcyLVp4XzNQUFc3YUJZOWJkWWpvMlYtMG1nZXdRTDk1eHpjQ0FiMDl2NERlQWx2RkFLd0Qwdzc4UTlpTUFZdHl4bjQ1Q1cwZDZ5UjNuSGdWUmtzZE0ya1hXZ0Z4Rm5BSDdrRmVRalBreEhTaWUwSUQwR2RZamc4cHlERnJGUkxLbFJQcG94QXk5ZXA4bXFWVGtqRkozNEpjOFBBU1pJVThJTnY0b0FuUE12QTQwVm84M0xZUFpn?oc=5",
+   "quelle": "TIKR.com",
+   "zeit": "2026-12-19T17:29:54Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "ki-boom",
+    "micron",
+    "nvidia-datacenter",
+    "sk-hynix"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 3,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "Der Micron-CEO kündigt für 2027 eine Verdreifachung der HBM-Nachfrage im Jahresvergleich an und meldet, dass die Kapazität ausverkauft ist. Die über Micron hinausgehende Nachfrage wird an SK Hynix weitergereicht.",
+   "wirkung": "Für Nvidia ist HBM-Speicher ein knapper Engpassfaktor bei den Rechenzentrums-GPUs. Eine starke HBM-Nachfrage spricht für anhaltend hohe GPU-Produktionsvolumina, nährt aber auch die Sorge vor Kapazitätsengpässen und Preisdruck bei den Zulieferern. Die Aussage stammt von einem Konkurrenten des Zulieferers und ist eine Prognose, daher mit Unsicherheit behaftet.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T17:36:52Z",
+   "reaktion": {
+    "start": 141.22,
+    "seit": 0.0
+   }
+  },
   {
    "key": "45b8e8d3ec2790:NBIS",
    "ticker": "NBIS",
@@ -62,6 +96,70 @@
    "gefunden": "2026-12-19T17:21:51Z",
    "reaktion": {
     "start": 141.22,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "57962a3ac290d9:QBTS",
+   "ticker": "QBTS",
+   "titel": "Quantum Computing Inc. ist 57 % unter seinem Mai-Hoch und handelt nahe dem Barwert. Zeit zum Kaufen?",
+   "titel_original": "Quantum Computing Inc. Is Down 57% From Its May High and Trades Near Its Cash. Time to Buy?",
+   "link": "https://www.tikr.com/blog/quantum-computing-inc-is-down-61-from-its-may-high-and-trades-near-its-cash-time-to-buy?ref=yahoofinance&tlnk=yf-261219-vww88fvh&.tsrc=rss",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-19T17:06:34Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "annealing",
+    "quanten-thema"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Der Artikel beschreibt einen Ausverkauf bei Quantenwerten, der Quantum Computing Inc., D-Wave Quantum, Rigetti Computing und IonQ gleichermaßen traf. Die Aktie von Quantum Computing Inc. liegt 57 % unter dem Mai-Hoch und nahe dem Barwert.",
+   "wirkung": "Der Ausverkauf zeigt, dass der Quantenhype zuletzt deutlich abgekühlt ist und Anleger Bewertungen hinterfragen. D-Wave ist davon direkt mitbetroffen, weshalb kurzfristig weiterer Druck oder fehlende Erholung möglich ist. Ob sich die Lage dreht, ist unsicher, da die Meldung allein keine neuen Fundamentaldaten liefert.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    -8.0,
+    2.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T17:37:05Z",
+   "reaktion": {
+    "start": 10.42,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "57962a3ac290d9:RGTI",
+   "ticker": "RGTI",
+   "titel": "Quantum Computing Inc. ist 57 % unter dem Mai-Hoch und handelt nahe am Barwert: Zeit zum Kauf?",
+   "titel_original": "Quantum Computing Inc. Is Down 57% From Its May High and Trades Near Its Cash. Time to Buy?",
+   "link": "https://www.tikr.com/blog/quantum-computing-inc-is-down-61-from-its-may-high-and-trades-near-its-cash-time-to-buy?ref=yahoofinance&tlnk=yf-261219-vww88fvh&.tsrc=rss",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-19T17:06:34Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "quanten-thema",
+    "rigetti-chips"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Ein Ausverkauf im Quantencomputing-Sektor hat auch D-Wave Quantum, Rigetti Computing und IonQ getroffen. Der Artikel stellt die Frage, ob der Rückgang eine Kaufgelegenheit darstellt.",
+   "wirkung": "Die Meldung zeigt eine sektorweite Schwäche, die auf Rigetti abfärben kann, solange die Stimmung negativ bleibt. Der Hinweis auf einen Kurs nahe dem Barwert kann Käufer anziehen, eine Erholung ist aber nicht gesichert. Die Unsicherheit bleibt hoch, da der Hype um Quantencomputing schnell kippen kann.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -4.0,
+    3.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T17:37:13Z",
+   "reaktion": {
+    "start": 13.21,
     "seit": 0.0
    }
   },
@@ -386,7 +484,8 @@
    "gefunden": "2026-12-19T16:36:48Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -418,7 +517,8 @@
    "gefunden": "2026-12-19T17:07:12Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -802,6 +902,107 @@
     "start": 141.22,
     "seit": 0.0,
     "1h": null
+   }
+  },
+  {
+   "key": "3b4aaf867fe182:IONQ",
+   "ticker": "IONQ",
+   "titel": "Moth testet quantengestützte Go-Feature-Layer auf Quantinuums Helios und IBMs Nighthawk r2",
+   "titel_original": "Moth Benchmarks Quantum-Powered Go Feature Layer Across Quantinuum’s Helios and IBM’s Nighthawk r2",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQaFJacGQyOVo0ck54S0lfcVhDdExjbVpOMEVsalp0MEhwVF9tb0FRSWd4amNfZjV2dzB6cUo0clUzOFRMYzdrZFlidzBHM1RNQkNucUZneXBzZHRMRGVuMk5oNWxLU1ZmaF9EX250bzZYSzNKQXZham5WUEJMaXQzdUNOMEpuZlJRcERfNlpHS19FV1dTYmlzRW04OHlIaWxSbDYxXzhNcmhZbTZ6TTlCTWE5emYxcXdBSElucVBEcV9hSmRTQUREeEdtRE_SAdIBQVVfeXFMUEY5TEVvc0g0VW1jeml6cEczQjMtemhfNGRTU1hZVTRUeElvRnB2R254c0pvMEhkMnlmX1NXSGtZODhlTE9rX0F0NVI3dHVHRHlVMUdtU1MwUlhYY2sxU0k1NjlnZGNTUm5JX3c2TkZzY0xaWGN6VHpWX3R4S1NVSWNLOF9fWWcyNW5RNDVtSnppTDNrRmlxa09Fb2VJTVAxMmhQQWU2d3R2Q2VMNlkzOElWM2wzQkNiRWszeERLalpVV29Ic2YtUFJfMzJzcTREb2x3?oc=5",
+   "quelle": "Quantum Computing Report",
+   "zeit": "2026-12-19T15:16:32Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm",
+    "quanten-thema",
+    "quantinuum"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "Das Unternehmen Moth hat einen quantengestützten Benchmark auf den Systemen Helios von Quantinuum und Nighthawk r2 von IBM durchgeführt. Es handelt sich um einen Benchmark-Bericht ohne Bezug zu IonQs eigenen Systemen.",
+   "wirkung": "Die Meldung zeigt Fortschritte bei Konkurrenten wie Quantinuum und IBM, könnte aber das Quanten-Thema allgemein stützen. Ein direkter Effekt auf IonQ ist unwahrscheinlich und kaum messbar.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T17:36:58Z",
+   "reaktion": {
+    "start": 36.72,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "3b4aaf867fe182:QBTS",
+   "ticker": "QBTS",
+   "titel": "Moth testet quantengestützte Go-Feature-Schicht auf Quantinuums Helios und IBMs Nighthawk r2",
+   "titel_original": "Moth Benchmarks Quantum-Powered Go Feature Layer Across Quantinuum’s Helios and IBM’s Nighthawk r2",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQaFJacGQyOVo0ck54S0lfcVhDdExjbVpOMEVsalp0MEhwVF9tb0FRSWd4amNfZjV2dzB6cUo0clUzOFRMYzdrZFlidzBHM1RNQkNucUZneXBzZHRMRGVuMk5oNWxLU1ZmaF9EX250bzZYSzNKQXZham5WUEJMaXQzdUNOMEpuZlJRcERfNlpHS19FV1dTYmlzRW04OHlIaWxSbDYxXzhNcmhZbTZ6TTlCTWE5emYxcXdBSElucVBEcV9hSmRTQUREeEdtRE_SAdIBQVVfeXFMUEY5TEVvc0g0VW1jeml6cEczQjMtemhfNGRTU1hZVTRUeElvRnB2R254c0pvMEhkMnlmX1NXSGtZODhlTE9rX0F0NVI3dHVHRHlVMUdtU1MwUlhYY2sxU0k1NjlnZGNTUm5JX3c2TkZzY0xaWGN6VHpWX3R4S1NVSWNLOF9fWWcyNW5RNDVtSnppTDNrRmlxa09Fb2VJTVAxMmhQQWU2d3R2Q2VMNlkzOElWM2wzQkNiRWszeERLalpVV29Ic2YtUFJfMzJzcTREb2x3?oc=5",
+   "quelle": "Quantum Computing Report",
+   "zeit": "2026-12-19T15:16:32Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "dwave-gate",
+    "ibm",
+    "quanten-thema"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "Das Startup Moth hat eine quantengestützte Software-Komponente auf Hardware von Quantinuum (Helios) und IBM (Nighthawk r2) benchmarkt. Es handelt sich um einen technischen Benchmark ohne Bezug zu D-Waves Systemen.",
+   "wirkung": "Für D-Wave ergibt sich kein direkter Effekt. Die Meldung stärkt eher die Position von IBM und Quantinuum als Gate-Modell-Anbieter, was als leicht negativer Wettbewerbsindikator für das Gate-Modell-Geschäft gelten könnte, aber kaum den Annealing-Kern betrifft.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -1.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T17:37:05Z",
+   "reaktion": {
+    "start": 10.42,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "3b4aaf867fe182:RGTI",
+   "ticker": "RGTI",
+   "titel": "Moth testet quantengestützte Go-Feature-Layer auf Quantinuums Helios und IBMs Nighthawk r2",
+   "titel_original": "Moth Benchmarks Quantum-Powered Go Feature Layer Across Quantinuum’s Helios and IBM’s Nighthawk r2",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQaFJacGQyOVo0ck54S0lfcVhDdExjbVpOMEVsalp0MEhwVF9tb0FRSWd4amNfZjV2dzB6cUo0clUzOFRMYzdrZFlidzBHM1RNQkNucUZneXBzZHRMRGVuMk5oNWxLU1ZmaF9EX250bzZYSzNKQXZham5WUEJMaXQzdUNOMEpuZlJRcERfNlpHS19FV1dTYmlzRW04OHlIaWxSbDYxXzhNcmhZbTZ6TTlCTWE5emYxcXdBSElucVBEcV9hSmRTQUREeEdtRE_SAdIBQVVfeXFMUEY5TEVvc0g0VW1jeml6cEczQjMtemhfNGRTU1hZVTRUeElvRnB2R254c0pvMEhkMnlmX1NXSGtZODhlTE9rX0F0NVI3dHVHRHlVMUdtU1MwUlhYY2sxU0k1NjlnZGNTUm5JX3c2TkZzY0xaWGN6VHpWX3R4S1NVSWNLOF9fWWcyNW5RNDVtSnppTDNrRmlxa09Fb2VJTVAxMmhQQWU2d3R2Q2VMNlkzOElWM2wzQkNiRWszeERLalpVV29Ic2YtUFJfMzJzcTREb2x3?oc=5",
+   "quelle": "Quantum Computing Report",
+   "zeit": "2026-12-19T15:16:32Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm",
+    "quanten-thema"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Konkurrenz",
+   "zusammenfassung": "Das Startup Moth hat einen quantengestützten Benchmark auf der Hardware von Quantinuum und IBM durchgeführt. Die Meldung betrifft Anwendungstests auf Konkurrenzplattformen.",
+   "wirkung": "Der Test zeigt, dass IBM und Quantinuum im Anwendungsbereich vorankommen, was den Wettbewerbsdruck auf Rigetti erhöhen kann. Direkte Kursauswirkungen sind unwahrscheinlich, da es sich um einen Benchmark und nicht um einen Auftrag handelt.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -1.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T17:37:13Z",
+   "reaktion": {
+    "start": 13.21,
+    "1h": null,
+    "seit": 0.0
    }
   },
   {
@@ -15617,7 +15818,8 @@
    "reaktion": {
     "start": 105.795,
     "1h": 0.47,
-    "seit": 0.35
+    "seit": 0.35,
+    "1d": null
    }
   },
   {
@@ -15655,7 +15857,8 @@
    "reaktion": {
     "start": 139.3072,
     "seit": 1.37,
-    "1h": -0.07
+    "1h": -0.07,
+    "1d": null
    }
   },
   {
@@ -15688,7 +15891,8 @@
    "reaktion": {
     "start": 36.02,
     "1h": 1.05,
-    "seit": 1.94
+    "seit": 1.94,
+    "1d": null
    }
   },
   {
@@ -15722,7 +15926,8 @@
    "reaktion": {
     "start": 10.175,
     "1h": -0.2,
-    "seit": 2.41
+    "seit": 2.41,
+    "1d": null
    }
   },
   {
@@ -15755,7 +15960,8 @@
    "reaktion": {
     "start": 12.68,
     "1h": 1.46,
-    "seit": 4.18
+    "seit": 4.18,
+    "1d": null
    }
   },
   {
@@ -15787,7 +15993,8 @@
    "reaktion": {
     "start": 139.3072,
     "1h": -0.07,
-    "seit": 1.37
+    "seit": 1.37,
+    "1d": null
    }
   },
   {
@@ -15819,7 +16026,8 @@
    "reaktion": {
     "start": 139.3072,
     "seit": 1.37,
-    "1h": -0.07
+    "1h": -0.07,
+    "1d": null
    }
   },
   {
@@ -15851,7 +16059,8 @@
    "reaktion": {
     "start": 139.3072,
     "seit": 1.37,
-    "1h": -0.11
+    "1h": -0.11,
+    "1d": null
    }
   },
   {
@@ -15884,7 +16093,8 @@
    "reaktion": {
     "start": 139.3072,
     "seit": 1.37,
-    "1h": -0.11
+    "1h": -0.11,
+    "1d": null
    }
   },
   {
@@ -15917,7 +16127,8 @@
    "reaktion": {
     "start": 105.795,
     "seit": 0.35,
-    "1h": 0.31
+    "1h": 0.31,
+    "1d": null
    }
   },
   {
@@ -15950,7 +16161,8 @@
    "reaktion": {
     "start": 139.3072,
     "seit": 1.37,
-    "1h": -0.11
+    "1h": -0.11,
+    "1d": null
    }
   },
   {
@@ -15983,7 +16195,8 @@
    "reaktion": {
     "start": 10.175,
     "1h": -0.2,
-    "seit": 2.41
+    "seit": 2.41,
+    "1d": null
    }
   },
   {
@@ -16016,7 +16229,8 @@
    "reaktion": {
     "start": 105.49,
     "1h": 0.44,
-    "seit": 0.64
+    "seit": 0.64,
+    "1d": null
    }
   },
   {
@@ -16049,7 +16263,8 @@
    "reaktion": {
     "start": 139.4495,
     "1h": -0.3,
-    "seit": 1.27
+    "seit": 1.27,
+    "1d": null
    }
   },
   {
@@ -16083,7 +16298,8 @@
    "reaktion": {
     "start": 139.4495,
     "1h": -0.3,
-    "seit": 1.27
+    "seit": 1.27,
+    "1d": null
    }
   },
   {
@@ -16116,7 +16332,8 @@
    "reaktion": {
     "start": 338.03,
     "seit": -0.08,
-    "1h": -0.14
+    "1h": -0.14,
+    "1d": null
    }
   },
   {
