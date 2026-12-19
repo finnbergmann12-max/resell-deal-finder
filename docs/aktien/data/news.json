@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-19T01:21:26Z",
+ "stand": "2026-12-19T01:36:25Z",
  "meldungen": [
   {
    "key": "ebb9d9124175d9:NVDA",
@@ -439,7 +439,8 @@
    "gefunden": "2026-12-19T00:48:46Z",
    "reaktion": {
     "start": 337.76,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -473,7 +474,8 @@
    "gefunden": "2026-12-19T00:34:07Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -506,7 +508,8 @@
    "gefunden": "2026-12-19T00:49:01Z",
    "reaktion": {
     "start": 106.17,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -538,7 +541,8 @@
    "gefunden": "2026-12-19T00:48:56Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -800,6 +804,41 @@
    "gefunden": "2026-12-19T00:34:31Z",
    "reaktion": {
     "start": 35.11,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "a2e345bb4a07ff:NBIS",
+   "ticker": "NBIS",
+   "titel": "Tesla, SpaceX, Nvidia, Oracle, CoreWeave, Coinbase und weitere Aktien, die den heutigen Markt erklären",
+   "titel_original": "Tesla, SpaceX, Nvidia, Oracle, CoreWeave, Coinbase, and More Stocks That Explain Today’s Market",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5iSVpXRlltS0V4b21DRUt3LUFPakZlMldWYkRTV3dROWJiR2JWRHJMZENNVlhJdnZQajhmVFpRZWhDVVlUMFFTWEtoZWJKVHZ1RFJGYXRkdXhfVmJFYTlINWdkZ1E?oc=5",
+   "quelle": "Barron's",
+   "zeit": "2026-12-18T23:34:09Z",
+   "via": "coreweave",
+   "via_name": "CoreWeave",
+   "knoten": [
+    "NVDA",
+    "coreweave",
+    "ki-boom",
+    "oracle"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Ein Marktüberblick nennt mehrere Technologie- und KI-Aktien, darunter CoreWeave, Oracle und Nvidia. Die Meldung beschreibt die Tagesbewegung, ohne neue Fakten zu einzelnen Unternehmen zu liefern.",
+   "wirkung": "Als Sektorstimmung kann der Artikel Nebius indirekt mitbewegen, da Nebius mit CoreWeave und Oracle im selben KI-Infrastruktur-Umfeld steht. Eine konkrete Kursursache folgt daraus nicht.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -0.5,
+    0.5
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T01:34:03Z",
+   "reaktion": {
+    "start": 106.17,
     "1h": null,
     "seit": 0.0
    }
@@ -17474,6 +17513,39 @@
    }
   },
   {
+   "key": "96a6afd254ad07:NVDA",
+   "ticker": "NVDA",
+   "titel": "SK-Hynix-Aktie fällt, da das 20-Billionen-Won-Rückkaufprogramm dem Ende zuneigt",
+   "titel_original": "SK Hynix Stock Falls as Its 20T Won Buyback Nears Its End",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4yal8xRHNJMzl2cTBnMDNlWjFfeHp3OFkxYWdfZWE0emhHaFBRR18xUmV1Rkx6R1VranNGWkJuaDI2eHhaUl9DS1Y2YUR3WjZWRzNNZm51NEhsM2dTa0xONXRYZWtTQ1E3MW9sY0Y2U0NIZF95NDF3eDZXclk?oc=5",
+   "quelle": "FinanceFeeds",
+   "zeit": "2026-12-18T11:29:57Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "nvidia-datacenter",
+    "sk-hynix"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Kapital",
+   "zusammenfassung": "Die Aktie des HBM-Zulieferers SK Hynix fällt, weil ein großes Aktienrückkaufprogramm ausläuft. Das Ende von Rückkäufen entzieht dem Kurs eine Stütze.",
+   "wirkung": "Nvidia ist nicht direkt betroffen. Da SK Hynix ein wichtiger HBM-Lieferant ist, könnte eine schwächere Finanzlage des Zulieferers theoretisch die Versorgung berühren, dafür gibt es hier aber keine Anhaltspunkte.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -0.5,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T01:33:57Z",
+   "reaktion": {
+    "start": 137.949,
+    "1h": -1.17,
+    "seit": 2.37
+   }
+  },
+  {
    "key": "fb532430fd02ee:NVDA",
    "ticker": "NVDA",
    "titel": "Warum Nvidias größter Bär darauf setzt, dass die Aktie sich erholt",
@@ -25957,7 +26029,8 @@
    "reaktion": {
     "start": 137.77,
     "seit": 2.5,
-    "1h": -1.28
+    "1h": -1.28,
+    "1d": null
    }
   },
   {
@@ -25992,7 +26065,8 @@
    "reaktion": {
     "start": 137.77,
     "seit": 2.5,
-    "1h": -1.28
+    "1h": -1.28,
+    "1d": null
    }
   },
   {
@@ -57560,6 +57634,76 @@
    }
   },
   {
+   "key": "6fd95ac7f55485:NVDA",
+   "ticker": "NVDA",
+   "titel": "TSMC erwartet 34-fache Steigerung der HBM-Bandbreite pro System im Package",
+   "titel_original": "TSMC erwartet 34-fache Steigerung der HBM-Bandbreite pro System im Package",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSW5aN1hpSi1KZ0xRdTlIU3ktT1V4S2pPT1hQT2wwREs2NFdBQkNIcU5sOFdUbEtpWDVXcDU2dlB6QlUzeTF6NjNQSU1rNHF3aUtNTGtFLVdZUVU5Njk0UFh4dG9lZ010LTZWaFA1R0NWQVkwSVhDT3E1NFFtdGQ3RW9seXJEU2xNUEYzc0xuMllpemNZdFQ4akhCOXpWRmhYWTRwdWZqY1pkRXJJQlpZag?oc=5",
+   "quelle": "Foro3D",
+   "zeit": "2026-12-17T07:27:29Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "ki-boom",
+    "nvidia-datacenter",
+    "tsmc"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "TSMC rechnet mit einer stark steigenden HBM-Bandbreite pro System im Chip-Package. Das deutet auf wachsende Anforderungen an künftige KI-Beschleuniger hin.",
+   "wirkung": "Da TSMC alle Nvidia-GPUs fertigt, könnte steigende Packaging-Komplexität die Nachfrage nach Nvidia-Datacenter-Chips stützen. Die Aussage ist aber eine Prognose ohne konkrete Mengen oder Preise.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T01:33:57Z",
+   "reaktion": {
+    "start": 123.06,
+    "1h": 8.98,
+    "1d": 10.79,
+    "seit": 14.76
+   }
+  },
+  {
+   "key": "db4bcfc6386207:NVDA",
+   "ticker": "NVDA",
+   "titel": "SK Hynix stellt neue HBM-STCO-Plattform vor, die Geräte mit KI-Systemen verbindet",
+   "titel_original": "SK Hynix Unveils Next-Generation HBM STCO Platform Linking Devices To AI Systems",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQN1kxS28tNFlXdVFpLVM3TlV1RTFnZFNrRzE1MEJ2ZDRPS1ExTVd5SGt3am1qZFg0ZENxNF83OFpHOGVIMURoeWNMclg4ZUw0dVZIZ2UtY1ZoUnVIb0Ewa1lFaF81ZURYTExiWUJZREMyc0d0LTlqNDNva21CV0htR0hRMzYyQU9HVzJBQWxFMXNtWm5Sck9sbjc1ck1QbUtSUE83aWNRdEduMmw3YmJ2cmJzTExnVEd5bU14UVJGcENkU3QxajR1Ujlrd2xuWnNrYXg1QXZJM1FvenVGb3ZLRWJMV1Q?oc=5",
+   "quelle": "TradingView",
+   "zeit": "2026-12-17T07:26:40Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "ki-boom",
+    "nvidia-datacenter",
+    "sk-hynix"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "SK Hynix hat eine neue Plattform für HBM-Speicher vorgestellt, die Geräte enger mit KI-Systemen verknüpft. Es handelt sich um eine technische Ankündigung.",
+   "wirkung": "Eine Weiterentwicklung der HBM-Technik kann für Nvidia-Datacenter-GPUs relevant sein, da diese auf HBM angewiesen sind. Der wirtschaftliche Effekt auf den Nvidia-Kurs bleibt unklar und dürfte erst über Jahre wirken.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    0.5
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T01:33:57Z",
+   "reaktion": {
+    "start": 123.06,
+    "1h": 8.98,
+    "1d": 10.79,
+    "seit": 14.76
+   }
+  },
+  {
    "key": "da8ecf1f26ad61:RGTI",
    "ticker": "RGTI",
    "titel": "Rigetti Computing-Aktie über 50-Tage-Linie",
@@ -57828,6 +57972,42 @@
     "1h": 0.18,
     "seit": 3.43,
     "1d": 0.98
+   }
+  },
+  {
+   "key": "dd83a1f6ee8d30:NVDA",
+   "ticker": "NVDA",
+   "titel": "US-Halbleiterfertigung: Samsung und TSMC investieren Milliarden in Texas",
+   "titel_original": "US Semiconductor Manufacturing — Samsung & TSMC Pour Billions into Texas",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPTi04WDUyM2puQUtXbFAwUE00b2hhZ05tUlU0c2dtLUVkZW44U0loLUN5aVlCZ1RkYXdjOWxvcXVuVm1MZFpYM3dnMktFd2YyUm05RHAxMXgtX3Y0XzFQZW9KbVpibkZkNzhZZ1ZTcGg0MHBkMzh2N3VvY3RNQVZXU2hn?oc=5",
+   "quelle": "The Korea Daily",
+   "zeit": "2026-12-17T07:13:09Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "exportverbot",
+    "nvidia-datacenter",
+    "samsung",
+    "tsmc"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "langfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "Samsung und TSMC investieren Milliarden in Chipfabriken in Texas. Dies betrifft den Ausbau der Halbleiterproduktion in den USA.",
+   "wirkung": "Ein Ausbau der US-Fertigung von TSMC kann die Lieferkette für Nvidia langfristig diversifizieren und Abhängigkeit von Taiwan verringern. Der kurzfristige Kurseffekt ist gering, Fabriken brauchen Jahre bis zur Produktion.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T01:33:57Z",
+   "reaktion": {
+    "start": 123.06,
+    "1h": 8.98,
+    "1d": 10.79,
+    "seit": 14.76
    }
   },
   {
