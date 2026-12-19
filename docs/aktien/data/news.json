@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-19T12:08:30Z",
+ "stand": "2026-12-19T12:23:18Z",
  "meldungen": [
   {
    "key": "cf3adf91e4f566:NVDA",
@@ -61,6 +61,38 @@
    ],
    "methode": "ki",
    "gefunden": "2026-12-19T12:05:57Z",
+   "reaktion": {
+    "start": 106.17,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "d3c8d322c0c5dc:NBIS",
+   "ticker": "NBIS",
+   "titel": "Nebius-Aktie: Dynamische GPU-Preise treffen auf halbiertes Kursziel",
+   "titel_original": "Nebius Stock: Dynamic GPU Pricing Meets a Halved Price Target",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNVTR2bktZQ3dwdlpCQ0ZZYmkyTm5fZjlkT1ZBY1puMEhwSktYd3VGcGh0R0dPNWotcms2cVBHN1lWRXVlaWhnRHhNalF0YktYQU1mSHp5QzhPcng3QzRlVkdKbU1MUU5OSFZnR0xXdU1ZTzdpb1Npd3NuYzg1WG5fdUl1Nnk5YU44QUtNalctMXBhVzNRQ3dUYndBRHg1QVZqOHpicllmR2RrUWp1RTNoY1ptVXp3dXIwQ1NvaXUwMEFHXzRNWm82QlFmMlk?oc=5",
+   "quelle": "AD HOC NEWS",
+   "zeit": "2026-12-19T11:43:19Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "ki-boom",
+    "nebius-cloud"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Die Meldung berichtet über dynamische Preisgestaltung bei GPU-Miete und ein halbiertes Kursziel für die Nebius-Aktie. Der genaue Inhalt ist aus dem Titel nur teilweise ersichtlich.",
+   "wirkung": "Ein halbiertes Kursziel eines Analysten kann die Stimmung belasten und Verkäufe auslösen, auch wenn es sich um eine Einzelmeinung handelt. Dynamische GPU-Preise könnten die Margen im Cloud-Geschäft unter Druck setzen, sofern sie sinken. Die Unsicherheit ist hoch, da Details und Begründung fehlen.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -6.0,
+    -1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T12:20:56Z",
    "reaktion": {
     "start": 106.17,
     "seit": 0.0
@@ -133,6 +165,37 @@
    }
   },
   {
+   "key": "2cc16006bb35e2:NVDA",
+   "ticker": "NVDA",
+   "titel": "Nvidias Margenbeats stützten sich auf Rückstellungsauflösungen – in drei von vier Quartalen hätte man die Mitte der Prognose verfehlt, sagt WSJ",
+   "titel_original": "Nvidia’s Margin Beats Leaned on Provision Releases. In Three of Four Quarters It “Would Have Missed the Midpoint,” WSJ Says",
+   "link": "https://www.tikr.com/blog/nvidias-margin-beats-leaned-on-provision-releases-in-three-of-four-quarters-it-would-have-missed-the-midpoint-wsj-says?ref=yahoofinance&tlnk=yf-261219-m7v3j4hj&.tsrc=rss",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-19T11:39:17Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "nvidia-datacenter"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Zahlen",
+   "zusammenfassung": "Laut Wall Street Journal haben Auflösungen von Lagerrückstellungen in drei der letzten vier Quartale größere Beiträge zur Marge geliefert als die Margenbeats selbst. Die Bilanzqualität wird damit infrage gestellt.",
+   "wirkung": "Die Kritik kann das Vertrauen in die Qualität der Gewinne dämpfen und zu Verunsicherung führen. Da die Neubildung von Rückstellungen im letzten Quartal die Auflösungen überwog, bleiben die Ergebnisse aber gestützt. Die Wirkung dürfte begrenzt und kurzlebig sein.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -2.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T12:20:51Z",
+   "reaktion": {
+    "start": 141.22,
+    "seit": 0.0
+   }
+  },
+  {
    "key": "f8b7cc182ec4ba:AAPL",
    "ticker": "AAPL",
    "titel": "Foxconn entlässt Mitarbeiter nach Verschwinden von fast 100 Nvidia-Chips im Wert von 5,54 Crore Rupien",
@@ -160,7 +223,8 @@
    "gefunden": "2026-12-19T11:35:39Z",
    "reaktion": {
     "start": 337.76,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -192,7 +256,8 @@
    "gefunden": "2026-12-19T11:20:49Z",
    "reaktion": {
     "start": 106.17,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -223,7 +288,8 @@
    "gefunden": "2026-12-19T11:20:49Z",
    "reaktion": {
     "start": 106.17,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -255,7 +321,8 @@
    "gefunden": "2026-12-19T11:35:47Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -286,7 +353,8 @@
    "gefunden": "2026-12-19T11:35:49Z",
    "reaktion": {
     "start": 106.17,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -318,7 +386,8 @@
    "gefunden": "2026-12-19T11:35:47Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -349,7 +418,8 @@
    "gefunden": "2026-12-19T11:20:49Z",
    "reaktion": {
     "start": 106.17,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -451,6 +521,38 @@
    "gefunden": "2026-12-19T12:05:51Z",
    "reaktion": {
     "start": 141.22,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "2c6b9c51822df6:AAPL",
+   "ticker": "AAPL",
+   "titel": "Apple Watch Ultra 4 ist bei Amazon und Best Buy um 150 $ reduziert",
+   "titel_original": "The Apple Watch Ultra 4 is $150 off at Amazon and Best Buy",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVjViY0t5eC1jajBwSkVLMXZOT1JvWm1WSGlWOWhxSmF1QTFpMWpuNGVVWndqUjdRN0tVUVo0YWlaanJDZEZBZE9Yc3FUci1udUhSUDNNYTViRXZ5MnVWc1poTVA3d21EdDhVY1FUYTh6d1YwOFk3Y05zNUM1bVZXQTY5TVZ6R2ZPenZrSA?oc=5",
+   "quelle": "Mashable",
+   "zeit": "2026-12-19T10:40:15Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "apple-wearables"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "Die Apple Watch Ultra 4 wird bei Amazon und Best Buy mit einem Preisnachlass von 150 Dollar angeboten. Es handelt sich um eine Rabattaktion eines Händlers.",
+   "wirkung": "Für den Aktienkurs von Apple ist das praktisch ohne Bedeutung. Rabatte einzelner Händler auf ein Randprodukt bewegen die Umsatzerwartungen kaum; ein Hinweis auf Nachfrageschwäche ließe sich allenfalls vage hineininterpretieren.",
+   "sicherheit": 0.8,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T12:20:41Z",
+   "reaktion": {
+    "start": 337.76,
     "1h": null,
     "seit": 0.0
    }
@@ -15039,6 +15141,40 @@
    }
   },
   {
+   "key": "28c1b21c4e29e6:NVDA",
+   "ticker": "NVDA",
+   "titel": "Top 5 Halbleiterwerte, die die Erholungsrally antreiben: AMD, Intel, Western Digital, TSMC, Arm Holdings – hält die Dynamik?",
+   "titel_original": "Top 5 Semiconductor Names Driving the Rebound Rally: AMD (NASDAQ:AMD), Intel (NASDAQ:INTC), Western Digital (NASDAQ:WDC), TSMC (NYSE:TSM), Arm Holdings (NASDAQ:ARM), Will the Momentum Last?",
+   "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxQVzhKT0piMUF2V2hRNjhiblFwdHF5SHAzV2NkOEI2eE1wQ3l4ZldORUJCM0JtcDMySFhaT2c3REhkR05peTE2bUlQamFSbU1ObjZzTUpsNGNBZTE5VDMyR2xHMVFmZHZOOXQyc2JhMEZxd0RUMk9vQW1JR3RFejQtcXlQbTZ4alpUcDJkUlExOVdUUC0zQVdWNUtFWjk3bHhkeXpGSVpyczA1RjdnQlpOVzlpZFFoTG5BNGFlRHhXaHFJbk0wcWF5bUw3YU5ud0d0N01SSHlMajRJSGtjU2laOFRwemV0ekpmaEFaMWhpQThqZUhCWEtfWG5xMVdmT01CNGJYTFNVaE1OYWVQN1NyOXlFenZ2cG9teFZZTTREc3lrRWhBaXhvaVl3?oc=5",
+   "quelle": "kalkine.ca",
+   "zeit": "2026-12-18T16:11:00Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "amd",
+    "intel",
+    "tsmc"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Ein Ausblick-Artikel nennt Halbleiterwerte, die eine Erholungsrally anführen, darunter TSMC und den Konkurrenten AMD. Nvidia wird nicht direkt genannt.",
+   "wirkung": "Eine breitere Halbleiter-Erholung kann auch Nvidia mitziehen, der Effekt ist aber indirekt und unsicher. AMD als Konkurrent steigt zugleich, was als leicht gegenläufig gewertet werden kann.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T12:20:51Z",
+   "reaktion": {
+    "start": 137.53,
+    "1h": 1.4,
+    "seit": 2.68
+   }
+  },
+  {
    "key": "923682fa7e2db4:NVDA",
    "ticker": "NVDA",
    "titel": "SanDisk-Optionen bleiben günstig, Aktie hinkt Nvidia hinterher nach Micron-Warnung: Options-Stimmung",
@@ -21803,7 +21939,8 @@
    "reaktion": {
     "start": 102.3,
     "1h": 3.84,
-    "seit": 3.78
+    "seit": 3.78,
+    "1d": null
    }
   },
   {
@@ -21836,7 +21973,8 @@
    "reaktion": {
     "start": 33.05,
     "seit": 11.1,
-    "1h": 2.21
+    "1h": 2.21,
+    "1d": null
    }
   },
   {
@@ -21870,7 +22008,8 @@
    "reaktion": {
     "start": 102.34,
     "seit": 3.74,
-    "1h": 1.9
+    "1h": 1.9,
+    "1d": null
    }
   },
   {
@@ -21902,7 +22041,8 @@
    "reaktion": {
     "start": 328.73,
     "seit": 2.75,
-    "1h": 0.32
+    "1h": 0.32,
+    "1d": null
    }
   },
   {
@@ -21935,7 +22075,8 @@
    "reaktion": {
     "start": 137.77,
     "seit": 2.5,
-    "1h": -1.28
+    "1h": -1.28,
+    "1d": null
    }
   },
   {
@@ -41832,6 +41973,75 @@
    }
   },
   {
+   "key": "ed6a4c885b225e:AAPL",
+   "ticker": "AAPL",
+   "titel": "TSMCs Werk in Texas geht von der Planung in konkrete Bestellungen über",
+   "titel_original": "TSMC's Texas Fab Moves From Paperwork to Purchase Orders",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPbWNsdThoSWl4RHAtQVptdWV0Q2pFWUctUkRlOUp5RXdEMnpYMkI3cndOLW5PVGVTcTVybEVGd0YyX1BLSlVtajVpYnBEUUtSbnlRc0pQVXBCZTY3MG9fb25kZjNrbE5EUGtwaTZqYlVPaFZYSXBUR2N5ajdXTjdnYmVEMm13QWVUaXJ6dXlRaHZpdmlFcC1ZNUtKMHl1dEs3QmY5SF9FZHVTVnNzOHJjbWM3STc4LVZKQUtRX2R4VGdHM2JQWjBV?oc=5",
+   "quelle": "AD HOC NEWS",
+   "zeit": "2026-12-17T18:43:18Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "iphone",
+    "mac",
+    "tsmc"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "TSMCs Chipfabrik in Texas nimmt Form an, es wurden offenbar konkrete Bestellungen für Anlagen oder Material platziert. Das deutet auf den Fortschritt eines Projekts hin, das die US-Chipfertigung stärken soll.",
+   "wirkung": "Für Apple ist das positiv zu werten, weil ein wachsender US-Fertigungsstandort von TSMC die Abhängigkeit von Taiwan verringern und die Lieferkette gegen Handelsstreit absichern kann, der Effekt dürfte aber erst über Jahre spürbar werden. Die Meldung ist eher bestätigend als überraschend und dürfte kaum kursbewegend sein.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T12:20:41Z",
+   "reaktion": {
+    "start": 328.83,
+    "1h": 0.01,
+    "1d": 2.72,
+    "seit": 2.72
+   }
+  },
+  {
+   "key": "ed6a4c885b225e:NVDA",
+   "ticker": "NVDA",
+   "titel": "Das Texas-Werk von TSMC geht von Papierplänen zu echten Bestellungen über",
+   "titel_original": "TSMC's Texas Fab Moves From Paperwork to Purchase Orders",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPbWNsdThoSWl4RHAtQVptdWV0Q2pFWUctUkRlOUp5RXdEMnpYMkI3cndOLW5PVGVTcTVybEVGd0YyX1BLSlVtajVpYnBEUUtSbnlRc0pQVXBCZTY3MG9fb25kZjNrbE5EUGtwaTZqYlVPaFZYSXBUR2N5ajdXTjdnYmVEMm13QWVUaXJ6dXlRaHZpdmlFcC1ZNUtKMHl1dEs3QmY5SF9FZHVTVnNzOHJjbWM3STc4LVZKQUtRX2R4VGdHM2JQWjBV?oc=5",
+   "quelle": "AD HOC NEWS",
+   "zeit": "2026-12-17T18:43:18Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "nvidia-datacenter",
+    "tsmc"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "TSMC gibt Aufträge für die Anlage in Texas heraus, die Planung wird also konkreter. Das US-Werk soll die Abhängigkeit von Taiwan verringern.",
+   "wirkung": "Ein fertiges US-Werk von TSMC stärkt die Versorgungssicherheit für Nvidia-GPUs, was positiv ist. Die Wirkung auf den Nvidia-Kurs ist aber mittelbar und zeitlich weit entfernt.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T12:20:51Z",
+   "reaktion": {
+    "start": 137.271,
+    "1h": 0.72,
+    "1d": 1.41,
+    "seit": 2.88
+   }
+  },
+  {
    "key": "6740596ab3e659:NVDA",
    "ticker": "NVDA",
    "titel": "Marktgerüchte: Alibaba, ByteDance, Tencent wollen Speicherchip-Bestellungen bei Samsung und SK Hynix kürzen",
@@ -47443,6 +47653,76 @@
     "1h": 0.32,
     "seit": 4.22,
     "1d": 1.85
+   }
+  },
+  {
+   "key": "d89277b7ff4f80:AAPL",
+   "ticker": "AAPL",
+   "titel": "TSMCs Umsatzsprung im November bereitet den Boden für eine Abrechnung im Januar, während das Werk in Texas Gestalt annimmt",
+   "titel_original": "TSMC's November Surge Sets Up a January Reckoning as Texas Fab Takes Shape",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQM1JPSmUzSkJMVi14SFdMUHFva2QtcDQ3NEJWZjAtd2UwdUhqZHkxYXB6azVzZWZOQURJZTZLeWI2WU5sOUxBVnRRZkVaMjNTc3Zxa2hiSEpUUnkxVmZoYzQ5bTN4VzUwYUZ6dkRpNS13OXF1TWNscDhVMjk2RklGN2d0R2lZcWpvWWRrd2tiOGN2SC1EMzFZYjBsc2R4WFQ5Sk53UE1aUmlhV0k1b2RsTm9PcHI4RDd0RmZzeDg5ektpM2kxNnQyZkNzbjljMHY4LTB1QW1vZXVzdmoxTWhR?oc=5",
+   "quelle": "AD HOC NEWS",
+   "zeit": "2026-12-17T16:23:19Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "iphone",
+    "mac",
+    "tsmc"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Zahlen",
+   "zusammenfassung": "TSMC hatte im November einen starken Monatsumsatz, der im Januar mit den Quartalszahlen überprüft wird. Parallel schreitet der Bau des Werks in Texas voran.",
+   "wirkung": "Starke TSMC-Umsätze sprechen für eine gut ausgelastete Fertigung der Apple-Chips und damit für stabile Lieferungen. Ob das im Apple-Kurs ankommt, hängt davon ab, ob die Januar-Zahlen die Erwartungen übertreffen; der Effekt auf Apple bleibt indirekt und mäßig.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -1.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T12:20:41Z",
+   "reaktion": {
+    "start": 327.83,
+    "1h": 0.39,
+    "1d": 3.18,
+    "seit": 3.03
+   }
+  },
+  {
+   "key": "d89277b7ff4f80:NVDA",
+   "ticker": "NVDA",
+   "titel": "TSMCs Novemberanstieg bereitet eine Januar-Abrechnung vor, während das Texas-Werk Gestalt annimmt",
+   "titel_original": "TSMC's November Surge Sets Up a January Reckoning as Texas Fab Takes Shape",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQM1JPSmUzSkJMVi14SFdMUHFva2QtcDQ3NEJWZjAtd2UwdUhqZHkxYXB6azVzZWZOQURJZTZLeWI2WU5sOUxBVnRRZkVaMjNTc3Zxa2hiSEpUUnkxVmZoYzQ5bTN4VzUwYUZ6dkRpNS13OXF1TWNscDhVMjk2RklGN2d0R2lZcWpvWWRrd2tiOGN2SC1EMzFZYjBsc2R4WFQ5Sk53UE1aUmlhV0k1b2RsTm9PcHI4RDd0RmZzeDg5ektpM2kxNnQyZkNzbjljMHY4LTB1QW1vZXVzdmoxTWhR?oc=5",
+   "quelle": "AD HOC NEWS",
+   "zeit": "2026-12-17T16:23:19Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "ki-boom",
+    "nvidia-datacenter",
+    "tsmc"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Zahlen",
+   "zusammenfassung": "TSMC verzeichnete im November starke Umsätze; die Januar-Zahlen werden als nächster Prüfstein gesehen. Parallel nimmt das Werk in Texas Gestalt an.",
+   "wirkung": "Starke Fertigungsumsätze bei TSMC deuten auf eine hohe Nachfrage nach KI-Chips hin, was auch Nvidia als größten Kunden positiv berührt. Die Januar-Zahlen sind unsicher und könnten die Erwartung korrigieren.",
+   "sicherheit": 0.55,
+   "erwartung": [
+    0.0,
+    2.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T12:20:51Z",
+   "reaktion": {
+    "start": 135.5014,
+    "1h": 0.32,
+    "1d": 1.75,
+    "seit": 4.22
    }
   },
   {
