@@ -1,6 +1,68 @@
 {
- "stand": "2026-12-19T00:51:22Z",
+ "stand": "2026-12-19T01:06:31Z",
  "meldungen": [
+  {
+   "key": "014d8393134561:NBIS",
+   "ticker": "NBIS",
+   "titel": "Form 4 CoreWeave, Inc.: Insider-Meldung von Magnetar Financial LLC (Stichtag 18. Dez.)",
+   "titel_original": "Form 4 CoreWeave, Inc. For: Dec 18 Filed by: Magnetar Financial LLC",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQY0E3bHBCcmpIaGIzM1EtTkl5bk16T28yTWlZV19JMWQ3ZS1BTmVJTUVkMG1ncGUyZ2lqdW1BcUVDV3R3M3RlTnlnTGZKaS12SmpGT3pnQ0ZIT3FCcF9pLW9aNWxpLU9hQzhnS3JGM2NKejB3MDVoVkdVZTNyNUZpRWpiOTl4cnUxa2tuRWpfZkY1MUdrRElFZmgwU29OWkZDWkRiZTdIOUtvN2FyNkRzT1B6UnFhLUpIX2Q3M2NQal9ZVmU5MHFRTA?oc=5",
+   "quelle": "StreetInsider",
+   "zeit": "2026-12-19T00:50:41Z",
+   "via": "coreweave",
+   "via_name": "CoreWeave",
+   "knoten": [
+    "coreweave"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Kapital",
+   "zusammenfassung": "Magnetar Financial meldet eine Transaktion in CoreWeave-Aktien zum 18. Dezember. Form-4-Meldungen sind Routinepflichten bei Insidern und enthalten keine neuen Unternehmensinformationen.",
+   "wirkung": "Für Nebius ist die Meldung praktisch ohne Bedeutung, da sie nur einen Konkurrenten betrifft. Ein Verkauf großer Positionen könnte die Stimmung im KI-Cloud-Sektor kurz belasten, die Aussagekraft ist aber gering.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T01:03:59Z",
+   "reaktion": {
+    "start": 106.17,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "265ac866772eba:NVDA",
+   "ticker": "NVDA",
+   "titel": "Nvidia-Aktie: Die Erholung ist ein steiniger Weg",
+   "titel_original": "Nvidia Stock’s Recovery Is an Uphill Battle",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQX3FmZHJHYjd1OVBLNzlFYTJsa2txWHFjclNKMld2NXlWRHV5LVRydG9waWx4TDFaczh2QzRiTDE5cEJnX29XODhoRGdrWnYzLWJybEVXLWFFSnpqUzlWSVNFd1FNNl85bkVHN3NBeW96dUoyYUo2QWF3SElWZnM2QWVsMA?oc=5",
+   "quelle": "Barron's",
+   "zeit": "2026-12-19T00:49:00Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "nvidia-datacenter"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Barron's beschreibt, dass sich die Nvidia-Aktie nur mühsam erholt. Die Meldung deutet auf anhaltende Schwäche oder Zweifel am Kursaufschwung hin.",
+   "wirkung": "Eine skeptische Einschätzung kann Anleger verunsichern und kurzfristig auf den Kurs drücken. Ob die Aussage neu ist oder bereits eingepreist, lässt sich aus dem Titel nicht sicher ableiten.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -2.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T01:03:53Z",
+   "reaktion": {
+    "start": 141.22,
+    "seit": 0.0
+   }
+  },
   {
    "key": "bba54290024c48:AAPL",
    "ticker": "AAPL",
@@ -195,7 +257,8 @@
    "gefunden": "2026-12-19T00:04:14Z",
    "reaktion": {
     "start": 13.21,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -226,7 +289,8 @@
    "gefunden": "2026-12-19T00:04:03Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -259,7 +323,8 @@
    "gefunden": "2026-12-19T00:34:07Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -389,6 +454,38 @@
    "gefunden": "2026-12-19T00:34:31Z",
    "reaktion": {
     "start": 35.11,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "a05a7f0bd9ca36:NVDA",
+   "ticker": "NVDA",
+   "titel": "Nvidia-Aktie: Der Brief an Booker",
+   "titel_original": "Nvidia Aktie: Der Brief an Booker",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9kVVNPa09oZUdGSktWNVhsYTFwV3VucGVCdXFhQW9IZ0ZyQjZfSW9CZWdoREtDQ09KNmtDanR0cjRBd2dKd0M2QzdvTEkwV3NpSGNmNmJkSTBJRVViOFpGY1FZTW9JNUh5QTNDREYzTkQ?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-18T23:31:00Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "nvidia-datacenter"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "AktienCheck.de befasst sich mit einem Brief an Booker im Zusammenhang mit der Nvidia-Aktie. Der Inhalt ist aus dem Titel nicht erkennbar.",
+   "wirkung": "Ohne klaren Inhalt ist keine belastbare Kursrelevanz ableitbar. Vermutlich handelt es sich um Meinungsbeitrag ohne neue Fakten.",
+   "sicherheit": 0.4,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T01:03:53Z",
+   "reaktion": {
+    "start": 141.22,
     "1h": null,
     "seit": 0.0
    }
@@ -721,6 +818,72 @@
     "start": 10.42,
     "seit": 0.0,
     "1h": null
+   }
+  },
+  {
+   "key": "7537c27fb66e65:NVDA",
+   "ticker": "NVDA",
+   "titel": "Microsoft und Amazon beschleunigen wegen KI-Bedrohungen den Umstieg auf post-quantensichere Verschlüsselung",
+   "titel_original": "Microsoft and Amazon Will Accelerate the Transition to Post-Quantum Encryption Due to AI Threats",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUHZRY1VaTXBzWlBSOTBJYXRnSUxKZ1JCeTU4UURzMDd1SFB5U1VjTFBxY1J6TElHa2V2VzE3NnR1NmVLbTZ2Q1JOMUh4Y0tEYXIxTm00aDlrR2thcGNjWnIySkNLLXpRbFRCTHMtZ01XaTJmRUZFVjB2eEVPUlVybTFxR3VJNmVfbmhfRUpyXzJMVnZSWFFnZGhtVFdpeVVTZ1F2THBIWGMwdVc1Q05lZ2o4MmluYmVFUWJORHZObDlGcHN0R3RN?oc=5",
+   "quelle": "Oninvest",
+   "zeit": "2026-12-18T22:51:28Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "amazon",
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "langfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "Microsoft und Amazon wollen den Wechsel zu post-quanten-sicherer Verschlüsselung vorantreiben, begründet mit KI-bezogenen Risiken. Es geht um Sicherheitsinfrastruktur, nicht um Hardware-Aufträge.",
+   "wirkung": "Für Nvidia ergibt sich daraus kein direkter Auftrags- oder Umsatzeffekt. Mittelbar könnte die Kundenbasis Microsoft und Amazon mit Sicherheitsthemen beschäftigt sein, was aber keine messbare Kursbewegung erwarten lässt.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T01:03:53Z",
+   "reaktion": {
+    "start": 141.22,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "7537c27fb66e65:NBIS",
+   "ticker": "NBIS",
+   "titel": "Microsoft und Amazon beschleunigen Umstellung auf Post-Quanten-Verschlüsselung wegen KI-Bedrohungen",
+   "titel_original": "Microsoft and Amazon Will Accelerate the Transition to Post-Quantum Encryption Due to AI Threats",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUHZRY1VaTXBzWlBSOTBJYXRnSUxKZ1JCeTU4UURzMDd1SFB5U1VjTFBxY1J6TElHa2V2VzE3NnR1NmVLbTZ2Q1JOMUh4Y0tEYXIxTm00aDlrR2thcGNjWnIySkNLLXpRbFRCTHMtZ01XaTJmRUZFVjB2eEVPUlVybTFxR3VJNmVfbmhfRUpyXzJMVnZSWFFnZGhtVFdpeVVTZ1F2THBIWGMwdVc1Q05lZ2o4MmluYmVFUWJORHZObDlGcHN0R3RN?oc=5",
+   "quelle": "Oninvest",
+   "zeit": "2026-12-18T22:51:28Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "amazon",
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Technologie",
+   "zusammenfassung": "Microsoft und Amazon wollen ihre Verschlüsselung schneller auf quantensichere Verfahren umstellen, da KI die Bedrohungslage verschärft. Es handelt sich um eine Sicherheitsstrategie ohne direkte finanzielle Kennzahlen.",
+   "wirkung": "Für Nebius ergibt sich nur ein indirekter Bezug, weil Microsoft als großer Kunde Sicherheitsanforderungen an Infrastruktur stellt. Ein spürbarer Kurseinfluss ist unwahrscheinlich, eventuell langfristig als Anforderung an Cloud-Anbieter.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T01:03:59Z",
+   "reaktion": {
+    "start": 106.17,
+    "1h": null,
+    "seit": 0.0
    }
   },
   {
@@ -8384,6 +8547,72 @@
    }
   },
   {
+   "key": "17dd29892c319f:IONQ",
+   "ticker": "IONQ",
+   "titel": "Dow steigt um fast 850 Punkte durch Kursgewinne bei Cisco und IBM",
+   "titel_original": "Dow Up Nearly 850 Points On Gains For Shares Of Cisco, IBM",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRk9CUUpmRnlnQnZxOWRqdG5hSXozM3dzMGtjbHdwaGtnbnotQ2ZFQzFiTjZNcFA3NUcwNkhaN3JaY3FScGtPc3Z2LVZWLXJVY1BQSEVvbzdRYzJRUFJCVUhFa01vRW1ra0NWNElUb3VfMk1lTDNMVXlpZ2pUajVjamFQYVFjRzRzMEl0SU5SNy1LQ1dMaFE?oc=5",
+   "quelle": "Moomoo",
+   "zeit": "2026-12-18T16:47:00Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm",
+    "quanten-thema"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Der Dow Jones legt deutlich zu, getragen von Kursgewinnen der Aktien von Cisco und IBM.",
+   "wirkung": "Die Meldung betrifft IBM als Konkurrenten indirekt über die allgemeine Marktstimmung. Ein stärkerer Gesamtmarkt kann Technologiewerte wie IonQ leicht mitziehen, der direkte Einfluss ist aber gering und unsicher.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T01:04:02Z",
+   "reaktion": {
+    "start": 35.47,
+    "1h": 2.28,
+    "seit": 3.52
+   }
+  },
+  {
+   "key": "17dd29892c319f:QBTS",
+   "ticker": "QBTS",
+   "titel": "Dow steigt um fast 850 Punkte durch Kursgewinne bei Cisco und IBM",
+   "titel_original": "Dow Up Nearly 850 Points On Gains For Shares Of Cisco, IBM",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRk9CUUpmRnlnQnZxOWRqdG5hSXozM3dzMGtjbHdwaGtnbnotQ2ZFQzFiTjZNcFA3NUcwNkhaN3JaY3FScGtPc3Z2LVZWLXJVY1BQSEVvbzdRYzJRUFJCVUhFa01vRW1ra0NWNElUb3VfMk1lTDNMVXlpZ2pUajVjamFQYVFjRzRzMEl0SU5SNy1LQ1dMaFE?oc=5",
+   "quelle": "Moomoo",
+   "zeit": "2026-12-18T16:47:00Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm",
+    "quanten-thema"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Der Dow Jones legt deutlich zu, getragen von Kursgewinnen der Technologiewerte Cisco und IBM. Die Meldung beschreibt eine breite Marktstimmung und keine firmenspezifische Nachricht zu D-Wave.",
+   "wirkung": "Ein allgemein freundlicher Technologiemarkt kann auch Quantenwerte wie D-Wave mitziehen, da IBM als Konkurrent im Quantencomputing gilt. Der Effekt ist aber indirekt und dürfte kurzlebig sein, zumal die Meldung keine Aussage zu Quantencomputing enthält.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T01:04:06Z",
+   "reaktion": {
+    "start": 10.045,
+    "1h": 1.0,
+    "seit": 3.73
+   }
+  },
+  {
    "key": "748eae251fb97b:NBIS",
    "ticker": "NBIS",
    "titel": "Microsoft beobachtet, wie Metas KI-Agenten browsen und einkaufen",
@@ -8449,6 +8678,72 @@
     "start": 137.8733,
     "1h": 0.63,
     "seit": 2.43
+   }
+  },
+  {
+   "key": "3dad9635dd2179:NVDA",
+   "ticker": "NVDA",
+   "titel": "Microsoft wird wegen Technologie verklagt, die in KI-Verarbeitungschips genutzt wird",
+   "titel_original": "Microsoft é processada por tecnologia usada em chips de processamento de IA",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1EQWxkamNhSjktWkE0VkFna1hMUG40TkkydUdJNFp6SUs3SGdSc1hRZ0FoNHVQY3lfZFZ4dWVxZjhwWUhkdXpKY3N2WkVwSmdfRVZtVGJuRG9KMnhJNmFTektEbUhuSXA4dkEtSlV2TWYyanExUUxr?oc=5",
+   "quelle": "TradingView",
+   "zeit": "2026-12-18T16:30:12Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft",
+    "nvidia-datacenter"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Recht",
+   "zusammenfassung": "Microsoft ist laut TradingView verklagt worden wegen einer Technologie, die in KI-Chips eingesetzt wird. Details zu Klägern, Umfang und Schadenshöhe fehlen in der Meldung.",
+   "wirkung": "Ein Rechtsstreit um KI-Chip-Technologie könnte Investitionen und Zeitpläne im KI-Bereich belasten, falls er eskaliert. Da Microsoft ein sehr großer GPU-Käufer ist, wäre der Effekt auf Nvidia indirekt und vorerst schwer abschätzbar.",
+   "sicherheit": 0.4,
+   "erwartung": [
+    -1.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T01:03:53Z",
+   "reaktion": {
+    "start": 137.8733,
+    "1h": 0.63,
+    "seit": 2.43
+   }
+  },
+  {
+   "key": "3dad9635dd2179:NBIS",
+   "ticker": "NBIS",
+   "titel": "Microsoft wird wegen Technologie in KI-Chips verklagt",
+   "titel_original": "Microsoft é processada por tecnologia usada em chips de processamento de IA",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1EQWxkamNhSjktWkE0VkFna1hMUG40TkkydUdJNFp6SUs3SGdSc1hRZ0FoNHVQY3lfZFZ4dWVxZjhwWUhkdXpKY3N2WkVwSmdfRVZtVGJuRG9KMnhJNmFTektEbUhuSXA4dkEtSlV2TWYyanExUUxr?oc=5",
+   "quelle": "TradingView",
+   "zeit": "2026-12-18T16:30:12Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft",
+    "nebius-cloud"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Recht",
+   "zusammenfassung": "Gegen Microsoft wurde eine Klage eingereicht, die eine Technologie betrifft, die in KI-Verarbeitungschips verwendet wird. Details zu Kläger, Streitwert und Patentumfang liegen nur in der Kurzmeldung vor.",
+   "wirkung": "Für Nebius wäre relevant, falls die Klage Hardware-Lieferketten oder Chip-Designs betrifft, von denen auch GPU-Anbieter wie NVDA abhängen. Da Microsoft ein wichtiger Kunde ist, könnte ein Rechtsstreit Investitionspläne verzögern, die Auswirkung ist aber derzeit schwer abzuschätzen.",
+   "sicherheit": 0.4,
+   "erwartung": [
+    -1.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T01:03:59Z",
+   "reaktion": {
+    "start": 105.275,
+    "1h": 0.13,
+    "seit": 0.85
    }
   },
   {
@@ -25482,7 +25777,8 @@
    "reaktion": {
     "start": 137.77,
     "seit": 2.5,
-    "1h": -1.28
+    "1h": -1.28,
+    "1d": null
    }
   },
   {
@@ -25517,7 +25813,8 @@
    "reaktion": {
     "start": 328.73,
     "seit": 2.75,
-    "1h": 0.32
+    "1h": 0.32,
+    "1d": null
    }
   },
   {
@@ -25550,7 +25847,8 @@
    "reaktion": {
     "start": 137.77,
     "seit": 2.5,
-    "1h": -1.28
+    "1h": -1.28,
+    "1d": null
    }
   },
   {
@@ -25585,7 +25883,8 @@
    "reaktion": {
     "start": 137.949,
     "1h": -1.17,
-    "seit": 2.37
+    "seit": 2.37,
+    "1d": null
    }
   },
   {
@@ -25617,7 +25916,8 @@
    "reaktion": {
     "start": 33.05,
     "1h": 2.21,
-    "seit": 11.1
+    "seit": 11.1,
+    "1d": null
    }
   },
   {
@@ -25650,7 +25950,8 @@
    "reaktion": {
     "start": 9.32,
     "1h": 2.84,
-    "seit": 11.8
+    "seit": 11.8,
+    "1d": null
    }
   },
   {
@@ -25682,7 +25983,8 @@
    "reaktion": {
     "start": 11.25,
     "1h": 2.84,
-    "seit": 17.42
+    "seit": 17.42,
+    "1d": null
    }
   },
   {
@@ -25715,7 +26017,8 @@
    "reaktion": {
     "start": 137.77,
     "1h": -1.28,
-    "seit": 2.5
+    "seit": 2.5,
+    "1d": null
    }
   },
   {
@@ -25748,7 +26051,8 @@
    "reaktion": {
     "start": 137.77,
     "1h": -1.28,
-    "seit": 2.5
+    "seit": 2.5,
+    "1d": null
    }
   },
   {
@@ -25782,7 +26086,8 @@
    "reaktion": {
     "start": 137.77,
     "seit": 2.5,
-    "1h": -1.28
+    "1h": -1.28,
+    "1d": null
    }
   },
   {
