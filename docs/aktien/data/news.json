@@ -1,6 +1,37 @@
 {
- "stand": "2026-12-19T18:58:03Z",
+ "stand": "2026-12-19T19:09:11Z",
  "meldungen": [
+  {
+   "key": "317308391e7c85:NBIS",
+   "ticker": "NBIS",
+   "titel": "Nebius Aktie: Hat die Baird-Abstufung weggesteckt",
+   "titel_original": "Nebius Aktie: Hat die Baird-Abstufung weggesteckt",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQk54dUNKUEtUTHd2aFZDajMzM3llTDJrOF9IU210TXkxSC1xWkp5MlZjeVE4RDNWMGMyd0ttdnFXOTRLUng2d3Noclo3REFSQjB6a0xyT2x1LXVReHVfWlFYd21nYXlUd2VBSVc0MWJzbWIwaGJsV09iTDNSOENuN0E4N1dkdDBUZEhwMFAzSXVFWU9BTWMzYUZGUnpUYTFzTkE?oc=5",
+   "quelle": "Börse Express",
+   "zeit": "2026-12-19T18:53:08Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "nebius-cloud"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Eine Analystenabstufung der Aktie durch Baird wird im Artikel thematisiert, und es wird gefragt, ob der Markt sie bereits verdaut hat. Der Text ist knapp und nennt keine Details zur Begründung.",
+   "wirkung": "Abstufungen wirken oft kurzfristig belastend auf den Kurs, besonders wenn das Kursziel gesenkt wurde. Ob der Effekt schon eingepreist ist, lässt sich aus der Meldung nicht erkennen, weshalb die Unsicherheit hoch ist.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -3.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T19:06:49Z",
+   "reaktion": {
+    "start": 106.17,
+    "seit": 0.0
+   }
+  },
   {
    "key": "c729fa912b666e:QBTS",
    "ticker": "QBTS",
@@ -258,7 +289,8 @@
    "gefunden": "2026-12-19T18:21:56Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -289,7 +321,8 @@
    "gefunden": "2026-12-19T18:21:56Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -5727,6 +5760,38 @@
    "gefunden": "2026-12-19T09:35:17Z",
    "reaktion": {
     "start": 337.76,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "372c6d731b819c:NBIS",
+   "ticker": "NBIS",
+   "titel": "Coreweave Inc.: Kaufempfehlung von mixitrader (19. Dezember 2026)",
+   "titel_original": "Coreweave Inc.: Buy by mixitrader (Dec 19, 2026)",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbVNfWG9MWjZTNDA3ZUdURlN3QVVrS0J6TnkwZ1MtWS03Q1I3WW95Vm5LLVhlMnNwcG9uU2hHSmM5dVI2ZHJmZUhWREtOUlp6bFc4QXdzTkhaQTBIb3NsSERxeTVDUm5wVHV6RG9LY1ZOZlNZZG9BUl9fR19VcW44c1dXbw?oc=5",
+   "quelle": "www.sharewise.com",
+   "zeit": "2026-12-19T07:14:40Z",
+   "via": "coreweave",
+   "via_name": "CoreWeave",
+   "knoten": [
+    "coreweave"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Ein Kaufsignal für den Konkurrenten CoreWeave wird von mixitrader auf sharewise.com veröffentlicht. Es handelt sich um eine Einzelmeinung eines Trading-Portals ohne neue Fakten.",
+   "wirkung": "Für Nebius ist die Meldung nur indirekt relevant, da CoreWeave als Konkurrent im selben Sektor gilt. Eine positive Stimmung bei CoreWeave kann den Sektor leicht stützen, hat aber vermutlich kaum Einfluss auf den Nebius-Kurs.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T19:06:49Z",
+   "reaktion": {
+    "start": 106.17,
     "1h": null,
     "seit": 0.0
    }
@@ -13614,7 +13679,8 @@
    "reaktion": {
     "start": 337.655,
     "seit": 0.03,
-    "1h": -0.01
+    "1h": -0.01,
+    "1d": null
    }
   },
   {
@@ -13646,7 +13712,8 @@
    "reaktion": {
     "start": 138.78,
     "1h": 0.99,
-    "seit": 1.76
+    "seit": 1.76,
+    "1d": null
    }
   },
   {
@@ -13676,7 +13743,8 @@
    "reaktion": {
     "start": 337.655,
     "seit": 0.03,
-    "1h": -0.01
+    "1h": -0.01,
+    "1d": null
    }
   },
   {
@@ -13709,7 +13777,8 @@
    "reaktion": {
     "start": 337.655,
     "1h": -0.16,
-    "seit": 0.03
+    "seit": 0.03,
+    "1d": null
    }
   },
   {
@@ -13743,7 +13812,8 @@
    "reaktion": {
     "start": 105.24,
     "1h": 0.29,
-    "seit": 0.88
+    "seit": 0.88,
+    "1d": null
    }
   },
   {
@@ -13776,7 +13846,8 @@
    "reaktion": {
     "start": 138.78,
     "seit": 1.76,
-    "1h": 0.97
+    "1h": 0.97,
+    "1d": null
    }
   },
   {
@@ -13810,7 +13881,8 @@
    "reaktion": {
     "start": 337.655,
     "seit": 0.03,
-    "1h": 0.07
+    "1h": 0.07,
+    "1d": null
    }
   },
   {
@@ -13842,7 +13914,8 @@
    "reaktion": {
     "start": 138.78,
     "seit": 1.76,
-    "1h": 0.99
+    "1h": 0.99,
+    "1d": null
    }
   },
   {
@@ -13874,7 +13947,8 @@
    "reaktion": {
     "start": 105.24,
     "seit": 0.88,
-    "1h": 0.35
+    "1h": 0.35,
+    "1d": null
    }
   },
   {
@@ -13907,7 +13981,8 @@
    "reaktion": {
     "start": 138.78,
     "seit": 1.76,
-    "1h": 0.99
+    "1h": 0.99,
+    "1d": null
    }
   },
   {
@@ -13940,7 +14015,8 @@
    "reaktion": {
     "start": 105.24,
     "seit": 0.88,
-    "1h": 0.35
+    "1h": 0.35,
+    "1d": null
    }
   },
   {
@@ -13973,7 +14049,8 @@
    "reaktion": {
     "start": 138.78,
     "seit": 1.76,
-    "1h": 0.99
+    "1h": 0.99,
+    "1d": null
    }
   },
   {
@@ -14006,7 +14083,8 @@
    "reaktion": {
     "start": 105.24,
     "seit": 0.88,
-    "1h": 0.35
+    "1h": 0.35,
+    "1d": null
    }
   },
   {
@@ -14038,7 +14116,8 @@
    "reaktion": {
     "start": 138.78,
     "1h": 0.97,
-    "seit": 1.76
+    "seit": 1.76,
+    "1d": null
    }
   },
   {
@@ -38852,6 +38931,40 @@
     "1h": 2.84,
     "seit": 17.42,
     "1d": null
+   }
+  },
+  {
+   "key": "6e2831e17c4aac:NBIS",
+   "ticker": "NBIS",
+   "titel": "CoreWeave verbindet fünf KI-Anwendungsstufen über Forge",
+   "titel_original": "CoreWeave Links Five AI Application Stages Through Forge",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1XzgyNGI2b3JPcHN5Y2dnOVlHc0lqTFdfQlFXOEI2Rk9XMWtrQzRjOG5CT1QtalJjREUxWHJLLTJoYTNqQmJWM0lTSHdpa29fT3dTRW5IWGRqLTg?oc=5",
+   "quelle": "www.tokenpost.com",
+   "zeit": "2026-12-17T23:39:55Z",
+   "via": "coreweave",
+   "via_name": "CoreWeave",
+   "knoten": [
+    "coreweave",
+    "nebius-cloud"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "CoreWeave stellt laut Bericht über seine Plattform Forge fünf Stufen von KI-Anwendungen zusammen. Die Meldung beschreibt ein Produkt- oder Plattformangebot des Konkurrenten ohne Zahlen.",
+   "wirkung": "Ein stärkeres Software-Ökosystem bei CoreWeave kann den Wettbewerb um KI-Kunden verschärfen, was Nebius indirekt betrifft. Der Effekt dürfte im Vergleich zu Kundenverträgen gering und schwer abzuschätzen sein.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T19:06:49Z",
+   "reaktion": {
+    "start": 102.3,
+    "1h": 3.84,
+    "1d": null,
+    "seit": 3.78
    }
   },
   {
