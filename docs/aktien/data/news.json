@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-19T13:38:46Z",
+ "stand": "2026-12-19T13:53:42Z",
  "meldungen": [
   {
    "key": "74ddb742ecf903:IONQ",
@@ -417,7 +417,8 @@
    "gefunden": "2026-12-19T13:05:53Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -450,7 +451,8 @@
    "gefunden": "2026-12-19T13:20:54Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -482,7 +484,8 @@
    "gefunden": "2026-12-19T12:50:53Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -514,7 +517,8 @@
    "gefunden": "2026-12-19T12:50:59Z",
    "reaktion": {
     "start": 106.17,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -715,6 +719,39 @@
     "start": 13.21,
     "seit": 0.0,
     "1h": null
+   }
+  },
+  {
+   "key": "7e93fbfcd0ab41:NVDA",
+   "ticker": "NVDA",
+   "titel": "Microsoft verschiebt seine Post-Quanten-Sicherheitsfrist auf 2027 vor",
+   "titel_original": "Microsoft Pulls Its Post-Quantum Security Deadline Forward to 2027",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPOEJ6RXVIYmFMNmpnNzFXaERYVEFrS0RlQWRMSW5wUU1mbnBDUEVsVFhEZHh2MVVPbkJYWDdDbnFkaWNFWDZjREJZVEg4UUktMTBYekI2YTZYYkJCdjhrbjZkT0ZlX2lST3BVTEV5RllEOXpyVXBjM2JHcVJoUkRQOU00WkVweW9WU25xa3lNT2drd0FqLU5VMg?oc=5",
+   "quelle": "Arageek",
+   "zeit": "2026-12-19T12:06:36Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft",
+    "nvidia-datacenter"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Recht",
+   "zusammenfassung": "Microsoft hat den Zeitplan für die Umstellung auf post-quantensichere Verschlüsselung vorgezogen und will dies bis 2027 abschließen. Die Meldung betrifft Sicherheitsarchitektur und Cloud-Kunden, nicht direkt Nvidia-Produkte.",
+   "wirkung": "Für Nvidia ergibt sich daraus kaum ein direkter Kurseffekt. Mittelbar könnte mehr Sicherheitsinvestition bei Microsoft Hardware-Erneuerungen anstoßen, was aber spekulativ und kaum messbar ist.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T13:51:18Z",
+   "reaktion": {
+    "start": 141.22,
+    "1h": null,
+    "seit": 0.0
    }
   },
   {
@@ -20882,7 +20919,8 @@
    "reaktion": {
     "start": 137.77,
     "seit": 2.5,
-    "1h": -1.28
+    "1h": -1.28,
+    "1d": null
    }
   },
   {
@@ -20916,7 +20954,8 @@
    "reaktion": {
     "start": 102.3,
     "1h": 2.26,
-    "seit": 3.78
+    "seit": 3.78,
+    "1d": null
    }
   },
   {
@@ -20950,7 +20989,8 @@
    "reaktion": {
     "start": 102.3,
     "1h": 2.26,
-    "seit": 3.78
+    "seit": 3.78,
+    "1d": null
    }
   },
   {
@@ -20984,7 +21024,8 @@
    "reaktion": {
     "start": 328.73,
     "seit": 2.75,
-    "1h": 0.74
+    "1h": 0.74,
+    "1d": null
    }
   },
   {
@@ -21017,7 +21058,8 @@
    "reaktion": {
     "start": 137.77,
     "seit": 2.5,
-    "1h": -1.28
+    "1h": -1.28,
+    "1d": null
    }
   },
   {
@@ -21051,7 +21093,8 @@
    "reaktion": {
     "start": 102.34,
     "seit": 3.74,
-    "1h": 1.5
+    "1h": 1.5,
+    "1d": null
    }
   },
   {
@@ -21083,7 +21126,8 @@
    "reaktion": {
     "start": 33.05,
     "seit": 11.1,
-    "1h": 4.52
+    "1h": 4.52,
+    "1d": null
    }
   },
   {
@@ -21116,7 +21160,8 @@
    "reaktion": {
     "start": 137.77,
     "seit": 2.5,
-    "1h": -1.28
+    "1h": -1.28,
+    "1d": null
    }
   },
   {
@@ -21150,7 +21195,8 @@
    "reaktion": {
     "start": 137.77,
     "seit": 2.5,
-    "1h": -1.2
+    "1h": -1.2,
+    "1d": null
    }
   },
   {
@@ -21183,7 +21229,8 @@
    "reaktion": {
     "start": 33.05,
     "seit": 11.1,
-    "1h": 5.61
+    "1h": 5.61,
+    "1d": null
    }
   },
   {
@@ -21215,7 +21262,8 @@
    "reaktion": {
     "start": 328.7,
     "1h": 0.42,
-    "seit": 2.76
+    "seit": 2.76,
+    "1d": null
    }
   },
   {
@@ -21250,7 +21298,8 @@
    "reaktion": {
     "start": 328.73,
     "seit": 2.75,
-    "1h": -0.47
+    "1h": -0.47,
+    "1d": null
    }
   },
   {
@@ -52897,6 +52946,75 @@
     "seit": 10.97,
     "1h": -2.02,
     "1d": 8.25
+   }
+  },
+  {
+   "key": "8944b86703b968:AAPL",
+   "ticker": "AAPL",
+   "titel": "Taiwan Semiconductor Manufacturing Aktie News: Taiwan Semiconductor Manufacturing am Nachmittag mit Aufschlag",
+   "titel_original": "Taiwan Semiconductor Manufacturing Aktie News: Taiwan Semiconductor Manufacturing am Nachmittag mit Aufschlag",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVkk3ak5val94SF9UdnJ2QzJLWnZLanZrcm5oUlM1TjRmMDhORHA1dzh2N3RrZ2hHSjFURm1sbTZGRTNMZFBCbnV3NTJySlgzZUVCdFhQNkxORTRWTm1leUJpVElDWFYtNzhuekI0Z1BMM3hfRkVlUE44alNRbkxxaU1aZ3BmRWZhUmpzaTc4amN6Y1RtNm1aM19DTXEwV05SUVNQZ0dLRmEtOGd5bUU2QXJvb2pNdw?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-17T15:09:04Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "iphone",
+    "mac",
+    "tsmc"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Die Aktie des Chipfertigers TSMC notiert am Nachmittag mit Aufschlag. Der Meldung fehlen konkrete Hintergründe.",
+   "wirkung": "TSMC fertigt alle A- und M-Chips von Apple, ein Kursanstieg dort spricht eher für stabile Lieferbeziehungen und Nachfrage. Der Effekt auf die Apple-Aktie dürfte aber gering sein, da die Meldung keine neuen Informationen zu Aufträgen oder Kapazitäten enthält.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    0.5
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T13:51:14Z",
+   "reaktion": {
+    "start": 326.99,
+    "1h": 0.26,
+    "1d": 2.28,
+    "seit": 3.29
+   }
+  },
+  {
+   "key": "8944b86703b968:NVDA",
+   "ticker": "NVDA",
+   "titel": "Taiwan Semiconductor Manufacturing Aktie: TSMC am Nachmittag mit Aufschlag",
+   "titel_original": "Taiwan Semiconductor Manufacturing Aktie News: Taiwan Semiconductor Manufacturing am Nachmittag mit Aufschlag",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVkk3ak5val94SF9UdnJ2QzJLWnZLanZrcm5oUlM1TjRmMDhORHA1dzh2N3RrZ2hHSjFURm1sbTZGRTNMZFBCbnV3NTJySlgzZUVCdFhQNkxORTRWTm1leUJpVElDWFYtNzhuekI0Z1BMM3hfRkVlUE44alNRbkxxaU1aZ3BmRWZhUmpzaTc4amN6Y1RtNm1aM19DTXEwV05SUVNQZ0dLRmEtOGd5bUU2QXJvb2pNdw?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-17T15:09:04Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "nvidia-datacenter",
+    "tsmc"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Die TSMC-Aktie notierte am Nachmittag im Plus. Es handelt sich um eine reine Kursmeldung ohne neue Unternehmensinformationen.",
+   "wirkung": "Da TSMC alle Nvidia-GPUs fertigt, spiegelt der Kursanstieg vermutlich allgemeine Stimmung im Halbleitersektor wider. Eine eigenständige Auswirkung auf Nvidia lässt sich daraus nicht ableiten.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T13:51:18Z",
+   "reaktion": {
+    "start": 133.53,
+    "1h": 1.48,
+    "1d": 2.1,
+    "seit": 5.76
    }
   },
   {
