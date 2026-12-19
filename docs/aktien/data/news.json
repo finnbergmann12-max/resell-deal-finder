@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-19T01:51:34Z",
+ "stand": "2026-12-19T02:06:21Z",
  "meldungen": [
   {
    "key": "643810244d42f6:NVDA",
@@ -124,7 +124,8 @@
    "gefunden": "2026-12-19T01:18:55Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -155,7 +156,8 @@
    "gefunden": "2026-12-19T01:19:04Z",
    "reaktion": {
     "start": 106.17,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -189,7 +191,8 @@
    "gefunden": "2026-12-19T01:18:45Z",
    "reaktion": {
     "start": 337.76,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -221,7 +224,8 @@
    "gefunden": "2026-12-19T01:18:55Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -252,7 +256,8 @@
    "gefunden": "2026-12-19T01:19:04Z",
    "reaktion": {
     "start": 106.17,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -445,6 +450,39 @@
     "start": 106.17,
     "seit": 0.0,
     "1h": null
+   }
+  },
+  {
+   "key": "45c4a8c50e5f72:NBIS",
+   "ticker": "NBIS",
+   "titel": "Cambridgeshire-Behörden mit Dienstausfällen nach Microsoft-Sicherheitsvorfall",
+   "titel_original": "Cambridgeshire councils face service disruptions following Microsoft security incident",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWUwtQk02Vm5TOGJsMjdIUENfLW5zTE9uT2s0S19sU0xZNkNFQnJUdVpkMmVfbXdwM3lKM3ZfSUtUdnM2TE1ObHlPbjJNbGhTSGdtX0NqQVhXYmV6MTB4TURWWUhOTUx6UkdoUlQ2N0h4ODlyTzRTRUc0dTZOZVA1czRMSlQyR3N3bUxVN1Jwcmp6eWxpWENvd2I0TkphOERsbmx3c3FjSDdyLWQ5cWJWLXNEWnhVWE0?oc=5",
+   "quelle": "SC Media",
+   "zeit": "2026-12-19T00:44:36Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft",
+    "nebius-cloud"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Recht",
+   "zusammenfassung": "Mehrere Kommunalverwaltungen in Cambridgeshire melden Dienstunterbrechungen im Zusammenhang mit einem Sicherheitsvorfall bei Microsoft. Der Meldungstext ist sehr knapp, Umfang und Ursache sind nicht erkennbar.",
+   "wirkung": "Für Nebius ist das nur indirekt relevant: Microsoft ist ein wichtiger Kunde mit einem großen Vertrag. Ein Sicherheitsvorfall bei Microsoft könnte Fragen zur Zuverlässigkeit von Cloud-Diensten aufwerfen, aber ein direkter Effekt auf Nebius ist unwahrscheinlich. Die Unsicherheit ist hoch, da die Datenlage dünn ist.",
+   "sicherheit": 0.4,
+   "erwartung": [
+    -0.5,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T02:04:00Z",
+   "reaktion": {
+    "start": 106.17,
+    "1h": null,
+    "seit": 0.0
    }
   },
   {
@@ -26035,7 +26073,8 @@
    "reaktion": {
     "start": 137.77,
     "1h": -1.28,
-    "seit": 2.5
+    "seit": 2.5,
+    "1d": null
    }
   },
   {
@@ -26069,7 +26108,8 @@
    "reaktion": {
     "start": 137.77,
     "seit": 2.5,
-    "1h": -1.28
+    "1h": -1.28,
+    "1d": null
    }
   },
   {
@@ -26101,7 +26141,8 @@
    "reaktion": {
     "start": 9.32,
     "1h": 2.84,
-    "seit": 11.8
+    "seit": 11.8,
+    "1d": null
    }
   },
   {
@@ -59070,6 +59111,41 @@
    }
   },
   {
+   "key": "8bcca184a584bf:NVDA",
+   "ticker": "NVDA",
+   "titel": "Samsung verdreifacht Chip-Investition in Texas auf 133 Mrd. $ im 2-nm-Wettlauf mit TSMC",
+   "titel_original": "Samsung triples Texas chip investment to $133b in 2nm race with TSMC",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9wNndObjRVemlmT3JnOU9GMUlqems2Y1Z3M2ZTYWd5RUFkbkZjSjBVVDU2akp4aDJNcWliLVZRUWR1V3ZqekhzcnR3U252RzB5WG1mWVZrdw?oc=5",
+   "quelle": "The Korea Herald",
+   "zeit": "2026-12-17T05:59:48Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "nvidia-datacenter",
+    "samsung",
+    "tsmc"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Konkurrenz",
+   "zusammenfassung": "Samsung kündigt an, seine Chip-Investitionen in Texas drastisch zu erhöhen, um im Wettbewerb mit TSMC bei 2-nm-Fertigung aufzuholen. Die Meldung betrifft vor allem die Fertigungskapazitäten der Zulieferer.",
+   "wirkung": "Mehr Fertigungskapazität bei Samsung könnte mittelfristig die Abhängigkeit von TSMC verringern und Nvidia mehr Verhandlungsspielraum geben. Gleichzeitig ist die Wirkung auf den Nvidia-Kurs gering, da Samsung als Auftragsfertiger für Nvidia eine untergeordnete Rolle spielt.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -0.5,
+    0.5
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T02:03:56Z",
+   "reaktion": {
+    "start": 123.06,
+    "1h": 8.98,
+    "1d": 10.79,
+    "seit": 14.76
+   }
+  },
+  {
    "key": "5f7a0e5f6a848d:NBIS",
    "ticker": "NBIS",
    "titel": "CoreWeave schließt mehrmilliardenschwere Kreditfazilität mit Investment-Grade-Rating ab",
@@ -59136,6 +59212,40 @@
     "1h": 0.18,
     "seit": 3.43,
     "1d": 0.98
+   }
+  },
+  {
+   "key": "666b92d1700bc5:NVDA",
+   "ticker": "NVDA",
+   "titel": "TSMC investiert 22,6 Mrd. $ in Chipfabrik in Texas",
+   "titel_original": "TSMC will invest $22.6B in Texas chip factory",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1iTHR3NFNwRUhsc2UzNXpINU9DOGo0Q3JwbG5ESHMxRUl4Q0xaODlOenJJUTZCUTFqejAyRzRRekpQMVZQTk53cjY1QXlQbDhyUU1CQVJTT3pJaW1uQWlPcjl2TzhBV29rR0VCVUpTX3dpWFpkNFE?oc=5",
+   "quelle": "GamesBeat",
+   "zeit": "2026-12-17T05:51:07Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "nvidia-datacenter",
+    "tsmc"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Zulieferer",
+   "zusammenfassung": "TSMC plant eine Investition von 22,6 Mrd. $ in eine Chipfabrik in Texas. Die Fabrik soll die Fertigungskapazität in den USA erweitern.",
+   "wirkung": "Da TSMC alle Nvidia-GPUs fertigt, kann zusätzliche Kapazität die Lieferfähigkeit für Nvidia mittelfristig verbessern und Engpässe mindern. Der Effekt ist langfristig und der Kurs dürfte die Nachricht bereits weitgehend kennen.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T02:03:56Z",
+   "reaktion": {
+    "start": 123.06,
+    "1h": 8.98,
+    "1d": 10.79,
+    "seit": 14.76
    }
   },
   {
@@ -59210,6 +59320,43 @@
    }
   },
   {
+   "key": "8147aaba048e1e:NVDA",
+   "ticker": "NVDA",
+   "titel": "TSMC-Aktie steigt 5 % nach Trump-Xi-Chipgesprächen und 22,6-Mrd.-$-Werk in Texas",
+   "titel_original": "Taiwan Semiconductor Soars 5% on Trump-Xi Chip Talks, $22.6 Billion Texas Plant: CEO Cites “Immense Market Demand”",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPLWVQWl9EdGtlOTNVaERJMTA1X1N4dW9neXBGWnJ3Z3V2bGphYnJwSXJwNTVFS29FLWszTG5lSTlBV3VaaVlTaGE5UWRsRk5NUVF1OS1kR3g3ejk3enVNU2tRMWV5VXJuQmRrV2FvSTlsclFxcU9IQ1hlQXR6N3BlOEJhUXN3a0RGQTNBZ2pWNVZGMU1ENWxUOVZjMDFKWUJteERiLVlPTF9BbHV1X3NScHlTVWNPdngwVWpqeUJ4MVdHby02TDNjQVF0VWdUQmw4eHpB?oc=5",
+   "quelle": "TIKR.com",
+   "zeit": "2026-12-17T05:38:12Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "china",
+    "exportverbot",
+    "ki-boom",
+    "nvidia-datacenter",
+    "tsmc"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Politik",
+   "zusammenfassung": "Die TSMC-Aktie legte deutlich zu, nachdem über Chipgespräche zwischen Trump und Xi berichtet wurde und das Texas-Werk angekündigt wurde. Der CEO verweist auf eine starke Marktnachfrage.",
+   "wirkung": "Mögliche Entspannung bei den Chip-Exportregeln mit China wäre für Nvidia positiv, da China ein wichtiger Markt ist. Die Nachfrage-Aussage von TSMC stützt die KI-Thematik, doch der Kurs könnte bei fehlenden konkreten Ergebnissen der Gespräche schnell zurückkommen.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    2.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T02:03:56Z",
+   "reaktion": {
+    "start": 123.06,
+    "1h": 8.98,
+    "1d": 10.79,
+    "seit": 14.76
+   }
+  },
+  {
    "key": "b87a6c6df4250e:AAPL",
    "ticker": "AAPL",
    "titel": "Gouverneur Abbott will mit TSMCs 22-Milliarden-Expansion in Texas sein Vermächtnis sichern",
@@ -59240,6 +59387,39 @@
     "1h": 0.18,
     "seit": 3.43,
     "1d": 0.98
+   }
+  },
+  {
+   "key": "b87a6c6df4250e:NVDA",
+   "ticker": "NVDA",
+   "titel": "Gouverneur Abbott will mit TSMCs 22-Mrd.-$-Expansion in Texas sein Vermächtnis sichern",
+   "titel_original": "Gov. Abbott aims to secure his legacy with TSMC's $22B Texas expansion plan",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWlQxUGtxbmdTRmJUWjFSTHd2a3hDMXpodGlZQklneTByX29FUEN3d2hTMU5WSk1JaEtQczRNVVlnUVZYYmZHZlZkYi1nLXg0TURHTGQtV0o0YkEwOXhXdmYxX2ljYlAtVmlnRkdkLTlaSExXanpPWVV0NXVrSW5zSEpoQmlIdHBlZGlvUFdnZ1c4QzFIUVhDZnhMU05JcFRO?oc=5",
+   "quelle": "FlipItMoney",
+   "zeit": "2026-12-17T05:24:57Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "tsmc"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "langfristig",
+   "kategorie": "Politik",
+   "zusammenfassung": "Der texanische Gouverneur bewirbt die geplante TSMC-Investition in Texas als politischen Erfolg. Neue Fakten zum Unternehmen enthält die Meldung kaum.",
+   "wirkung": "Die Meldung ist primär politischer Natur und hat kaum direkten Einfluss auf den Nvidia-Kurs. Die eigentliche Relevanz liegt in der Fabrikinvestition selbst, die bereits in anderen Meldungen behandelt wird.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T02:03:56Z",
+   "reaktion": {
+    "start": 123.06,
+    "1h": 8.98,
+    "1d": 10.79,
+    "seit": 14.76
    }
   },
   {
@@ -59474,6 +59654,41 @@
     "1h": 0.18,
     "seit": 3.43,
     "1d": 0.98
+   }
+  },
+  {
+   "key": "4066a107835555:NVDA",
+   "ticker": "NVDA",
+   "titel": "Taiwans Wirtschaftsminister weist Spekulationen über KI-Blase zurück und nennt TSMC als frühen KI-Profiteur",
+   "titel_original": "NSTC minister dismisses AI bubble speculation, highlights TSMC as early AI beneficiary",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZHVrUXdab2ZVaHlCQnA4X1Yya0JsR1c5eEJJRnlyV2tfekRTSnBiNFZqMi1zLWRiUzl0Y2hYWDhEVjVjamFfX3FzYlFpaEtOX2VxM2J3QnB5YkVqNWRJbFFHMFJaeVJRTVpMR2c0WVA5QTlid0JYZ2dKXzVnTVU5QjB3VmlYdk4wMmo3RUFyTkZFN1U?oc=5",
+   "quelle": "digitimes",
+   "zeit": "2026-12-17T05:12:44Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "ki-boom",
+    "nvidia-datacenter",
+    "tsmc"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Ein taiwanischer Regierungsvertreter bestreitet, dass es eine KI-Blase gibt, und hebt TSMC als frühen Profiteur des KI-Booms hervor. Die Aussage ist eine Stimmungsäußerung ohne neue Zahlen.",
+   "wirkung": "Die Aussage stützt die Erwartung eines anhaltenden KI-Booms, der Nvidia direkt zugutekommt. Da es sich um eine politische Einschätzung handelt, bleibt der konkrete Effekt auf den Kurs gering und unsicher.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T02:03:56Z",
+   "reaktion": {
+    "start": 123.06,
+    "1h": 8.98,
+    "1d": 10.79,
+    "seit": 14.76
    }
   },
   {
