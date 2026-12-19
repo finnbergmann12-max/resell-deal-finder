@@ -1,6 +1,39 @@
 {
- "stand": "2026-12-19T14:45:59Z",
+ "stand": "2026-12-19T14:54:09Z",
  "meldungen": [
+  {
+   "key": "01ec3053e735bf:NVDA",
+   "ticker": "NVDA",
+   "titel": "KOSPI-Aktien im Blick für 2027: Samsung, SK Hynix und KB Financial führen Broker-Auswahl nach 40%-Kursverlust",
+   "titel_original": "KOSPI Stocks to Watch in 2027: Samsung, SK hynix and KB Financial Lead Broker Picks After 40% Drop",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9RY3VvclF6YlJycTVHZUc5aEV3WFJiblRFYUxfbzZOdXpPRjVob2ZpSnVNTWFHM2J0eHZOMzREQXBuU080MUJLT1lnbWI2ODVMYTlpTUY2aUVscGs3WEF1SHRmaw?oc=5",
+   "quelle": "International Business Times",
+   "zeit": "2026-12-19T14:41:52Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "nvidia-datacenter",
+    "samsung",
+    "sk-hynix"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Zulieferer",
+   "zusammenfassung": "Analysten sehen in koreanischen Speicher- und Finanzwerten nach einem starken Kursrückgang Kaufchancen für 2027. SK Hynix ist HBM-Zulieferer von Nvidia.",
+   "wirkung": "Ein Kursverlust bei SK Hynix deutet auf Sorgen über die HBM-Speichernachfrage hin, was Nvidias Lieferkette betreffen könnte. Da die Meldung eher eine Broker-Auswahl ist, bleibt der Effekt auf Nvidia gering und unsicher.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -1.0,
+    0.5
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T14:51:34Z",
+   "reaktion": {
+    "start": 141.22,
+    "seit": 0.0
+   }
+  },
   {
    "key": "fc20748e81a28c:NVDA",
    "ticker": "NVDA",
@@ -190,7 +223,8 @@
    "gefunden": "2026-12-19T14:06:15Z",
    "reaktion": {
     "start": 106.17,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -2741,6 +2775,71 @@
     "start": 10.42,
     "seit": 0.0,
     "1h": null
+   }
+  },
+  {
+   "key": "1db0f71b431a44:IONQ",
+   "ticker": "IONQ",
+   "titel": "IBM z-Mainframe-Umsatz sinkt um 20 %",
+   "titel_original": "ibm z mainframe revenue drop 20%",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1JQlpvX0VTa25McnpvTnpvdTRENFNqVU5NZUROYndKRDRyU1FBa0Q4cGNSTzNleDMwcHc0dG5PMWYwNWxhVXpaUy1FbGMtOTNrN3g2dGtVOTBPNWctZUtWRWFJN3gta19QNW1mdURpVk4?oc=5",
+   "quelle": "Startup Fortune",
+   "zeit": "2026-12-19T08:31:24Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Konkurrenz",
+   "zusammenfassung": "Laut Startup Fortune ist der Umsatz der IBM-z-Mainframes um rund 20 % gefallen. Die Meldung betrifft IBM als verbundenen Konkurrenten von IonQ, nicht das Quantengeschäft selbst.",
+   "wirkung": "Ein schwacher Mainframe-Umsatz ändert wenig am Quantengeschäft von IBM und damit kaum am Wettbewerbsumfeld für IonQ. Sollte IBM daraus Budgetdruck ableiten, könnten Investitionen in Quantenforschung langfristig schwanken, was den Konkurrenzdruck leicht mindert. Die Auswirkung auf den IONQ-Kurs dürfte gering und unsicher sein.",
+   "sicherheit": 0.4,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T14:51:41Z",
+   "reaktion": {
+    "start": 36.72,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "1db0f71b431a44:RGTI",
+   "ticker": "RGTI",
+   "titel": "IBM z-Mainframe-Umsatz fällt um 20 %",
+   "titel_original": "ibm z mainframe revenue drop 20%",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1JQlpvX0VTa25McnpvTnpvdTRENFNqVU5NZUROYndKRDRyU1FBa0Q4cGNSTzNleDMwcHc0dG5PMWYwNWxhVXpaUy1FbGMtOTNrN3g2dGtVOTBPNWctZUtWRWFJN3gta19QNW1mdURpVk4?oc=5",
+   "quelle": "Startup Fortune",
+   "zeit": "2026-12-19T08:31:24Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm",
+    "quanten-thema"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Konkurrenz",
+   "zusammenfassung": "Der Umsatz der IBM-z-Mainframe-Sparte ist laut einer Meldung von Startup Fortune um rund 20 % gesunken. Die Meldung betrifft einen Konkurrenten im klassischen Rechenzentrumsgeschäft, nicht die Quantencomputer von Rigetti direkt.",
+   "wirkung": "Für Rigetti ist der Effekt nur indirekt: Ein schwächerer Mainframe-Markt sagt wenig über die Nachfrage nach Quantenchips aus. Möglich ist eine leicht positive Lesart, wenn Konzerne ihre Budgets verstärkt in neue Technologien umschichten, das ist aber sehr unsicher. Die Quelle ist zudem ein kleiner Anbieter, die Angabe sollte mit Vorsicht betrachtet werden.",
+   "sicherheit": 0.4,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T14:51:47Z",
+   "reaktion": {
+    "start": 13.21,
+    "1h": null,
+    "seit": 0.0
    }
   },
   {
@@ -19537,7 +19636,8 @@
    "reaktion": {
     "start": 135.76,
     "seit": 4.02,
-    "1h": 0.89
+    "1h": 0.89,
+    "1d": null
    }
   },
   {
@@ -19569,7 +19669,8 @@
    "reaktion": {
     "start": 135.76,
     "1h": 1.3,
-    "seit": 4.02
+    "seit": 4.02,
+    "1d": null
    }
   },
   {
@@ -19604,7 +19705,8 @@
    "reaktion": {
     "start": 135.76,
     "seit": 4.02,
-    "1h": 0.89
+    "1h": 0.89,
+    "1d": null
    }
   },
   {
@@ -19636,7 +19738,8 @@
    "reaktion": {
     "start": 135.76,
     "seit": 4.02,
-    "1h": 0.89
+    "1h": 0.89,
+    "1d": null
    }
   },
   {
@@ -19666,7 +19769,8 @@
    "reaktion": {
     "start": 330.08,
     "1h": 1.88,
-    "seit": 2.33
+    "seit": 2.33,
+    "1d": null
    }
   },
   {
@@ -19700,7 +19804,8 @@
    "reaktion": {
     "start": 135.76,
     "seit": 4.02,
-    "1h": 0.89
+    "1h": 0.89,
+    "1d": null
    }
   },
   {
@@ -19732,7 +19837,8 @@
    "reaktion": {
     "start": 135.76,
     "1h": 1.3,
-    "seit": 4.02
+    "seit": 4.02,
+    "1d": null
    }
   },
   {
@@ -19766,7 +19872,8 @@
    "reaktion": {
     "start": 135.76,
     "seit": 4.02,
-    "1h": 0.68
+    "1h": 0.68,
+    "1d": null
    }
   },
   {
@@ -19800,7 +19907,8 @@
    "reaktion": {
     "start": 104.72,
     "seit": 1.38,
-    "1h": 0.28
+    "1h": 0.28,
+    "1d": null
    }
   },
   {
