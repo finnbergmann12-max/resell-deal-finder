@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-19T05:52:12Z",
+ "stand": "2026-12-19T06:07:19Z",
  "meldungen": [
   {
    "key": "1c9794121578d2:QBTS",
@@ -228,7 +228,8 @@
    "gefunden": "2026-12-19T05:34:31Z",
    "reaktion": {
     "start": 337.76,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -260,7 +261,8 @@
    "gefunden": "2026-12-19T05:34:38Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -292,7 +294,8 @@
    "gefunden": "2026-12-19T05:04:31Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -325,7 +328,8 @@
    "gefunden": "2026-12-19T05:04:31Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -2703,6 +2707,39 @@
     "start": 106.17,
     "seit": 0.0,
     "1h": null
+   }
+  },
+  {
+   "key": "39b612dd1873ec:AAPL",
+   "ticker": "AAPL",
+   "titel": "Apples Januar-Test: 35-faches Kurs-Gewinn-Verhältnis, eine Margenwarnung und ein 400-Dollar-Bullenszenario",
+   "titel_original": "Apple's January Test: A 35x Multiple, a Margin Warning and a $400 Bull Case",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNVmJVbFM1VnZPQlZabXZuZ1czWTExNmRzMWQtUDM5UlpsMWh6NjJISk5YcFRUMGJOWVAzZkZyZjhRdjdUSTVTWTZkaGxzWndmRG50RE15NjlseC1MU3JnSXZQNjQwSDJ1WUJ4SlNxSnI4dzFxcmRqSFotNGpxR09jUXBwYXB4RkxaUTByd18xTWp3RjcxN3oxQTM2dXJXZVZjbzdpbXh4dUs1dWV3U05VUG1yWnQtNVFQcFlnbG5VWjZOaW1ja3pYNHNjWGpWUXkwcEVjZ05wVXBjOGt0?oc=5",
+   "quelle": "AD HOC NEWS",
+   "zeit": "2026-12-18T23:12:16Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "apple-services",
+    "iphone"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Ein Marktbeobachter bewertet Apple mit einem hohen Gewinnmultiplikator, warnt vor möglichem Margendruck und nennt ein optimistisches Kursziel von 400 Dollar. Die Meldung ist eine Einschätzung ohne neue Unternehmensdaten.",
+   "wirkung": "Ein hohes Bewertungsniveau macht die Aktie anfällig für Enttäuschungen bei Margen oder Wachstum. Das Bullenszenario zeigt zugleich Potenzial, bleibt aber spekulativ.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -3.0,
+    3.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T06:04:49Z",
+   "reaktion": {
+    "start": 337.76,
+    "1h": null,
+    "seit": 0.0
    }
   },
   {
@@ -23052,6 +23089,38 @@
    }
   },
   {
+   "key": "645a67ded1d996:AAPL",
+   "ticker": "AAPL",
+   "titel": "Apple (AAPL) Kursprognose: 331-Dollar-Aktie testet Unterstützung nach Micron-Deal und gemischten Analystenzielen",
+   "titel_original": "Apple (AAPL) Stock Price Prediction: $331 stock tests support after Micron deal and mixed analyst targets",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYXF0ZUN6T3NVTWI0ZjhnTUwtUXFxYU4xbGFmLXhGWGRWZk9kTE9KWVpEY3BrSGVIY05OTUNDSE1PY2Vib1FLdEZhUlp2VmhjQjg2Nkg5ZHI4ZVRNX3JQRU1RYzBPS3dxTmZmZUZSMGNlTjZUY2pGZE82YzRhamtWLUU4UjRNSVZJOGF1ZzYyNG5mR2RiTFJqdGt4a2w?oc=5",
+   "quelle": "Blockchain News",
+   "zeit": "2026-12-18T08:05:00Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "apple-intelligence"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Die Aktie notiert nahe einer technischen Unterstützungszone, während Analystenkursziele auseinanderliegen. Die Meldung ist eine technische Betrachtung ohne neue Fakten.",
+   "wirkung": "Technische Unterstützungstests können kurzfristig Kaufinteresse anziehen oder bei einem Durchbrechen weitere Abgaben auslösen. Die Aussagekraft für die Fundamentaldaten ist gering.",
+   "sicherheit": 0.4,
+   "erwartung": [
+    -2.0,
+    2.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T06:04:49Z",
+   "reaktion": {
+    "start": 328.7,
+    "1h": -0.42,
+    "seit": 2.76
+   }
+  },
+  {
    "key": "c9dde4ba6c4818:IONQ",
    "ticker": "IONQ",
    "titel": "IBM streicht 230 Stellen in Costa Rica in einem 10-minütigen Online-Call; Jobs sollen angeblich nach Indien verlagert werden",
@@ -23815,6 +23884,40 @@
     "start": 102.34,
     "seit": 3.74,
     "1h": 1.9
+   }
+  },
+  {
+   "key": "08ec85cedc3aee:AAPL",
+   "ticker": "AAPL",
+   "titel": "Apple-Aktie: Micron-Deal sichert 8,5 Milliarden US-Dollar, 308,50 Euro, plus 0,49 Prozent",
+   "titel_original": "Apple stock: Micron deal secures USD 8.5 billion; EUR 308.50, up 0.49%",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOUjFmMUc2eDJIblF2WXJfeFJucEtJM05ZRGxTd21mRER1c0NDZktzTTZNQkhSWkotVThjUVhscUZfTTJaQTBrS3FqaWJUTHB2WlZHaVJEejRPX0tGT0hwMnNfeWMyMjIyMmhCZlFJa1diZHVxV2J4cU9MeVRIalpNVDNVNUVvdEhCWlVkZzJKMGpaTTlFcllhckQ0YUpFUWtKaEtNemRJd1JoUUJBNnoyV2dhUEd1RndqQjJENTQ2TGRlaDhkQVQxWmxTN2E?oc=5",
+   "quelle": "AD HOC NEWS",
+   "zeit": "2026-12-18T07:31:58Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "apple-intelligence",
+    "iphone",
+    "mac"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Auftrag",
+   "zusammenfassung": "Apple hat laut Meldung einen Liefervertrag mit Micron im Volumen von 8,5 Milliarden US-Dollar abgeschlossen. Die Aktie notierte leicht im Plus.",
+   "wirkung": "Ein gesicherter Speicherchip-Liefervertrag kann die Versorgung stabilisieren und Kosten planbarer machen. Die Höhe des Effekts auf Marge und Gewinn ist aus der Meldung nicht ableitbar.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    2.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T06:04:49Z",
+   "reaktion": {
+    "start": 328.7,
+    "1h": -0.42,
+    "seit": 2.76
    }
   },
   {
@@ -24917,7 +25020,8 @@
    "reaktion": {
     "start": 137.77,
     "1h": -1.28,
-    "seit": 2.5
+    "seit": 2.5,
+    "1d": null
    }
   },
   {
@@ -24950,7 +25054,8 @@
    "reaktion": {
     "start": 137.77,
     "seit": 2.5,
-    "1h": -1.28
+    "1h": -1.28,
+    "1d": null
    }
   },
   {
@@ -24982,7 +25087,8 @@
    "reaktion": {
     "start": 33.05,
     "seit": 11.1,
-    "1h": 2.21
+    "1h": 2.21,
+    "1d": null
    }
   },
   {
@@ -25014,7 +25120,8 @@
    "reaktion": {
     "start": 9.32,
     "seit": 11.8,
-    "1h": 2.84
+    "1h": 2.84,
+    "1d": null
    }
   },
   {
@@ -25046,7 +25153,8 @@
    "reaktion": {
     "start": 11.25,
     "seit": 17.42,
-    "1h": 2.84
+    "1h": 2.84,
+    "1d": null
    }
   },
   {
@@ -25078,7 +25186,8 @@
    "reaktion": {
     "start": 9.32,
     "seit": 11.8,
-    "1h": 2.84
+    "1h": 2.84,
+    "1d": null
    }
   },
   {
@@ -25110,7 +25219,8 @@
    "reaktion": {
     "start": 11.25,
     "seit": 17.42,
-    "1h": 2.84
+    "1h": 2.84,
+    "1d": null
    }
   },
   {
@@ -25144,7 +25254,8 @@
    "reaktion": {
     "start": 102.34,
     "seit": 3.74,
-    "1h": 1.9
+    "1h": 1.9,
+    "1d": null
    }
   },
   {
@@ -25176,7 +25287,8 @@
    "reaktion": {
     "start": 137.77,
     "seit": 2.5,
-    "1h": -1.28
+    "1h": -1.28,
+    "1d": null
    }
   },
   {
@@ -25210,7 +25322,8 @@
    "reaktion": {
     "start": 328.73,
     "seit": 2.75,
-    "1h": 0.32
+    "1h": 0.32,
+    "1d": null
    }
   },
   {
@@ -50558,6 +50671,39 @@
    }
   },
   {
+   "key": "2e7c39f30960e9:AAPL",
+   "ticker": "AAPL",
+   "titel": "Apple-Aktien fallen um 7,3 Prozent in der Woche, da der kurzfristige Trend schwächer wird",
+   "titel_original": "Apple Shares Fall 7.3% for the Week as Short-Term Trend Weakens",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE91Q3BaSV9TSW1lbTdHeHcwRDlJeVNnQXhaaG9LVHhUeFItWmJ0VEdhMFBoN0xuZVBUbHFxTFBScVFreTNRdngtRUhtdXN0Unhxd2o5SmJNLUZHQQ?oc=5",
+   "quelle": "www.tokenpost.com",
+   "zeit": "2026-12-17T13:20:06Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "apple-services"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Die Apple-Aktie hat in der Vorwoche rund 7,3 Prozent verloren. Ein schwächer werdender kurzfristiger Trend wird beschrieben.",
+   "wirkung": "Der Wochenverlust zeigt eine Schwäche der Marktstimmung, deren Ursache aus der Meldung nicht hervorgeht. Der Trend kann sich bei stabilen Zahlen wieder drehen.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -3.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T06:04:49Z",
+   "reaktion": {
+    "start": 326.49,
+    "1h": -0.01,
+    "1d": 0.26,
+    "seit": 3.45
+   }
+  },
+  {
    "key": "e0b2abd10324e0:NBIS",
    "ticker": "NBIS",
    "titel": "CoreWeave-Aktienprognose für 2027: Erholt sich der von Nvidia unterstützte Neocloud-Anbieter?",
@@ -50931,6 +51077,74 @@
     "seit": 13.67,
     "1h": 10.63,
     "1d": 11.65
+   }
+  },
+  {
+   "key": "e6c3de6c5f05bf:AAPL",
+   "ticker": "AAPL",
+   "titel": "Abbott sagt, TSMC hat Brazos County für einen 22,6-Milliarden-Dollar-Chipcampus gewählt",
+   "titel_original": "Abbott says TSMC picked Brazos County for a $22.6B chip campus",
+   "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE90cUV3SmYxNFJUSy0tVmN5S2tCcXpmWTJUWlJMN1h1UDlhYkUzQ0JTNDU4cjVSNElUSjdnNFBXVkhqUTJL?oc=5",
+   "quelle": "Digg",
+   "zeit": "2026-12-17T13:15:30Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "apple-intelligence",
+    "tsmc"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "langfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "TSMC plant laut Meldung einen großen Chipcampus in Texas mit einem Investitionsvolumen von 22,6 Milliarden US-Dollar. Es handelt sich um eine Ansiedlungsentscheidung des Zulieferers.",
+   "wirkung": "Eine regionale Ausweitung der Fertigung kann die Lieferkette für Apple-Chips diversifizieren und Abhängigkeit von Asien verringern. Der Effekt auf den Apple-Kurs ist indirekt und erst langfristig spürbar.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T06:04:49Z",
+   "reaktion": {
+    "start": 326.49,
+    "1h": -0.01,
+    "1d": 0.26,
+    "seit": 3.45
+   }
+  },
+  {
+   "key": "e6c3de6c5f05bf:NVDA",
+   "ticker": "NVDA",
+   "titel": "Abbott sagt, TSMC hat Brazos County für einen 22,6-Mrd.-Dollar-Chip-Campus ausgewählt",
+   "titel_original": "Abbott says TSMC picked Brazos County for a $22.6B chip campus",
+   "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE90cUV3SmYxNFJUSy0tVmN5S2tCcXpmWTJUWlJMN1h1UDlhYkUzQ0JTNDU4cjVSNElUSjdnNFBXVkhqUTJL?oc=5",
+   "quelle": "Digg",
+   "zeit": "2026-12-17T13:15:30Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "nvidia-datacenter",
+    "tsmc"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "langfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "TSMC hat laut Mitteilung den Standort Brazos County in Texas für einen geplanten Chip-Campus mit 22,6 Mrd. Dollar Investitionsvolumen gewählt. Es geht um künftige Fertigungskapazität in den USA.",
+   "wirkung": "Da TSMC alle Nvidia-GPUs fertigt, kann der Ausbau von US-Kapazität die Lieferkette langfristig robuster machen und Risiken durch Exportregeln oder geopolitische Spannungen mindern. Der Effekt auf den Kurs ist aber indirekt und erst in Jahren spürbar, die Umsetzung ist unsicher.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T06:04:54Z",
+   "reaktion": {
+    "start": 123.06,
+    "1h": 8.98,
+    "1d": 10.79,
+    "seit": 14.76
    }
   },
   {
@@ -59755,6 +59969,39 @@
    }
   },
   {
+   "key": "fa6f562988bbf7:AAPL",
+   "ticker": "AAPL",
+   "titel": "Micron-Aktie springt nach Apple-Deal, wenige Tage nachdem Bernstein das Kursziel auf 760 Dollar gesenkt hat",
+   "titel_original": "Micron Stock Jumps On Apple Deal Days After Bernstein Cut Its Target To $760",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOM3lpem53dk5JWkJCTkxsZng1cDVpUWY2NHd2YU9Ra2hTaXJXR1VWU2RyMTRPRmJBNlZwYXc2Wng5clF0MjNhR3NpcFB6dWRkY1BqendzYml2THRHdUJwbTNxeDhGbzNSV1VtTUxIU1VUWUUzTEUxeVBkX21DV0RFbg?oc=5",
+   "quelle": "ValueWalk",
+   "zeit": "2026-12-17T08:10:05Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "apple-intelligence"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Auftrag",
+   "zusammenfassung": "Die Micron-Aktie ist nach der Bekanntgabe des Apple-Deals gestiegen. Der Deal betrifft Apple als Kunden von Micron.",
+   "wirkung": "Für Apple ist der Deal ein Versorgungsthema, der Kurs selbst wird kaum berührt. Die Kursreaktion bei Micron zeigt vor allem die Marktbewertung des Auftrags.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T06:04:49Z",
+   "reaktion": {
+    "start": 326.49,
+    "1h": -0.01,
+    "1d": 0.26,
+    "seit": 3.45
+   }
+  },
+  {
    "key": "bdea7faab941e6:NVDA",
    "ticker": "NVDA",
    "titel": "Warum die Nvidia-Aktie trotz wachsender Probleme für Jensen Huang steigt",
@@ -59820,6 +60067,40 @@
     "seit": 14.55,
     "1h": 8.43,
     "1d": 10.32
+   }
+  },
+  {
+   "key": "85acd873cf7198:AAPL",
+   "ticker": "AAPL",
+   "titel": "Apple (AAPL) Kursprognose: Citi hebt Ziel auf 400 Dollar, während Apple knapp über 328 Dollar testet",
+   "titel_original": "Apple (AAPL) Stock Price Prediction: Citi lifts its target to $400 as Apple trades just above $328 and tests support",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPY0NDWEoya3l2S3ZYekx6cmpXZ2NYRTVfNlJSUzJ6VU9JM3NzZXBnR0ticFpyZk8tR09iaUtMenRJdTlCNWFwcHJ3MmhiS3dwT2ZjMVhfamdkQjFOYXhCSEdPRjJLTlVrTmQ1a0ptNUJtMVNXTnF4R19HSVd0aDRsREN1Tmlabk56NS1ZZE1TSG96RENYN2c?oc=5",
+   "quelle": "Blockchain News",
+   "zeit": "2026-12-17T08:02:00Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "apple-services",
+    "iphone"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Citi hat das Kursziel für Apple auf 400 Dollar angehoben, während die Aktie knapp über 328 Dollar notiert. Die Aktie testet dabei eine Unterstützung.",
+   "wirkung": "Eine Zielanhebung durch eine große Bank kann Kaufinteresse stützen. Da Analystenziele oft nachlaufen, ist der Effekt meist begrenzt und kann sich schnell umkehren.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -1.0,
+    3.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T06:04:49Z",
+   "reaktion": {
+    "start": 326.49,
+    "1h": -0.01,
+    "1d": 0.26,
+    "seit": 3.45
    }
   },
   {
@@ -61904,6 +62185,41 @@
     "1h": 8.24,
     "seit": 22.52,
     "1d": 12.71
+   }
+  },
+  {
+   "key": "a8860b4f8dda83:NVDA",
+   "ticker": "NVDA",
+   "titel": "Wenn Micron Technology starke Zahlen vorlegt, steigen dann auch Samsung Electronics und SK Hynix? Ein Blick auf die bisherige Entwicklung",
+   "titel_original": "If Micron Technology Posts Strong Results, Will Samsung Electronics and SK hynix Rise Too? A Look at Past Performance",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9iYk1lTWUtWEwyaU1CZTJ6S2k1TzN4NUhzNERnR3VSZmRsQkVhbjJydXdHejk4V1ZxQlNYRDBHSlNvbnBfN2ZVU1BMdlFtWU0?oc=5",
+   "quelle": "매일경제",
+   "zeit": "2026-12-17T06:28:17Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "micron",
+    "samsung",
+    "sk-hynix"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Ein Artikel untersucht, ob gute Quartalszahlen von Micron in der Vergangenheit auch bei Samsung und SK Hynix zu steigenden Kursen geführt haben. Es handelt sich um eine analytische Betrachtung ohne neue Unternehmensdaten.",
+   "wirkung": "Die Meldung ist eine Rückschau auf Branchenzusammenhänge im HBM-Speichermarkt und enthält keine neue Information. Für den Nvidia-Kurs ist sie kaum relevant, höchstens als Hinweis auf die Stimmung im Speichersegment.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T06:04:54Z",
+   "reaktion": {
+    "start": 123.06,
+    "1h": 8.98,
+    "1d": 10.79,
+    "seit": 14.76
    }
   },
   {
