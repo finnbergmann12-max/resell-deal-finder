@@ -935,5 +935,37 @@
    "search_url": "https://www.ebay.de/sch/i.html?_nkw=apple+iphone+18+pro+max+512+gb&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000",
    "note": "KI hat keinen belastbaren Marktwert gefunden: Die Suche fand nur US-eBay-Angebote mit Festpreisen von etwa 1.300 bis 1.540 USD, aber keine verkauften Neuware-Preise in Deutschland und keine aktuellen deutschen Handelspreise, daher lässt sich kein"
   }
+ },
+ "apple-iphone-16-pro-titan-wustensand": {
+  "ts": 1797675799.7685263,
+  "val": {
+   "source": "ki",
+   "basis": "KI-Schätzung mit Websuche",
+   "n": 2,
+   "median": 1000.0,
+   "p25": 950.0,
+   "p75": 1085.0,
+   "lowest": null,
+   "cv": 0.05,
+   "trend": -0.1,
+   "sold_total": null,
+   "sold_per_30d": 0.0,
+   "days_to_sell": 120.0,
+   "confidence": 0.25,
+   "active": null,
+   "reason": "Gefunden wurden nur aktuelle eBay-Angebote für neuwertige Geräte mit Preisen um 1.085 bis 1.158 EUR, aber keine verifizierten Verkaufspreise, daher ist der Wert eine grobe Schätzung mit Abschlag auf Angebotspreise. Der Deal-Preis von 629,37 EUR bezieht sich auf den Zustand \"Hervorragend\" (gebraucht) und ist deshalb nicht direkt mit dem Neuware-Wert vergleichbar.",
+   "product_name": "Apple iPhone 16 Pro 128GB Titan Wüstensand eSIM (Neuware)",
+   "samples": [
+    {
+     "t": "https://www.ebay.de/itm/186750132000",
+     "u": "https://www.ebay.de/itm/186750132000"
+    },
+    {
+     "t": "https://www.ebay.de/itm/800743888576",
+     "u": "https://www.ebay.de/itm/800743888576"
+    }
+   ],
+   "search_url": "https://www.ebay.de/sch/i.html?_nkw=iphone+16+pro+titan+wustensand+128+gb&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000"
+  }
  }
 }
