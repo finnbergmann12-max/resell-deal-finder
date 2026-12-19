@@ -1,6 +1,38 @@
 {
- "stand": "2026-12-19T02:36:39Z",
+ "stand": "2026-12-19T02:47:14Z",
  "meldungen": [
+  {
+   "key": "422d79bea33740:AAPL",
+   "ticker": "AAPL",
+   "titel": "1 großer Warnhinweis für Apple-Anleger im Jahr 2027",
+   "titel_original": "1 Major Red Flag for Apple Investors in 2027",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNN3czY2o1LWJzTG5fUlpWVFhUMUNLVF9Fb3Q0azNrMDBYOUIzeDE5SGRZWEtTWk1PRjhwZU42QTNzaDFIYndaTXJ2aGdSeDlVU05rRl8zczZVcWxlVk1YN0liTXdLc0IwQVVMNUhXLVFFN2lvbVVJQUlCNU9Ob1UyQzFoRlVjQ2x6Yjd3cU1pQ1I?oc=5",
+   "quelle": "The Motley Fool",
+   "zeit": "2026-12-19T02:40:00Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "apple-services",
+    "iphone"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "langfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Ein Meinungsbeitrag von The Motley Fool nennt ein mögliches Risiko für Apple-Anleger im Jahr 2027. Die Meldung beschreibt keine neuen Fakten zur Firma.",
+   "wirkung": "Meinungsartikel dieser Art haben meist kaum Kursrelevanz, da sie bekannte Risiken aufgreifen. Die konkrete Gefahr bleibt im Text unklar, daher ist die Einschätzung sehr unsicher.",
+   "sicherheit": 0.3,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T02:44:29Z",
+   "reaktion": {
+    "start": 337.76,
+    "seit": 0.0
+   }
+  },
   {
    "key": "231bd28ada97f3:AAPL",
    "ticker": "AAPL",
@@ -226,7 +258,8 @@
    "gefunden": "2026-12-19T01:49:02Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -916,6 +949,39 @@
     "start": 13.21,
     "seit": 0.0,
     "1h": null
+   }
+  },
+  {
+   "key": "fa1149f2897733:NBIS",
+   "ticker": "NBIS",
+   "titel": "Omaha-IT-Experte erklärt Microsofts Schwachstelle und den Wiederherstellungsprozess",
+   "titel_original": "Omaha IT expert explains Microsoft's flaw, the restoration process",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOOXQydEZfUldQMmZDR0pMLXlYckpJYmV3RzdLdi1uUFA5QmFkX1FfZ01KeDgySkQyU3lFLXdvWko0MTBybFFEaTlTcDV5QW1qMVp3WFBURjlxTFN2ZGdXWE5qRXFXUWFKekJJSXdIQUFuQmZHYVBKdjlzbFM4QTVLMGtacDV6RVJKWXJjaC1WZw?oc=5",
+   "quelle": "Yahoo",
+   "zeit": "2026-12-19T00:03:00Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft",
+    "nebius-cloud"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Recht",
+   "zusammenfassung": "Ein IT-Experte aus Omaha erläutert eine Sicherheitslücke bei Microsoft und wie die Wiederherstellung abläuft. Die Meldung ist eine Erklärung ohne neue Fakten zum Ausmaß.",
+   "wirkung": "Für den Aktienkurs von Nebius ist das voraussichtlich kaum relevant, da Nebius nicht direkt betroffen ist. Ein Sicherheitsvorfall bei einem Großkunden wie Microsoft könnte allenfalls Fragen zur Cloud-Sicherheit im Sektor aufwerfen.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T02:44:45Z",
+   "reaktion": {
+    "start": 106.17,
+    "1h": null,
+    "seit": 0.0
    }
   },
   {
@@ -1675,6 +1741,39 @@
     "start": 141.22,
     "seit": 0.0,
     "1h": null
+   }
+  },
+  {
+   "key": "8523b5dbb06da0:NBIS",
+   "ticker": "NBIS",
+   "titel": "Microsoft-Softwaresicherheitslücke könnte Hackern den Diebstahl von Informationen ermöglichen",
+   "titel_original": "Microsoft software security flaw could allow hackers to steal information",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPdGtWVm8yYVRGbTlldmRLMnFVMU5rTG50YTVEeVRtY0ZPU1QzZm9BTmlEajZ5MFI0UUVZMzZ4d3NHdkc4SjhQRjYwX0FFV09JY3NjSjdRYkFqeHhRckpiM09zazlTVnpJVFJQNWdSMEFXMHhkM3FFa2U4UXp6cU5ra2ktYWdOTExZbXBVcUF0bVF1WDRWUXBxSDVQS3ZlaDE5TU91TVh1N2JzT2RzYWZHSXBIZkJvZGlOaE9JVWg0cm9XczF3NllYbzZDMNIB0wFBVV95cUxPYnV0bHdHVXg4Sm5wQ185Vm5UZUEwbDhHNzg1UTVudDBieDJZRFJnYVNTb2FXTW1sbFM3dnJwYW1HMVljc0txWDhXLXJSQm9MYlpQcXF6cVBaLXd3bjAwWXhIT050X2ZNMnRfU1NaTVVxUXFaWDYxQ3lacVhXV21xaVl4YTFCLTFRUmFLd25MTi1XcWRwQkFnY2VMeWVaRVcxQ0FWRU5xSGREZVg4YnhIREoxT0NxSm14SDQ1aVE2bDhId1dUSVFORGdzRXdTWVNMNGFz?oc=5",
+   "quelle": "NBC 5 Chicago",
+   "zeit": "2026-12-18T22:48:34Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft",
+    "nebius-cloud"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Recht",
+   "zusammenfassung": "Eine Sicherheitslücke in Microsoft-Software könnte Angreifern den Diebstahl von Informationen erlauben. Das Ausmaß und die betroffenen Systeme sind in der Meldung nicht genau beschrieben.",
+   "wirkung": "Microsoft ist ein Großkunde von Nebius mit einem Vertrag über ca. 17,4 Mrd. $, daher wäre ein Reputationsschaden oder Vertrauensverlust in Microsofts Infrastruktur indirekt relevant. Eine direkte Auswirkung auf Nebius ist aber unwahrscheinlich, solange keine Nebius-Systeme betroffen sind.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -1.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T02:44:45Z",
+   "reaktion": {
+    "start": 106.17,
+    "1h": null,
+    "seit": 0.0
    }
   },
   {
@@ -12215,6 +12314,40 @@
    }
   },
   {
+   "key": "3a52ea46ddc507:AAPL",
+   "ticker": "AAPL",
+   "titel": "Taiwan Semiconductor Manufacturing Aktie: am Freitagnachmittag leichter",
+   "titel_original": "Taiwan Semiconductor Manufacturing Aktie News: Taiwan Semiconductor Manufacturing am Freitagnachmittag leichter",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTWFQV3lXN2MxNU5lSjB6emdlcFFtYzEwaFZiWFdLaXFMMmxLNlRQV0dEZ3c4d3cyMWVMeGZVUVJRdm5zb1g2U0d5NFdSbWZDYi1keER2RnM3U2xBOWcybE9HTmVkQTdaMklld0dhS3dKaG9xUzR3Q0F1UW1FMjBzRnMxYi0yYnlITldscEEzYkVSakYybk9CWHRDZXZORGtDak92cVNiVFBLMkxRRmgtR3d1U242UQ?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-18T15:12:11Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "iphone",
+    "mac",
+    "tsmc"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Die Aktie von TSMC, dem Chipfertiger für Apples A- und M-Chips, verlor am Freitagnachmittag leicht an Wert. Die Meldung enthält nur einen Kurshinweis ohne Ursache.",
+   "wirkung": "Ein leichter Kursrückgang bei TSMC hat für Apple kaum direkte Folgen, solange keine Liefer- oder Produktionsprobleme genannt werden. Mögliche Auswirkungen auf Apple-Chips bleiben spekulativ.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T02:44:29Z",
+   "reaktion": {
+    "start": 331.62,
+    "1h": 1.93,
+    "seit": 1.85
+   }
+  },
+  {
    "key": "9a37ea4974be6a:NVDA",
    "ticker": "NVDA",
    "titel": "Micron, Sandisk, Nvidia, Nike, Carnival und weitere Aktien, die den Markt erklären",
@@ -12876,6 +13009,36 @@
     "start": 135.76,
     "seit": 4.02,
     "1h": 0.89
+   }
+  },
+  {
+   "key": "92bc84220137bf:AAPL",
+   "ticker": "AAPL",
+   "titel": "Apple Inc. (AAPL) Aktienkurs, Nachrichten, Kurs und Historie",
+   "titel_original": "Apple Inc. (AAPL) stock price, news, quote and history",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5pbUxLdFVNSjJfVjFOUm9UYmFBYUVBRmV5Q3FJU3lfblNtbVNvZjI4N1hEdlVtTnBMYWRCMi0wUTVTUGdxMUhDb0plLWlmcWdqMEE?oc=5",
+   "quelle": "Yahoo Finance Singapore",
+   "zeit": "2026-12-18T14:50:26Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Yahoo Finance veröffentlicht eine allgemeine Kursübersicht zur Apple-Aktie. Es werden keine neuen Ereignisse oder Zahlen genannt.",
+   "wirkung": "Eine reine Kursübersicht liefert keine neue Information, die den Kurs bewegen könnte. Die Meldung hat praktisch keine eigene Wirkung.",
+   "sicherheit": 0.8,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T02:44:29Z",
+   "reaktion": {
+    "start": 330.08,
+    "1h": 1.88,
+    "seit": 2.33
    }
   },
   {
@@ -25963,7 +26126,8 @@
    "reaktion": {
     "start": 328.73,
     "1h": 0.32,
-    "seit": 2.75
+    "seit": 2.75,
+    "1d": null
    }
   },
   {
@@ -25997,7 +26161,8 @@
    "reaktion": {
     "start": 137.77,
     "seit": 2.5,
-    "1h": -1.28
+    "1h": -1.28,
+    "1d": null
    }
   },
   {
@@ -26176,6 +26341,42 @@
     "seit": 2.75,
     "1h": 0.32,
     "1d": null
+   }
+  },
+  {
+   "key": "2855fc98af6a17:AAPL",
+   "ticker": "AAPL",
+   "titel": "Mindestens 11 Personen festgenommen wegen mutmaßlichem Schmuggel von High-End-Nvidia-Chips nach China und Hongkong unter Beteiligung einer Foxconn-Tochter",
+   "titel_original": "At least 11 remanded over suspected smuggling of high-end Nvidia chips to mainland China and Hong Kong involving Foxconn subsidiary | Lianhe Zaobao",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOQUtscFVoenZaQ2dTU0JxeWFSWERJTEZMaFNFSHFwdTNKemJUMGNTZ1h2cW9YVUE2aXI5ek4wUGNYUGt2TDNLMUpkSWJHQUkwUTFMUV95NVJwV2t4ZElhZEJfVFI4TS01TUtCNWkzM25WVlZfdUVsWFlfRnhIWUpxaG40MGtNR3BqY1gxYUhETEFmdDRJN1JSWG9VVXFJWWFRMW5uVkRaOUR6ZkFGeU1hSEF6Z3h6V0RBOU9RNUN6bTFDSlhwWlFIUm1DeV9MYlFBM3c?oc=5",
+   "quelle": "联合早报",
+   "zeit": "2026-12-18T02:15:52Z",
+   "via": "foxconn",
+   "via_name": "Foxconn",
+   "knoten": [
+    "china",
+    "foxconn",
+    "iphone",
+    "zoelle"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 3,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Recht",
+   "zusammenfassung": "Mehrere Personen wurden festgenommen, weil sie Nvidia-Chips illegal nach China und Hongkong geschmuggelt haben sollen. Eine Tochtergesellschaft von Foxconn ist in den Fall verwickelt.",
+   "wirkung": "Foxconn montiert einen großen Teil der iPhones, daher kann ein Reputations- oder Compliance-Problem bei einer Tochter auf Apple abfärben, etwa durch verschärfte Kontrollen oder Lieferfragen. Ob Apple selbst betroffen ist, ist unklar, und die Verbindung zu iPhones ist indirekt.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -1.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T02:44:29Z",
+   "reaktion": {
+    "start": 328.7,
+    "1h": -0.42,
+    "1d": null,
+    "seit": 2.76
    }
   },
   {
@@ -60414,6 +60615,109 @@
    }
   },
   {
+   "key": "034cee7565c9d2:NVDA",
+   "ticker": "NVDA",
+   "titel": "Nvidia-Aktie hat 48 % verloren. Ist es Zeit zum Kaufen?",
+   "titel_original": "Nvidia Stock Has Dropped 48%. Is it Time to Buy?",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQkI0aFYzdU1hTmlRWFFKNmcxTkswNkhqUURCeUVPNHEwbkNnQmpjRUl2UXVpY1Ywc1c4UVJva2dQVlExSXpQd2diWHZta2ZQSlp2SWstLUo2QlFEZ2pKQmpkcnR2UWsxaWxMYWVtOHZRTXhrdVRCR09neTBZVURGWjVreGtCTkV0Y0NCZnVRVHNsdw?oc=5",
+   "quelle": "The Motley Fool",
+   "zeit": "2026-12-17T04:30:00Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "nvidia-datacenter"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Ein Meinungsartikel stellt fest, dass die Nvidia-Aktie in letzter Zeit etwa 48 % verloren hat, und fragt nach einer Kaufgelegenheit. Neue Fakten zur Geschäftsentwicklung nennt er nicht.",
+   "wirkung": "Der Artikel fasst einen bereits erfolgten Kursrückgang zusammen und bringt keine neue Information. Er kann die Stimmung der Anleger kurzfristig beeinflussen, ohne den Fundamentalbefund zu ändern.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    -1.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T02:44:40Z",
+   "reaktion": {
+    "start": 123.06,
+    "1h": 8.98,
+    "1d": 10.79,
+    "seit": 14.76
+   }
+  },
+  {
+   "key": "a8ee1578e4d07e:AAPL",
+   "ticker": "AAPL",
+   "titel": "TSMC plant 22,6 Milliarden US-Dollar teure 2-Nanometer-Chipfabrik im Brazos County, Texas",
+   "titel_original": "TSMC plans US$22.6 billion 2-nanometer Semiconductor fab in Brazos County, Texas",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdE1yZjU1VlhpRUxOS2Fkd2dMcmpCOXY5OFlVVy1WV2dNWlRTR2JWNVpaLTdKcG9Oa2s4S01aRUtFNC1wNHRxUktuczd6VkpZSVRYWDdaNktWcXNlUWxfbHROYnNzdHUwb1NCRE5BaUlpa2RET0pJZ24yMVVrM3AwTEp2M3Ytd3BJaVZwd3M1S1NTSGJaenNRVzdiSlpQN2NlTzBvVg?oc=5",
+   "quelle": "EEHerald",
+   "zeit": "2026-12-17T04:29:34Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "iphone",
+    "mac",
+    "tsmc",
+    "zoelle"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "langfristig",
+   "kategorie": "Kapital",
+   "zusammenfassung": "TSMC plant eine Investition von 22,6 Milliarden US-Dollar in eine Fabrik für 2-Nanometer-Chips in Texas. Die Produktion wäre ein langfristiges Projekt.",
+   "wirkung": "Eine US-Fertigung von TSMC könnte die Abhängigkeit von Taiwan verringern und Apple bei künftigen Chips mehr Versorgungssicherheit geben. Der Effekt auf den Kurs ist langfristig und die Umsetzung noch ungewiss.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T02:44:29Z",
+   "reaktion": {
+    "start": 326.49,
+    "1h": -0.01,
+    "1d": 0.26,
+    "seit": 3.45
+   }
+  },
+  {
+   "key": "a8ee1578e4d07e:NVDA",
+   "ticker": "NVDA",
+   "titel": "TSMC plant 2-Nanometer-Chipfabrik in Brazos County, Texas für 22,6 Mrd. US-Dollar",
+   "titel_original": "TSMC plans US$22.6 billion 2-nanometer Semiconductor fab in Brazos County, Texas",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdE1yZjU1VlhpRUxOS2Fkd2dMcmpCOXY5OFlVVy1WV2dNWlRTR2JWNVpaLTdKcG9Oa2s4S01aRUtFNC1wNHRxUktuczd6VkpZSVRYWDdaNktWcXNlUWxfbHROYnNzdHUwb1NCRE5BaUlpa2RET0pJZ24yMVVrM3AwTEp2M3Ytd3BJaVZwd3M1S1NTSGJaenNRVzdiSlpQN2NlTzBvVg?oc=5",
+   "quelle": "EEHerald",
+   "zeit": "2026-12-17T04:29:34Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "nvidia-datacenter",
+    "tsmc"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "langfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "TSMC plant eine 2-Nanometer-Fabrik in Brazos County, Texas, mit einem Investitionsvolumen von 22,6 Mrd. US-Dollar. Die Fertigung soll in den USA ausgebaut werden.",
+   "wirkung": "Da TSMC alle Nvidia-GPUs fertigt, kann eine zusätzliche US-Kapazität langfristig die Lieferrisiken verringern und Nvidia-Chips näher an den US-Kunden bringen. Der Effekt auf den Kurs ist aber erst in einigen Jahren spürbar und ist teilweise bereits bekannt.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T02:44:40Z",
+   "reaktion": {
+    "start": 123.06,
+    "1h": 8.98,
+    "1d": 10.79,
+    "seit": 14.76
+   }
+  },
+  {
    "key": "cd5a8504808cf9:AAPL",
    "ticker": "AAPL",
    "titel": "TSMC plant 2-nm-Chipfabrik in Texas für 22,6 Milliarden US-Dollar",
@@ -60450,6 +60754,40 @@
    }
   },
   {
+   "key": "cd5a8504808cf9:NVDA",
+   "ticker": "NVDA",
+   "titel": "TSMC plant 2-Nanometer-Chipfabrik für 22,6 Mrd. US-Dollar in Texas",
+   "titel_original": "TSMC plans US$22.6 billion 2nm chip fab in Texas",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1TRmtXbkM1OE8xeWUxUEpLcjZOYWcyZHE2c1J1UkRKdkRueExoQ0FIU1RiWWNVakYtZXhPRGJ3Mm1kckJNRFRkYlhVajVvblllUGo5TzJ4OA?oc=5",
+   "quelle": "Focus Taiwan",
+   "zeit": "2026-12-17T04:27:00Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "nvidia-datacenter",
+    "tsmc"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "langfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "Focus Taiwan berichtet über dieselbe Investition von TSMC in eine 2-Nanometer-Fabrik in Texas über 22,6 Mrd. US-Dollar. Es handelt sich um eine Doppelberichterstattung zur gleichen Nachricht.",
+   "wirkung": "Die Investition stärkt langfristig die US-Fertigungsbasis von TSMC und damit auch die Versorgungssicherheit für Nvidia. Da die Nachricht bereits bekannt ist, ist der zusätzliche Kursimpuls gering.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T02:44:40Z",
+   "reaktion": {
+    "start": 123.06,
+    "1h": 8.98,
+    "1d": 10.79,
+    "seit": 14.76
+   }
+  },
+  {
    "key": "4a3613e2152ff7:AAPL",
    "ticker": "AAPL",
    "titel": "TSMC-Aktien steigen nach Investitionsplan von 22,6 Milliarden Dollar in Texas",
@@ -60480,6 +60818,74 @@
     "1h": -0.01,
     "seit": 3.45,
     "1d": 1.01
+   }
+  },
+  {
+   "key": "4a3613e2152ff7:NVDA",
+   "ticker": "NVDA",
+   "titel": "TSMC-Aktien steigen nach 22,6-Mrd.-Dollar-Investitionsplan in Texas",
+   "titel_original": "TSMC Shares Climb After $22.6 Billion Investment Plan in Texas",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPampWSWFPU0Z0SHdaYlpkRWF2emxxNEx6S2REOEtaeUVTZ2lWYVNMOHk3YnZvVGdsSDBaZ213RjdzMExCZ191eVNXRFRibWVGX25ZNDI1S05Kc0xEb0k1UzZpUGhnLWhPMXM4TjcyTUZjNzdKVG1xYUNMcDF4TDliS1pqS0VMa2JxVFNSdi1WRGMzOGd1MUZXMzVjVHE1Ujk3ZVVDNDZRTDhMbzJlU2hCV3hHSWE?oc=5",
+   "quelle": "marketscreener.com",
+   "zeit": "2026-12-17T04:25:18Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "nvidia-datacenter",
+    "tsmc"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Kapital",
+   "zusammenfassung": "Die TSMC-Aktie legte nach Bekanntgabe des Investitionsplans für Texas zu. Der Kursanstieg betrifft direkt den Zulieferer.",
+   "wirkung": "Der Kursanstieg bei TSMC spiegelt die Erwartung höherer Kapazitäten wider und wirkt sich nur mittelbar auf Nvidia aus. Für Nvidia bedeutet das eine etwas bessere Versorgungsperspektive, aber keine unmittelbare Kursbewegung.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T02:44:40Z",
+   "reaktion": {
+    "start": 123.06,
+    "1h": 8.98,
+    "1d": 10.79,
+    "seit": 14.76
+   }
+  },
+  {
+   "key": "61a3974691dd83:NVDA",
+   "ticker": "NVDA",
+   "titel": "SK Hynix erhöht HBM-Produktion trotz starkem DRAM-Preisanstieg",
+   "titel_original": "SK Hynix boosts HBM output despite DRAM price surge",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOT2pNRFo0dFFObjlON0xMQUNVNVZqbmtkYTZZUndjRUNnRVU5eXVhZ0RGaGMtSVM2a1E3c1dkS0NSa2JuOWNlTW5YcXF5Yk56eUZLeU5sYU9nOXQ2Ym01VDQ3MjNLOFVCWW9nU1lOOWdqQ1F3LU1nVDhZdHFYRU1hdkNlWHM2b0Ruc19oN3R3?oc=5",
+   "quelle": "digitimes",
+   "zeit": "2026-12-17T04:16:21Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "nvidia-datacenter",
+    "sk-hynix"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 3,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "SK Hynix steigert trotz stark steigender DRAM-Preise die Produktion von HBM-Speicher. HBM ist ein wichtiger Bestandteil der Nvidia-Rechenzentrums-GPUs.",
+   "wirkung": "Mehr HBM-Kapazität bei SK Hynix ist positiv, weil Engpässe bei Speicher die Auslieferung von Nvidia-GPUs bremsen können. Steigende DRAM-Preise können aber die Kosten erhöhen und die Marge belasten, weshalb die Netto-Wirkung unsicher bleibt.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -1.0,
+    2.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T02:44:40Z",
+   "reaktion": {
+    "start": 123.06,
+    "1h": 8.98,
+    "1d": 10.79,
+    "seit": 14.76
    }
   },
   {
