@@ -1,6 +1,104 @@
 {
- "stand": "2026-12-19T04:37:03Z",
+ "stand": "2026-12-19T04:52:08Z",
  "meldungen": [
+  {
+   "key": "554d6b12c77af4:NVDA",
+   "ticker": "NVDA",
+   "titel": "KI-Verschlüsselungsbedrohung: Microsoft will Windows und Office bis 2027 quantensicher machen",
+   "titel_original": "AI encryption threat: Microsoft wants to make Windows and Office quantum-safe by 2027",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNTzVNMUF1WWpJbUc1UUtWWU5OUklNcUxEVTJCd0s0eGhOdklVMnFfSFBSXzB6WGZOVU5KVFBnUnhSNlBHWXJOQVdIbnJ5aWNLNWxQc0ZQOVRBa3RCS1NPNVJjYnNqUTVSZDFIQlVIcDlHNjNHOXJGX2F6QVRRQjAtSTVRWWFsVUF2Y1pKRzAtRTNyRHdINVNTVGVsTkxmVEh3WnJvU1Vtek5DNkN6NDZJWjdWcVVNNVFrVjlmRUtCV0w4WUJwUjU2Rm0wYXh1b1pEeEZqMklEcGlDdFcx0gHiAUFVX3lxTFBvNkR0ZERXcUxxZXozajY4YVg5Sk9ZTFZLeTdZVnI0Z2lPRlZ1cEdJWmZKWWRId0Fsbm9yNHBUZWJKZ3lUQ21KeVBEZ1N6eFpRU2c4S0JyNllVVUJIMWE3TDBUcWxfSkx3RW9OSjJNYkdRYnItUlpObXNuU0lmZTdCZHZ5azJrVEtUZWlOdW1oWUNjSFJReGc1Mnd4ajV2N1ByUXdXVzBmbnpUWV9BTy11SWFLcUp1UDI3SHI5ZFlrTExuWGl2Y1FqZlU5VDVWYlBvWkE5b0l2SExkUHA2UEVqQmc?oc=5",
+   "quelle": "Livemint",
+   "zeit": "2026-12-19T04:33:56Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft",
+    "nvidia-datacenter"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "langfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "Microsoft kündigt an, Windows und Office bis 2027 gegen Bedrohungen durch KI und Quantencomputer abzusichern. Die Meldung betrifft Nvidia nur indirekt als Kunde.",
+   "wirkung": "Für Nvidia ergibt sich daraus kaum ein direkter Effekt auf den Kurs. Denkbar ist allenfalls, dass Sicherheitsthemen künftig Investitionen in Rechenzentren und KI-Infrastruktur beeinflussen, das bleibt aber sehr unsicher und dürfte kurzfristig nicht bewegen.",
+   "sicherheit": 0.3,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T04:49:41Z",
+   "reaktion": {
+    "start": 141.22,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "554d6b12c77af4:NBIS",
+   "ticker": "NBIS",
+   "titel": "KI-Verschlüsselungsbedrohung: Microsoft will Windows und Office bis 2027 quantensicher machen",
+   "titel_original": "AI encryption threat: Microsoft wants to make Windows and Office quantum-safe by 2027",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNTzVNMUF1WWpJbUc1UUtWWU5OUklNcUxEVTJCd0s0eGhOdklVMnFfSFBSXzB6WGZOVU5KVFBnUnhSNlBHWXJOQVdIbnJ5aWNLNWxQc0ZQOVRBa3RCS1NPNVJjYnNqUTVSZDFIQlVIcDlHNjNHOXJGX2F6QVRRQjAtSTVRWWFsVUF2Y1pKRzAtRTNyRHdINVNTVGVsTkxmVEh3WnJvU1Vtek5DNkN6NDZJWjdWcVVNNVFrVjlmRUtCV0w4WUJwUjU2Rm0wYXh1b1pEeEZqMklEcGlDdFcx0gHiAUFVX3lxTFBvNkR0ZERXcUxxZXozajY4YVg5Sk9ZTFZLeTdZVnI0Z2lPRlZ1cEdJWmZKWWRId0Fsbm9yNHBUZWJKZ3lUQ21KeVBEZ1N6eFpRU2c4S0JyNllVVUJIMWE3TDBUcWxfSkx3RW9OSjJNYkdRYnItUlpObXNuU0lmZTdCZHZ5azJrVEtUZWlOdW1oWUNjSFJReGc1Mnd4ajV2N1ByUXdXVzBmbnpUWV9BTy11SWFLcUp1UDI3SHI5ZFlrTExuWGl2Y1FqZlU5VDVWYlBvWkE5b0l2SExkUHA2UEVqQmc?oc=5",
+   "quelle": "Livemint",
+   "zeit": "2026-12-19T04:33:56Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft",
+    "nebius-cloud"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "langfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "Microsoft kündigt an, seine Office- und Windows-Produkte bis 2027 gegen Bedrohungen durch KI-gestützte Verschlüsselungsangriffe und Quantencomputer abzusichern. Die Meldung betrifft Nebius nur indirekt als Kunde von Microsoft.",
+   "wirkung": "Die Ankündigung hat für Nebius kaum direkte Auswirkungen auf Umsatz oder Margen. Ein Kunde, der stark in Sicherheit und Infrastruktur investiert, könnte mittelfristig die Nachfrage nach Rechenkapazität leicht erhöhen, das ist aber sehr unsicher und eher Hintergrundrauschen.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T04:49:46Z",
+   "reaktion": {
+    "start": 106.17,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "94d95746b73dd0:NBIS",
+   "ticker": "NBIS",
+   "titel": "Nebius-Aktie: Herabstufung durch Baird und eine 40-Milliarden-Dollar-Investitionsfrage über dem KI-Cloud-Rally",
+   "titel_original": "Nebius Stock: Baird's Rating Cut and a $40 Billion Capex Question Loom Over the AI Cloud Rally",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPdVlFMFJHLUtOc2NxWjZwLVktQUxGMU5OakY4SjJ4VXQ4YUNYZXgwV1pnbEQ3b3dwUXl2VjJGd2RpSFVncHg0c1NQSEt1TlBUMlRQMEdQOHR6dDJfMzJRSGZMYWVtSHRSc0EtX3drQnRSTjlhX2JRYzl4ZTc1UE85ODlTUGlDT2xaQTNueTQxSENyd3RicjAtaU9rdHlORFNTcElldDFFZUJDZFhFZFZMdUl0TjAtSkExOGJsTmk3aDJScF93aHc4UDhXU2RTc3pIQ0dnYVdqUURtWkt4dHBNaFVVck5yMlpsOEpnemxZbG5xbmt2eHk4?oc=5",
+   "quelle": "AD HOC NEWS",
+   "zeit": "2026-12-19T04:31:59Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "finanzierung",
+    "ki-boom",
+    "nebius-cloud",
+    "rz-ausbau"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Die Investmentbank Baird hat ihre Bewertung der Nebius-Aktie herabgestuft, zugleich wird die Frage nach geplanten Investitionen von rund 40 Milliarden Dollar diskutiert. Die Meldung beschreibt eine Rally im KI-Cloud-Sektor, die durch die Abstufung unter Druck geraten könnte.",
+   "wirkung": "Eine Herabstufung kann kurzfristig Verkaufsdruck erzeugen, besonders nach einer Rally. Die geplanten Investitionen von etwa 40 Milliarden Dollar belasten über Schulden und Kapitalerhöhungen die Bilanz, wodurch Anleger verunsichert werden können. Der Effekt hängt davon ab, wie stark die Abstufung bereits eingepreist ist.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -8.0,
+    -2.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T04:49:46Z",
+   "reaktion": {
+    "start": 106.17,
+    "seit": 0.0
+   }
+  },
   {
    "key": "598505c00064bd:NVDA",
    "ticker": "NVDA",
@@ -92,6 +190,38 @@
    ],
    "methode": "ki",
    "gefunden": "2026-12-19T04:34:35Z",
+   "reaktion": {
+    "start": 141.22,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "aacdc5667534a3:NVDA",
+   "ticker": "NVDA",
+   "titel": "Rapid7 (RPD): KI-Sicherheitsoffensive rückt Bewertungsstory wieder in den Fokus",
+   "titel_original": "Rapid7 (RPD) AI Security Push Puts Its Valuation Story Back In Focus",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/rapid7-rpd-ai-security-push-041607705.html?.tsrc=rss",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-19T04:16:07Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "cuda",
+    "nvidia-datacenter"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Kooperation",
+   "zusammenfassung": "Rapid7 arbeitet mit Nvidia zusammen und bindet Nvidias Open-Source-Scanner garak in das Metasploit Framework ein. Die Meldung betrifft vor allem die Aktie von Rapid7, Nvidia ist nur Kooperationspartner.",
+   "wirkung": "Für Nvidias Kurs ist die Kooperation praktisch unbedeutend, da es um ein kleines Software-Werkzeug geht. Die Meldung ist eher ein positives Randsignal für Nvidias Softwareökosystem, ohne spürbaren Einfluss auf die Bewertung.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T04:49:41Z",
    "reaktion": {
     "start": 141.22,
     "seit": 0.0
@@ -25171,7 +25301,8 @@
    "reaktion": {
     "start": 9.32,
     "1h": 2.84,
-    "seit": 11.8
+    "seit": 11.8,
+    "1d": null
    }
   },
   {
@@ -25204,7 +25335,8 @@
    "reaktion": {
     "start": 11.25,
     "1h": 2.84,
-    "seit": 17.42
+    "seit": 17.42,
+    "1d": null
    }
   },
   {
@@ -25239,7 +25371,8 @@
    "reaktion": {
     "start": 137.77,
     "seit": 2.5,
-    "1h": -1.28
+    "1h": -1.28,
+    "1d": null
    }
   },
   {
@@ -25271,7 +25404,8 @@
    "reaktion": {
     "start": 137.77,
     "seit": 2.5,
-    "1h": -1.28
+    "1h": -1.28,
+    "1d": null
    }
   },
   {
@@ -25307,7 +25441,8 @@
    "reaktion": {
     "start": 328.73,
     "1h": 0.32,
-    "seit": 2.75
+    "seit": 2.75,
+    "1d": null
    }
   },
   {
@@ -25341,7 +25476,8 @@
    "reaktion": {
     "start": 137.77,
     "1h": -1.28,
-    "seit": 2.5
+    "seit": 2.5,
+    "1d": null
    }
   },
   {
@@ -25375,7 +25511,8 @@
    "reaktion": {
     "start": 33.05,
     "1h": 2.21,
-    "seit": 11.1
+    "seit": 11.1,
+    "1d": null
    }
   },
   {
@@ -25409,7 +25546,8 @@
    "reaktion": {
     "start": 9.32,
     "1h": 2.84,
-    "seit": 11.8
+    "seit": 11.8,
+    "1d": null
    }
   },
   {
@@ -25443,7 +25581,8 @@
    "reaktion": {
     "start": 11.25,
     "1h": 2.84,
-    "seit": 17.42
+    "seit": 17.42,
+    "1d": null
    }
   },
   {
