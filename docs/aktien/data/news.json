@@ -1,6 +1,103 @@
 {
- "stand": "2026-12-19T09:37:58Z",
+ "stand": "2026-12-19T09:53:00Z",
  "meldungen": [
+  {
+   "key": "112b441794144e:NVDA",
+   "ticker": "NVDA",
+   "titel": "Windows 11: Microsoft streicht Legacy-BIOS, UEFI wird Startvoraussetzung",
+   "titel_original": "Windows 11: Microsoft streicht Legacy-BIOS, UEFI wird Startvoraussetzung",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZEVkWnpacElHQjdkaFgzcXUxX3dRdG1hbnFkbXQtclpxN3JqcTdhWV9lRGxYSWliVHpKNElGdzhoWjh1eThMWGZ0UUVkMkJIRFB3RE5qZVdpanZtUEozYlhHS0FFN3BBZ1djOVpYbkJCTy10cTR2QkMxVEpUNWw2dDJFWktyTlhaU0QtYThiMXpla0hUS3lHUVJSdzBHQQ?oc=5",
+   "quelle": "BornCity",
+   "zeit": "2026-12-19T09:35:07Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "geforce",
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "langfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "Microsoft setzt für Windows 11 künftig UEFI als Startvoraussetzung und entfernt die Unterstützung für Legacy-BIOS. Es handelt sich um eine technische Plattformentscheidung ohne direkten Bezug zu Nvidia.",
+   "wirkung": "Für Nvidia ergibt sich kaum ein direkter Effekt, da es um PC-Firmware geht und nicht um Rechenzentrum-GPUs. Mittelbar könnte ein Upgrade-Zyklus bei PCs minimal Gaming-Nachfrage (GeForce) beeinflussen, das bleibt aber sehr unsicher und gering.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T09:50:33Z",
+   "reaktion": {
+    "start": 141.22,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "a57ef443d43b1f:AAPL",
+   "ticker": "AAPL",
+   "titel": "Apple Aktie: Der Mac mini wird jetzt in Houston montiert",
+   "titel_original": "Apple Aktie: Der Mac mini wird jetzt in Houston montiert",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZTRqSzI4dHJycjZhSkpHcjlOUmlqTmxhQ2o1c2l5U0YtcG84TU5YNV8wSUpOdXY0X1gzT0dfRDhUUnJDU0xzamJlMmZobFB3djlKVV9hU1VyeEhub3l1RFRWRW9OUVZWV2NqdDBLaFQ1akozVWNGYkhXREkzMXFVbnRjeWpUNUpGbkNselRyWFM4WVRDOUE?oc=5",
+   "quelle": "Börse Global",
+   "zeit": "2026-12-19T09:33:20Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "china",
+    "mac",
+    "zoelle"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "Apple lässt den Mac mini künftig in Houston, Texas, montieren. Der Text ist sehr knapp, weitere Details zu Umfang und Zeitplan fehlen.",
+   "wirkung": "Die Verlagerung der Montage nach Texas kann die Abhängigkeit von China verringern und passt zu Apples Strategie, Lieferketten zu diversifizieren. Der Effekt auf Umsatz und Kurs dürfte gering sein, da der Mac mini ein kleines Produkt ist. Unsicher bleibt, ob dahinter zusätzliche Kosten oder Zölle stehen.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    0.5
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T09:50:26Z",
+   "reaktion": {
+    "start": 337.76,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "3f8a6538bbaf99:NVDA",
+   "ticker": "NVDA",
+   "titel": "Microsoft verschiebt Frist für Post-Quanten-Kryptografie auf Ende 2027, begründet mit KI-entdeckten mathematischen Angriffen",
+   "titel_original": "Microsoft Pulls Post-Quantum Cryptography Deadline to End of 2027, Citing AI-Discovered Math Attacks",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQN3pZak1EWHRzM3RRT0Z5ZkFxZWluME41djZKRnJuVWVGQmtzV0s5aVJzdUo4b1VJV3RxQ3UyUW02UmJoYTAtWE5qVGpyQUgwRVRBNGx0ZTRJcXg2dm1iLXlxcWs5Ti1VNzlUWTBVUzdlbWR2LTlHRXhubjdVdFFvWDQ1U25fa2ViUVpHNDI3QUZfWGtlYUNON1BjV045UzdsenpISg?oc=5",
+   "quelle": "AI Weekly",
+   "zeit": "2026-12-19T09:28:23Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "ki-boom",
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "langfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "Microsoft zieht seine Frist für den Umstieg auf Post-Quanten-Kryptografie auf Ende 2027 vor und begründet dies mit KI-gestützt entdeckten mathematischen Angriffen. Es geht um Sicherheitsarchitektur, nicht um Hardware-Nachfrage.",
+   "wirkung": "Ein direkter Einfluss auf den Nvidia-Kurs ist kaum erkennbar. Mittelbar könnte eine stärkere Beschäftigung mit KI-Sicherheit die Nachfrage nach Rechenleistung leicht stützen, das ist aber spekulativ und nicht quantifizierbar.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T09:50:33Z",
+   "reaktion": {
+    "start": 141.22,
+    "seit": 0.0
+   }
+  },
   {
    "key": "ff3ac91972c509:NVDA",
    "ticker": "NVDA",
@@ -158,7 +255,8 @@
    "gefunden": "2026-12-19T09:05:08Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -189,7 +287,8 @@
    "gefunden": "2026-12-19T09:05:08Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -220,7 +319,8 @@
    "gefunden": "2026-12-19T09:35:17Z",
    "reaktion": {
     "start": 337.76,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -751,6 +851,38 @@
     "start": 106.17,
     "seit": 0.0,
     "1h": null
+   }
+  },
+  {
+   "key": "0c6f82d8cab6cc:NVDA",
+   "ticker": "NVDA",
+   "titel": "Nvidia-Aktie über 20-Tage-Linie",
+   "titel_original": "Nvidia-Aktie über 20-Tage-Linie",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZVV3N0xUdUtvaVVkdTdlMkY5bFdoWUxUMG5jOW81MjgtVnFhM1UyY09NY1Z4UXlPSXVsUDFQT0xrUW5YandTRTJwM0ViSXJoT3RYSHVGTmdfbEhIRGcxVFh4RVpraWJuUHR5TEM0Tk5ZZGhETDNuVDJONlAyQnMweQ?oc=5",
+   "quelle": "boerse.de",
+   "zeit": "2026-12-19T07:32:00Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "nvidia-datacenter"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Die Nvidia-Aktie notiert über ihrer 20-Tage-Linie, einem rein technischen Signal. Eine fundamentale Nachricht liegt nicht vor.",
+   "wirkung": "Technische Durchschnittslinien haben nur begrenzte Aussagekraft und spiegeln meist bereits gelaufene Kursbewegungen wider. Ein kurzfristiger Effekt ist möglich, aber schwach und unsicher.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -1.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T09:50:33Z",
+   "reaktion": {
+    "start": 141.22,
+    "1h": null,
+    "seit": 0.0
    }
   },
   {
@@ -23128,7 +23260,8 @@
    "reaktion": {
     "start": 137.77,
     "seit": 2.5,
-    "1h": -1.28
+    "1h": -1.28,
+    "1d": null
    }
   },
   {
@@ -23161,7 +23294,8 @@
    "reaktion": {
     "start": 137.77,
     "seit": 2.5,
-    "1h": -1.28
+    "1h": -1.28,
+    "1d": null
    }
   },
   {
@@ -23193,7 +23327,8 @@
    "reaktion": {
     "start": 33.05,
     "1h": 2.21,
-    "seit": 11.1
+    "seit": 11.1,
+    "1d": null
    }
   },
   {
@@ -23225,7 +23360,8 @@
    "reaktion": {
     "start": 9.32,
     "1h": 2.84,
-    "seit": 11.8
+    "seit": 11.8,
+    "1d": null
    }
   },
   {
@@ -23258,7 +23394,8 @@
    "reaktion": {
     "start": 137.77,
     "seit": 2.5,
-    "1h": -1.28
+    "1h": -1.28,
+    "1d": null
    }
   },
   {
