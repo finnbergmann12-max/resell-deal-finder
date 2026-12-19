@@ -1,6 +1,102 @@
 {
- "stand": "2026-12-19T08:52:44Z",
+ "stand": "2026-12-19T09:07:41Z",
  "meldungen": [
+  {
+   "key": "19d4e6a47e10b5:NBIS",
+   "ticker": "NBIS",
+   "titel": "CoreWeave sichert sich 4,3 Mrd. $ Finanzierung",
+   "titel_original": "CoreWeave secured $4.3 billion in financing, wh...",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOV3B1UzA5Z3JPYXluLUY1bV9RZWJSdnpUOU9GSWp2T2s2b3RsZ0wzZ0xqRVFabVA5aGtVMUxUVUdtVWk2WUdGQXNZaGVvc21BNV9xSHBqSk5hS1Z4SUo4c2wzbC0tVEZkeDNDZnNHZTluanNTZGt5ZmhYclk2d1hyY3h1c1VNbWVmNmg4M3J3?oc=5",
+   "quelle": "Pluang",
+   "zeit": "2026-12-19T08:57:08Z",
+   "via": "coreweave",
+   "via_name": "CoreWeave",
+   "knoten": [
+    "coreweave",
+    "finanzierung",
+    "ki-boom"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Kapital",
+   "zusammenfassung": "CoreWeave, der größte direkte Konkurrent von Nebius im Bereich KI-Cloud, hat laut Meldung 4,3 Mrd. $ an Finanzierung eingeworben. Der Titel ist angeschnitten, weitere Details fehlen.",
+   "wirkung": "Mehr Kapital für CoreWeave stärkt den Wettbewerber bei der Kapazitätserweiterung, was den Preisdruck im Markt für GPU-Miete erhöhen könnte. Gleichzeitig zeigt es, dass Kapitalgeber den Sektor weiter finanzieren, was für die Branche insgesamt eher neutral bis leicht positiv wirkt.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -1.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T09:05:18Z",
+   "reaktion": {
+    "start": 106.17,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "d165078e2811a5:NVDA",
+   "ticker": "NVDA",
+   "titel": "Warum beschleunigt Microsoft sein Verschlüsselungs-Upgrade? Es befürchtet, dass KI zuerst eine Schwachstelle findet",
+   "titel_original": "Why is Microsoft speeding up its encryption upgrade? It now fears AI could find a weakness first",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOVFHa21hdW1Ub1dRWFlwVjAzSUtsRGNuMGNxaG5pUW9fa0stVE8wQU5KdGEteG9HQUo4dVFUZ3N6ZUgtMHhMeWNLdy0xYjY2cTNmV2tLbXBPQ3JKUFhpbnVPZjZTWTFnQXhLeGI3eFlOMjN5RjRZa0VuTm96Zy1mWTgzVjk2bi0yYmVKdVI5R2dDZEhyVWZDdmIyNG5GZ3EyVWhwTDNNWUpOcnVLVkE2TzhCckhJdw?oc=5",
+   "quelle": "Nacionale",
+   "zeit": "2026-12-19T08:52:57Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "ki-boom",
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "langfristig",
+   "kategorie": "Recht",
+   "zusammenfassung": "Microsoft beschleunigt die Umstellung auf quantensichere Verschlüsselung, weil KI-Systeme Schwachstellen eventuell schneller finden könnten. Es handelt sich um eine Sicherheitsthematik ohne direkten Bezug zu Nvidia.",
+   "wirkung": "Für den Nvidia-Kurs ist die Meldung praktisch ohne unmittelbare Wirkung. Mittelbar könnte das Thema KI-Sicherheit die Nachfrage nach Rechenleistung berühren, das ist jedoch nicht absehbar.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T09:05:08Z",
+   "reaktion": {
+    "start": 141.22,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "7197f938e24423:NVDA",
+   "ticker": "NVDA",
+   "titel": "Microsoft verschiebt Ziel für quantensichere Verschlüsselung auf 2027",
+   "titel_original": "Microsoft Moves Quantum-Safe Target to 2027",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE43SmdZYl94OUIzcURQQ2tRQzAzdFE1MUZOSFBid0tVa25YaWFMQVZZbmM4UWR4MlpOQzRLV3lXWVVSQWxkczNYX0dQbW1jbDJsZXY2LVhDVzBpOEJITEVSOTcwMnJzUFl6X2M4OXVoWnlybUE0dlppZXhtc0xDdw?oc=5",
+   "quelle": "remio",
+   "zeit": "2026-12-19T08:50:49Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "langfristig",
+   "kategorie": "Management",
+   "zusammenfassung": "Microsoft setzt sein Ziel für den Umstieg auf quantensichere Verschlüsselung auf das Jahr 2027. Es handelt sich um eine interne Sicherheitsplanung.",
+   "wirkung": "Eine rein technische Sicherheitsplanung von Microsoft hat für Nvidia praktisch keine Kursrelevanz. Ein direkter Einfluss auf Umsatz oder Aufträge ist nicht erkennbar.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T09:05:08Z",
+   "reaktion": {
+    "start": 141.22,
+    "seit": 0.0
+   }
+  },
   {
    "key": "e5ffa44f79aab8:NVDA",
    "ticker": "NVDA",
@@ -293,6 +389,40 @@
    "gefunden": "2026-12-19T08:05:10Z",
    "reaktion": {
     "start": 36.72,
+    "seit": 0.0,
+    "1h": null
+   }
+  },
+  {
+   "key": "63e90dc1081822:AAPL",
+   "ticker": "AAPL",
+   "titel": "Fast 100 Nvidia-Chips aus Foxconn-Tochter gestohlen",
+   "titel_original": "Nearly 100 Nvidia Chips Stolen from Foxconn Unit",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVFZzWlJDZVpxV0J4T1B2RHZTSGpXU2hfMDNYWXc3Z3M4MTA3Z2lZM2tBT01sN051WHcweWJjME5NbEM0S083RFBxWHBZZ1RSYXVPeVpYSTB5RnVmWXVXVC1OcTFINm1qcGpIbEtoSlEwQ2NrU2JEYTFRMTlveUdBMDFlck1MM1lIT3dxTEM2U19nQlJ1Z0FEUUVSNA?oc=5",
+   "quelle": "News Karnataka",
+   "zeit": "2026-12-19T07:51:23Z",
+   "via": "foxconn",
+   "via_name": "Foxconn",
+   "knoten": [
+    "apple-services",
+    "foxconn"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "Bei einer Tochtergesellschaft von Foxconn, dem Montagepartner von Apple, sollen fast 100 Nvidia-Chips gestohlen worden sein. Die Meldung betrifft Apple nur mittelbar, da der Vorfall eine Foxconn-Einheit trifft und keine Apple-Produkte nennt.",
+   "wirkung": "Ein direkter Effekt auf Apples Produktion oder Umsätze ist unwahrscheinlich, solange die Montagelinien nicht betroffen sind. Falls der Vorfall Sicherheitsmängel bei Foxconn offenlegt oder Lieferengpässe nach sich zieht, könnte das Vertrauen in die Lieferkette leicht belasten. Die Informationslage ist dünn, der Kurseinfluss dürfte gering bleiben.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -0.5,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T09:05:00Z",
+   "reaktion": {
+    "start": 337.76,
+    "1h": null,
     "seit": 0.0
    }
   },
@@ -483,6 +613,38 @@
     "start": 106.17,
     "seit": 0.0,
     "1h": null
+   }
+  },
+  {
+   "key": "a0b5a089b8b523:AAPL",
+   "ticker": "AAPL",
+   "titel": "Apple-Aktie über 50-Tage-Linie",
+   "titel_original": "Apple-Aktie über 50-Tage-Linie",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBidzF0c0JMMnRGZC1JT1RFZzViQzBnck44SVpBbl9Rdk9LR3ZwLXJQaElZaC1WU2NxYTNhSlpBQTJHdXJ4LXVPOFlET21WRVJPcXZzTVRtN0Q4NS1aNXhuM3JPQTZWQV84aFdQRzA2Q1BJSzg4bDh2d3FpSXdENk0?oc=5",
+   "quelle": "boerse.de",
+   "zeit": "2026-12-19T07:25:00Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "tim-cook"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Die Apple-Aktie notiert über ihrem 50-Tage-Durchschnitt, was in der technischen Analyse als kurzfristig positives Signal gilt. Es handelt sich um eine reine Kursbeobachtung ohne neue Unternehmensinformation.",
+   "wirkung": "Technische Signale wie der Durchschnittsbruch haben nur begrenzte Aussagekraft und sind oft bereits eingepreist. Der Effekt auf den Kurs dürfte gering und kurzlebig sein. Die Einschätzung ist unsicher, da sie allein auf Chartdaten beruht.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T09:05:00Z",
+   "reaktion": {
+    "start": 337.76,
+    "1h": null,
+    "seit": 0.0
    }
   },
   {
@@ -16465,6 +16627,40 @@
    }
   },
   {
+   "key": "1d0210ff029e7f:NBIS",
+   "ticker": "NBIS",
+   "titel": "CoreWeave und Nebius kämpfen mit KI-Zweifeln, Analysten bleiben gelassen",
+   "titel_original": "CoreWeave, Nebius Wrestle With AI Doubts But Analysts Don’t Care",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQTdpVE02Z0huNE5EaGxHd0hzZl8ybUN0UUFuWlRPUndtMEt1OGhOYWpPM1dBZEpHVFFnc3FBMzIxc2hDamxYM21FVU51ZlhUaEM2d2JGc0k0Z1ZYVUN3RE5PTHN5YnBNc1pTNS1neDZLR1ZLSFBXQnA4YXE0Mm9MS3lPTTczR2xhdmg1NUZ5bXF1WE15bkh0SlFJNmRGRDJjOUJYVHd5b1VvWlhjQzV6TXVNRUw?oc=5",
+   "quelle": "Bloomberg",
+   "zeit": "2026-12-18T14:36:23Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "coreweave",
+    "ki-boom",
+    "nebius-cloud"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Bloomberg berichtet, dass die Aktien von CoreWeave und Nebius unter Zweifeln an den KI-Ausgaben leiden, Analysten sich davon aber wenig beeindrucken lassen. Die Meldung beschreibt damit die aktuelle Stimmungslage im Sektor.",
+   "wirkung": "Die Stimmung im Neocloud-Sektor ist gedämpft, was kurzfristig Druck auf den Kurs ausüben kann. Die gelassene Haltung der Analysten könnte jedoch eine Stabilisierung unterstützen, die Richtung bleibt unsicher.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -3.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T09:05:18Z",
+   "reaktion": {
+    "start": 106.23,
+    "1h": -1.31,
+    "seit": -0.06
+   }
+  },
+  {
    "key": "7549b00b5c6aa8:NVDA",
    "ticker": "NVDA",
    "titel": "Aktienmarkt „verzweifelt auf der Suche nach einer Erholung“ und handelt irrational“ im Nvidia-Skandal: Zitron",
@@ -23130,7 +23326,8 @@
    "reaktion": {
     "start": 137.77,
     "seit": 2.5,
-    "1h": -1.28
+    "1h": -1.28,
+    "1d": null
    }
   },
   {
@@ -23164,7 +23361,8 @@
    "reaktion": {
     "start": 33.08,
     "1h": 5.02,
-    "seit": 11.0
+    "seit": 11.0,
+    "1d": null
    }
   },
   {
@@ -23198,7 +23396,8 @@
    "reaktion": {
     "start": 9.315,
     "1h": 6.71,
-    "seit": 11.86
+    "seit": 11.86,
+    "1d": null
    }
   },
   {
@@ -23232,7 +23431,8 @@
    "reaktion": {
     "start": 11.27,
     "1h": 6.39,
-    "seit": 17.21
+    "seit": 17.21,
+    "1d": null
    }
   },
   {
@@ -23265,7 +23465,8 @@
    "reaktion": {
     "start": 328.73,
     "seit": 2.75,
-    "1h": 0.32
+    "1h": 0.32,
+    "1d": null
    }
   },
   {
@@ -23298,7 +23499,8 @@
    "reaktion": {
     "start": 328.73,
     "seit": 2.75,
-    "1h": 0.32
+    "1h": 0.32,
+    "1d": null
    }
   },
   {
@@ -23332,7 +23534,8 @@
    "reaktion": {
     "start": 137.77,
     "seit": 2.5,
-    "1h": -1.28
+    "1h": -1.28,
+    "1d": null
    }
   },
   {
@@ -23366,7 +23569,8 @@
    "reaktion": {
     "start": 137.97,
     "1h": -1.18,
-    "seit": 2.36
+    "seit": 2.36,
+    "1d": null
    }
   },
   {
@@ -23399,7 +23603,46 @@
    "reaktion": {
     "start": 328.73,
     "seit": 2.75,
-    "1h": 0.32
+    "1h": 0.32,
+    "1d": null
+   }
+  },
+  {
+   "key": "c345ccfd482b66:NBIS",
+   "ticker": "NBIS",
+   "titel": "Neocloud-Aktien leiden unter KI-Zweifeln, Analysten bleiben gelassen",
+   "titel_original": "Neocloud Stocks Struggle With AI Doubts But Analysts Don't Care",
+   "link": "https://finance.yahoo.com/technology/ai/articles/neocloud-stocks-struggle-ai-doubts-090004806.html?.tsrc=rss",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-18T09:00:04Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "coreweave",
+    "ki-boom",
+    "meta",
+    "microsoft",
+    "nebius-cloud",
+    "rz-ausbau"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Neocloud-Aktien wie CoreWeave und Nebius haben in den letzten Monaten an Wert verloren, weil Zweifel an den KI-Investitionswellen die Existenzfrage für diese Firmen aufwerfen. Analysten sehen dies offenbar gelassener.",
+   "wirkung": "Die anhaltende Skepsis gegenüber KI-Ausgaben belastet die Bewertung von Nebius, da der Kurs stark an den KI-Boom gekoppelt ist. Sollten KI-Investitionen tatsächlich nachlassen, wären Großkunden wie Microsoft und Meta betroffen, was die Nachfrage nach GPU-Kapazitäten schwächen würde. Die Unsicherheit ist hoch.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -5.0,
+    2.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T09:05:18Z",
+   "reaktion": {
+    "start": 102.3,
+    "1h": 3.84,
+    "1d": null,
+    "seit": 3.78
    }
   },
   {
@@ -23432,7 +23675,8 @@
    "reaktion": {
     "start": 328.7,
     "1h": -0.42,
-    "seit": 2.76
+    "seit": 2.76,
+    "1d": null
    }
   },
   {
@@ -23466,7 +23710,8 @@
    "reaktion": {
     "start": 137.77,
     "1h": -1.28,
-    "seit": 2.5
+    "seit": 2.5,
+    "1d": null
    }
   },
   {
@@ -45488,6 +45733,76 @@
     "seit": 2.94,
     "1h": -0.84,
     "1d": 1.43
+   }
+  },
+  {
+   "key": "5929713ff4d22d:AAPL",
+   "ticker": "AAPL",
+   "titel": "Top 5 Namen mit KI-Ausbau: Broadcom, Anthropic, CoreWeave, TSMC, Oracle – wer steht unter dem größten Test?",
+   "titel_original": "Top 5 Names Tied to AI Build-Outs: Broadcom (NASDAQ:AVGO), Anthropic (NASDAQ:ANT), CoreWeave (NASDAQ:CRWV), TSMC (NYSE:TSM), Oracle (NYSE:ORCL), Which Faces the Sharpest Test?",
+   "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQeU5CWUJ0Rkl5RDlIY3dJSWNtdmRFV21WdlRFUHFzZk1CMmwxYmNUNktwY1k3UjRUVndUQUxldnRkSW91dWp2WEV0ZDNEWHhVb2t2VmljcE9QMXBMc0dpM0pWSm9YeFl2UlFyOU5ZQmFLUXRGa1U4eHlnZXlNaEdLak9fWmtwUWhxdUxZaW1tMnJ1RmhOb2lQMmpnWElma3dXdDdkOHlBUnZYVlJLOXBDT3N5dXhUb1M1UDIxZjVwREVMNWw2dVg2QVYyZi1zTmkzUVB1bmdDVVZvYXMzTGxpVFRERld2Zl9LTGJydVRqQkE4dERUS0ZySUNBdUNERlRGY0FXOTRwN21RUEx2TzNWMmxDYUdnekFWOGhsUXIybnAtZlBHOGhsSTVwNzRjQQ?oc=5",
+   "quelle": "Kalkine",
+   "zeit": "2026-12-17T16:08:00Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "apple-intelligence",
+    "tsmc"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Ein Artikel nennt fünf Unternehmen, die vom Ausbau der KI-Infrastruktur profitieren, darunter TSMC als Chipfertiger. Die Meldung ist allgemein gehalten und enthält keine neuen Zahlen oder Ereignisse.",
+   "wirkung": "TSMC fertigt die Chips für Apple, daher wirkt sich die Lage bei TSMC indirekt auf Apple aus, etwa über Kapazitäten und Kosten. Der Artikel selbst ist jedoch eine Übersicht ohne konkrete Neuigkeit, der Kurseinfluss auf Apple dürfte gering sein. Die Einschätzung bleibt unsicher.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    0.5
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T09:05:00Z",
+   "reaktion": {
+    "start": 327.95,
+    "1h": 0.4,
+    "1d": 3.07,
+    "seit": 2.99
+   }
+  },
+  {
+   "key": "5929713ff4d22d:NVDA",
+   "ticker": "NVDA",
+   "titel": "Top 5 Namen im Umfeld des KI-Ausbaus: Broadcom, Anthropic, CoreWeave, TSMC, Oracle – wer steht vor dem größten Test?",
+   "titel_original": "Top 5 Names Tied to AI Build-Outs: Broadcom (NASDAQ:AVGO), Anthropic (NASDAQ:ANT), CoreWeave (NASDAQ:CRWV), TSMC (NYSE:TSM), Oracle (NYSE:ORCL), Which Faces the Sharpest Test?",
+   "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQeU5CWUJ0Rkl5RDlIY3dJSWNtdmRFV21WdlRFUHFzZk1CMmwxYmNUNktwY1k3UjRUVndUQUxldnRkSW91dWp2WEV0ZDNEWHhVb2t2VmljcE9QMXBMc0dpM0pWSm9YeFl2UlFyOU5ZQmFLUXRGa1U4eHlnZXlNaEdLak9fWmtwUWhxdUxZaW1tMnJ1RmhOb2lQMmpnWElma3dXdDdkOHlBUnZYVlJLOXBDT3N5dXhUb1M1UDIxZjVwREVMNWw2dVg2QVYyZi1zTmkzUVB1bmdDVVZvYXMzTGxpVFRERld2Zl9LTGJydVRqQkE4dERUS0ZySUNBdUNERlRGY0FXOTRwN21RUEx2TzNWMmxDYUdnekFWOGhsUXIybnAtZlBHOGhsSTVwNzRjQQ?oc=5",
+   "quelle": "Kalkine",
+   "zeit": "2026-12-17T16:08:00Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "broadcom",
+    "ki-boom",
+    "oracle",
+    "tsmc"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Ein Ausblick nennt fünf Unternehmen im KI-Ausbau, darunter TSMC und Oracle, und fragt, wer den größten Belastungstest bestehen muss. Es handelt sich um eine allgemeine Marktbetrachtung ohne neue Unternehmensdaten.",
+   "wirkung": "Die Meldung ist allgemein gehalten und nennt keine konkreten Zahlen. Für Nvidia ergibt sich indirekt ein Hinweis, dass die KI-Investitionswelle und TSMC als Fertiger im Fokus stehen, ein eindeutiger Kursimpuls ist daraus aber nicht ableitbar.",
+   "sicherheit": 0.55,
+   "erwartung": [
+    -1.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T09:05:08Z",
+   "reaktion": {
+    "start": 135.03,
+    "1h": 0.48,
+    "1d": 1.78,
+    "seit": 4.58
    }
   },
   {
