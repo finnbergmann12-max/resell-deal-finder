@@ -1,6 +1,71 @@
 {
- "stand": "2026-12-19T06:22:14Z",
+ "stand": "2026-12-19T06:37:19Z",
  "meldungen": [
+  {
+   "key": "be4f4bbf5200ac:NVDA",
+   "ticker": "NVDA",
+   "titel": "Microsoft Aktie: Beim Quantenschutz zieht das Tempo an!",
+   "titel_original": "Microsoft Aktie: Beim Quantenschutz zieht das Tempo an!",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOX09yWm9vSU13VmF2NVh1dVJtTV9HTmVaV3ZnNkhzb3dGZkVEQUZTTllWZXJVelJkdFlPWXFKQ1lORF9hc3BaTENheEhtWnZjak1LWVM5a19BSjY1ZTZxYkxVZExPci1veDEzSW9DOHV0Z1c4cVVWMHZOaWpHY3JVV0loM0R4V0I5X3dV?oc=5",
+   "quelle": "Finanztrends",
+   "zeit": "2026-12-19T06:27:03Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "langfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "Microsoft treibt laut Meldung die Entwicklung quantensicherer Verschlüsselung voran. Es handelt sich um eine allgemeine Branchenmeldung ohne direkten Bezug zu Nvidia.",
+   "wirkung": "Für Nvidia ergibt sich daraus kaum ein direkter Effekt, da Microsoft als Kunde zwar wichtig ist, Quantenschutz aber nicht den GPU-Einkauf betrifft. Eine Kursbewegung bei Nvidia ist hieraus nicht ableitbar.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T06:34:52Z",
+   "reaktion": {
+    "start": 141.22,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "f76cad57a3adfd:AAPL",
+   "ticker": "AAPL",
+   "titel": "Bericht: 100 Nvidia-KI-Chips aus Foxconn-Werk in Taiwan illegal nach China geschmuggelt",
+   "titel_original": "100 Nvidia AI chips from Taiwan’s Foxconn facility smuggled to China: Report",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOLXZtdGxMYkVhSll2RmZsVm8weHB5SG14MU5sZlhmNDdYNTRKbUloM3IwLUpXWldkaE05SFhCek80YW9ILUh2Mk5GVjFjUk1yNzRmMmdLcTMxdm13elUzX1lOWllMNHptY2hDSkhWd2ZzZW81elVEa1R1QWctSmNwbEdUVFVoNkxhYWZDR0xZVTFQSUVvajZlVHlR?oc=5",
+   "quelle": "tennews.in",
+   "zeit": "2026-12-19T06:25:39Z",
+   "via": "foxconn",
+   "via_name": "Foxconn",
+   "knoten": [
+    "china",
+    "foxconn",
+    "iphone",
+    "zoelle"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Recht",
+   "zusammenfassung": "Laut einem Bericht wurden etwa 100 Nvidia-KI-Chips aus einer Foxconn-Anlage in Taiwan illegal nach China gebracht. Die Meldung betrifft direkt den Zulieferer Foxconn, der iPhones montiert.",
+   "wirkung": "Ein Skandal bei Foxconn könnte Fragen zu Compliance und Exportkontrollen in der Lieferkette aufwerfen und Apple zu Stellungnahmen oder Prüfungen zwingen. Die Folgen für Apple sind bisher unklar und dürften begrenzt sein, solange keine Produktionsunterbrechung entsteht. Unsicher ist vor allem, wie stark das Thema im Handelsstreit mit China politisch aufgeladen wird.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -1.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T06:34:44Z",
+   "reaktion": {
+    "start": 337.76,
+    "seit": 0.0
+   }
+  },
   {
    "key": "4dc922fad44ae8:NVDA",
    "ticker": "NVDA",
@@ -97,6 +162,39 @@
    }
   },
   {
+   "key": "a6ad3765a2f4f9:NVDA",
+   "ticker": "NVDA",
+   "titel": "Wo ist Alice Huang?",
+   "titel_original": "Where Is Alice Huang?",
+   "link": "https://www.cnn.com/2026/12/19/business/video/where-is-alice-huang-will-ripley-digvid-hnk?cid=external-feeds_iluminar_yahoo&.tsrc=rss",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-19T05:42:27Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "china",
+    "exportverbot",
+    "jensen-huang"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Management",
+   "zusammenfassung": "Eine Frau, der eine Affäre mit Nvidia-CEO Jensen Huang nachgesagt wird und die angeblich Verbindungen zu chinesischen Geheimdiensten hat, ist untergetaucht. Der Bericht stammt aus einer unklaren Quelle und ist nicht bestätigt.",
+   "wirkung": "Persönliche Skandale und mögliche Verbindungen nach China können Unsicherheit über das Management und Reputationsrisiken schaffen, besonders vor dem Hintergrund der Chip-Exportregeln. Die Substanz des Berichts ist unklar, daher ist der Effekt auf den Kurs schwer abzuschätzen und dürfte begrenzt bleiben, sofern keine offiziellen Konsequenzen folgen.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -2.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T06:34:52Z",
+   "reaktion": {
+    "start": 141.22,
+    "seit": 0.0
+   }
+  },
+  {
    "key": "1c9794121578d2:QBTS",
    "ticker": "QBTS",
    "titel": "D-Wave gelangt auf die Shortlist von Israels Nexus-Programm, während sich der Quantensektor erholt",
@@ -126,7 +224,8 @@
    "gefunden": "2026-12-19T05:49:50Z",
    "reaktion": {
     "start": 10.42,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -17662,6 +17761,38 @@
    }
   },
   {
+   "key": "f66366270d7465:AAPL",
+   "ticker": "AAPL",
+   "titel": "Apple zahlte 595 Mrd. $ für eigene Aktien – heute sind sie 1,25 Bio. $ wert",
+   "titel_original": "Apple Paid $595B for Its Own Stock; It’s Worth $1.25T Now",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPb3lfSThfQW9iSjVrMnktTzlnblMyMDJRT0pnZWd1X0Q2WktVOV9IekdCWDh5TnVwVG13Uk9NQmRNLW9yNGhiTFFCVlpoa3hfWG1xcm9NTTBnMXpzN3MxSHlHU2R0NVVsNDBCQ00zaHdKNEJmU1lFNkh5eXk3My1QMGFfN0pZenNW?oc=5",
+   "quelle": "FourWeekMBA",
+   "zeit": "2026-12-18T12:56:12Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "tim-cook"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 1,
+   "zeitraum": "langfristig",
+   "kategorie": "Kapital",
+   "zusammenfassung": "Ein Analysebeitrag beschreibt die historischen Aktienrückkäufe von Apple, die heute deutlich im Wert gestiegen sind. Es handelt sich um eine Rückschau ohne neue Unternehmensnachricht.",
+   "wirkung": "Aktienrückkäufe signalisieren Kapitalrückführung an Aktionäre, aber der Beitrag bringt keine neue Information und ist größtenteils bereits eingepreist. Der Einfluss auf den Kurs dürfte gering sein.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T06:34:44Z",
+   "reaktion": {
+    "start": 328.7,
+    "1h": -0.42,
+    "seit": 2.76
+   }
+  },
+  {
    "key": "f4db1eef7b8435:NVDA",
    "ticker": "NVDA",
    "titel": "Sicherheitsscan von Microsoft löste großflächigen Azure-Ausfall aus",
@@ -24787,7 +24918,8 @@
    "reaktion": {
     "start": 137.77,
     "seit": 2.5,
-    "1h": -1.28
+    "1h": -1.28,
+    "1d": null
    }
   },
   {
@@ -24821,7 +24953,8 @@
    "reaktion": {
     "start": 137.77,
     "seit": 2.5,
-    "1h": -1.28
+    "1h": -1.28,
+    "1d": null
    }
   },
   {
@@ -24854,7 +24987,8 @@
    "reaktion": {
     "start": 137.77,
     "1h": -1.28,
-    "seit": 2.5
+    "seit": 2.5,
+    "1d": null
    }
   },
   {
@@ -24887,7 +25021,8 @@
    "reaktion": {
     "start": 102.34,
     "1h": 1.9,
-    "seit": 3.74
+    "seit": 3.74,
+    "1d": null
    }
   },
   {
@@ -24919,7 +25054,8 @@
    "reaktion": {
     "start": 328.73,
     "seit": 2.75,
-    "1h": 0.32
+    "1h": 0.32,
+    "1d": null
    }
   },
   {
@@ -24954,7 +25090,8 @@
    "reaktion": {
     "start": 102.34,
     "seit": 3.74,
-    "1h": 1.9
+    "1h": 1.9,
+    "1d": null
    }
   },
   {
@@ -25974,6 +26111,40 @@
     "1h": 1.9,
     "seit": 3.74,
     "1d": null
+   }
+  },
+  {
+   "key": "b2d6a70bfa0539:NVDA",
+   "ticker": "NVDA",
+   "titel": "Nvidia-Aktie schließt tiefer, nachdem das Unternehmen Untersuchung gegen CEO Jensen Huang eröffnet",
+   "titel_original": "Nvidia stock closes lower after company opens probe into CEO Jensen Huang",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSGdCVXFUbVFHRGZpeE1wVjZ1ekhMRHh0aVZmSG5sZTl6Q1dSeUVwTFBsQ09iTlVHNURTT3M4b2ttTGRqU0xWQTlUcld5dG55Zlh6ay11NFY2VGQ0djc2NWliS1RSYnVqYWRyajRUZ0YtWWtVaDRxcHNJcjlCUGw3bGFFWDgyT2J5M2d3aGNtYldaZXpDTWdJdm9aTDPSAaIBQVVfeXFMT0Z3cEdFWWhNemxyYVlQWFJEQm8tYllLbm1MTzFZektNR0RKczg3b2U1NXNfVkYxWklzQUR6bHVqQ1IyaU9KWnZER3VLUlRITnFaU3VhRTR6alp4dUhOeXFKM3BUZG1XeTQ5WFBRUGtBYlBRY3F6dzhYSkZNX3RuUFZKS2RHN1Z5MlNsTjdKelk5Q2RmT1hwT2hqU1h5LS1kQzh3?oc=5",
+   "quelle": "ABC News - Breaking News, Latest News and Videos",
+   "zeit": "2026-12-18T05:16:33Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "jensen-huang",
+    "nvidia-datacenter"
+   ],
+   "stimmung": -2,
+   "wichtigkeit": 4,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Management",
+   "zusammenfassung": "Nvidia hat eine Untersuchung gegen CEO Jensen Huang eröffnet, und die Aktie schloss daraufhin niedriger. Die Hintergründe und der Umfang der Untersuchung sind in der Meldung nicht näher beschrieben.",
+   "wirkung": "Eine interne Untersuchung gegen den CEO kann Governance-Zweifel und Nachfolgefragen auslösen und damit Anleger verunsichern. Da Huang für die strategische Ausrichtung zentral ist, kann der Kurs kurzfristig unter Druck bleiben, bis Klarheit über Ausgang und Folgen besteht.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    -5.0,
+    -1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T06:34:52Z",
+   "reaktion": {
+    "start": 137.97,
+    "1h": -1.18,
+    "1d": null,
+    "seit": 2.36
    }
   },
   {
@@ -46870,6 +47041,42 @@
     "1h": 1.48,
     "seit": 5.76,
     "1d": 1.84
+   }
+  },
+  {
+   "key": "e8a9c1f8e57926:AAPL",
+   "ticker": "AAPL",
+   "titel": "Apple-Aktie: Micron-Abkommen sichert 8,5 Mrd. $ US-Speicherlieferungen",
+   "titel_original": "Apple stock: Micron deal secures $8.5 billion U.S. memory supply",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTHprMTU1OEliSmQ4WE9DRW9zMW9nSEU5OUE4anlkRHBYTTI0elBfQXJGWG1LZ3VpMUhka001Q0tERWR0bXAtbVlWcEVwS0tSZEJ4SUtibGpaN3hRMGkyeUNQYVUwdG9mT2g0U0pQWXc5eHlOR3FjMEhSRmJnZVJVV2FnVzBBazhFV3FZejloTVlXUU5UZ3BrWmFJSHdERldNaWFIUURQU1RfY0Fwb2lPUHllXzliM1Npa2lSc1N5NnRxZw?oc=5",
+   "quelle": "AD HOC NEWS",
+   "zeit": "2026-12-17T15:02:19Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "china",
+    "iphone",
+    "mac",
+    "zoelle"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 3,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "Apple hat mit Micron ein Abkommen über Speicherchip-Lieferungen im Volumen von 8,5 Mrd. $ aus den USA geschlossen. Das sichert die Versorgung mit Speicher für iPhone und Mac.",
+   "wirkung": "Eine gesicherte Speicherversorgung aus den USA reduziert Lieferrisiken und passt zu Apples Bemühungen, Abhängigkeiten von Asien zu verringern, was im Handelsstreit hilfreich sein kann. Der konkrete Gewinneffekt ist aus der Meldung nicht ablesbar, weshalb die Wirkung eher moderat ausfällt.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T06:34:44Z",
+   "reaktion": {
+    "start": 326.99,
+    "1h": 0.26,
+    "1d": 2.28,
+    "seit": 3.29
    }
   },
   {
