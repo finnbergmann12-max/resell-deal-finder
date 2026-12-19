@@ -1,6 +1,69 @@
 {
- "stand": "2026-12-19T09:07:41Z",
+ "stand": "2026-12-19T09:22:30Z",
  "meldungen": [
+  {
+   "key": "ff3ac91972c509:NVDA",
+   "ticker": "NVDA",
+   "titel": "SK Hynix Aktie: Abwasser-Deal für Yongin steht!",
+   "titel_original": "SK Hynix Aktie: Abwasser-Deal für Yongin steht!",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdEViNzloRTZVMHlXaE9rT2JFc1JqQ3o4MXFPZDZyZE1FSlpYY21zSFNTdnlwYnBYM1VySHZSR2pEVEJSa3BmNG5udVMxeVlTYzFBcjNnSl81cjdUNWhfZHhiR0g2Z1Fkb2E3Y0Q1WGhWZHFwWVpyT1FSNlFfUF8xVmtlM1Nna2s?oc=5",
+   "quelle": "Finanztrends",
+   "zeit": "2026-12-19T09:19:33Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "nvidia-datacenter",
+    "sk-hynix"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Kapital",
+   "zusammenfassung": "Laut Finanztrends steht eine Vereinbarung zur Abwasserentsorgung für SK Hynix' geplanten Chipstandort Yongin. Die Meldung ist knapp und nennt keine Details zu Umfang oder Kosten.",
+   "wirkung": "Der Standort Yongin ist eine Voraussetzung für zusätzliche HBM-Kapazität, auf die Nvidia bei KI-Beschleunigern angewiesen ist. Ein gelöster Engpass könnte die Lieferkette stabilisieren, der Effekt auf den Nvidia-Kurs ist aber indirekt und gering.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    0.3
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T09:20:07Z",
+   "reaktion": {
+    "start": 141.22,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "10bbc7fc03cfca:NVDA",
+   "ticker": "NVDA",
+   "titel": "Nvidia Aktie: Alle Kursziele der Analysten reichen bis 350 $",
+   "titel_original": "Nvidia Aktie: Alle Kursziele der Analysten reichen bis 350 $",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5kZ1NpWkVlNERwR1pJTTdULUluY2tzbkdwdUZLYzNVa0FTdTMzaWlkOC1Ub0FWa3VJZGxPTWVxQUtxVkwwZm5LeXlVanloZ21VZEhrWmFna3BhVmUzR0hzVTQ4eUVvcDBlVTVHelUtaWg?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-19T09:03:04Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "nvidia-datacenter"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "AktienCheck.de berichtet, dass die Kursziele der Analysten für Nvidia bis 350 Dollar reichen. Die Meldung beschreibt die Bandbreite der Einschätzungen, nennt aber keine neue Änderung.",
+   "wirkung": "Breit gestreute Kursziele bis 350 Dollar signalisieren überwiegend positive Erwartungen, die jedoch größtenteils bereits eingepreist sein dürften. Ob sich daraus eine Kursbewegung ergibt, hängt von künftigen Zahlen und Kommentaren ab; eine verlässliche Richtung lässt sich daraus nicht ableiten.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -1.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T09:20:07Z",
+   "reaktion": {
+    "start": 141.22,
+    "seit": 0.0
+   }
+  },
   {
    "key": "19d4e6a47e10b5:NBIS",
    "ticker": "NBIS",
@@ -266,6 +329,37 @@
    }
   },
   {
+   "key": "dbc6b196b85457:AAPL",
+   "ticker": "AAPL",
+   "titel": "Fast 100 KI-Chips von Nvidia wurden aus einer Foxconn-Fabrik gestohlen",
+   "titel_original": "Fast 100 KI-Chips von Nvidia wurden aus einer Foxconn-Fabrik gestohlen.",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdm1JZnJpdkpNY25JSHpCdlZDbXV2aEJBcGpSbDc5d0VGazNNdkN5eUtPczJBRDY0RmNDNnhsdTBLT25KUWVoUUJuSDE4YjBZb3dfOG1yMWlrUFQ4R2FiMDI3M0paTjE0WUM1dV9yUkU4QWFhYXNoaExjSzBzRU8xZHhSaVRfYkE?oc=5",
+   "quelle": "Vietnam.vn",
+   "zeit": "2026-12-19T08:23:56Z",
+   "via": "foxconn",
+   "via_name": "Foxconn",
+   "knoten": [
+    "foxconn"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "In einer Foxconn-Fabrik in Vietnam sollen fast 100 KI-Chips von Nvidia entwendet worden sein. Foxconn montiert iPhones und ist ein zentraler Zulieferer von Apple.",
+   "wirkung": "Ein direkter Schaden für Apple ist nicht zu erkennen, da es um Nvidia-Chips geht. Ein Diebstahl bei einem wichtigen Fertiger kann jedoch Fragen zur Sicherheit und Zuverlässigkeit der Lieferkette aufwerfen. Die Auswirkung auf den Apple-Kurs dürfte gering bleiben, sofern keine Produktion beeinträchtigt wird.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -0.5,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T09:20:01Z",
+   "reaktion": {
+    "start": 337.76,
+    "seit": 0.0
+   }
+  },
+  {
    "key": "66253073f619e6:IONQ",
    "ticker": "IONQ",
    "titel": "IonQ fährt auf der Quanten-Sektor-Welle mit, während sich Auslandsgeschäfte häufen",
@@ -326,7 +420,8 @@
    "gefunden": "2026-12-19T08:35:00Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -357,7 +452,8 @@
    "gefunden": "2026-12-19T08:20:02Z",
    "reaktion": {
     "start": 10.42,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -23089,7 +23185,8 @@
    "reaktion": {
     "start": 102.34,
     "seit": 3.74,
-    "1h": 1.9
+    "1h": 1.9,
+    "1d": null
    }
   },
   {
@@ -23123,7 +23220,8 @@
    "reaktion": {
     "start": 137.77,
     "1h": -1.28,
-    "seit": 2.5
+    "seit": 2.5,
+    "1d": null
    }
   },
   {
@@ -23156,7 +23254,8 @@
    "reaktion": {
     "start": 102.3,
     "1h": 3.84,
-    "seit": 3.78
+    "seit": 3.78,
+    "1d": null
    }
   },
   {
@@ -23190,7 +23289,8 @@
    "reaktion": {
     "start": 328.7,
     "1h": -0.42,
-    "seit": 2.76
+    "seit": 2.76,
+    "1d": null
    }
   },
   {
@@ -23225,7 +23325,8 @@
    "reaktion": {
     "start": 328.73,
     "seit": 2.75,
-    "1h": 0.32
+    "1h": 0.32,
+    "1d": null
    }
   },
   {
@@ -23259,7 +23360,8 @@
    "reaktion": {
     "start": 137.77,
     "seit": 2.5,
-    "1h": -1.28
+    "1h": -1.28,
+    "1d": null
    }
   },
   {
@@ -23291,7 +23393,8 @@
    "reaktion": {
     "start": 328.73,
     "seit": 2.75,
-    "1h": 0.32
+    "1h": 0.32,
+    "1d": null
    }
   },
   {
