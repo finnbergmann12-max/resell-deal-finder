@@ -1,6 +1,103 @@
 {
- "stand": "2026-12-19T05:07:07Z",
+ "stand": "2026-12-19T05:22:29Z",
  "meldungen": [
+  {
+   "key": "e0c1b74d960b2e:AAPL",
+   "ticker": "AAPL",
+   "titel": "TSMC-Aktie: JPMorgan senkt die CoWoS-Prognose",
+   "titel_original": "TSMC Aktie: JPMorgan stutzt die CoWoS-Prognose!",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOX1ItUnlETVEyTkZVZThzS1RvMHY4X0k5WXRJdEFxd1BDZENBSkFVT2owLVlXRjlEMTBuS0E0a3dXeldKMm5rS3ZCcGtxazBEMFVDWGo5bDZDZ3lMMGxPRkFBTU9aRmY5SEcxVmgwNmJPc3k5bDY5LXZwR2RRdndZQQ?oc=5",
+   "quelle": "Finanztrends",
+   "zeit": "2026-12-19T05:16:57Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "apple-intelligence",
+    "mac",
+    "tsmc"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "JPMorgan hat die Prognose für die CoWoS-Kapazität (Chip-Verpackung für KI-Chips) bei TSMC gesenkt. Laut Meldung handelt es sich um eine Analystenanpassung bei einem Zulieferer von Apple.",
+   "wirkung": "TSMC fertigt alle A- und M-Chips für Apple. Eine niedrigere Prognose für die Verpackungskapazität betrifft vor allem KI-Chips und könnte Engpässe oder Verzögerungen andeuten, die mittelbar auch Apples Chip-Versorgung berühren. Der direkte Effekt auf Apple dürfte jedoch begrenzt und unsicher sein.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -1.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T05:19:48Z",
+   "reaktion": {
+    "start": 337.76,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "e0c1b74d960b2e:NVDA",
+   "ticker": "NVDA",
+   "titel": "TSMC-Aktie: JPMorgan senkt die CoWoS-Prognose",
+   "titel_original": "TSMC Aktie: JPMorgan stutzt die CoWoS-Prognose!",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOX1ItUnlETVEyTkZVZThzS1RvMHY4X0k5WXRJdEFxd1BDZENBSkFVT2owLVlXRjlEMTBuS0E0a3dXeldKMm5rS3ZCcGtxazBEMFVDWGo5bDZDZ3lMMGxPRkFBTU9aRmY5SEcxVmgwNmJPc3k5bDY5LXZwR2RRdndZQQ?oc=5",
+   "quelle": "Finanztrends",
+   "zeit": "2026-12-19T05:16:57Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "nvidia-datacenter",
+    "tsmc"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "JPMorgan hat die Prognose für die CoWoS-Kapazität von TSMC gesenkt. CoWoS ist das fortschrittliche Verpackungsverfahren, über das Nvidia-Rechenzentrums-GPUs gefertigt werden.",
+   "wirkung": "Eine niedrigere CoWoS-Kapazität könnte die Verfügbarkeit von Nvidia-Chips begrenzen und damit Umsätze verzögern. Da TSMC alle Nvidia-GPUs fertigt, ist der Zusammenhang direkt, das Ausmaß der Wirkung auf Nvidia bleibt aber unsicher, da die Prognose bereits bekannt sein kann.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -2.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T05:19:56Z",
+   "reaktion": {
+    "start": 141.22,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "df64a5c19ba30e:NVDA",
+   "ticker": "NVDA",
+   "titel": "Warum ist Nvidia wichtig? Es ist eine Säule der KI-Industrie",
+   "titel_original": "Why does Nvidia matter? It's a pillar of the AI industry, Wa...",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQWE9IcVMzN0FwRUxQXzFIbndWREdCN2dORDFQVmZNbVdJUURsTmxNcHA2anFqTXpwZkQxVWhxakNrZ0dkemdCcTFnOXdCb2h4cHZSUGNJajktbGI0QmQxWTZEREpNUFd0aVhZMDRkSmc0SS1lOURJWWRiZXRCeUlzZjlmWF82dnRLZS1NbndCTGlkSnVQU3JuTGVPdVJxUkt4bnlHb1RMNkNmYUxzMEVjRnJzcm9pX0JtMVRxY1FvVFY5R1VhRjlCenBrZF8?oc=5",
+   "quelle": "seMissourian",
+   "zeit": "2026-12-19T05:07:22Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "ki-boom",
+    "nvidia-datacenter"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Ein allgemeiner Hintergrundartikel erklärt die Bedeutung von Nvidia für die KI-Industrie. Es werden keine neuen Fakten oder Zahlen genannt.",
+   "wirkung": "Der Artikel enthält keine neue Information, die den Kurs bewegen dürfte. Er bestätigt lediglich die bekannte Rolle von Nvidia im KI-Markt.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T05:19:56Z",
+   "reaktion": {
+    "start": 141.22,
+    "seit": 0.0
+   }
+  },
   {
    "key": "72c5876f3aba77:NVDA",
    "ticker": "NVDA",
@@ -258,7 +355,8 @@
    "gefunden": "2026-12-19T04:34:40Z",
    "reaktion": {
     "start": 13.21,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -289,7 +387,8 @@
    "gefunden": "2026-12-19T04:34:35Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -321,7 +420,8 @@
    "gefunden": "2026-12-19T04:49:41Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -25407,7 +25507,8 @@
    "reaktion": {
     "start": 102.34,
     "1h": 1.9,
-    "seit": 3.74
+    "seit": 3.74,
+    "1d": null
    }
   },
   {
@@ -28921,6 +29022,39 @@
    }
   },
   {
+   "key": "3a8996d9c03c7c:AAPL",
+   "ticker": "AAPL",
+   "titel": "Apple (NASDAQ:AAPL): Insider verkauft 114 Aktien",
+   "titel_original": "Apple (NASDAQ:AAPL) Insider Sells 114 Shares of Stock",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPaUZCU2hLT09welV2Mml4Vld5ZFRTYkYtVVRpUDVVTEYtclJPXzZyUDRKcGFOci1rbk1kXzVWN3EyeDZnQl9lV3pUUWNuMFhkOWhpMV9tMGRKbWpfdWlTU1EzaHA0Y2pWb05ZSXdRcE5aWm1oS0F1em9jazBOU3FHZEtBdDJqR1J6dEw2MnNwM1RlVm5jT25HV2hEcnlKZHBsUG1obHZVSnVXbHM2T1MyQWROdw?oc=5",
+   "quelle": "MarketBeat",
+   "zeit": "2026-12-18T00:32:04Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "tim-cook"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Management",
+   "zusammenfassung": "Ein Apple-Insider hat 114 Aktien verkauft. Solche Verkäufe sind bei Führungskräften häufig routinemäßig, etwa durch Aktienpläne.",
+   "wirkung": "Insiderverkäufe dieser Größenordnung haben meist nur geringe Aussagekraft für den Kurs, da sie oft aus Vergütungsprogrammen stammen. Ein deutliches Signal ist nicht erkennbar.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T05:19:48Z",
+   "reaktion": {
+    "start": 328.7,
+    "1h": -0.42,
+    "1d": null,
+    "seit": 2.76
+   }
+  },
+  {
    "key": "8b42f904fa2883:AAPL",
    "ticker": "AAPL",
    "titel": "Foxconn baut Elektroauto-Fertigung in Europa mit 1,8 Milliarden Euro schwerem Joint Venture in Polen",
@@ -28990,6 +29124,41 @@
    }
   },
   {
+   "key": "f972e5316bcb80:AAPL",
+   "ticker": "AAPL",
+   "titel": "Apples Wachstum dürfte sich verlangsamen, während ...",
+   "titel_original": "Apple’s growth is projected to slow, while its ...",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBPZUhfQzExWVFidVBVbkg3YmV6djRZTmhaS0JiVkVyTDBMUkY4VlBhR3pBZGJCUS14bTBvWE04WlZwSkd3MTVPM0NLREhKZHBtZTFwem5fcnltNG9KVjNXSUdkZkpVX0NwMUlDb1VsMFFZeVVrVDdHS1lDbw?oc=5",
+   "quelle": "Pluang",
+   "zeit": "2026-12-18T00:25:43Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "apple-services",
+    "china",
+    "iphone"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Prognose",
+   "zusammenfassung": "Eine Analyse erwartet, dass das Umsatzwachstum von Apple abflacht. Der Titel ist abgeschnitten, sodass nicht klar ist, welcher Vergleich gezogen wird.",
+   "wirkung": "Ein erwartetes langsameres Wachstum kann die Bewertung der Aktie belasten, insbesondere beim iPhone und bei den Services. Da die Quelle unvollständig ist und die Aussage vermutlich bekannt ist, bleibt die Wirkung unsicher.",
+   "sicherheit": 0.4,
+   "erwartung": [
+    -2.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T05:19:48Z",
+   "reaktion": {
+    "start": 328.7,
+    "1h": -0.42,
+    "1d": null,
+    "seit": 2.76
+   }
+  },
+  {
    "key": "dc1fe400069195:NVDA",
    "ticker": "NVDA",
    "titel": "Samsung und SK Hynix verlieren an Wert, nachdem Micron Schwäche bei der NAND-Nachfrage signalisiert",
@@ -29023,6 +29192,39 @@
     "seit": 2.5,
     "1h": -1.28,
     "1d": null
+   }
+  },
+  {
+   "key": "94205f24a7a0b2:AAPL",
+   "ticker": "AAPL",
+   "titel": "Apple (NASDAQ:AAPL) Aktie: Insiderin Jennifer Newstead verkauft 2.398 Aktien",
+   "titel_original": "Apple (NASDAQ:AAPL) Stock: Insider Jennifer Newstead Sells 2,398 Shares",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONGowV0hrZ0M2dTdQV1ZqaXdWNWlrSnFYZWVpQjBSdVFLYzJKZTBDS2s4ZzhOMHRJN3MzUk96bC0zLUwzRkVXT0M4SFIycG8zSFBiWDR3X0tjMnI1MmhGNHBxZ0hKVUc1czBtal9zQ00xNk1fbkdlZUJLd1ducUVKR2pETWlNUkticGVQRW85UjVNdGdVZkVtUTNlbDBxUmdkM0ZfaHFXeUtNcEsySk8zV3N2ejJFMGtyQk5lU183bGpXTF9Jbjh6Mw?oc=5",
+   "quelle": "MarketBeat",
+   "zeit": "2026-12-18T00:15:58Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "tim-cook"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Management",
+   "zusammenfassung": "Apples Rechtschefin Jennifer Newstead hat 2.398 Aktien verkauft. Es handelt sich um einen Insiderverkauf ohne weitere Begründung in der Meldung.",
+   "wirkung": "Auch dieser Verkauf ist für sich genommen wenig aussagekräftig, da Insider häufig aus persönlichen oder planmäßigen Gründen verkaufen. Ein relevanter Kurseffekt ist nicht zu erwarten, sofern keine weiteren negativen Nachrichten folgen.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T05:19:48Z",
+   "reaktion": {
+    "start": 328.7,
+    "1h": -0.42,
+    "1d": null,
+    "seit": 2.76
    }
   },
   {
@@ -61241,6 +61443,40 @@
     "1h": 8.24,
     "seit": 22.52,
     "1d": 12.71
+   }
+  },
+  {
+   "key": "572908fedf3249:NVDA",
+   "ticker": "NVDA",
+   "titel": "TSMC bestätigt neue Fabrik in Texas für 22,6 Milliarden Dollar",
+   "titel_original": "TSMC confirms new $22.6 billion factory in Texas By Reuters",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPYU5JdEJSZjFTSzRPQ2hRY1h5WUltbTEzRHdyQ3NVclAxc2RBQzA5ZDBWc3phWm5XcW5ZTkJUOXVxaUF0akRPaGFDV2VuaXVDUlVlb2UwQmk4Mjc2UlhEWUE4WDlpVmFUNllBZWtJcWdUd1JKUEFRaHotaGFlYjhwdUNJSERuRnh6ZW9JZmYzWU5iQWZ6cmlPWXFtNEZNX3BqX2I0OA?oc=5",
+   "quelle": "Investing.com Canada",
+   "zeit": "2026-12-17T06:24:14Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "nvidia-datacenter",
+    "tsmc"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "TSMC investiert 22,6 Milliarden Dollar in eine neue Fabrik in Texas. Die Anlage soll die Fertigungskapazität in den USA erhöhen.",
+   "wirkung": "Eine zusätzliche Fertigung in den USA könnte die Abhängigkeit von Taiwan verringern und die Lieferkette für Nvidia robuster machen. Der Effekt auf den Kurs ist aber langfristig und in Höhe und Zeitpunkt unsicher.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T05:19:56Z",
+   "reaktion": {
+    "start": 123.06,
+    "1h": 8.98,
+    "1d": 10.79,
+    "seit": 14.76
    }
   },
   {
