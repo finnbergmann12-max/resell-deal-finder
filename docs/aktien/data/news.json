@@ -1,6 +1,70 @@
 {
- "stand": "2026-12-19T17:09:42Z",
+ "stand": "2026-12-19T17:24:36Z",
  "meldungen": [
+  {
+   "key": "45b8e8d3ec2790:NBIS",
+   "ticker": "NBIS",
+   "titel": "Nebius Group (NBIS) könnte laut Cloudflare-Partnerschaft um 59 % unterbewertet sein",
+   "titel_original": "Nebius Group (NBIS) Could Be 59% Undervalued On Cloudflare Partnership News",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTnhKMF9Kem43dHZIMENhMmJ1OU5QOFgtdTU4LUtoREV6dm80TW01N24yVEgtWUM2Q3hhY1FMX1FvQ0EzUl9RRW1DUDdvb0xlU3dBdjFJSk5uQ2U0OHJNS1JiUXpSUWNuX0p6MmduWXpicVROWTdNcjVQYWpSX3FsbEFpZUxDUHRDZmlISWNXOXZwNkVTVlFLai1HSUcwX1hZZ0tvVUJodnVfZnhHeWtMMnBkLXhXRm5mR0ZOQ3BMMUI5bS13YkhqVklvQdIB0AFBVV95cUxOOVdTTHFfc05vb0tiQkoyUHcxLUdxdGdMaDB1Yk81UHFfTDVPRnBYTDhxQmtuOTdSNldiX2FvZlFzOFNnU1h3YWx5X1l1VFRzdU45dlZCWEZoSmo5S3VVS3Qxc1VfcUNCWFFHLWlpanBBRl9fM21ZekFEemdSOUdEMWJ2QU56VnVLYS00R2U1M0xYN3VUcWhOUVA5OEdYWmJ3MFo4YjFaX2tiZHFhZ0RzYVJtQlBrMEtOU0gyMFI0MmUtaTRCN2xkNlV2RE1rc2lV?oc=5",
+   "quelle": "Simply Wall St",
+   "zeit": "2026-12-19T17:10:56Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "nebius-cloud"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Simply Wall St berichtet über eine Partnerschaft mit Cloudflare und leitet daraus eine mögliche Unterbewertung der Aktie ab. Die Aussage stammt aus einer Bewertungsmodell-Berechnung und ist kein Unternehmensereignis.",
+   "wirkung": "Die Partnerschaft mit Cloudflare könnte die Nachfrage nach Nebius-Cloud-Diensten stützen, sofern sie wirtschaftlich relevant ist. Die 59-Prozent-Aussage ist jedoch eine modellbasierte Schätzung und sollte mit Vorsicht betrachtet werden; die Kursreaktion dürfte begrenzt bleiben.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    2.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T17:21:59Z",
+   "reaktion": {
+    "start": 106.17,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "bde28f4142a5ea:NVDA",
+   "ticker": "NVDA",
+   "titel": "Amazon-Aktie und Nvidias 364-Tage-Zahlungsziele: Was der FT-Bericht zum KI-Chipeinkauf sagt",
+   "titel_original": "Amazon Stock and Nvidia's 364-Day Payment Terms: What the FT Report Says About AI Chip Buying",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQzltc2NyMFN1cE96YU45c3FuQzBHZVBHclVQRkdkOV8wUWszM1VXS1JwVEhlcjNvMVNTWUNkbGxYY3FtQTZJMWw3VmJDNk9QWUtldGdpY0RkT292SWZKZ2JFam1ZcVBZci1UZXllcEhUVlg1LS1ZZXdJaXFEaktuX055ZE9uLW1oVVFfdVdxY2h6T3NPQW5NeDhhQVpBVHg2UnVNVXZ3SUhpMUNrU3JNYXRCb0MtZ1Ni?oc=5",
+   "quelle": "FinanceFeeds",
+   "zeit": "2026-12-19T17:08:42Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "amazon",
+    "ki-boom",
+    "nvidia-datacenter"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "Laut einem Bericht der Financial Times gewährt Nvidia großen Kunden wie Amazon offenbar Zahlungsziele von 364 Tagen beim Einkauf von KI-Chips. Dies betrifft die Finanzierungsbedingungen im Kundengeschäft.",
+   "wirkung": "Lange Zahlungsziele können auf einen hohen Druck zum Absatz hindeuten und binden Nvidia-Working-Capital, was die Cashflow-Qualität belasten kann. Gleichzeitig zeigt es die Abhängigkeit von wenigen großen Kunden. Die Auswirkung auf den Kurs dürfte begrenzt sein, da die Information teils bekannt sein könnte; die Unsicherheit über das genaue Ausmaß ist hoch.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -2.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T17:21:51Z",
+   "reaktion": {
+    "start": 141.22,
+    "seit": 0.0
+   }
+  },
   {
    "key": "e0bea0e04abce9:NVDA",
    "ticker": "NVDA",
@@ -386,7 +450,8 @@
    "gefunden": "2026-12-19T16:21:33Z",
    "reaktion": {
     "start": 337.76,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -418,7 +483,8 @@
    "gefunden": "2026-12-19T16:36:48Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -451,7 +517,8 @@
    "gefunden": "2026-12-19T16:36:51Z",
    "reaktion": {
     "start": 106.17,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -1727,6 +1794,39 @@
     "start": 337.76,
     "seit": 0.0,
     "1h": null
+   }
+  },
+  {
+   "key": "3a33227e204d7d:AAPL",
+   "ticker": "AAPL",
+   "titel": "Die Apple-Aktie (AAPL) wird mit einem Aufschlag gehandelt, da ihr Kursanstieg von 96 % den Cashflow belastet",
+   "titel_original": "Die Apple-Aktie (AAPL) wird mit einem Aufschlag gehandelt, da ihr Kursanstieg von 96 % den Cashflow belastet",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQWlWa0ItT2paazB5eEJsX3E3OUNFQzBndDJHam85Sk9lcU1vTi04ck1PLW85Z09lbjhSYzBjMDVUTExMNFBLQ2NBVG50TGdSUmtFbjRKUmdqTDJuY0Z1OTFBNnZmWTJQSDU2bjY3UTR2ZVpFVnN1QTNSQXR4OEhwMzZpajhBdVpwdTF4MEFRYkYxQzhzeWdlLS1yblZJeVZCMXVwUVN0M01DS29TdUxzbkc1SHV0c0pqNmRVZlVkNWPSAcYBQVVfeXFMUFlDMTBmTHpaTUtKUTR2YWF0S1FMTDFJNm9lc1VVdFZzelR1cFlKZFpjWWdnR1o3SDR3aVQ0bW1NaEtUVjlvbkpLcU5WekF2T2plOTctdjBEeElSTG92MjYxdy1qU0o0bE5QTXNHd2paRjlHSWFPZ1NNaWx4YkZYZGRzVzkyWEZEQ1RhTUEzTmdKaUMtSHcybGZLYnpDUEhTOVpLRW15S1pXM0ZIVjRycWZtSGVxUUFweGJJaWxhTkZuWFVqUVJR?oc=5",
+   "quelle": "Simply Wall St",
+   "zeit": "2026-12-19T13:09:16Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "apple-services",
+    "iphone"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Eine Analyseplattform bewertet die Apple-Aktie nach einem Kursanstieg von rund 96 % als teuer. Der Artikel verweist darauf, dass der Cashflow im Verhältnis zum Kurs gesunken ist, was den Aufschlag auf die Bewertung erklärt.",
+   "wirkung": "Ein hoher Aufschlag kann die Aktie anfällig für Korrekturen machen, falls Gewinne oder Cashflow nicht weiter mitwachsen. Da der Text nur eine Bewertungsbetrachtung ist und keine neuen Fakten liefert, ist der Einfluss auf den Kurs eher gering und unsicher. Die Meldung ist weitgehend bereits eingepreist.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -3.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T17:21:43Z",
+   "reaktion": {
+    "start": 337.76,
+    "1h": null,
+    "seit": 0.0
    }
   },
   {
@@ -4276,6 +4376,104 @@
     "start": 106.17,
     "seit": 0.0,
     "1h": null
+   }
+  },
+  {
+   "key": "9030941fd3e94c:IONQ",
+   "ticker": "IONQ",
+   "titel": "IBM-Chef warnt vor Zweifeln am Return on Investment von KI in Unternehmen",
+   "titel_original": "IBM CEO warns corporate AI ROI concerns",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9PZFUyeHdfTlVGbWtINENqOVk2c3FJZXJRb19ZQzFESUZ6VldmRk1JakpMN3d0WV8xTWkwRTBIaWJkV04yUWEtWmtfcGxmYWtJRldxdXBXUUdWMHYtODJ6bVBSRkxSMkxZd0ZZRWd3Wk4yV0NBWm1meGhXNA?oc=5",
+   "quelle": "Startup Fortune",
+   "zeit": "2026-12-19T08:25:40Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm",
+    "quanten-thema"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Konkurrenz",
+   "zusammenfassung": "Der IBM-Chef äußert Bedenken, ob Unternehmen ihre Investitionen in KI bereits in messbaren Ertrag umsetzen. IonQ wird in der Meldung nicht genannt, es handelt sich um eine Branchenaussage.",
+   "wirkung": "Die Aussage betrifft vor allem den KI-Markt und nur indirekt das Quantencomputing. Sie kann die allgemeine Stimmung zu Technologieausgaben dämpfen, für IonQ dürfte der Effekt gering und unsicher sein.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T17:22:04Z",
+   "reaktion": {
+    "start": 36.72,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "9030941fd3e94c:QBTS",
+   "ticker": "QBTS",
+   "titel": "IBM-CEO warnt vor Zweifeln am KI-Return-on-Investment in Unternehmen",
+   "titel_original": "IBM CEO warns corporate AI ROI concerns",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9PZFUyeHdfTlVGbWtINENqOVk2c3FJZXJRb19ZQzFESUZ6VldmRk1JakpMN3d0WV8xTWkwRTBIaWJkV04yUWEtWmtfcGxmYWtJRldxdXBXUUdWMHYtODJ6bVBSRkxSMkxZd0ZZRWd3Wk4yV0NBWm1meGhXNA?oc=5",
+   "quelle": "Startup Fortune",
+   "zeit": "2026-12-19T08:25:40Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm",
+    "quanten-thema"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Konkurrenz",
+   "zusammenfassung": "Der IBM-Chef äußert Bedenken, dass Unternehmen den Ertrag ihrer KI-Investitionen nicht klar erkennen. Die Meldung stammt von einem Startup-Portal und ist allgemein gehalten.",
+   "wirkung": "Für D-Wave ist das nur indirekt relevant: Wenn Unternehmen bei KI skeptischer werden, könnte auch die Budgetbereitschaft für neue Rechentechnologien leiden, was den Quanten-Hype dämpfen könnte. Die Wirkung auf den Kurs dürfte gering und unsicher sein.",
+   "sicherheit": 0.4,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T17:22:08Z",
+   "reaktion": {
+    "start": 10.42,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "9030941fd3e94c:RGTI",
+   "ticker": "RGTI",
+   "titel": "IBM-CEO warnt vor Zweifeln am Return on Investment bei Unternehmens-KI",
+   "titel_original": "IBM CEO warns corporate AI ROI concerns",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9PZFUyeHdfTlVGbWtINENqOVk2c3FJZXJRb19ZQzFESUZ6VldmRk1JakpMN3d0WV8xTWkwRTBIaWJkV04yUWEtWmtfcGxmYWtJRldxdXBXUUdWMHYtODJ6bVBSRkxSMkxZd0ZZRWd3Wk4yV0NBWm1meGhXNA?oc=5",
+   "quelle": "Startup Fortune",
+   "zeit": "2026-12-19T08:25:40Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Konkurrenz",
+   "zusammenfassung": "IBM-Chef warnt, dass viele Unternehmen den Ertrag ihrer KI-Investitionen anzweifeln. Es handelt sich um eine allgemeine Aussage zu KI, nicht um ein konkretes Quantencomputing-Ereignis.",
+   "wirkung": "Die Aussage betrifft vor allem den KI-Markt und nur indirekt Quantencomputing. Für Rigetti ist sie kaum relevant, möglicherweise aber als Stimmungsindikator für Tech-Investitionen insgesamt. Die Auswirkung auf den Kurs dürfte gering sein.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T17:22:13Z",
+   "reaktion": {
+    "start": 13.21,
+    "1h": null,
+    "seit": 0.0
    }
   },
   {
@@ -15953,7 +16151,8 @@
    "reaktion": {
     "start": 105.49,
     "seit": 0.64,
-    "1h": 0.61
+    "1h": 0.61,
+    "1d": null
    }
   },
   {
@@ -15985,7 +16184,8 @@
    "reaktion": {
     "start": 139.4495,
     "seit": 1.27,
-    "1h": -0.2
+    "1h": -0.2,
+    "1d": null
    }
   },
   {
@@ -16024,7 +16224,8 @@
    "reaktion": {
     "start": 139.4495,
     "seit": 1.27,
-    "1h": -0.2
+    "1h": -0.2,
+    "1d": null
    }
   },
   {
@@ -16058,7 +16259,8 @@
    "reaktion": {
     "start": 139.4495,
     "seit": 1.27,
-    "1h": -0.2
+    "1h": -0.2,
+    "1d": null
    }
   },
   {
@@ -16090,7 +16292,8 @@
    "reaktion": {
     "start": 139.4495,
     "1h": -0.3,
-    "seit": 1.27
+    "seit": 1.27,
+    "1d": null
    }
   },
   {
@@ -16123,7 +16326,8 @@
    "reaktion": {
     "start": 105.49,
     "1h": 0.44,
-    "seit": 0.64
+    "seit": 0.64,
+    "1d": null
    }
   },
   {
@@ -16159,7 +16363,8 @@
    "reaktion": {
     "start": 139.4495,
     "seit": 1.27,
-    "1h": -0.14
+    "1h": -0.14,
+    "1d": null
    }
   },
   {
@@ -16192,7 +16397,8 @@
    "reaktion": {
     "start": 35.72,
     "seit": 2.8,
-    "1h": 1.06
+    "1h": 1.06,
+    "1d": null
    }
   },
   {
@@ -16225,7 +16431,8 @@
    "reaktion": {
     "start": 139.4495,
     "1h": -0.3,
-    "seit": 1.27
+    "seit": 1.27,
+    "1d": null
    }
   },
   {
@@ -16257,7 +16464,8 @@
    "reaktion": {
     "start": 139.4495,
     "1h": -0.3,
-    "seit": 1.27
+    "seit": 1.27,
+    "1d": null
    }
   },
   {
@@ -16290,7 +16498,8 @@
    "reaktion": {
     "start": 139.01,
     "seit": 1.59,
-    "1h": 0.15
+    "1h": 0.15,
+    "1d": null
    }
   },
   {
@@ -16322,7 +16531,8 @@
    "reaktion": {
     "start": 106.32,
     "1h": -0.52,
-    "seit": -0.14
+    "seit": -0.14,
+    "1d": null
    }
   },
   {
