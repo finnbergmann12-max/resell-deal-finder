@@ -1,6 +1,40 @@
 {
- "stand": "2026-12-19T20:54:49Z",
+ "stand": "2026-12-19T21:09:55Z",
  "meldungen": [
+  {
+   "key": "41353e1f90090d:NBIS",
+   "ticker": "NBIS",
+   "titel": "CoreWeave: Gründer machten ein „Hobby“ zu einem Rechenzentren-Imperium – nun unter Schuldenlast",
+   "titel_original": "CoreWeave’s founders turned a “hobby,” as one put it, into an empire of data centers that feed Microsoft, OpenAI, Nvidia and others. The company, which is now teetering atop a mountain of debt, is at the center of the conversation about how and whether the A.I. bubble will burst.",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOQTB3VWtiS3dMcHFrNFRXclNSNkF5UWRLWlhjSWZCOXNNRVFuRDBCeTRDZ0x0VENZaTc5YTBkUDFFQ190TFVkYVJPQkhvc1dCb0Y5NjBPTzFLRWpGdlNGSzZEMnNScm5XY0dnT0dxTE81XzNPYmRPNnBDbEFyTHdFS19PT0NodzNxUENLRm5oOXlZZVdybDlLQmhqeTU3ZFBIUzcxai1XcDkxSld4dTB4WS1UazFvWnN2cGoyVWFKMTVZbUpFR2tYdjVpNkRWRXg3MEM4UQ?oc=5",
+   "quelle": "Facebook",
+   "zeit": "2026-12-19T20:55:03Z",
+   "via": "coreweave",
+   "via_name": "CoreWeave",
+   "knoten": [
+    "coreweave",
+    "finanzierung",
+    "ki-boom",
+    "microsoft"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 3,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Konkurrenz",
+   "zusammenfassung": "CoreWeave, ein direkter Konkurrent von Nebius, wird als stark verschuldet beschrieben und steht im Zentrum der Debatte, ob und wann die KI-Blase platzt. Die Kunden Microsoft, OpenAI und Nvidia werden als Abnehmer genannt.",
+   "wirkung": "Ein Schuldenproblem bei CoreWeave könnte die Stimmung im gesamten KI-Cloud-Sektor belasten und Zweifel an der Finanzierung ähnlicher Geschäftsmodelle wie bei Nebius wecken. Ein direkter Effekt auf Nebius-Verträge ist nicht erkennbar, die Aussage ist aber eine Meinungsäußerung ohne konkrete neue Fakten.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -3.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T21:07:31Z",
+   "reaktion": {
+    "start": 106.17,
+    "seit": 0.0
+   }
+  },
   {
    "key": "a85aabf05f2cad:NVDA",
    "ticker": "NVDA",
@@ -227,7 +261,8 @@
    "gefunden": "2026-12-19T20:22:25Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -1036,6 +1071,40 @@
     "start": 141.22,
     "seit": 0.0,
     "1h": null
+   }
+  },
+  {
+   "key": "d7b76601a562d3:NVDA",
+   "ticker": "NVDA",
+   "titel": "Nvidia-Aktien fielen 2026 um 35 Prozent, da der KI-Chiphersteller neue Herausforderungen hat",
+   "titel_original": "Nvidia stocks fell 35% in 2026 as AI chipmaker faces fresh challenges",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPd09uYXItMGd0cG9JZWl3bmNLZTc3Y2NvUXZISmRWN3VaUFNOY3g5a2dnVVdqMjA2bEIxNzFwMFo0enBvM1BqdmhUYWRsbVpNamxkbzBSTGV0Rnd6aDRpZk1INVJIRW5udThHNmFURV9maEw1MGVPV1QtbHQ3eTZQUHZXNHQ4WFNlUTlpUFZMTG1vclNWYUJOc2JoaFMzUUJWMWdHeFBremVBcVY4X2RJ0gGrAUFVX3lxTE1aNDB1QmRxRWkwempNRU1ua3pwc1M3d3BfMm9Xd2Q4cTZCNFRVMDByaWFpVmFVUHlYVHM2ejRWU181SlIxQ29WdU5uQnNaNFd1QUEyMU4yQkkwVjlIdi1FNXltaEtVbG5nbTBlaUZrYk93VWlSNllxaUpHeW9wb0stRXhFUFJ4dVg0MlltbF95dnFnVjBLcEJQQzU2dklJOGZHWDNER1lXS3JxQQ?oc=5",
+   "quelle": "The News International",
+   "zeit": "2026-12-19T17:33:00Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "amd",
+    "ki-boom",
+    "nvidia-datacenter"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Die Nvidia-Aktie hat laut Bericht im Jahr 2026 rund 35 Prozent verloren. Als Grund werden neue Herausforderungen für den KI-Chiphersteller genannt, die in der Kurzmeldung nicht näher spezifiziert sind.",
+   "wirkung": "Der bereits erfolgte Kursrückgang ist bekannt und teilweise eingepreist. Die unpräzisen Herausforderungen können aber auf Konkurrenz, Lieferkette oder Nachfrage hindeuten, weshalb die Unsicherheit hoch bleibt.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -3.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T21:07:24Z",
+   "reaktion": {
+    "start": 141.22,
+    "1h": null,
+    "seit": 0.0
    }
   },
   {
@@ -2815,6 +2884,41 @@
     "start": 141.22,
     "seit": 0.0,
     "1h": null
+   }
+  },
+  {
+   "key": "e311941247cbdf:NBIS",
+   "ticker": "NBIS",
+   "titel": "Nvidia soll von Cloud-Partnern die ersten 5 Dollar pro Stunde GPU-Miete verlangen – Druck auf CoreWeave und Nebius",
+   "titel_original": "Nvidia Reportedly Wants the First $5 an Hour From Cloud Partners’ GPUs. That’s a Squeeze on CoreWeave and Nebius",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTXUybkRZT1lvQ1NDeGpra3RNRFVKUW1MR1pub1V0V1IxTTVkb2NaM2xfcHZjYlhDVlk0dzlOajhWUjl3akhjM29pM0lobUlVaS1yaGt5MXN6dVJQMlJRUXJub3RCdmxTeU1FVUFvSFRkWmtwb005NHRyX1ZQUTdLM09DZXByT1VYQkFKYy1YZU1YTHJxUWNR?oc=5",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-19T13:36:25Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "NVDA",
+    "coreweave",
+    "ki-boom",
+    "nebius-cloud"
+   ],
+   "stimmung": -2,
+   "wichtigkeit": 4,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Zulieferer",
+   "zusammenfassung": "Berichten zufolge will Nvidia von seinen Cloud-Partnern einen Anteil von 5 Dollar pro Stunde aus der GPU-Miete. Das würde CoreWeave und Nebius direkt treffen.",
+   "wirkung": "Ein solcher Anteil würde die Marge pro vermieteter GPU-Stunde spürbar drücken, da Nebius seine GPUs von Nvidia bezieht und zugleich Nvidia als Aktionär verbunden ist. Unklar bleibt, ob die Forderung umgesetzt wird und wie sie vertraglich geregelt ist, deshalb ist die Einschätzung vorsichtig.",
+   "sicherheit": 0.55,
+   "erwartung": [
+    -6.0,
+    -1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T21:07:31Z",
+   "reaktion": {
+    "start": 106.17,
+    "1h": null,
+    "seit": 0.0
    }
   },
   {
@@ -7679,6 +7783,38 @@
    }
   },
   {
+   "key": "21ca02f2e3b1bd:NVDA",
+   "ticker": "NVDA",
+   "titel": "Microsoft-Sicherheitslücke von Hackern ausgenutzt, warnen Experten",
+   "titel_original": "Microsoft security flaw exploited by hackers, experts warn",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNMVFSN0pjVkZIM1VCc3g5aXlEMGdvZG1tLXM3TjF3Ri0xb2daV05YbVFXU2FVRlZvTzQ1djRqMjZRNzJiaUV1blo3Z0ZNUnR6Tmk1eU5HdjZ3eFNSd2dUMjl5OFZ3MUhjOGkwMTdNQ3NVQkh5LVFlU1kwQzQ5WmR0dC1xUS1zekRIVGoyMFZvbWVxdkN0cUtqcU5keFNaU05yNW0xbHpkVl9HWHVX0gG0AUFVX3lxTE1OLWpjMk9IQmFJSE1maWdVU3pKNVNaRHBGX0dEQkRWUG56b19wTGtDNHRRT3NKbXBJR3NqOFlJT2VIT1FXUWhfRFV0MFBCOGRSVXRBckMzellTWmVHS29wZTA1Nk1TLU8wdlFTRzltWDhqRWpmTXVac2JnVUdlZmc2SUNKblF5M3NicGJBZU0wbnBBTEIxZk5BSV9WQnV2V3BkanZBTjFwMkFELUN0WkwwWDA3VA?oc=5",
+   "quelle": "NBC 5 Chicago",
+   "zeit": "2026-12-19T04:17:31Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Recht",
+   "zusammenfassung": "Experten warnen, dass eine Sicherheitslücke bei Microsoft aktiv von Hackern ausgenutzt wird. Details zum Ausmaß werden in der Meldung nicht genannt.",
+   "wirkung": "Als großer Nvidia-Kunde wäre Microsoft nur indirekt betroffen, etwa durch Reputationsschäden oder Investitionsverschiebungen. Ein direkter, messbarer Effekt auf den Nvidia-Kurs ist unwahrscheinlich.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T21:07:24Z",
+   "reaktion": {
+    "start": 141.22,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
    "key": "a589f8085ced82:NVDA",
    "ticker": "NVDA",
    "titel": "Elon Musks 500-Millionen-Dollar-Nvidia-Chip-Behauptung hängt weiter über Tesla",
@@ -12188,7 +12324,8 @@
    "reaktion": {
     "start": 141.22,
     "1h": null,
-    "seit": 0.0
+    "seit": 0.0,
+    "1d": null
    }
   },
   {
@@ -12222,7 +12359,8 @@
    "reaktion": {
     "start": 106.17,
     "1h": null,
-    "seit": 0.0
+    "seit": 0.0,
+    "1d": null
    }
   },
   {
@@ -12255,7 +12393,8 @@
    "reaktion": {
     "start": 35.11,
     "seit": 0.0,
-    "1h": null
+    "1h": null,
+    "1d": null
    }
   },
   {
@@ -12290,7 +12429,8 @@
    "reaktion": {
     "start": 106.17,
     "1h": null,
-    "seit": 0.0
+    "seit": 0.0,
+    "1d": null
    }
   },
   {
@@ -12324,7 +12464,8 @@
    "reaktion": {
     "start": 141.22,
     "seit": 0.0,
-    "1h": null
+    "1h": null,
+    "1d": null
    }
   },
   {
@@ -12359,7 +12500,8 @@
    "reaktion": {
     "start": 141.22,
     "1h": null,
-    "seit": 0.0
+    "seit": 0.0,
+    "1d": null
    }
   },
   {
@@ -12394,7 +12536,8 @@
    "reaktion": {
     "start": 106.17,
     "1h": null,
-    "seit": 0.0
+    "seit": 0.0,
+    "1d": null
    }
   },
   {
@@ -12427,7 +12570,8 @@
    "reaktion": {
     "start": 13.21,
     "seit": 0.0,
-    "1h": null
+    "1h": null,
+    "1d": null
    }
   },
   {
@@ -12459,7 +12603,8 @@
    "reaktion": {
     "start": 141.23,
     "1h": null,
-    "seit": -0.01
+    "seit": -0.01,
+    "1d": null
    }
   },
   {
@@ -12492,7 +12637,8 @@
    "reaktion": {
     "start": 141.23,
     "seit": -0.01,
-    "1h": null
+    "1h": null,
+    "1d": null
    }
   },
   {
@@ -12525,7 +12671,8 @@
    "reaktion": {
     "start": 141.23,
     "seit": -0.01,
-    "1h": null
+    "1h": null,
+    "1d": null
    }
   },
   {
