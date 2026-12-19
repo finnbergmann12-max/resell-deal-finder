@@ -1,6 +1,74 @@
 {
- "stand": "2026-12-19T05:22:29Z",
+ "stand": "2026-12-19T05:37:03Z",
  "meldungen": [
+  {
+   "key": "afb3db215df0ce:NVDA",
+   "ticker": "NVDA",
+   "titel": "Microsoft und Amazon bekräftigen Investitionspläne von 68,5 Milliarden Dollar in Indien",
+   "titel_original": "Microsoft, Amazon reaffirm $68.5 billion India investment plans",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPREF1ZXk4V1FZTmdDVGIxeG9FN3JpWUg0RTVyYmc1OEk5UEJMcnpac18yUV9ncUxWckFCYUNuelp1a1M2SmN4bzByTVJwQ01pRzU0SUtsLU1iV012RVVfQVdiMmNidWxKVUNkVDlIQTdTa2cxN2NUNVZqRXBaUFlPU3VYdU1RVTBQeVdmbmxIRXY1WEU4M01maTdwNGczbzFsWXh5MNIBqgFBVV95cUxNXzh2X3V5d3NrTERZQ3VJRV9fSmNnV3RXTGxZdXRQWXl4UGRDbWJkUFNLbkxSUFJkN2NrMXNTWmhpMkxJaDhLdDFZN1JvTEtKdkIwZ00zQ2FYb18zLUJPSjJCN2gtbUpiY1RvallpUFM5bE5OSF9fZXpscDEtcWlQaWRmcmNCUlllZHlTcUJEMUx2MGhNOUtBZmtGdjUwZDBlVmgyN09TNDNkQQ?oc=5",
+   "quelle": "Madhyamam",
+   "zeit": "2026-12-19T05:21:30Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "amazon",
+    "ki-boom",
+    "microsoft",
+    "nvidia-datacenter"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Microsoft und Amazon halten an ihren geplanten Investitionen von 68,5 Milliarden Dollar in Indien fest. Dabei geht es um Rechenzentren und Cloud-Infrastruktur.",
+   "wirkung": "Großinvestitionen von Kunden in KI-fähige Rechenzentren können mittelbar die Nachfrage nach Nvidia-GPUs stützen, da Microsoft zu den größten Käufern zählt. Der direkte Effekt auf den Kurs ist aber gering und hängt davon ab, welcher Anteil tatsächlich in Nvidia-Hardware fließt.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    0.5
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T05:34:38Z",
+   "reaktion": {
+    "start": 141.22,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "afb3db215df0ce:NBIS",
+   "ticker": "NBIS",
+   "titel": "Microsoft und Amazon bekräftigen Investitionspläne über 68,5 Mrd. $ in Indien",
+   "titel_original": "Microsoft, Amazon reaffirm $68.5 billion India investment plans",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPREF1ZXk4V1FZTmdDVGIxeG9FN3JpWUg0RTVyYmc1OEk5UEJMcnpac18yUV9ncUxWckFCYUNuelp1a1M2SmN4bzByTVJwQ01pRzU0SUtsLU1iV012RVVfQVdiMmNidWxKVUNkVDlIQTdTa2cxN2NUNVZqRXBaUFlPU3VYdU1RVTBQeVdmbmxIRXY1WEU4M01maTdwNGczbzFsWXh5MNIBqgFBVV95cUxNXzh2X3V5d3NrTERZQ3VJRV9fSmNnV3RXTGxZdXRQWXl4UGRDbWJkUFNLbkxSUFJkN2NrMXNTWmhpMkxJaDhLdDFZN1JvTEtKdkIwZ00zQ2FYb18zLUJPSjJCN2gtbUpiY1RvallpUFM5bE5OSF9fZXpscDEtcWlQaWRmcmNCUlllZHlTcUJEMUx2MGhNOUtBZmtGdjUwZDBlVmgyN09TNDNkQQ?oc=5",
+   "quelle": "Madhyamam",
+   "zeit": "2026-12-19T05:21:30Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "amazon",
+    "ki-boom",
+    "microsoft",
+    "rz-ausbau"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Microsoft und Amazon haben ihre Pläne für Investitionen von insgesamt 68,5 Mrd. $ in Indien bekräftigt. Es handelt sich um eine Wiederholung bereits bekannter Pläne, nicht um eine neue Auftragsvergabe.",
+   "wirkung": "Für Nebius hat die Meldung nur indirekte Bedeutung: Sie zeigt weiterhin hohe Hyperscaler-Investitionen in KI- und Cloud-Infrastruktur, die die Nachfrage nach GPU-Kapazität stützen können. Da Microsoft bereits Kunde von Nebius ist, bleibt der Effekt auf den Kurs gering und ist wahrscheinlich bereits eingepreist.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.5
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T05:34:40Z",
+   "reaktion": {
+    "start": 106.17,
+    "seit": 0.0
+   }
+  },
   {
    "key": "e0c1b74d960b2e:AAPL",
    "ticker": "AAPL",
@@ -93,6 +161,70 @@
    ],
    "methode": "ki",
    "gefunden": "2026-12-19T05:19:56Z",
+   "reaktion": {
+    "start": 141.22,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "5bd467b4425945:AAPL",
+   "ticker": "AAPL",
+   "titel": "Regenten-Vorsitzender der Texas A&M: Universität half, TSMC nach Brazos County zu holen",
+   "titel_original": "Texas A&M regents chairman says university helped draw TSMC to Brazos County",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdmFpalFRQm94T0F3VlpBSVlBbUtRb0hFVWJObXpGQzhiUUhadEZSaVhRZ0pFS3dkTlh5M1pvNy1MdFJ2YXFrUnd3azVOd0F6VkcyMFZVcXlUM095VEZIRmpWd19kdEFNR2JZTFZCOS1lM0p4NHJJTDh0aTk5T0dBMWx4anNvcHFVbkVmTFBNQ1FYNVdRMjlJVENSam1rSmVsak1nMFVicXLSAbwBQVVfeXFMTkZPWnQ3Y3BGQUhiR1RveHJNcXRQYmhxS2tEbjBIU2FLV09xRXl2ZVVuejhoeWZtUG12NmRtVThmUzlKazFPSTJnTnFaOTRzWkFnbHZSUHFKQ3YxcFQtN1k5U19oRUZLQ0VKVkUtT1VKZENURDB5QTRpWFlpM0tOUWU2VWNIOXpiakZIVjEzaUVkU0pzaXZtQ1hyckEyam9LV3NfZURicU5BbmNwanpydTVtVWxOOWJqYmVGZ0E?oc=5",
+   "quelle": "KBTX News 3",
+   "zeit": "2026-12-19T05:02:00Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "apple-intelligence",
+    "tsmc"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "langfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "Der Vorsitzende des Kuratoriums der Texas A&M University sagt, die Hochschule habe dazu beigetragen, dass TSMC eine Chipfertigung im Brazos County in Texas ansiedelt. Es handelt sich um eine Standortmeldung ohne neue Zahlen oder Termine.",
+   "wirkung": "Eine US-Fertigung von TSMC könnte die Lieferkette für Apple-Chips langfristig diversifizieren und Abhängigkeiten von Taiwan verringern. Für den Kurs ist die Meldung aber kaum neu und wenig greifbar, daher nur geringe direkte Wirkung.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T05:34:31Z",
+   "reaktion": {
+    "start": 337.76,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "5bd467b4425945:NVDA",
+   "ticker": "NVDA",
+   "titel": "Vorsitzender der Texas A&M-Regenten: Universität half, TSMC nach Brazos County zu holen",
+   "titel_original": "Texas A&M regents chairman says university helped draw TSMC to Brazos County",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdmFpalFRQm94T0F3VlpBSVlBbUtRb0hFVWJObXpGQzhiUUhadEZSaVhRZ0pFS3dkTlh5M1pvNy1MdFJ2YXFrUnd3azVOd0F6VkcyMFZVcXlUM095VEZIRmpWd19kdEFNR2JZTFZCOS1lM0p4NHJJTDh0aTk5T0dBMWx4anNvcHFVbkVmTFBNQ1FYNVdRMjlJVENSam1rSmVsak1nMFVicXLSAbwBQVVfeXFMTkZPWnQ3Y3BGQUhiR1RveHJNcXRQYmhxS2tEbjBIU2FLV09xRXl2ZVVuejhoeWZtUG12NmRtVThmUzlKazFPSTJnTnFaOTRzWkFnbHZSUHFKQ3YxcFQtN1k5U19oRUZLQ0VKVkUtT1VKZENURDB5QTRpWFlpM0tOUWU2VWNIOXpiakZIVjEzaUVkU0pzaXZtQ1hyckEyam9LV3NfZURicU5BbmNwanpydTVtVWxOOWJqYmVGZ0E?oc=5",
+   "quelle": "KBTX News 3",
+   "zeit": "2026-12-19T05:02:00Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "nvidia-datacenter",
+    "tsmc"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "langfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "Der Vorsitzende der Regenten der Texas A&M University sagt, die Hochschule habe dabei geholfen, den Chiphersteller TSMC in den Landkreis Brazos County zu locken. Es handelt sich um eine lokale Standortmeldung.",
+   "wirkung": "TSMC fertigt alle Nvidia-GPUs, eine Ansiedlung in Texas könnte langfristig die Fertigungsbasis diversifizieren. Kurzfristig hat die Meldung aber kaum Einfluss auf den Nvidia-Kurs, da es um einen Standort geht, der erst in Zukunft produktiv wird.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.2
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T05:34:38Z",
    "reaktion": {
     "start": 141.22,
     "seit": 0.0
@@ -224,7 +356,8 @@
    "gefunden": "2026-12-19T04:49:41Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -256,7 +389,8 @@
    "gefunden": "2026-12-19T04:49:46Z",
    "reaktion": {
     "start": 106.17,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -290,7 +424,8 @@
    "gefunden": "2026-12-19T04:49:46Z",
    "reaktion": {
     "start": 106.17,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -323,7 +458,8 @@
    "gefunden": "2026-12-19T04:34:35Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -21270,6 +21406,40 @@
    }
   },
   {
+   "key": "3cb86bb81a1bf8:AAPL",
+   "ticker": "AAPL",
+   "titel": "Micron und Apple fertigen künftig Speicherchips in Virginia",
+   "titel_original": "Micron und Apple fertigen künftig Speicherchips in Virginia",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcTZjSWNyOFZYOEJ3enUzcldOMHF5T0t4c0phQWpUdy1zcEg2ZTM5aWdyNWtUZXNCUEcyOHlqRXA2Y0NyZHUyNmNKV1FVMUFXWHppUWtyeS1mWkJjemYxRXoyaS1PWnp5NlhlVEUxcmUwNzdLUmQ2WFp3dFpxb2Qzc0VScERIVlJyeFhLMFdYTUNaRFRq?oc=5",
+   "quelle": "joinmares.com",
+   "zeit": "2026-12-18T09:16:01Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "ipad",
+    "iphone",
+    "mac"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "Micron und Apple wollen Speicherchips in Virginia fertigen. Die Meldung betrifft eine Ausweitung der Zusammenarbeit bei Speicher für Apple-Geräte.",
+   "wirkung": "Eine heimische Speicherversorgung kann Lieferrisiken senken und die Abhängigkeit von asiatischen Fertigern verringern, was Apple in Zeiten von Zöllen und Handelsstreit hilft. Der konkrete Effekt auf Umsatz und Marge hängt von Volumen und Zeitplan ab, die hier noch unklar sind.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T05:34:31Z",
+   "reaktion": {
+    "start": 328.7,
+    "1h": -0.42,
+    "seit": 2.76
+   }
+  },
+  {
    "key": "a442f6e885dc40:AAPL",
    "ticker": "AAPL",
    "titel": "Asiens KI-Chipwerte legen um 36 Mrd. US-Dollar zu; TSMC gewinnt 27 Mrd. US-Dollar zum Handelsschluss",
@@ -25240,7 +25410,8 @@
    "reaktion": {
     "start": 137.77,
     "seit": 2.5,
-    "1h": -1.28
+    "1h": -1.28,
+    "1d": null
    }
   },
   {
@@ -25273,7 +25444,8 @@
    "reaktion": {
     "start": 328.7,
     "1h": -0.42,
-    "seit": 2.76
+    "seit": 2.76,
+    "1d": null
    }
   },
   {
@@ -25306,7 +25478,8 @@
    "reaktion": {
     "start": 137.77,
     "seit": 2.5,
-    "1h": -1.28
+    "1h": -1.28,
+    "1d": null
    }
   },
   {
@@ -25339,7 +25512,8 @@
    "reaktion": {
     "start": 33.05,
     "seit": 11.1,
-    "1h": 2.21
+    "1h": 2.21,
+    "1d": null
    }
   },
   {
@@ -25373,7 +25547,8 @@
    "reaktion": {
     "start": 137.77,
     "seit": 2.5,
-    "1h": -1.28
+    "1h": -1.28,
+    "1d": null
    }
   },
   {
@@ -25405,7 +25580,8 @@
    "reaktion": {
     "start": 137.77,
     "seit": 2.5,
-    "1h": -1.28
+    "1h": -1.28,
+    "1d": null
    }
   },
   {
@@ -25437,7 +25613,8 @@
    "reaktion": {
     "start": 102.34,
     "seit": 3.74,
-    "1h": 1.9
+    "1h": 1.9,
+    "1d": null
    }
   },
   {
@@ -25470,7 +25647,8 @@
    "reaktion": {
     "start": 102.34,
     "1h": 1.9,
-    "seit": 3.74
+    "seit": 3.74,
+    "1d": null
    }
   },
   {
@@ -30219,6 +30397,40 @@
     "seit": 17.42,
     "1h": 2.84,
     "1d": null
+   }
+  },
+  {
+   "key": "647a108d46a3c8:AAPL",
+   "ticker": "AAPL",
+   "titel": "Apple-Aktie legt 0,66 Prozent zu, erweiterter 8,5-Milliarden-Dollar-Deal mit Micron im Blick",
+   "titel_original": "Apple shares rose 0.66% as tech stocks rallied and its expanded $8.5 billion Micron memory-chip deal drew attention.",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYl9JRzE1QnlrNVNCV0xUNUpxVXBwQU93b0xnUm1mR3JLWVktd2ZQUFFBNklWWk93N0piTHFZaEZHUXNJaWpROGZiZmdTSlZpNGdTNjlzd3hZenZzRmtkNVp3MTcxaDcwRDFJbUFIb09hdmVwYWZVblpQOVV2WVJFeTRpSGQxWEhfSTQ2LUZ5dmpVbmN3Zmc?oc=5",
+   "quelle": "Pluang",
+   "zeit": "2026-12-17T23:04:51Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "apple-intelligence",
+    "iphone"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Die Apple-Aktie stieg leicht im Zuge einer allgemeinen Tech-Erholung. Im Fokus steht der auf 8,5 Milliarden Dollar erweiterte Speicherchip-Vertrag mit Micron.",
+   "wirkung": "Der Kursanstieg ist vor allem marktgetrieben, der Micron-Deal stützt die Stimmung. Ob die Ausweitung schon eingepreist ist, bleibt offen, daher nur kleine kurzfristige Bewegung zu erwarten.",
+   "sicherheit": 0.55,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T05:34:31Z",
+   "reaktion": {
+    "start": 328.7,
+    "1h": -0.42,
+    "1d": null,
+    "seit": 2.76
    }
   },
   {
@@ -57796,6 +58008,42 @@
    }
   },
   {
+   "key": "c292a6b7572835:NVDA",
+   "ticker": "NVDA",
+   "titel": "[Exklusiv] SK-Hynix-CEO weist Sorgen vor Speicherabschwung zurück, DRAM- und NAND-Spotpreise fallen",
+   "titel_original": "[Exclusive] SK Hynix CEO Rebuts Memory Downturn Fears as DRAM, NAND Spot Prices Fall",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1DWTFFWGlGVWxGVHF6NEVzRTUzZFZUQWRzWE9xaHk5eVZEQjhCcGtxZWhkSEFUeGsyOHNJakp6SEhVT3dtWllsMnY2MEZIandRVjM4Yw?oc=5",
+   "quelle": "bloomingbit",
+   "zeit": "2026-12-17T09:14:29Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "micron",
+    "nvidia-datacenter",
+    "samsung",
+    "sk-hynix"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "Der CEO von SK Hynix bestreitet einen bevorstehenden Abschwung im Speichermarkt, obwohl die Spotpreise für DRAM und NAND fallen. Die Aussage stammt aus einem Exklusivinterview.",
+   "wirkung": "SK Hynix ist ein wichtiger HBM-Lieferant für Nvidia-GPUs. Fallende Spotpreise sind ein Warnsignal für die Speicherbranche, werden aber durch die Zuversicht des CEO teilweise abgefedert. Für Nvidia ist vor allem relevant, ob die HBM-Versorgung stabil bleibt und die Preise nicht stark unter Druck geraten.",
+   "sicherheit": 0.55,
+   "erwartung": [
+    -2.0,
+    0.5
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T05:34:38Z",
+   "reaktion": {
+    "start": 123.06,
+    "1h": 8.98,
+    "1d": 10.79,
+    "seit": 14.76
+   }
+  },
+  {
    "key": "8c2afd6bb86edb:IONQ",
    "ticker": "IONQ",
    "titel": "IBM streicht 230 Stellen in Costa Rica per 10-minütigem Teams-Call, da Beratungsvisa-Regeln verschärft werden",
@@ -61543,6 +61791,40 @@
     "1h": 11.06,
     "seit": 13.7,
     "1d": 11.68
+   }
+  },
+  {
+   "key": "33044ae437bf89:AAPL",
+   "ticker": "AAPL",
+   "titel": "Apple-Aktie: Kursentwicklung, Bewertung und Momentum",
+   "titel_original": "Apple Stock: Price Action, Valuation and Momentum",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPRW5aMkFLa0VQd1hmY3AzTTBONXVuQnAtYl9kb3Z3Z1NIdlluNHNmY2VvNUxSR0RBeHhsbVk3T2VuMXNFZUZxaU94YmwxN2xvaWFzWkpQMEh0ZUdFc2s0empHNjJ3Y1JtcDVtSnF5eWppdHcyRjVJckNJZFdlRlBvMnZWdE1xNkYyN1hCLW5KbUt6M1ZkdkxVVUw1aVVrcWR1STdQdjdPdVItckx6ZzV4RzlmWURidUVuTXh1TmdEZl95TWRlOV9oNEYzOC0tdw?oc=5",
+   "quelle": "Kalkine India",
+   "zeit": "2026-12-17T06:20:00Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "apple-services",
+    "iphone"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Eine Analyse von Kalkine India betrachtet Kursverlauf, Bewertung und Momentum der Apple-Aktie. Es handelt sich um eine allgemeine Einordnung ohne neue Fakten.",
+   "wirkung": "Solche Übersichtsartikel enthalten meist keine neuen Informationen, die den Kurs deutlich bewegen. Ihre Wirkung ist gering und allenfalls indirekt über die Stimmung der Anleger.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T05:34:31Z",
+   "reaktion": {
+    "start": 326.49,
+    "1h": -0.01,
+    "1d": 0.26,
+    "seit": 3.45
    }
   },
   {
