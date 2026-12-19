@@ -1,6 +1,102 @@
 {
- "stand": "2026-12-19T02:21:28Z",
+ "stand": "2026-12-19T02:36:39Z",
  "meldungen": [
+  {
+   "key": "231bd28ada97f3:AAPL",
+   "ticker": "AAPL",
+   "titel": "Apples 8,5-Milliarden-Dollar-Deal für Speicherchips stärkt seine Hardware-Strategie",
+   "titel_original": "Apple's $8.5 Billion Memory Chip Deal Strengthens Its Hardware Strategy",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNR3ZPVkU5ZkJ6elQtWGwyTERkOEh1aXRXbzI5Mzc0U1F1YXY0YmN2RVVtYkVLRldhVWJPZ2QxV3Y0em1Oejd2VXdxOFd2Y1hKdjNxTktjcHZNLVZGMjNSWF9WRDdSbzRIQmNxRlZPMElvQWw5Mk5CN2h4UkhjNW1kREdVV1NBanZDSENIZWdkWVVKb1pzbms2cHZNNWlLUlE?oc=5",
+   "quelle": "Coinpaper",
+   "zeit": "2026-12-19T02:18:59Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "apple-intelligence",
+    "iphone",
+    "mac"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 3,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "Apple soll einen Liefervertrag über Speicherchips im Volumen von 8,5 Milliarden Dollar abgeschlossen haben. Der Text der Meldung ist nur sehr knapp, Details zu Partner und Laufzeit fehlen.",
+   "wirkung": "Langfristig gesicherte Speicherchips können Kosten stabilisieren und die Versorgung der iPhone- und Mac-Produktion absichern, was der Marge helfen kann. Der Effekt auf den Kurs dürfte moderat sein, da solche Verträge oft schon eingepreist sind. Die Aussagekraft ist wegen der dünnen Informationslage unsicher.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T02:33:58Z",
+   "reaktion": {
+    "start": 337.76,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "7988c00e0d5644:IONQ",
+   "ticker": "IONQ",
+   "titel": "IBM Aktie: Citi schraubt Kursziel auf 345 Dollar",
+   "titel_original": "IBM Aktie: Citi schraubt Kursziel auf 345 Dollar",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVFNYMkhWWUZpOUNhRGxWNE1BQk02cll0dWhIc01QVW5PbnBDTkdlTWd5QVZlUElma1Zma2sxdjkyR24wLTRMRzBKckNOUm5CRjU1TjlkOEJXYjNhcVg1SjY2OTRYT09xQzUydjNfN1VEUkQxeW9hdmpJLUFja0RmZnRCRDUycHp1WTBTdi1qRlVkclFObnAwMzlqYmZSTTE3?oc=5",
+   "quelle": "Börse Express",
+   "zeit": "2026-12-19T02:18:11Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Die Citi-Analysten haben das Kursziel für die IBM-Aktie auf 345 Dollar angehoben. Die Meldung betrifft direkt den Konkurrenten IBM, nicht IonQ.",
+   "wirkung": "IBM ist im Quantencomputing ein direkter Wettbewerber von IonQ. Ein hohes Kursziel für IBM kann Anleger darin bestärken, dass der Quantensektor insgesamt Aufmerksamkeit erhält, wirkt sich aber kaum direkt auf IonQ aus. Der Effekt ist gering und unsicher.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T02:34:14Z",
+   "reaktion": {
+    "start": 36.72,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "7988c00e0d5644:QBTS",
+   "ticker": "QBTS",
+   "titel": "IBM Aktie: Citi schraubt Kursziel auf 345 Dollar",
+   "titel_original": "IBM Aktie: Citi schraubt Kursziel auf 345 Dollar",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVFNYMkhWWUZpOUNhRGxWNE1BQk02cll0dWhIc01QVW5PbnBDTkdlTWd5QVZlUElma1Zma2sxdjkyR24wLTRMRzBKckNOUm5CRjU1TjlkOEJXYjNhcVg1SjY2OTRYT09xQzUydjNfN1VEUkQxeW9hdmpJLUFja0RmZnRCRDUycHp1WTBTdi1qRlVkclFObnAwMzlqYmZSTTE3?oc=5",
+   "quelle": "Börse Express",
+   "zeit": "2026-12-19T02:18:11Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm",
+    "quanten-thema"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Die Citi hat das Kursziel für die IBM-Aktie auf 345 Dollar angehoben. Die Meldung betrifft den Konkurrenten IBM, nicht D-Wave direkt.",
+   "wirkung": "Ein höheres Kursziel für IBM stärkt eher das Sentiment für Quantencomputing-Werte insgesamt, hat aber kaum direkten Einfluss auf D-Wave. Mögliche Wirkung auf den Kurs ist gering und unsicher.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T02:34:15Z",
+   "reaktion": {
+    "start": 10.42,
+    "seit": 0.0
+   }
+  },
   {
    "key": "e4198ec1341bcc:NVDA",
    "ticker": "NVDA",
@@ -162,7 +258,8 @@
    "gefunden": "2026-12-19T02:19:06Z",
    "reaktion": {
     "start": 106.17,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -3824,6 +3921,38 @@
     "start": 106.03,
     "seit": 0.13,
     "1h": null
+   }
+  },
+  {
+   "key": "804541b07e57ac:AAPL",
+   "ticker": "AAPL",
+   "titel": "Apple steigt bei höherem Ausblick für US-Zinsen, Risiken im Techsektor im Fokus",
+   "titel_original": "Apple rises amid higher US interest rate outlook with tech sector risk in focus",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4tVjZWOTl4WjE2LWpJMEhaWVZmUFphUTBhY2swek1WNjAtRUxsRGRkZkJxSlJWRi0zbldsNTZGVG9OYi16YUpXb05qNWdvV3FCLWRQbVBDbTJDYlp1ejA4c1NzM01WRjdkNUFzWkNaemU1cHJZbFdDSi1ZVWU?oc=5",
+   "quelle": "Traders Union",
+   "zeit": "2026-12-18T20:15:51Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "tim-cook"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Die Apple-Aktie legte zu, während Anleger mit höheren US-Zinsen rechnen und Risiken im Techsektor im Blick behalten. Die Meldung beschreibt vor allem ein Marktumfeld und keine firmenspezifische Neuigkeit.",
+   "wirkung": "Höhere Zinserwartungen belasten in der Regel hochbewertete Technologiewerte, weil zukünftige Gewinne stärker abgezinst werden. Der Kursanstieg zeigt jedoch auch, dass Apple vom allgemeinen Sektortrend profitieren kann. Die kurzfristige Richtung bleibt offen und hängt stark von Zinsdaten und Marktstimmung ab.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -2.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T02:33:58Z",
+   "reaktion": {
+    "start": 337.11,
+    "1h": null,
+    "seit": 0.19
    }
   },
   {
@@ -20969,6 +21098,39 @@
    }
   },
   {
+   "key": "ef3f69a0d41aa3:NVDA",
+   "ticker": "NVDA",
+   "titel": "SK Hynix plant Umleitung von Abwasser am Yongin-Werk um Gosam-Stausee",
+   "titel_original": "SK hynix Plans to Route Yongin Fab Effluent Around Gosam Reservoir",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAwTTg5TEh0UjlTUFF2RFluSERpRnlacnpxWlFxYlIyRTRvTHo0dDhKYkF1T3NLS1JHMmhLLVlHcWpSSFY1SnUwTlUtTnpzQ0V3aTRj?oc=5",
+   "quelle": "매일경제",
+   "zeit": "2026-12-18T08:14:27Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "nvidia-datacenter",
+    "sk-hynix"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "SK Hynix plant, Abwasser aus seinem Werk in Yongin um den Gosam-Stausee herumzuleiten. Es geht um Umweltauflagen beim Bau einer neuen Fabrik für Speicherchips.",
+   "wirkung": "Die Meldung betrifft einen Zulieferer von HBM-Speicher, ist aber ein lokaler Umweltvorgang ohne erkennbare Auswirkung auf Produktionsmengen. Ein Kurseinfluss auf Nvidia ist sehr unwahrscheinlich.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T02:34:08Z",
+   "reaktion": {
+    "start": 137.949,
+    "1h": -1.17,
+    "seit": 2.37
+   }
+  },
+  {
    "key": "1233aaab47c34a:NVDA",
    "ticker": "NVDA",
    "titel": "„So ernst wie vier Herzinfarkte“: John Kennedy warnt, die USA hätten die Kontrolle über Nvidia-Chips verloren, die China erreichen",
@@ -25871,7 +26033,8 @@
    "reaktion": {
     "start": 137.949,
     "1h": -1.17,
-    "seit": 2.37
+    "seit": 2.37,
+    "1d": null
    }
   },
   {
@@ -25906,7 +26069,8 @@
    "reaktion": {
     "start": 137.77,
     "seit": 2.5,
-    "1h": -1.28
+    "1h": -1.28,
+    "1d": null
    }
   },
   {
@@ -25939,7 +26103,8 @@
    "reaktion": {
     "start": 137.77,
     "seit": 2.5,
-    "1h": -1.28
+    "1h": -1.28,
+    "1d": null
    }
   },
   {
@@ -25973,7 +26138,8 @@
    "reaktion": {
     "start": 102.34,
     "seit": 3.74,
-    "1h": 1.9
+    "1h": 1.9,
+    "1d": null
    }
   },
   {
@@ -60006,6 +60172,40 @@
    }
   },
   {
+   "key": "d0e31e84bc048e:NVDA",
+   "ticker": "NVDA",
+   "titel": "TSMC baut Werk in Texas für 22,6 Mrd. Dollar mit 2-Nanometer-Chips",
+   "titel_original": "TSMC Expands US Footprint With $22.6 Bn Texas Fab for 2nm Chips",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbGFVYk1rOWxOaXZRdnpjZFBnNVJKWkZkQkFaeklIelJtMVZRNEQ0R0pFU2pLRWpNbTFlY1VXa3J4YWlBenZRTklVVUhTaEhSbVZRM3hjM1IzeFlCOU96SkR5QjU0N1hoSWhCU3N3UklYd0ZsVFl1aWc2TURWblJDZTRzZkpIZ2Q4WlFoME9UdjEzbUYt?oc=5",
+   "quelle": "Analytics India Magazine",
+   "zeit": "2026-12-17T04:51:58Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "nvidia-datacenter",
+    "tsmc"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 3,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "TSMC erweitert seine US-Präsenz mit einem 22,6 Milliarden Dollar teuren Werk in Texas, das 2-Nanometer-Chips fertigen soll. Der Ausbau betrifft die Fertigungskapazität des Hauptzulieferers von Nvidia.",
+   "wirkung": "Da TSMC alle Nvidia-GPUs fertigt, kann eine zusätzliche US-Fertigung die Lieferrisiken und geopolitischen Abhängigkeiten langfristig verringern. Kurzfristig ist kein Effekt zu erwarten, da die Kapazität erst später anläuft; die Wirkung bleibt unsicher.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    -0.5,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T02:34:08Z",
+   "reaktion": {
+    "start": 123.06,
+    "1h": 8.98,
+    "1d": 10.79,
+    "seit": 14.76
+   }
+  },
+  {
    "key": "a3dc8338569d20:IONQ",
    "ticker": "IONQ",
    "titel": "IBM-Meeting nimmt unerwartete Wendung, 230 Mitarbeitern werden Entlassungen mitgeteilt",
@@ -60073,6 +60273,42 @@
    }
   },
   {
+   "key": "24167ee69b35ec:NVDA",
+   "ticker": "NVDA",
+   "titel": "Chip-Einbruch in Asien: Wie stark Schwellenländer-ETFs an SK Hynix, Samsung und TSMC hängen",
+   "titel_original": "Chip-Beben in Asien: Wie stark Schwellenländer-ETFs an SK Hynix, Samsung und TSMC hängen",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYnRaMG1jeWQ3ODBtWkdzejNPR25OejBvem52Vm0zanhYdU5sSFdSTE5YS0lnb1lMNWM1ZHhIX1pHREtWeV9LcEJzZEUzREE3ZU5kWmxya2wyVE5ZM243Z0dQS2owM19ZRU5sU0w0eVlDQU9QYllEYjBDR2dsd1IzcUpoTmJ1VUc4QVZVaVdEYzdDTkJaU1Ywcy1kN1FiQU1HUGtjMjhfdmh4QThoelp5dEtXaHZBbndFellmck9vOFY?oc=5",
+   "quelle": "investrends.ch",
+   "zeit": "2026-12-17T04:42:00Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "nvidia-datacenter",
+    "samsung",
+    "sk-hynix",
+    "tsmc"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Der Artikel beschreibt einen Kursrückgang bei Chipwerten in Asien und wie stark Schwellenländer-ETFs in SK Hynix, Samsung und TSMC investiert sind. Er verweist auf Abhängigkeiten der Fonds von der Chipbranche.",
+   "wirkung": "Ein Ausverkauf bei asiatischen Chipwerten kann über Index- und ETF-Abflüsse auf Halbleiterwerte insgesamt drücken, auch auf Nvidia. Der Effekt ist meist kurzfristig und hängt stark von der Stimmung am Markt ab.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -3.0,
+    -0.5
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T02:34:08Z",
+   "reaktion": {
+    "start": 123.06,
+    "1h": 8.98,
+    "1d": 10.79,
+    "seit": 14.76
+   }
+  },
+  {
    "key": "7ee63ea8751971:AAPL",
    "ticker": "AAPL",
    "titel": "SIA begrüßt Halbleiterinvestitionen von Samsung und TSMC in Texas",
@@ -60105,6 +60341,41 @@
     "1h": -0.01,
     "seit": 3.45,
     "1d": 1.01
+   }
+  },
+  {
+   "key": "7ee63ea8751971:NVDA",
+   "ticker": "NVDA",
+   "titel": "SIA begrüßt Halbleiterinvestitionen von Samsung und TSMC in Texas",
+   "titel_original": "SIA Applauds Samsung and TSMC Semiconductor Manufacturing Investments in Texas",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNc3l2UkpkREFPMFhQb2xwMGl0bU5OQ0NsenF5VHZTX1p6S2h3UTNOSzgxeVdyMGNSZVltTnlFek5QeFR5c2tHczdYQWFuSTlrZUc5ckFSVi1kXzNOMW1ib2l3TXVEeUxPdkVqS3ExSkoxU3NOa3pYczRIZTZvWk1tLWtYaFhEZjQyNFN3bTVRVTFLdE5PNjhKdXpzV25oVjhWckE?oc=5",
+   "quelle": "EEHerald",
+   "zeit": "2026-12-17T04:36:46Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "nvidia-datacenter",
+    "samsung",
+    "tsmc"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "langfristig",
+   "kategorie": "Politik",
+   "zusammenfassung": "Der Branchenverband SIA lobt die Investitionen von Samsung und TSMC in der Chipfertigung in Texas. Es handelt sich um eine Stellungnahme zur US-Industriepolitik.",
+   "wirkung": "Die Meldung stärkt das Bild einer breiteren Fertigungsbasis in den USA und kann langfristig die Versorgungssicherheit für Nvidia verbessern. Ein direkter, kurzfristiger Kurseffekt ist kaum zu erwarten.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    0.5
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T02:34:08Z",
+   "reaktion": {
+    "start": 123.06,
+    "1h": 8.98,
+    "1d": 10.79,
+    "seit": 14.76
    }
   },
   {
