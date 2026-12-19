@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-19T02:47:14Z",
+ "stand": "2026-12-19T02:51:44Z",
  "meldungen": [
   {
    "key": "422d79bea33740:AAPL",
@@ -60922,6 +60922,40 @@
    }
   },
   {
+   "key": "bf859b424253d9:NVDA",
+   "ticker": "NVDA",
+   "titel": "TSMC-Aktie: Goldman hebt das Kursziel auf 700 Dollar",
+   "titel_original": "TSMC Aktie: Goldman hievt das Kursziel auf 700 Dollar",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTWFWS2E2WEdBeWU5eUlOTE9YMlYtZkt2c2lKakJxclQwamxQQUxQSDN4Y2d1dE8zVzZrUXFuS0xxQ3ZxTWZPN0c5dFg1WTRpNGFoQnI1RUNPV1JhUnZ1NEJ6dWxEUmxmNzNUYW1NWVROcW04Nll1ZG02M2EzOHB5REtLeEJJVUZObkJ6SVlPUUFvLTRqYXJla0R4dHByaDdPSjdydDN1bw?oc=5",
+   "quelle": "Börse Express",
+   "zeit": "2026-12-17T04:12:08Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "nvidia-datacenter",
+    "tsmc"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Goldman Sachs hat das Kursziel für TSMC auf 700 Dollar angehoben. Die Meldung bezieht sich auf die Einschätzung einer Bank, nicht auf neue Unternehmenszahlen.",
+   "wirkung": "Höhere Kursziele von Analysten können Stimmung und Nachfrage kurzfristig stützen, sind aber meist schon eingepreist. Für Nvidia ist TSMC als Fertiger aller GPUs ein wichtiger Partner, der direkte Effekt auf den NVDA-Kurs ist jedoch gering und unsicher.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T02:49:09Z",
+   "reaktion": {
+    "start": 123.06,
+    "1h": 8.98,
+    "1d": 10.79,
+    "seit": 14.76
+   }
+  },
+  {
    "key": "af3b1fb7d340db:AAPL",
    "ticker": "AAPL",
    "titel": "TSMC kauft Grundstück im Brazos County für Halbleiterwerk",
@@ -60952,6 +60986,40 @@
     "1h": -0.01,
     "seit": 3.45,
     "1d": 1.01
+   }
+  },
+  {
+   "key": "af3b1fb7d340db:NVDA",
+   "ticker": "NVDA",
+   "titel": "TSMC kauft Grundstück im Brazos County für Halbleiterwerk",
+   "titel_original": "TSMC announces Brazos County semiconductor land purchase",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOSkh4QUU1bXFnVkc5V09LMUo0WHA1MXBaYS1zQjBScm9jQnppelBBNGU1Q21aZWpBZHY2TkhDWXJYUXlpRFhhU1VsVG9sQW9DcjhQbFFuLUNxbU1JLVFGR0dIMkJJRE1TWG1aUGFWTVBmdkNaeUhQa3RRRHBHNTVtZVMxM0dCVGpDb1RUTVhzcmY5RmtHelVvLTUzMHB4TFl0QlJjemlDYzMzeERILVdLOGIzYmQtT1Y2RVExY3NDR00zWndMdmNQOXlYT0xxcVJoaFVF?oc=5",
+   "quelle": "kcentv.com",
+   "zeit": "2026-12-17T04:11:08Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "nvidia-datacenter",
+    "tsmc"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "langfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "TSMC hat den Kauf von Land im Brazos County in Texas für ein Halbleiterwerk bestätigt. Es handelt sich um eine Ausbauinvestition in den USA.",
+   "wirkung": "Ausbau der US-Fertigungskapazitäten kann die Lieferkette für Nvidia langfristig robuster machen und Abhängigkeit von Taiwan verringern. Der Effekt auf den Kurs ist kurzfristig kaum messbar.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T02:49:09Z",
+   "reaktion": {
+    "start": 123.06,
+    "1h": 8.98,
+    "1d": 10.79,
+    "seit": 14.76
    }
   },
   {
@@ -61022,6 +61090,41 @@
     "1h": -0.01,
     "seit": 3.45,
     "1d": 1.01
+   }
+  },
+  {
+   "key": "cbfa4c7f25180f:NVDA",
+   "ticker": "NVDA",
+   "titel": "TSMC bringt 2-Nanometer-Chipfertigung nach Texas",
+   "titel_original": "TSMC Is Bringing 2-Nanometer Chipmaking To Texas",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTWdiZWFIM0pQb1dYaUZJLW9RNjRjbFhtNUJrSFdTenYyb0tmZk5PY250LVN4VEthSVFSMVZqbThIRTFQUmJOZEg2dE9xekZObHc1eV9POC1iSFV3RXEweWk3OUZCdm1obnNaeUVmcnk2OUdhYUFBTTBvWHgxdmdSR0lVZw?oc=5",
+   "quelle": "Finimize",
+   "zeit": "2026-12-17T03:53:37Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "exportverbot",
+    "nvidia-datacenter",
+    "tsmc"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 3,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "TSMC plant, die 2-Nanometer-Chipfertigung nach Texas zu bringen. Die modernste Fertigungstechnik würde damit auch in den USA verfügbar.",
+   "wirkung": "Eine US-Fertigung der neuesten Technik könnte Nvidia langfristig bei Lieferrisiken und politischen Auflagen entlasten. Die Umsetzung liegt aber Jahre entfernt, weshalb der Kurseffekt im Moment begrenzt bleibt.",
+   "sicherheit": 0.55,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T02:49:09Z",
+   "reaktion": {
+    "start": 123.06,
+    "1h": 8.98,
+    "1d": 10.79,
+    "seit": 14.76
    }
   },
   {
@@ -61227,6 +61330,40 @@
    }
   },
   {
+   "key": "c535646a22848b:NVDA",
+   "ticker": "NVDA",
+   "titel": "TSMC kündigt Pläne für Halbleiterwerk im Brazos County an",
+   "titel_original": "TSMC announces plan to move forward with semiconductor plan in Brazos County",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQ0JuYVAzbHdLal9qT2hUd2pzdnE1bzk3UmdIelhVZU9BYWVjMXUxUUFPWnFUanB2UlM3UktTWVdra2h2eHFVWkQwRGhrV201M3RRclBXWE8xRTRNRWhzaFlveEhPNS1fWDJFSlM2Yml3ajI4aE9hN1czS0tCbVhEbVkzQTlmSlA4RERYN0x0d0M1aE9ZUnlQQ2tsRS1JdVZkR3k4Si1EYXJKSklSeXk0WGlhd25nY052cFFwTDRuTmkwVFp1MEJJ?oc=5",
+   "quelle": "kcentv.com",
+   "zeit": "2026-12-17T03:39:57Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "nvidia-datacenter",
+    "tsmc"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "TSMC will die Pläne für ein Halbleiterwerk im Brazos County in Texas umsetzen. Die Meldung ergänzt die bereits bekannten Standortpläne.",
+   "wirkung": "Konkretere US-Ausbaupläne stützen die Erwartung an eine diversifiziertere Lieferkette. Da die Meldung weitgehend bekannt ist, dürfte der Kurseffekt für Nvidia gering sein.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T02:49:09Z",
+   "reaktion": {
+    "start": 123.06,
+    "1h": 8.98,
+    "1d": 10.79,
+    "seit": 14.76
+   }
+  },
+  {
    "key": "7ba2ed00eca9f1:NBIS",
    "ticker": "NBIS",
    "titel": "Nebius-Aktie: Am Mittwoch mit den KI-Werten deutlich gestiegen",
@@ -61321,6 +61458,113 @@
    ],
    "methode": "ki",
    "gefunden": "2026-12-18T22:03:10Z",
+   "reaktion": {
+    "start": 326.49,
+    "1h": -0.01,
+    "1d": 0.26,
+    "seit": 3.45
+   }
+  },
+  {
+   "key": "973b034d5b83c8:NVDA",
+   "ticker": "NVDA",
+   "titel": "SpaceX soll Broadcom für KI-Chip beauftragt haben, TSMC-Fertigung 2028 angepeilt",
+   "titel_original": "[News] SpaceX Reportedly Taps Broadcom for AI Chip, Eyes TSMC Production in 2028 but Design May Slip to 2029",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQOGdFalFyQzVkZmZLRVNJNGRMT0lYbHE5b2lWXzFnNFNLdWFKWHYya1NBY1o1bWhZSGxuQ2hzR05QeHFiMXVsRENVS3lYQ3gxV3dTMk0wNUdoaXFraUs5ZTU3MUtRa0JMa0piSFNIYWJKaHNOc1VzVjdDYWF0aE5VMWNXb21nNjkzUWhiRjlqOVByQzFEUHR5a3JkbmtZdHFpa0x0ZktUd1JWbkc3bFJ3czAtWTJ5RFlnRlFYVFdZOWpONlA0VFFfSl9HZWZSTk1ESV93WTR3NnpSRmJSdkQ2SzQ0Zw?oc=5",
+   "quelle": "TrendForce",
+   "zeit": "2026-12-17T03:36:46Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "broadcom",
+    "ki-boom",
+    "nvidia-datacenter",
+    "tsmc"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Konkurrenz",
+   "zusammenfassung": "Berichten zufolge hat SpaceX Broadcom für einen KI-Chip beauftragt und strebt eine Fertigung bei TSMC ab 2028 an, möglicherweise verzögert sich das Design bis 2029. Die Angaben sind noch unsicher.",
+   "wirkung": "Ein weiterer großer Kunde, der eigene KI-Chips entwickelt, kann auf lange Sicht den Marktanteil von Nvidia leicht unter Druck setzen. Für TSMC wäre es zusätzliches Geschäft, für Nvidia eher ein indirektes Risiko, der Kurseffekt bleibt unklar.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -1.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T02:49:09Z",
+   "reaktion": {
+    "start": 123.06,
+    "1h": 8.98,
+    "1d": 10.79,
+    "seit": 14.76
+   }
+  },
+  {
+   "key": "48327e866aa179:NVDA",
+   "ticker": "NVDA",
+   "titel": "Samsung erhöht Texas-Investition auf 133 Mrd. US-Dollar mit drei neuen Fabs",
+   "titel_original": "[News] Samsung Raises Texas Chip Bet to US$133B with Three New Fabs as TSMC, Terafab Turn Up the Heat",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPMHNOOGZSUXZSbjRDdzhlcmVUR0ZjVFVTNlc3Z0txdmh1X0NuUmxXTjhMcjlJLVhGRW05eS1tQVE4ZXAtQjdzVzVhcnFCZGFvcXU4dlJERy1wc0o5Ql9NLWdLbXlPbEpjVjVhc2V3WC1TQl9FS25sWFRBbEdwejhrRGY1bEVZdWJ1Uk1kamw0bUZkc2lDbHUwTElYSHV4T3JocWlVR0hKVXZxSEpDOUNLbVp0SWVZUmp5c0l6RjRNeUI5Zk5kczl4YnQ0cHp0b3pzNnZ5NjluVjk?oc=5",
+   "quelle": "TrendForce",
+   "zeit": "2026-12-17T03:36:46Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "nvidia-datacenter",
+    "samsung",
+    "tsmc"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Konkurrenz",
+   "zusammenfassung": "Samsung hat seine Chipinvestition in Texas auf 133 Milliarden US-Dollar mit drei neuen Fabriken erhöht. Die Meldung nennt TSMC und ein weiteres Projekt als Treiber des Wettbewerbs.",
+   "wirkung": "Mehr Fertigungskapazität in den USA kann mittelfristig den Wettbewerb um Auftragsfertigung verschärfen und potenziell Preise dämpfen. Für Nvidia kann das auch Lieferalternativen bedeuten, der konkrete Kurseffekt ist schwer abzuschätzen.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -1.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T02:49:09Z",
+   "reaktion": {
+    "start": 123.06,
+    "1h": 8.98,
+    "1d": 10.79,
+    "seit": 14.76
+   }
+  },
+  {
+   "key": "b4c4bd1ef8a1ad:AAPL",
+   "ticker": "AAPL",
+   "titel": "Taiwan Semiconductor Manufacturing Aktie News: Taiwan Semiconductor Manufacturing gewinnt am Mittwochabend",
+   "titel_original": "Taiwan Semiconductor Manufacturing Aktie News: Taiwan Semiconductor Manufacturing gewinnt am Mittwochabend",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNaVBqOGFlWVNva0lPelkwZnlMZjVJTnBGb0lJc2JlbnJCRUhXMUJGaEU0b3hJTXdrcng2V1RRcE1CaXk0VXhyT3czdkw0NEtwY24xWjQwUWtxOG9GblZhYmtsTk9zbmd4MXVEeGVFc3JKdXgyT2ppLXBHODBCV3RBVmRhM05UQzlyQk9QVVpDNU9sWGp1bjJHY3hpbFg2dTZEclp0eEhMQVpwMVd0MlJ6amMzMVdEUQ?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-17T03:36:14Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "apple-intelligence",
+    "iphone",
+    "mac",
+    "tsmc"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Die Aktie des Apple-Zulieferers TSMC hat am Mittwochabend an Wert gewonnen. Der Artikel ist ein allgemeiner Kursbericht ohne konkrete neue Ursache.",
+   "wirkung": "Ein Kursgewinn bei TSMC spricht allenfalls indirekt für eine stabile Chipnachfrage, hat für Apple aber kaum eigenen Einfluss. Die Aussagekraft ist gering, da keine Details zu Auftragslage oder Prognose genannt werden.",
+   "sicherheit": 0.4,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T02:48:58Z",
    "reaktion": {
     "start": 326.49,
     "1h": -0.01,
