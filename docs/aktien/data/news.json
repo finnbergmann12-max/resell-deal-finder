@@ -1,6 +1,74 @@
 {
- "stand": "2026-12-19T18:39:25Z",
+ "stand": "2026-12-19T18:54:19Z",
  "meldungen": [
+  {
+   "key": "c729fa912b666e:QBTS",
+   "ticker": "QBTS",
+   "titel": "D-Wave Quantum Aktie: NSA hat den Quantenwerten Beine gemacht",
+   "titel_original": "D-Wave Quantum Aktie: NSA hat den Quantenwerten Beine gemacht",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPanJfNVZadzdQd3RCSXE0RG95RXF0cEZEVFdMVHNFazdJcGtXSVlzNmRRZDVYaktjTnp3MjIyamtuVkxnSnJndnk4VXlLQVJPM0dvRHByWXB0UmZucG82ZkQtNk1FLUduY1BVVVpZamxqV1o5N01FSkw1d244aVRqZEN0WU1pakg1LW1WRldKWW5UY0Js?oc=5",
+   "quelle": "Finanztrends",
+   "zeit": "2026-12-19T18:51:07Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "annealing",
+    "quanten-thema",
+    "staatsfoerderung"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Laut Finanztrends haben Berichte über die NSA die Kurse von Quantencomputing-Werten angetrieben. Der Artikel enthält laut Meldungstext kaum weitere Details.",
+   "wirkung": "Die Meldung bewegt vor allem das Sentiment rund um den Quantencomputing-Hype, von dem D-Wave stark abhängt. Ein Kursanstieg dürfte eher kurzlebig sein, wenn keine konkreten Aufträge oder Förderungen folgen. Die Aussagekraft ist wegen der dünnen Textbasis unsicher.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -2.0,
+    4.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T18:51:55Z",
+   "reaktion": {
+    "start": 10.42,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "437d71ed6056dc:NVDA",
+   "ticker": "NVDA",
+   "titel": "Nvidia legt fast 12 % zu, bester Tag seit dem 23. November; die 16 größten US-notierten Chipwerte gewinnen zusammen rund 900 Milliarden Dollar an Marktwert",
+   "titel_original": "Nvidia jumped almost 12%, its best day since Nov. 23, and the 16 largest U.S.-listed chipmakers added roughly $900 billion in market value. See link below ⬇️ 📸 Andrew Kelly, REUTERS",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOLW1DMm5Zd3JqYkFEN2hrMTJQV0ZoX1RoZjIwYWVEbkV0QmhvVG1Qd29KUGFtaXVuRXA3bENoUVAwcHZvR18wZVpKbzRhbHk4N05HaF9ya3FabkJ2UkJ0aEFmMnFncHZaMzYteDVVYzJBUW9SdzN0bDV2eHlvNm9Bc3JQMXNZa0VRNlByckVoMzA4SU00UjYwY0ZTRVhvNHNxek1SVC1fOWVHQ0lOWUk5SHJXMWRrWXZxZy1WeERRdDdtRnVLNG5SZHI4UEhHM05xYVRnS0tScERISTdGSFh1Vw?oc=5",
+   "quelle": "Facebook",
+   "zeit": "2026-12-19T18:30:08Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "ki-boom",
+    "micron",
+    "nvidia-datacenter",
+    "sk-hynix",
+    "tsmc"
+   ],
+   "stimmung": 2,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Nvidia-Aktie ist um fast 12 % gestiegen, den besten Tag seit dem 23. November. Gleichzeitig legten die 16 größten US-Chipwerte zusammen rund 900 Milliarden Dollar an Marktwert zu, was auf eine breite Sektorbewegung hindeutet.",
+   "wirkung": "Der starke Kursanstieg spricht für eine positive Marktstimmung gegenüber Chipwerten und KI-Titeln. Da der Anstieg Teil einer breiten Sektorbewegung ist, lässt sich nicht eindeutig sagen, ob ein firmenspezifischer Auslöser vorliegt. Nach so starken Tagesgewinnen sind Gegenbewegungen häufig, daher bleibt die weitere Entwicklung unsicher.",
+   "sicherheit": 0.55,
+   "erwartung": [
+    -4.0,
+    2.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T18:51:53Z",
+   "reaktion": {
+    "start": 141.22,
+    "seit": 0.0
+   }
+  },
   {
    "key": "a6b3e21e51e549:NVDA",
    "ticker": "NVDA",
@@ -14067,7 +14135,8 @@
    "reaktion": {
     "start": 139.21,
     "seit": 1.44,
-    "1h": 0.64
+    "1h": 0.64,
+    "1d": null
    }
   },
   {
@@ -14101,7 +14170,8 @@
    "reaktion": {
     "start": 139.21,
     "1h": 0.7,
-    "seit": 1.44
+    "seit": 1.44,
+    "1d": null
    }
   },
   {
@@ -14133,7 +14203,8 @@
    "reaktion": {
     "start": 139.21,
     "seit": 1.44,
-    "1h": 0.23
+    "1h": 0.23,
+    "1d": null
    }
   },
   {
@@ -14166,7 +14237,8 @@
    "reaktion": {
     "start": 106.2925,
     "seit": -0.12,
-    "1h": -1.33
+    "1h": -1.33,
+    "1d": null
    }
   },
   {
@@ -14196,7 +14268,8 @@
    "reaktion": {
     "start": 139.03,
     "seit": 1.58,
-    "1h": 0.35
+    "1h": 0.35,
+    "1d": null
    }
   },
   {
@@ -14232,7 +14305,8 @@
    "reaktion": {
     "start": 105.95,
     "seit": 0.21,
-    "1h": -1.02
+    "1h": -1.02,
+    "1d": null
    }
   },
   {
@@ -14264,7 +14338,8 @@
    "reaktion": {
     "start": 105.95,
     "seit": 0.21,
-    "1h": -1.02
+    "1h": -1.02,
+    "1d": null
    }
   },
   {
