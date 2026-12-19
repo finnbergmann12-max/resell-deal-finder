@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-19T03:21:37Z",
+ "stand": "2026-12-19T03:36:33Z",
  "meldungen": [
   {
    "key": "e1e533c46f9388:AAPL",
@@ -10128,6 +10128,105 @@
    ],
    "methode": "ki",
    "gefunden": "2026-12-18T23:23:59Z",
+   "reaktion": {
+    "start": 12.375,
+    "1h": 2.22,
+    "seit": 6.75
+   }
+  },
+  {
+   "key": "301de25c2cdf5c:IONQ",
+   "ticker": "IONQ",
+   "titel": "IBM legt weiter zu, Käufer bestätigen bullische Stimmung",
+   "titel_original": "IBM extends gains as buyer support confirms bullish sentiment",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUF9jMEI5VnRDbDhISmFwaV9qdm5DS0lvSnctbXk2c245LUFBNXBjVW9ITGcwbmU2WG9rY2R4UURLa1JQRGE0WHdDX0NNYm1fYmRVZGVFV0hiUlhpZ3BaWWQ1UXlhZ0FrVnBtRUdjbnJUTlowLXJMU19BaTA1cU5yWTUyM1JUXzkx?oc=5",
+   "quelle": "Traders Union",
+   "zeit": "2026-12-18T16:11:03Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm",
+    "quanten-thema"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Die IBM-Aktie steigt weiter, getragen von Kaufinteresse der Anleger. Die Meldung ist allgemein gehalten und nennt keine konkreten Unternehmensereignisse.",
+   "wirkung": "IBM ist Konkurrent von IonQ im Quantencomputing. Ein stärkerer Kurs bei IBM spiegelt vor allem allgemeine Stimmung im Technologiesektor wider und hat für IonQ nur einen schwachen, indirekten Effekt. Eine direkte Auswirkung auf IonQ ist kaum zu erwarten.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T03:34:05Z",
+   "reaktion": {
+    "start": 35.1899,
+    "1h": 1.51,
+    "seit": 4.35
+   }
+  },
+  {
+   "key": "301de25c2cdf5c:QBTS",
+   "ticker": "QBTS",
+   "titel": "IBM legt weiter zu, Käufer bestätigen bullische Stimmung",
+   "titel_original": "IBM extends gains as buyer support confirms bullish sentiment",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUF9jMEI5VnRDbDhISmFwaV9qdm5DS0lvSnctbXk2c245LUFBNXBjVW9ITGcwbmU2WG9rY2R4UURLa1JQRGE0WHdDX0NNYm1fYmRVZGVFV0hiUlhpZ3BaWWQ1UXlhZ0FrVnBtRUdjbnJUTlowLXJMU19BaTA1cU5yWTUyM1JUXzkx?oc=5",
+   "quelle": "Traders Union",
+   "zeit": "2026-12-18T16:11:03Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm",
+    "quanten-thema"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Konkurrenz",
+   "zusammenfassung": "Die IBM-Aktie steigt weiter, getragen von Kaufinteresse. Die Meldung betrifft direkt nur den Konkurrenten IBM und enthält keine Informationen zu D-Wave selbst.",
+   "wirkung": "Ein stärkerer IBM-Kurs kann die Aufmerksamkeit für Quantencomputing insgesamt erhöhen und damit leicht Stimmung für D-Wave schaffen. Der Effekt ist jedoch gering und unsicher, da IBM und D-Wave unterschiedliche Technologien verfolgen.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T03:34:07Z",
+   "reaktion": {
+    "start": 10.015,
+    "1h": 0.95,
+    "seit": 4.04
+   }
+  },
+  {
+   "key": "301de25c2cdf5c:RGTI",
+   "ticker": "RGTI",
+   "titel": "IBM legt weiter zu, Käufer bestätigen bullische Stimmung",
+   "titel_original": "IBM extends gains as buyer support confirms bullish sentiment",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUF9jMEI5VnRDbDhISmFwaV9qdm5DS0lvSnctbXk2c245LUFBNXBjVW9ITGcwbmU2WG9rY2R4UURLa1JQRGE0WHdDX0NNYm1fYmRVZGVFV0hiUlhpZ3BaWWQ1UXlhZ0FrVnBtRUdjbnJUTlowLXJMU19BaTA1cU5yWTUyM1JUXzkx?oc=5",
+   "quelle": "Traders Union",
+   "zeit": "2026-12-18T16:11:03Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm",
+    "quanten-thema"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Konkurrenz",
+   "zusammenfassung": "Die IBM-Aktie steigt weiter, getragen von Kaufinteresse der Anleger. Die Meldung ist kurz und enthält keine konkreten neuen Unternehmensdaten.",
+   "wirkung": "IBM ist Konkurrent im Quantencomputing. Steigende Kurse der Branchenführer können die allgemeine Stimmung für Quantenwerte leicht stützen, etwa durch Ausstrahlung auf den Quanten-Hype. Ein direkter Effekt auf Rigetti ist aber unsicher und wahrscheinlich gering.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T03:34:09Z",
    "reaktion": {
     "start": 12.375,
     "1h": 2.22,
@@ -25788,7 +25887,8 @@
    "reaktion": {
     "start": 137.77,
     "1h": -1.28,
-    "seit": 2.5
+    "seit": 2.5,
+    "1d": null
    }
   },
   {
@@ -25822,7 +25922,8 @@
    "reaktion": {
     "start": 137.77,
     "seit": 2.5,
-    "1h": -1.28
+    "1h": -1.28,
+    "1d": null
    }
   },
   {
@@ -25856,7 +25957,8 @@
    "reaktion": {
     "start": 137.77,
     "seit": 2.5,
-    "1h": -1.28
+    "1h": -1.28,
+    "1d": null
    }
   },
   {
@@ -25890,7 +25992,8 @@
    "reaktion": {
     "start": 137.77,
     "seit": 2.5,
-    "1h": -1.28
+    "1h": -1.28,
+    "1d": null
    }
   },
   {
@@ -25922,7 +26025,8 @@
    "reaktion": {
     "start": 9.32,
     "seit": 11.8,
-    "1h": 2.84
+    "1h": 2.84,
+    "1d": null
    }
   },
   {
@@ -25955,7 +26059,8 @@
    "reaktion": {
     "start": 137.77,
     "1h": -1.28,
-    "seit": 2.5
+    "seit": 2.5,
+    "1d": null
    }
   },
   {
@@ -61363,6 +61468,41 @@
    ],
    "methode": "ki",
    "gefunden": "2026-12-19T02:49:09Z",
+   "reaktion": {
+    "start": 123.06,
+    "1h": 8.98,
+    "1d": 10.79,
+    "seit": 14.76
+   }
+  },
+  {
+   "key": "fc065b6686da48:NVDA",
+   "ticker": "NVDA",
+   "titel": "SK Hynix zielt mit neuer Designstrategie auf kundenspezifische Speicherchips",
+   "titel_original": "SK Hynix targets custom memory chips with new design strategy",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRGFWMVRST1B2OVgwbkJmeUNxOV9MRW1GVDZaT0tEUVFmZnNVS25TSVY3Q3c5bzJDa1M1N3ZwTUhWVE1tLWFYWl9OSmdudkhieVFST1NpRlRFRDgwakF6R3lyTDZ3NkV5VF9LSUhTQ1hiNUhnTmN6eldXU0VoUURNVm5na3c0R3V6bGE0UA?oc=5",
+   "quelle": "digitimes",
+   "zeit": "2026-12-17T04:06:36Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "ki-boom",
+    "nvidia-datacenter",
+    "sk-hynix"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "SK Hynix plant laut Bericht eine neue Strategie, um kundenspezifische Speicherchips anzubieten. Das deutet auf eine Ausweitung des Geschäfts mit maßgeschneiderten Speicherlösungen hin.",
+   "wirkung": "Da SK Hynix ein wichtiger HBM-Lieferant für Nvidia ist, könnten maßgeschneiderte Speicherchips langfristig die Versorgung mit KI-Speicher verbessern. Der Effekt auf den Nvidia-Kurs ist aber indirekt und unsicher, da die Strategie noch früh ist und Details fehlen. Wegen größerer Abhängigkeiten von Kunden wie Google oder Amazon könnte Nvidia zudem an Bedeutung verlieren.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -0.5,
+    0.5
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T03:34:01Z",
    "reaktion": {
     "start": 123.06,
     "1h": 8.98,
