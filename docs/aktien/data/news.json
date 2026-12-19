@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-19T15:54:12Z",
+ "stand": "2026-12-19T16:09:14Z",
  "meldungen": [
   {
    "key": "d326844597053a:NVDA",
@@ -135,6 +135,39 @@
    "gefunden": "2026-12-19T15:51:43Z",
    "reaktion": {
     "start": 141.22,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "1a659fa447c734:AAPL",
+   "ticker": "AAPL",
+   "titel": "Apple gilt als \"KI-Verweigerer\" und ist dennoch Spitzenreiter unter den Big-Tech-Aktien dieses Jahres",
+   "titel_original": "Apple Is “Doing Nothing in AI” and Still Led Big Tech This Year. Microsoft’s Capex Has Some Explaining to Do",
+   "link": "https://www.tikr.com/blog/apple-is-doing-nothing-in-ai-and-still-led-big-tech-this-year-microsofts-capex-has-some-explaining-to-do?ref=yahoofinance&tlnk=yf-261219-8rfjrhcq&.tsrc=rss",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-19T15:20:53Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "apple-intelligence",
+    "apple-services",
+    "iphone"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Ein Artikel beschreibt, dass Apple trotz geringer KI-Investitionen (Capex von 9,04 Mrd. USD im letzten Geschäftsjahr) die beste Performance unter den großen Techwerten dieses Jahres zeigt. Microsoft steht im Vergleich mit höheren KI-Ausgaben in der Kritik.",
+   "wirkung": "Die starke Kursentwicklung spricht für Vertrauen der Anleger in das Geschäftsmodell mit iPhone und Services, dürfte aber auch schon eingepreist sein. Die geringen KI-Investitionen können langfristig ein Risiko sein, falls Apple bei Apple Intelligence hinter der Konkurrenz zurückfällt. Die Aussagekraft eines einzelnen Marktartikels ist begrenzt.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T16:06:31Z",
+   "reaktion": {
+    "start": 337.76,
     "seit": 0.0
    }
   },
@@ -333,7 +366,8 @@
    "gefunden": "2026-12-19T15:36:28Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -365,7 +399,8 @@
    "gefunden": "2026-12-19T15:36:40Z",
    "reaktion": {
     "start": 10.42,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -397,7 +432,8 @@
    "gefunden": "2026-12-19T15:36:42Z",
    "reaktion": {
     "start": 13.21,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -428,7 +464,8 @@
    "gefunden": "2026-12-19T15:06:33Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -460,7 +497,8 @@
    "gefunden": "2026-12-19T15:06:42Z",
    "reaktion": {
     "start": 35.11,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -1624,6 +1662,74 @@
     "start": 13.21,
     "seit": 0.0,
     "1h": null
+   }
+  },
+  {
+   "key": "d2313656f5d93a:NVDA",
+   "ticker": "NVDA",
+   "titel": "Firma plant, 347 Self-Storage-Standorte mit Microsoft-Partnerschaft in kleine KI-Rechenzentren umzuwandeln – Anwohner protestieren gegen geplante Standorte",
+   "titel_original": "Firm plans to turn 347 self-storage sites into tiny AI data centers with Microsoft partnership — residents protest proposed sites as developer says projects are ‘solely for that local community’",
+   "link": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxOLXdzc015OWhDTFBjMG9KQnlmMzJubUQ0Q3lzQkgzTmR4MVdkVld1XzItd2ZBTzRta2ZqMnNMVUR0VXdraHlkLU80amtwbEVPa1NFbFNBU09aMUMzc25CU3BhSFYtS21OQzZ1NGpLcE5hSnQzcDR6MU5EWmduYW02VzhPa2thN25wc0gxdTVtYzlpOGp6bUViYUhRQklrT2ZObmU1aklxbXV4QUlIRDZNYnlpWTFPRTFscUctcE02ZXFRd0l4M1dzd2JKRHdsQmtFYmlCeGxOYU5MSXNjaHZhdTdJeHJCQjJtOHFVOHZ5MS1BbzdTdVY5UkcxR1M2b1l4VnpMYU5Za0FfR1RKSHlaTjlQMFZKeHNDNHdtR05vUG1zdDJxY2JJaGEwRTFrdzRIcDRvdk1pWTA5NW9tWDVUR3NsYlc5SE9pU2F5VVJoWDBkaXhFQjhKTGQ5eDY1Qzg?oc=5",
+   "quelle": "Tom's Hardware",
+   "zeit": "2026-12-19T12:20:00Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "ki-boom",
+    "microsoft",
+    "nvidia-datacenter"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Kunden",
+   "zusammenfassung": "Ein Entwickler plant mit einer Microsoft-Partnerschaft die Umwandlung von 347 Self-Storage-Standorten in kleine KI-Rechenzentren. Anwohner wehren sich gegen einzelne Standorte.",
+   "wirkung": "Das Projekt zeigt, dass Microsoft den KI-Infrastrukturausbau weiter vorantreibt, was mittelbar die Nachfrage nach Rechenzentrum-GPUs von Nvidia stützt. Die Dimension ist aber klein im Vergleich zu Hyperscale-Projekten, und lokale Proteste können den Ausbau verzögern. Der Effekt auf den Nvidia-Kurs dürfte gering sein.",
+   "sicherheit": 0.55,
+   "erwartung": [
+    0.0,
+    0.5
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T16:06:37Z",
+   "reaktion": {
+    "start": 141.22,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "d2313656f5d93a:NBIS",
+   "ticker": "NBIS",
+   "titel": "Firma plant, 347 Self-Storage-Standorte in winzige KI-Rechenzentren umzuwandeln – Partnerschaft mit Microsoft; Anwohner protestieren",
+   "titel_original": "Firm plans to turn 347 self-storage sites into tiny AI data centers with Microsoft partnership — residents protest proposed sites as developer says projects are ‘solely for that local community’",
+   "link": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxOLXdzc015OWhDTFBjMG9KQnlmMzJubUQ0Q3lzQkgzTmR4MVdkVld1XzItd2ZBTzRta2ZqMnNMVUR0VXdraHlkLU80amtwbEVPa1NFbFNBU09aMUMzc25CU3BhSFYtS21OQzZ1NGpLcE5hSnQzcDR6MU5EWmduYW02VzhPa2thN25wc0gxdTVtYzlpOGp6bUViYUhRQklrT2ZObmU1aklxbXV4QUlIRDZNYnlpWTFPRTFscUctcE02ZXFRd0l4M1dzd2JKRHdsQmtFYmlCeGxOYU5MSXNjaHZhdTdJeHJCQjJtOHFVOHZ5MS1BbzdTdVY5UkcxR1M2b1l4VnpMYU5Za0FfR1RKSHlaTjlQMFZKeHNDNHdtR05vUG1zdDJxY2JJaGEwRTFrdzRIcDRvdk1pWTA5NW9tWDVUR3NsYlc5SE9pU2F5VVJoWDBkaXhFQjhKTGQ5eDY1Qzg?oc=5",
+   "quelle": "Tom's Hardware",
+   "zeit": "2026-12-19T12:20:00Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "ki-boom",
+    "microsoft",
+    "rz-ausbau"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Rechenzentrums-Ausbau",
+   "zusammenfassung": "Ein Entwickler will laut Tom's Hardware 347 Self-Storage-Standorte in kleine KI-Rechenzentren umbauen, in Partnerschaft mit Microsoft. Anwohner wehren sich gegen die geplanten Standorte.",
+   "wirkung": "Die Meldung zeigt die anhaltende Nachfrage nach KI-Rechenzentrumskapazität bei Microsoft, was indirekt das Umfeld für Nebius stützt. Direkte Auswirkungen auf Nebius sind nicht erkennbar, da kein Bezug zu Nebius besteht. Lokale Widerstände könnten Ausbauprojekte verzögern, das bleibt aber unsicher.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    0.5
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T16:06:43Z",
+   "reaktion": {
+    "start": 106.17,
+    "1h": null,
+    "seit": 0.0
    }
   },
   {
@@ -14685,6 +14791,40 @@
    }
   },
   {
+   "key": "ad9a5223fe30be:NBIS",
+   "ticker": "NBIS",
+   "titel": "CoreWeave-CDS-Spreads erreichen 1.294 Basispunkte wegen Schuldensorgen",
+   "titel_original": "CoreWeave CDS Spreads Hit 1,294 Basis Points Amid Debt Concerns",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE15U0pIMktRZHo3YnY2bTRrTlBFcHNCYVB1dmlIbEQ3bEVoQnpxMW1kajRuMXl1RnpXOXA4ZVFTSjFVNkZ4ZnBpaUd6ZjVwbFNCaU54NHlMLThLaHd3dXdMY2RBcmg2eHBRLWc?oc=5",
+   "quelle": "cwibc.co.id",
+   "zeit": "2026-12-18T17:39:00Z",
+   "via": "coreweave",
+   "via_name": "CoreWeave",
+   "knoten": [
+    "coreweave",
+    "finanzierung",
+    "ki-boom"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Finanzierung",
+   "zusammenfassung": "Die Kreditausfallabsicherung (CDS) auf CoreWeave ist laut cwibc.co.id auf 1.294 Basispunkte gestiegen, was auf Sorgen über die Verschuldung hinweist. Der Markt preist damit ein deutlich höheres Ausfallrisiko bei CoreWeave ein.",
+   "wirkung": "CoreWeave ist der direkte Konkurrent von Nebius im Bereich KI-Cloud. Steigende Finanzierungsprobleme dort können auf den gesamten Sektor abfärben, weil Investoren die Schuldenlast neocloud-Anbieter kritischer sehen. Gleichzeitig könnte es Nebius bei eigenen Kapitalmaßnahmen belasten, sofern Kreditmärkte für GPU-Anbieter insgesamt schwieriger werden. Unsicher bleibt, ob die Entwicklung CoreWeave-spezifisch ist.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -3.0,
+    -1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T16:06:43Z",
+   "reaktion": {
+    "start": 105.795,
+    "1h": 0.47,
+    "seit": 0.35
+   }
+  },
+  {
    "key": "d370b076b96d54:NVDA",
    "ticker": "NVDA",
    "titel": "Warnung für Nvidia-Anleger: OpenAIs erster Chip übertrifft Vera Rubin um bis zu 17x bei Leistung pro Watt",
@@ -17462,7 +17602,8 @@
    "reaktion": {
     "start": 137.53,
     "seit": 2.68,
-    "1h": 1.3
+    "1h": 1.3,
+    "1d": null
    }
   },
   {
@@ -17495,7 +17636,8 @@
    "reaktion": {
     "start": 104.905,
     "seit": 1.21,
-    "1h": 0.93
+    "1h": 0.93,
+    "1d": null
    }
   },
   {
@@ -17530,7 +17672,8 @@
    "reaktion": {
     "start": 336.27,
     "seit": 0.44,
-    "1h": 0.35
+    "1h": 0.35,
+    "1d": null
    }
   },
   {
@@ -17564,7 +17707,8 @@
    "reaktion": {
     "start": 137.53,
     "seit": 2.68,
-    "1h": 1.3
+    "1h": 1.3,
+    "1d": null
    }
   },
   {
@@ -17598,7 +17742,8 @@
    "reaktion": {
     "start": 104.905,
     "seit": 1.21,
-    "1h": 0.93
+    "1h": 0.93,
+    "1d": null
    }
   },
   {
@@ -17632,7 +17777,8 @@
    "reaktion": {
     "start": 336.27,
     "1h": 0.35,
-    "seit": 0.44
+    "seit": 0.44,
+    "1d": null
    }
   },
   {
@@ -17667,7 +17813,8 @@
    "reaktion": {
     "start": 137.53,
     "1h": 1.4,
-    "seit": 2.68
+    "seit": 2.68,
+    "1d": null
    }
   },
   {
@@ -17700,7 +17847,8 @@
    "reaktion": {
     "start": 10.015,
     "seit": 4.04,
-    "1h": 0.55
+    "1h": 0.55,
+    "1d": null
    }
   },
   {
@@ -17734,7 +17882,8 @@
    "reaktion": {
     "start": 137.53,
     "seit": 2.68,
-    "1h": 1.3
+    "1h": 1.3,
+    "1d": null
    }
   },
   {
@@ -17767,7 +17916,8 @@
    "reaktion": {
     "start": 35.1899,
     "seit": 4.35,
-    "1h": 2.81
+    "1h": 2.81,
+    "1d": null
    }
   },
   {
@@ -17800,7 +17950,8 @@
    "reaktion": {
     "start": 10.015,
     "seit": 4.04,
-    "1h": 0.55
+    "1h": 0.55,
+    "1d": null
    }
   },
   {
@@ -17833,7 +17984,8 @@
    "reaktion": {
     "start": 12.375,
     "seit": 6.75,
-    "1h": 1.58
+    "1h": 1.58,
+    "1d": null
    }
   },
   {
@@ -17867,7 +18019,8 @@
    "reaktion": {
     "start": 336.27,
     "1h": 0.35,
-    "seit": 0.44
+    "seit": 0.44,
+    "1d": null
    }
   },
   {
@@ -17901,7 +18054,8 @@
    "reaktion": {
     "start": 137.53,
     "1h": 1.4,
-    "seit": 2.68
+    "seit": 2.68,
+    "1d": null
    }
   },
   {
@@ -17933,7 +18087,8 @@
    "reaktion": {
     "start": 137.53,
     "seit": 2.68,
-    "1h": 1.05
+    "1h": 1.05,
+    "1d": null
    }
   },
   {
@@ -17967,7 +18122,8 @@
    "reaktion": {
     "start": 137.53,
     "seit": 2.68,
-    "1h": 1.05
+    "1h": 1.05,
+    "1d": null
    }
   },
   {
@@ -18001,7 +18157,8 @@
    "reaktion": {
     "start": 104.905,
     "seit": 1.21,
-    "1h": 1.27
+    "1h": 1.27,
+    "1d": null
    }
   },
   {
@@ -18034,7 +18191,8 @@
    "reaktion": {
     "start": 336.27,
     "seit": 0.44,
-    "1h": 0.36
+    "1h": 0.36,
+    "1d": null
    }
   },
   {
@@ -18068,7 +18226,8 @@
    "reaktion": {
     "start": 104.905,
     "1h": 1.35,
-    "seit": 1.21
+    "seit": 1.21,
+    "1d": null
    }
   },
   {
@@ -18101,7 +18260,8 @@
    "reaktion": {
     "start": 137.53,
     "1h": 1.08,
-    "seit": 2.68
+    "seit": 2.68,
+    "1d": null
    }
   },
   {
@@ -18134,7 +18294,8 @@
    "reaktion": {
     "start": 12.445,
     "seit": 6.15,
-    "1h": 0.53
+    "1h": 0.53,
+    "1d": null
    }
   },
   {
@@ -18167,7 +18328,8 @@
    "reaktion": {
     "start": 136.69,
     "seit": 3.31,
-    "1h": 1.53
+    "1h": 1.53,
+    "1d": null
    }
   },
   {
@@ -18201,7 +18363,8 @@
    "reaktion": {
     "start": 104.84,
     "seit": 1.27,
-    "1h": 1.3
+    "1h": 1.3,
+    "1d": null
    }
   },
   {
@@ -18235,7 +18398,8 @@
    "reaktion": {
     "start": 35.0305,
     "1h": 1.73,
-    "seit": 4.82
+    "seit": 4.82,
+    "1d": null
    }
   },
   {
@@ -18269,7 +18433,8 @@
    "reaktion": {
     "start": 10.055,
     "1h": 0.15,
-    "seit": 3.63
+    "seit": 3.63,
+    "1d": null
    }
   },
   {
@@ -18303,7 +18468,8 @@
    "reaktion": {
     "start": 12.445,
     "1h": 0.53,
-    "seit": 6.15
+    "seit": 6.15,
+    "1d": null
    }
   },
   {
@@ -18336,7 +18502,8 @@
    "reaktion": {
     "start": 10.055,
     "1h": 0.65,
-    "seit": 3.63
+    "seit": 3.63,
+    "1d": null
    }
   },
   {
@@ -18370,7 +18537,8 @@
    "reaktion": {
     "start": 136.69,
     "seit": 3.31,
-    "1h": 1.53
+    "1h": 1.53,
+    "1d": null
    }
   },
   {
@@ -50740,6 +50908,73 @@
     "seit": 15.54,
     "1h": -0.57,
     "1d": 10.38
+   }
+  },
+  {
+   "key": "7611fb8a4cc9f9:AAPL",
+   "ticker": "AAPL",
+   "titel": "TSMC ist laut Motley Fool eine KI-Chipaktie zum Halten bis 2030",
+   "titel_original": "TSMC Is the 1 AI Chip Stock to Hold to 2030, Fool Says",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeGtlT1BSMUhSYWVraTV3QUFJNC13QnJGRDU4NG1zd0p6UEVCSjdpbExBTVhMVnR6WkJyOWh6WXNhNFdMZ3pwT0FwYkRhbU1KeEp3QnJWUVFzUVZNT09SN2pyWHVjMHpEdW1lM3R2cThtX1ZGdXMtdGRNVjdEa0hCejRRMHFYMEt2a2Q4?oc=5",
+   "quelle": "shattered.io",
+   "zeit": "2026-12-17T16:16:59Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "tsmc"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 1,
+   "zeitraum": "langfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Ein Anlegerartikel empfiehlt TSMC als langfristig haltenswerte KI-Chipaktie. Der Quellentext enthält kaum Inhalt, der Bezug zu Apple ist indirekt.",
+   "wirkung": "TSMC fertigt alle A- und M-Chips von Apple, eine stabile Lage dort ist für Apple wichtig. Der Artikel selbst liefert aber keine neuen Fakten und hat kaum Einfluss auf den Apple-Kurs. Meinungsartikel dieser Art werden meist nicht kursbestimmend.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T16:06:31Z",
+   "reaktion": {
+    "start": 327.83,
+    "1h": 0.39,
+    "1d": 3.18,
+    "seit": 3.03
+   }
+  },
+  {
+   "key": "7611fb8a4cc9f9:NVDA",
+   "ticker": "NVDA",
+   "titel": "TSMC ist laut Fool die einzige KI-Chipaktie, die man bis 2030 halten sollte",
+   "titel_original": "TSMC Is the 1 AI Chip Stock to Hold to 2030, Fool Says",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeGtlT1BSMUhSYWVraTV3QUFJNC13QnJGRDU4NG1zd0p6UEVCSjdpbExBTVhMVnR6WkJyOWh6WXNhNFdMZ3pwT0FwYkRhbU1KeEp3QnJWUVFzUVZNT09SN2pyWHVjMHpEdW1lM3R2cThtX1ZGdXMtdGRNVjdEa0hCejRRMHFYMEt2a2Q4?oc=5",
+   "quelle": "shattered.io",
+   "zeit": "2026-12-17T16:16:59Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "nvidia-datacenter",
+    "tsmc"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 1,
+   "zeitraum": "langfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Ein Meinungsbeitrag empfiehlt TSMC als langfristig attraktive KI-Chipaktie bis 2030. Es handelt sich um eine Einschätzung ohne neue Unternehmensdaten.",
+   "wirkung": "Da TSMC alle Nvidia-GPUs fertigt, ist die Stabilität der Fertigung für Nvidia wichtig, die Meldung selbst enthält aber keine neue Information. Ein Kurseinfluss auf Nvidia ist kaum zu erwarten, eine positive Stimmung im KI-Chipsektor könnte aber indirekt wirken.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T16:06:37Z",
+   "reaktion": {
+    "start": 135.5014,
+    "1h": 0.32,
+    "1d": 1.75,
+    "seit": 4.22
    }
   },
   {
