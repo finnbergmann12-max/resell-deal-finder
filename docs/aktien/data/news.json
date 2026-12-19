@@ -1,6 +1,39 @@
 {
- "stand": "2026-12-19T11:38:11Z",
+ "stand": "2026-12-19T11:53:07Z",
  "meldungen": [
+  {
+   "key": "52780f541c2822:NBIS",
+   "ticker": "NBIS",
+   "titel": "CoreWeave verbrennt Cash – doch die neue Finanzierung könnte alles verändern",
+   "titel_original": "CoreWeave verbrennt Cash – doch die neue Finanzierung könnte alles verändern - 19.12.26 - News",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWEN6TENYZDRtMWdaUWR2blM3bkRfQXE4UGhZRnFLTEdNUU16dWRHd2E2N0IteFBnYVNLUGN0UGgwamNybmNsSE53bVEzcUF6THo3RkI1VWRXaUJKMGRRWnAyYnktaGx0UG1IQzNFVTF2U2lGQU5IWkxkNjhPNmNObGxDbGdoS003ckxPOFBtTUhDOHhMYzF6SGxn?oc=5",
+   "quelle": "Ariva",
+   "zeit": "2026-12-19T11:40:43Z",
+   "via": "coreweave",
+   "via_name": "CoreWeave",
+   "knoten": [
+    "coreweave",
+    "finanzierung",
+    "nebius-cloud"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Konkurrenz",
+   "zusammenfassung": "Der KI-Cloud-Konkurrent CoreWeave verbrennt weiterhin viel Geld, eine neue Finanzierung soll dies laut Bericht ändern können. Die Quelle liefert nur die Überschrift, keine Details zu Umfang oder Konditionen.",
+   "wirkung": "Gelingt CoreWeave eine günstige Finanzierung, kann das den Wettbewerb um GPU-Kapazitäten und Kunden verschärfen und Preise unter Druck setzen. Scheitert sie oder verteuert sie sich, könnte das die Stimmung im KI-Cloud-Sektor belasten, wovon Nebius indirekt mitbetroffen wäre. Die Aussagekraft ist wegen fehlender Details gering.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -1.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T11:50:43Z",
+   "reaktion": {
+    "start": 106.17,
+    "seit": 0.0
+   }
+  },
   {
    "key": "f8b7cc182ec4ba:AAPL",
    "ticker": "AAPL",
@@ -251,6 +284,41 @@
    "gefunden": "2026-12-19T11:20:49Z",
    "reaktion": {
     "start": 106.17,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "7c8d34848a7670:NVDA",
+   "ticker": "NVDA",
+   "titel": "Nvidia könnte bis zu 25 % der Verluste bei Anthropics 17-Milliarden-Chipkredit abdecken",
+   "titel_original": "Nvidia Could Cover Up to 25% of Losses on Anthropic’s $17 Billion Chip Loan. Its Financing Role Isn’t Over",
+   "link": "https://www.tikr.com/blog/nvidia-could-cover-up-to-25-of-losses-on-anthropics-17-billion-chip-loan-its-financing-role-isnt-over?ref=yahoofinance&tlnk=yf-261219-5rxqwgvw&.tsrc=rss",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-19T10:50:46Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "ki-boom",
+    "meta",
+    "microsoft",
+    "nvidia-datacenter"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 3,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Finanzierung",
+   "zusammenfassung": "Anthropic verhandelt laut Berichten über einen Kredit von rund 17 Milliarden Dollar für den Kauf von Nvidia-Chips, strukturiert von Apollo und Goldman Sachs. Nvidia könnte einen Teil der Ausfallrisiken übernehmen, bis zu 25 Prozent.",
+   "wirkung": "Eine Garantie dieser Art zeigt, dass Nvidia die Nachfrage nach KI-Infrastruktur aktiv mitfinanziert, was kurzfristig Umsatz sichern kann. Gleichzeitig entstehen potenzielle Verlustrisiken und Fragen zur Qualität der Nachfrage, weshalb die Wirkung auf den Kurs ambivalent und noch unsicher ist.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -1.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T11:50:39Z",
+   "reaktion": {
+    "start": 141.22,
+    "1h": null,
     "seit": 0.0
    }
   },
@@ -22232,7 +22300,8 @@
    "reaktion": {
     "start": 137.77,
     "seit": 2.5,
-    "1h": -1.28
+    "1h": -1.28,
+    "1d": null
    }
   },
   {
@@ -22267,7 +22336,8 @@
    "reaktion": {
     "start": 328.7,
     "1h": -0.42,
-    "seit": 2.76
+    "seit": 2.76,
+    "1d": null
    }
   },
   {
@@ -22300,7 +22370,8 @@
    "reaktion": {
     "start": 137.77,
     "seit": 2.5,
-    "1h": -1.28
+    "1h": -1.28,
+    "1d": null
    }
   },
   {
@@ -22332,7 +22403,8 @@
    "reaktion": {
     "start": 102.34,
     "seit": 3.74,
-    "1h": 1.9
+    "1h": 1.9,
+    "1d": null
    }
   },
   {
@@ -22366,7 +22438,8 @@
    "reaktion": {
     "start": 33.05,
     "seit": 11.1,
-    "1h": 2.21
+    "1h": 2.21,
+    "1d": null
    }
   },
   {
@@ -22400,7 +22473,8 @@
    "reaktion": {
     "start": 9.32,
     "seit": 11.8,
-    "1h": 2.84
+    "1h": 2.84,
+    "1d": null
    }
   },
   {
@@ -22434,7 +22508,8 @@
    "reaktion": {
     "start": 11.25,
     "seit": 17.42,
-    "1h": 2.84
+    "1h": 2.84,
+    "1d": null
    }
   },
   {
@@ -22466,7 +22541,8 @@
    "reaktion": {
     "start": 137.949,
     "1h": -1.17,
-    "seit": 2.37
+    "seit": 2.37,
+    "1d": null
    }
   },
   {
@@ -22498,7 +22574,8 @@
    "reaktion": {
     "start": 328.73,
     "seit": 2.75,
-    "1h": 0.32
+    "1h": 0.32,
+    "1d": null
    }
   },
   {
@@ -22532,7 +22609,8 @@
    "reaktion": {
     "start": 328.73,
     "seit": 2.75,
-    "1h": 0.32
+    "1h": 0.32,
+    "1d": null
    }
   },
   {
@@ -22566,7 +22644,8 @@
    "reaktion": {
     "start": 328.73,
     "seit": 2.75,
-    "1h": 0.32
+    "1h": 0.32,
+    "1d": null
    }
   },
   {
@@ -22601,7 +22680,8 @@
    "reaktion": {
     "start": 137.77,
     "seit": 2.5,
-    "1h": -1.28
+    "1h": -1.28,
+    "1d": null
    }
   },
   {
