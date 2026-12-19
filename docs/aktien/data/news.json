@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-19T08:44:46Z",
+ "stand": "2026-12-19T08:52:44Z",
  "meldungen": [
   {
    "key": "e5ffa44f79aab8:NVDA",
@@ -67,6 +67,39 @@
    "gefunden": "2026-12-19T08:42:22Z",
    "reaktion": {
     "start": 106.17,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "d211215871864a:QBTS",
+   "ticker": "QBTS",
+   "titel": "D-Wave-Aktie springt um 13 %, da JPMorgans Pläne für quantensichere Verschlüsselung den Sektor ins Rampenlicht rücken",
+   "titel_original": "D-Wave Shares Jump 13% as JPMorgan's Quantum-Safe Encryption Plans Put Sector in Spotlight",
+   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNZGM5MDJCVmlaRFFqZ0FnV05maF9zMmpIdGpUdUg4R2NnLXV0cV9tajcwX2xjRkstLTZtNjhYV1Fyc2pYeUNwU0hFcUd3X3dqMTJXNUVjT1czcExDRnBGbUhzVmpyeThURWllcVNZcVpNdndWa2tFQld6SmJ2UFA5MkZCUDA2bVdqR21VTDh5M3lOMzRvSUc1ZHdkcmZlcC1KNVd1Q2JhaXo5ZFZjQmZpb2lEbnNjLTZORnU2MlpHODJKWXkzbmxUX2ljUTdXS0d0ZWQ0dDRCODFHWVAyQ3YxcHBaT1RCRTZpU2pvMUhVdDVtRzlQRFJLRW9XNW1VUQ?oc=5",
+   "quelle": "AD HOC NEWS",
+   "zeit": "2026-12-19T08:33:02Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "annealing",
+    "pqc",
+    "quanten-thema"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Die D-Wave-Aktie ist am Vortag um rund 13 % gestiegen. Auslöser sind Berichte über Pläne von JPMorgan zu quantensicherer Verschlüsselung, die den gesamten Quantensektor in den Fokus rücken.",
+   "wirkung": "Der Kurssprung zeigt, wie stark die Aktie auf Quanten-Themen reagiert. Die Verschlüsselungs-Thematik kann als Rückenwind für den Sektor wirken, ist aber stark stimmungsgetrieben und kurzlebig. Ob daraus echte Umsätze für D-Wave entstehen, ist unklar.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -6.0,
+    4.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T08:50:16Z",
+   "reaktion": {
+    "start": 10.42,
     "seit": 0.0
    }
   },
@@ -292,7 +325,8 @@
    "gefunden": "2026-12-19T08:19:57Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -323,7 +357,8 @@
    "gefunden": "2026-12-19T08:05:01Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -356,7 +391,8 @@
    "gefunden": "2026-12-19T08:05:01Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -10708,6 +10744,39 @@
    }
   },
   {
+   "key": "9c8ec2079df618:QBTS",
+   "ticker": "QBTS",
+   "titel": "„Nächster großer Investmenthorizont“: Kevin O’Leary sieht große Chance im Quantencomputing trotz fallender Kurse",
+   "titel_original": "‘Next Major Investment Horizon’: Kevin O’Leary Sees Big Opportunity in Quantum Computing Even as Stocks Tumble",
+   "link": "https://finance.yahoo.com/technology/ai/articles/next-major-investment-horizon-kevin-173004690.html?.tsrc=rss",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-18T17:30:04Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "pqc",
+    "quanten-thema"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Der Investor Kevin O’Leary bezeichnet Quantencomputing als nächsten großen Investmenthorizont, der Finanzsysteme gegen Cyberangriffe schützen könne. Gleichzeitig haben Quantenaktien zuletzt deutlich nachgegeben, darunter auch D-Wave.",
+   "wirkung": "Prominente Stimmen können das Quanten-Thema kurzfristig stützen, die Aussage ist aber eine Meinung ohne neue Fakten zu D-Wave. Der zuvor erlittene Kursverlust bleibt der dominierende Faktor, die Wirkung dürfte begrenzt bleiben.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -2.0,
+    2.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T08:50:16Z",
+   "reaktion": {
+    "start": 10.175,
+    "1h": -0.2,
+    "seit": 2.41
+   }
+  },
+  {
    "key": "5fc135213eedac:NBIS",
    "ticker": "NBIS",
    "titel": "Microsoft wird vorgeworfen, patentierte Technologie in KI-Systemen zu nutzen",
@@ -11211,6 +11280,74 @@
     "start": 106.32,
     "seit": -0.14,
     "1h": -0.52
+   }
+  },
+  {
+   "key": "89408aa257adae:NVDA",
+   "ticker": "NVDA",
+   "titel": "Microsoft wegen der Technologie in KI-Verarbeitungschips verklagt",
+   "titel_original": "Microsoft, demandada por la tecnología utilizada en los chips de procesamiento de IA",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1ZdE82eFJKdzVCemxFUVJyb0tfS194TjFYOF9POE4tYmxTZkxkLTJtcWRRcHkyMnNpQUlrM2FQQkVxNWhWSmtJc08yRDlaOWtuNVNUaURfSE5vMjdWOTk3Nl84dEIwVks3cmkyY0NJZzdybGZhaVNn?oc=5",
+   "quelle": "TradingView",
+   "zeit": "2026-12-18T17:09:22Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "ki-boom",
+    "microsoft",
+    "nvidia-datacenter"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Recht",
+   "zusammenfassung": "Gegen Microsoft wurde eine Klage eingereicht, die sich auf die Technologie in KI-Chips bezieht. Details zu Klägern, Umfang und Schadenshöhe fehlen in der Meldung.",
+   "wirkung": "Da Microsoft einer der größten Nvidia-GPU-Käufer ist, könnte ein Rechtsstreit über KI-Chiptechnologie mittelbar Unsicherheit über Beschaffung und Einsatz solcher Chips erzeugen. Die direkte Wirkung auf Nvidia ist derzeit unklar, da unbekannt ist, ob Nvidia selbst betroffen ist.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -1.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T08:49:58Z",
+   "reaktion": {
+    "start": 139.01,
+    "1h": 0.11,
+    "seit": 1.59
+   }
+  },
+  {
+   "key": "89408aa257adae:NBIS",
+   "ticker": "NBIS",
+   "titel": "Microsoft wegen der Technologie in KI-Verarbeitungschips verklagt",
+   "titel_original": "Microsoft, demandada por la tecnología utilizada en los chips de procesamiento de IA",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1ZdE82eFJKdzVCemxFUVJyb0tfS194TjFYOF9POE4tYmxTZkxkLTJtcWRRcHkyMnNpQUlrM2FQQkVxNWhWSmtJc08yRDlaOWtuNVNUaURfSE5vMjdWOTk3Nl84dEIwVks3cmkyY0NJZzdybGZhaVNn?oc=5",
+   "quelle": "TradingView",
+   "zeit": "2026-12-18T17:09:22Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "NVDA",
+    "ki-boom",
+    "microsoft"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Recht",
+   "zusammenfassung": "Microsoft wird laut Meldung wegen der in KI-Chips genutzten Technologie verklagt. Der Fall betrifft die Chiptechnik, nicht direkt den Betrieb von Nebius.",
+   "wirkung": "Eine Klage gegen einen großen Kunden von Nebius könnte, falls sie Chip-Lieferketten oder KI-Infrastrukturprojekte berührt, Unsicherheit schaffen. Der direkte Effekt auf Nebius dürfte gering sein, da der Vertrag über 17,4 Mrd. $ bis 2031 davon zunächst nicht betroffen scheint. Die Auswirkungen sind schwer abzuschätzen, weil Details zur Klage fehlen.",
+   "sicherheit": 0.4,
+   "erwartung": [
+    -1.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T08:50:04Z",
+   "reaktion": {
+    "start": 106.32,
+    "1h": -0.4,
+    "seit": -0.14
    }
   },
   {
@@ -23361,7 +23498,8 @@
    "reaktion": {
     "start": 328.7,
     "1h": -0.42,
-    "seit": 2.76
+    "seit": 2.76,
+    "1d": null
    }
   },
   {
@@ -23395,7 +23533,8 @@
    "reaktion": {
     "start": 328.73,
     "seit": 2.75,
-    "1h": 0.32
+    "1h": 0.32,
+    "1d": null
    }
   },
   {
@@ -23429,7 +23568,8 @@
    "reaktion": {
     "start": 137.77,
     "seit": 2.5,
-    "1h": -1.28
+    "1h": -1.28,
+    "1d": null
    }
   },
   {
@@ -23463,7 +23603,8 @@
    "reaktion": {
     "start": 137.77,
     "seit": 2.5,
-    "1h": -1.28
+    "1h": -1.28,
+    "1d": null
    }
   },
   {
@@ -23497,7 +23638,8 @@
    "reaktion": {
     "start": 9.32,
     "seit": 11.8,
-    "1h": 2.84
+    "1h": 2.84,
+    "1d": null
    }
   },
   {
@@ -23531,7 +23673,8 @@
    "reaktion": {
     "start": 11.25,
     "seit": 17.42,
-    "1h": 2.84
+    "1h": 2.84,
+    "1d": null
    }
   },
   {
@@ -23564,7 +23707,8 @@
    "reaktion": {
     "start": 102.34,
     "seit": 3.74,
-    "1h": 1.9
+    "1h": 1.9,
+    "1d": null
    }
   },
   {
