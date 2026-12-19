@@ -1,6 +1,72 @@
 {
- "stand": "2026-12-19T00:21:31Z",
+ "stand": "2026-12-19T00:36:53Z",
  "meldungen": [
+  {
+   "key": "f79ece0fbfbbee:NVDA",
+   "ticker": "NVDA",
+   "titel": "Schlecht: Chinas Cloud-Giganten sollen Speicherbestellungen kürzen. Langfristige Verträge von SK Hynix stehen vor dem ersten Test",
+   "titel_original": "Not Good: China’s Cloud Giants Reportedly Want to Cut Memory Orders. SK Hynix’s Long-Term Deals Face Their First Test",
+   "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPLVROdlpqLTU2dnhGSXBFQUlndUNsRVZlT2M2RmJiRDgzLUdwZXNSV0QwY0I2cEJiZVpuVUd2dG40eFd6RHlLbWZiM2cwNDNZY2plbmwwb09RRnRvcGR6QUJPd19ycGpsNVVDcEYyeWlkQzl4d2JwekhMOWxGNUhnQksxTllWV2QyV2IxRElCSkpGaDJ4VFZvLW52RkJtWUNkdGE5aldKUjVyVVVZZVd0VHhXdWd5QVloMGxFVnpBOVFjUGJqUm9aV3ZnLTIyUGYwOEV1ejhGZ1dWbEtGb0lqdEYzLW1fVmJDbW5hRHlCVmhnMF96RHdGVWtvZ1cxaHRnQU9LSW1IUnV5YTVMOHl5WllrZkRqdU5paXc?oc=5",
+   "quelle": "TIKR.com",
+   "zeit": "2026-12-19T00:30:33Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "china",
+    "ki-boom",
+    "nvidia-datacenter",
+    "sk-hynix"
+   ],
+   "stimmung": -2,
+   "wichtigkeit": 4,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "Berichten zufolge wollen chinesische Cloud-Anbieter ihre Bestellungen für Speicherchips kürzen. Damit werden die langfristigen Abnahmeverträge von SK Hynix erstmals auf die Probe gestellt.",
+   "wirkung": "Für SK Hynix als HBM-Zulieferer von Nvidia könnte eine geringere Nachfrage aus China auf Preise und Mengen drücken; über den Speicherpreis könnte das die Margen der KI-Lieferkette belasten. Für Nvidia selbst ist der direkte Effekt begrenzt, falls die GPU-Nachfrage stabil bleibt. Die Auswirkung hängt davon ab, wie stark die Kürzungen tatsächlich ausfallen.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -2.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T00:34:07Z",
+   "reaktion": {
+    "start": 141.22,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "fbf3ad682d8a7a:RGTI",
+   "ticker": "RGTI",
+   "titel": "Rigetti Computing (RGTI) wirkt gegenüber dem Branchen-Buchwert überbewertet",
+   "titel_original": "Rigetti Computing (RGTI) Stock Looks Overvalued Against Industry Book Value",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/rigetti-computing-rgti-stock-looks-001251456.html?.tsrc=rss",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-19T00:12:51Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "quanten-thema",
+    "rigetti-chips"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Ein Finanzartikel stellt die Frage, ob der Aktienkurs von rund 13,21 US-Dollar durch die Bilanz gedeckt ist, und verweist auf die starken Kursgewinne der letzten drei Jahre (mehr als das Siebenfache). Es handelt sich um eine Bewertungsbetrachtung ohne neue Unternehmensdaten.",
+   "wirkung": "Solche Bewertungsartikel können Gewinnmitnahmen auslösen, wenn Anleger den Kursanstieg als überzogen empfinden. Da die Aktie stark gestiegen ist und der Artikel keine neuen Fakten liefert, dürfte die Wirkung gering und kurzlebig sein. Die Unsicherheit bleibt hoch, weil der Quantencomputing-Hype den Kurs stärker treibt als Buchwertkennzahlen.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -3.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T00:34:29Z",
+   "reaktion": {
+    "start": 13.21,
+    "seit": 0.0
+   }
+  },
   {
    "key": "536d307fce1143:RGTI",
    "ticker": "RGTI",
@@ -59,6 +125,39 @@
    ],
    "methode": "ki",
    "gefunden": "2026-12-19T00:04:03Z",
+   "reaktion": {
+    "start": 141.22,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "273fd80343befc:NVDA",
+   "ticker": "NVDA",
+   "titel": "Kernfakten: Marge von SK Hynix über 80 %, Kapazität bis 2029 praktisch ausverkauft; Aktie fällt um über 5 %",
+   "titel_original": "Key facts: SK hynix margin tops 80%, capacity virtually sold out to 2029; falls over 5%",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxON0Y2cWExUXhxWEJQWUZKcHZZUm8xNDhIcHItNVVWdEtOdEJvQ2lwMnZCQVFHdjVkdHp4aTdJMVNlbGc2dFljaHJIX2lfeW80ZjVuekNvc1ZSNVZmdExsZ3ZzM04xNS1qM2VLR0lmaTNkUE9nRElaZzdIVTJRdWktdEFYRkJVVnQzNjFnM2pNMm4ySURtU3pZREVhWXVmM2tFaE4tU1ItWjNaZ2w3Ym5keEZKcktpelBLZVhpNVNvSU53U1RuRUhkS2I4d1hrX0dNQVZfQWN4UGZVUDRV?oc=5",
+   "quelle": "TradingView",
+   "zeit": "2026-12-19T00:00:00Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "ki-boom",
+    "nvidia-datacenter",
+    "sk-hynix"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Zahlen",
+   "zusammenfassung": "SK Hynix meldet eine Marge von über 80 % und eine praktisch bis 2029 ausverkaufte Kapazität, trotzdem fiel die Aktie um mehr als 5 %. Der Kursrückgang deutet auf Sorgen über Nachhaltigkeit oder Nachfragezyklus hin.",
+   "wirkung": "Die hohe Auslastung bis 2029 spricht für eine stabile Nachfrage nach HBM, die Nvidia-Lieferkette ist damit gut abgesichert. Der Kursrückgang zeigt aber, dass der Markt Risiken eines Überangebots oder sinkender Preise einpreist. Für Nvidia ist die Versorgungssicherheit positiv, die Unsicherheit bleibt aber hoch.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -1.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T00:34:07Z",
    "reaktion": {
     "start": 141.22,
     "seit": 0.0
@@ -160,6 +259,39 @@
    }
   },
   {
+   "key": "516069307232c2:MP",
+   "ticker": "MP",
+   "titel": "MP Materials (MP) springt um 5,8 %, GF-Score 71/100",
+   "titel_original": "MP Materials (MP) Jumps 5.8%, GF Score 71/100",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPY2lZZ1BGTVFzNnp3QVg2ck02QmYxNmQtTlhhejdHWENxajBGVkhGMkdzQTlOVFRDQlcxMlFyS2xQV1RqeVZWTjEwUk9obS1IYVJRdENNaDB3eGJBLUJXZlN1aUJGZmlfLW5Vb2tNMGtvMzBfaHVQTExYMXItM0F2OHA5cGU?oc=5",
+   "quelle": "GuruFocus",
+   "zeit": "2026-12-18T23:36:41Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "mp-magnete",
+    "ndpr"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Die Aktie von MP Materials ist laut GuruFocus um rund 5,8 % gestiegen. Der GF-Score liegt bei 71 von 100, was auf eine insgesamt solide Bewertung nach dem Modell des Anbieters hinweist.",
+   "wirkung": "Ein Tagesanstieg dieser Größenordnung wird meist durch allgemeine Marktstimmung oder Nachrichten zu Seltenen Erden getrieben, die aus dieser Meldung nicht hervorgehen. Der GF-Score ist ein proprietärer Quant-Wert und kein Kursziel; die Wirkung auf den mittelfristigen Kurs ist gering und unsicher.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -1.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T00:34:31Z",
+   "reaktion": {
+    "start": 35.11,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
    "key": "578786a84c9c28:QBTS",
    "ticker": "QBTS",
    "titel": "Warum die D-Wave Quantum-Aktie heute gestiegen ist",
@@ -188,7 +320,8 @@
    "gefunden": "2026-12-18T23:44:04Z",
    "reaktion": {
     "start": 10.42,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -220,7 +353,8 @@
    "gefunden": "2026-12-18T23:33:54Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -252,7 +386,8 @@
    "gefunden": "2026-12-18T23:34:01Z",
    "reaktion": {
     "start": 106.17,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -283,7 +418,8 @@
    "gefunden": "2026-12-18T23:33:54Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -314,7 +450,8 @@
    "gefunden": "2026-12-18T23:34:01Z",
    "reaktion": {
     "start": 106.17,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -383,6 +520,39 @@
     "start": 10.42,
     "seit": 0.0,
     "1h": null
+   }
+  },
+  {
+   "key": "48f9e59a3676ff:NBIS",
+   "ticker": "NBIS",
+   "titel": "CDL-Gruppe fragt, ob Microsoft-Garantie gegen Datenanordnung verstößt",
+   "titel_original": "CDL Group Asks If Microsoft Warrant Breaches Data Order",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZEpib0JkQXVrYWprSnU4TEVzUks3RlZvS09nYkJNOUp3OXlnVzMzTzJVLURSMzlHYnA2LS1ORkFDZ3JlSVdydkI5cVJYZ1h4UXI4eElObmVpOFdNNEQyRFRHRDRLaVRJdHlNaXc0TVdDeEtxRmtkRmItUlRjekU0MlZDVDVxVGNkRDFfYVI0N0Mtb0llelBKYzE2Y9IBVkFVX3lxTE1sdW9oWklhSHpfZExlakwzLU91VzB0MjNENUtLRkJjWWFJaFd5YVhZR1lNbVIwMWlsQmxpTmFZbUlEdlU4OXM0X3FIbmc0RFRNd3RCTGZB?oc=5",
+   "quelle": "Law360",
+   "zeit": "2026-12-18T22:55:06Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft",
+    "nebius-cloud"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Recht",
+   "zusammenfassung": "Die CDL-Gruppe wirft die Frage auf, ob eine Microsoft-Garantie gegen eine Datenanordnung verstößt. Es handelt sich um einen laufenden Rechtsstreit ohne bisher bekanntes Urteil.",
+   "wirkung": "Ein rechtlicher Konflikt bei Microsoft, dem Großkunden von Nebius, könnte Unsicherheit über Vertragsbedingungen und Datenschutzfragen auslösen. Auswirkungen auf den Kurs sind wahrscheinlich gering, sofern der Vertrag nicht betroffen ist.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -1.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T00:34:14Z",
+   "reaktion": {
+    "start": 106.17,
+    "1h": null,
+    "seit": 0.0
    }
   },
   {
@@ -25673,7 +25843,8 @@
    "reaktion": {
     "start": 137.77,
     "1h": -1.28,
-    "seit": 2.5
+    "seit": 2.5,
+    "1d": null
    }
   },
   {
@@ -25706,7 +25877,8 @@
    "reaktion": {
     "start": 33.05,
     "seit": 11.1,
-    "1h": 2.21
+    "1h": 2.21,
+    "1d": null
    }
   },
   {
@@ -25738,7 +25910,8 @@
    "reaktion": {
     "start": 137.77,
     "1h": -1.28,
-    "seit": 2.5
+    "seit": 2.5,
+    "1d": null
    }
   },
   {
@@ -25771,7 +25944,8 @@
    "reaktion": {
     "start": 328.73,
     "seit": 2.75,
-    "1h": 0.32
+    "1h": 0.32,
+    "1d": null
    }
   },
   {
@@ -25805,7 +25979,8 @@
    "reaktion": {
     "start": 137.77,
     "seit": 2.5,
-    "1h": -1.28
+    "1h": -1.28,
+    "1d": null
    }
   },
   {
