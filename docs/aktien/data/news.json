@@ -1,6 +1,72 @@
 {
- "stand": "2026-12-19T10:08:08Z",
+ "stand": "2026-12-19T10:22:59Z",
  "meldungen": [
+  {
+   "key": "92a5da82d49b37:AAPL",
+   "ticker": "AAPL",
+   "titel": "Fast 100 Nvidia-KI-Chips im Wert von 604.833 Dollar sollen aus Foxconns Werk in Taiwan gestohlen und nach China verkauft worden sein",
+   "titel_original": "Nearly 100 Nvidia AI Chips Worth $604,833 Allegedly Stolen From Foxconn’s Taiwan Plant, Sold to China",
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOTVpsblpLTHVCWlEyX1FNVERhYnlWMjl1a2V0clhIdS1EM1NJVFZBNjh1anhJc0hDd1BlVWszSkpITDQtdjBJMm51ckFzTDVsakw1NTVRbHZFSWFHczljamtaMmFkTzhESVdJYTJJRGp6VE5ZeXgya1o1NWhsS1hYT1IzRzByd3JGVkhraF9yYmFQbFRTcDlJekIxR3VNcmJaSlEtMWRobXF3NFJxWnA3QXNqNnhKNi14SERXclV1ZndJS1BYN1pmYjlIcEdiUmQ1bU9LM25sMHpuOUhFZm5yZjB4RFRyUHpNWnZRZGhkZ2NlYUo4Qzc1RjBvcHFTLTQ?oc=5",
+   "quelle": "Gujarat Samachar",
+   "zeit": "2026-12-19T10:16:56Z",
+   "via": "foxconn",
+   "via_name": "Foxconn",
+   "knoten": [
+    "china",
+    "foxconn",
+    "iphone"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "Laut Bericht wurden etwa 100 Nvidia-KI-Chips aus einem Foxconn-Werk in Taiwan entwendet und illegal nach China verkauft. Der Vorfall betrifft direkt einen Apple-Montagepartner.",
+   "wirkung": "Für Apple ist der Schaden finanziell gering, da es nicht Eigentümer der Chips ist. Das Ereignis kann aber Fragen zu Sicherheit und Kontrolle bei Foxconn aufwerfen und Exportkontroll-Debatten rund um China anfachen. Ein spürbarer Kurseffekt ist unwahrscheinlich, sofern sich keine Produktionsstörungen ergeben.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -0.5,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T10:20:26Z",
+   "reaktion": {
+    "start": 337.76,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "cb8b984c1ae1db:NVDA",
+   "ticker": "NVDA",
+   "titel": "SK-Hynix-Aktie: Konzern plant erste Fabrik in Japan",
+   "titel_original": "SK Hynix-Aktie: Konzern plant erste Fabrik in Japan",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPaUt1U2VRLWRITFZLNmhtUXVsZlpkY3NTS2M3a1hRTU9kRlJic1R4dldNRXNkb2dhMG41Vy05Mi03WWFBZVZzdERFS3N6SjdPVlVwOGJ6ZHhldG4xdThnZFppMmJLUEl2N3BoMjRXQ2tfWnN5RFVUVHBKOXlZU0V3UzBSZUtXRXpGLVpUM2pPVUJONy11TEg0bzBjdlpkTVBBbFZVWXdCX1puZnI3dGdXU0t4aw?oc=5",
+   "quelle": "AD HOC NEWS",
+   "zeit": "2026-12-19T10:07:06Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "ki-boom",
+    "nvidia-datacenter",
+    "sk-hynix"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "langfristig",
+   "kategorie": "Kapital",
+   "zusammenfassung": "SK Hynix, Nvidias HBM-Speicherlieferant, plant eine erste Fabrik in Japan. Der Schritt betrifft Kapazitätsausbau und Standortdiversifizierung der Lieferkette.",
+   "wirkung": "Mehr HBM-Kapazität außerhalb Koreas kann Lieferengpässe bei Speicher für KI-Chips langfristig entschärfen, was für Nvidia positiv wäre. Der Effekt dürfte aber erst in Jahren wirksam werden und ist für den Kurs kurzfristig gering.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T10:20:33Z",
+   "reaktion": {
+    "start": 141.22,
+    "seit": 0.0
+   }
+  },
   {
    "key": "6e2bafaa151b7d:NVDA",
    "ticker": "NVDA",
@@ -164,6 +230,69 @@
    }
   },
   {
+   "key": "1ba64e3a4d369c:NVDA",
+   "ticker": "NVDA",
+   "titel": "Microsoft verschiebt Frist für post-quantensichere Kryptografie auf Ende 2027 vor",
+   "titel_original": "Microsoft Moves Post-Quantum Crypto Deadline Up to End of 2027",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMExJZElNTzV5U3U1OS1RWXVmZ0RJdXZZa2xXd3dWODJUSFJ1dERQYnNLOTdCb2NmUWo2Y2RyLWxKLVk4d0VsZ1BNWUE0VEkyRmVVclljQkNNXzFDczJoMGphVDZsT1luZ2l6el9MeGQtRUR4U0c2a3RHSW9LNndQYTZUOWd0eWNtSEd1VlJLWDMySW8?oc=5",
+   "quelle": "AI Weekly",
+   "zeit": "2026-12-19T09:28:23Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Management",
+   "zusammenfassung": "Microsoft zieht seinen Zeitplan für den Umstieg auf post-quantensichere Verschlüsselung vor. Es geht um Sicherheitsarchitektur, nicht um Produkte oder Investitionen mit Bezug zu Nvidia.",
+   "wirkung": "Die Meldung hat praktisch keinen Bezug zum Nvidia-Geschäft und dürfte den Kurs nicht bewegen. Mittelbar könnte sie Cloud-Investitionen betreffen, das ist aber spekulativ.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T10:20:33Z",
+   "reaktion": {
+    "start": 141.22,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "1ba64e3a4d369c:NBIS",
+   "ticker": "NBIS",
+   "titel": "Microsoft verlegt Frist für Post-Quanten-Kryptografie auf Ende 2027",
+   "titel_original": "Microsoft Moves Post-Quantum Crypto Deadline Up to End of 2027",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMExJZElNTzV5U3U1OS1RWXVmZ0RJdXZZa2xXd3dWODJUSFJ1dERQYnNLOTdCb2NmUWo2Y2RyLWxKLVk4d0VsZ1BNWUE0VEkyRmVVclljQkNNXzFDczJoMGphVDZsT1luZ2l6el9MeGQtRUR4U0c2a3RHSW9LNndQYTZUOWd0eWNtSEd1VlJLWDMySW8?oc=5",
+   "quelle": "AI Weekly",
+   "zeit": "2026-12-19T09:28:23Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft",
+    "nebius-cloud"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "langfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "Microsoft hat seinen Zeitplan für die Umstellung auf post-quantensichere Verschlüsselung vorgezogen und will bis Ende 2027 soweit sein. Die Meldung betrifft die Sicherheitsarchitektur des Konzerns, nicht direkt einen Auftrag oder eine Zahl.",
+   "wirkung": "Für Nebius ist die Meldung kaum relevant: Sie betrifft Microsofts eigene Sicherheitsstandards, nicht die Nachfrage nach GPU-Kapazität. Mittelbar könnte ein stärkerer Sicherheitsfokus bei Cloud-Kunden Investitionen in Infrastruktur leicht stützen, das ist aber sehr spekulativ und nicht quantifizierbar.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T10:20:37Z",
+   "reaktion": {
+    "start": 106.17,
+    "seit": 0.0
+   }
+  },
+  {
    "key": "ff3ac91972c509:NVDA",
    "ticker": "NVDA",
    "titel": "SK Hynix Aktie: Abwasser-Deal für Yongin steht!",
@@ -192,7 +321,8 @@
    "gefunden": "2026-12-19T09:20:07Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -224,7 +354,8 @@
    "gefunden": "2026-12-19T09:35:17Z",
    "reaktion": {
     "start": 337.76,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -23061,7 +23192,8 @@
    "reaktion": {
     "start": 328.73,
     "seit": 2.75,
-    "1h": 0.32
+    "1h": 0.32,
+    "1d": null
    }
   },
   {
@@ -23095,7 +23227,8 @@
    "reaktion": {
     "start": 328.73,
     "seit": 2.75,
-    "1h": 0.32
+    "1h": 0.32,
+    "1d": null
    }
   },
   {
@@ -23130,7 +23263,8 @@
    "reaktion": {
     "start": 102.34,
     "seit": 3.74,
-    "1h": 1.9
+    "1h": 1.9,
+    "1d": null
    }
   },
   {
@@ -23162,7 +23296,8 @@
    "reaktion": {
     "start": 102.34,
     "seit": 3.74,
-    "1h": 1.9
+    "1h": 1.9,
+    "1d": null
    }
   },
   {
@@ -23196,7 +23331,8 @@
    "reaktion": {
     "start": 328.73,
     "seit": 2.75,
-    "1h": 0.32
+    "1h": 0.32,
+    "1d": null
    }
   },
   {
@@ -23230,7 +23366,8 @@
    "reaktion": {
     "start": 328.73,
     "seit": 2.75,
-    "1h": 0.32
+    "1h": 0.32,
+    "1d": null
    }
   },
   {
@@ -23262,7 +23399,8 @@
    "reaktion": {
     "start": 9.32,
     "seit": 11.8,
-    "1h": 2.84
+    "1h": 2.84,
+    "1d": null
    }
   },
   {
@@ -23295,7 +23433,8 @@
    "reaktion": {
     "start": 11.25,
     "seit": 17.42,
-    "1h": 2.84
+    "1h": 2.84,
+    "1d": null
    }
   },
   {
@@ -23327,7 +23466,8 @@
    "reaktion": {
     "start": 137.77,
     "seit": 2.5,
-    "1h": -1.28
+    "1h": -1.28,
+    "1d": null
    }
   },
   {
@@ -23359,7 +23499,8 @@
    "reaktion": {
     "start": 137.77,
     "1h": -1.28,
-    "seit": 2.5
+    "seit": 2.5,
+    "1d": null
    }
   },
   {
@@ -37687,6 +37828,41 @@
     "seit": 2.14,
     "1h": -0.27,
     "1d": 1.33
+   }
+  },
+  {
+   "key": "1b1692c6cb34e0:AAPL",
+   "ticker": "AAPL",
+   "titel": "Foxconn in Skandal um illegalen Verkauf von Nvidia-Chips nach China verwickelt und verschärft interne Kontrollen",
+   "titel_original": "Foxconn in Skandal um illegalen Verkauf von Nvidia-Chips nach China verwickelt und verschärft interne Kontrollen",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE92bDg5amEwM2lncExHczFJejI4NlhKZXRaMDFwdXRVQnpBTnB3MmpfeGU1dC1FNnVDdmVTaXVhNUk3MHlqTFZETFJhQTFxeEEwR3d4VHotY3JjTzJQR3FmUE5yckFaQQ?oc=5",
+   "quelle": "TechRitual",
+   "zeit": "2026-12-17T19:56:36Z",
+   "via": "foxconn",
+   "via_name": "Foxconn",
+   "knoten": [
+    "china",
+    "foxconn",
+    "iphone"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "Foxconn ist in einen Skandal um den illegalen Verkauf von Nvidia-Chips nach China verwickelt und verschärft deshalb seine internen Kontrollen. Die Meldung ergänzt den Vorfall im Taiwan-Werk.",
+   "wirkung": "Ein Reputationsschaden für den wichtigsten iPhone-Montagepartner kann Investoren verunsichern und Compliance-Kosten verursachen. Kurzfristig dürften Produktion und Lieferungen von iPhones kaum beeinträchtigt sein. Unsicher bleibt, ob Exportkontrollen gegenüber China künftig strenger werden.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -0.5,
+    0.2
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T10:20:26Z",
+   "reaktion": {
+    "start": 328.86,
+    "1h": -0.47,
+    "1d": 2.65,
+    "seit": 2.71
    }
   },
   {
