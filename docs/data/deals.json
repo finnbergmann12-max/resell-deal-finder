@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-19T07:53:01+00:00",
- "runs": 97,
+ "updated": "2026-12-19T08:23:27+00:00",
+ "runs": 98,
  "deals": [
   {
    "id": "2896386",
@@ -55,7 +55,7 @@
     ],
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=gewinn+nrw+vodafone+netz+apple+iphone+17&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000"
    },
-   "seen_at": 1797666769,
+   "seen_at": 1797668571,
    "resale": 799.0,
    "resale_range": [
     740.0,
@@ -191,7 +191,7 @@
     ],
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=apple+iphone+13+mini+128gb+mitternacht+farbe&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000"
    },
-   "seen_at": 1797666769,
+   "seen_at": 1797668571,
    "resale": 315.0,
    "resale_range": [
     300.0,
@@ -307,7 +307,7 @@
     "samples": [],
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+75406&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006"
    },
-   "seen_at": 1797666769,
+   "seen_at": 1797668571,
    "resale": 85.0,
    "resale_range": [
     70.0,
@@ -558,7 +558,7 @@
     ],
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+11513&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006"
    },
-   "seen_at": 1797666769,
+   "seen_at": 1797668571,
    "resale": 52.0,
    "resale_range": [
     45.0,
@@ -789,7 +789,7 @@
     "samples": [],
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+60505&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006"
    },
-   "seen_at": 1797666769,
+   "seen_at": 1797668571,
    "resale": 45.0,
    "resale_range": [
     38.0,
@@ -969,6 +969,108 @@
    "stale": true
   },
   {
+   "id": "2898239",
+   "title": "LEGO City 60492 Passagierjet (118 Teile, 4 Minifiguren) für 17,59€ inkl. Prime-Versand (statt 19,54€ / UVP: 29,99€) [Amazon]",
+   "category": "lego",
+   "category_label": "LEGO",
+   "merchant": "Amazon",
+   "price": 17.59,
+   "list_price": 19.54,
+   "deal_url": "https://www.mydealz.de/deals/lego-city-60492-passagierjet-118-teile-4-minifiguren-fur-1759eur-inkl-prime-versand-statt-1954eur-uvp-2999eur-amazon-2898239?utm_source=rss&utm_medium=rss&utm_campaign=group-lego&utm_content=lego-city-60492-passagierjet-118-teile-4-minifiguren-fur-1759eur-inkl-prime-versand-statt-1954eur-uvp-2999eur-amazon-2898239",
+   "shop_url": "https://www.mydealz.de/visit/threadmain/2898239",
+   "image": "",
+   "temperature": 0.0,
+   "published": 1797667893,
+   "product": {
+    "key": "lego-60492",
+    "query": "lego 60492",
+    "core": [
+     "60492"
+    ],
+    "strict": true,
+    "name": "LEGO 60492"
+   },
+   "valuation": {
+    "source": "ki",
+    "basis": "KI-Schätzung mit Websuche",
+    "n": 0,
+    "median": 16.5,
+    "p25": 14.0,
+    "p75": 19.5,
+    "lowest": null,
+    "cv": 0.123,
+    "trend": 0.0,
+    "sold_total": null,
+    "sold_per_30d": 0.0,
+    "days_to_sell": 120.0,
+    "confidence": 0.2,
+    "active": null,
+    "reason": "Die Websuche war nicht verfügbar (Limit erreicht), daher liegen keine verifizierten eBay-Verkaufspreise oder aktuellen Preisvergleiche vor. Der Wert ist nur eine grobe Orientierung am Deal-Preis von 17,59 € bzw. dem vorherigen Bestpreis von 19,54 € und sollte vor einem Ankauf mit eBay-Verkäufen (Filter 'verkauft', Neu) geprüft werden.",
+    "product_name": "LEGO City 60492 Passagierjet (118 Teile, 4 Minifiguren), Neuware originalverpackt",
+    "samples": [],
+    "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+60492&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006"
+   },
+   "seen_at": 1797668571,
+   "resale": 16.5,
+   "resale_range": [
+    14.0,
+    19.5
+   ],
+   "days_to_sell": 120.0,
+   "calibration": {
+    "price_factor": 1.0,
+    "days_factor": 1.0
+   },
+   "channels": {
+    "ebay": {
+     "label": "eBay (gewerblich)",
+     "sale": 16.5,
+     "fees": 2.17,
+     "profit": -4.75,
+     "roi_pct": -27.0
+    },
+    "kleinanzeigen": {
+     "label": "Kleinanzeigen",
+     "sale": 15.35,
+     "fees": 0.0,
+     "profit": -2.24,
+     "roi_pct": -12.8
+    }
+   },
+   "best_channel": "kleinanzeigen",
+   "risk": {
+    "score": 79,
+    "label": "hoch",
+    "parts": {
+     "daten": 0.8,
+     "streuung": 0.35,
+     "liquiditaet": 1,
+     "puffer": 1.0,
+     "storno": 0.0,
+     "markt": 0.25
+    },
+    "reasons": [
+     "wenig Vergleichsdaten (0 passende Verkäufe)",
+     "Verkauf dauert eher lange (~120 Tage)",
+     "kleiner Puffer: Marktpreis darf nur 0 % fallen",
+     "Marktwert ist eine KI-Schätzung, kurz die eBay-Verkäufe prüfen"
+    ],
+    "storno_p": 0.0
+   },
+   "success_p": 0.45,
+   "success_source": "Schätzung aus Risiko",
+   "expected_profit": -1.0,
+   "qualifies": false,
+   "status": "ok",
+   "history": [
+    [
+     "2026-12-19",
+     16.5,
+     0
+    ]
+   ]
+  },
+  {
    "id": "2897344",
    "title": "Turteltauben (21365), LEGO Ideas Konstruktionsspielsteine",
    "category": "lego",
@@ -1010,7 +1112,7 @@
     "samples": [],
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+21365&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006"
    },
-   "seen_at": 1797666769,
+   "seen_at": 1797668571,
    "resale": 38.69,
    "resale_range": [
     30.0,
@@ -1194,7 +1296,8 @@
      68.0,
      2
     ]
-   ]
+   ],
+   "stale": true
   },
   {
    "id": "2897991",
@@ -1238,7 +1341,7 @@
     "samples": [],
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+72163&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006"
    },
-   "seen_at": 1797666769,
+   "seen_at": 1797668571,
    "resale": 44.0,
    "resale_range": [
     40.0,
@@ -1340,7 +1443,7 @@
     "samples": [],
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+40820&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006"
    },
-   "seen_at": 1797666769,
+   "seen_at": 1797668571,
    "resale": 35.0,
    "resale_range": [
     28.0,
@@ -1452,7 +1555,7 @@
     "samples": [],
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+40820&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006"
    },
-   "seen_at": 1797666769,
+   "seen_at": 1797668571,
    "resale": 35.0,
    "resale_range": [
     28.0,
@@ -1573,7 +1676,7 @@
     ],
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+31168&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006"
    },
-   "seen_at": 1797666769,
+   "seen_at": 1797668571,
    "resale": 78.0,
    "resale_range": [
     72.0,
@@ -1788,7 +1891,7 @@
     "samples": [],
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+11387&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006"
    },
-   "seen_at": 1797666769,
+   "seen_at": 1797668571,
    "resale": 89.99,
    "resale_range": [
     80.0,
@@ -1850,6 +1953,118 @@
      "2026-12-19",
      89.99,
      0
+    ]
+   ]
+  },
+  {
+   "id": "2898247",
+   "title": "LEGO 11381 Icons Jaguar E-Type",
+   "category": "lego",
+   "category_label": "LEGO",
+   "merchant": "Alternate",
+   "price": 71.57,
+   "list_price": 139.99,
+   "deal_url": "https://www.mydealz.de/deals/lego-11381-icons-jaguar-e-type-2898247?utm_source=rss&utm_medium=rss&utm_campaign=group-lego&utm_content=lego-11381-icons-jaguar-e-type-2898247",
+   "shop_url": "https://www.mydealz.de/visit/threadmain/2898247",
+   "image": "",
+   "temperature": 0.0,
+   "published": 1797668498,
+   "product": {
+    "key": "lego-11381",
+    "query": "lego 11381",
+    "core": [
+     "11381"
+    ],
+    "strict": true,
+    "name": "LEGO 11381"
+   },
+   "valuation": {
+    "source": "ki",
+    "basis": "KI-Schätzung mit Websuche",
+    "n": 2,
+    "median": 70.0,
+    "p25": 60.0,
+    "p75": 80.0,
+    "lowest": null,
+    "cv": 0.106,
+    "trend": -0.1,
+    "sold_total": null,
+    "sold_per_30d": 0.0,
+    "days_to_sell": 120.0,
+    "confidence": 0.2,
+    "active": null,
+    "reason": "Das Set ist laut Quelle erst ab 01.08.2026 erhältlich (UVP 139,99 €), daher fehlen deutsche eBay-Verkaufsdaten; die gefundenen Angebote liegen nur in USD und sind keine verlässlichen Deutschlandpreise. Der Deal-Preis von 71,57 € ist damit die realistische Obergrenze für schnelle Neuware-Verkäufe, weshalb ich ca. 70 € inkl. Versand schätze.",
+    "product_name": "LEGO Icons 11381 Jaguar E-Type",
+    "samples": [
+     {
+      "t": "https://zusammengebaut.com/lego-icons-11381-jaguar-e-type-erscheint-228320/",
+      "u": "https://zusammengebaut.com/lego-icons-11381-jaguar-e-type-erscheint-228320/"
+     },
+     {
+      "t": "https://www.brickeconomy.com/set/11381-1/lego-jaguar-e-type",
+      "u": "https://www.brickeconomy.com/set/11381-1/lego-jaguar-e-type"
+     }
+    ],
+    "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+11381&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006"
+   },
+   "seen_at": 1797668571,
+   "resale": 70.0,
+   "resale_range": [
+    60.0,
+    80.0
+   ],
+   "days_to_sell": 120.0,
+   "calibration": {
+    "price_factor": 1.0,
+    "days_factor": 1.0
+   },
+   "channels": {
+    "ebay": {
+     "label": "eBay (gewerblich)",
+     "sale": 70.0,
+     "fees": 8.05,
+     "profit": -11.12,
+     "roi_pct": -15.5
+    },
+    "kleinanzeigen": {
+     "label": "Kleinanzeigen",
+     "sale": 65.1,
+     "fees": 0.0,
+     "profit": -6.47,
+     "roi_pct": -9.0
+    }
+   },
+   "best_channel": "kleinanzeigen",
+   "risk": {
+    "score": 80,
+    "label": "hoch",
+    "parts": {
+     "daten": 0.8,
+     "streuung": 0.3,
+     "liquiditaet": 1,
+     "puffer": 1.0,
+     "storno": 0.0,
+     "markt": 0.45
+    },
+    "reasons": [
+     "wenig Vergleichsdaten (2 passende Verkäufe)",
+     "Verkauf dauert eher lange (~120 Tage)",
+     "kleiner Puffer: Marktpreis darf nur 0 % fallen",
+     "Preise fallen gerade (-10 % in 3 Wochen)",
+     "Marktwert ist eine KI-Schätzung, kurz die eBay-Verkäufe prüfen"
+    ],
+    "storno_p": 0.0
+   },
+   "success_p": 0.44,
+   "success_source": "Schätzung aus Risiko",
+   "expected_profit": -2.85,
+   "qualifies": false,
+   "status": "ok",
+   "history": [
+    [
+     "2026-12-19",
+     70.0,
+     2
     ]
    ]
   },
@@ -1999,7 +2214,7 @@
     "samples": [],
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+60367&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006"
    },
-   "seen_at": 1797666769,
+   "seen_at": 1797668571,
    "resale": 58.0,
    "resale_range": [
     50.0,
@@ -2102,7 +2317,7 @@
     "samples": [],
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+31387&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006"
    },
-   "seen_at": 1797666769,
+   "seen_at": 1797668571,
    "resale": 55.0,
    "resale_range": [
     50.0,
@@ -2219,7 +2434,7 @@
     "samples": [],
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=apple+airtag+gen+4er+pack+tracker&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000"
    },
-   "seen_at": 1797666769,
+   "seen_at": 1797668571,
    "resale": 65.0,
    "resale_range": [
     55.0,
@@ -2328,7 +2543,7 @@
     "samples": [],
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+72306&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006"
    },
-   "seen_at": 1797666769,
+   "seen_at": 1797668571,
    "resale": 110.0,
    "resale_range": [
     100.0,
@@ -2443,7 +2658,7 @@
     ],
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+75442&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006"
    },
-   "seen_at": 1797666769,
+   "seen_at": 1797668571,
    "resale": 200.0,
    "resale_range": [
     185.0,
@@ -2675,7 +2890,7 @@
     "samples": [],
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+77984&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006"
    },
-   "seen_at": 1797666769,
+   "seen_at": 1797668571,
    "resale": 105.0,
    "resale_range": [
     90.0,
@@ -2910,7 +3125,7 @@
     "samples": [],
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+42172&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006"
    },
-   "seen_at": 1797666769,
+   "seen_at": 1797668571,
    "resale": 260.0,
    "resale_range": [
     220.0,
@@ -3134,7 +3349,7 @@
     "samples": [],
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=macbook+pro+14+2021+apple+m1+max&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000"
    },
-   "seen_at": 1797666769,
+   "seen_at": 1797668571,
    "resale": 1900.0,
    "resale_range": [
     1600.0,
@@ -3263,7 +3478,7 @@
     ],
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=macbook+air+13+m5+silber+2026+m5&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000"
    },
-   "seen_at": 1797666769,
+   "seen_at": 1797668571,
    "resale": 1650.0,
    "resale_range": [
     1550.0,
@@ -3366,40 +3581,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=apple+airtag+generation+4er+pack+lieferando+tracker&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000",
     "note": "KI hat keinen belastbaren Marktwert gefunden: Die Websuche war nicht verfügbar (Limit erreicht), daher gibt es keine verifizierten eBay-Verkaufs- oder Preisdaten. Der Wert von etwa 49 € orientiert sich nur grob am Deal-Preis und ist eine unbelegt"
    },
-   "seen_at": 1797666769,
-   "status": "kein_marktwert"
-  },
-  {
-   "id": "2897348",
-   "title": "LEGO Technic 42241 Grüner Bugatti Chiron Pur Sport Hypersportwagen",
-   "category": "lego",
-   "category_label": "LEGO",
-   "merchant": "Müller",
-   "price": 49.99,
-   "list_price": null,
-   "deal_url": "https://www.mydealz.de/deals/lego-technic-42241-gruner-bugatti-chiron-pur-sport-hypersportwagen-2897348?utm_source=rss&utm_medium=rss&utm_campaign=group-lego&utm_content=lego-technic-42241-gruner-bugatti-chiron-pur-sport-hypersportwagen-2897348",
-   "shop_url": "https://www.mydealz.de/visit/threadmain/2897348",
-   "image": "",
-   "temperature": 0.0,
-   "published": 1797533824,
-   "product": {
-    "key": "lego-42241",
-    "query": "lego 42241",
-    "core": [
-     "42241"
-    ],
-    "strict": true,
-    "name": "LEGO 42241"
-   },
-   "valuation": {
-    "n": 0,
-    "median": null,
-    "confidence": 0.0,
-    "source": "ki",
-    "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+42241&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
-    "note": "KI hat keinen belastbaren Marktwert gefunden: Die Websuche lieferte keine verwertbaren Ergebnisse, daher gibt es keinen belegten Verkaufspreis; die Werte 0 bedeuten 'unbekannt', nicht einen tatsächlichen Wert. Der Deal-Preis von 44,50 € wirkt für"
-   },
-   "seen_at": 1797666769,
+   "seen_at": 1797668571,
    "status": "kein_marktwert"
   },
   {
@@ -3438,7 +3620,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=dock+pro+40+cm+16+zoll+2019&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000",
     "note": "KI hat keinen belastbaren Marktwert gefunden: Das Produkt ist unklar: Unter dem Namen „Dock Pro“ ist kein offizielles Apple-Produkt für das MacBook Pro 16\" (A2141) bekannt, vermutlich handelt es sich um ein Drittanbieter-Zubehör. Ohne eindeutige "
    },
-   "seen_at": 1797666769,
+   "seen_at": 1797668571,
    "status": "kein_marktwert"
   },
   {
@@ -3472,40 +3654,40 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=apple+airpods&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000",
     "note": "KI hat keinen belastbaren Marktwert gefunden: Die Websuche nach verkauften eBay-Angeboten und aktuellen Preisen zu 'AirPods 5' lieferte keine Treffer, und mir ist kein Apple-Modell dieses Namens bekannt (aktuell bekannt ist der AirPods 4). Ohne e"
    },
-   "seen_at": 1797666769,
+   "seen_at": 1797668571,
    "status": "kein_marktwert"
   },
   {
-   "id": "2897227",
-   "title": "LEGO Scuderia Ferrari HP Charles Leclerc Helm (43014) für 51,99€ / Joybuy Plus 49,14€",
+   "id": "2897348",
+   "title": "LEGO Technic 42241 Grüner Bugatti Chiron Pur Sport Hypersportwagen",
    "category": "lego",
    "category_label": "LEGO",
-   "merchant": "Joybuy",
-   "price": 51.99,
+   "merchant": "Müller",
+   "price": 49.99,
    "list_price": null,
-   "deal_url": "https://www.mydealz.de/deals/lego-scuderia-ferrari-hp-charles-leclerc-helm-43014-fur-5199eur-joybuy-plus-4914eur-2897227?utm_source=rss&utm_medium=rss&utm_campaign=group-lego&utm_content=lego-scuderia-ferrari-hp-charles-leclerc-helm-43014-fur-5199eur-joybuy-plus-4914eur-2897227",
-   "shop_url": "https://www.mydealz.de/visit/threadmain/2897227",
+   "deal_url": "https://www.mydealz.de/deals/lego-technic-42241-gruner-bugatti-chiron-pur-sport-hypersportwagen-2897348?utm_source=rss&utm_medium=rss&utm_campaign=group-lego&utm_content=lego-technic-42241-gruner-bugatti-chiron-pur-sport-hypersportwagen-2897348",
+   "shop_url": "https://www.mydealz.de/visit/threadmain/2897348",
    "image": "",
    "temperature": 0.0,
-   "published": 1797522169,
+   "published": 1797533824,
    "product": {
-    "key": "lego-43014",
-    "query": "lego 43014",
+    "key": "lego-42241",
+    "query": "lego 42241",
     "core": [
-     "43014"
+     "42241"
     ],
     "strict": true,
-    "name": "LEGO 43014"
+    "name": "LEGO 42241"
    },
    "valuation": {
     "n": 0,
     "median": null,
     "confidence": 0.0,
     "source": "ki",
-    "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+43014&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
-    "note": "KI hat keinen belastbaren Marktwert gefunden: Die Websuche war nicht verfügbar (Limit erreicht), daher liegen keine verifizierten eBay-Verkaufspreise oder aktuellen Handelspreise vor und ich nenne bewusst keinen Marktwert. Ich konnte auch nicht b"
+    "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+42241&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
+    "note": "KI hat keinen belastbaren Marktwert gefunden: Die Websuche lieferte keine verwertbaren Ergebnisse, daher gibt es keinen belegten Verkaufspreis; die Werte 0 bedeuten 'unbekannt', nicht einen tatsächlichen Wert. Der Deal-Preis von 44,50 € wirkt für"
    },
-   "seen_at": 1797666769,
+   "seen_at": 1797668571,
    "status": "kein_marktwert"
   },
   {
@@ -3544,7 +3726,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=bensheim+vodafone+netz+apple+iphone+18+pro&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000",
     "note": "KI hat keinen belastbaren Marktwert gefunden: Die Websuche war nicht verfügbar, daher liegen keine verkauften eBay-Neupreise oder aktuellen Marktpreise vor, und ich schätze keinen Wert. Der Deal-Preis von 1168,76 € ist ein Vertragspaket mit Mobil"
    },
-   "seen_at": 1797666769,
+   "seen_at": 1797668571,
    "status": "kein_marktwert"
   },
   {
@@ -3583,7 +3765,40 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=bensheim+vodafone+netz+apple+iphone+18+pro&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000",
     "note": "KI hat keinen belastbaren Marktwert gefunden: Die Websuche war nicht verfügbar, daher liegen keine verkauften eBay-Neupreise oder aktuellen Marktpreise vor, und ich schätze keinen Wert. Der Deal-Preis von 1168,76 € ist ein Vertragspaket mit Mobil"
    },
-   "seen_at": 1797666769,
+   "seen_at": 1797668571,
+   "status": "kein_marktwert"
+  },
+  {
+   "id": "2897227",
+   "title": "LEGO Scuderia Ferrari HP Charles Leclerc Helm (43014) für 51,99€ / Joybuy Plus 49,14€",
+   "category": "lego",
+   "category_label": "LEGO",
+   "merchant": "Joybuy",
+   "price": 51.99,
+   "list_price": null,
+   "deal_url": "https://www.mydealz.de/deals/lego-scuderia-ferrari-hp-charles-leclerc-helm-43014-fur-5199eur-joybuy-plus-4914eur-2897227?utm_source=rss&utm_medium=rss&utm_campaign=group-lego&utm_content=lego-scuderia-ferrari-hp-charles-leclerc-helm-43014-fur-5199eur-joybuy-plus-4914eur-2897227",
+   "shop_url": "https://www.mydealz.de/visit/threadmain/2897227",
+   "image": "",
+   "temperature": 0.0,
+   "published": 1797522169,
+   "product": {
+    "key": "lego-43014",
+    "query": "lego 43014",
+    "core": [
+     "43014"
+    ],
+    "strict": true,
+    "name": "LEGO 43014"
+   },
+   "valuation": {
+    "n": 0,
+    "median": null,
+    "confidence": 0.0,
+    "source": "ki",
+    "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+43014&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
+    "note": "KI hat keinen belastbaren Marktwert gefunden: Die Websuche war nicht verfügbar (Limit erreicht), daher liegen keine verifizierten eBay-Verkaufspreise oder aktuellen Handelspreise vor und ich nenne bewusst keinen Marktwert. Ich konnte auch nicht b"
+   },
+   "seen_at": 1797668571,
    "status": "kein_marktwert"
   },
   {
@@ -3616,7 +3831,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+72051&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
     "note": "KI hat keinen belastbaren Marktwert gefunden: Die Websuche nach verkauften eBay-Angeboten und aktuellen Preisen lieferte keine Treffer, und ich konnte die Set-Nummer 72051 nicht eindeutig als dieses Produkt bestätigen, daher nenne ich keinen Wert"
    },
-   "seen_at": 1797666769,
+   "seen_at": 1797668571,
    "status": "kein_marktwert"
   },
   {
@@ -3649,7 +3864,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+42241&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
     "note": "KI hat keinen belastbaren Marktwert gefunden: Die Websuche lieferte keine verwertbaren Ergebnisse, daher gibt es keinen belegten Verkaufspreis; die Werte 0 bedeuten 'unbekannt', nicht einen tatsächlichen Wert. Der Deal-Preis von 44,50 € wirkt für"
    },
-   "seen_at": 1797666769,
+   "seen_at": 1797668571,
    "status": "kein_marktwert"
   },
   {
@@ -4771,9 +4986,9 @@
  },
  "ki": {
   "date": "2026-12-19",
-  "count": 11,
-  "cost_usd": 0.2287,
-  "total_usd": 0.858
+  "count": 13,
+  "cost_usd": 0.2751,
+  "total_usd": 0.9044
  },
  "settings": {
   "alert": {

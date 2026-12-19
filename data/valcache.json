@@ -869,5 +869,60 @@
    "search_url": "https://www.ebay.de/sch/i.html?_nkw=apple+airpods+pro&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000",
    "note": "KI hat keinen belastbaren Marktwert gefunden: Die Suche lieferte keine belastbaren verkauften Neuware-Preise für AirPods Pro 3 in Deutschland; der einzige eBay-Treffer ist ein Einzelangebot ohne Preisangabe. Der Deal-Preis von 99,90 € liegt weit "
   }
+ },
+ "lego-11381": {
+  "ts": 1797668571.3268836,
+  "val": {
+   "source": "ki",
+   "basis": "KI-Schätzung mit Websuche",
+   "n": 2,
+   "median": 70.0,
+   "p25": 60.0,
+   "p75": 80.0,
+   "lowest": null,
+   "cv": 0.106,
+   "trend": -0.1,
+   "sold_total": null,
+   "sold_per_30d": 0.0,
+   "days_to_sell": 120.0,
+   "confidence": 0.2,
+   "active": null,
+   "reason": "Das Set ist laut Quelle erst ab 01.08.2026 erhältlich (UVP 139,99 €), daher fehlen deutsche eBay-Verkaufsdaten; die gefundenen Angebote liegen nur in USD und sind keine verlässlichen Deutschlandpreise. Der Deal-Preis von 71,57 € ist damit die realistische Obergrenze für schnelle Neuware-Verkäufe, weshalb ich ca. 70 € inkl. Versand schätze.",
+   "product_name": "LEGO Icons 11381 Jaguar E-Type",
+   "samples": [
+    {
+     "t": "https://zusammengebaut.com/lego-icons-11381-jaguar-e-type-erscheint-228320/",
+     "u": "https://zusammengebaut.com/lego-icons-11381-jaguar-e-type-erscheint-228320/"
+    },
+    {
+     "t": "https://www.brickeconomy.com/set/11381-1/lego-jaguar-e-type",
+     "u": "https://www.brickeconomy.com/set/11381-1/lego-jaguar-e-type"
+    }
+   ],
+   "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+11381&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006"
+  }
+ },
+ "lego-60492": {
+  "ts": 1797668571.3268836,
+  "val": {
+   "source": "ki",
+   "basis": "KI-Schätzung mit Websuche",
+   "n": 0,
+   "median": 16.5,
+   "p25": 14.0,
+   "p75": 19.5,
+   "lowest": null,
+   "cv": 0.123,
+   "trend": 0.0,
+   "sold_total": null,
+   "sold_per_30d": 0.0,
+   "days_to_sell": 120.0,
+   "confidence": 0.2,
+   "active": null,
+   "reason": "Die Websuche war nicht verfügbar (Limit erreicht), daher liegen keine verifizierten eBay-Verkaufspreise oder aktuellen Preisvergleiche vor. Der Wert ist nur eine grobe Orientierung am Deal-Preis von 17,59 € bzw. dem vorherigen Bestpreis von 19,54 € und sollte vor einem Ankauf mit eBay-Verkäufen (Filter 'verkauft', Neu) geprüft werden.",
+   "product_name": "LEGO City 60492 Passagierjet (118 Teile, 4 Minifiguren), Neuware originalverpackt",
+   "samples": [],
+   "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+60492&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006"
+  }
  }
 }
