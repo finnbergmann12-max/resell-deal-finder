@@ -1,6 +1,37 @@
 {
- "stand": "2026-12-19T08:07:37Z",
+ "stand": "2026-12-19T08:22:25Z",
  "meldungen": [
+  {
+   "key": "2fc5e70eaf64f7:QBTS",
+   "ticker": "QBTS",
+   "titel": "D-Wave Quantum Aktie: JPMorgan-Signal, Kurs springt 13 %!",
+   "titel_original": "D-Wave Quantum Aktie: JPMorgan-Signal, Kurs springt 13 %!",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORlp4YkNvdTNkdlJ6VEZOaWM2MG9jQ3ZXLVlEaTBaR3hLSURYUzJBZnVDWURPTDFVTHlVT2dqSFN0dTlzZDZaV2pqQl9ieU5OQjVNdE85Vl9pNU4wUUNiYWF6ZllNNkhsR2lSSVFHcE5DLWhYUGRkX3llc1ZIN2d2WEJqeDh0Rm52aHNqX243NA?oc=5",
+   "quelle": "Finanztrends",
+   "zeit": "2026-12-19T08:13:55Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "quanten-thema"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Die Aktie von D-Wave Quantum ist laut Schlagzeile nach einem positiven Signal von JPMorgan um rund 13 % gestiegen. Der Artikel selbst liefert kaum Details zur Begründung.",
+   "wirkung": "Ein Analystensignal dieser Größenordnung kann kurzfristig Kaufinteresse auslösen und den Kurs stützen. Solche Sprünge sind oft volatil und können nach einigen Tagen wieder abflachen, besonders wenn der Anstieg hauptsächlich auf Stimmung beruht.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -4.0,
+    3.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T08:20:02Z",
+   "reaktion": {
+    "start": 10.42,
+    "seit": 0.0
+   }
+  },
   {
    "key": "e737ec464378ba:IONQ",
    "ticker": "IONQ",
@@ -30,6 +61,38 @@
    "gefunden": "2026-12-19T08:05:10Z",
    "reaktion": {
     "start": 36.72,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "7c3185ff3ccdcc:NVDA",
+   "ticker": "NVDA",
+   "titel": "SpaceX' 32 Milliarden Dollar neue Schulden kommen mit teurer Überraschung",
+   "titel_original": "SpaceX's $32 Billion in New Debt Comes With a Costly Surprise",
+   "link": "https://www.fool.com/investing/2026/12/19/spacex-32-billion-in-new-debt-comes-with-a-costly-surprise/?.tsrc=rss",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-19T07:50:02Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "ki-boom",
+    "nvidia-datacenter"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Kapital",
+   "zusammenfassung": "SpaceX hat neue Anleihen über 32 Milliarden Dollar aufgenommen und Nvidia-Chips als Sicherheit hinterlegt. Die Rendite liegt nahe Ramsch-Niveau, und ältere Anleihen sind im Kurs gefallen.",
+   "wirkung": "Nvidia-Chips dienen hier als Besicherung für Kredite, was zeigt, dass Chips als Vermögenswert finanziert werden. Ein Risiko entsteht, falls Schuldner mit hohen Zinsen in Schwierigkeiten geraten und Chipbestände an Wert verlieren. Die direkte Kursauswirkung auf Nvidia dürfte gering sein, die Lage kann aber als Warnsignal für die Finanzierung von KI-Infrastruktur gelten.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -1.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T08:19:57Z",
+   "reaktion": {
+    "start": 141.22,
     "seit": 0.0
    }
   },
@@ -213,7 +276,8 @@
    "gefunden": "2026-12-19T07:35:02Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -24036,7 +24100,8 @@
    "reaktion": {
     "start": 102.34,
     "seit": 3.74,
-    "1h": 1.9
+    "1h": 1.9,
+    "1d": null
    }
   },
   {
@@ -24068,7 +24133,8 @@
    "reaktion": {
     "start": 137.77,
     "seit": 2.5,
-    "1h": -1.28
+    "1h": -1.28,
+    "1d": null
    }
   },
   {
@@ -24101,7 +24167,8 @@
    "reaktion": {
     "start": 137.949,
     "1h": -1.17,
-    "seit": 2.37
+    "seit": 2.37,
+    "1d": null
    }
   },
   {
@@ -24135,7 +24202,8 @@
    "reaktion": {
     "start": 137.77,
     "seit": 2.5,
-    "1h": -1.28
+    "1h": -1.28,
+    "1d": null
    }
   },
   {
