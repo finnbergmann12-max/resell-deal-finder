@@ -1,6 +1,105 @@
 {
- "stand": "2026-12-19T02:06:21Z",
+ "stand": "2026-12-19T02:21:28Z",
  "meldungen": [
+  {
+   "key": "e4198ec1341bcc:NVDA",
+   "ticker": "NVDA",
+   "titel": "Neue Chip-Hürden: Droht der NVIDIA-Aktie jetzt Gegenwind?",
+   "titel_original": "Neue Chip-Hürden: Droht der NVIDIA-Aktie jetzt Gegenwind?",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUEZRV1dsLXdkS1hUajZZeUoySjRWV1NnYkl4SEVidXh2MzBWR0RBWk5ray1ZZ0hiejVsN2F4akJULS1tQ1lNbnREZEE5YmFsaV9NR1VqZmxPSmo1MXZ2ZmhyTmtPQmprYVMtSHV6UURqRVpXQ21JbmsyeFVtMUtqN0lGMnppMGQwVlV4VU5vRFdBZ3A1ZF9kcFBwS0hHeDVRbHgwbTl1MWI2SUhjTFVr?oc=5",
+   "quelle": "finanzen.at",
+   "zeit": "2026-12-19T02:13:03Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "china",
+    "exportverbot",
+    "nvidia-datacenter"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Politik",
+   "zusammenfassung": "Die Meldung von finanzen.at thematisiert neue Hürden für Chips, ohne Details zu nennen. Der Titel fragt nach Gegenwind für die Nvidia-Aktie.",
+   "wirkung": "Neue Exportbeschränkungen für Chips könnten den Zugang zu wichtigen Märkten wie China erschweren und Umsätze drücken. Da der Text nur aus dem Quellennamen besteht, sind Inhalt und Ausmaß unklar, weshalb die Einschätzung unsicher bleibt.",
+   "sicherheit": 0.4,
+   "erwartung": [
+    -3.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T02:19:03Z",
+   "reaktion": {
+    "start": 141.22,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "0e2de12b81d053:NBIS",
+   "ticker": "NBIS",
+   "titel": "Microsoft führt Azure-Ausfall auf einen internen Sicherheitsscan zurück",
+   "titel_original": "Microsoft identifies internal security scan as cause of Azure outage",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSnd2c3hVMVNBcTVLZDNQaGxVX2otcVFtSUNtc1RST0J0VHZocW1xWVhHMEd0eE5xcWExQ3RSRkZVTHNvWk83N3c1a2JERks2dnFvRUJqVVJhTkpjWVVKQVpGeGZPQlo3aUliX2pxdTh1NWR3ZmZmN096NkY0ZS1RRUljX2E4SjdEcTljZk9oY04yUHNNd0xYcHVjNk52aWs?oc=5",
+   "quelle": "SC Media",
+   "zeit": "2026-12-19T01:56:24Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft",
+    "nebius-cloud"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "Microsoft hat den Ausfall seiner Azure-Cloud auf einen internen Sicherheitsscan zurückgeführt. Die Meldung stammt von SC Media und ist ein Einzelfall ohne Angaben zu Dauer und Schaden.",
+   "wirkung": "Als Kunde von Nebius dürfte Microsoft auf stabile Rechenkapazität achten; ein Vorfall bei Microsoft selbst hat für Nebius nur mittelbare Bedeutung. Eine Kursreaktion erscheint gering, ein Imageschaden für Microsoft könnte aber Fragen zur Abhängigkeit von Cloud-Anbietern aufwerfen.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -0.5,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T02:19:06Z",
+   "reaktion": {
+    "start": 106.17,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "176d6c2b634a54:NVDA",
+   "ticker": "NVDA",
+   "titel": "Micron meldet Rekordergebnisse, koreanische Samsung und SK Hynix bleiben verhalten – Sorgen über Angebots-Nachfrage-Lücke, ausländische Investoren verkaufen netto 12,6 Billionen Won",
+   "titel_original": "Micron Posts Record Results, but South Korea's Samsung Electronics and SK Hynix Stay Cold… Concerns Over Supply-Demand Gap as Foreigners Sell ₩12.6 Trillion Net",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBlTFR0U3UzNUV5M3FzZEdIeGhoQXNSTUtjVDl6cDJ4TllLQVQ0UlRkTXVOYVNIVU5CMHdrRE5pYW5UMWhOSG5Rdm9xanM1LWxnaFVfWElSNURoU19IbktoeUZjck1QWlBFanpsejJMQVRhYUdoTXc?oc=5",
+   "quelle": "BigGo Finance",
+   "zeit": "2026-12-19T01:55:00Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "micron",
+    "nvidia-datacenter",
+    "samsung",
+    "sk-hynix"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Zulieferer",
+   "zusammenfassung": "Micron hat Rekordzahlen vorgelegt, während die Aktien von SK Hynix und Samsung schwach blieben. Ausländische Investoren verkauften in Korea netto kräftig, und es gibt Zweifel an der Balance von Angebot und Nachfrage bei Speicherchips.",
+   "wirkung": "Die Zurückhaltung bei SK Hynix deutet auf Sorgen um HBM-Speicherpreise und Überkapazitäten hin, was Nvidias Kosten und Lieferkette indirekt berührt. Gleichzeitig zeigt Micron starke Nachfrage nach KI-Speicher, was die Lage gemischt macht.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -2.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T02:19:03Z",
+   "reaktion": {
+    "start": 141.22,
+    "seit": 0.0
+   }
+  },
   {
    "key": "643810244d42f6:NVDA",
    "ticker": "NVDA",
@@ -35,6 +134,38 @@
    }
   },
   {
+   "key": "d31b600079d0d0:NBIS",
+   "ticker": "NBIS",
+   "titel": "Microsoft zieht quantensichere Verschlüsselung auf 2027 vor",
+   "titel_original": "Microsoft zieht quantensichere Verschlüsselung auf 2027 vor",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOS1NmTVh5QkRrSzRUS25UMC1nSlBaNDc0SEpxbjRybkVRYWlDWDVPMWhySHhVcHRWOUhoZUFpU29XWUh4ZTY0N0JjZE5kdHdud1ZjaVFyb1MwQ2lEWEdBVzRoLTVTODdyRTY3X0lWLVBkVjI0QVBLSFNlbzhuMlJGNGRpTWRybzZaT20tbTBEdHA4ay1pNlZlRHU0OGdsRFlJZUpyWXhWRi1FTXlQYnozdnVaQTBjMWVJZXc?oc=5",
+   "quelle": "KarloBag.eu",
+   "zeit": "2026-12-19T01:26:53Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft",
+    "nebius-cloud"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "langfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "Microsoft plant, seine Verschlüsselung früher auf quantensichere Verfahren umzustellen, nämlich bis 2027. Die Meldung stammt von KarloBag.eu und betrifft die Sicherheitsarchitektur des Konzerns.",
+   "wirkung": "Die Umstellung ist ein technisches Thema ohne direkten Bezug zu Nebius' GPU-Miete oder Auftragslage. Mögliche indirekte Effekte auf Sicherheitsanforderungen von Cloud-Kunden sind denkbar, der Kurseinfluss dürfte kaum messbar sein.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T02:19:06Z",
+   "reaktion": {
+    "start": 106.17,
+    "seit": 0.0
+   }
+  },
+  {
    "key": "ebb9d9124175d9:NVDA",
    "ticker": "NVDA",
    "titel": "Microsoft bestätigt aktive Angriffe auf neue IIS-Sicherheitslücke",
@@ -62,7 +193,8 @@
    "gefunden": "2026-12-19T01:18:55Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -93,7 +225,8 @@
    "gefunden": "2026-12-19T01:19:04Z",
    "reaktion": {
     "start": 106.17,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -25875,7 +26008,8 @@
    "reaktion": {
     "start": 328.73,
     "seit": 2.75,
-    "1h": 0.32
+    "1h": 0.32,
+    "1d": null
    }
   },
   {
@@ -25908,7 +26042,8 @@
    "reaktion": {
     "start": 328.73,
     "seit": 2.75,
-    "1h": 0.32
+    "1h": 0.32,
+    "1d": null
    }
   },
   {
@@ -25941,7 +26076,8 @@
    "reaktion": {
     "start": 328.73,
     "seit": 2.75,
-    "1h": 0.32
+    "1h": 0.32,
+    "1d": null
    }
   },
   {
@@ -25974,7 +26110,8 @@
    "reaktion": {
     "start": 328.73,
     "seit": 2.75,
-    "1h": 0.32
+    "1h": 0.32,
+    "1d": null
    }
   },
   {
@@ -26007,7 +26144,8 @@
    "reaktion": {
     "start": 328.73,
     "seit": 2.75,
-    "1h": 0.32
+    "1h": 0.32,
+    "1d": null
    }
   },
   {
@@ -26039,7 +26177,8 @@
    "reaktion": {
     "start": 137.77,
     "seit": 2.5,
-    "1h": -1.28
+    "1h": -1.28,
+    "1d": null
    }
   },
   {
@@ -60847,6 +60986,41 @@
     "1h": -0.01,
     "seit": 3.45,
     "1d": 1.01
+   }
+  },
+  {
+   "key": "364de4c506864a:AAPL",
+   "ticker": "AAPL",
+   "titel": "Apple und Micron vereinbaren Partnerschaft über 8,5 Mrd. US-Dollar für Speicherprodukt",
+   "titel_original": "Apple and Micron enter US$8.5b partnership for memory product",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQ0JtLU5HTTRaLU5oYkdlbVd4cS00M2tGQWpCaTRpRDdJOEVQSG5sT2RrMzVUazdjWXAxSkdLWFNkLXQyODdnTWNxVTlFWW5tcFlNV0FGN2VkTU1OR0Y3NFVGRjNFelRTQTdfRDNMdG1uSG9aQ2ZJMDg1UWhOd2YxV2FWQVQ5aFNsQ3Etd0tsOG5DNUw5V0J5ODQxZElfZjNFSXZVbkRTcw?oc=5",
+   "quelle": "The Malaysian Reserve",
+   "zeit": "2026-12-17T02:36:21Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "apple-intelligence",
+    "iphone",
+    "mac"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 3,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "Apple und Micron haben laut Meldung eine Partnerschaft im Umfang von 8,5 Mrd. US-Dollar für ein Speicherprodukt geschlossen. Der Text der Meldung ist nur sehr knapp, Details zu Produkt und Laufzeit fehlen.",
+   "wirkung": "Eine langfristige Speicherversorgung kann die Lieferkette stabilisieren und Kosten für iPhone und Mac planbarer machen, was positiv wirken kann. Der Umfang der Wirkung auf Umsatz oder Marge ist ohne Details unklar, daher bleibt die Einschätzung vorsichtig.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T02:18:52Z",
+   "reaktion": {
+    "start": 326.49,
+    "1h": -0.01,
+    "1d": 0.26,
+    "seit": 3.45
    }
   },
   {
