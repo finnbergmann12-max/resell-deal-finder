@@ -1,6 +1,104 @@
 {
- "stand": "2026-12-19T20:39:39Z",
+ "stand": "2026-12-19T20:54:49Z",
  "meldungen": [
+  {
+   "key": "a85aabf05f2cad:NVDA",
+   "ticker": "NVDA",
+   "titel": "Nvidia Aktie: Cloud-Kunden sollen geprüft werden!",
+   "titel_original": "Nvidia Aktie: Cloud-Kunden sollen geprüft werden!",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTzJsTkE0d3BSekNFdDV1T2hTMGc2RzdtcXVTcEZPRzNPWW5ycUw4UzZFVlJVcXpoWkZTTnJlUUVQc2JRRTZDRFBfSEZ6X0k2U0FvTmEtb2ZNU3JTa1UwSHBneUFCV2dJVVhBM0VRdUhtZkpUN1gtc2RhWDEtMjJSZ0hBQzlIV3VMb3dRMzgwaWNtdGU4dVU1X0FFczZRd254Rmc?oc=5",
+   "quelle": "Börse Express",
+   "zeit": "2026-12-19T20:42:08Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "exportverbot",
+    "ki-boom",
+    "nvidia-datacenter"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Recht",
+   "zusammenfassung": "Der Meldung zufolge sollen Cloud-Kunden von Nvidia überprüft werden. Der Text ist nur die Quellenangabe, Details zu Umfang, Behörde und Hintergrund fehlen.",
+   "wirkung": "Eine Prüfung der Cloud-Kunden könnte auf Exportkontrollen oder Nachverfolgung der Chipnutzung hindeuten und Unsicherheit über Absatz an Rechenzentren schaffen. Da die Nachricht unvollständig ist, bleibt die Einschätzung vage; die Wirkung hängt vom tatsächlichen Umfang ab.",
+   "sicherheit": 0.4,
+   "erwartung": [
+    -3.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T20:52:20Z",
+   "reaktion": {
+    "start": 141.22,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "2f019b76c30348:AAPL",
+   "ticker": "AAPL",
+   "titel": "TSMC plant Chipfabrik in Texas für 22,6 Milliarden Dollar",
+   "titel_original": "TSMC plans a $22.6 billion Texas chip plant, wh...",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSWJPRnRwQUxwdmFIQ2YxQjBDSWJPd1A1SGI5NGNJSUZQVnl3UnF0d0ZiQko0d2tKa3NUQjhjX3F2dUV3Vmc5ZEdGbHoyMnpHUFg4RklMd0RCOVhOYjQ4Tm44UFBGTU00bHpzYktESmRWbF9MX25BeUM4OWo2SUZObUxuZUc?oc=5",
+   "quelle": "Pluang",
+   "zeit": "2026-12-19T20:37:29Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "iphone",
+    "mac",
+    "tsmc"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "langfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "TSMC plant laut Meldung eine Chipfabrik in Texas mit einem Investitionsvolumen von rund 22,6 Milliarden Dollar. Der Text der Meldung ist allerdings sehr knapp, Details fehlen.",
+   "wirkung": "Eine zusätzliche US-Fertigung von TSMC könnte die Lieferkette für Apple-Chips langfristig robuster und weniger abhängig von Taiwan machen, was als leicht positiv gilt. Kurzfristig dürfte der Effekt auf den Apple-Kurs gering sein, da Bau und Produktion Jahre dauern. Unsicher bleibt, wie groß der Anteil für Apple tatsächlich ist.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.5
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T20:52:15Z",
+   "reaktion": {
+    "start": 337.76,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "2f019b76c30348:NVDA",
+   "ticker": "NVDA",
+   "titel": "TSMC plant ein 22,6-Milliarden-Dollar-Chipwerk in Texas",
+   "titel_original": "TSMC plans a $22.6 billion Texas chip plant, wh...",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSWJPRnRwQUxwdmFIQ2YxQjBDSWJPd1A1SGI5NGNJSUZQVnl3UnF0d0ZiQko0d2tKa3NUQjhjX3F2dUV3Vmc5ZEdGbHoyMnpHUFg4RklMd0RCOVhOYjQ4Tm44UFBGTU00bHpzYktESmRWbF9MX25BeUM4OWo2SUZObUxuZUc?oc=5",
+   "quelle": "Pluang",
+   "zeit": "2026-12-19T20:37:29Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "nvidia-datacenter",
+    "tsmc"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "langfristig",
+   "kategorie": "Kapital",
+   "zusammenfassung": "TSMC plant laut Meldung eine Chipfabrik in Texas mit einem Investitionsvolumen von 22,6 Milliarden Dollar. Es handelt sich um eine Ausbauinvestition des Zulieferers, die die US-Fertigungskapazität erhöhen soll.",
+   "wirkung": "Ein größerer US-Fertigungsstandort von TSMC, das alle Nvidia-GPUs fertigt, kann die Lieferkette langfristig stabilisieren und geopolitische Risiken mindern. Der Effekt auf den Nvidia-Kurs ist kurzfristig gering, da die Anlage erst Jahre später produziert.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T20:52:20Z",
+   "reaktion": {
+    "start": 141.22,
+    "seit": 0.0
+   }
+  },
   {
    "key": "af035c25455bfb:NBIS",
    "ticker": "NBIS",
@@ -161,7 +259,8 @@
    "gefunden": "2026-12-19T19:52:30Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -3213,6 +3312,40 @@
     "start": 141.22,
     "seit": 0.0,
     "1h": null
+   }
+  },
+  {
+   "key": "883196d63e293f:NBIS",
+   "ticker": "NBIS",
+   "titel": "Private Credit Überblick: CoreWeaves Stresstests für Schulden",
+   "titel_original": "Private credit roundup: CoreWeave's debt stress tests pri...",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNR0t3Q203UUYxQUowVUlwdThCdmVGUHBjVzFRUE02SHNuWHJpRDFBb3ZqVkhIMEJYaENNYzhNdUF0aW42LWhtSkh1aGlzaHNGVUd3TVlFNFU4REx4LWZhMWJpNVZyNXlrT3gzU0JLTGtwZzBsRElVejFVc3FlRHJzTFg5R256RklZZENYNU5KQXV6ZDdRX01iQUZSd09FTS05SWVsZGc4emRSVlFrdm0yNU53?oc=5",
+   "quelle": "London School of Business and Research (LSBR)",
+   "zeit": "2026-12-19T12:48:31Z",
+   "via": "coreweave",
+   "via_name": "CoreWeave",
+   "knoten": [
+    "coreweave",
+    "finanzierung",
+    "nebius-cloud"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Finanzierung",
+   "zusammenfassung": "Ein Überblick zum Private-Credit-Markt beschäftigt sich mit Stresstests für die Schulden von CoreWeave, dem direkten Wettbewerber von Nebius im KI-Cloud-Geschäft. Die Quelle liefert nur den Titel, Details fehlen.",
+   "wirkung": "Schuldenprobleme bei CoreWeave könnten den Sektor belasten, da Finanzierungskosten für GPU-Cloud-Anbieter steigen könnten und Investoren vorsichtiger werden. Nebius hat ebenfalls hohe Kapitalbedarfe, daher ist der Effekt auf den Kurs möglich, aber die Aussagekraft der Meldung ist begrenzt.",
+   "sicherheit": 0.4,
+   "erwartung": [
+    -3.0,
+    -1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T20:52:25Z",
+   "reaktion": {
+    "start": 106.17,
+    "1h": null,
+    "seit": 0.0
    }
   },
   {
@@ -12425,7 +12558,8 @@
    "reaktion": {
     "start": 13.23,
     "seit": -0.15,
-    "1h": null
+    "1h": null,
+    "1d": null
    }
   },
   {
@@ -12460,7 +12594,8 @@
    "reaktion": {
     "start": 13.23,
     "seit": -0.15,
-    "1h": null
+    "1h": null,
+    "1d": null
    }
   },
   {
@@ -12493,7 +12628,8 @@
    "reaktion": {
     "start": 13.23,
     "1h": null,
-    "seit": -0.15
+    "seit": -0.15,
+    "1d": null
    }
   },
   {
@@ -12528,7 +12664,8 @@
    "reaktion": {
     "start": 140.03,
     "seit": 0.85,
-    "1h": null
+    "1h": null,
+    "1d": null
    }
   },
   {
@@ -12563,7 +12700,8 @@
    "reaktion": {
     "start": 105.7356,
     "seit": 0.41,
-    "1h": null
+    "1h": null,
+    "1d": null
    }
   },
   {
@@ -12597,7 +12735,8 @@
    "reaktion": {
     "start": 105.69,
     "seit": 0.45,
-    "1h": null
+    "1h": null,
+    "1d": null
    }
   },
   {
@@ -12630,7 +12769,8 @@
    "reaktion": {
     "start": 139.87,
     "seit": 0.97,
-    "1h": null
+    "1h": null,
+    "1d": null
    }
   },
   {
