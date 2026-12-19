@@ -1,6 +1,37 @@
 {
- "stand": "2026-12-19T11:23:11Z",
+ "stand": "2026-12-19T11:38:11Z",
  "meldungen": [
+  {
+   "key": "f8b7cc182ec4ba:AAPL",
+   "ticker": "AAPL",
+   "titel": "Foxconn entlässt Mitarbeiter nach Verschwinden von fast 100 Nvidia-Chips im Wert von 5,54 Crore Rupien",
+   "titel_original": "Foxconn Fires Employees After Nearly 100 Nvidia Chips Worth Rs 5.54 Crore Go Missing",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdUVIS1ExdG5RdVFNak91UVIxbmluMG1WMVdwTkJjWi01dS1tRjU0V1haekh4ZzY3RHJhUnpWUGF1OEVRVkVtUUhpR0dVZlZ5RF9VSVhrb2ZJM0JVT1p4NHRtNVFvRVFiVEtMeV9LY3hBdVFHRzdJbkdaQjR4X3pyOC1hVUlDTXNfOWVEQlZLQ0h5cWZVMjRicVRUY0tldWU5c0V4elZHUEczTTA3ZmhFY3dDaTk3MmVHQ1BEVlNPWG12XzTSAcgBQVVfeXFMTXZXVEtlVzJGRExpTHhkbk1TNFJOcmlzVTRiWHZWcWwwZ09XaE9OMmVKZ3hMbmNEUDRjdy14WDFjc2NyekVCc0RGZV9tM0tQeXEzekQzMHNUWk9GNk50dDBRSWRfYUl6bHJ6SHVLNTJkWlpDbUZ4QWxXTHMteHh2U0VhVHFPRmVrblc3UXk0dF9OQk5XRzlKUVotcnJOMnhKUEMwZXhkVjVwNVplcjRQdk1yMUNYYUJIMUY3aTFraGo0TFhjaE5XV3g?oc=5",
+   "quelle": "The Hans India",
+   "zeit": "2026-12-19T11:21:31Z",
+   "via": "foxconn",
+   "via_name": "Foxconn",
+   "knoten": [
+    "foxconn"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "Bei Foxconn sind fast 100 Nvidia-Chips verschwunden, was zu Entlassungen von Mitarbeitern geführt hat. Die Meldung betrifft vor allem Nvidia und einen Vorfall ohne direkten Bezug zu Apple-Produkten.",
+   "wirkung": "Der Vorfall hat nur einen schwachen indirekten Bezug zu Apple, da Foxconn dort Teile der Produktion bzw. Logistik betreibt. Ein Kurseffekt ist unwahrscheinlich, sofern sich daraus keine Störungen der iPhone-Fertigung ergeben.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T11:35:39Z",
+   "reaktion": {
+    "start": 337.76,
+    "seit": 0.0
+   }
+  },
   {
    "key": "304b7d5bdf7719:NBIS",
    "ticker": "NBIS",
@@ -61,6 +92,101 @@
    "gefunden": "2026-12-19T11:20:49Z",
    "reaktion": {
     "start": 106.17,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "5968750068a0da:NVDA",
+   "ticker": "NVDA",
+   "titel": "Microsoft beschleunigt Zeitplan für post-quantensichere Kryptografie auf 2027",
+   "titel_original": "Microsoft Speeds up Timeline for Post-quantum Cryptography to 2027",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVUlUWkVTdW5CV3Y0SUJDOVMtVzJIRkVLQXV4TmhKNEhwZmFXcnJ6eW51bW9sdnI2SHhycmxuWU1ZdUdKamdEdWNYbDFtaV9IMFBmSUs5cXhVOHo1ZjRySG81U0ROekRNTm5WZzBJWHhrTDJDVV9VcW5ZcEJESjJ6NGtKaVI3anpaLWFUd3g1U0YwZw?oc=5",
+   "quelle": "Briefs Finance",
+   "zeit": "2026-12-19T11:15:00Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft",
+    "nvidia-datacenter"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "langfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "Microsoft will die Umstellung auf quantensichere Verschlüsselung auf 2027 vorziehen. Die Meldung betrifft die Sicherheitsarchitektur von Microsoft, nicht direkt Nvidia.",
+   "wirkung": "Für Nvidia ergibt sich aus dieser Meldung kaum ein direkter Kurseffekt. Mittelbar könnte eine breitere Sicherheitsaufrüstung in Rechenzentren Investitionszyklen beeinflussen, das ist aber sehr unsicher und dürfte gering sein.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T11:35:47Z",
+   "reaktion": {
+    "start": 141.22,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "5968750068a0da:NBIS",
+   "ticker": "NBIS",
+   "titel": "Microsoft beschleunigt Zeitplan für post-quantensichere Kryptografie auf 2027",
+   "titel_original": "Microsoft Speeds up Timeline for Post-quantum Cryptography to 2027",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVUlUWkVTdW5CV3Y0SUJDOVMtVzJIRkVLQXV4TmhKNEhwZmFXcnJ6eW51bW9sdnI2SHhycmxuWU1ZdUdKamdEdWNYbDFtaV9IMFBmSUs5cXhVOHo1ZjRySG81U0ROekRNTm5WZzBJWHhrTDJDVV9VcW5ZcEJESjJ6NGtKaVI3anpaLWFUd3g1U0YwZw?oc=5",
+   "quelle": "Briefs Finance",
+   "zeit": "2026-12-19T11:15:00Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "langfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "Microsoft will die Umstellung auf post-quantensichere Verschlüsselung früher als bisher geplant abschließen, nämlich bis 2027. Die Meldung betrifft die interne Sicherheitsstrategie des Konzerns.",
+   "wirkung": "Für Nebius ist das kaum direkt relevant, da es sich um eine Sicherheitsmaßnahme eines Kunden handelt und keine Auftragsänderung nennt. Mittelbar könnte es die Nachfrage nach Sicherheitsdienstleistungen in Rechenzentren leicht beeinflussen, eine spürbare Kursbewegung ist aber unwahrscheinlich.",
+   "sicherheit": 0.8,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T11:35:49Z",
+   "reaktion": {
+    "start": 106.17,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "fda5bc9bad7634:NVDA",
+   "ticker": "NVDA",
+   "titel": "3 KI-Infrastruktur-Aktien, die Anleger nach dem 40-Prozent-Rückgang von Nvidia beobachten",
+   "titel_original": "3 AI Infrastructure Stocks Investors Are Watching After Nvidia Stock Fell 40%",
+   "link": "https://finance.yahoo.com/technology/ai/articles/3-ai-infrastructure-stocks-investors-111107077.html?.tsrc=rss",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-19T11:11:07Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "ki-boom",
+    "nvidia-datacenter"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Ein Artikel beschreibt, dass Nvidia-Aktie rund 40 Prozent vom Hoch gefallen ist und Anleger nun alternative KI-Infrastruktur-Werte prüfen. Es handelt sich um eine Analyse ohne neue Unternehmensdaten.",
+   "wirkung": "Der Artikel nennt den Rückgang als bekannten Fakt und hat kaum neue Information für den Kurs. Er kann Stimmung und Rotation innerhalb des KI-Sektors verstärken, was den Kurs leicht belasten könnte. Die Wirkung ist unsicher und gering.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -1.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T11:35:47Z",
+   "reaktion": {
+    "start": 141.22,
     "seit": 0.0
    }
   },
@@ -156,7 +282,8 @@
    "gefunden": "2026-12-19T10:51:28Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -188,7 +315,8 @@
    "gefunden": "2026-12-19T10:35:37Z",
    "reaktion": {
     "start": 337.76,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -359,6 +487,38 @@
     "start": 141.22,
     "seit": 0.0,
     "1h": null
+   }
+  },
+  {
+   "key": "cb09def69dabff:NVDA",
+   "ticker": "NVDA",
+   "titel": "Dell, Nvidia, Chevron, Planet Labs, GameStop und weitere Aktien, die den heutigen Markt erklären",
+   "titel_original": "Dell, Nvidia, Chevron, Planet Labs, GameStop, and More Stocks That Explain Today’s Market",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9DVTNuMmpaMUJQV3pkQ3dRZzl1OElCYUZ5ckxWTUNhcDk2VVhfWV81bDFrOFk1SUYwWGVsY1BLUU1aRmpQX2EtazdDSVZpcFNzOEVCT1lURHZvVm16a2xad2djRTI?oc=5",
+   "quelle": "Barron's",
+   "zeit": "2026-12-19T10:04:21Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "nvidia-datacenter"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Ein Marktüberblick nennt Nvidia neben anderen Werten als Treiber der Tagesbewegung. Konkrete neue Ursachen oder Zahlen gehen aus dem Text nicht hervor.",
+   "wirkung": "Eine reine Erwähnung im Tagesüberblick hat meist nur geringe Kursrelevanz. Die tatsächliche Bewegung hängt von Details ab, die hier fehlen, daher bleibt die Einschätzung unsicher.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T11:35:47Z",
+   "reaktion": {
+    "start": 141.22,
+    "1h": null,
+    "seit": 0.0
    }
   },
   {
@@ -1550,6 +1710,71 @@
     "start": 141.22,
     "seit": 0.0,
     "1h": null
+   }
+  },
+  {
+   "key": "a51b602472f5f9:AAPL",
+   "ticker": "AAPL",
+   "titel": "TSMC-Aktie über 38-Tage-Linie",
+   "titel_original": "TSMC-Aktie über 38-Tage-Linie",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE00ZzhWZWxNRmUtSEd5ZHF0UW1WV1Jhd2taSGxEZ0gzRkJnNmJjNnctNGFGRkE4cGJJMFljdXRRc09IQnRaTXRDa2NxZHRSbzgyUjNGUkJMaEpCZmZnSVNPYTR4eVR2b2JGbUt4OGZLQW1zdzFyOHozdmhJVF82dw?oc=5",
+   "quelle": "boerse.de",
+   "zeit": "2026-12-19T07:43:00Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "tsmc"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Die TSMC-Aktie notiert über ihrer 38-Tage-Linie, was lediglich eine technische Kursbeobachtung ist.",
+   "wirkung": "Technische Signale dieser Art haben für Apple kaum Aussagekraft. Der Kurs von TSMC wirkt sich nur indirekt aus, solange sich Liefer- oder Kostenfragen nicht ändern.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T11:35:39Z",
+   "reaktion": {
+    "start": 337.76,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "a51b602472f5f9:NVDA",
+   "ticker": "NVDA",
+   "titel": "TSMC-Aktie über 38-Tage-Linie",
+   "titel_original": "TSMC-Aktie über 38-Tage-Linie",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE00ZzhWZWxNRmUtSEd5ZHF0UW1WV1Jhd2taSGxEZ0gzRkJnNmJjNnctNGFGRkE4cGJJMFljdXRRc09IQnRaTXRDa2NxZHRSbzgyUjNGUkJMaEpCZmZnSVNPYTR4eVR2b2JGbUt4OGZLQW1zdzFyOHozdmhJVF82dw?oc=5",
+   "quelle": "boerse.de",
+   "zeit": "2026-12-19T07:43:00Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "nvidia-datacenter",
+    "tsmc"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Die TSMC-Aktie notiert über ihrer 38-Tage-Linie, einem technischen Signal. Es gibt keine neue fundamentale Information.",
+   "wirkung": "TSMC ist Hauptfertiger der Nvidia-GPUs, daher zeigt eine stabile TSMC-Aktie eher ein robustes Umfeld für Halbleiter. Der Effekt auf Nvidia ist allerdings gering und rein technisch begründet.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T11:35:47Z",
+   "reaktion": {
+    "start": 141.22,
+    "1h": null,
+    "seit": 0.0
    }
   },
   {
@@ -8588,6 +8813,40 @@
     "start": 10.1349,
     "seit": 2.81,
     "1h": 2.81
+   }
+  },
+  {
+   "key": "41c390a5732612:AAPL",
+   "ticker": "AAPL",
+   "titel": "Warum sind taiwanesische Aktien heute um 5 % eingebrochen? Nvidia-Lieferprüfung trifft TSMC und asiatische Chipriesen",
+   "titel_original": "Why Did Taiwan Stocks Crash 5% Today? Nvidia's Shipment Review Hits TSMC and Asia's Chip Giants",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPbmQ5QXN6U3ZqV1ZUdE0wMXlTSkJFTXdGQjhoYlg1cU9Fa0lqRXZMMEc0R2pOT24tRWdUdEYtRXZ2cTRJRFU4cFRMRDBGNk5hQTVxdTV0bGh5b2RKa19SclozbDFITURRYmliR2RGM25EdVhabVd4dl9BYUE2WGM2QzR6SkRZaDdKeE9KaEctTjZfeUF2V28wM25QYlltdmVNU2xwck5ydThLMTlWMklHdFBlY3l0TEVqNDhibXJPN2Q2QnJJeWk4?oc=5",
+   "quelle": "BBN Times",
+   "zeit": "2026-12-18T19:50:16Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "iphone",
+    "mac",
+    "tsmc"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "Taiwanesische Aktien fielen um rund 5 %, ausgelöst durch eine Prüfung von Nvidia-Lieferungen, die TSMC und andere asiatische Chiphersteller belastet. Die Ursache betrifft primär die Halbleiterbranche.",
+   "wirkung": "Da TSMC alle A- und M-Chips für Apple fertigt, kann ein Abschwung in der Chipbranche über Stimmung und Lieferfragen auch Apple belasten. Unklar bleibt, ob die Prüfung auf Apple-Lieferungen übergreift; der Effekt dürfte kurzfristig und begrenzt sein.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -2.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T11:35:39Z",
+   "reaktion": {
+    "start": 337.93,
+    "1h": -0.05,
+    "seit": -0.05
    }
   },
   {
@@ -22376,7 +22635,8 @@
    "reaktion": {
     "start": 137.77,
     "seit": 2.5,
-    "1h": -1.28
+    "1h": -1.28,
+    "1d": null
    }
   },
   {
@@ -22410,7 +22670,8 @@
    "reaktion": {
     "start": 102.34,
     "seit": 3.74,
-    "1h": 1.9
+    "1h": 1.9,
+    "1d": null
    }
   },
   {
@@ -22442,7 +22703,8 @@
    "reaktion": {
     "start": 137.77,
     "seit": 2.5,
-    "1h": -1.28
+    "1h": -1.28,
+    "1d": null
    }
   },
   {
@@ -22474,7 +22736,8 @@
    "reaktion": {
     "start": 137.77,
     "1h": -1.28,
-    "seit": 2.5
+    "seit": 2.5,
+    "1d": null
    }
   },
   {
@@ -22508,7 +22771,8 @@
    "reaktion": {
     "start": 137.77,
     "seit": 2.5,
-    "1h": -1.28
+    "1h": -1.28,
+    "1d": null
    }
   },
   {
@@ -22542,7 +22806,8 @@
    "reaktion": {
     "start": 137.77,
     "seit": 2.5,
-    "1h": -1.28
+    "1h": -1.28,
+    "1d": null
    }
   },
   {
@@ -22576,7 +22841,8 @@
    "reaktion": {
     "start": 137.77,
     "seit": 2.5,
-    "1h": -1.28
+    "1h": -1.28,
+    "1d": null
    }
   },
   {
@@ -22613,7 +22879,8 @@
    "reaktion": {
     "start": 137.77,
     "seit": 2.5,
-    "1h": -1.28
+    "1h": -1.28,
+    "1d": null
    }
   },
   {
@@ -22647,7 +22914,8 @@
    "reaktion": {
     "start": 137.77,
     "seit": 2.5,
-    "1h": -1.28
+    "1h": -1.28,
+    "1d": null
    }
   },
   {
@@ -22680,7 +22948,8 @@
    "reaktion": {
     "start": 102.34,
     "seit": 3.74,
-    "1h": 1.9
+    "1h": 1.9,
+    "1d": null
    }
   },
   {
@@ -22712,7 +22981,8 @@
    "reaktion": {
     "start": 137.77,
     "seit": 2.5,
-    "1h": -1.28
+    "1h": -1.28,
+    "1d": null
    }
   },
   {
@@ -22747,7 +23017,8 @@
    "reaktion": {
     "start": 137.77,
     "seit": 2.5,
-    "1h": -1.28
+    "1h": -1.28,
+    "1d": null
    }
   },
   {
@@ -22782,7 +23053,8 @@
    "reaktion": {
     "start": 137.949,
     "1h": -1.17,
-    "seit": 2.37
+    "seit": 2.37,
+    "1d": null
    }
   },
   {
@@ -22815,7 +23087,8 @@
    "reaktion": {
     "start": 137.949,
     "1h": -1.17,
-    "seit": 2.37
+    "seit": 2.37,
+    "1d": null
    }
   },
   {
@@ -22848,7 +23121,8 @@
    "reaktion": {
     "start": 137.77,
     "seit": 2.5,
-    "1h": -1.28
+    "1h": -1.28,
+    "1d": null
    }
   },
   {
@@ -22882,7 +23156,8 @@
    "reaktion": {
     "start": 137.77,
     "seit": 2.5,
-    "1h": -1.28
+    "1h": -1.28,
+    "1d": null
    }
   },
   {
@@ -27674,6 +27949,77 @@
     "1h": -1.28,
     "seit": 2.5,
     "1d": null
+   }
+  },
+  {
+   "key": "dbe1feb07a5b27:AAPL",
+   "ticker": "AAPL",
+   "titel": "TSMC plant 2-nm-Halbleiterwerk für 22,6 Milliarden US-Dollar in Texas",
+   "titel_original": "TSMC plant 2-nm-Halbleiterwerk für 22,6 Milliarden US-Dollar in Texas",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPOE1rclVoTUJEZzVaT3FaU3RPUk5lN2h2MXZEYXBmTlRFRkVQZkJvSVo2MWc3a1N6NTdSTUp4VEtBcW56R3A1WHB3c1dGNHZEZDViYUJfeUllQmZzbDlkWGJiSjZMRzB0LXM5TlV0VXRDcnRYdDB3VXFxR3pnU3d0TVdyS2h5MGdlSHdWZG94MEZ2ZHJ6dGhwNThtV1l0Rk9NSFE1aUhn?oc=5",
+   "quelle": "Evertiq",
+   "zeit": "2026-12-18T07:00:00Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "apple-intelligence",
+    "iphone",
+    "mac",
+    "tsmc",
+    "zoelle"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "langfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "TSMC plant ein 2-nm-Werk in Texas mit einem Investitionsvolumen von 22,6 Milliarden US-Dollar. Die Fertigung moderner Chips in den USA wird damit ausgebaut.",
+   "wirkung": "Ein heimisches US-Werk für fortschrittliche Chips kann Apple bei Lieferkettenrisiken und Zöllen entlasten und stützt die Versorgung der kommenden A- und M-Chip-Generationen. Der Effekt ist aber langfristig, da die Anlage erst in einigen Jahren produziert.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T11:35:39Z",
+   "reaktion": {
+    "start": 328.7,
+    "1h": -0.42,
+    "1d": null,
+    "seit": 2.76
+   }
+  },
+  {
+   "key": "dbe1feb07a5b27:NVDA",
+   "ticker": "NVDA",
+   "titel": "TSMC plant 2-nm-Halbleiterwerk für 22,6 Milliarden US-Dollar in Texas",
+   "titel_original": "TSMC plant 2-nm-Halbleiterwerk für 22,6 Milliarden US-Dollar in Texas",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPOE1rclVoTUJEZzVaT3FaU3RPUk5lN2h2MXZEYXBmTlRFRkVQZkJvSVo2MWc3a1N6NTdSTUp4VEtBcW56R3A1WHB3c1dGNHZEZDViYUJfeUllQmZzbDlkWGJiSjZMRzB0LXM5TlV0VXRDcnRYdDB3VXFxR3pnU3d0TVdyS2h5MGdlSHdWZG94MEZ2ZHJ6dGhwNThtV1l0Rk9NSFE1aUhn?oc=5",
+   "quelle": "Evertiq",
+   "zeit": "2026-12-18T07:00:00Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "nvidia-datacenter",
+    "tsmc"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "langfristig",
+   "kategorie": "Zulieferer",
+   "zusammenfassung": "TSMC plant ein neues 2-nm-Werk in Texas mit einem Volumen von 22,6 Milliarden US-Dollar. Die Investition stärkt die US-Fertigungskapazität für modernste Chips.",
+   "wirkung": "Da TSMC alle Nvidia-GPUs fertigt, kann mehr US-Kapazität die Lieferkette stabilisieren und das Risiko geopolitischer Engpässe senken. Die Wirkung auf den Nvidia-Kurs ist aber langfristig und wenig konkret, mit Unsicherheit bei Zeitplan und Umsetzung.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T11:35:47Z",
+   "reaktion": {
+    "start": 137.97,
+    "1h": -1.18,
+    "1d": null,
+    "seit": 2.36
    }
   },
   {
