@@ -1,6 +1,101 @@
 {
- "stand": "2026-12-19T06:07:19Z",
+ "stand": "2026-12-19T06:22:14Z",
  "meldungen": [
+  {
+   "key": "4dc922fad44ae8:NVDA",
+   "ticker": "NVDA",
+   "titel": "Südkoreanische Privatanleger schichten von SK Hynix in US-ETFs um und investieren über 3,96 Milliarden Dollar in neue Favoriten",
+   "titel_original": "South Korean Retail Investors Pivot From SK Hynix to U.S. ETFs, Putting More Than $3.96 Billion Into New Favorite",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9mNVIwaVFvUk1rLWkxdmdGM1h4cmhNWllrVFNIbGpKeEJfSlFMYTRGeG4tODBWTHVJdUx0Yng0a3pUN21EZE9JMzR0SmZfc0gxVXotQQ?oc=5",
+   "quelle": "bloomingbit",
+   "zeit": "2026-12-19T06:16:08Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "nvidia-datacenter",
+    "sk-hynix"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Südkoreanische Privatanleger verkaufen Aktien von SK Hynix und stecken das Geld in US-amerikanische ETFs. Das Volumen liegt bei über 3,96 Milliarden Dollar.",
+   "wirkung": "Der Abfluss von Privatkapital aus SK Hynix kann den Kurs des Zulieferers kurzfristig belasten, da er HBM-Speicher für Nvidia-GPUs liefert. Für Nvidia selbst ist der direkte Effekt gering, da es sich um Kapitalumschichtung bei einem Zulieferer handelt; eine Verbindung zum Nvidia-Kurs bleibt indirekt und unsicher.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -1.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T06:19:40Z",
+   "reaktion": {
+    "start": 141.22,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "cf4c60fa709c2d:NVDA",
+   "ticker": "NVDA",
+   "titel": "Microsoft-Cloud: Sieben kritische Schwachstellen in Entra, Dataverse und Purview",
+   "titel_original": "Microsoft-Cloud: Sieben kritische Schwachstellen in Entra, Dataverse und Purview",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaC1fdjFXVTNCUkNNWm9YZDhvSUQxV0lWNXZsbExna1NUdUxXRFVZek5xTTBRbnNSVzlsdF9neVVrVEc2SnpxWWNObDI2THQxcGJadk5nd3ZsdlUtNGJxYU5oUGZFUjFVMy1maEV6MnNLNnV3dDRPWFRZaGFqV1RnMDBLLWpCaEZaYXUtX1NhTnN6blBRVVZ1SHctODhCQUkwYTZHR1JNdzg?oc=5",
+   "quelle": "BornCity",
+   "zeit": "2026-12-19T06:06:07Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Recht",
+   "zusammenfassung": "In Microsoft-Cloud-Diensten wurden sieben kritische Sicherheitslücken in Entra, Dataverse und Purview gemeldet. Die Meldung betrifft Sicherheitsprobleme bei Microsoft-Produkten.",
+   "wirkung": "Sicherheitslücken in Cloud-Diensten sind meist kurzlebige Nachrichten ohne nachhaltige Kursrelevanz für Microsoft und erst recht nicht für Nvidia. Ein Einfluss auf die Nvidia-Aktie ist kaum zu erwarten, da Microsoft zwar ein großer Kunde ist, die Lücken aber keine GPU-Nachfrage direkt verändern.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T06:19:40Z",
+   "reaktion": {
+    "start": 141.22,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "031cf376b28a8b:NVDA",
+   "ticker": "NVDA",
+   "titel": "SK Hynix Aktie: Vorbörslich über 5 % abgerutscht",
+   "titel_original": "SK Hynix Aktie: Vorbörslich über 5 % abgerutscht",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeDB3Y1lUZWlPWWZ3bEI1M3RTT2VBVE5EZnlGbFBreDBTWnpCYVhkT1lQaXJ4QnZfZHp0MW85OHVuVTk3MDFncjRVcHNiSzk5OWFwTnZXUnpSTzZvMUlOR2lRdWJ5WHlUSTd3Ni1HNWZ5bHlsYUtES3FJcndISVpUNUxxV3puV3ZRME9MbDZPZnViX2o1NGpWWjYwbXEtTTRm?oc=5",
+   "quelle": "Börse Express",
+   "zeit": "2026-12-19T06:04:06Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "nvidia-datacenter",
+    "sk-hynix"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Die Aktie von SK Hynix hat vorbörslich über 5 Prozent nachgegeben. Ein konkreter Auslöser wird in der Meldung nicht genannt.",
+   "wirkung": "Ein deutlicher Kursrückgang beim HBM-Speicherlieferanten kann auf Nachfrage- oder Margensorgen hindeuten, die auch Nvidia betreffen könnten, da HBM ein Engpassmaterial für Rechenzentrums-GPUs ist. Ohne bekannten Grund bleibt die Einschätzung unsicher; kurzfristige Schwankungen sind bei Zulieferern häufig.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -1.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T06:19:40Z",
+   "reaktion": {
+    "start": 141.22,
+    "seit": 0.0
+   }
+  },
   {
    "key": "1c9794121578d2:QBTS",
    "ticker": "QBTS",
@@ -65,7 +160,8 @@
    "gefunden": "2026-12-19T05:34:38Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -99,7 +195,8 @@
    "gefunden": "2026-12-19T05:34:40Z",
    "reaktion": {
     "start": 106.17,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -132,7 +229,8 @@
    "gefunden": "2026-12-19T05:19:48Z",
    "reaktion": {
     "start": 337.76,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -164,7 +262,8 @@
    "gefunden": "2026-12-19T05:19:56Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -196,7 +295,8 @@
    "gefunden": "2026-12-19T05:19:56Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -15274,6 +15374,38 @@
    }
   },
   {
+   "key": "5d73671f70ab1b:AAPL",
+   "ticker": "AAPL",
+   "titel": "Apple-Kursprognose: Ausbruch über 330 Dollar könnte Weg zu 345 Dollar öffnen",
+   "titel_original": "Apple price forecast: Break above $330 could open path to $345",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPMTZXRk9GMFNiQnRKY0VaZjZoZ3BpckphT3VMVzYzeDR4Rlo3T0dRTi1CWU5vYkFnWTBFNUhwR3F1UzFfczRSSkM4NUhIVjAtc1dpNmZfRDVoS3Z6SmNISVROS0dCaDFNQk9mQzFfU1EzRE14OVZDWFRZRFUtNHo5X0VkVQ?oc=5",
+   "quelle": "Traders Union",
+   "zeit": "2026-12-18T14:18:56Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "apple-services"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Ein Handelsanalyst sieht bei einem Ausbruch über 330 Dollar ein mögliches Kursziel von 345 Dollar. Es handelt sich um eine technische Einschätzung ohne neue Unternehmensdaten.",
+   "wirkung": "Technische Kursprognosen dieser Art sind kurzfristig wenig aussagekräftig und oft schon eingepreist. Sie können kurzfristig Käufer anziehen, eine Garantie für den Kursanstieg gibt es nicht.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -1.0,
+    2.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T06:19:35Z",
+   "reaktion": {
+    "start": 328.7,
+    "1h": 1.84,
+    "seit": 2.76
+   }
+  },
+  {
    "key": "74908aa955da29:NVDA",
    "ticker": "NVDA",
    "titel": "Nvidia steigt um 12 %, aber Huawei peilt 2 Millionen China-KI-Chips an",
@@ -24854,7 +24986,8 @@
    "reaktion": {
     "start": 328.73,
     "seit": 2.75,
-    "1h": 0.32
+    "1h": 0.32,
+    "1d": null
    }
   },
   {
@@ -24887,7 +25020,8 @@
    "reaktion": {
     "start": 137.77,
     "seit": 2.5,
-    "1h": -1.28
+    "1h": -1.28,
+    "1d": null
    }
   },
   {
@@ -24919,7 +25053,8 @@
    "reaktion": {
     "start": 328.73,
     "seit": 2.75,
-    "1h": 0.32
+    "1h": 0.32,
+    "1d": null
    }
   },
   {
@@ -24953,7 +25088,8 @@
    "reaktion": {
     "start": 137.77,
     "seit": 2.5,
-    "1h": -1.28
+    "1h": -1.28,
+    "1d": null
    }
   },
   {
@@ -24986,7 +25122,8 @@
    "reaktion": {
     "start": 102.34,
     "seit": 3.74,
-    "1h": 1.9
+    "1h": 1.9,
+    "1d": null
    }
   },
   {
