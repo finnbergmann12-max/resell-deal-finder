@@ -1,6 +1,37 @@
 {
- "stand": "2026-12-19T10:38:16Z",
+ "stand": "2026-12-19T10:54:05Z",
  "meldungen": [
+  {
+   "key": "979fbed36b5701:NVDA",
+   "ticker": "NVDA",
+   "titel": "Nvidia Aktie: Gremium verteidigt Huangs Comeback!",
+   "titel_original": "Nvidia Aktie: Gremium verteidigt Huangs Comeback!",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQnQyY09kTnhfSlJmWGFaN1BBamphTGlvWDVzTzZDV3E3NzJWUmw3VGZPcDBSaW5OREQwUWg3ckQ2amJ5WW1uZFlrd1VYSVd2NTNZTXo0UXc1VUJtbmVpakNFV2FETHdSeldNcGdfcXhNUTMybGFValJmZVp2WmV1bUx5Um5wbEY0Y1ZRcjR0dWlrSHI1NGNOVEFKZmtNY1Ra?oc=5",
+   "quelle": "Börse Express",
+   "zeit": "2026-12-19T10:34:09Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "jensen-huang"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Management",
+   "zusammenfassung": "Ein Gremium stellt sich offenbar hinter die Rückkehr von Jensen Huang in eine Führungsrolle bei Nvidia. Die Meldung ist knapp und nennt keine Details zum Hintergrund.",
+   "wirkung": "Die Nachricht betrifft die Führungsfrage bei Nvidia, dürfte den Kurs aber nur geringfügig bewegen, da Huang bereits als prägende Figur bekannt ist. Die Aussagekraft ist unklar, weil der Titel reißerisch formuliert ist und keine konkreten Fakten nennt.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T10:51:28Z",
+   "reaktion": {
+    "start": 141.22,
+    "seit": 0.0
+   }
+  },
   {
    "key": "af388e3e56c0a3:AAPL",
    "ticker": "AAPL",
@@ -195,6 +226,69 @@
    "gefunden": "2026-12-19T10:20:33Z",
    "reaktion": {
     "start": 141.22,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "f5e2176621b225:NVDA",
+   "ticker": "NVDA",
+   "titel": "Microsoft beschleunigt Post-Quantum-Sicherheit auf 2027",
+   "titel_original": "Microsoft Fast-Tracks Post-Quantum Security to 2027",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMzdqVTVWZF9vbHlSMGtjSENqaS1tVG5wSzBuR2tnckVERHlsaE5HVzZ1VWhzbGtaTTF1LVdqSVhuSWp0VzVUT0JmTHFreW1xZVRheVBKVGI4MjZRby1hX2tfRGN0d18zcl9TMXNvNy1CTG9SeFNUNnpTc1lmOWI1bTZfa0RlOGRw?oc=5",
+   "quelle": "Mena FN",
+   "zeit": "2026-12-19T09:59:51Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "langfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "Microsoft will seine Umstellung auf quantensichere Verschlüsselung früher abschließen, nämlich bis 2027. Das betrifft die IT-Sicherheitsarchitektur des Konzerns.",
+   "wirkung": "Für Nvidia hat die Meldung kaum direkte Auswirkungen, da es um Software- und Sicherheitsstandards bei Microsoft geht und nicht um Nachfrage nach GPUs. Ein indirekter Effekt auf die Investitionsbereitschaft von Microsoft in Rechenzentren ist möglich, aber nicht erkennbar.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T10:51:28Z",
+   "reaktion": {
+    "start": 141.22,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "f5e2176621b225:NBIS",
+   "ticker": "NBIS",
+   "titel": "Microsoft beschleunigt Post-Quanten-Sicherheit auf 2027",
+   "titel_original": "Microsoft Fast-Tracks Post-Quantum Security to 2027",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMzdqVTVWZF9vbHlSMGtjSENqaS1tVG5wSzBuR2tnckVERHlsaE5HVzZ1VWhzbGtaTTF1LVdqSVhuSWp0VzVUT0JmTHFreW1xZVRheVBKVGI4MjZRby1hX2tfRGN0d18zcl9TMXNvNy1CTG9SeFNUNnpTc1lmOWI1bTZfa0RlOGRw?oc=5",
+   "quelle": "Mena FN",
+   "zeit": "2026-12-19T09:59:51Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft",
+    "nebius-cloud"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "langfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "Microsoft hat laut Mena FN angekündigt, die Umstellung auf Post-Quanten-Verschlüsselung auf 2027 vorzuziehen. Der Text der Meldung ist sehr knapp, weitere Details fehlen.",
+   "wirkung": "Für Nebius ist die Nachricht kaum direkt relevant, da es um Sicherheitsstandards in Microsofts Software geht und nicht um Rechenzentrumskapazität oder Auftragsvolumen. Mittelbar könnte eine höhere Nachfrage nach Sicherheitsinfrastruktur in Cloud-Umgebungen entstehen, der Effekt auf den Kurs dürfte aber gering sein.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T10:51:33Z",
+   "reaktion": {
+    "start": 106.17,
     "seit": 0.0
    }
   },
@@ -1710,6 +1804,40 @@
     "start": 337.76,
     "seit": 0.0,
     "1h": null
+   }
+  },
+  {
+   "key": "761b3f679b6bf9:AAPL",
+   "ticker": "AAPL",
+   "titel": "Foxconn entlässt Mitarbeiter nach Diebstahl und Schmuggel von Nvidia-KI-Chips nach China",
+   "titel_original": "Foxconn Discharges Staff Following Theft and Smuggling of Nvidia AI Chips to China",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOQXg1Q2hfQnkzYjVjc2Zma3hfeEJyZUY1cTBzaGVGV1ZGUDYydkR0cDR0YVNSbjRBMUZfa3RUVnVMbElqZHJ0QkkzRjZncmVKU0ZsV0ptWjJkVllndG5DZERVN0Z3TklsYkhkQmlpOXFEdGFEOXBZdmVHZjJQQU5DTHFxalpwZ3ZOeV9EcUFhRTQtd1JoTWsxaC1WZ1llYlYtWmRoVlYxUUVNSUVXWnBUTDVOeUgweUJkOGJnb1BkS1ZON3pCWnNRcGFfWdIB0AFBVV95cUxNRGk4MkZXTmJ0a25QZVdnQUk2RU9UemZnTENQOEZLM3JObmpZLXl2Nlp1WWJYa3kwSFl1RW5JLVBBRDBlZWFhdEp1MFJlWTEtNFhyMHV6YklaNkJtTHZkMUVaTkNYSmxmNEw4TG5OUjRPWkxPLXp2X0FNZTNvcGJtVW5WUnV4X01FQU94aDgxUEpXMldrZFlLOXcyb19UN1lRUlEyT0NfZEpHOVdrYXd6YTRTZkM4VXFLS24xTDVWME5RcVN6dXFOWHZKYld4aGFZ?oc=5",
+   "quelle": "Lokmat Times",
+   "zeit": "2026-12-19T06:25:36Z",
+   "via": "foxconn",
+   "via_name": "Foxconn",
+   "knoten": [
+    "china",
+    "foxconn",
+    "iphone"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "Bei Foxconn wurden Mitarbeiter entlassen, weil sie Nvidia-KI-Chips gestohlen und nach China geschmuggelt haben sollen. Die Meldung betrifft vor allem Nvidia und die Exportkontrollen für KI-Hardware.",
+   "wirkung": "Für Apple ist der Vorfall vor allem ein Reputations- und Compliance-Thema bei seinem wichtigsten Montagepartner Foxconn. Direkte Produktionsausfälle bei iPhones sind nicht erkennbar. Ein verschärfter Blick der Behörden auf Foxconn-Standorte könnte Lieferketten dennoch kurzfristig belasten.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -0.5,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T10:51:23Z",
+   "reaktion": {
+    "start": 337.76,
+    "1h": null,
+    "seit": 0.0
    }
   },
   {
@@ -22930,7 +23058,8 @@
    "reaktion": {
     "start": 137.77,
     "1h": -1.28,
-    "seit": 2.5
+    "seit": 2.5,
+    "1d": null
    }
   },
   {
@@ -22962,7 +23091,8 @@
    "reaktion": {
     "start": 33.05,
     "seit": 11.1,
-    "1h": 2.21
+    "1h": 2.21,
+    "1d": null
    }
   },
   {
@@ -22995,7 +23125,8 @@
    "reaktion": {
     "start": 137.77,
     "seit": 2.5,
-    "1h": -1.28
+    "1h": -1.28,
+    "1d": null
    }
   },
   {
@@ -23028,7 +23159,8 @@
    "reaktion": {
     "start": 328.73,
     "seit": 2.75,
-    "1h": 0.32
+    "1h": 0.32,
+    "1d": null
    }
   },
   {
@@ -23060,7 +23192,8 @@
    "reaktion": {
     "start": 137.77,
     "seit": 2.5,
-    "1h": -1.28
+    "1h": -1.28,
+    "1d": null
    }
   },
   {
@@ -23093,7 +23226,8 @@
    "reaktion": {
     "start": 328.73,
     "seit": 2.75,
-    "1h": 0.32
+    "1h": 0.32,
+    "1d": null
    }
   },
   {
@@ -23127,7 +23261,8 @@
    "reaktion": {
     "start": 328.73,
     "seit": 2.75,
-    "1h": 0.32
+    "1h": 0.32,
+    "1d": null
    }
   },
   {
