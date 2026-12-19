@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-19T00:06:35Z",
+ "stand": "2026-12-19T00:21:31Z",
  "meldungen": [
   {
    "key": "536d307fce1143:RGTI",
@@ -348,7 +348,8 @@
    "gefunden": "2026-12-18T23:23:28Z",
    "reaktion": {
     "start": 337.76,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -749,6 +750,39 @@
     "start": 106.17,
     "seit": 0.0,
     "1h": null
+   }
+  },
+  {
+   "key": "bbeae364f10930:NVDA",
+   "ticker": "NVDA",
+   "titel": "Sollte man Samsung Electronics und SK Hynix jetzt kaufen? Welche Sektoren erzielten in früheren Marktcrashs 101% Renditen? [Wochenend-Geld]",
+   "titel_original": "Should You Buy Samsung Electronics and SK hynix Now? Which Sectors Averaged 101% Returns in Past Market Crashes? [Weekend Money]",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5PdmhYbDFINF9QVEd5aWxWazVPa2owM0pMd09CaUY4UGx5TFZmRm5vdEtLS3NRU19iUW5MZ1pfQk1PVGl5cXl6YXRZTmVrZGFTa3l4RzhkMWFLZFRha0NFbDNKeTI?oc=5",
+   "quelle": "아시아경제",
+   "zeit": "2026-12-18T22:25:00Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "samsung",
+    "sk-hynix"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Ein koreanischer Wochenendbeitrag erörtert Kaufkandidaten Samsung und SK Hynix und historische Sektorrenditen nach Marktcrashs. Es handelt sich um allgemeine Anlageberatung ohne neue Unternehmensdaten.",
+   "wirkung": "Für Nvidia ist die Meldung ohne direkte Wirkung. Die Erwähnung von SK Hynix als HBM-Zulieferer ist nur indirekt relevant, und die Aussagekraft als Stimmungsindikator ist gering.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T00:18:56Z",
+   "reaktion": {
+    "start": 141.22,
+    "1h": null,
+    "seit": 0.0
    }
   },
   {
@@ -2529,6 +2563,40 @@
    }
   },
   {
+   "key": "ce45cf76cbc1ad:IONQ",
+   "ticker": "IONQ",
+   "titel": "IonQ unterzeichnet Vereinbarung mit BridgeStateU zur Einführung quantensicherer Kommunikation, Aktie steigt um 9,8 %",
+   "titel_original": "IonQ signs agreement with BridgeStateU to deploy quantum-safe communications as stock rises 9.8%",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOejFMLUNONHhyVmlGcmpxNGxRN21DVUF0c3JYbXQzcDJwT25wWEt5T2FtdnROeW50WFUxQTNnSVlmRWR3MGp4N28tVE9IUTZ2eHZmOFo1bklGUnJpR2gyaXFwdUptLUJCLU55ck5CS1ZjMmpnV3VqVURfMmxVWjdCcEJBMWo5Z29WUVFjRlFCQjg?oc=5",
+   "quelle": "Traders Union",
+   "zeit": "2026-12-18T20:25:40Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "ionq-netz",
+    "pqc",
+    "quanten-thema"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Auftrag",
+   "zusammenfassung": "IonQ hat eine Vereinbarung mit der BridgeStateU geschlossen, um quantensichere Kommunikationslösungen bereitzustellen. Die Aktie stieg daraufhin um 9,8 %.",
+   "wirkung": "Der Auftrag stützt die Narrative rund um Quanten-Netzwerke und quantensichere Verschlüsselung und dürfte kurzfristig für Kursfantasie sorgen. Da der Kursanstieg bereits eingetreten ist, dürfte ein Teil der Nachricht eingepreist sein; die finanzielle Größe der Vereinbarung ist nicht bekannt.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -2.0,
+    3.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T00:19:05Z",
+   "reaktion": {
+    "start": 36.4109,
+    "1h": null,
+    "seit": 0.85
+   }
+  },
+  {
    "key": "479f69118cf008:IONQ",
    "ticker": "IONQ",
    "titel": "IonQ Aktienanalyse: Quanten-Rally, Umsatz +336 Prozent, Kurs halbiert seit Mai – wie viel Zukunft steckt in der IonQ Aktie?",
@@ -3528,6 +3596,106 @@
    }
   },
   {
+   "key": "d58b09a135d714:IONQ",
+   "ticker": "IONQ",
+   "titel": "Cyberangriffe: IBM meldet 56 % Anstieg im Zusammenhang mit KI",
+   "titel_original": "Cyberattacks: IBM Reports 56% Increase Linked to AI",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQT05XaEpMVGlHcm5pSjZSYVFuQkRpNVJuYmE4OXhBS21QVl80Vm9XRG53bmt3eHFzdUpCYVcwMlE1Y3JueUdCa19sS0ZUeDFyNjZTUlVCRU1TS1RDcWFodDlXMEVUS2g3SGNXZmo1a3E3eC00bUw1cnRRQktqY3I3Q2JEbnc2YUx4dldMY0oteFd4Zw?oc=5",
+   "quelle": "Brief IA",
+   "zeit": "2026-12-18T19:19:19Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm",
+    "pqc"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Konkurrenz",
+   "zusammenfassung": "IBM berichtet über einen Anstieg der Cyberangriffe um 56 %, der mit KI in Verbindung gebracht wird. Die Meldung betrifft IBM als Konkurrenten im Quantencomputing.",
+   "wirkung": "Für IonQ hat die Meldung nur indirekten Bezug, da sie das Thema Cybersicherheit und damit den Bedarf an Post-Quanten-Verschlüsselung allgemein unterstreicht. Eine direkte Kursauswirkung auf IonQ ist unwahrscheinlich.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T00:19:05Z",
+   "reaktion": {
+    "start": 36.3601,
+    "1h": 0.18,
+    "seit": 0.99
+   }
+  },
+  {
+   "key": "d58b09a135d714:QBTS",
+   "ticker": "QBTS",
+   "titel": "Cyberangriffe: IBM meldet 56 % Anstieg, verknüpft mit KI",
+   "titel_original": "Cyberattacks: IBM Reports 56% Increase Linked to AI",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQT05XaEpMVGlHcm5pSjZSYVFuQkRpNVJuYmE4OXhBS21QVl80Vm9XRG53bmt3eHFzdUpCYVcwMlE1Y3JueUdCa19sS0ZUeDFyNjZTUlVCRU1TS1RDcWFodDlXMEVUS2g3SGNXZmo1a3E3eC00bUw1cnRRQktqY3I3Q2JEbnc2YUx4dldMY0oteFd4Zw?oc=5",
+   "quelle": "Brief IA",
+   "zeit": "2026-12-18T19:19:19Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm",
+    "pqc"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Konkurrenz",
+   "zusammenfassung": "IBM berichtet über einen Anstieg der Cyberangriffe um 56 %, der mit KI in Verbindung gebracht wird. Der Text der Meldung ist nur sehr knapp angegeben.",
+   "wirkung": "Für D-Wave ist die Meldung nur indirekt relevant, da IBM als Konkurrent im Quantencomputing gilt, der Bericht sich aber auf Cybersicherheit bezieht. Ein direkter Kurseinfluss ist unwahrscheinlich; eventuell verstärkt die Debatte um Verschlüsselungsrisiken das Thema Post-Quanten-Kryptografie leicht.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T00:19:06Z",
+   "reaktion": {
+    "start": 10.175,
+    "1h": 0.64,
+    "seit": 2.41
+   }
+  },
+  {
+   "key": "d58b09a135d714:RGTI",
+   "ticker": "RGTI",
+   "titel": "Cyberangriffe: IBM meldet 56 % Anstieg, verknüpft mit KI",
+   "titel_original": "Cyberattacks: IBM Reports 56% Increase Linked to AI",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQT05XaEpMVGlHcm5pSjZSYVFuQkRpNVJuYmE4OXhBS21QVl80Vm9XRG53bmt3eHFzdUpCYVcwMlE1Y3JueUdCa19sS0ZUeDFyNjZTUlVCRU1TS1RDcWFodDlXMEVUS2g3SGNXZmo1a3E3eC00bUw1cnRRQktqY3I3Q2JEbnc2YUx4dldMY0oteFd4Zw?oc=5",
+   "quelle": "Brief IA",
+   "zeit": "2026-12-18T19:19:19Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm",
+    "pqc",
+    "quanten-thema"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Konkurrenz",
+   "zusammenfassung": "IBM berichtet von einem Anstieg der Cyberangriffe um 56 %, den das Unternehmen mit KI in Verbindung bringt. Der Text der Meldung ist nur ein kurzer Hinweis, Details fehlen.",
+   "wirkung": "IBM ist Konkurrent im Quantencomputing, die Meldung betrifft jedoch vor allem das Cybersecurity-Geschäft und hat kaum direkten Bezug zu Rigetti. Mögliche indirekte Wirkung: Ein stärkeres Bewusstsein für Sicherheitsrisiken könnte das Thema Post-Quanten-Kryptografie befeuern, was den Quanten-Hype leicht stützen könnte. Die Auswirkung auf den Rigetti-Kurs dürfte gering und unsicher sein.",
+   "sicherheit": 0.4,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T00:19:09Z",
+   "reaktion": {
+    "start": 12.825,
+    "1h": 0.97,
+    "seit": 3.0
+   }
+  },
+  {
    "key": "d906aee79d49cc:NBIS",
    "ticker": "NBIS",
    "titel": "CoreWeave legte 6 % zu und gewann in einer Woche 25 %; App...",
@@ -3756,6 +3924,40 @@
     "start": 138.78,
     "seit": 1.76,
     "1h": 0.99
+   }
+  },
+  {
+   "key": "d7c96ba3e0a032:NBIS",
+   "ticker": "NBIS",
+   "titel": "CoreWeave (CRWV) sichert sich 4,3 Milliarden Dollar Kredit mit Investment-Grade-Rating",
+   "titel_original": "CoreWeave (CRWV) Secures $4.3 Billion Investment Grade Loan",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOREYzUFpJZldRYVVHd0g4MWdxVHl6S3hYUzhOREJfMkJleEMyeWUtdFd1aU5zaTBuRGNtQ0dzWVFpM1ZSY0d5RVkzclVOS3NIWHM3blNOelMzaFhjTXBJSlZhdzFkUHlNTUMyNm5qTGtab1BRNjF2UEY5UmhibGxrMWRGLUtvZXpmUU0wMDFRdldXWkxk?oc=5",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-18T19:10:13Z",
+   "via": "coreweave",
+   "via_name": "CoreWeave",
+   "knoten": [
+    "coreweave",
+    "finanzierung",
+    "ki-boom"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Finanzierung",
+   "zusammenfassung": "CoreWeave, der größte direkte Konkurrent von Nebius, hat einen Kredit über 4,3 Milliarden Dollar mit Investment-Grade-Einstufung erhalten. Das zeigt, dass Kreditgeber GPU-Cloud-Anbieter zunehmend als finanzierbar einstufen.",
+   "wirkung": "Ein günstigerer Zugang zu Fremdkapital beim Konkurrenten kann den Sektor insgesamt stützen und die Erwartung an Finanzierungsmöglichkeiten für Nebius erhöhen. Gleichzeitig verschärft sich der Wettbewerb um Kunden und GPU-Kapazitäten, was den Effekt begrenzt.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T00:19:01Z",
+   "reaktion": {
+    "start": 105.24,
+    "1h": 0.75,
+    "seit": 0.88
    }
   },
   {
@@ -25638,7 +25840,8 @@
    "reaktion": {
     "start": 137.77,
     "seit": 2.5,
-    "1h": -1.28
+    "1h": -1.28,
+    "1d": null
    }
   },
   {
@@ -25672,7 +25875,8 @@
    "reaktion": {
     "start": 137.77,
     "seit": 2.5,
-    "1h": -1.28
+    "1h": -1.28,
+    "1d": null
    }
   },
   {
@@ -25705,7 +25909,8 @@
    "reaktion": {
     "start": 328.73,
     "seit": 2.75,
-    "1h": 0.32
+    "1h": 0.32,
+    "1d": null
    }
   },
   {
@@ -55570,6 +55775,41 @@
    }
   },
   {
+   "key": "0ab5cb2859a62a:NVDA",
+   "ticker": "NVDA",
+   "titel": "Unterschiedliche KI-Dienste brauchen unterschiedliche „optimale Speicher“: SK Hynix stellt auf der IEDM 2026 die nächste HBM-STCO-Plattform vor",
+   "titel_original": "Different AI services require different ‘optimal memory’ solutions: SK hynix unveils next-generation HBM STCO platform linking devices to AI systems at IEDM 2026",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vRmg2WUdBV3ZscmJubFZKbnFCdDZ6NTIyR3NnLWYyQjZNT2pMclVUQWVTMVlSM2lVZTQzWFl2TEszX3lhdjFiLWE1Y1VRVHlDaEtveEc3QzBaaGZnV1E0?oc=5",
+   "quelle": "SK hynix",
+   "zeit": "2026-12-17T08:01:29Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "ki-boom",
+    "nvidia-datacenter",
+    "sk-hynix"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "SK Hynix hat auf der IEDM 2026 eine neue HBM-Plattform vorgestellt, die Speicher und Geräte gezielter an KI-Systeme anbinden soll. Es handelt sich um eine technische Ankündigung ohne Liefervolumen.",
+   "wirkung": "Für Nvidia kann eine leistungsfähigere HBM-Generation mittelfristig die Verfügbarkeit und Leistung künftiger GPUs unterstützen. Konkrete Auswirkungen auf Nvidias Kurs sind aber nicht absehbar, da es um eine Vorstellung und keine Serienlieferung geht.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T00:18:56Z",
+   "reaktion": {
+    "start": 123.06,
+    "1h": 8.98,
+    "1d": 10.79,
+    "seit": 14.76
+   }
+  },
+  {
    "key": "88d8ca0b296646:NBIS",
    "ticker": "NBIS",
    "titel": "Microsoft und Meta steigen, $80 Mio. Optionswetten signalisieren weiteres Aufwärtspotenzial",
@@ -59177,6 +59417,42 @@
     "1h": -0.01,
     "seit": 3.45,
     "1d": 1.01
+   }
+  },
+  {
+   "key": "8aebaa7dc47f8b:AAPL",
+   "ticker": "AAPL",
+   "titel": "TSMC investiert 22,6 Milliarden US-Dollar in neues Chipwerk in Texas",
+   "titel_original": "Taiwanese chipmaker TSMC to invest $22.6 billion in new US chip plant in Texas | World News",
+   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNY2JBT2dTbjUzeTBoYjNHeEh6c0Q5UDRWWlRNckg5dU00dmVoczJNa2w2Xy1PYWNtVWh5MzFYVVRTOUlhdm9WV0xUR0pBcWRWUTZMZHZNcE5SaU0wRjJiOHR1Y25SMktwanRnQzloVG9wTFVBSThfeGo4bkplMlJjOGw3eWVZR25vU21tLTBGdjUzZlRtNF9nWUpsdklSY2lGQTVfYTA2c3d4Ynk5VFg0Z2xNREtTa0Itb3ZVSk9ieGRLVVdlOTEyMXRxYzhSdEQyY1l2TXlkT0lyVGRxMXd1cW5aMHdCSzRhN25qb3BNVS1FRFRaeGczcmxVNjEyR2tt0gGGAkFVX3lxTE5Fdm9icmRXTUhpX3pISWhmY1hBV0Y4U1ZNLUZQZERtdXFtQjB3aTFYUjQtRnhCblEtQXhzOTVoNGNENmg3eEZvTVpxUVRYRnY1aTB1NWNRLTl5MS1obXZnUDQ5TEpTbEx3YUVqRVpWY0ZzdkpBZ1ZCSWJNVXFqaElna2V2TkNkVmJUbWNOYXJGT29QSzNpd0oyUnYwUDRHcWJmQ25xZmU3M0Rqc1NtdXVkYkRScXNlelQ1V29adlJMRTNUdm5GeHc4TzBnTEtfSmFUZDB6dWV6VVRSSnVQUVZRUThPaFgtQWptN0lTOEU3a2thUVRFREtQaW5YQXhIaWZaNFEwMWc?oc=5",
+   "quelle": "Hindustan Times",
+   "zeit": "2026-12-17T01:49:08Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "apple-intelligence",
+    "iphone",
+    "mac",
+    "tsmc"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "langfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "Der taiwanesische Chipfertiger TSMC plant eine Investition von 22,6 Milliarden US-Dollar in ein neues Halbleiterwerk in Texas. Die Meldung betrifft einen zentralen Zulieferer, der alle A- und M-Chips von Apple fertigt.",
+   "wirkung": "Ein größerer US-Standort von TSMC kann die Abhängigkeit von Taiwan verringern und die Lieferkette für Apple robuster machen, was langfristig als leicht positiv gilt. Kurzfristig ist kein direkter Effekt auf Apples Zahlen zu erwarten, da das Werk erst in einigen Jahren Chips liefern dürfte. Unsicher bleibt, wie sich Kosten und Produktionsrampe auswirken.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T00:18:45Z",
+   "reaktion": {
+    "start": 326.49,
+    "1h": -0.01,
+    "1d": 0.26,
+    "seit": 3.45
    }
   },
   {
