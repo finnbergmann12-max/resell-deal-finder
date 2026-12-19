@@ -1,6 +1,41 @@
 {
- "stand": "2026-12-19T21:39:46Z",
+ "stand": "2026-12-19T21:55:06Z",
  "meldungen": [
+  {
+   "key": "9c831f9ca54109:NVDA",
+   "ticker": "NVDA",
+   "titel": "Samsung und SK Hynix mit Rekordergebnissen, setzen auf HBM4, Nicht-Speicher und Infrastruktur",
+   "titel_original": "Samsung, SK Hynix Post Record Results, Bet on HBM4, Non-Memory, Infrastructure in Three-Pronged Strategy",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9fZHpnS3hweW9BNjlsb25IRk90eUY4M2ljN0xqbmNTZ0Jhdk1aWlluUXpXcHNvWm5odWZCeVlQd1o5VzdIeXhLQnBkUkptUW93NWRTbG1uaC1uaXNqclprWVBLbTNDWi10ZEl4bnc4cm9LamFiQlE?oc=5",
+   "quelle": "BigGo Finance",
+   "zeit": "2026-12-19T21:35:00Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "ki-boom",
+    "micron",
+    "nvidia-datacenter",
+    "samsung",
+    "sk-hynix"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Zulieferer",
+   "zusammenfassung": "SK Hynix und Samsung melden Rekordergebnisse und setzen auf den nächsten HBM4-Speicherstandard. Der HBM-Speicher ist ein wichtiger Bestandteil der Nvidia-Rechenzentrums-GPUs.",
+   "wirkung": "Starke Zahlen bei SK Hynix deuten auf anhaltend hohe Nachfrage nach KI-Speicher hin, was Nvidias Lieferkette stabilisiert und positiv für die Nachfrage nach den GPUs sein kann. Gleichzeitig steigen die Abhängigkeiten und Preisrisiken bei den Zulieferern, weshalb der Effekt auf den Kurs begrenzt bleibt.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T21:52:35Z",
+   "reaktion": {
+    "start": 141.22,
+    "seit": 0.0
+   }
+  },
   {
    "key": "75d5ece9cbbe2a:NVDA",
    "ticker": "NVDA",
@@ -130,7 +165,8 @@
    "gefunden": "2026-12-19T21:07:31Z",
    "reaktion": {
     "start": 106.17,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -163,7 +199,8 @@
    "gefunden": "2026-12-19T20:52:20Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -1740,6 +1777,40 @@
     "start": 106.17,
     "seit": 0.0,
     "1h": null
+   }
+  },
+  {
+   "key": "458d080d20000f:NVDA",
+   "ticker": "NVDA",
+   "titel": "Nvidia-Investitionsrendite bis 2027: Kann der KI-Gigant unter Jensen Huang noch liefern?",
+   "titel_original": "Nvidia investment returns by 2027: Can Jensen Huang-led AI behemoth still deliver?",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQa215aThDYjVLNDZsTW1zTUxTeWxlb0R1X1Rka2c1Zmsxd2dUclphNXFyOHkyaUt2RjdiMERwcjlWOHRlLXFtQVFwc3d3ZzVTV01mRWU3dS01Q1VBWlB4WEpFVFVCbmxqc1d2SkJyTEkycFBkb2p6akFPZ0ktVW9NdFhQWFM5VnlYWHhqQ2VFOEE5ODRKbVR0VzlFcEtGbnhzaFd3dG04TzJLaFVZTUdtcnRFVEtBbGJMczhFZ3M3Njlqc0IxY2toaDhoeTRiV25COXVNTE11a1NrMW95a0Z0MGdzd9IB6AFBVV95cUxQT1lWR01RbG1rT0VIV3FncU9jVEEtV1J1TlAwZWd4SnJMRnhJaFE0eFdFZl81Z0xYNlBkbU95RXlQRlBGY3ZGZGJETHBYcTRJUTdFUTNQa3A0Qmc5MnRZOWNWNU9FODY5d28ybkdGTjJvZGcweEUzR3phZWx2b1VRejhSTjhqNnZ0aGw4eWk1TjVuLU9MUzdIRmRZMnJ3QUl4aDYxODlLZXVjNlk0Qk9XeEdYT2gyMlBuZW9ST2RJbkRiWXFEdTdDZFd6R19tWE9DZTdIUWJQY3lyRnAzUlBBYkpoU251TzBT?oc=5",
+   "quelle": "The Economic Times",
+   "zeit": "2026-12-19T16:29:55Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "jensen-huang",
+    "ki-boom",
+    "nvidia-datacenter"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Ein Artikel bewertet, ob Nvidia unter Führung von Jensen Huang bis 2027 weiterhin hohe Renditen für Investoren liefern kann. Es handelt sich um eine Analyse ohne neue Unternehmensdaten.",
+   "wirkung": "Der Artikel ist eine Einschätzung und enthält keine neuen Fakten. Der Kurs hängt stark davon ab, ob die KI-Investitionen der Kunden weiter steigen, was hier nicht entschieden wird. Die Wirkung dürfte gering sein.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -1.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T21:52:35Z",
+   "reaktion": {
+    "start": 141.22,
+    "1h": null,
+    "seit": 0.0
    }
   },
   {
@@ -11660,7 +11731,8 @@
    "reaktion": {
     "start": 106.17,
     "1h": null,
-    "seit": 0.0
+    "seit": 0.0,
+    "1d": null
    }
   },
   {
@@ -11693,7 +11765,8 @@
    "reaktion": {
     "start": 141.22,
     "1h": null,
-    "seit": 0.0
+    "seit": 0.0,
+    "1d": null
    }
   },
   {
@@ -11727,7 +11800,8 @@
    "reaktion": {
     "start": 141.22,
     "1h": null,
-    "seit": 0.0
+    "seit": 0.0,
+    "1d": null
    }
   },
   {
@@ -11761,7 +11835,8 @@
    "reaktion": {
     "start": 141.22,
     "seit": 0.0,
-    "1h": null
+    "1h": null,
+    "1d": null
    }
   },
   {
@@ -11793,7 +11868,8 @@
    "reaktion": {
     "start": 141.22,
     "seit": 0.0,
-    "1h": null
+    "1h": null,
+    "1d": null
    }
   },
   {
@@ -11826,7 +11902,8 @@
    "reaktion": {
     "start": 106.17,
     "seit": 0.0,
-    "1h": null
+    "1h": null,
+    "1d": null
    }
   },
   {
@@ -11858,7 +11935,8 @@
    "reaktion": {
     "start": 141.22,
     "seit": 0.0,
-    "1h": null
+    "1h": null,
+    "1d": null
    }
   },
   {
@@ -11891,7 +11969,8 @@
    "reaktion": {
     "start": 141.22,
     "seit": 0.0,
-    "1h": null
+    "1h": null,
+    "1d": null
    }
   },
   {
@@ -11923,7 +12002,8 @@
    "reaktion": {
     "start": 337.76,
     "seit": 0.0,
-    "1h": null
+    "1h": null,
+    "1d": null
    }
   },
   {
@@ -11957,7 +12037,8 @@
    "reaktion": {
     "start": 141.22,
     "seit": 0.0,
-    "1h": null
+    "1h": null,
+    "1d": null
    }
   },
   {
@@ -35807,6 +35888,40 @@
    }
   },
   {
+   "key": "c64baa542530d1:NVDA",
+   "ticker": "NVDA",
+   "titel": "Warum steigt der Markt? Nvidia legte am Donnerstag fast 12 Prozent zu, der S&P 500 schloss 3,2 Prozent höher",
+   "titel_original": "Why is the market up? Nvidia jumped nearly 12% Thursday and the S&P 500 closed up 3.2%",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcG1fOE5TQ0ZoWXVya204YVJnR3hEY0ZueVVjVkY4NlFwYUMtZkViWktGdFlIUXNjWHRYdGxieWZxNGdCbFcwZm1YY0duZHk2cmRpQVJvN3NkdkpoNmZQNUtweVlYNFAzZFNOTnJkRXhCRkFzbDJZcDN2M25rMk82R0g0aWlqOG1RbW5rMDAyeHNkeElrWHJTdGJ5UEw0UFVBR1JtZTJQckFySk9zc2JVVmpkbEhQSVE?oc=5",
+   "quelle": "Nacionale",
+   "zeit": "2026-12-18T04:51:56Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "ki-boom",
+    "nvidia-datacenter"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Nvidia-Aktie stieg am Donnerstag um fast 12 Prozent, der S&P 500 legte ebenfalls kräftig zu. Der Artikel fragt nach den Gründen der breiten Marktbewegung.",
+   "wirkung": "Ein so starker Tagesanstieg zeigt hohe Sensitivität und Erwartungshaltung am Markt. Nach einem solchen Sprung ist oft ein Teil der Nachricht bereits eingepreist, weshalb in den Folgetagen Gewinnmitnahmen wahrscheinlich sind. Die genauen Auslöser sind dem Auszug nicht zu entnehmen.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -4.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T21:52:35Z",
+   "reaktion": {
+    "start": 137.949,
+    "1h": -1.17,
+    "1d": null,
+    "seit": 2.37
+   }
+  },
+  {
    "key": "e3f0809e12fa87:QBTS",
    "ticker": "QBTS",
    "titel": "Kann KI neue Naturgesetze der Physik entdecken?",
@@ -37425,6 +37540,41 @@
     "seit": 2.5,
     "1h": -1.28,
     "1d": null
+   }
+  },
+  {
+   "key": "8d523f2dd5922f:NBIS",
+   "ticker": "NBIS",
+   "titel": "CoreWeave CRWV, NBIS, SNDK Aktien setzen Erholung fort, während der Speichermarkt auf 2 Billionen $ zusteuert",
+   "titel_original": "CoreWeave CRWV, NBIS, SNDK Stock Continue Recovery as Memory Market Aims $2 Trillion",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWmxodDNSZUFHTFl6SE0tR0dDMzlHTDdBb1RtRzU1RUlvOEVQbWp6VnhMUU1vcXk2cDJPeVJkLUlYbUMtN1VUWUdWeDZ5SVNTZDA5OWY0Y0JkbzU0VjVqN2ZJeEZtN3NFcnRWOUh5Y0dpMWJlMlNQTW4tUjBWN3JHc09HSUViZ3ZWZktPTlpWbEt2T0x6V3ZHWGlSZFFVMnFqV21KZUdycGFlQUhJMU9TcGN3VmhFRm9TOGo0QTUxOXRpZw?oc=5",
+   "quelle": "FXLeaders",
+   "zeit": "2026-12-18T03:26:59Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "coreweave",
+    "ki-boom",
+    "nebius-cloud"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Die Aktien von CoreWeave, Nebius und SanDisk setzen ihre Erholung fort. Gleichzeitig wird ein Wachstum des Speichermarkts auf 2 Billionen Dollar als Hintergrund genannt.",
+   "wirkung": "Die Sektorstimmung für KI-Infrastrukturwerte hellt sich auf, was Nebius kurzfristig positiv beeinflussen kann. Da die Meldung eher Marktstimmung als konkrete Unternehmensdaten beschreibt, ist der Effekt unsicher und kann schnell wieder drehen.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    2.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T21:52:41Z",
+   "reaktion": {
+    "start": 102.3,
+    "1h": 3.84,
+    "1d": null,
+    "seit": 3.78
    }
   },
   {
