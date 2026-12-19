@@ -1,6 +1,297 @@
 {
- "stand": "2026-12-19T16:39:13Z",
+ "stand": "2026-12-19T17:09:42Z",
  "meldungen": [
+  {
+   "key": "e0bea0e04abce9:NVDA",
+   "ticker": "NVDA",
+   "titel": "Nvidia Aktie: Anthropic verhandelt um Milliarden!",
+   "titel_original": "Nvidia Aktie: Anthropic verhandelt um Milliarden!",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQUFqc1BZUFVqdzJDbGFJVF93a2lycDJiY05CajdHM05SZDZvVVprNU9zczZVR2FmR0NNeGs5TDJMVTREcTlJSEVvZnBpQWxsVXJVMU4tVWhoUGp6NzBLa0tiWm5ST1pEYmhZc0VkWlU2NUp4anZVQWZUdDFVZUE2RE1MT2ZVZkRt?oc=5",
+   "quelle": "Finanztrends",
+   "zeit": "2026-12-19T17:03:51Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "ki-boom",
+    "nvidia-datacenter"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 3,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Auftrag",
+   "zusammenfassung": "Laut Meldung verhandelt das KI-Unternehmen Anthropic über Milliardenbeträge, vermutlich für Rechenkapazitäten mit Nvidia-Hardware. Details und Bestätigung fehlen jedoch.",
+   "wirkung": "Ein großer Auftrag von einem KI-Unternehmen würde die Erwartungen an die Nachfrage nach Rechenzentrum-GPUs stützen. Da der Titel reißerisch ist und keine offizielle Bestätigung vorliegt, ist die Aussagekraft begrenzt.",
+   "sicherheit": 0.4,
+   "erwartung": [
+    0.0,
+    2.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T17:07:12Z",
+   "reaktion": {
+    "start": 141.22,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "8c328113818ba0:AAPL",
+   "ticker": "AAPL",
+   "titel": "Apple KI-Investitionen: 9,04 Mrd. $ vs. Microsoft 116 Mrd. $, Aktie +24,6 %",
+   "titel_original": "Apple AI Capex: $9.04B vs Microsoft $116B, Stock +24.6%",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTlNjam9QVDBqVkw5dkpzcTQ5YXdYbGF2NDAwb1lnNENRQ3haWkNNV3JZdjdiUGx1S0VRT19YOTBrTXlwVEFKOTJnVlhoYXpaY0VQNml6eHYtWWJISHFJZXJGMjJfVlROZnFVSmRUanFJejhqcG9hRmZvWVF5RElhZGtMdHU1dWhwaEI3bHEwU2dhXzVINkZHdUNyTU5aV2E1TS1r?oc=5",
+   "quelle": "shattered.io",
+   "zeit": "2026-12-19T17:03:30Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "apple-intelligence",
+    "apple-services"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Gegenübergestellt werden Apples KI-Investitionen mit denen von Microsoft; zusätzlich wird ein Kursanstieg der Apple-Aktie von 24,6 % genannt. Die Quelle ist eine wenig bekannte Seite ohne klare Detailangaben.",
+   "wirkung": "Ein starker Kursanstieg kann auf Optimismus rund um Apple Intelligence hindeuten, der Vergleich mit Microsoft ist aber unvollständig und die Zahlen sind nicht eingeordnet. Die Meldung ist daher mit Vorsicht zu lesen und die Kursangabe sollte überprüft werden.",
+   "sicherheit": 0.4,
+   "erwartung": [
+    -1.0,
+    2.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T17:07:03Z",
+   "reaktion": {
+    "start": 337.76,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "8c328113818ba0:NVDA",
+   "ticker": "NVDA",
+   "titel": "Apple KI-Investitionen: 9,04 Mrd. $ vs. Microsoft 116 Mrd. $, Aktie +24,6%",
+   "titel_original": "Apple AI Capex: $9.04B vs Microsoft $116B, Stock +24.6%",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTlNjam9QVDBqVkw5dkpzcTQ5YXdYbGF2NDAwb1lnNENRQ3haWkNNV3JZdjdiUGx1S0VRT19YOTBrTXlwVEFKOTJnVlhoYXpaY0VQNml6eHYtWWJISHFJZXJGMjJfVlROZnFVSmRUanFJejhqcG9hRmZvWVF5RElhZGtMdHU1dWhwaEI3bHEwU2dhXzVINkZHdUNyTU5aV2E1TS1r?oc=5",
+   "quelle": "shattered.io",
+   "zeit": "2026-12-19T17:03:30Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "ki-boom",
+    "microsoft"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Kunden",
+   "zusammenfassung": "Die Meldung vergleicht die KI-Investitionen von Apple und Microsoft und nennt einen starken Kursanstieg der Apple-Aktie. Nvidia wird nicht direkt genannt.",
+   "wirkung": "Microsofts sehr hohe KI-Investitionen von rund 116 Mrd. $ deuten auf starke Nachfrage nach GPUs hin, was positiv für Nvidia ist. Die Meldung selbst ist jedoch eher Rauschen und die Angaben sind wenig belastbar.",
+   "sicherheit": 0.4,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T17:07:12Z",
+   "reaktion": {
+    "start": 141.22,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "e09d46ac80f870:AAPL",
+   "ticker": "AAPL",
+   "titel": "TSMC investiert erneut massiv in den USA: 22,6 Mrd. $",
+   "titel_original": "TSMC makes another massive US investment with $22.6 billion move",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcy00N0x4Y1ZDMkN0dDR4MmN3dFdHQl84aUt6OHg1RnBFYXdWSkh3UUd1VTd0b1JyS3FNVlBfY0g5RV9rd0dhNWdTdnAwRWRqWmxYcU1OZk80YlZUcy01NG1WNllNeW5QRm8xTlpEeldPSUxYNUgtdHhlLWZhVmlBYXlxOWxSaFVaQUE?oc=5",
+   "quelle": "TheStreet",
+   "zeit": "2026-12-19T16:47:00Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "tsmc",
+    "zoelle"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "TSMC kündigt eine weitere große Investition von 22,6 Mrd. $ in den USA an. Die Meldung betrifft den Hauptfertiger der Apple-Chips.",
+   "wirkung": "Ein größerer US-Fertigungsstandort kann die Lieferkette für Apple robuster machen und Risiken durch Zölle oder geopolitische Spannungen mindern. Der Effekt auf den Kurs dürfte gering und erst langfristig spürbar sein.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T17:07:03Z",
+   "reaktion": {
+    "start": 337.76,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "e09d46ac80f870:NVDA",
+   "ticker": "NVDA",
+   "titel": "TSMC investiert erneut massiv in den USA mit 22,6 Mrd. $",
+   "titel_original": "TSMC makes another massive US investment with $22.6 billion move",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcy00N0x4Y1ZDMkN0dDR4MmN3dFdHQl84aUt6OHg1RnBFYXdWSkh3UUd1VTd0b1JyS3FNVlBfY0g5RV9rd0dhNWdTdnAwRWRqWmxYcU1OZk80YlZUcy01NG1WNllNeW5QRm8xTlpEeldPSUxYNUgtdHhlLWZhVmlBYXlxOWxSaFVaQUE?oc=5",
+   "quelle": "TheStreet",
+   "zeit": "2026-12-19T16:47:00Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "exportverbot",
+    "nvidia-datacenter",
+    "tsmc"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "langfristig",
+   "kategorie": "Zulieferer",
+   "zusammenfassung": "TSMC kündigt eine weitere Investition von 22,6 Mrd. $ in US-Werke an. Dies betrifft die Fertigungskapazität des Hauptzulieferers von Nvidia.",
+   "wirkung": "Mehr US-Fertigungskapazität bei TSMC kann die Lieferabhängigkeit von Nvidia und das Risiko durch Exportregeln mittelfristig verringern. Kurzfristig dürfte der Effekt auf den Nvidia-Kurs gering sein.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T17:07:12Z",
+   "reaktion": {
+    "start": 141.22,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "b36d628a97d39a:AAPL",
+   "ticker": "AAPL",
+   "titel": "Apples Woche: 2-Dollar-Patent-Tab, 8,5 Mrd. $ Speicherverträge und Supreme-Court-Erfolg",
+   "titel_original": "Apple's Week: A $2 Patent Tab, $8.5 Billion in Memory Deals, and a Supreme Court Pass",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPcmwxeFM1UWJvanVIeDd6bGpEbHdKaFljdHBsRG45ZzhrYUJsQmFZMjk3MmxUeWRkdWNFaFdPSHZDQjl4NlFuYW9UcHROcnNfbmxiUGx4ZWE4Z2lpUmt2SFhDSXR2SXRNZEIzNXRqRGRtSTRWd3hERWFJZHV3d0tqSnlSd012aVdkeHk0WGtFd2hvMkdwcV9kejEzaEJGUVd5NFJKM01tSmM4ckk1cWVoQ0tHdjJ3T3VCSFpab25NMklJbDZSVVdLZS1tWXo4bjJ2cUQxaXRuVkxJcVZiRTQ3N0ZCeW92bms?oc=5",
+   "quelle": "AD HOC NEWS",
+   "zeit": "2026-12-19T16:43:55Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "apple-services",
+    "iphone",
+    "mac"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Recht",
+   "zusammenfassung": "Ein Wochenrückblick nennt einen Patentstreit, Speicherlieferverträge im Umfang von 8,5 Mrd. $ und einen Erfolg vor dem Supreme Court. Die Themen sind gemischt und teils unklar formuliert.",
+   "wirkung": "Gesicherte Speicherverträge können die Versorgung und Margen stabilisieren, ein gewonnener Rechtsstreit verringert Unsicherheit. Die Auswirkungen sind jedoch begrenzt und die Details bleiben unscharf.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T17:07:03Z",
+   "reaktion": {
+    "start": 337.76,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "c7ff52634a0d94:NVDA",
+   "ticker": "NVDA",
+   "titel": "Nvidia-Aktie: Hier bahnt sich eine positive Sensation an!",
+   "titel_original": "Nvidia-Aktie: Hier bahnt sich eine positive Sensation an!",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQY0JkWEJQWWN1aFdhN2hNajJtd3dlTlQzWWJKX3cxMGJTLXAwUDlwUTR4RmNFYVBUYUdFUDFfdmJrUGh6ajBTRjItUVdRb2oxQXk4QmxpVUJ4R1NPdnFCQjJURmdMMGdtd2N4VE1mZGdiN2FHN2JJNk9CNG51Z2ZzVkRrNmllRDN3cGd3TS1uNE1fc1ZkeXAweVptTVpqUjh3dmZpSjJCTmVyMWs?oc=5",
+   "quelle": "Börse Express",
+   "zeit": "2026-12-19T16:41:18Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "nvidia-datacenter"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Ein Börsenportal kündigt eine angeblich positive Entwicklung bei Nvidia an, ohne konkrete Fakten zu nennen.",
+   "wirkung": "Der Artikel enthält keine belastbare Information. Solche Überschriften sind meist Stimmungsmache und haben kaum Einfluss auf den Kurs.",
+   "sicherheit": 0.3,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T17:07:12Z",
+   "reaktion": {
+    "start": 141.22,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "b175497bc9ed9f:NVDA",
+   "ticker": "NVDA",
+   "titel": "Microsoft Aktie: Citi senkt die Cloud-Erwartungen",
+   "titel_original": "Microsoft Aktie: Citi stutzt die Cloud-Erwartungen",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQT2hTWWJzR1NFblBYUWJwZk95VDY3OFZjdWNPRGtVLXlTWXJibDFEYWo3cWpfQVIxeHJjOGV0cDEwS1g3STFsZUJ4TERDMHRuV3V6Q29MVXdQQ3NrcEhwS2JNQ1lvLXBsZ3R1eUhrZzVpZUpSVE9nNEdydXlpQ200R2VJQXIzRkdZTWN5cXB1OHNLNUZhUXBoZHpNR215TmdZNmVJ?oc=5",
+   "quelle": "Börse Express",
+   "zeit": "2026-12-19T16:40:09Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "ki-boom",
+    "microsoft",
+    "nvidia-datacenter"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Die Bank Citi hat ihre Erwartungen an das Cloud-Geschäft von Microsoft gesenkt.",
+   "wirkung": "Schwächere Cloud-Erwartungen bei Microsoft, einem wichtigen GPU-Kunden, können auf geringere Investitionen in KI-Infrastruktur hindeuten. Das wäre negativ für die Nachfrage nach Nvidia-Chips, die Auswirkung ist aber indirekt und unsicher.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -2.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T17:07:12Z",
+   "reaktion": {
+    "start": 141.22,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "b175497bc9ed9f:NBIS",
+   "ticker": "NBIS",
+   "titel": "Microsoft Aktie: Citi senkt die Cloud-Erwartungen",
+   "titel_original": "Microsoft Aktie: Citi stutzt die Cloud-Erwartungen",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQT2hTWWJzR1NFblBYUWJwZk95VDY3OFZjdWNPRGtVLXlTWXJibDFEYWo3cWpfQVIxeHJjOGV0cDEwS1g3STFsZUJ4TERDMHRuV3V6Q29MVXdQQ3NrcEhwS2JNQ1lvLXBsZ3R1eUhrZzVpZUpSVE9nNEdydXlpQ200R2VJQXIzRkdZTWN5cXB1OHNLNUZhUXBoZHpNR215TmdZNmVJ?oc=5",
+   "quelle": "Börse Express",
+   "zeit": "2026-12-19T16:40:09Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "ki-boom",
+    "microsoft",
+    "nebius-cloud"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Die Citi-Bank hat ihre Erwartungen an das Cloud-Geschäft von Microsoft gesenkt. Die Meldung betrifft einen wichtigen Großkunden von Nebius.",
+   "wirkung": "Schwächere Cloud-Erwartungen bei Microsoft könnten mittelbar Zweifel an der Nachfrage nach zusätzlicher Rechenkapazität wecken, da Microsoft einen Vertrag über ca. 17,4 Mrd. $ mit Nebius hat. Der Effekt ist indirekt und die Einschätzung unsicher.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -2.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T17:07:18Z",
+   "reaktion": {
+    "start": 106.17,
+    "seit": 0.0
+   }
+  },
   {
    "key": "f5eb87cd74e9a4:NVDA",
    "ticker": "NVDA",
@@ -29,6 +320,38 @@
    ],
    "methode": "ki",
    "gefunden": "2026-12-19T16:36:48Z",
+   "reaktion": {
+    "start": 141.22,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "eba19b7e6c53b3:NVDA",
+   "ticker": "NVDA",
+   "titel": "Nvidia vs. Micron: Das Chip-Duell der meistgesuchten Aktien – wer liefert 2027 die größere Überraschung?",
+   "titel_original": "Nvidia vs. Micron: Das Chip-Duell der meistgesuchten Aktien – wer liefert 2027 die größere Überraschung?",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZXh4MnRMRjlnV2NpWUlwV1REM0xKNExOZkF4NS1tNXRjUGJPV3EwVGNsLW8tdUM4aHBzbUU3U3VxdkRSWDB2NlZWWXl1TDIyUTZHZEllYWtLNmc0N2hsUWhhT0NZVzg2Uk9QNk9UaXB0MkJxdTFURWk3VE5Ta183N3NIYW1vT0tzUlprRjlsMVlORm95SjlLT2JRcTNNT0RrTFFZZy0tZXVMdmswbHZ4Uw?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-19T16:27:32Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "micron",
+    "nvidia-datacenter"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Ein Vergleichsartikel stellt Nvidia und Micron gegenüber und fragt, welches Unternehmen 2027 überraschen könnte. Es werden keine neuen Fakten genannt.",
+   "wirkung": "Der Artikel ist eine Meinungsbetrachtung ohne neue Informationen und dürfte den Kurs kaum bewegen.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T17:07:12Z",
    "reaktion": {
     "start": 141.22,
     "seit": 0.0
@@ -164,7 +487,8 @@
    "gefunden": "2026-12-19T16:21:39Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -1305,6 +1629,38 @@
     "start": 141.22,
     "seit": 0.0,
     "1h": null
+   }
+  },
+  {
+   "key": "48327d51aff096:NVDA",
+   "ticker": "NVDA",
+   "titel": "Microsoft beschleunigt Umstellung auf Post-Quanten-Kryptografie auf 2027",
+   "titel_original": "Microsoft speeds post-quantum shift to 2027",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1IRGRGUU1YdHZYc2NkQnZNU2lnb2JsVElqRFFBQTN0Y29TRU9jbklPUzlVd3l1bGZwY3Q0aE9VdWhHQmFQbHlseGZXSWZLb3lmbkdjOGZGUHRTWGQ2TllQRXU3TVZhQmIxY1A2U0xtbFQ2dmZLc2NHeXJkTjlzdw?oc=5",
+   "quelle": "عرب هاردوير",
+   "zeit": "2026-12-19T13:20:02Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "langfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "Microsoft plant, die Umstellung auf quantensichere Verschlüsselung auf 2027 vorzuziehen. Nvidia ist nicht betroffen.",
+   "wirkung": "Die Meldung hat nach Einschätzung praktisch keinen Bezug zum Geschäft von Nvidia und dürfte den Kurs nicht bewegen.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T17:07:12Z",
+   "reaktion": {
+    "start": 141.22,
+    "1h": null,
+    "seit": 0.0
    }
   },
   {
@@ -16000,7 +16356,8 @@
    "reaktion": {
     "start": 106.32,
     "seit": -0.14,
-    "1h": -0.52
+    "1h": -0.52,
+    "1d": null
    }
   },
   {
@@ -16034,7 +16391,8 @@
    "reaktion": {
     "start": 139.01,
     "1h": 0.11,
-    "seit": 1.59
+    "seit": 1.59,
+    "1d": null
    }
   },
   {
@@ -16068,7 +16426,8 @@
    "reaktion": {
     "start": 106.32,
     "1h": -0.4,
-    "seit": -0.14
+    "seit": -0.14,
+    "1d": null
    }
   },
   {
@@ -16101,7 +16460,8 @@
    "reaktion": {
     "start": 139.01,
     "1h": 0.11,
-    "seit": 1.59
+    "seit": 1.59,
+    "1d": null
    }
   },
   {
@@ -16135,7 +16495,8 @@
    "reaktion": {
     "start": 106.32,
     "1h": -0.4,
-    "seit": -0.14
+    "seit": -0.14,
+    "1d": null
    }
   },
   {
@@ -16169,7 +16530,8 @@
    "reaktion": {
     "start": 36.0,
     "seit": 2.0,
-    "1h": 0.25
+    "1h": 0.25,
+    "1d": null
    }
   },
   {
@@ -16202,7 +16564,8 @@
    "reaktion": {
     "start": 10.12,
     "seit": 2.96,
-    "1h": -0.15
+    "1h": -0.15,
+    "1d": null
    }
   },
   {
@@ -16236,7 +16599,8 @@
    "reaktion": {
     "start": 12.62,
     "seit": 4.68,
-    "1h": 0.18
+    "1h": 0.18,
+    "1d": null
    }
   },
   {
@@ -16268,7 +16632,8 @@
    "reaktion": {
     "start": 139.01,
     "seit": 1.59,
-    "1h": 0.15
+    "1h": 0.15,
+    "1d": null
    }
   },
   {
@@ -16306,7 +16671,8 @@
    "reaktion": {
     "start": 139.01,
     "seit": 1.59,
-    "1h": 0.15
+    "1h": 0.15,
+    "1d": null
    }
   },
   {
@@ -16339,7 +16705,8 @@
    "reaktion": {
     "start": 139.01,
     "seit": 1.59,
-    "1h": 0.15
+    "1h": 0.15,
+    "1d": null
    }
   },
   {
@@ -16371,7 +16738,8 @@
    "reaktion": {
     "start": 139.01,
     "seit": 1.59,
-    "1h": 0.15
+    "1h": 0.15,
+    "1d": null
    }
   },
   {
@@ -16403,7 +16771,8 @@
    "reaktion": {
     "start": 139.01,
     "seit": 1.59,
-    "1h": 0.15
+    "1h": 0.15,
+    "1d": null
    }
   },
   {
@@ -16438,7 +16807,8 @@
    "reaktion": {
     "start": 139.01,
     "1h": 0.11,
-    "seit": 1.59
+    "seit": 1.59,
+    "1d": null
    }
   },
   {
@@ -16471,7 +16841,8 @@
    "reaktion": {
     "start": 139.01,
     "seit": 1.59,
-    "1h": 0.01
+    "1h": 0.01,
+    "1d": null
    }
   },
   {
@@ -16503,7 +16874,8 @@
    "reaktion": {
     "start": 139.01,
     "seit": 1.59,
-    "1h": 0.01
+    "1h": 0.01,
+    "1d": null
    }
   },
   {
@@ -16536,7 +16908,8 @@
    "reaktion": {
     "start": 12.62,
     "seit": 4.68,
-    "1h": 0.2
+    "1h": 0.2,
+    "1d": null
    }
   },
   {
@@ -16569,7 +16942,8 @@
    "reaktion": {
     "start": 139.01,
     "seit": 1.59,
-    "1h": 0.01
+    "1h": 0.01,
+    "1d": null
    }
   },
   {
@@ -16602,7 +16976,8 @@
    "reaktion": {
     "start": 139.01,
     "1h": 0.11,
-    "seit": 1.59
+    "seit": 1.59,
+    "1d": null
    }
   },
   {
@@ -16636,7 +17011,8 @@
    "reaktion": {
     "start": 106.32,
     "seit": -0.14,
-    "1h": -0.46
+    "1h": -0.46,
+    "1d": null
    }
   },
   {
@@ -16668,7 +17044,8 @@
    "reaktion": {
     "start": 337.83,
     "seit": -0.02,
-    "1h": -0.15
+    "1h": -0.15,
+    "1d": null
    }
   },
   {
@@ -16702,7 +17079,8 @@
    "reaktion": {
     "start": 337.83,
     "1h": -0.25,
-    "seit": -0.02
+    "seit": -0.02,
+    "1d": null
    }
   },
   {
@@ -16737,7 +17115,8 @@
    "reaktion": {
     "start": 138.249,
     "seit": 2.15,
-    "1h": 0.58
+    "1h": 0.58,
+    "1d": null
    }
   },
   {
@@ -16772,7 +17151,8 @@
    "reaktion": {
     "start": 337.83,
     "seit": -0.02,
-    "1h": -0.15
+    "1h": -0.15,
+    "1d": null
    }
   },
   {
@@ -16804,7 +17184,8 @@
    "reaktion": {
     "start": 12.42,
     "seit": 6.36,
-    "1h": 1.97
+    "1h": 1.97,
+    "1d": null
    }
   },
   {
@@ -16837,7 +17218,8 @@
    "reaktion": {
     "start": 138.249,
     "seit": 2.15,
-    "1h": 0.58
+    "1h": 0.58,
+    "1d": null
    }
   },
   {
@@ -16872,7 +17254,8 @@
    "reaktion": {
     "start": 138.249,
     "seit": 2.15,
-    "1h": 0.64
+    "1h": 0.64,
+    "1d": null
    }
   },
   {
@@ -16905,7 +17288,8 @@
    "reaktion": {
     "start": 35.47,
     "1h": 2.28,
-    "seit": 3.52
+    "seit": 3.52,
+    "1d": null
    }
   },
   {
@@ -16938,7 +17322,8 @@
    "reaktion": {
     "start": 10.045,
     "1h": 1.0,
-    "seit": 3.73
+    "seit": 3.73,
+    "1d": null
    }
   },
   {
@@ -31668,6 +32053,39 @@
     "seit": 2.5,
     "1h": -1.28,
     "1d": null
+   }
+  },
+  {
+   "key": "04b89b09002ea9:AAPL",
+   "ticker": "AAPL",
+   "titel": "Apple-Finanzvorstand verkauft Aktien im Wert von 37.236 $",
+   "titel_original": "Apple principal accounting officer sells $37,236 in stock",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNblJJZlhpZVhmNWk1TXM4aUJXamFmeG1kaENOREdiRFJUMURMUkdlWno0NWRtaFd3RFFjckJkQk5PVlVFWldwX2tuVktSc05lS05KUk1yYUlYbmFEQnBrb3JXc0lIRzVzV0RBWXg2OGxPc09FOVEyTFhrR0hjNjZZU25kc0I0Nkt4UlFvZzNDbTJod1Ezckl6U3NkRTlPamhoRE8xTGZlQVNQSlVKaVJNdUFBRkoxSGpmbGpqdg?oc=5",
+   "quelle": "Investing.com",
+   "zeit": "2026-12-18T06:33:20Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "tim-cook"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Management",
+   "zusammenfassung": "Der leitende Buchhalter von Apple hat Aktien im Wert von rund 37.000 $ verkauft. Solche Verkäufe sind bei Führungskräften üblich.",
+   "wirkung": "Insiderverkäufe dieser Größenordnung sind für Apple, dessen Marktkapitalisierung sehr hoch ist, praktisch ohne Kursrelevanz. Sie sagen allein wenig über die Erwartungen des Managements aus.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T17:07:03Z",
+   "reaktion": {
+    "start": 328.7,
+    "1h": -0.42,
+    "1d": null,
+    "seit": 2.76
    }
   },
   {
