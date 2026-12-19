@@ -1,6 +1,38 @@
 {
- "stand": "2026-12-19T06:52:26Z",
+ "stand": "2026-12-19T07:07:23Z",
  "meldungen": [
+  {
+   "key": "3aea367c8708f9:AAPL",
+   "ticker": "AAPL",
+   "titel": "Foxconn entlässt Mitarbeiter nach angeblichem Diebstahl von fast 100 Nvidia-KI-Chips im Wert von 604.833 USD aus einer Anlage in Taiwan",
+   "titel_original": "Foxconn dismisses employees after nearly 100 Nvidia AI chips worth 604,833 USD allegedly stolen from Taiwan facility",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNaUVSQjRKVlJVR3JJR1BhRE9TelNqUXlMQTVubDF1QlVaeHZ1Mi1Vby1xRTJiUzFGdE95SGtaRXJWQTMyeWp0SHN0ZWd2UjNOMHg2RlRGZm82c09pUDdwN0RiUGtHUFdJenl6a1V1V3otV0lfYkEyRHBzUVVJLUtPQzFrMWhGRWZMS0o3ZlZLd2ltaDdyclUwc2wyQzRxUmNCY1FtcVlPSUNndFdjYW12OWJCVFFsT0FXLUtyY0Zad3JPRGpPa29uZXNXaTdUNHNuazVvbmt0SWVvR2M?oc=5",
+   "quelle": "Telangana Today",
+   "zeit": "2026-12-19T07:00:24Z",
+   "via": "foxconn",
+   "via_name": "Foxconn",
+   "knoten": [
+    "foxconn",
+    "iphone"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "Foxconn hat nach einem mutmaßlichen Diebstahl von rund 100 Nvidia-KI-Chips in einer taiwanischen Anlage Mitarbeiter entlassen. Die Meldung stammt von einer einzelnen Nachrichtenquelle und enthält keine Angaben zu Produktionsausfällen.",
+   "wirkung": "Für Apple ist vor allem ein Reputations- und Kontrollthema bei seinem Hauptmontagepartner relevant, nicht das Kerngeschäft mit iPhones. Ein spürbarer Produktionseffekt ist unwahrscheinlich, da der Vorfall Nvidia-Chips betrifft und nicht Apple-Komponenten. Die Auswirkung auf den Kurs dürfte gering bleiben.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T07:04:46Z",
+   "reaktion": {
+    "start": 337.76,
+    "seit": 0.0
+   }
+  },
   {
    "key": "be4f4bbf5200ac:NVDA",
    "ticker": "NVDA",
@@ -158,7 +190,8 @@
    "gefunden": "2026-12-19T06:19:40Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -190,7 +223,8 @@
    "gefunden": "2026-12-19T06:19:40Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -2115,6 +2149,39 @@
    }
   },
   {
+   "key": "9ca4f3d795122b:NBIS",
+   "ticker": "NBIS",
+   "titel": "CoreWeave: 10%-Aktionär Magnetar Financial verkauft 800.000 Anteile",
+   "titel_original": "CoreWeave (CRWV) 10% owner Magnetar Financial disposed of 800,000 units",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVFF5Q2RZTWhhT1VMTXltSlRQOERsM2tPRGNVS2VhYTJnZjRwdENocVdRRE9RTThpVnhhTjBjYUZCaEJFY0w1UUx5bjJtam1Sb1A4NGoydVlhM3lfVURkSWc0bHotLU1QMFBRbkRIaXBMOXhwSDdqWnhXNFZlMEdaYUxvQ2pHdjhJdUpwRGNRSVBkQVpEcTFHdEktb19tUQ?oc=5",
+   "quelle": "Quantisnow",
+   "zeit": "2026-12-19T00:48:52Z",
+   "via": "coreweave",
+   "via_name": "CoreWeave",
+   "knoten": [
+    "coreweave",
+    "nebius-cloud"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Konkurrenz",
+   "zusammenfassung": "Der 10%-Aktionär Magnetar Financial hat 800.000 Anteile am Konkurrenten CoreWeave verkauft. Es handelt sich um eine Insider- bzw. Großaktionärs-Transaktion bei einem direkten Wettbewerber.",
+   "wirkung": "Großverkäufe von Aktionären können auf dem Sektor für Stimmungsdruck sorgen, da die Aktien der KI-Cloud-Anbieter oft gemeinsam bewegt werden. Der direkte Einfluss auf Nebius ist gering, da die Verkaufsmotive unbekannt sind und es sich um einen Konkurrenten handelt.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -1.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T07:05:02Z",
+   "reaktion": {
+    "start": 106.17,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
    "key": "3db4c404da0d9d:NBIS",
    "ticker": "NBIS",
    "titel": "CoreWeave-Großaktionäre: Call-Optionen verfallen",
@@ -2147,6 +2214,39 @@
    }
   },
   {
+   "key": "e3164157143486:NBIS",
+   "ticker": "NBIS",
+   "titel": "CoreWeave: 10%-Aktionär Magnetar Financial verkauft 3.000.000 Anteile",
+   "titel_original": "CoreWeave (CRWV) 10% owner Magnetar Financial disposed of 3,000,000 units",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQaVFhV3o1TGdBa3B2bDhyeTJxOU1SOUYyVnRaR1I2aFRRS0Mta0JlbnJ2MG1CLWNpRGp6bjFLVHdYNjNVYmpCUlh1eUdNZmhKLXhWLUNQMjZlTmJWSld6U3ZkM2RueHhBLTFlSTIxS3FPQWhFcGIxS3dCaE55SmtESjVYV2hnWTFTVHVaWDJNV0xTaWlYMzVfQ29oQUYzdw?oc=5",
+   "quelle": "Quantisnow",
+   "zeit": "2026-12-19T00:47:35Z",
+   "via": "coreweave",
+   "via_name": "CoreWeave",
+   "knoten": [
+    "coreweave",
+    "nebius-cloud"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Konkurrenz",
+   "zusammenfassung": "Magnetar Financial, Großaktionär mit 10 %, hat 3 Millionen Anteile an CoreWeave verkauft. Das ist ein deutlich größerer Verkauf als der zuvor gemeldete.",
+   "wirkung": "Ein größerer Aktienverkauf eines Großaktionärs bei einem Konkurrenten kann die Stimmung im KI-Cloud-Sektor belasten und die Bewertungsvergleiche beeinflussen. Für Nebius ist die direkte Wirkung begrenzt, eine Sektor-Mitbewegung ist aber möglich.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -1.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T07:05:02Z",
+   "reaktion": {
+    "start": 106.17,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
    "key": "aa8e00c89a2828:NBIS",
    "ticker": "NBIS",
    "titel": "Magnetar meldet wertlosen Verfall von CoreWeave-Call-Optionen",
@@ -2176,6 +2276,39 @@
     "start": 106.17,
     "seit": 0.0,
     "1h": null
+   }
+  },
+  {
+   "key": "4d679b388c036f:NBIS",
+   "ticker": "NBIS",
+   "titel": "CoreWeave: 10%-Aktionär Magnetar Financial verkauft 5.000.000 Anteile",
+   "titel_original": "CoreWeave (CRWV) 10% owner Magnetar Financial disposed of 5,000,000 units",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWjd1dkVIaS1QRFlpbTFXZUR4NTE5TGRBQkt6U2pNeVJzZFNseHFweWJ3NmoyTmxncEJ2YnJreWYxQ1kxV0NVNmVYN0k1NWk2YzlsT0pTUFA3ZW40QTNvR0Y5Q2JnV2Jqd2lMY1AyVk84UzhPTjdYWkxKRGRKYm81LXhidUZXU0czXzF1NE5aZkNFSVhNeXFvcjVmU2VUZw?oc=5",
+   "quelle": "Quantisnow",
+   "zeit": "2026-12-19T00:46:44Z",
+   "via": "coreweave",
+   "via_name": "CoreWeave",
+   "knoten": [
+    "coreweave",
+    "nebius-cloud"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Konkurrenz",
+   "zusammenfassung": "Magnetar Financial hat 5 Millionen Anteile an CoreWeave verkauft, was die Serie der Verkäufe des Großaktionärs fortsetzt. Das Volumen ist das bisher größte der drei Meldungen.",
+   "wirkung": "Eine anhaltende Verkaufsserie eines 10%-Aktionärs kann auf dem Sektor als Warnsignal gelten und die Kursentwicklung der Konkurrenten belasten. Ob das auf Nebius durchschlägt, hängt von der Stimmung im Sektor ab; die Wirkung ist unsicher und eher moderat.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -2.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T07:05:02Z",
+   "reaktion": {
+    "start": 106.17,
+    "1h": null,
+    "seit": 0.0
    }
   },
   {
@@ -24648,7 +24781,8 @@
    "reaktion": {
     "start": 137.77,
     "1h": -1.28,
-    "seit": 2.5
+    "seit": 2.5,
+    "1d": null
    }
   },
   {
@@ -24684,7 +24818,8 @@
    "reaktion": {
     "start": 328.7,
     "1h": -0.42,
-    "seit": 2.76
+    "seit": 2.76,
+    "1d": null
    }
   },
   {
@@ -24717,7 +24852,8 @@
    "reaktion": {
     "start": 137.77,
     "seit": 2.5,
-    "1h": -1.28
+    "1h": -1.28,
+    "1d": null
    }
   },
   {
@@ -24750,7 +24886,8 @@
    "reaktion": {
     "start": 137.949,
     "1h": -1.17,
-    "seit": 2.37
+    "seit": 2.37,
+    "1d": null
    }
   },
   {
@@ -29052,6 +29189,76 @@
     "seit": 2.5,
     "1h": -1.28,
     "1d": null
+   }
+  },
+  {
+   "key": "e1b1ef385bce88:AAPL",
+   "ticker": "AAPL",
+   "titel": "TSMC-Gewinn im dritten Quartal um 69 % gestiegen, da KI-Nachfrage alte Zyklen durchbricht",
+   "titel_original": "TSMC Q3 profit up 69% as AI demand breaks old cycle",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQaGN0bHduSC01cDRrV2kxNnljcnRuenAzQlcyMG9RVW9xUTlpd05CNE5wTE5ac3hfQlFSQTVNclI5YkhOM0pfWW9kWlFReThzWDkzMTFPRWQwcHRJa1d5SzFsSVVLZTZQUmJrTnRldkxHalB2ZlNjY3BVbUJmTEpDLUxLOHNTNkZyRnhRTVFpT0tzWVoyQ2p6bEx2eTdGcm1TQ1hTYVdMWmRJaHRsaWVCUzJDSE1wY2hGWUE?oc=5",
+   "quelle": "scanx.trade",
+   "zeit": "2026-12-18T01:19:55Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "iphone",
+    "mac",
+    "tsmc"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Zahlen",
+   "zusammenfassung": "TSMC meldet für das dritte Quartal einen Gewinnanstieg von 69 %, getrieben von starker KI-Nachfrage. Das ist eine Zahl eines zentralen Chipfertigers, der alle Apple-A- und M-Chips herstellt.",
+   "wirkung": "Starke TSMC-Zahlen zeigen eine robuste Halbleiterversorgung und gute Preissetzungsmacht des Zulieferers, was mittelbar Kostenrisiken für Apple betreffen kann. Für Apple selbst ist der Effekt eher indirekt, da KI-Nachfrage vor allem andere Kunden stärkt. Die Marktreaktion hängt davon ab, ob die Zahlen bereits erwartet waren.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T07:04:46Z",
+   "reaktion": {
+    "start": 328.7,
+    "1h": -0.42,
+    "1d": null,
+    "seit": 2.76
+   }
+  },
+  {
+   "key": "e1b1ef385bce88:NVDA",
+   "ticker": "NVDA",
+   "titel": "TSMC: Gewinn im dritten Quartal um 69 % gestiegen, KI-Nachfrage durchbricht alten Zyklus",
+   "titel_original": "TSMC Q3 profit up 69% as AI demand breaks old cycle",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQaGN0bHduSC01cDRrV2kxNnljcnRuenAzQlcyMG9RVW9xUTlpd05CNE5wTE5ac3hfQlFSQTVNclI5YkhOM0pfWW9kWlFReThzWDkzMTFPRWQwcHRJa1d5SzFsSVVLZTZQUmJrTnRldkxHalB2ZlNjY3BVbUJmTEpDLUxLOHNTNkZyRnhRTVFpT0tzWVoyQ2p6bEx2eTdGcm1TQ1hTYVdMWmRJaHRsaWVCUzJDSE1wY2hGWUE?oc=5",
+   "quelle": "scanx.trade",
+   "zeit": "2026-12-18T01:19:55Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "ki-boom",
+    "nvidia-datacenter",
+    "tsmc"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Zahlen",
+   "zusammenfassung": "TSMC, der Fertiger aller Nvidia-GPUs, meldet für das dritte Quartal einen Gewinnanstieg von 69 Prozent, getrieben von der KI-Nachfrage.",
+   "wirkung": "Starke Zahlen beim Auftragsfertiger signalisieren eine hohe Nachfrage nach KI-Chips und sind damit tendenziell positiv für Nvidia. Da die Nachricht die Erwartungen teils schon eingepreist hat und Nvidia von TSMC-Kapazitäten abhängt, bleibt der Effekt moderat.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.5,
+    2.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T07:04:54Z",
+   "reaktion": {
+    "start": 137.949,
+    "1h": -1.17,
+    "1d": null,
+    "seit": 2.37
    }
   },
   {
@@ -54429,6 +54636,77 @@
    }
   },
   {
+   "key": "67f4f89e1963e4:AAPL",
+   "ticker": "AAPL",
+   "titel": "TSMC baut 2-nm-Chipfabrik in Texas für 22,6 Mrd. USD für fortschrittliche Halbleiterfertigung für US-Chiphersteller",
+   "titel_original": "TSMC to build $22.6bn 2nm chip factory in Texas for advanced semiconductor production for US chipmakers",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOM29DbzhGSmlkMG9hclIzZWtEMHBTNkdjZFZnRDZTYkM2TTUtRlhrMC1rMXdHVTkwM0VvYmxZT2RoN0VXTU5IWW5hdFJ5aTI3SVRnM0EyTjVzN2ZEdzZqdWNBQ1ZhV19LQlhzWEIyQ1hLUmp1b3FWNWVuMFBHcldzUVVqRk43eE95bnFvVkN5dHZmemhWZXMxa2J5MWdicGlxZ3dMcWRIaVR3OF9ncnVtUTRiVV9rYVZLRjFNUzNn?oc=5",
+   "quelle": "KarloBag.eu",
+   "zeit": "2026-12-17T12:07:54Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "iphone",
+    "mac",
+    "tsmc",
+    "zoelle"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "langfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "TSMC plant eine 2-nm-Fabrik in Texas mit einem Volumen von 22,6 Mrd. USD. Ziel ist fortschrittliche Chipfertigung für US-Kunden.",
+   "wirkung": "Eine US-Fertigung fortschrittlicher Chips kann Apple langfristig bei Lieferkettenrisiken und Zöllen entlasten, da sie Abhängigkeit von Taiwan und Zollrisiken mindert. Die Fabrik wird aber erst in einigen Jahren produzieren, kurzfristig hat sie kaum Kurswirkung.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T07:04:46Z",
+   "reaktion": {
+    "start": 326.49,
+    "1h": -0.01,
+    "1d": 0.26,
+    "seit": 3.45
+   }
+  },
+  {
+   "key": "67f4f89e1963e4:NVDA",
+   "ticker": "NVDA",
+   "titel": "TSMC baut 2-Nanometer-Chipfabrik in Texas für 22,6 Mrd. US-Dollar",
+   "titel_original": "TSMC to build $22.6bn 2nm chip factory in Texas for advanced semiconductor production for US chipmakers",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOM29DbzhGSmlkMG9hclIzZWtEMHBTNkdjZFZnRDZTYkM2TTUtRlhrMC1rMXdHVTkwM0VvYmxZT2RoN0VXTU5IWW5hdFJ5aTI3SVRnM0EyTjVzN2ZEdzZqdWNBQ1ZhV19LQlhzWEIyQ1hLUmp1b3FWNWVuMFBHcldzUVVqRk43eE95bnFvVkN5dHZmemhWZXMxa2J5MWdicGlxZ3dMcWRIaVR3OF9ncnVtUTRiVV9rYVZLRjFNUzNn?oc=5",
+   "quelle": "KarloBag.eu",
+   "zeit": "2026-12-17T12:07:54Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "exportverbot",
+    "nvidia-datacenter",
+    "tsmc"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "langfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "TSMC plant eine 22,6 Milliarden US-Dollar teure Fertigung für 2-Nanometer-Chips in Texas, die US-Chipkunden beliefern soll.",
+   "wirkung": "Eine lokale Fertigung in den USA kann die Lieferkette für Nvidia robuster machen und Risiken aus Taiwan verringern. Der Effekt auf den Kurs ist langfristig und eher gering, da die Anlage erst in einigen Jahren produziert.",
+   "sicherheit": 0.75,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T07:04:54Z",
+   "reaktion": {
+    "start": 123.06,
+    "1h": 8.98,
+    "1d": 10.79,
+    "seit": 14.76
+   }
+  },
+  {
    "key": "a370d981fac1e6:NBIS",
    "ticker": "NBIS",
    "titel": "Microsoft-365-Ausfall verursacht wiederholte Anmeldeaufforderungen und HTTP-503-Fehler",
@@ -60217,6 +60495,41 @@
     "start": 123.06,
     "1h": 8.98,
     "1d": 10.52,
+    "seit": 14.76
+   }
+  },
+  {
+   "key": "814cf7dc937195:NVDA",
+   "ticker": "NVDA",
+   "titel": "US-Regierung und Apple begrüßen neue TSMC-Chipfabrik in Texas im Wert von 22,6 Mrd. US-Dollar",
+   "titel_original": "US government and Apple welcome TSMC’s new Texas chip fab worth $22.6B-News-Radio Taiwan International",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4teVo4MFA5VEpUZkVtd1VydnBVdlAteldXOTlBbkZiV2hSR1V3d0RTQ19mUFVISHNfSXZqUXZTWmFjZE5MRFJNUE1WeExJZU9VV21CbmgtN0twTnJI?oc=5",
+   "quelle": "Rti 中央廣播電臺",
+   "zeit": "2026-12-17T08:21:00Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "exportverbot",
+    "nvidia-datacenter",
+    "tsmc"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "langfristig",
+   "kategorie": "Politik",
+   "zusammenfassung": "Die US-Regierung und Apple unterstützen den Bau der neuen TSMC-Fabrik in Texas, die einen Wert von 22,6 Milliarden US-Dollar hat.",
+   "wirkung": "Die politische Unterstützung unterstreicht den Trend zur Fertigung in den USA, was Nvidia langfristig bei Lieferketten helfen kann. Der direkte Kursimpuls ist gering, da es sich um eine bereits bekannte Investition handelt.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T07:04:54Z",
+   "reaktion": {
+    "start": 123.06,
+    "1h": 8.98,
+    "1d": 10.79,
     "seit": 14.76
    }
   },
