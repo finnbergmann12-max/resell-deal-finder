@@ -1,6 +1,38 @@
 {
- "stand": "2026-12-19T07:22:25Z",
+ "stand": "2026-12-19T07:37:34Z",
  "meldungen": [
+  {
+   "key": "0c1b6bb2d720f9:NVDA",
+   "ticker": "NVDA",
+   "titel": "Nvidia-Schock: Anleger schauen auf Okta, Datadog und MongoDB",
+   "titel_original": "Nvidia Shock Has Investors Looking At Okta Datadog And MongoDB Stock",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-shock-investors-looking-okta-071106617.html?.tsrc=rss",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-19T07:11:06Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "ki-boom",
+    "nvidia-datacenter"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Nvidias Börsenwert soll stark geschwankt sein, was Anleger veranlasst, ihre Konzentration auf KI-Werte zu überdenken. Der Artikel stellt alternative Aktien aus dem gleichen KI-Investitionsthema vor.",
+   "wirkung": "Eine Neubewertung von Nvidia-Positionen kann kurzfristig Verkaufsdruck erzeugen, wenn Anleger umschichten. Die Angaben zur Bewertung sind unklar und ohne Quellenbezug, daher ist die Aussagekraft begrenzt.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -3.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T07:35:02Z",
+   "reaktion": {
+    "start": 141.22,
+    "seit": 0.0
+   }
+  },
   {
    "key": "775d99c427660e:NVDA",
    "ticker": "NVDA",
@@ -126,7 +158,8 @@
    "gefunden": "2026-12-19T06:34:52Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -158,7 +191,8 @@
    "gefunden": "2026-12-19T06:50:01Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -192,7 +226,8 @@
    "gefunden": "2026-12-19T06:34:44Z",
    "reaktion": {
     "start": 337.76,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -11160,6 +11195,40 @@
    }
   },
   {
+   "key": "4335a883e0798d:AAPL",
+   "ticker": "AAPL",
+   "titel": "Apples KI-Agenten-Lücke und gestreckte Bewertung rücken Services-Bericht im Januar in den Fokus",
+   "titel_original": "Apple's AI Agent Gap and Stretched Multiple Put January Services Report in the Spotlight",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQYzFfNWJxMHVZem0yRVZlNDF0NFBQbk9PQS1ueXhIUU1CRHJkeGg4NC1jSTZNUGFwTmpRYU1JRWdUTUJJMGJ3d0tXazNYdk9NZFJKMFE0MGM4V3JmUTdzZWVva2lMNjBVYUNtaVpzcEU1Wk44el9sazN2RjZBWTZieVpReVhRNmNEZTJ4OFJpOG1kNllHU0p0Q0ItN3FPcV9lT082aEdoWGNOck9RVDExVVpfanRLTjhQUEhRb2tsRlM2U3l6OThHSUp0Ym1MaDd5a0I4MDltdFhLUnFOcnEtMm52elJTUGRSbEQ4RnBWbTlXZw?oc=5",
+   "quelle": "AD HOC NEWS",
+   "zeit": "2026-12-18T16:53:31Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "apple-intelligence",
+    "apple-services",
+    "iphone"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Ein Bericht beschreibt, dass Apple bei KI-Agenten hinterherhinkt und die Bewertung der Aktie als gestreckt gilt. Der Services-Quartalsbericht im Januar steht deshalb im Mittelpunkt der Erwartungen.",
+   "wirkung": "Ein starker Services-Bericht könnte die Bewertungssorgen dämpfen, ein schwacher das Vertrauen belasten. Die Meldung ist eher Meinungsbildung als neue Fakten, der Ausgang bleibt unsicher.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -3.0,
+    3.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T07:34:51Z",
+   "reaktion": {
+    "start": 337.83,
+    "1h": -0.25,
+    "seit": -0.02
+   }
+  },
+  {
    "key": "b1c3c5e26a8bc3:NVDA",
    "ticker": "NVDA",
    "titel": "Warum Micron-Aktien über 9 % und SK Hynix 5,7 % fielen, trotz KI-Boom",
@@ -12435,6 +12504,41 @@
     "start": 336.27,
     "1h": 0.35,
     "seit": 0.44
+   }
+  },
+  {
+   "key": "2a05fa44a47602:NVDA",
+   "ticker": "NVDA",
+   "titel": "Top 5 Chip-Aktien treiben die Rally: Arm, AMD, Western Digital, Intel, TSMC – verliert der Aufschwung an Schwung?",
+   "titel_original": "Top 5 Chip Shares Pulling the Rally Higher: Arm Holdings (NASDAQ:ARM), AMD (NASDAQ:AMD), Western Digital (NASDAQ:WDC), Intel (NASDAQ:INTC), TSMC (NYSE:TSM), Is the Upswing Losing Ground?",
+   "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxPNDc0ekduYy1GeXlqQmhWV1lURmx5VENLa2Y1YUg1NFh0ajNmdGktYmxURnVIbFliMjJQdHFQcDh4VU9FSWoxMUs2dnJ3SUJ5U1M3R2xzRVB2TXVFUkV5MTJ0VkFPU25WWnlfVFplN19CVTIwamtWSDh5U2JScDZaOVVlZVNYWXB4UEZhNC0zX0J4TFpfU2RkRzlQaHc3RDlpV3ZPM2tOal95SFpKWW9zWmpLVEZncmpLdGpocWJhMU5pSl9ZWHUtLVROX2tMajF5QmVhNngwS0ZfaUFyWmRlRWVEdnhkNW11dGZ1UEFMR3BKWktYSkJScGVNLU9yOS1GRHFTRGxiTEJUWnJJVlpWbWg2RHhuTDdrVld2WGdyYU9nMmxxNWFqcklaaw?oc=5",
+   "quelle": "Kalkine",
+   "zeit": "2026-12-18T16:09:00Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "amd",
+    "intel",
+    "nvidia-datacenter",
+    "tsmc"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Ein Marktbericht nennt Chipwerte, die zur Kursrally beitragen, und fragt, ob der Aufwärtstrend nachlässt. TSMC ist als Fertiger aller Nvidia-GPUs genannt.",
+   "wirkung": "Ein Stimmungsbericht ohne neue Fakten hat nur geringen Einfluss. Nachlassende Sektorstärke könnte Nvidia indirekt belasten, ist aber nicht belegt.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -1.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T07:35:02Z",
+   "reaktion": {
+    "start": 137.53,
+    "1h": 1.4,
+    "seit": 2.68
    }
   },
   {
@@ -15334,6 +15438,39 @@
    }
   },
   {
+   "key": "fb477ac170da22:RGTI",
+   "ticker": "RGTI",
+   "titel": "Dow steigt um fast 200 Punkte – Cisco und IBM treiben die Rally",
+   "titel_original": "Dow's Nearly 200-Point Rally Led By Gains In Cisco, IBM Stocks",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOE9zQjFEbTF2djBBMHZUNjAzTndUajkxQmdfdy1YUUJhWVktUUtfZkR4WVRCVFdGaUhYcXZQeG1tZWVOUnlkX3FPdXJMWTAzU1FHcFN6RThuUTlmcm9aajFfVWdmY3lyYUlVdEFaRDJYeU00NUoxVDdycUF5SXlyZmVCWUd0TW5uQ3dKa0JJbHczdw?oc=5",
+   "quelle": "Moomoo",
+   "zeit": "2026-12-18T14:45:00Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm",
+    "quanten-thema"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Der Dow Jones legt deutlich zu, getragen von Kursgewinnen bei Cisco und IBM. Die Meldung betrifft IBM als Konkurrenten im Quantencomputing, enthält aber keine firmenspezifischen Neuigkeiten.",
+   "wirkung": "Ein allgemein freundlicher Börsentag kann auch Rigetti leicht stützen, da Quantenwerte oft mit dem Gesamtmarkt und Techwerten mitlaufen. Ein direkter Effekt durch IBM-Kursgewinne auf Rigetti ist nicht erkennbar und dürfte gering sein.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T07:35:11Z",
+   "reaktion": {
+    "start": 11.975,
+    "1h": 3.92,
+    "seit": 10.31
+   }
+  },
+  {
    "key": "ebf53a2b713d24:NVDA",
    "ticker": "NVDA",
    "titel": "Microsoft warnt vor KI-Katastrophe",
@@ -16956,6 +17093,38 @@
     "start": 33.05,
     "seit": 11.1,
     "1h": 5.61
+   }
+  },
+  {
+   "key": "897b6a801a6121:AAPL",
+   "ticker": "AAPL",
+   "titel": "Apple-Insider verkaufen Aktien über vorab festgelegte Handelspläne, während die Bewertungsdebatte sich verschärft",
+   "titel_original": "Apple Insiders Cash Out Under Pre-Set Trading Plans as Valuation Debate Sharpens",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOUHpEeldxRGRGQTdGMDZsSnl0aEp0RTA0cEhoMjNNRUt2MDhVa0dmYUdPeUlCY2JEUGttc1J0M1pIZWtjQWZMaDcxV2ptUE94Q3JwYThGendmRlp0WUttdTFJZnV0bjdkUlh0WDFoZml4MXVPSUJ4OGxrb2VTd29TeW5USE1EVEpTX1VxNEdKdnR3S2pJUGFHT3RyQTJXa2tqTHdraHpfOVRpUmc0MjRlaWtyeWNiSGFvMXVzZkQ5dVotU205RTNEc0J1cE5Hc1oxbmwwaGNkYmQ0MTJMTHk2NmE0clJQQU0?oc=5",
+   "quelle": "AD HOC NEWS",
+   "zeit": "2026-12-18T13:43:32Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "tim-cook"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Management",
+   "zusammenfassung": "Insider verkaufen Aktien im Rahmen vorab festgelegter Handelspläne. Parallel wird die Bewertung der Aktie kritischer diskutiert.",
+   "wirkung": "Verkäufe unter Handelsplänen sind meist planmäßig und wenig aussagekräftig, können aber die Bewertungsdebatte verstärken. Der Effekt auf den Kurs dürfte gering bleiben.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -2.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T07:34:51Z",
+   "reaktion": {
+    "start": 328.7,
+    "1h": 0.42,
+    "seit": 2.76
    }
   },
   {
@@ -24183,7 +24352,8 @@
    "reaktion": {
     "start": 137.77,
     "seit": 2.5,
-    "1h": -1.28
+    "1h": -1.28,
+    "1d": null
    }
   },
   {
@@ -24215,7 +24385,8 @@
    "reaktion": {
     "start": 102.34,
     "seit": 3.74,
-    "1h": 1.9
+    "1h": 1.9,
+    "1d": null
    }
   },
   {
@@ -24248,7 +24419,8 @@
    "reaktion": {
     "start": 137.77,
     "seit": 2.5,
-    "1h": -1.28
+    "1h": -1.28,
+    "1d": null
    }
   },
   {
@@ -24280,7 +24452,8 @@
    "reaktion": {
     "start": 328.73,
     "seit": 2.75,
-    "1h": 0.32
+    "1h": 0.32,
+    "1d": null
    }
   },
   {
@@ -24313,7 +24486,8 @@
    "reaktion": {
     "start": 137.77,
     "1h": -1.28,
-    "seit": 2.5
+    "seit": 2.5,
+    "1d": null
    }
   },
   {
@@ -24346,7 +24520,8 @@
    "reaktion": {
     "start": 9.32,
     "seit": 11.8,
-    "1h": 2.84
+    "1h": 2.84,
+    "1d": null
    }
   },
   {
@@ -24378,7 +24553,8 @@
    "reaktion": {
     "start": 102.34,
     "seit": 3.74,
-    "1h": 1.9
+    "1h": 1.9,
+    "1d": null
    }
   },
   {
@@ -24412,7 +24588,8 @@
    "reaktion": {
     "start": 328.7,
     "1h": -0.42,
-    "seit": 2.76
+    "seit": 2.76,
+    "1d": null
    }
   },
   {
@@ -24444,7 +24621,8 @@
    "reaktion": {
     "start": 9.32,
     "seit": 11.8,
-    "1h": 2.84
+    "1h": 2.84,
+    "1d": null
    }
   },
   {
@@ -24477,7 +24655,8 @@
    "reaktion": {
     "start": 137.77,
     "seit": 2.5,
-    "1h": -1.28
+    "1h": -1.28,
+    "1d": null
    }
   },
   {
@@ -24509,7 +24688,8 @@
    "reaktion": {
     "start": 102.34,
     "seit": 3.74,
-    "1h": 1.9
+    "1h": 1.9,
+    "1d": null
    }
   },
   {
@@ -24542,7 +24722,8 @@
    "reaktion": {
     "start": 9.32,
     "seit": 11.8,
-    "1h": 2.84
+    "1h": 2.84,
+    "1d": null
    }
   },
   {
@@ -24578,7 +24759,8 @@
    "reaktion": {
     "start": 137.77,
     "seit": 2.5,
-    "1h": -1.28
+    "1h": -1.28,
+    "1d": null
    }
   },
   {
@@ -44329,6 +44511,42 @@
    }
   },
   {
+   "key": "3ee8bbcaf9e908:NVDA",
+   "ticker": "NVDA",
+   "titel": "Top 5 KI-Infrastruktur-Akteure: Oracle, TSMC, Broadcom, CoreWeave, Anthropic – wer trägt die größte Last?",
+   "titel_original": "Top 5 AI Infrastructure Players: Oracle (NYSE:ORCL), TSMC (NYSE:TSM), Broadcom (NASDAQ:AVGO), CoreWeave (NASDAQ:CRWV), Anthropic (NASDAQ:ANT), Which Carries the Heaviest Load?",
+   "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNSmJqYU8wbjNGZHpGYVd4Wkd4TUtud2pZODlMYWsya1hPSTZ0c2Zna240VFVkMVh5VXBYMmxjSmlERkl4MElRSUlXdHhkZURGNTAta3pDdmNEaVdpVmJzSXRWM2x2aWd4aVhMSWdBNGhGVEpNVG1MU28zSUh6WXRHbTR6bnZiYm9WNkFsTFA5M1pYRnYzRGxoSFNjbWhZa0Q3RmdiUk5hMjVveG9LYWNnNnRZWDVfQzA3b3FGVndUMlNhaUpSc2Q1VTJWeTI0OTI4d0ZTal9CREFHWW5zRExwSXFtWmNRemJzWjRlTzM1N2VHaXZnbTh5bDdHZlRlVEhFWklnVnhudklnMzE2Nnh0VEx1YzBqbkJJWER3ajM3Q2EyVnktMlZYQg?oc=5",
+   "quelle": "kalkine.ca",
+   "zeit": "2026-12-17T16:10:00Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "broadcom",
+    "ki-boom",
+    "oracle",
+    "tsmc"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 1,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Ein Bericht listet zentrale Akteure der KI-Infrastruktur, darunter TSMC als Fertiger und Broadcom als Konkurrent bei Spezialchips. Die Nennung zeigt die anhaltende Bedeutung des KI-Investitionsthemas.",
+   "wirkung": "Die Bestätigung der Nachfrage nach KI-Infrastruktur stützt das Umfeld für Nvidia leicht. Da keine neuen Auftrags- oder Umsatzdaten genannt werden, bleibt die Wirkung gering.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T07:35:02Z",
+   "reaktion": {
+    "start": 135.03,
+    "1h": 0.48,
+    "1d": 1.78,
+    "seit": 4.58
+   }
+  },
+  {
    "key": "efe03e04ee9690:NBIS",
    "ticker": "NBIS",
    "titel": "Warum ist CoreWeave (NASDAQ:CRWV) ohne Unternehmensmeldung um 14,36 % gestiegen?",
@@ -46424,6 +46642,75 @@
     "seit": 6.23,
     "1h": 2.13,
     "1d": 1.87
+   }
+  },
+  {
+   "key": "fb9f7c64bdb6bd:AAPL",
+   "ticker": "AAPL",
+   "titel": "Samsung erweitert Texas-Investitionen auf 180 Billionen Won, während TSMC eine Fabrik in der Nähe plant",
+   "titel_original": "Samsung Expands Texas Investment to KRW 180 Trillion as TSMC Plans Nearby Plant",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBMejhvODgyRFcyaE9sRVBNS3gyVlVOX2ZGRkoxbEpTYmpZYjVucXA2QV9TN3dTbzNDTmdvQ1JERlNwT1dHVWE5SHVTYUVaZnVIVEYyQkRsdjNmWWpH?oc=5",
+   "quelle": "국민일보",
+   "zeit": "2026-12-17T15:19:00Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "samsung",
+    "tsmc"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 2,
+   "zeitraum": "langfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "Samsung erhöht seine Investitionen in Texas deutlich, und TSMC plant ebenfalls ein Werk in der Region. Es geht um den Ausbau der US-Halbleiterproduktion.",
+   "wirkung": "Mehr US-Chipfertigung kann die Lieferkette für Apple langfristig diversifizieren und die Abhängigkeit von Asien verringern. Der direkte Kursbezug ist gering und langfristig.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -1.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T07:34:51Z",
+   "reaktion": {
+    "start": 327.028,
+    "1h": 0.55,
+    "1d": 2.36,
+    "seit": 3.28
+   }
+  },
+  {
+   "key": "fb9f7c64bdb6bd:NVDA",
+   "ticker": "NVDA",
+   "titel": "Samsung erweitert Texas-Investition auf 180 Billionen Won, TSMC plant nahegelegenes Werk",
+   "titel_original": "Samsung Expands Texas Investment to KRW 180 Trillion as TSMC Plans Nearby Plant",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBMejhvODgyRFcyaE9sRVBNS3gyVlVOX2ZGRkoxbEpTYmpZYjVucXA2QV9TN3dTbzNDTmdvQ1JERlNwT1dHVWE5SHVTYUVaZnVIVEYyQkRsdjNmWWpH?oc=5",
+   "quelle": "국민일보",
+   "zeit": "2026-12-17T15:19:00Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "nvidia-datacenter",
+    "samsung",
+    "tsmc"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "Samsung baut seine Investition in Texas aus, und TSMC plant ebenfalls eine Anlage in der Nähe. Es geht um zusätzliche Fertigungskapazität in den USA.",
+   "wirkung": "Mehr Fertigungskapazität bei TSMC kann langfristig die Lieferengpässe für Nvidia-GPUs entschärfen. Kurzfristig ist der Effekt gering, da neue Werke erst in einigen Jahren produzieren.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T07:35:02Z",
+   "reaktion": {
+    "start": 132.89,
+    "1h": 2.28,
+    "1d": 2.78,
+    "seit": 6.27
    }
   },
   {
@@ -49712,6 +49999,40 @@
     "1h": 7.99,
     "seit": 14.76,
     "1d": 10.52
+   }
+  },
+  {
+   "key": "8449bb68e54e75:AAPL",
+   "ticker": "AAPL",
+   "titel": "Apple Vision Pro verliert in den USA an Lagerbestand, Fragen zur künftigen Produktion",
+   "titel_original": "Apple Vision Pro Stock Dwindles in the U.S., Raising Questions About Its Production Future - AppleMagazine",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5WbHlCUkFXb1pnSXlWOGhJM1hETF9hR1YtTC16S2E5RHJSUkxuZmNBaVU5dGdhcjA2M0NQaFQzdFZocjVidWlXRktFdGdJRUdfdm05b1JJU3NMWG1MdG9XRWo5NHU2QjEzcldLWDJkOUlkeWpCOXfSAXtBVV95cUxNaGo0NkxlUjE2czR3RzRMR09ETlpuNC1FNk5YeWI1ZjVmT0VITkxqck56aHhaR1MyRS0zQm4xZ3RHWDVBM3JZUllrMkNzMTdsczg4aTZYRl82TWMtMDh4cnZPbmJRQlZHUFpEMEVoLWJ4NjJRaG5Jb3BjcFU?oc=5",
+   "quelle": "AppleMagazine",
+   "zeit": "2026-12-17T14:02:04Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "apple-intelligence",
+    "apple-wearables"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 1,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "Der Bestand der Vision Pro in den USA sinkt, was Fragen zur künftigen Produktion aufwirft. Das Gerät ist für Apple umsatzseitig noch klein.",
+   "wirkung": "Das Produkt hat nur geringen Anteil am Gesamtumsatz, daher ist die Kursrelevanz gering. Es könnte aber die Skepsis gegenüber neuen Hardware-Kategorien verstärken.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -1.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T07:34:51Z",
+   "reaktion": {
+    "start": 326.49,
+    "1h": 0.16,
+    "1d": 0.26,
+    "seit": 3.45
    }
   },
   {
@@ -60253,6 +60574,40 @@
     "1h": 11.06,
     "seit": 13.7,
     "1d": 11.68
+   }
+  },
+  {
+   "key": "6f028dcf4a3651:NVDA",
+   "ticker": "NVDA",
+   "titel": "SK Hynix schließt 20 Billionen-Won-Aktienrückkauf ab, tägliche Käufe von 900 Milliarden Won verbleiben",
+   "titel_original": "SK hynix wraps up W20tr buyback, leaving W900b daily buying gap",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9CZVg5bUZiS3ZpSlNYYjVYbENsaHo4VUhmR0QyWm1nZHEtZUpaaU4tM21nOTRONXVocjVBbjJSNlJ0dlMyUmg2MW5lVVJ4UjA5aUFDTUFOUQ?oc=5",
+   "quelle": "헤럴드경제",
+   "zeit": "2026-12-17T08:43:35Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "nvidia-datacenter",
+    "sk-hynix"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Kapital",
+   "zusammenfassung": "SK Hynix hat sein Aktienrückkaufprogramm über 20 Billionen Won abgeschlossen und kauft weiterhin täglich Aktien für 900 Milliarden Won. Das zeigt Vertrauen des Speicherherstellers in seine Geschäftsaussichten.",
+   "wirkung": "SK Hynix ist HBM-Lieferant für Nvidia, daher stützt die Stabilität des Zulieferers indirekt das Angebot. Der Rückkauf betrifft den Kurs von SK Hynix stärker als den von Nvidia.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T07:35:02Z",
+   "reaktion": {
+    "start": 123.06,
+    "1h": 8.98,
+    "1d": 10.79,
+    "seit": 14.76
    }
   },
   {
