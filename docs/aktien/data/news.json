@@ -1,6 +1,40 @@
 {
- "stand": "2026-12-19T23:24:56Z",
+ "stand": "2026-12-19T23:40:23Z",
  "meldungen": [
+  {
+   "key": "08a36bc3648942:NVDA",
+   "ticker": "NVDA",
+   "titel": "„Samsung Electronics und SK Hynix sind billig, aber...“ – Macquaries Warnung zu KI-Investitionen im nächsten Jahr",
+   "titel_original": "“Samsung Electronics and SK hynix Are Cheap, but...”—Macquarie’s Warning on AI Investment Next Year",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBMUlEtYkpSUmtycDB1aGIzNVREemc1eFlCZWFBT2MxVEpvS3Vpckd1SU9BZ19WWEMtUHNybnR0UVl1OXY5SGg0RVFUWkhxQjg?oc=5",
+   "quelle": "매일경제",
+   "zeit": "2026-12-19T23:33:39Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "ki-boom",
+    "nvidia-datacenter",
+    "samsung",
+    "sk-hynix"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Macquarie warnt, dass die KI-Investitionen im kommenden Jahr enttäuschen könnten, obwohl Speicherhersteller wie SK Hynix und Samsung günstig bewertet sind. Der Text selbst ist nur ein koreanischer Verweis ohne Details.",
+   "wirkung": "Eine Warnung vor nachlassenden KI-Investitionen kann Nachfrage nach HBM-Speicher und damit indirekt auch Nvidia-Rechenzentrumsumsätze belasten. Die Aussage ist allgemein, die Wirkung auf Nvidia dürfte moderat und unsicher sein.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -2.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T23:37:53Z",
+   "reaktion": {
+    "start": 141.22,
+    "seit": 0.0
+   }
+  },
   {
    "key": "2160f85e3a1978:NVDA",
    "ticker": "NVDA",
@@ -1679,6 +1713,74 @@
     "start": 141.22,
     "seit": 0.0,
     "1h": null
+   }
+  },
+  {
+   "key": "38a8d9cbe617c2:NVDA",
+   "ticker": "NVDA",
+   "titel": "Börsengang von Nscale durch Verlust eines Microsoft-Ankerkunden bedroht",
+   "titel_original": "Nscale IPO threatened by Microsoft anchor tenant loss",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcEhhUnZMT1ctQzMzOERhTzFybWV4UDFmY1pPVnAzVU1CWUt2cjVpeDd1RTNWWFY3SEhZbkZULWU3eGgxREhPc25qV2ZlcVNkRmxlRUdKOHI0a3BrNWRKb0o4VzJ0cndjMVJ2WEdKLWNjeml6VzdGSHNNMF9fTWhYVlJPMFRxV0tFT3BGbjhR?oc=5",
+   "quelle": "Startup Fortune",
+   "zeit": "2026-12-19T17:28:11Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "ki-boom",
+    "microsoft",
+    "nvidia-datacenter"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Kunden",
+   "zusammenfassung": "Das KI-Startup Nscale könnte seinen Börsengang verschieben, weil Microsoft als wichtiger Ankerkunde wegfallen könnte. Nscale betreibt KI-Rechenzentren, die auf Nvidia-GPUs setzen.",
+   "wirkung": "Wenn Microsoft Kapazitäten bei Nscale streicht, könnte das auf die Gesamtnachfrage nach Nvidia-GPUs bei Microsoft-Projekten hinweisen. Der direkte Effekt auf Nvidia ist klein, das Signal zu Microsoft-Investitionen bleibt aber vorsichtig zu beobachten.",
+   "sicherheit": 0.55,
+   "erwartung": [
+    -1.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T23:37:53Z",
+   "reaktion": {
+    "start": 141.22,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "38a8d9cbe617c2:NBIS",
+   "ticker": "NBIS",
+   "titel": "Nscale-Börsengang durch Verlust des Microsoft-Ankerkunden bedroht",
+   "titel_original": "Nscale IPO threatened by Microsoft anchor tenant loss",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcEhhUnZMT1ctQzMzOERhTzFybWV4UDFmY1pPVnAzVU1CWUt2cjVpeDd1RTNWWFY3SEhZbkZULWU3eGgxREhPc25qV2ZlcVNkRmxlRUdKOHI0a3BrNWRKb0o4VzJ0cndjMVJ2WEdKLWNjeml6VzdGSHNNMF9fTWhYVlJPMFRxV0tFT3BGbjhR?oc=5",
+   "quelle": "Startup Fortune",
+   "zeit": "2026-12-19T17:28:11Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "coreweave",
+    "microsoft",
+    "nebius-cloud"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Konkurrenz",
+   "zusammenfassung": "Der britische KI-Cloud-Anbieter Nscale könnte seinen geplanten Börsengang verschieben oder gefährden, weil ein wichtiger Ankerkunde aus dem Microsoft-Umfeld wegfällt. Die Meldung betrifft Nebius indirekt, da Nscale ein direkter Wettbewerber im GPU-Cloud-Markt ist und Microsoft ein zentraler Kunde von Nebius ist.",
+   "wirkung": "Ein gescheiterter oder verschobener Nscale-Börsengang könnte die Bewertungsmaßstäbe für neue KI-Cloud-Anbieter dämpfen und zeigt, wie abhängig Neocloud-Anbieter von einzelnen Großkunden sind. Für Nebius ergibt sich daraus eher ein Stimmungseffekt; direkte Auswirkungen auf Umsatz oder den bestehenden Microsoft-Vertrag sind aus der Meldung nicht ableitbar. Die Unsicherheit ist hoch, da Details zum Ankerkunden fehlen.",
+   "sicherheit": 0.45,
+   "erwartung": [
+    -1.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T23:37:55Z",
+   "reaktion": {
+    "start": 106.17,
+    "1h": null,
+    "seit": 0.0
    }
   },
   {
@@ -4390,6 +4492,74 @@
     "start": 13.21,
     "seit": 0.0,
     "1h": null
+   }
+  },
+  {
+   "key": "dc3c1446ed9372:AAPL",
+   "ticker": "AAPL",
+   "titel": "TSMC-Aktie steigt um 3,45 % durch KI-Investitionen und breite Technologie-Rallye",
+   "titel_original": "TSMC stock rises 3.45% on AI investments and broader tech rally",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPU3RNdGVOb1Q2Mi1lTTJVZGVjRnNSSHRuSktUb19CcjRVQ2M1b3NIRTRabFM1NGhCMkhVVjdtb1NLc3I4YnAzUmJvZDgxTkhONVJ2b2ZBbUlmUloyYm9uaWlTZ2pzLWRHb1AxbzlwUi1id1RUZWV4cUdmWjhZdEltSm1kNzVnbXYwdzBPTHdodkY1eEpwX3NSVTUtZnJwZjA5ZTZLc2sxRjZzX0lU?oc=5",
+   "quelle": "scanx.trade",
+   "zeit": "2026-12-19T12:21:36Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "iphone",
+    "mac",
+    "tsmc"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Die Aktie des Apple-Chipfertigers TSMC legte um 3,45 % zu, getragen von KI-Investitionen und einer allgemeinen Erholung im Technologiesektor. Die Meldung selbst enthält kaum Details.",
+   "wirkung": "TSMC fertigt alle A- und M-Chips von Apple, ein Kursanstieg dort spiegelt vor allem die allgemeine Stimmung im Sektor wider. Für Apple ist das indirekt positiv, da die Lieferkette stabil wirkt, der direkte Effekt auf den Apple-Kurs dürfte aber gering sein.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.5
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T23:37:47Z",
+   "reaktion": {
+    "start": 337.76,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "dc3c1446ed9372:NVDA",
+   "ticker": "NVDA",
+   "titel": "TSMC-Aktie steigt um 3,45 % durch KI-Investitionen und breite Technologie-Rally",
+   "titel_original": "TSMC stock rises 3.45% on AI investments and broader tech rally",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPU3RNdGVOb1Q2Mi1lTTJVZGVjRnNSSHRuSktUb19CcjRVQ2M1b3NIRTRabFM1NGhCMkhVVjdtb1NLc3I4YnAzUmJvZDgxTkhONVJ2b2ZBbUlmUloyYm9uaWlTZ2pzLWRHb1AxbzlwUi1id1RUZWV4cUdmWjhZdEltSm1kNzVnbXYwdzBPTHdodkY1eEpwX3NSVTUtZnJwZjA5ZTZLc2sxRjZzX0lU?oc=5",
+   "quelle": "scanx.trade",
+   "zeit": "2026-12-19T12:21:36Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "ki-boom",
+    "nvidia-datacenter",
+    "tsmc"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Zulieferer",
+   "zusammenfassung": "Die TSMC-Aktie legte deutlich zu, getrieben von KI-Investitionen und einer allgemeinen Erholung im Technologiesektor. TSMC fertigt alle Nvidia-GPUs.",
+   "wirkung": "Steigende KI-Investitionen und starke TSMC-Zahlen deuten auf anhaltend hohe Nachfrage nach Nvidia-Chips hin, was positiv für Nvidia sein kann. Die Kursbewegung ist jedoch größtenteils marktgetrieben und kurzfristig.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T23:37:53Z",
+   "reaktion": {
+    "start": 141.22,
+    "1h": null,
+    "seit": 0.0
    }
   },
   {
@@ -10667,7 +10837,8 @@
    "reaktion": {
     "start": 10.42,
     "seit": 0.0,
-    "1h": null
+    "1h": null,
+    "1d": null
    }
   },
   {
@@ -10700,7 +10871,8 @@
    "reaktion": {
     "start": 35.11,
     "1h": null,
-    "seit": 0.0
+    "seit": 0.0,
+    "1d": null
    }
   },
   {
@@ -10735,7 +10907,8 @@
    "reaktion": {
     "start": 106.17,
     "1h": null,
-    "seit": 0.0
+    "seit": 0.0,
+    "1d": null
    }
   },
   {
@@ -10767,7 +10940,8 @@
    "reaktion": {
     "start": 141.22,
     "1h": null,
-    "seit": 0.0
+    "seit": 0.0,
+    "1d": null
    }
   },
   {
@@ -10800,7 +10974,8 @@
    "reaktion": {
     "start": 10.42,
     "seit": 0.0,
-    "1h": null
+    "1h": null,
+    "1d": null
    }
   },
   {
@@ -10833,7 +11008,8 @@
    "reaktion": {
     "start": 141.22,
     "seit": 0.0,
-    "1h": null
+    "1h": null,
+    "1d": null
    }
   },
   {
@@ -10866,7 +11042,8 @@
    "reaktion": {
     "start": 106.17,
     "seit": 0.0,
-    "1h": null
+    "1h": null,
+    "1d": null
    }
   },
   {
