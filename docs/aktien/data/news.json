@@ -1,6 +1,39 @@
 {
- "stand": "2026-12-19T05:37:03Z",
+ "stand": "2026-12-19T05:52:12Z",
  "meldungen": [
+  {
+   "key": "1c9794121578d2:QBTS",
+   "ticker": "QBTS",
+   "titel": "D-Wave gelangt auf die Shortlist von Israels Nexus-Programm, während sich der Quantensektor erholt",
+   "titel_original": "D-Wave Wins Spot on Israel's Nexus Shortlist as Quantum Sector Extends Recovery",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOOXpiUlZaU3U2Uzc4dHNkRjNra0doMjZQNC1PQXRyeUhlcnZCMXh1WWZaaDRlbkN6REZ4Tk1WU1UzbDhqR0Y0ZVRjbVNYQ0J4SzNzbXVHNHBidFFURTVqTHRpaHhBS3BBVWVDTnJib0RlT3FiQ01sVTd3VWk0VVVsNnh4dGN5emRZQTJyNUR5RW5YWmlMMHRCbXNaaEJ5VUNmbk4xMXpiZlM2MnVxbFNCek1pUlJFR21Od2xwNmhNWVhJa1FNV0hKRURTeGNGVUYzcy1FUWg2YWw1LUdZNEtfNU9wLW1pUQ?oc=5",
+   "quelle": "AD HOC NEWS",
+   "zeit": "2026-12-19T05:31:59Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "annealing",
+    "quanten-thema",
+    "staatsfoerderung"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Auftrag",
+   "zusammenfassung": "D-Wave steht laut Meldung auf der Shortlist des israelischen Nexus-Programms, parallel erholt sich der Quantencomputing-Sektor insgesamt. Der Text ist sehr knapp, konkrete Auftragsvolumina oder Vertragsdetails fehlen.",
+   "wirkung": "Eine Aufnahme in ein staatliches Förderprogramm kann Sichtbarkeit und Kundenpipeline stärken und den Kurs leicht stützen. Da die Meldung kaum Details nennt und Shortlists noch keine Verträge sind, dürfte der Effekt begrenzt bleiben und stark von der allgemeinen Sektorstimmung abhängen.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    2.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T05:49:50Z",
+   "reaktion": {
+    "start": 10.42,
+    "seit": 0.0
+   }
+  },
   {
    "key": "afb3db215df0ce:NVDA",
    "ticker": "NVDA",
@@ -324,7 +357,8 @@
    "gefunden": "2026-12-19T05:04:45Z",
    "reaktion": {
     "start": 35.11,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -426,6 +460,40 @@
     "start": 106.17,
     "seit": 0.0,
     "1h": null
+   }
+  },
+  {
+   "key": "aa5115ba00ad90:NVDA",
+   "ticker": "NVDA",
+   "titel": "„Nicht wahr“: Elon Musk widerspricht Bericht über SpaceX-Broadcom-KI-Chip-Deal",
+   "titel_original": "‘Not True’: Elon Musk Shuts Down Report of SpaceX-Broadcom AI Chip Deal",
+   "link": "https://finance.yahoo.com/technology/ai/articles/not-true-elon-musk-shuts-043004049.html?.tsrc=rss",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-19T04:30:04Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "broadcom",
+    "ki-boom",
+    "nvidia-datacenter"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Konkurrenz",
+   "zusammenfassung": "Reuters hatte berichtet, SpaceX arbeite mit Broadcom an einem eigenen KI-Chip, der die Abhängigkeit von Nvidia verringern könnte. Musk hat den Bericht öffentlich zurückgewiesen.",
+   "wirkung": "Der Bericht zeigt, dass große Kunden an Alternativen zu Nvidia arbeiten, was langfristig auf Marktanteile drücken könnte. Durch das Dementi ist der Effekt auf den Kurs aber gering und kurzfristig eher entschärft. Die Lage bleibt unsicher.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -0.5,
+    0.5
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T05:49:45Z",
+   "reaktion": {
+    "start": 141.22,
+    "1h": null,
+    "seit": 0.0
    }
   },
   {
@@ -25174,7 +25242,8 @@
    "reaktion": {
     "start": 137.77,
     "seit": 2.5,
-    "1h": -1.28
+    "1h": -1.28,
+    "1d": null
    }
   },
   {
@@ -25208,7 +25277,8 @@
    "reaktion": {
     "start": 328.73,
     "seit": 2.75,
-    "1h": 0.32
+    "1h": 0.32,
+    "1d": null
    }
   },
   {
@@ -25241,7 +25311,8 @@
    "reaktion": {
     "start": 137.77,
     "seit": 2.5,
-    "1h": -1.28
+    "1h": -1.28,
+    "1d": null
    }
   },
   {
@@ -25276,7 +25347,8 @@
    "reaktion": {
     "start": 137.77,
     "seit": 2.5,
-    "1h": -1.28
+    "1h": -1.28,
+    "1d": null
    }
   },
   {
@@ -25308,7 +25380,8 @@
    "reaktion": {
     "start": 137.77,
     "seit": 2.5,
-    "1h": -1.28
+    "1h": -1.28,
+    "1d": null
    }
   },
   {
@@ -25342,7 +25415,8 @@
    "reaktion": {
     "start": 137.77,
     "seit": 2.5,
-    "1h": -1.28
+    "1h": -1.28,
+    "1d": null
    }
   },
   {
@@ -25376,7 +25450,8 @@
    "reaktion": {
     "start": 102.34,
     "seit": 3.74,
-    "1h": 1.9
+    "1h": 1.9,
+    "1d": null
    }
   },
   {
@@ -28413,6 +28488,40 @@
     "1h": 2.84,
     "seit": 11.8,
     "1d": null
+   }
+  },
+  {
+   "key": "faf886f2dbfb80:AAPL",
+   "ticker": "AAPL",
+   "titel": "Lutnick stellt sich hinter Jensen Huang, Nvidia steigt fast 12 %; taiwanische Börse springt intraday um 1.141 Punkte, TSMC erreicht NT$2.160",
+   "titel_original": "Lutnick Backs Jensen Huang as Nvidia Surges Nearly 12%; Taiwan Stocks Jump 1,141 Points Intraday, TSMC Hits NT$2,160",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB6cVBEVDNDY05MdUU2ZDdfOEtZajhBVGZqRTFNODhtSUFoRERWZzRKUlh3ZGNpUHp1MEFGVE9iNzFieFliVVJLQjVqQlNJdHJRZ1J3Y01OTFpaVGxqcE8yS0VsdE96WE1TeTNuOVI4VUtDN21DVXc?oc=5",
+   "quelle": "BigGo Finance",
+   "zeit": "2026-12-18T01:55:00Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "tsmc",
+    "zoelle"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Der US-Handelsminister unterstützt Nvidia-Chef Jensen Huang, woraufhin die Nvidia-Aktie stark steigt. Auch die taiwanische Börse und der Kurs von TSMC legen deutlich zu.",
+   "wirkung": "Der Kursanstieg bei TSMC, dem Fertiger aller Apple-Chips, spricht für ein positives Sentiment in der Halbleiterbranche und eine stabile politische Lage im Verhältnis zu den USA. Für Apple ist der direkte Effekt gering, da es um Nvidia und Stimmung geht; eine Übertragung auf AAPL ist nur indirekt und unsicher.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T05:49:35Z",
+   "reaktion": {
+    "start": 328.7,
+    "1h": -0.42,
+    "1d": null,
+    "seit": 2.76
    }
   },
   {
@@ -60768,6 +60877,76 @@
    }
   },
   {
+   "key": "ac01e8f2267a42:AAPL",
+   "ticker": "AAPL",
+   "titel": "Samsung und TSMC stecken mehr Geld in US-Investitionen. Das steckt dahinter",
+   "titel_original": "Samsung, TSMC pour more money into US investments. Here's why",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE01eUFZemhlcHpnRFJLWWpmUk5ZOEV5cVkyWDhKQ0hYMk5fck1jQzJOZEl2dkU2M2tRbXBlQ2ZkRXBEVk9GVXB2THJNaUsxWFF1bGRaaGhOemhWWnAyc0VfRjNDQkRWN25kTXJFYV9VbHU?oc=5",
+   "quelle": "머니투데이",
+   "zeit": "2026-12-17T07:20:00Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "samsung",
+    "tsmc",
+    "zoelle"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Kapital",
+   "zusammenfassung": "Samsung und TSMC erhöhen ihre Investitionen in den USA. Ziel ist es, Chipfertigung näher an den US-Markt zu bringen.",
+   "wirkung": "Mehr TSMC-Kapazität in den USA kann die Lieferkette für Apple-Chips robuster machen und das Zollrisiko etwas mindern. Der Effekt auf den Kurs ist langfristig und eher moderat; Samsung als Konkurrent könnte zugleich von Apples Abhängigkeit profitieren.",
+   "sicherheit": 0.55,
+   "erwartung": [
+    -0.5,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T05:49:35Z",
+   "reaktion": {
+    "start": 326.49,
+    "1h": -0.01,
+    "1d": 0.26,
+    "seit": 3.45
+   }
+  },
+  {
+   "key": "ac01e8f2267a42:NVDA",
+   "ticker": "NVDA",
+   "titel": "Samsung und TSMC stecken mehr Geld in US-Investitionen – warum",
+   "titel_original": "Samsung, TSMC pour more money into US investments. Here's why",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE01eUFZemhlcHpnRFJLWWpmUk5ZOEV5cVkyWDhKQ0hYMk5fck1jQzJOZEl2dkU2M2tRbXBlQ2ZkRXBEVk9GVXB2THJNaUsxWFF1bGRaaGhOemhWWnAyc0VfRjNDQkRWN25kTXJFYV9VbHU?oc=5",
+   "quelle": "머니투데이",
+   "zeit": "2026-12-17T07:20:00Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "nvidia-datacenter",
+    "samsung",
+    "tsmc"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "Samsung und TSMC erhöhen ihre Investitionen in den USA. Ziel ist vermutlich ein Ausbau der Fertigungskapazitäten in den Vereinigten Staaten.",
+   "wirkung": "TSMC fertigt alle Nvidia-GPUs, daher kann mehr Kapazität in den USA die Versorgung und Diversifizierung verbessern. Das wirkt eher positiv, wobei die Umsetzung über Jahre dauert und die Wirkung auf den Kurs begrenzt ist.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T05:49:45Z",
+   "reaktion": {
+    "start": 123.06,
+    "1h": 8.98,
+    "1d": 10.79,
+    "seit": 14.76
+   }
+  },
+  {
    "key": "8e3ded2ea2ceaf:AAPL",
    "ticker": "AAPL",
    "titel": "Micron-Aktie: 8,5-Milliarden-Dollar-Deal mit Apple vor den Zahlen",
@@ -61353,6 +61532,40 @@
    }
   },
   {
+   "key": "f1af00d71b59a2:NVDA",
+   "ticker": "NVDA",
+   "titel": "Warum die TSMC-Aktie heute deutlich zulegt",
+   "titel_original": "Warum die TSMC-Aktie heute deutlich zulegt",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObjhFWTcyQ3F1RWpuYUxvTGtHV09OQzBKY1dEUVc0Ykw0ZTRzNnNhYmEyYTdCNE5yejBUNGRPbnk3QUxmdXlNTzhwbkpGeU5ZTmhwckRDQ3c2dmk5S2lFc0l3OERzWFJoUGx1ajdWdWxZMEFvLU83blFlWlhKWGpZbm55dG9sNFlkOXNCU1hzSm12c282R2VKY2Q2V01zZXItNFhwUA?oc=5",
+   "quelle": "Investing.com Deutsch",
+   "zeit": "2026-12-17T06:51:00Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "nvidia-datacenter",
+    "tsmc"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Die TSMC-Aktie legt laut Bericht deutlich zu. Die Meldung nennt als Grund vermutlich allgemeine Marktstimmung oder Branchennachrichten zu Halbleitern.",
+   "wirkung": "Ein Kursanstieg beim wichtigsten Fertiger von Nvidia-GPUs deutet auf positive Erwartungen für die Halbleiterbranche hin. Für Nvidia kann das ein Stimmungssignal sein, ohne direkte Kursgarantie.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T05:49:45Z",
+   "reaktion": {
+    "start": 123.06,
+    "1h": 8.98,
+    "1d": 10.79,
+    "seit": 14.76
+   }
+  },
+  {
    "key": "16aefe37eb288f:IONQ",
    "ticker": "IONQ",
    "titel": "IBM entlässt 230 Mitarbeiter in 10-Minuten-Meeting, Arbeit soll nach Indien wandern",
@@ -61860,6 +62073,41 @@
     "1h": 11.06,
     "seit": 13.7,
     "1d": 11.68
+   }
+  },
+  {
+   "key": "afd97a384e6fe1:NVDA",
+   "ticker": "NVDA",
+   "titel": "TSMC-Aktie: Texas wird zweites Standbein",
+   "titel_original": "TSMC Aktie: Texas wird zweites Standbein",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSm5qMENSaG1UbHhVcUlmYzZBOXJhaFpjWmRqRGpfMVhXYnd6dGVPcEZKWWk3VktxR2lRaHlsSERlLWNiWlc4UDgzSU5YMTFpdkduVXBkYkZCV1VhUHR1dm1JWjVsaXMzajE1ZEFpSWUwODNfYU0zWmNnTWN5M0xiZFZB?oc=5",
+   "quelle": "Kapitalmarktexperten",
+   "zeit": "2026-12-17T06:15:44Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "exportverbot",
+    "nvidia-datacenter",
+    "tsmc"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "TSMC baut laut Meldung in Texas einen zweiten wichtigen Produktionsstandort auf. Damit soll die Fertigung geografisch breiter aufgestellt werden.",
+   "wirkung": "Ein zweiter US-Standort reduziert das Risiko eines Engpasses bei Nvidia-Chips und kann die Versorgungssicherheit erhöhen. Positiv für Nvidia, aber die Kapazität steht erst mittelfristig zur Verfügung.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T05:49:45Z",
+   "reaktion": {
+    "start": 123.06,
+    "1h": 8.98,
+    "1d": 10.79,
+    "seit": 14.76
    }
   },
   {
