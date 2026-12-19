@@ -1,6 +1,72 @@
 {
- "stand": "2026-12-19T21:09:55Z",
+ "stand": "2026-12-19T21:24:56Z",
  "meldungen": [
+  {
+   "key": "5039acf806f628:AAPL",
+   "ticker": "AAPL",
+   "titel": "TSMC wählt Texas für 22,6-Milliarden-Dollar-Chipwerk, da Auslandskosten die Margen belasten",
+   "titel_original": "TSMC picks Texas for $22.6 billion chip plant as overseas costs weigh on margins",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYi1GemxnYnVHaHJzRXpyVjZuU3gyQ3lGcWw0Ynh5aW01NXAzY2RvdzR2ZmlSRW50SGtCM0lqcHdzcFZCblE3WUY1UThGRkVNd3NaX3hRYXhFTTRPaGUxVG1aUlhCNlJNQXpUNGFjV3pza2ZwUEdiUkpHZHZTamllbUJ4Z2VGVGtOWTdCNk5GRnZFUmFCZmRSU2FUd2lTTzllMmVfTUEyZ25kZw?oc=5",
+   "quelle": "PrimeXBT",
+   "zeit": "2026-12-19T21:01:44Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "iphone",
+    "mac",
+    "tsmc",
+    "zoelle"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 2,
+   "zeitraum": "langfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "TSMC investiert 22,6 Milliarden US-Dollar in ein neues Chipwerk in Texas. Gleichzeitig belasten höhere Kosten im Ausland die Margen des Chipherstellers.",
+   "wirkung": "Apple bezieht seine A- und M-Chips von TSMC, daher betrifft der Ausbau in den USA indirekt auch Apple. Eine US-Fertigung könnte Lieferrisiken aus Taiwan mindern und zu Zöllen oder Handelsstreit passen, kann aber die Chipkosten erhöhen. Der Effekt auf den Apple-Kurs dürfte gering und erst langfristig sichtbar sein.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -0.5,
+    0.5
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T21:22:21Z",
+   "reaktion": {
+    "start": 337.76,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "5039acf806f628:NVDA",
+   "ticker": "NVDA",
+   "titel": "TSMC wählt Texas für 22,6-Milliarden-Dollar-Chipwerk, da Auslandskosten die Margen belasten",
+   "titel_original": "TSMC picks Texas for $22.6 billion chip plant as overseas costs weigh on margins",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYi1GemxnYnVHaHJzRXpyVjZuU3gyQ3lGcWw0Ynh5aW01NXAzY2RvdzR2ZmlSRW50SGtCM0lqcHdzcFZCblE3WUY1UThGRkVNd3NaX3hRYXhFTTRPaGUxVG1aUlhCNlJNQXpUNGFjV3pza2ZwUEdiUkpHZHZTamllbUJ4Z2VGVGtOWTdCNk5GRnZFUmFCZmRSU2FUd2lTTzllMmVfTUEyZ25kZw?oc=5",
+   "quelle": "PrimeXBT",
+   "zeit": "2026-12-19T21:01:44Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "nvidia-datacenter",
+    "tsmc"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "TSMC plant ein neues Chipwerk in Texas mit einem Volumen von 22,6 Milliarden US-Dollar. Gleichzeitig belasten höhere Kosten im Ausland die Margen des Zulieferers.",
+   "wirkung": "Da TSMC alle Nvidia-GPUs fertigt, könnte ein US-Werk die Lieferkette langfristig robuster machen, was für Nvidia eher positiv ist. Steigende Kosten bei TSMC könnten sich jedoch in höheren Fertigungspreisen niederschlagen. Die Auswirkungen auf den Nvidia-Kurs sind kurzfristig gering und mit Unsicherheit behaftet.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T21:22:28Z",
+   "reaktion": {
+    "start": 141.22,
+    "seit": 0.0
+   }
+  },
   {
    "key": "41353e1f90090d:NBIS",
    "ticker": "NBIS",
@@ -162,7 +228,8 @@
    "gefunden": "2026-12-19T20:22:32Z",
    "reaktion": {
     "start": 106.17,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -196,7 +263,8 @@
    "gefunden": "2026-12-19T20:22:14Z",
    "reaktion": {
     "start": 337.76,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -228,7 +296,8 @@
    "gefunden": "2026-12-19T20:22:25Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -263,6 +332,71 @@
     "start": 141.22,
     "seit": 0.0,
     "1h": null
+   }
+  },
+  {
+   "key": "613298b94772c7:NVDA",
+   "ticker": "NVDA",
+   "titel": "Microsoft beschleunigt Umstellung auf post-quantenkryptografische Verfahren bis Ende 2027, begründet mit KI-getriebenen Bedrohungen",
+   "titel_original": "Microsoft Accelerates Post-Quantum Cryptography Transition to End of 2027, Citing AI-Driven Cryptographic Threats",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxONDFuakhFRFpWNmhEbUtIVVozcXJQaWpHMlJFVEZjd1NPdERXQVhNa0JVb3VZRTJZZEE1aC1oNmlZTDBFdmNmc2JoOU5NMFVmZzVVcWRfZlVaMGwyTDNzMXBPcDkxVE5Bck9WUmlFak5PUTNvbk41eFdRa2hlZ0I3MmZqV2pvWnV1ZkNUSUFRY3h6YzFPdFcwUEFfMjByZUk2cmhsTURNUXNfYVlDWUd5TXE0Q2dVRzk5X29iUHBPUFUzWmlyOWFaOHpldG1PcDVheURNYjNVNWp1eF8yMEdRbDFn0gHnAUFVX3lxTE1PV055TDRQWU1tbFZ0aVVVME9vTWNFREtQTXBvMGpORktsc2Vkb1ZPVllHLUUxNE9IYmNuSVE5b3hIQ1hMQ0NLV1Frb04yV1pDVm0xS1Jxb2sxaUpETTlBZTBKdmN2YXZUdVMzZ2d1TEEwNXhxaEQ2U1dWR2RQS3A2anJPS1AwQkRrbEFmUkprbnFZNUZqRXZfa3hzUm53TVNUNU5wWkI1U2tNeHMwS0p3a20zOXktcC10bmVTUEtPTjVsTW1USDhJdHkyU0I5YkVucThsa1lPeEk3LXdwX0MyNnNVT2xHYw?oc=5",
+   "quelle": "Quantum Computing Report",
+   "zeit": "2026-12-19T19:51:43Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "langfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "Microsoft will seine Verschlüsselung bis Ende 2027 auf quantensichere Verfahren umstellen. Als Grund nennt der Konzern KI-getriebene kryptografische Bedrohungen.",
+   "wirkung": "Die Meldung betrifft Nvidia nur indirekt, da Microsoft ein großer GPU-Kunde ist, die Sicherheitsumstellung aber keine unmittelbare Nachfrage nach Nvidia-Produkten erzeugt. Möglich ist ein langfristiger Impuls für Sicherheitsinvestitionen in Rechenzentren. Der Effekt auf den Kurs dürfte vernachlässigbar sein.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T21:22:28Z",
+   "reaktion": {
+    "start": 141.22,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "613298b94772c7:NBIS",
+   "ticker": "NBIS",
+   "titel": "Microsoft beschleunigt Umstellung auf post-quantensichere Kryptografie bis Ende 2027, begründet mit KI-gestützten Bedrohungen für Verschlüsselung",
+   "titel_original": "Microsoft Accelerates Post-Quantum Cryptography Transition to End of 2027, Citing AI-Driven Cryptographic Threats",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxONDFuakhFRFpWNmhEbUtIVVozcXJQaWpHMlJFVEZjd1NPdERXQVhNa0JVb3VZRTJZZEE1aC1oNmlZTDBFdmNmc2JoOU5NMFVmZzVVcWRfZlVaMGwyTDNzMXBPcDkxVE5Bck9WUmlFak5PUTNvbk41eFdRa2hlZ0I3MmZqV2pvWnV1ZkNUSUFRY3h6YzFPdFcwUEFfMjByZUk2cmhsTURNUXNfYVlDWUd5TXE0Q2dVRzk5X29iUHBPUFUzWmlyOWFaOHpldG1PcDVheURNYjNVNWp1eF8yMEdRbDFn0gHnAUFVX3lxTE1PV055TDRQWU1tbFZ0aVVVME9vTWNFREtQTXBvMGpORktsc2Vkb1ZPVllHLUUxNE9IYmNuSVE5b3hIQ1hMQ0NLV1Frb04yV1pDVm0xS1Jxb2sxaUpETTlBZTBKdmN2YXZUdVMzZ2d1TEEwNXhxaEQ2U1dWR2RQS3A2anJPS1AwQkRrbEFmUkprbnFZNUZqRXZfa3hzUm53TVNUNU5wWkI1U2tNeHMwS0p3a20zOXktcC10bmVTUEtPTjVsTW1USDhJdHkyU0I5YkVucThsa1lPeEk3LXdwX0MyNnNVT2xHYw?oc=5",
+   "quelle": "Quantum Computing Report",
+   "zeit": "2026-12-19T19:51:43Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft",
+    "nebius-cloud"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "langfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "Microsoft will seine Verschlüsselungsverfahren bis Ende 2027 auf quantensichere Standards umstellen, weil KI-gestützte Angriffe auf Kryptografie als wachsende Gefahr gelten. Die Meldung stammt aus einem Fachmedium ohne Bezug zu Nebius-Geschäftszahlen.",
+   "wirkung": "Für Nebius ergibt sich daraus kaum ein direkter Effekt, da es sich um eine interne Sicherheitsmaßnahme des Kunden Microsoft handelt. Mittelbar könnte der Trend zu Sicherheitsinvestitionen in Rechenzentren sprechen, das ist aber sehr spekulativ und kursseitig praktisch nicht messbar.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T21:22:33Z",
+   "reaktion": {
+    "start": 106.17,
+    "1h": null,
+    "seit": 0.0
    }
   },
   {
@@ -12057,7 +12191,8 @@
    "reaktion": {
     "start": 36.72,
     "seit": 0.0,
-    "1h": null
+    "1h": null,
+    "1d": null
    }
   },
   {
@@ -12091,7 +12226,8 @@
    "reaktion": {
     "start": 10.42,
     "seit": 0.0,
-    "1h": null
+    "1h": null,
+    "1d": null
    }
   },
   {
@@ -12123,7 +12259,8 @@
    "reaktion": {
     "start": 36.72,
     "seit": 0.0,
-    "1h": null
+    "1h": null,
+    "1d": null
    }
   },
   {
@@ -12155,7 +12292,8 @@
    "reaktion": {
     "start": 337.76,
     "1h": null,
-    "seit": 0.0
+    "seit": 0.0,
+    "1d": null
    }
   },
   {
@@ -12188,7 +12326,8 @@
    "reaktion": {
     "start": 106.17,
     "seit": 0.0,
-    "1h": null
+    "1h": null,
+    "1d": null
    }
   },
   {
@@ -12221,7 +12360,8 @@
    "reaktion": {
     "start": 106.17,
     "1h": null,
-    "seit": 0.0
+    "seit": 0.0,
+    "1d": null
    }
   },
   {
@@ -12259,7 +12399,8 @@
    "reaktion": {
     "start": 141.22,
     "seit": 0.0,
-    "1h": null
+    "1h": null,
+    "1d": null
    }
   },
   {
@@ -12291,7 +12432,8 @@
    "reaktion": {
     "start": 141.22,
     "seit": 0.0,
-    "1h": null
+    "1h": null,
+    "1d": null
    }
   },
   {
@@ -19665,6 +19807,42 @@
     "seit": 4.67,
     "1h": 1.61,
     "1d": null
+   }
+  },
+  {
+   "key": "ccb9455024c61e:NBIS",
+   "ticker": "NBIS",
+   "titel": "CoreWeave-Schulden gefährden die Stabilität des KI-Rechenbooms",
+   "titel_original": "CoreWeave Debt Threatens Stability of the AI Computing Boom",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBlY3E2MEllMGRZSWxaY0h2QTlQQ1ppTlg2THk2a2RNRWxzLWdjUDNVRC13Q1IwMnpUOFFSa0c5blRlZTE1ejU4dDNJSTU1NkJfTklicFpZS21GY3NUYmlPS29Cbzc?oc=5",
+   "quelle": "BeritaJejaring.co.id",
+   "zeit": "2026-12-18T16:16:22Z",
+   "via": "coreweave",
+   "via_name": "CoreWeave",
+   "knoten": [
+    "coreweave",
+    "finanzierung",
+    "ki-boom",
+    "nebius-cloud"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Finanzierung",
+   "zusammenfassung": "Ein Meinungsbeitrag aus einer wenig bekannten Quelle warnt, dass die hohe Verschuldung von CoreWeave den Boom bei KI-Rechenkapazitäten bedrohen könnte. Neue Fakten oder Zahlen nennt die Meldung nicht.",
+   "wirkung": "Als direkter Konkurrent von Nebius im Markt für KI-Cloud-Kapazitäten könnte eine Schuldenkrise bei CoreWeave das Vertrauen in den Sektor und in die Finanzierung von Rechenzentren dämpfen. Da der Beitrag keine neuen Daten liefert und Nebius selbst stark von Kapitalerhöhungen abhängt, ist die Wirkung eher ein Stimmungsthema mit ungewissem Ausmaß.",
+   "sicherheit": 0.55,
+   "erwartung": [
+    -2.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T21:22:33Z",
+   "reaktion": {
+    "start": 104.46,
+    "1h": 1.28,
+    "1d": null,
+    "seit": 1.64
    }
   },
   {
