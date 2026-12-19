@@ -1,6 +1,104 @@
 {
- "stand": "2026-12-19T10:22:59Z",
+ "stand": "2026-12-19T10:38:16Z",
  "meldungen": [
+  {
+   "key": "af388e3e56c0a3:AAPL",
+   "ticker": "AAPL",
+   "titel": "Hon Hai-Aktie: Foxconn kooperiert bei Ermittlungen zu Chipdiebstahl",
+   "titel_original": "Hon Hai-Aktie: Foxconn kooperiert bei Ermittlungen zu Chipdiebstahl",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdWJXRmk5VHB0Q25KOGstdVhHMi0tS1otUmtCUEJwRVlpa25wQU14cm9GTEVvbXc2TnB2aHpWSW1GQjRTZjBrSE15QVBHRUh3eEhuaEp6ZDdjdlRuS3dRbTVnQjZQa2Zfd0ZVaDJvNXlrSkJiZVhuNjZXWFdqZWlpaUt2c1YzOEtRc09NUEsxaUxWeGZwa3JVblJmUDNrdGFiYjZxaXpMVVI5WFZBWkZVcTAweVNBbi1BVDBhVDktanVGWW0zMG9LUw?oc=5",
+   "quelle": "AD HOC NEWS",
+   "zeit": "2026-12-19T10:27:19Z",
+   "via": "foxconn",
+   "via_name": "Foxconn",
+   "knoten": [
+    "foxconn",
+    "iphone"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Recht",
+   "zusammenfassung": "Foxconn, der wichtigste iPhone-Montagepartner, arbeitet mit Ermittlern wegen eines mutmaßlichen Chipdiebstahls zusammen. Konkrete Details zum Umfang fehlen in der Meldung.",
+   "wirkung": "Ein Ermittlungsverfahren bei einem zentralen Zulieferer kann Unsicherheit über Lieferketten und mögliche Reputationsschäden erzeugen. Ob Apple direkt betroffen ist, bleibt unklar; die Auswirkung auf den Kurs dürfte gering bleiben, solange keine Produktionsstörungen folgen.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -0.5,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T10:35:37Z",
+   "reaktion": {
+    "start": 337.76,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "98a9c1b65e9951:AAPL",
+   "ticker": "AAPL",
+   "titel": "Taiwan Semiconductor Manufacturing-Aktie: TSMC plant US-Fabrik",
+   "titel_original": "Taiwan Semiconductor Manufacturing-Aktie: TSMC plant US-Fabrik",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdmgxZUJyNGVucG14cWVsWUZXZGtUVVdNY25QUkF0b1o4R093UmM1MWJEbkk2amQ3ZkdGbFFDUC10eml6Tm52R1g4TjBrZkVEQks5SnJWcm9QTkpXbzA3RV91UzhURlJwTjdsSjdubGlFbnhhbE5JREV3UnVnemg2VmQwa0lTX1l3LUp2eHhtZ2NKOVJBcEZGR3A4Rzh0ZUNFbkVCcDd0VnpmN3R6UlpKamdCdEtJVXpDcUJIM2VZem5Vdw?oc=5",
+   "quelle": "AD HOC NEWS",
+   "zeit": "2026-12-19T10:22:38Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "iphone",
+    "mac",
+    "tsmc",
+    "zoelle"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "langfristig",
+   "kategorie": "Produktion",
+   "zusammenfassung": "TSMC plant den Bau einer Fabrik in den USA. Das ist ein Ausbau der Fertigungskapazität außerhalb Taiwans.",
+   "wirkung": "TSMC fertigt alle A- und M-Chips von Apple. Eine US-Fertigung kann die Lieferkette gegenüber Zöllen und geopolitischen Risiken robuster machen, wirkt sich aber erst langfristig aus und ist für den Kurs vermutlich weitgehend eingepreist.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.5
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T10:35:37Z",
+   "reaktion": {
+    "start": 337.76,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "98a9c1b65e9951:NVDA",
+   "ticker": "NVDA",
+   "titel": "Taiwan Semiconductor Manufacturing-Aktie: TSMC plant US-Fabrik",
+   "titel_original": "Taiwan Semiconductor Manufacturing-Aktie: TSMC plant US-Fabrik",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdmgxZUJyNGVucG14cWVsWUZXZGtUVVdNY25QUkF0b1o4R093UmM1MWJEbkk2amQ3ZkdGbFFDUC10eml6Tm52R1g4TjBrZkVEQks5SnJWcm9QTkpXbzA3RV91UzhURlJwTjdsSjdubGlFbnhhbE5JREV3UnVnemg2VmQwa0lTX1l3LUp2eHhtZ2NKOVJBcEZGR3A4Rzh0ZUNFbkVCcDd0VnpmN3R6UlpKamdCdEtJVXpDcUJIM2VZem5Vdw?oc=5",
+   "quelle": "AD HOC NEWS",
+   "zeit": "2026-12-19T10:22:38Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "nvidia-datacenter",
+    "tsmc"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "langfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "TSMC plant den Bau einer US-Fabrik. TSMC fertigt alle Nvidia-GPUs, eine zusätzliche US-Produktionsbasis könnte die Lieferkette langfristig diversifizieren.",
+   "wirkung": "Eine US-Fertigung könnte Nvidia langfristig gegen geopolitische Risiken in Taiwan absichern und Lieferengpässe verringern. Kurzfristig dürfte der Effekt gering sein, da die Anlagen erst Jahre später produzieren und Kosten oder Verzögerungen unsicher bleiben.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T10:35:43Z",
+   "reaktion": {
+    "start": 141.22,
+    "seit": 0.0
+   }
+  },
   {
    "key": "92a5da82d49b37:AAPL",
    "ticker": "AAPL",
@@ -29,6 +127,39 @@
    ],
    "methode": "ki",
    "gefunden": "2026-12-19T10:20:26Z",
+   "reaktion": {
+    "start": 337.76,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "d867c14e0526fa:AAPL",
+   "ticker": "AAPL",
+   "titel": "Apple-Aktie: Micron-Partnerschaft sichert 8,5 Milliarden USD für Speicher",
+   "titel_original": "Apple stock: Micron partnership commits USD 8.5 billion to memory",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPaHcxUE4xNVRtTnpGUGgzYlpUSzd0Tk4zWFlZTXVKOTh0bExDOXZ3S21NRzBkSzczUUFPaEpfelFzaFRnV0paUUNJSEFLYnlhMFY2ZlRxaHZDTU52eFF1QjIzNzhIYkJMYlFfTHJOeXFZNkZBbnBhUGxfaVJiSndVMHVJMTZVTjFETEctTWFjd0VGYmFxTHdGTlJKdHpTamdSUXlIVWFTdWo3Q1dwa2IyMk1rUEVVb29mV1BNNWhmZ2JGVlIyYUE?oc=5",
+   "quelle": "AD HOC NEWS",
+   "zeit": "2026-12-19T10:13:29Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "apple-intelligence",
+    "iphone",
+    "mac"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 3,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "Apple hat laut Meldung eine Partnerschaft mit Micron geschlossen, die 8,5 Milliarden USD für Speicherchips vorsieht. Die Details der Vereinbarung sind in der Kurzmeldung nicht vollständig erläutert.",
+   "wirkung": "Gesicherte Speicherversorgung kann Kosten stabilisieren und Engpässe bei iPhone- und Mac-Produktion verringern, was positiv für die Margen wäre. Die Größenordnung ist bedeutend, die tatsächliche Wirkung hängt aber von Konditionen und Preisentwicklung am Speichermarkt ab.",
+   "sicherheit": 0.55,
+   "erwartung": [
+    0.5,
+    2.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T10:35:37Z",
    "reaktion": {
     "start": 337.76,
     "seit": 0.0
@@ -161,7 +292,8 @@
    "gefunden": "2026-12-19T09:50:33Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -194,7 +326,8 @@
    "gefunden": "2026-12-19T09:50:26Z",
    "reaktion": {
     "start": 337.76,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -226,7 +359,8 @@
    "gefunden": "2026-12-19T09:50:33Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -257,7 +391,8 @@
    "gefunden": "2026-12-19T10:20:33Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -289,7 +424,8 @@
    "gefunden": "2026-12-19T10:20:37Z",
    "reaktion": {
     "start": 106.17,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -2640,6 +2776,73 @@
     "start": 141.22,
     "seit": 0.0,
     "1h": null
+   }
+  },
+  {
+   "key": "58f172f2faa44a:AAPL",
+   "ticker": "AAPL",
+   "titel": "TSMC will Auto-Chip-Prozess und Kapazitätsunterstützung in China fortführen",
+   "titel_original": "TSMC to Continue Auto-Grade Process and Capacity Support in China",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBvUlJmLW93MF8tNkRHVUZUY1RZXzJkbXBOaEozVmEtQWZsTlYwcnItZy1ZcjUyYnJ1QTcyTkFobHVXM2lTUWs4MjlUVDBCYWpnWlY1VWEyQk8?oc=5",
+   "quelle": "www.tokenpost.com",
+   "zeit": "2026-12-19T03:33:00Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "china",
+    "tsmc"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Produktion",
+   "zusammenfassung": "TSMC setzt laut Meldung die Fertigung und Kapazitätsunterstützung für Autochips in China fort. Es handelt sich um eine Fortführung bestehender Aktivitäten.",
+   "wirkung": "Die Meldung betrifft vor allem den Automobilbereich und hat für Apple nur indirekte Bedeutung. Eine spürbare Kursbewegung ist unwahrscheinlich.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T10:35:37Z",
+   "reaktion": {
+    "start": 337.76,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "58f172f2faa44a:NVDA",
+   "ticker": "NVDA",
+   "titel": "TSMC setzt Auto-Fertigungsstandards und Kapazitätsunterstützung in China fort",
+   "titel_original": "TSMC to Continue Auto-Grade Process and Capacity Support in China",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBvUlJmLW93MF8tNkRHVUZUY1RZXzJkbXBOaEozVmEtQWZsTlYwcnItZy1ZcjUyYnJ1QTcyTkFobHVXM2lTUWs4MjlUVDBCYWpnWlY1VWEyQk8?oc=5",
+   "quelle": "www.tokenpost.com",
+   "zeit": "2026-12-19T03:33:00Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "china",
+    "nvidia-auto",
+    "tsmc"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "TSMC will die Prozessstandards für Automobilchips und die Kapazitätsunterstützung in China beibehalten. Der Bericht betrifft vor allem Auto-Chips und nur indirekt Nvidia.",
+   "wirkung": "Für Nvidias Rechenzentrums-GPUs ist der Effekt gering. Ein stabiler Zugang zu TSMC-Kapazität in China ist positiv, die Bedeutung für Nvidia bleibt aber begrenzt und hängt von den Exportregeln ab.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T10:35:43Z",
+   "reaktion": {
+    "start": 141.22,
+    "1h": null,
+    "seit": 0.0
    }
   },
   {
@@ -22291,6 +22494,74 @@
    }
   },
   {
+   "key": "bc27168f969567:AAPL",
+   "ticker": "AAPL",
+   "titel": "TSMC (NYSE: TSM) bekennt sich zu Texas-Fabrik und gibt Ausblick vor",
+   "titel_original": "TSMC (NYSE: TSM) Commits to Texas Fab, Sets Guidance",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPUjlPMnN4UUZ4Um1BTFlwcDZQZkhrWWktZTdKVEhvb1EtSjdpREltZ3lZTmU0LWlYNkVqUF9lOVQwdzZHWlA2cW03WHk2MXJzWWhqRUtwVFJnNjBWLXVMbXZNaUE4ajhQTThRR2podUp1N3FUaUdPZWx1WUdha1lOQ24tRzhmcUFZOC12ejdVM203ZmliMW41U3dxeDhYQVlFRDlJTl9vc0JOeUpmb2cya3dYZVBIOF9NblU5RF9UQWIyZmFVTEd4TXdxVEtKMUJBSWk5UXNyWQ?oc=5",
+   "quelle": "Kalkine India",
+   "zeit": "2026-12-18T11:22:00Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "iphone",
+    "mac",
+    "tsmc",
+    "zoelle"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Prognose",
+   "zusammenfassung": "TSMC bekräftigt das Engagement für eine Fabrik in Texas und hat einen Ausblick gegeben. Die genaue Prognose ist der Kurzmeldung nicht zu entnehmen.",
+   "wirkung": "Ein klares Bekenntnis zur US-Fertigung stützt die Erwartung stabiler Chiplieferungen an Apple und mindert Zollrisiken etwas. Die Wirkung auf den Apple-Kurs bleibt aber indirekt und eher moderat.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T10:35:37Z",
+   "reaktion": {
+    "start": 328.7,
+    "1h": -0.42,
+    "seit": 2.76
+   }
+  },
+  {
+   "key": "bc27168f969567:NVDA",
+   "ticker": "NVDA",
+   "titel": "TSMC (NYSE: TSM) verpflichtet sich zu Fab in Texas und setzt Prognose",
+   "titel_original": "TSMC (NYSE: TSM) Commits to Texas Fab, Sets Guidance",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPUjlPMnN4UUZ4Um1BTFlwcDZQZkhrWWktZTdKVEhvb1EtSjdpREltZ3lZTmU0LWlYNkVqUF9lOVQwdzZHWlA2cW03WHk2MXJzWWhqRUtwVFJnNjBWLXVMbXZNaUE4ajhQTThRR2podUp1N3FUaUdPZWx1WUdha1lOQ24tRzhmcUFZOC12ejdVM203ZmliMW41U3dxeDhYQVlFRDlJTl9vc0JOeUpmb2cya3dYZVBIOF9NblU5RF9UQWIyZmFVTEd4TXdxVEtKMUJBSWk5UXNyWQ?oc=5",
+   "quelle": "Kalkine India",
+   "zeit": "2026-12-18T11:22:00Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "nvidia-datacenter",
+    "tsmc"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Prognose",
+   "zusammenfassung": "TSMC bestätigt sein Engagement für eine Fabrik in Texas und hat einen Ausblick veröffentlicht. Die Prognose wird als Orientierung für die Geschäftsentwicklung gewertet.",
+   "wirkung": "Eine stabile TSMC-Prognose und die Texas-Fabrik stützen die Erwartung an eine sichere Versorgung mit fortschrittlichen Chips, was für Nvidia positiv ist. Die genauen Zahlen der Prognose fehlen in der Meldung, daher bleibt die Einschätzung unsicher.",
+   "sicherheit": 0.55,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T10:35:43Z",
+   "reaktion": {
+    "start": 137.949,
+    "1h": -1.17,
+    "seit": 2.37
+   }
+  },
+  {
    "key": "8e6f54dda56476:NVDA",
    "ticker": "NVDA",
    "titel": "Nvidia vs. Broadcom vs. Micron: Welche Chip-Aktie ist 2027 die beste Kaufoption?",
@@ -22891,7 +23162,8 @@
    "reaktion": {
     "start": 137.77,
     "seit": 2.5,
-    "1h": -1.28
+    "1h": -1.28,
+    "1d": null
    }
   },
   {
@@ -22926,7 +23198,8 @@
    "reaktion": {
     "start": 137.77,
     "seit": 2.5,
-    "1h": -1.28
+    "1h": -1.28,
+    "1d": null
    }
   },
   {
@@ -22959,7 +23232,8 @@
    "reaktion": {
     "start": 137.77,
     "1h": -1.28,
-    "seit": 2.5
+    "seit": 2.5,
+    "1d": null
    }
   },
   {
@@ -22993,7 +23267,8 @@
    "reaktion": {
     "start": 137.77,
     "seit": 2.5,
-    "1h": -1.28
+    "1h": -1.28,
+    "1d": null
    }
   },
   {
@@ -23025,7 +23300,8 @@
    "reaktion": {
     "start": 328.73,
     "1h": 0.32,
-    "seit": 2.75
+    "seit": 2.75,
+    "1d": null
    }
   },
   {
@@ -23059,7 +23335,8 @@
    "reaktion": {
     "start": 137.77,
     "1h": -1.28,
-    "seit": 2.5
+    "seit": 2.5,
+    "1d": null
    }
   },
   {
@@ -23092,7 +23369,8 @@
    "reaktion": {
     "start": 102.34,
     "1h": 1.9,
-    "seit": 3.74
+    "seit": 3.74,
+    "1d": null
    }
   },
   {
@@ -23124,7 +23402,8 @@
    "reaktion": {
     "start": 137.77,
     "seit": 2.5,
-    "1h": -1.28
+    "1h": -1.28,
+    "1d": null
    }
   },
   {
@@ -23158,7 +23437,8 @@
    "reaktion": {
     "start": 102.34,
     "seit": 3.74,
-    "1h": 1.9
+    "1h": 1.9,
+    "1d": null
    }
   },
   {
