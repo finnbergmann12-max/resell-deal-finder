@@ -1,6 +1,137 @@
 {
- "stand": "2026-12-19T20:09:50Z",
+ "stand": "2026-12-19T20:24:58Z",
  "meldungen": [
+  {
+   "key": "af035c25455bfb:NBIS",
+   "ticker": "NBIS",
+   "titel": "Microsoft Aktie: Morgan Stanleys Favorit für 2027",
+   "titel_original": "Microsoft Aktie: Morgan Stanleys Favorit für 2027!",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVEQ3SWFoN1M0RWxUQVpJb05BMDVFNzg0VEZMY0pvMFFnWkpQTWNXNEZUNWcyeWhwTFFMektWVUw0cGI4X2UyLXdBNjJzNDdVLVAwYmp6dHdxdl9QcG1QMW5yaHowQzZCTUo5a2xOMjExb1Q3N05McUFvSG5TVW1vam9sQldmbEhvYWNJ?oc=5",
+   "quelle": "Finanztrends",
+   "zeit": "2026-12-19T20:19:11Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft",
+    "nebius-cloud"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 1,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Morgan Stanley nennt Microsoft als Favoriten für 2027. Es handelt sich um eine allgemeine Analystenmeinung ohne neue Unternehmensdaten.",
+   "wirkung": "Für Nebius ist der Effekt nur indirekt, da Microsoft ein großer Kunde mit Vertrag über rund 17,4 Mrd. $ ist. Eine positive Stimmung bei Microsoft stützt die Nachfrage nach KI-Rechenkapazität nur schwach. Die Meldung hat kaum Einfluss auf den Nebius-Kurs.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.5
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T20:22:32Z",
+   "reaktion": {
+    "start": 106.17,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "6425d9f5775fad:AAPL",
+   "ticker": "AAPL",
+   "titel": "Ist die Taiwan-Semiconductor-Aktie ein Kauf, nachdem sie Texas für ein neues Chipwerk gewählt hat?",
+   "titel_original": "Is Taiwan Semiconductor Stock a Buy After It Picked Texas for a New Chip Plant?",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcFl3QzRrUF9ZTHVvY0VIYTRVYmQtT0JuTmc3WHhmTFVoU2J4Q1NGOXRZSzlkLTZNQnpTSmFhYXZnT2ZMdzJIbHVDdXlvV3g4X1A1VTVuMTBxQmVDUUNvRURVRFdRTXA5S2JGZU9WMWxDSW5NQlpMTEktMWZPc3h0eUVCWUtOaEY5OGdaaWRzaC05UmJlazNJLWhyTGkyaUtWSXZfZ1ZMbkVkT3F3M1hlMVZRaGRNZWd2d3luRXJn?oc=5",
+   "quelle": "The Motley Fool",
+   "zeit": "2026-12-19T20:13:02Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "iphone",
+    "mac",
+    "tsmc",
+    "zoelle"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Zulieferer",
+   "zusammenfassung": "Ein Fachartikel von The Motley Fool thematisiert die Entscheidung von TSMC, ein neues Chipwerk in Texas zu errichten. Es handelt sich um eine Meinungs- und Analysemeldung ohne neue Unternehmensdaten.",
+   "wirkung": "TSMC fertigt alle A- und M-Chips von Apple, ein US-Werk kann die Lieferkette stabilisieren und das Zoll- und Standortrisiko gegenüber Taiwan verringern. Der Effekt auf den Apple-Kurs ist aber indirekt und vor allem mittelfristig; die Meldung selbst enthält keine neuen Fakten.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T20:22:14Z",
+   "reaktion": {
+    "start": 337.76,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "6425d9f5775fad:NVDA",
+   "ticker": "NVDA",
+   "titel": "Ist die TSMC-Aktie ein Kauf, nachdem das Unternehmen einen Standort in Texas für ein neues Chipwerk gewählt hat?",
+   "titel_original": "Is Taiwan Semiconductor Stock a Buy After It Picked Texas for a New Chip Plant?",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcFl3QzRrUF9ZTHVvY0VIYTRVYmQtT0JuTmc3WHhmTFVoU2J4Q1NGOXRZSzlkLTZNQnpTSmFhYXZnT2ZMdzJIbHVDdXlvV3g4X1A1VTVuMTBxQmVDUUNvRURVRFdRTXA5S2JGZU9WMWxDSW5NQlpMTEktMWZPc3h0eUVCWUtOaEY5OGdaaWRzaC05UmJlazNJLWhyTGkyaUtWSXZfZ1ZMbkVkT3F3M1hlMVZRaGRNZWd2d3luRXJn?oc=5",
+   "quelle": "The Motley Fool",
+   "zeit": "2026-12-19T20:13:02Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "nvidia-datacenter",
+    "tsmc"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "TSMC hat Texas als Standort für ein neues Chipwerk gewählt. Der Artikel ist eine Kaufempfehlungs-Frage ohne neue Zahlen.",
+   "wirkung": "TSMC fertigt alle Nvidia-GPUs, daher kann eine zusätzliche US-Fertigungskapazität die Lieferbasis langfristig stabilisieren. Kurzfristig dürfte der Effekt gering sein, da das Werk erst in Jahren produziert.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T20:22:25Z",
+   "reaktion": {
+    "start": 141.22,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "9bc5374786e93f:NVDA",
+   "ticker": "NVDA",
+   "titel": "\"Samsung bei 600.000 ₩\" vs. \"Samsung bei 230.000 ₩\"... Warum liegen die Prognosen der Brokerhäuser für SK Hynix so weit auseinander, zwischen 1,05 und 3,8 Millionen ₩?",
+   "titel_original": "“Samsung at ₩600,000” vs. “Samsung at ₩230,000”... Why Are Brokerages’ Forecasts for SK hynix Also Worlds Apart, Ranging From ₩1.05 Million to ₩3.8 Million?",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1COTdlWlZJR2dSTFdpeHpIOWN1OWVwTlNCYmlfOFpGMFk2N2Vaa3dNdDRmMHJpYmZfNEliUWZTeHhuZFRhbEhVMl9kcDBsLVlHbDRjY2FMUFE?oc=5",
+   "quelle": "파이낸셜뉴스",
+   "zeit": "2026-12-19T20:00:00Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "nvidia-datacenter",
+    "samsung",
+    "sk-hynix"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Analystenprognosen für SK Hynix streuen extrem stark, was auf große Unsicherheit bei der Bewertung des HBM-Speichermarkts hinweist. Auch die Samsung-Kursspanne wird diskutiert.",
+   "wirkung": "SK Hynix ist HBM-Lieferant für Nvidia-GPUs. Die große Prognosestreuung spiegelt Unsicherheit über Speicherpreise und KI-Nachfrage wider, was indirekt Nvidias Lieferkette betrifft. Der direkte Kurseffekt für Nvidia dürfte begrenzt bleiben.",
+   "sicherheit": 0.55,
+   "erwartung": [
+    -1.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T20:22:25Z",
+   "reaktion": {
+    "start": 141.22,
+    "seit": 0.0
+   }
+  },
   {
    "key": "165317747106e7:NVDA",
    "ticker": "NVDA",
@@ -30,6 +161,73 @@
    "gefunden": "2026-12-19T19:52:30Z",
    "reaktion": {
     "start": 141.22,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "f22d1f857a8404:NVDA",
+   "ticker": "NVDA",
+   "titel": "CoreWeave steigt binnen einer Woche um 36 %, da Sorgen über die Finanzierung von KI-Anbietern nachlassen. Gewinnmitnahmen oder weiter kaufen?",
+   "titel_original": "CoreWeave Soars 36% in a Week as AI Funding Fears Ease. Take Profits, or Buy More?",
+   "link": "https://www.tikr.com/blog/coreweave-soars-36-in-a-week-as-ai-funding-fears-ease-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261219-c38w67cc&.tsrc=rss",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-19T19:36:44Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "ki-boom",
+    "nvidia-datacenter"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Kapital",
+   "zusammenfassung": "CoreWeave, Nebius und IREN steigen deutlich, weil die Angst vor einem Finanzierungsstopp für KI-Cloudanbieter nachlässt. Ein Bericht nennt zudem einen Anthropic-Kredit über 17 Milliarden Dollar für den Kauf von Nvidia-Chips.",
+   "wirkung": "Die Erholung spricht für weiterhin fließende Investitionen in Nvidia-GPUs, was positiv für Nvidias Rechenzentrumsgeschäft ist. Gleichzeitig zeigt der Hinweis, dass Labore eigene Chips besitzen könnten, dass Kunden auch direkt kaufen statt Cloud zu mieten. Der Effekt ist unsicher.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    3.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T20:22:25Z",
+   "reaktion": {
+    "start": 141.22,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "f22d1f857a8404:NBIS",
+   "ticker": "NBIS",
+   "titel": "CoreWeave steigt binnen einer Woche um 36 %, da Sorgen um KI-Finanzierung nachlassen",
+   "titel_original": "CoreWeave Soars 36% in a Week as AI Funding Fears Ease. Take Profits, or Buy More?",
+   "link": "https://www.tikr.com/blog/coreweave-soars-36-in-a-week-as-ai-funding-fears-ease-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261219-c38w67cc&.tsrc=rss",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-19T19:36:44Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "coreweave",
+    "finanzierung",
+    "iren",
+    "ki-boom",
+    "nebius-cloud"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Konkurrenz",
+   "zusammenfassung": "CoreWeave legte binnen einer Woche um 36 % zu, zusammen mit Nebius und IREN, weil die Sorge nachließ, Kreditgeber könnten KI-Cloud-Anbieter nicht mehr finanzieren. Ein Bericht über eine 17-Mrd.-$-Kreditaufnahme von Anthropic zum Kauf von Nvidia-Chips zeigt, dass Fremdkapital für GPUs weiterhin fließt.",
+   "wirkung": "Der Sektorrückenwind dürfte den Nebius-Kurs kurzfristig gestützt haben, da die Finanzierungsangst der wichtigste Belastungsfaktor war. Gleichzeitig zeigt der Anthropic-Bericht, dass große KI-Labore eigene Chips besitzen und damit weniger Miete bei Anbietern wie CoreWeave oder Nebius zahlen müssen. Die Nachhaltigkeit des Anstiegs ist unsicher, nach starken Wochengewinnen sind Gewinnmitnahmen wahrscheinlich.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -4.0,
+    3.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T20:22:32Z",
+   "reaktion": {
+    "start": 106.17,
     "seit": 0.0
    }
   },
@@ -195,7 +393,8 @@
    "gefunden": "2026-12-19T19:52:38Z",
    "reaktion": {
     "start": 106.17,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -229,7 +428,8 @@
    "gefunden": "2026-12-19T19:52:44Z",
    "reaktion": {
     "start": 10.42,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -263,7 +463,8 @@
    "gefunden": "2026-12-19T19:22:05Z",
    "reaktion": {
     "start": 337.76,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -295,7 +496,8 @@
    "gefunden": "2026-12-19T19:22:11Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -328,7 +530,8 @@
    "gefunden": "2026-12-19T19:22:11Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -2309,6 +2512,38 @@
     "start": 337.76,
     "seit": 0.0,
     "1h": null
+   }
+  },
+  {
+   "key": "83017137dac30d:NVDA",
+   "ticker": "NVDA",
+   "titel": "Nvidia-Aktie bei 141 USD: Ausblick nach 19 % Erholung vom Tief",
+   "titel_original": "Nvidia Aktie 141 USD: Ausblick nach 19% Erholung vom Tief",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQ3N0bWNBRGNDRjRVLWdPMC00RVNYT19Zc2V6UFUzTFFwZS1LYTVRZXRBeHltZzYyLTA1Y1lTOUxzOUU3dVVoNng5X2JFWFhyVkFaNTczc19vaDQzc1RUYWU2ODAtelFWSjY1Uk5xWjI5UDlGTTZxRUFrNnBzS29zYWkwQ3hxUQ?oc=5",
+   "quelle": "FinanceFeeds",
+   "zeit": "2026-12-19T14:30:13Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "nvidia-datacenter"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Die Nvidia-Aktie hat sich nach einem Tief um 19 % erholt und notiert bei etwa 141 US-Dollar. Der Artikel beschreibt einen Ausblick, enthält aber keine neuen Unternehmenszahlen.",
+   "wirkung": "Die Erholung zeigt eine kurzfristig positive Marktstimmung, die aber bereits eingepreist sein kann. Ob die Bewegung anhält, hängt vor allem von KI-Nachfrage und Makrofaktoren ab.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -2.0,
+    3.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T20:22:25Z",
+   "reaktion": {
+    "start": 141.22,
+    "1h": null,
+    "seit": 0.0
    }
   },
   {
@@ -12656,7 +12891,8 @@
    "reaktion": {
     "start": 36.4109,
     "seit": 0.85,
-    "1h": null
+    "1h": null,
+    "1d": null
    }
   },
   {
@@ -12690,7 +12926,8 @@
    "reaktion": {
     "start": 140.105,
     "seit": 0.8,
-    "1h": null
+    "1h": null,
+    "1d": null
    }
   },
   {
@@ -12722,7 +12959,8 @@
    "reaktion": {
     "start": 140.105,
     "seit": 0.8,
-    "1h": null
+    "1h": null,
+    "1d": null
    }
   },
   {
@@ -12756,7 +12994,8 @@
    "reaktion": {
     "start": 140.105,
     "seit": 0.8,
-    "1h": null
+    "1h": null,
+    "1d": null
    }
   },
   {
@@ -12790,7 +13029,8 @@
    "reaktion": {
     "start": 106.03,
     "seit": 0.13,
-    "1h": null
+    "1h": null,
+    "1d": null
    }
   },
   {
@@ -12823,7 +13063,8 @@
    "reaktion": {
     "start": 337.11,
     "1h": null,
-    "seit": 0.19
+    "seit": 0.19,
+    "1d": null
    }
   },
   {
@@ -12855,7 +13096,8 @@
    "reaktion": {
     "start": 337.11,
     "1h": null,
-    "seit": 0.19
+    "seit": 0.19,
+    "1d": null
    }
   },
   {
@@ -12889,7 +13131,8 @@
    "reaktion": {
     "start": 140.1818,
     "seit": 0.74,
-    "1h": null
+    "1h": null,
+    "1d": null
    }
   },
   {
@@ -12921,7 +13164,8 @@
    "reaktion": {
     "start": 105.5,
     "seit": 0.64,
-    "1h": null
+    "1h": null,
+    "1d": null
    }
   },
   {
