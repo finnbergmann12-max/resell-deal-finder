@@ -1,6 +1,168 @@
 {
- "stand": "2026-12-19T02:51:44Z",
+ "stand": "2026-12-19T03:06:30Z",
  "meldungen": [
+  {
+   "key": "e1e533c46f9388:AAPL",
+   "ticker": "AAPL",
+   "titel": "Apple Aktie: Bewertung trübt den Ausblick",
+   "titel_original": "Apple Aktie: Bewertung trübt den Ausblick",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNG9nSmo1ZFRlV3ZielZOeWctWUY0Z0hjTEZCUlBPekltMkp5VkFxRFd6TjVrejBRWG5aZmdPTUVnSXRhTmhMc3gwd1U4SEtNaEdMVlBhekVlb2dRUlNuMS0xNGxFVHNkMmFUaDJkSk1PdW9LcmQxWHJBaUdhT2NleGRwZw?oc=5",
+   "quelle": "Börse Global",
+   "zeit": "2026-12-19T02:56:20Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "apple-services",
+    "iphone"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Ein Beitrag stellt die hohe Bewertung der Apple-Aktie in den Mittelpunkt und sieht den Ausblick dadurch getrübt. Die Quelle ist ein allgemeiner Finanzbeitrag ohne neue Unternehmensdaten.",
+   "wirkung": "Eine hohe Bewertung kann bei enttäuschenden Nachrichten zu Abschlägen führen, ist aber für sich genommen kein neues Ereignis. Die Wirkung dürfte gering und stark von der Marktstimmung abhängig sein.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -2.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T03:03:59Z",
+   "reaktion": {
+    "start": 337.76,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "7991f9da387b6d:NVDA",
+   "ticker": "NVDA",
+   "titel": "Microsoft sieht sich einer Boykottkampagne wegen Israel gegenüber, die auch Xbox erreicht hat.",
+   "titel_original": "Microsoft sieht sich einer Boykottkampagne wegen Israel gegenüber, die auch Xbox erreicht hat.",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9YOGpFVUtuOTFGSm1GMVlfUkdqQVNnQ3A5bmNsS2R4bVB5Uk56SkRHUDBqUzlNVnVlaGx3bzBlMzdESUJXQWlGZVM1Q3c0SnNIMzdxR1B6SXpnd1QtSV9XaUhiMmVtc0VvT21jVlV1LVQxMk01TXc?oc=5",
+   "quelle": "de.qz.com",
+   "zeit": "2026-12-19T02:54:40Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft",
+    "nvidia-datacenter"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Kunde",
+   "zusammenfassung": "Gegen Microsoft läuft eine Boykottkampagne wegen Israel, die auch die Xbox-Sparte betrifft. Die Meldung nennt keine konkreten Zahlen zu Umsatzeinbußen.",
+   "wirkung": "Ein Boykott betrifft vor allem Konsumgeschäft wie Xbox und hat für Nvidia als Lieferant von Rechenzentrums-GPUs nur mittelbare Bedeutung. Sollte Microsoft seine KI-Investitionen kürzen, wäre das relevant, dafür gibt die Meldung aber keinen Hinweis.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T03:04:05Z",
+   "reaktion": {
+    "start": 141.22,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "7991f9da387b6d:NBIS",
+   "ticker": "NBIS",
+   "titel": "Microsoft sieht sich einer Boykottkampagne wegen Israel gegenüber, die auch Xbox erreicht hat.",
+   "titel_original": "Microsoft sieht sich einer Boykottkampagne wegen Israel gegenüber, die auch Xbox erreicht hat.",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9YOGpFVUtuOTFGSm1GMVlfUkdqQVNnQ3A5bmNsS2R4bVB5Uk56SkRHUDBqUzlNVnVlaGx3bzBlMzdESUJXQWlGZVM1Q3c0SnNIMzdxR1B6SXpnd1QtSV9XaUhiMmVtc0VvT21jVlV1LVQxMk01TXc?oc=5",
+   "quelle": "de.qz.com",
+   "zeit": "2026-12-19T02:54:40Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft",
+    "nebius-cloud"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Recht",
+   "zusammenfassung": "Gegen Microsoft läuft eine Boykottkampagne wegen des Israel-Geschäfts, die inzwischen auch die Xbox-Sparte erfasst. Der Bericht nennt keine Umsatzzahlen oder konkreten finanziellen Folgen.",
+   "wirkung": "Für Nebius ist das nur indirekt relevant, da Microsoft ein großer Kunde mit einem Vertrag über ca. 17,4 Mrd. $ ist. Ein Reputationsschaden bei Microsoft könnte theoretisch Auftragsentscheidungen beeinflussen, wahrscheinlich aber nur minimal. Der Effekt auf den Nebius-Kurs dürfte gering bleiben.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T03:04:08Z",
+   "reaktion": {
+    "start": 106.17,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "377293e2e8e12b:AAPL",
+   "ticker": "AAPL",
+   "titel": "Taiwans Foxconn hilft bei Untersuchung von Diebstahl von in China verkauften Computerchips",
+   "titel_original": "Taiwan’s Foxconn helping with probe into theft of computer chips sold in China",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOSThzaHdhVDljbGgtRkY3dGdNYlpJVzdSYm5UY1k1SlZKY0VjaDFRUk10R2xLeGl4M0c5MVNmbmlFeldCcVZ4Y3JHaFlfOEZab0lvQjMwN0dGQVJLNFVob2FhTkNqSmcyRjEtZTlSeG1pc3lNd19BeF9RSmttYWRGeUw3cVNNRHhDT2txY0tMSGlIWTYtMGZ6UU5JU3piaVQ3WjhTcXlfQ3lwVVRUR3hzX1lmQjZVT3JTM1ZqdGo3dTBQWklhWktqcGFMRlBGU3JpMXhLbFFSMnY0Rm8?oc=5",
+   "quelle": "Magzter",
+   "zeit": "2026-12-19T02:51:49Z",
+   "via": "foxconn",
+   "via_name": "Foxconn",
+   "knoten": [
+    "china",
+    "foxconn",
+    "iphone"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "Foxconn unterstützt die Behörden bei der Aufklärung eines Diebstahls von Computerchips, die in China verkauft wurden. Es geht um einen Vorfall in der Lieferkette, dessen Umfang noch unklar ist.",
+   "wirkung": "Foxconn montiert einen großen Teil der iPhones, vor allem in China. Ein Imageschaden oder Störungen in der Lieferkette könnten den Kurs belasten, bisher ist aber kein direkter Produktionsausfall bekannt. Die Auswirkung bleibt unsicher und dürfte begrenzt sein.",
+   "sicherheit": 0.4,
+   "erwartung": [
+    -1.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T03:03:59Z",
+   "reaktion": {
+    "start": 337.76,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "fd96dbbae6e14b:NVDA",
+   "ticker": "NVDA",
+   "titel": "Nvidia Aktie: Lieferstopp für China-Chips",
+   "titel_original": "Nvidia Aktie: Lieferstopp für China-Chips",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBISWRCYU5oZnVhRVB4WTA0VmFwNjVrMkY2TE9FdXNTYnF0amtpN3o5b1hEOTFaMEN4ZllGNURBVENTakdzUk9kcHQxaGxMQjJ4LURFU1FzSUwzQWpMaE0tcnR1Q2IxTkI5QU5rVFpzNXVVV2ZxR29FTmxVRG4?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-19T02:49:06Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "china",
+    "exportverbot",
+    "nvidia-datacenter"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 4,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Exportverbot",
+   "zusammenfassung": "Es wird berichtet, dass Nvidia Lieferungen von Chips nach China stoppt. China ist ein wichtiger Absatzmarkt für die Rechenzentrums-GPUs.",
+   "wirkung": "Ein Lieferstopp nach China kann Umsatz und Wachstumserwartungen für das Rechenzentrumsgeschäft spürbar drücken, weil China einer der großen Märkte für KI-Chips ist. Wie stark der Effekt ausfällt, hängt davon ab, ob der Stopp dauerhaft ist und ob Nvidia den Ausfall durch andere Kunden auffangen kann. Die Meldung ist knapp, daher bleibt die Unsicherheit hoch.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -4.0,
+    -1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T03:04:05Z",
+   "reaktion": {
+    "start": 141.22,
+    "seit": 0.0
+   }
+  },
   {
    "key": "422d79bea33740:AAPL",
    "ticker": "AAPL",
@@ -191,7 +353,8 @@
    "gefunden": "2026-12-19T02:19:06Z",
    "reaktion": {
     "start": 106.17,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -225,7 +388,8 @@
    "gefunden": "2026-12-19T02:19:03Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -11345,6 +11509,39 @@
     "start": 12.42,
     "seit": 6.36,
     "1h": 0.54
+   }
+  },
+  {
+   "key": "59d68db5558bc6:AAPL",
+   "ticker": "AAPL",
+   "titel": "Nasdaq 100 vor seltenem Bärensignal; Bruch bei Apple könnte Rückgang von 6 % auslösen",
+   "titel_original": "Nasdaq 100 Faces Rare Bear Signal; Apple Breakdown Could Trigger 6% Drop",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNalotV2duenI5UHJfVDF2OWdkcnB4eERHRXRDVktrSVhhd0h5WEdDOTVIUVFWOHZxaGRMNV9ncVBoeEJhODMySFpxR2xualZMcUlwWk8wQnhpWUZWSlFCRmZxSkR1WkVZeDdkbTdjUEc2ajV2TDZKSEJYaXVpb1pDSzZtTlppbzYzVmRR?oc=5",
+   "quelle": "scanx.trade",
+   "zeit": "2026-12-18T15:42:49Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "apple-services",
+    "iphone"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Ein technischer Analyst warnt vor einem seltenen Bärensignal im Nasdaq 100 und sieht bei Apple einen möglichen Bruch wichtiger Chartmarken. Im Fall eines Bruchs wird ein Rückgang von rund 6 % als möglich genannt.",
+   "wirkung": "Technische Signale sind unsicher und wirken oft nur kurzfristig, zumal sie auf Chartniveaus beruhen. Ein Abverkauf im Gesamtmarkt könnte Apple zusätzlich belasten. Eine verlässliche Prognose ist daraus nicht abzuleiten.",
+   "sicherheit": 0.35,
+   "erwartung": [
+    -6.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T03:03:59Z",
+   "reaktion": {
+    "start": 334.75,
+    "1h": 0.92,
+    "seit": 0.9
    }
   },
   {
@@ -25857,7 +26054,8 @@
    "reaktion": {
     "start": 328.73,
     "1h": 0.32,
-    "seit": 2.75
+    "seit": 2.75,
+    "1d": null
    }
   },
   {
@@ -25891,7 +26089,8 @@
    "reaktion": {
     "start": 137.77,
     "1h": -1.28,
-    "seit": 2.5
+    "seit": 2.5,
+    "1d": null
    }
   },
   {
@@ -25923,7 +26122,8 @@
    "reaktion": {
     "start": 137.77,
     "1h": -1.28,
-    "seit": 2.5
+    "seit": 2.5,
+    "1d": null
    }
   },
   {
@@ -25955,7 +26155,8 @@
    "reaktion": {
     "start": 137.77,
     "1h": -1.28,
-    "seit": 2.5
+    "seit": 2.5,
+    "1d": null
    }
   },
   {
@@ -25988,7 +26189,8 @@
    "reaktion": {
     "start": 137.77,
     "1h": -1.28,
-    "seit": 2.5
+    "seit": 2.5,
+    "1d": null
    }
   },
   {
@@ -26023,7 +26225,8 @@
    "reaktion": {
     "start": 137.77,
     "seit": 2.5,
-    "1h": -1.28
+    "1h": -1.28,
+    "1d": null
    }
   },
   {
@@ -26059,7 +26262,8 @@
    "reaktion": {
     "start": 137.77,
     "1h": -1.28,
-    "seit": 2.5
+    "seit": 2.5,
+    "1d": null
    }
   },
   {
@@ -26094,7 +26298,8 @@
    "reaktion": {
     "start": 137.77,
     "1h": -1.28,
-    "seit": 2.5
+    "seit": 2.5,
+    "1d": null
    }
   },
   {
@@ -61672,6 +61877,40 @@
     "1h": -0.01,
     "seit": 3.45,
     "1d": 1.01
+   }
+  },
+  {
+   "key": "2929c43d2f01c3:NVDA",
+   "ticker": "NVDA",
+   "titel": "TSMC kündigt Halbleiterplan in Texas an",
+   "titel_original": "TSMC announces semiconductor plan in Texas",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOT29saVNRb2liN0paTXI2Rmw3cldIdEpiYXUyYmk3SjhwNWZyUnNCcWNKcWl5ZllVcldmaDJ4MlktUlZGNW9fSFgtdW9LanRncGQtVUZpQ0NEaXR0SERaVmtCX0UxY2kyVHdXaGRIeFB1WVh3LWpVQ1Fyb0RmREhFVnQ5aFU0ZXNlZWhqNFd5S2xrRG8ycEFFY1B6bDdDY2tTYmVmN3FyZFItN014MlBJeHhiYlluRElVaUp4VWF5YndHblVxX2pZ?oc=5",
+   "quelle": "kagstv.com",
+   "zeit": "2026-12-17T03:14:13Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "nvidia-datacenter",
+    "tsmc"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "langfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "TSMC hat einen Plan für die Halbleiterfertigung in Texas angekündigt. Details zu Umfang und Zeitplan liefert die Meldung nicht.",
+   "wirkung": "TSMC fertigt alle Nvidia-GPUs, und eine zusätzliche Fertigung in den USA kann die Lieferkette langfristig diversifizieren und Risiken etwa durch Exportregeln oder geopolitische Spannungen verringern. Kurzfristig dürfte der Effekt auf den Nvidia-Kurs gering sein, da der Ausbau Jahre dauert.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T03:04:05Z",
+   "reaktion": {
+    "start": 123.06,
+    "1h": 8.98,
+    "1d": 10.79,
+    "seit": 14.76
    }
   },
   {
