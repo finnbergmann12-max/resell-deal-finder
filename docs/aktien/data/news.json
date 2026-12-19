@@ -1,6 +1,135 @@
 {
- "stand": "2026-12-19T12:23:18Z",
+ "stand": "2026-12-19T12:38:23Z",
  "meldungen": [
+  {
+   "key": "6b8547602df99b:NVDA",
+   "ticker": "NVDA",
+   "titel": "Microsoft beschleunigt Frist für post-Quanten-Sicherheit auf 2027, unter Verweis auf KI-Risiken",
+   "titel_original": "Microsoft advances post-quantum security deadline to 2027, citing AI risks",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTloyNl9JQVIwbV9wWTRkSzZ1Y2FoTG0yOWt1SEFCS3J4QU5Xa1E5Q0h5cFVIZ1p0UmJQLWFZYW4tWmxrQzFvYlFJWHBhOEpPQkdKbklqMklwTmhBYTdIQWVKT21idFlfaFZwSFpsNVg2WDV6N3daWW1VS3RxZWMyYkM2QjlTOWUzRVUyX0tQMkctUllTSXZPTkppaEkwZmlBYndfUHZ5MDh2NEFrdFZMMDVtOVl5di0wODlSTGVCVlpsQXpjUGgwNlZZUWlHSHBPRXfSAdgBQVVfeXFMTTJaNWtJZklFam84eGluS0F2T3lfMlFFaHA4TU1ZOGJEbTJXZnIwblhzR1F1Z0hwR0ZzczFTRlEwNHkwd1RGMm1uY0NJVXpFanlVRUtSRDJsWkVYRXdBVW8ydEtmR3NadTBWTjdLSmR2Sy1TSHlrVXVKTDJUcWhuN2ZWbi1NLVlYVVhmZDczVUYzV1NrSHdqMFRBN2NtdW14eTRuNGR2NldBbnZDVzVuLTYwZzNqbGloYUZUOVNJRHhwZkFKVUl2YzlQaTJuZmp3R2UxUFUtanA0?oc=5",
+   "quelle": "The Hindu",
+   "zeit": "2026-12-19T12:22:25Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "ki-boom",
+    "microsoft",
+    "nvidia-datacenter"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "langfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "Microsoft hat seine Frist für den Umstieg auf quantensichere Verschlüsselung auf 2027 vorgezogen und begründet dies mit wachsenden Risiken durch KI. Die Meldung betrifft die Sicherheitsstrategie des Kunden, nicht direkt Nvidia.",
+   "wirkung": "Für Nvidia ergibt sich kaum direkter Effekt, da es um Sicherheitsvorgaben für Software und Infrastruktur geht. Mittelbar könnte mehr Investition in sichere KI-Infrastruktur bei großen Kunden wie Microsoft anfallen, doch das ist spekulativ und klein.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T12:35:46Z",
+   "reaktion": {
+    "start": 141.22,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "bec518a03c18f7:IONQ",
+   "ticker": "IONQ",
+   "titel": "IBM durchbricht Widerstand bei 271,62 $",
+   "titel_original": "IBM Breaks Above $271.62 Resistance",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQeDN4Y19qZjJ0VjZZM21rZmllUXJ1Q0M4RVI1MW1uaC11bXBhN0g5d2RHNzNuVUNaVnZqdnhHeW1Kb19nNFZRemJ2OW9yN3pWN242aDhxTDJ2Uk1uYjcxOWhXZDNmY2I4X1JQb19zNkgyc2tEUUN2ekRxUmpoZ1JOQndNUDNMM2l0WTF5LVVPSV9Ham5pT2JBUzhpYjNxMGhMd0Z4bVFfNVVoS2drZmFNVnM3WGdrMnBzcHMyQXlpd041TFRRQ3ROTUpYdVhTUTcxa2w4?oc=5",
+   "quelle": "Stock Traders Daily",
+   "zeit": "2026-12-19T12:22:01Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm",
+    "quanten-thema"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Die IBM-Aktie ist über einen technischen Widerstandsbereich von 271,62 $ gestiegen, wie ein Marktbeobachter-Dienst berichtet. Die Meldung beruht rein auf Chartanalyse ohne neue Unternehmensinformationen.",
+   "wirkung": "IBM ist ein Konkurrent im Quantencomputing; ein Kursanstieg dort wirkt nicht direkt auf IonQ. Mögliche Stimmungsübertragung auf den Quantensektor ist denkbar, aber schwach und unsicher. Technische Durchbrüche haben oft nur kurze Wirkung.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T12:35:55Z",
+   "reaktion": {
+    "start": 36.72,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "bec518a03c18f7:RGTI",
+   "ticker": "RGTI",
+   "titel": "IBM überwindet Widerstand bei 271,62 $",
+   "titel_original": "IBM Breaks Above $271.62 Resistance",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQeDN4Y19qZjJ0VjZZM21rZmllUXJ1Q0M4RVI1MW1uaC11bXBhN0g5d2RHNzNuVUNaVnZqdnhHeW1Kb19nNFZRemJ2OW9yN3pWN242aDhxTDJ2Uk1uYjcxOWhXZDNmY2I4X1JQb19zNkgyc2tEUUN2ekRxUmpoZ1JOQndNUDNMM2l0WTF5LVVPSV9Ham5pT2JBUzhpYjNxMGhMd0Z4bVFfNVVoS2drZmFNVnM3WGdrMnBzcHMyQXlpd041TFRRQ3ROTUpYdVhTUTcxa2w4?oc=5",
+   "quelle": "Stock Traders Daily",
+   "zeit": "2026-12-19T12:22:01Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm",
+    "quanten-thema"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Die IBM-Aktie hat laut einem Technik-Newsletter die Marke von 271,62 $ überschritten. Es handelt sich um eine reine Chartbetrachtung ohne neue Unternehmensinformationen.",
+   "wirkung": "Für Rigetti ergibt sich daraus kaum ein direkter Effekt, da IBM hier nur als Konkurrent im Quantencomputing gilt. Ein stärkerer IBM-Kurs kann die Stimmung im Quantensektor leicht stützen, ist aber ohne Nachrichtenkern wenig aussagekräftig.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T12:36:00Z",
+   "reaktion": {
+    "start": 13.21,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "17624f56f40f99:NVDA",
+   "ticker": "NVDA",
+   "titel": "Marktsorgen lassen nach: Anthropic-Nvidia-Deal stützt Chipwerte",
+   "titel_original": "Market worries ease as Anthropic-Nvidia deal rescues chip stocks",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTnBvNnNEZXVCU3B0SC1KVXNrT2RWT2ozaXFpLUFiT3lEQzlycWNzUVpKVkhseFl0T0pEYXhrcERnZDUwZURScFF6TlBZRXhMVzF0SloxRmZiSTZOUy1Ia0RNbHZpUkZzRXFfa0VIOVkxMXdOaTNXRDNnWUtPNDU2elJNSDEyTTBKdTctOXpMZ0pOREJqU3o5YVFYbzU1SWIxeEVYQ005VGtyQXJHcUpBWVBZQUJwM1RxTnBRTEhjZWFCYTlfQmlLeGlPNA?oc=5",
+   "quelle": "Detroit Free Press",
+   "zeit": "2026-12-19T12:04:00Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "ki-boom",
+    "nvidia-datacenter"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Auftrag",
+   "zusammenfassung": "Ein Geschäft zwischen Anthropic und Nvidia hat die Sorgen an den Chipmärkten gedämpft und Chipwerte gestützt. Die genauen Konditionen des Deals sind aus der Meldung nicht erkennbar.",
+   "wirkung": "Ein neuer großer Kunde für Rechenzentrums-GPUs stützt die Nachfragethese und kann den Kurs kurzfristig heben. Die Wirkung hängt davon ab, wie viel davon bereits eingepreist ist und ob das Volumen tatsächlich groß ist.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    1.0,
+    3.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T12:35:46Z",
+   "reaktion": {
+    "start": 141.22,
+    "seit": 0.0
+   }
+  },
   {
    "key": "cf3adf91e4f566:NVDA",
    "ticker": "NVDA",
@@ -1281,6 +1410,38 @@
     "start": 337.76,
     "seit": 0.0,
     "1h": null
+   }
+  },
+  {
+   "key": "7ad0ef7d37e896:NVDA",
+   "ticker": "NVDA",
+   "titel": "BOTSI-Advisor stuft Microsoft von Rang 131 zurück",
+   "titel_original": "BOTSI®-Advisor Abstufung Microsoft von Rang 131 auf ...",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTTdmd0JkZ3o0alhCQnRfQlFNcGNNMFFyVy1nMEhyaHNjekV5VmFMYUI2YzA3ZGNEM3U1NmNZbl8yZ1hFcFhwTElScm16T3ZILXhoWmo0SVIwb0J3STdUcUtqc2FFQlZmUmRCdjlfczFKODZHLVdFVGRkd0l5bE1YZjBqZW9NMmxheUY2VlJ2T0I4NC0zYVlaNtIBngFBVV95cUxQV1ZQeTl2OXB3Y09VekVIQmh2WmtFVnlfOEszMUl5UGVQLXJyblZsclc4cWNVcXdJeUNvWkxaSnhUTjVNU3QwWU9GVDFWenlIbEhfUzRBcHdmWE8xbXY5TklCcE9BdXlvMXNIeHNJYk41c3VaYzhSa2dUY293R3RuWDdVMlBiRTJjVEh4aVJKcVdielN5U3hXX0pRdVFKZw?oc=5",
+   "quelle": "boerse.de",
+   "zeit": "2026-12-19T09:13:45Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Ein automatisiertes Bewertungsranking hat Microsoft leicht zurückgestuft. Es handelt sich um eine Rangliste ohne substanziellen Inhalt zur Geschäftslage.",
+   "wirkung": "Solche Ranglisten haben kaum Einfluss auf den Kurs von Nvidia. Die Meldung ist Rauschen und betrifft den Kunden nur am Rande.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T12:35:46Z",
+   "reaktion": {
+    "start": 141.22,
+    "1h": null,
+    "seit": 0.0
    }
   },
   {
@@ -21634,7 +21795,8 @@
    "reaktion": {
     "start": 137.77,
     "seit": 2.5,
-    "1h": -1.28
+    "1h": -1.28,
+    "1d": null
    }
   },
   {
@@ -21669,7 +21831,8 @@
    "reaktion": {
     "start": 137.949,
     "1h": -1.17,
-    "seit": 2.37
+    "seit": 2.37,
+    "1d": null
    }
   },
   {
@@ -21702,7 +21865,8 @@
    "reaktion": {
     "start": 137.77,
     "seit": 2.5,
-    "1h": -1.28
+    "1h": -1.28,
+    "1d": null
    }
   },
   {
@@ -21737,7 +21901,8 @@
    "reaktion": {
     "start": 137.77,
     "seit": 2.5,
-    "1h": -1.28
+    "1h": -1.28,
+    "1d": null
    }
   },
   {
@@ -21771,7 +21936,8 @@
    "reaktion": {
     "start": 137.949,
     "1h": -1.17,
-    "seit": 2.37
+    "seit": 2.37,
+    "1d": null
    }
   },
   {
@@ -21803,7 +21969,8 @@
    "reaktion": {
     "start": 102.34,
     "seit": 3.74,
-    "1h": 1.9
+    "1h": 1.9,
+    "1d": null
    }
   },
   {
@@ -21837,7 +22004,8 @@
    "reaktion": {
     "start": 137.77,
     "seit": 2.5,
-    "1h": -1.28
+    "1h": -1.28,
+    "1d": null
    }
   },
   {
@@ -21871,7 +22039,8 @@
    "reaktion": {
     "start": 137.77,
     "seit": 2.5,
-    "1h": -1.28
+    "1h": -1.28,
+    "1d": null
    }
   },
   {
@@ -21905,7 +22074,8 @@
    "reaktion": {
     "start": 328.73,
     "seit": 2.75,
-    "1h": 0.32
+    "1h": 0.32,
+    "1d": null
    }
   },
   {
@@ -36288,6 +36458,76 @@
     "seit": 2.5,
     "1h": -1.28,
     "1d": null
+   }
+  },
+  {
+   "key": "25a381351e5029:AAPL",
+   "ticker": "AAPL",
+   "titel": "Warum schließt sich die Lücke zwischen SMIC und TSMC nicht, obwohl SMICs Umsatz in einem Jahrzehnt vervierfacht wurde?",
+   "titel_original": "SMIC's revenue quadrupled in a decade, yet why is the gap with TSMC not closing? - Chinese Media",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB6X3h6LXBGQmJqOWtCZEhkQ1FnWWJKcUU5ZkdaTGZMUFYxV0JVdWt2R0Q0SExWUC1pN21lQ2Rqb0twVUY2LVlXQmREaWlfWDJxY0ZLdktpQjdLUWh2aUNncklvWnJOR3Y0M0lmVg?oc=5",
+   "quelle": "Record China",
+   "zeit": "2026-12-17T22:00:02Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "apple-services",
+    "china",
+    "tsmc"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "langfristig",
+   "kategorie": "Konkurrenz",
+   "zusammenfassung": "Ein chinesischer Medienbericht vergleicht den Umsatzanstieg des Chipherstellers SMIC mit dem technologischen Abstand zu TSMC. Die Meldung enthält kaum neue Fakten und beschreibt eine bekannte Konstellation.",
+   "wirkung": "Für Apple ist das nur indirekt relevant, da TSMC alle A- und M-Chips fertigt. Ein Vorsprung von TSMC bleibt eher stabilisierend; der Bericht liefert keinen konkreten Kursauslöser.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T12:35:38Z",
+   "reaktion": {
+    "start": 328.7,
+    "1h": -0.42,
+    "1d": null,
+    "seit": 2.76
+   }
+  },
+  {
+   "key": "25a381351e5029:NVDA",
+   "ticker": "NVDA",
+   "titel": "Umsatz von SMIC hat sich in einem Jahrzehnt vervierfacht, doch die Lücke zu TSMC schließt sich nicht",
+   "titel_original": "SMIC's revenue quadrupled in a decade, yet why is the gap with TSMC not closing? - Chinese Media",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB6X3h6LXBGQmJqOWtCZEhkQ1FnWWJKcUU5ZkdaTGZMUFYxV0JVdWt2R0Q0SExWUC1pN21lQ2Rqb0twVUY2LVlXQmREaWlfWDJxY0ZLdktpQjdLUWh2aUNncklvWnJOR3Y0M0lmVg?oc=5",
+   "quelle": "Record China",
+   "zeit": "2026-12-17T22:00:02Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "china",
+    "exportverbot",
+    "tsmc"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Konkurrenz",
+   "zusammenfassung": "Ein chinesischer Medienbericht beschreibt das starke Umsatzwachstum des Foundry-Anbieters SMIC, der trotzdem technologisch klar hinter TSMC liegt. TSMC fertigt alle Nvidia-GPUs.",
+   "wirkung": "Dass TSMC als Fertiger führend bleibt, ist für Nvidia eher beruhigend, da die Abhängigkeit von einem leistungsfähigen Zulieferer bestehen bleibt. Ein erstarkender Konkurrent in China könnte mittelfristig aber Exportfragen und Marktanteile berühren, was unsicher ist.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -1.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T12:35:46Z",
+   "reaktion": {
+    "start": 137.949,
+    "1h": -1.17,
+    "1d": null,
+    "seit": 2.37
    }
   },
   {
