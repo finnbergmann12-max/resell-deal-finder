@@ -1,6 +1,74 @@
 {
- "stand": "2026-12-19T16:09:14Z",
+ "stand": "2026-12-19T16:24:06Z",
  "meldungen": [
+  {
+   "key": "e98c3aaf802650:AAPL",
+   "ticker": "AAPL",
+   "titel": "Apple Aktie: Oberstes US-Gericht winkt ab!",
+   "titel_original": "Apple Aktie: Oberstes US-Gericht winkt ab!",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTXNaQWVXR3ptRW9VVlgxME9YMXlGQzNBM1h2d2ZZSlJxWDNYRkVOenZIWW55V1Q0bF9zbnV6OVdDU2c2RWRIQ3ZWVllMcnNCRkVhOGI0REdNZzYyN1BYTXRKMi05bVU1QVhqc1hELTRKeVNlZmlTNW9ZUHFob2I0cm5wRms3ano5aThqUjJ0QUttd3dCRDlj?oc=5",
+   "quelle": "Börse Express",
+   "zeit": "2026-12-19T16:13:06Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "apple-services",
+    "iphone"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Recht",
+   "zusammenfassung": "Das oberste US-Gericht hat offenbar eine Berufung oder einen Antrag von Apple abgelehnt. Die Meldung ist knapp und ohne Details zum Verfahren.",
+   "wirkung": "Eine Ablehnung durch den Supreme Court kann Apple zu Zahlungen, Anpassungen am App Store oder Geschäftsmodell zwingen und belastet die Stimmung. Ohne Angaben zur Höhe und zum Inhalt des Falls ist die Tragweite unklar, der Kurseffekt dürfte gedämpft bis moderat sein.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -2.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T16:21:33Z",
+   "reaktion": {
+    "start": 337.76,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "4160b9f669d036:NVDA",
+   "ticker": "NVDA",
+   "titel": "KI-Investitionen machen laut Goldman etwa die Hälfte des S&P-500-Gewinnwachstums 2026 aus",
+   "titel_original": "AI Capex Is “About Half of S&P Earnings Growth in 2026,” per Goldman. Any Capex Cut Hits the Whole Index",
+   "link": "https://www.tikr.com/blog/ai-capex-is-about-half-of-sp-earnings-growth-in-2026-per-goldman-any-capex-cut-hits-the-whole-index?ref=yahoofinance&tlnk=yf-261219-mrh65fh9&.tsrc=rss",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-19T15:52:08Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "alphabet",
+    "amazon",
+    "ki-boom",
+    "meta",
+    "microsoft",
+    "nvidia-datacenter"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 3,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Goldman-Sachs-Analyst Ben Snider schätzt, dass KI-Investitionen rund die Hälfte des S&P-500-Gewinnwachstums 2026 ausmachen, wobei Nvidia allein etwa ein Viertel davon treibt. Das Geld stammt vor allem von Microsoft, Meta, Alphabet und Amazon und fließt als Umsatz an Zulieferer wie Nvidia.",
+   "wirkung": "Solange die großen Cloud-Anbieter weiter stark investieren, stützt das die Nachfrage nach Nvidia-GPUs deutlich. Gleichzeitig hängt viel an einer einzelnen Investitionswelle: Kürzt ein Kunde seine Ausgaben, träfe das Nvidia überproportional. Die Aussage ist eine Analystenschätzung und bereits teilweise eingepreist.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -1.0,
+    2.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T16:21:39Z",
+   "reaktion": {
+    "start": 141.22,
+    "seit": 0.0
+   }
+  },
   {
    "key": "d326844597053a:NVDA",
    "ticker": "NVDA",
@@ -102,7 +170,8 @@
    "gefunden": "2026-12-19T15:36:35Z",
    "reaktion": {
     "start": 106.17,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -135,7 +204,8 @@
    "gefunden": "2026-12-19T15:51:43Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -168,7 +238,8 @@
    "gefunden": "2026-12-19T16:06:31Z",
    "reaktion": {
     "start": 337.76,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -203,7 +274,8 @@
    "gefunden": "2026-12-19T15:36:16Z",
    "reaktion": {
     "start": 337.76,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -237,7 +309,8 @@
    "gefunden": "2026-12-19T15:36:28Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -269,7 +342,8 @@
    "gefunden": "2026-12-19T15:21:13Z",
    "reaktion": {
     "start": 337.76,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -303,7 +377,8 @@
    "gefunden": "2026-12-19T15:21:25Z",
    "reaktion": {
     "start": 10.42,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -335,7 +410,8 @@
    "gefunden": "2026-12-19T15:36:28Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -1733,6 +1809,39 @@
    }
   },
   {
+   "key": "6260d0570501f5:NBIS",
+   "ticker": "NBIS",
+   "titel": "Souveräne KI-Offensive: Palantir-Deal lässt Nebius-Aktie um 8 % steigen",
+   "titel_original": "Sovereign AI Boost: Palantir Deal Sparks 8% Rise in Nebius Shares",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQeEllbklTLUZOU2pqTG5vNVhXc2RBTjNLaUQ4aVhVSUwyU2VGX0dHZ2ZDQ24yS1lWOF82Ty1HTVNmNFlvNEZ4eUdBc3RHc3c2SUpJd25OVEJVYXAzWjU1R3pnYUNURjhtRkJqVE5HcTg0N2p2M3FLSENoWVREQkpBbzFCYnQ?oc=5",
+   "quelle": "qz.com",
+   "zeit": "2026-12-19T12:09:22Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "ki-boom",
+    "nebius-cloud"
+   ],
+   "stimmung": 2,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Auftrag",
+   "zusammenfassung": "Die Nebius-Aktie ist nach einer Meldung zu einem Palantir-Deal im Rahmen souveräner KI-Projekte um rund 8 % gestiegen. Der Anstieg zeigt, dass der Markt Nebius als Anbieter für souveräne KI-Infrastruktur wahrnimmt.",
+   "wirkung": "Ein neuer Großkunde oder Partner im Bereich souveräner KI kann die Umsatzerwartungen stützen und das Vertrauen in das Geschäftsmodell stärken. Der Kursgewinn dürfte allerdings zum Teil eingepreist sein, und Details zum Umfang des Deals fehlen in der Meldung, sodass die langfristige Wirkung unsicher bleibt.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -2.0,
+    3.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T16:21:42Z",
+   "reaktion": {
+    "start": 106.17,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
    "key": "7e93fbfcd0ab41:NVDA",
    "ticker": "NVDA",
    "titel": "Microsoft verschiebt seine Post-Quanten-Sicherheitsfrist auf 2027 vor",
@@ -2385,6 +2494,39 @@
    ],
    "methode": "ki",
    "gefunden": "2026-12-19T11:50:39Z",
+   "reaktion": {
+    "start": 141.22,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "19c3c7d8bf7722:NVDA",
+   "ticker": "NVDA",
+   "titel": "Nvidia könnte mit Vermietung von KI-Chips mehr verdienen als mit Verkauf",
+   "titel_original": "Nvidia könnte mit Vermietung von KI-Chips mehr verdienen als mit Verkauf",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQk85S0tHb3g3U1NDMVVrY3JNT1JsMVFkaXF4cmVrRGpWSTFabXJDZERSZndhTEhWMlBSaUlaRE42Ylc4d1p6N2xPbmQtaWk3T0RHdTd0U29Ka3JlVjl4NU1fcVhmSVZpbEtkY3c3NTN0bzZkTFNwZ2hTXzU1dDA0TnpfWFhpcWtTWnM2dHVyQUI2dTFmTGVHUmJLTzc?oc=5",
+   "quelle": "aktien.news",
+   "zeit": "2026-12-19T10:48:08Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "ki-boom",
+    "nvidia-datacenter"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "langfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "Ein Bericht legt nahe, dass Nvidia mit der Vermietung von KI-Chips über Cloud-Modelle mehr Geld verdienen könnte als mit dem reinen Verkauf der Hardware. Der Text selbst ist sehr knapp und liefert kaum Belege.",
+   "wirkung": "Wiederkehrende Mieteinnahmen wären für Anleger attraktiver als einmalige Verkäufe, da sie planbarer sind. Die Aussage ist spekulativ und hat wenig Substanz, daher ist der Effekt auf den Kurs eher gering und unsicher.",
+   "sicherheit": 0.4,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T16:21:39Z",
    "reaktion": {
     "start": 141.22,
     "1h": null,
@@ -16964,7 +17106,8 @@
    "reaktion": {
     "start": 9.955,
     "seit": 4.67,
-    "1h": 1.61
+    "1h": 1.61,
+    "1d": null
    }
   },
   {
@@ -16997,7 +17140,8 @@
    "reaktion": {
     "start": 104.46,
     "seit": 1.64,
-    "1h": 1.19
+    "1h": 1.19,
+    "1d": null
    }
   },
   {
@@ -17030,7 +17174,8 @@
    "reaktion": {
     "start": 35.27,
     "seit": 4.11,
-    "1h": 1.56
+    "1h": 1.56,
+    "1d": null
    }
   },
   {
@@ -17062,7 +17207,8 @@
    "reaktion": {
     "start": 35.27,
     "seit": 4.11,
-    "1h": 1.56
+    "1h": 1.56,
+    "1d": null
    }
   },
   {
@@ -17095,7 +17241,8 @@
    "reaktion": {
     "start": 35.1899,
     "1h": 1.51,
-    "seit": 4.35
+    "seit": 4.35,
+    "1d": null
    }
   },
   {
@@ -17128,7 +17275,8 @@
    "reaktion": {
     "start": 10.015,
     "1h": 0.95,
-    "seit": 4.04
+    "seit": 4.04,
+    "1d": null
    }
   },
   {
@@ -17161,7 +17309,8 @@
    "reaktion": {
     "start": 12.375,
     "1h": 2.22,
-    "seit": 6.75
+    "seit": 6.75,
+    "1d": null
    }
   },
   {
@@ -17194,7 +17343,8 @@
    "reaktion": {
     "start": 35.1899,
     "1h": 1.51,
-    "seit": 4.35
+    "seit": 4.35,
+    "1d": null
    }
   },
   {
@@ -17227,7 +17377,8 @@
    "reaktion": {
     "start": 10.015,
     "1h": 0.95,
-    "seit": 4.04
+    "seit": 4.04,
+    "1d": null
    }
   },
   {
@@ -17260,7 +17411,8 @@
    "reaktion": {
     "start": 12.375,
     "1h": 2.22,
-    "seit": 6.75
+    "seit": 6.75,
+    "1d": null
    }
   },
   {
@@ -17293,7 +17445,8 @@
    "reaktion": {
     "start": 104.905,
     "1h": 0.56,
-    "seit": 1.21
+    "seit": 1.21,
+    "1d": null
    }
   },
   {
@@ -17328,7 +17481,8 @@
    "reaktion": {
     "start": 104.905,
     "1h": 0.56,
-    "seit": 1.21
+    "seit": 1.21,
+    "1d": null
    }
   },
   {
@@ -17362,7 +17516,8 @@
    "reaktion": {
     "start": 104.905,
     "1h": 0.56,
-    "seit": 1.21
+    "seit": 1.21,
+    "1d": null
    }
   },
   {
@@ -17397,7 +17552,8 @@
    "reaktion": {
     "start": 104.905,
     "1h": 0.56,
-    "seit": 1.21
+    "seit": 1.21,
+    "1d": null
    }
   },
   {
@@ -17431,7 +17587,8 @@
    "reaktion": {
     "start": 137.53,
     "1h": 1.4,
-    "seit": 2.68
+    "seit": 2.68,
+    "1d": null
    }
   },
   {
@@ -17465,7 +17622,8 @@
    "reaktion": {
     "start": 137.53,
     "1h": 1.4,
-    "seit": 2.68
+    "seit": 2.68,
+    "1d": null
    }
   },
   {
@@ -17498,7 +17656,8 @@
    "reaktion": {
     "start": 137.53,
     "seit": 2.68,
-    "1h": 1.3
+    "1h": 1.3,
+    "1d": null
    }
   },
   {
@@ -17533,7 +17692,8 @@
    "reaktion": {
     "start": 104.905,
     "seit": 1.21,
-    "1h": 0.93
+    "1h": 0.93,
+    "1d": null
    }
   },
   {
@@ -17568,7 +17728,8 @@
    "reaktion": {
     "start": 104.905,
     "seit": 1.21,
-    "1h": 0.93
+    "1h": 0.93,
+    "1d": null
    }
   },
   {
