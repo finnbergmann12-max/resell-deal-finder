@@ -1,6 +1,38 @@
 {
- "stand": "2026-12-19T22:40:33Z",
+ "stand": "2026-12-19T22:55:02Z",
  "meldungen": [
+  {
+   "key": "2160f85e3a1978:NVDA",
+   "ticker": "NVDA",
+   "titel": "Die bessere KI-Aktie für 2027: Nvidia vs. Anthropic",
+   "titel_original": "Better AI Stock for 2027: Nvidia vs. Anthropic",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRDhVZW11UU1zWkpzNlY2dFU2VUwtZ3VubTl3ZUFfNXVQa3RxT2RYZklpbEpVTEdpMmJxNnNHWDZnaU1fS0Q0bnIzZ3ZEaURjT2Y1VnJBNEs2RE4tTmJTeVBwR0tnUmYxNjlHWmphLVJETEtIb21Jc1FIbGJaQm9RMFExX3VyemM1cExidTBCYkw?oc=5",
+   "quelle": "The Motley Fool",
+   "zeit": "2026-12-19T22:45:01Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "ki-boom",
+    "nvidia-datacenter"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "langfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Ein Meinungsbeitrag vergleicht Nvidia mit dem KI-Unternehmen Anthropic als möglichen Investment-Favoriten für 2027. Es werden keine neuen Fakten oder Zahlen genannt.",
+   "wirkung": "Meinungsbeiträge dieser Art haben in der Regel kaum Einfluss auf den Kurs, da sie keine neuen Informationen liefern. Wenn überhaupt, verstärken sie die bestehende Erwartung an den KI-Boom, ohne eine konkrete Kursbewegung auszulösen.",
+   "sicherheit": 0.8,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T22:52:30Z",
+   "reaktion": {
+    "start": 141.22,
+    "seit": 0.0
+   }
+  },
   {
    "key": "696b9c7bf55e66:NBIS",
    "ticker": "NBIS",
@@ -156,7 +188,8 @@
    "gefunden": "2026-12-19T21:56:51Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -2275,6 +2308,73 @@
     "start": 106.17,
     "seit": 0.0,
     "1h": null
+   }
+  },
+  {
+   "key": "08c1240f1dddde:NVDA",
+   "ticker": "NVDA",
+   "titel": "Was die Heraufstufungen der Microsoft-Aktie durch Analysten für die Aktionäre bedeuten",
+   "titel_original": "Was die Heraufstufungen der Microsoft-Aktie durch Analysten für die Aktionäre bedeuten",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNQkhzTl8tMDRCbnp3NUdrTE9BZFY1bWVZVXN5bTJ6bmQweDlIaHUyXzBWcTlUNzAwTnVvbW9tVDJENmplRlZmNlREekxKd1V0T0hkMzZDSzM1Ym94bHVueFlFR2RGTWJtZV9VQWYtaDBHVzB0NGYxbms5NlBHX1lLWUlEZkxaZ1dNNFJTSVN4QnJySVlvaGt3dnpOU19NeEpqZHFXd25zVnZaeEVpYngxNmVZUGFkZmlWTG0wZlQwRVJic21md2ZDRVhR0gHPAUFVX3lxTE96TGZ6Tk1QRm8yYV9obWw3Vjg1QmxzWnBIblBXak45QTdjOFdIZEU4cTdlYk55WWxnVFB5dnFjeUlTSjRaLTZhVXVSRENVUDBhcXZQMy1jSkFGQ0R6UlRfNDl4RnZXRTJDQnF1ZExYeTY4Y3F4VWxob3A0U2RXMk90TWFxdGlqQmQwR05hOWZCa09VYjFTT2NubzdCMVRfVGZOWEpaaWpxaXlvTXdUSXhCOGJjWkVuN08wV1ZMeW9rZHRNeGd6Snh6ZUgwek85bw?oc=5",
+   "quelle": "Simply Wall St",
+   "zeit": "2026-12-19T16:11:58Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "ki-boom",
+    "microsoft",
+    "nvidia-datacenter"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Analysten haben die Microsoft-Aktie heraufgestuft. Microsoft ist einer der größten Kunden von Nvidia bei GPUs.",
+   "wirkung": "Positive Analystenstimmung zu Microsoft deutet auf eine robuste Nachfrage nach Cloud- und KI-Infrastruktur hin, was indirekt auch Nvidia als GPU-Lieferant stützen kann. Der Effekt auf den Nvidia-Kurs dürfte gering und mittelbar sein, zumal unklar ist, wie stark Microsoft seine GPU-Investitionen erhöht.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    0.5
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T22:52:30Z",
+   "reaktion": {
+    "start": 141.22,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "08c1240f1dddde:NBIS",
+   "ticker": "NBIS",
+   "titel": "Was die Heraufstufungen der Microsoft-Aktie durch Analysten für die Aktionäre bedeuten",
+   "titel_original": "Was die Heraufstufungen der Microsoft-Aktie durch Analysten für die Aktionäre bedeuten",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNQkhzTl8tMDRCbnp3NUdrTE9BZFY1bWVZVXN5bTJ6bmQweDlIaHUyXzBWcTlUNzAwTnVvbW9tVDJENmplRlZmNlREekxKd1V0T0hkMzZDSzM1Ym94bHVueFlFR2RGTWJtZV9VQWYtaDBHVzB0NGYxbms5NlBHX1lLWUlEZkxaZ1dNNFJTSVN4QnJySVlvaGt3dnpOU19NeEpqZHFXd25zVnZaeEVpYngxNmVZUGFkZmlWTG0wZlQwRVJic21md2ZDRVhR0gHPAUFVX3lxTE96TGZ6Tk1QRm8yYV9obWw3Vjg1QmxzWnBIblBXak45QTdjOFdIZEU4cTdlYk55WWxnVFB5dnFjeUlTSjRaLTZhVXVSRENVUDBhcXZQMy1jSkFGQ0R6UlRfNDl4RnZXRTJDQnF1ZExYeTY4Y3F4VWxob3A0U2RXMk90TWFxdGlqQmQwR05hOWZCa09VYjFTT2NubzdCMVRfVGZOWEpaaWpxaXlvTXdUSXhCOGJjWkVuN08wV1ZMeW9rZHRNeGd6Snh6ZUgwek85bw?oc=5",
+   "quelle": "Simply Wall St",
+   "zeit": "2026-12-19T16:11:58Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft",
+    "nebius-cloud"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Analysten haben die Microsoft-Aktie heraufgestuft, was eine allgemein positive Stimmung für den Konzern widerspiegelt. Die Meldung behandelt Microsoft, nicht direkt Nebius.",
+   "wirkung": "Nebius hat mit Microsoft einen großen Vertrag über rund 17,4 Mrd. $ bis 2031, daher kann eine bessere Stimmung bei Microsoft indirekt die Wahrnehmung des Kundenverhältnisses stützen. Der Effekt auf den Nebius-Kurs dürfte jedoch gering und unsicher sein, da Analysten-Heraufstufungen sich meist auf den eigenen Konzern beziehen.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    0.5
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T22:52:33Z",
+   "reaktion": {
+    "start": 106.17,
+    "1h": null,
+    "seit": 0.0
    }
   },
   {
@@ -11026,7 +11126,8 @@
    "reaktion": {
     "start": 13.21,
     "seit": 0.0,
-    "1h": null
+    "1h": null,
+    "1d": null
    }
   },
   {
@@ -11059,7 +11160,8 @@
    "reaktion": {
     "start": 10.42,
     "seit": 0.0,
-    "1h": null
+    "1h": null,
+    "1d": null
    }
   },
   {
@@ -11092,7 +11194,8 @@
    "reaktion": {
     "start": 141.22,
     "1h": null,
-    "seit": 0.0
+    "seit": 0.0,
+    "1d": null
    }
   },
   {
@@ -11125,7 +11228,8 @@
    "reaktion": {
     "start": 106.17,
     "1h": null,
-    "seit": 0.0
+    "seit": 0.0,
+    "1d": null
    }
   },
   {
@@ -11158,7 +11262,8 @@
    "reaktion": {
     "start": 13.21,
     "seit": 0.0,
-    "1h": null
+    "1h": null,
+    "1d": null
    }
   },
   {
@@ -11191,7 +11296,8 @@
    "reaktion": {
     "start": 141.22,
     "seit": 0.0,
-    "1h": null
+    "1h": null,
+    "1d": null
    }
   },
   {
@@ -11224,7 +11330,8 @@
    "reaktion": {
     "start": 106.17,
     "1h": null,
-    "seit": 0.0
+    "seit": 0.0,
+    "1d": null
    }
   },
   {
@@ -16023,6 +16130,79 @@
     "seit": 0.21,
     "1h": -1.02,
     "1d": null
+   }
+  },
+  {
+   "key": "c76ba69d142201:IONQ",
+   "ticker": "IONQ",
+   "titel": "Quanten-Aktien-Tracker: NSA-Verschlüsselungswarnung löst einen Monat mit Kursgewinnen aus – IonQ (NYSE:IONQ), D-Wave Quantum",
+   "titel_original": "Quantum Stock Tracker: NSA Encryption Warning Sets Off a Month of Rallies - IonQ (NYSE:IONQ), D-Wave Quan",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPM3V2SE9BbDBvaTdpWnFfaDd2NUFkSzRmb2VEcm9YdTVzN2kxTEQtOEdxU0gzaXJIOHFMcm1kUExleUdmWW00aGRtdjBsOFVQNzhMczJndFZ5Y3FKcEJHVExRSmhKcFFUcmZXY0M4VWtLTEY3ODhWRDUzSWo1YkhGSFdlOTYxZEJqQ2VMOXJid0tBZVl0SnNVU3ljSlIxd1BJZzdsZlljQkpNUXdMSjVMUU1zdGFzNzliOHFkZnJuem1Cak52TmlUOHpTTWRKdw?oc=5",
+   "quelle": "Benzinga",
+   "zeit": "2026-12-18T18:38:35Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "alphabet",
+    "ibm",
+    "ionen-fallen",
+    "pqc",
+    "quanten-thema",
+    "quantinuum"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Eine NSA-Warnung vor Verschlüsselungsrisiken durch Quantencomputer hat bei Quantenwerten, darunter IonQ, einen Monat mit Kursgewinnen ausgelöst. Der Artikel ist ein Sammelbericht über den Sektor.",
+   "wirkung": "Die Warnung stärkt den Quanten-Hype und das Thema Post-Quanten-Kryptografie, was Sektorfantasie und Kursgewinne bei IonQ begünstigen kann. Da der Anstieg bereits stattgefunden hat, ist ein Teil davon wahrscheinlich eingepreist, und Rückschläge bei Stimmungswechseln bleiben möglich.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -3.0,
+    4.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T22:52:37Z",
+   "reaktion": {
+    "start": 36.15,
+    "1h": -0.22,
+    "1d": null,
+    "seit": 1.58
+   }
+  },
+  {
+   "key": "c76ba69d142201:QBTS",
+   "ticker": "QBTS",
+   "titel": "Quanten-Aktien-Tracker: NSA-Verschlüsselungswarnung löst einen Monat mit Kursgewinnen aus – IonQ, D-Wave Quantum",
+   "titel_original": "Quantum Stock Tracker: NSA Encryption Warning Sets Off a Month of Rallies - IonQ (NYSE:IONQ), D-Wave Quan",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPM3V2SE9BbDBvaTdpWnFfaDd2NUFkSzRmb2VEcm9YdTVzN2kxTEQtOEdxU0gzaXJIOHFMcm1kUExleUdmWW00aGRtdjBsOFVQNzhMczJndFZ5Y3FKcEJHVExRSmhKcFFUcmZXY0M4VWtLTEY3ODhWRDUzSWo1YkhGSFdlOTYxZEJqQ2VMOXJid0tBZVl0SnNVU3ljSlIxd1BJZzdsZlljQkpNUXdMSjVMUU1zdGFzNzliOHFkZnJuem1Cak52TmlUOHpTTWRKdw?oc=5",
+   "quelle": "Benzinga",
+   "zeit": "2026-12-18T18:38:35Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "annealing",
+    "pqc",
+    "quanten-thema"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Ein Marktbericht von Benzinga führt die jüngsten Kursgewinne bei Quantenwerten wie IonQ und D-Wave auf eine Warnung der NSA vor Verschlüsselungsrisiken durch Quantencomputer zurück. Der Text selbst enthält nur wenig Inhalt.",
+   "wirkung": "Die Warnung stützt das Quanten-Thema und kann kurzfristig Kaufinteresse in der Branche auslösen. Solche Rallyes sind oft stimmungsgetrieben und können ebenso schnell wieder abflauen; eine nachhaltige Wirkung auf die Geschäftszahlen von D-Wave ist daraus nicht ableitbar.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -4.0,
+    4.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T22:52:40Z",
+   "reaktion": {
+    "start": 10.115,
+    "1h": 0.2,
+    "1d": null,
+    "seit": 3.02
    }
   },
   {
