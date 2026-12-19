@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-19T14:08:43Z",
+ "stand": "2026-12-19T14:23:27Z",
  "meldungen": [
   {
    "key": "76bdb1879c6448:NBIS",
@@ -31,6 +31,40 @@
    "gefunden": "2026-12-19T14:06:15Z",
    "reaktion": {
     "start": 106.17,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "e311941247cbdf:NVDA",
+   "ticker": "NVDA",
+   "titel": "Nvidia soll die ersten 5 Dollar pro Stunde aus GPU-Mieten von Cloud-Partnern verlangen – Druck auf CoreWeave und Nebius",
+   "titel_original": "Nvidia Reportedly Wants the First $5 an Hour From Cloud Partners’ GPUs. That’s a Squeeze on CoreWeave and Nebius",
+   "link": "https://www.tikr.com/blog/nvidia-reportedly-wants-the-first-5-an-hour-from-cloud-partners-gpus-thats-a-squeeze-on-coreweave-and-nebius?ref=yahoofinance&tlnk=yf-261219-54gf7p2w&.tsrc=rss",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-19T13:36:25Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "amd",
+    "cuda",
+    "ki-boom",
+    "nvidia-datacenter"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 3,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Berichten zufolge will Nvidia Eigentum an Servern behalten, die bei Cloud-Anbietern außerhalb der USA stehen, und etwa die ersten 5 Dollar pro Stunde der GPU-Mieteinnahmen einbehalten. Cloud-Partner wie CoreWeave, Nebius und IREN würden dadurch deutlich weniger Erlös behalten.",
+   "wirkung": "Nvidia würde sich den profitabelsten Teil des GPU-Cloud-Geschäfts sichern, was den Margen der Partner schadet und deren Nachfrage nach Nvidia-Hardware bremsen könnte. Für Nvidia selbst kann das zusätzliche Erlöse bedeuten, doch Partnerunmut und mögliche Gegenreaktionen wie Hinwendung zu AMD oder eigenen Chips bleiben Unsicherheiten. Die Meldung ist noch nicht bestätigt.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -2.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T14:21:01Z",
+   "reaktion": {
+    "start": 141.22,
     "seit": 0.0
    }
   },
@@ -160,7 +194,8 @@
    "gefunden": "2026-12-19T13:35:55Z",
    "reaktion": {
     "start": 337.76,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -193,7 +228,8 @@
    "gefunden": "2026-12-19T13:36:04Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -224,7 +260,8 @@
    "gefunden": "2026-12-19T13:36:04Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -256,7 +293,8 @@
    "gefunden": "2026-12-19T13:20:45Z",
    "reaktion": {
     "start": 337.76,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -288,7 +326,8 @@
    "gefunden": "2026-12-19T13:35:55Z",
    "reaktion": {
     "start": 337.76,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -20002,7 +20041,8 @@
    "reaktion": {
     "start": 137.949,
     "seit": 2.37,
-    "1h": -1.83
+    "1h": -1.83,
+    "1d": null
    }
   },
   {
@@ -20036,7 +20076,8 @@
    "reaktion": {
     "start": 102.3,
     "1h": 1.71,
-    "seit": 3.78
+    "seit": 3.78,
+    "1d": null
    }
   },
   {
@@ -20068,7 +20109,8 @@
    "reaktion": {
     "start": 328.7,
     "1h": 1.84,
-    "seit": 2.76
+    "seit": 2.76,
+    "1d": null
    }
   },
   {
@@ -20102,7 +20144,8 @@
    "reaktion": {
     "start": 137.949,
     "seit": 2.37,
-    "1h": -2.21
+    "1h": -2.21,
+    "1d": null
    }
   },
   {
@@ -20136,7 +20179,8 @@
    "reaktion": {
     "start": 137.949,
     "seit": 2.37,
-    "1h": -2.21
+    "1h": -2.21,
+    "1d": null
    }
   },
   {
@@ -20168,7 +20212,8 @@
    "reaktion": {
     "start": 137.949,
     "1h": -2.21,
-    "seit": 2.37
+    "seit": 2.37,
+    "1d": null
    }
   },
   {
@@ -20201,7 +20246,8 @@
    "reaktion": {
     "start": 328.7,
     "seit": 2.76,
-    "1h": 1.16
+    "1h": 1.16,
+    "1d": null
    }
   },
   {
@@ -20235,7 +20281,8 @@
    "reaktion": {
     "start": 102.3,
     "seit": 3.78,
-    "1h": 1.63
+    "1h": 1.63,
+    "1d": null
    }
   },
   {
@@ -20268,7 +20315,8 @@
    "reaktion": {
     "start": 33.08,
     "seit": 11.0,
-    "1h": 8.16
+    "1h": 8.16,
+    "1d": null
    }
   },
   {
@@ -20301,7 +20349,8 @@
    "reaktion": {
     "start": 9.315,
     "seit": 11.86,
-    "1h": 9.13
+    "1h": 9.13,
+    "1d": null
    }
   },
   {
@@ -20334,7 +20383,8 @@
    "reaktion": {
     "start": 11.27,
     "seit": 17.21,
-    "1h": 11.76
+    "1h": 11.76,
+    "1d": null
    }
   },
   {
@@ -20368,7 +20418,8 @@
    "reaktion": {
     "start": 328.7,
     "seit": 2.76,
-    "1h": 1.15
+    "1h": 1.15,
+    "1d": null
    }
   },
   {
@@ -20401,7 +20452,8 @@
    "reaktion": {
     "start": 102.34,
     "seit": 3.74,
-    "1h": 1.59
+    "1h": 1.59,
+    "1d": null
    }
   },
   {
