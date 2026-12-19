@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-19T22:55:02Z",
+ "stand": "2026-12-19T23:10:06Z",
  "meldungen": [
   {
    "key": "2160f85e3a1978:NVDA",
@@ -126,7 +126,8 @@
    "gefunden": "2026-12-19T22:38:03Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -157,7 +158,8 @@
    "gefunden": "2026-12-19T22:37:56Z",
    "reaktion": {
     "start": 337.76,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -10994,7 +10996,8 @@
    "reaktion": {
     "start": 337.76,
     "seit": 0.0,
-    "1h": null
+    "1h": null,
+    "1d": null
    }
   },
   {
@@ -11027,7 +11030,8 @@
    "reaktion": {
     "start": 337.76,
     "1h": null,
-    "seit": 0.0
+    "seit": 0.0,
+    "1d": null
    }
   },
   {
@@ -11060,7 +11064,8 @@
    "reaktion": {
     "start": 10.42,
     "seit": 0.0,
-    "1h": null
+    "1h": null,
+    "1d": null
    }
   },
   {
@@ -11093,7 +11098,8 @@
    "reaktion": {
     "start": 106.17,
     "1h": null,
-    "seit": 0.0
+    "seit": 0.0,
+    "1d": null
    }
   },
   {
@@ -17470,6 +17476,39 @@
     "1h": 0.08,
     "seit": 1.53,
     "1d": null
+   }
+  },
+  {
+   "key": "8342bf1fd71a62:AAPL",
+   "ticker": "AAPL",
+   "titel": "Frank Cappelleri über die Frage, ob es Zeit ist, in Apple einzusteigen",
+   "titel_original": "Frank Cappelleri on whether it's time to buy into Apple",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVVg5b1ZuSnQwbU1NSW81eXVhRUpIMHZpV3BLNlNpaDVJdDB2LWludGZLa0xBWFFGWXZpNDZZN19SRU5yMFdNVDhvRzJpV1dlNDVMamNLVi1wazJlRURxakp4MXRoZXR5LUNSNmNNRzN4b0FKZzI4cThCbS1lMjZITDB4Vy1reFdqOFN5OENUSVoxT3o3ZC1YOE9JNHZiQQ?oc=5",
+   "quelle": "CNBC",
+   "zeit": "2026-12-18T18:08:00Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "apple-intelligence"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Der Finanzexperte Frank Cappelleri äußert sich bei CNBC dazu, ob der Zeitpunkt für einen Einstieg in Apple-Aktien günstig ist. Der Text liegt nur als Überschrift vor, eine konkrete Begründung fehlt.",
+   "wirkung": "Eine allgemeine Einschätzung eines Analysten bewegt den Kurs in der Regel kaum, solange keine neuen Fakten genannt werden. Die Wirkung hängt davon ab, ob er eine klare Bewertungsänderung ausspricht, was aus der Meldung nicht hervorgeht.",
+   "sicherheit": 0.3,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T23:07:36Z",
+   "reaktion": {
+    "start": 336.98,
+    "1h": 0.29,
+    "1d": null,
+    "seit": 0.23
    }
   },
   {
