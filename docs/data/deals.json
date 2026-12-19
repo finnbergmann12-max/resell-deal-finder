@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-19T07:22:57+00:00",
- "runs": 96,
+ "updated": "2026-12-19T07:53:01+00:00",
+ "runs": 97,
  "deals": [
   {
    "id": "2896386",
@@ -55,7 +55,7 @@
     ],
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=gewinn+nrw+vodafone+netz+apple+iphone+17&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000"
    },
-   "seen_at": 1797664965,
+   "seen_at": 1797666769,
    "resale": 799.0,
    "resale_range": [
     740.0,
@@ -191,7 +191,7 @@
     ],
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=apple+iphone+13+mini+128gb+mitternacht+farbe&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000"
    },
-   "seen_at": 1797664965,
+   "seen_at": 1797666769,
    "resale": 315.0,
    "resale_range": [
     300.0,
@@ -307,7 +307,7 @@
     "samples": [],
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+75406&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006"
    },
-   "seen_at": 1797664965,
+   "seen_at": 1797666769,
    "resale": 85.0,
    "resale_range": [
     70.0,
@@ -558,7 +558,7 @@
     ],
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+11513&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006"
    },
-   "seen_at": 1797664965,
+   "seen_at": 1797666769,
    "resale": 52.0,
    "resale_range": [
     45.0,
@@ -630,125 +630,6 @@
      "2026-12-19",
      52.0,
      2
-    ]
-   ]
-  },
-  {
-   "id": "2898043",
-   "title": "LEGO Iconic 40820 Große Weihnachtsmann-Minifigur (761 Teile) mit GS Kauf nur 32,49€, ohne 35,99€ [OTTO UP Plus]",
-   "category": "lego",
-   "category_label": "LEGO",
-   "merchant": "OTTO",
-   "price": 32.49,
-   "list_price": null,
-   "deal_url": "https://www.mydealz.de/deals/lego-iconic-40820-grosse-weihnachtsmann-minifigur-761-teile-fur-3599eur-otto-up-plus-2898043?utm_source=rss&utm_medium=rss&utm_campaign=group-lego&utm_content=lego-iconic-40820-grosse-weihnachtsmann-minifigur-761-teile-fur-3599eur-otto-up-plus-2898043",
-   "shop_url": "https://www.mydealz.de/visit/threadmain/2898043",
-   "image": "",
-   "temperature": 0.0,
-   "published": 1797627445,
-   "product": {
-    "key": "lego-40820",
-    "query": "lego 40820",
-    "core": [
-     "40820"
-    ],
-    "strict": true,
-    "name": "LEGO 40820"
-   },
-   "valuation": {
-    "source": "ki",
-    "basis": "KI-Schätzung mit Websuche",
-    "n": 0,
-    "median": 35.0,
-    "p25": 28.0,
-    "p75": 45.0,
-    "lowest": null,
-    "cv": 0.18,
-    "trend": 0.0,
-    "sold_total": null,
-    "sold_per_30d": 0.0,
-    "days_to_sell": 120.0,
-    "confidence": 0.2,
-    "active": null,
-    "reason": "Die Websuche war während der Recherche nicht mehr verfügbar, daher liegen keine geprüften eBay-Verkaufspreise oder aktuellen Händlerpreise vor; der Wert von 35 € ist eine vorsichtige Schätzung nahe am Deal-Preis von 36,54 € und sollte vor einem Ankauf auf eBay (verkauft, Neu) überprüft werden.",
-    "product_name": "LEGO 40820 Große Weihnachtsmann-Minifigur",
-    "samples": [],
-    "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+40820&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006"
-   },
-   "seen_at": 1797664965,
-   "resale": 35.0,
-   "resale_range": [
-    28.0,
-    45.0
-   ],
-   "days_to_sell": 120.0,
-   "calibration": {
-    "price_factor": 1.0,
-    "days_factor": 1.0
-   },
-   "channels": {
-    "ebay": {
-     "label": "eBay (gewerblich)",
-     "sale": 35.0,
-     "fees": 4.2,
-     "profit": -3.19,
-     "roi_pct": -9.8
-    },
-    "kleinanzeigen": {
-     "label": "Kleinanzeigen",
-     "sale": 32.55,
-     "fees": 0.0,
-     "profit": 0.06,
-     "roi_pct": 0.2
-    }
-   },
-   "best_channel": "kleinanzeigen",
-   "risk": {
-    "score": 81,
-    "label": "hoch",
-    "parts": {
-     "daten": 0.8,
-     "streuung": 0.51,
-     "liquiditaet": 1,
-     "puffer": 0.99,
-     "storno": 0.0,
-     "markt": 0.25
-    },
-    "reasons": [
-     "wenig Vergleichsdaten (0 passende Verkäufe)",
-     "Verkauf dauert eher lange (~120 Tage)",
-     "kleiner Puffer: Marktpreis darf nur 0 % fallen",
-     "Marktwert ist eine KI-Schätzung, kurz die eBay-Verkäufe prüfen"
-    ],
-    "storno_p": 0.0
-   },
-   "success_p": 0.43,
-   "success_source": "Schätzung aus Risiko",
-   "expected_profit": 0.03,
-   "qualifies": false,
-   "status": "ok",
-   "shop_url_resolved": "https://www.otto.de/p/share/n/2079369112",
-   "checkout": {
-    "url": "https://www.otto.de/p/share/n/2079369112",
-    "type": "product",
-    "label": "Zum Angebot im Shop"
-   },
-   "alerted": false,
-   "history": [
-    [
-     "2026-12-17",
-     35.0,
-     0
-    ],
-    [
-     "2026-12-18",
-     35.0,
-     0
-    ],
-    [
-     "2026-12-19",
-     35.0,
-     0
     ]
    ]
   },
@@ -863,7 +744,8 @@
      40.0,
      1
     ]
-   ]
+   ],
+   "stale": true
   },
   {
    "id": "2896584",
@@ -907,7 +789,7 @@
     "samples": [],
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+60505&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006"
    },
-   "seen_at": 1797664965,
+   "seen_at": 1797666769,
    "resale": 45.0,
    "resale_range": [
     38.0,
@@ -1128,7 +1010,7 @@
     "samples": [],
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+21365&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006"
    },
-   "seen_at": 1797664965,
+   "seen_at": 1797666769,
    "resale": 38.69,
    "resale_range": [
     30.0,
@@ -1244,7 +1126,7 @@
     ],
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+77985&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006"
    },
-   "seen_at": 1797664965,
+   "seen_at": 1797666769,
    "resale": 68.0,
    "resale_range": [
     62.0,
@@ -1356,7 +1238,7 @@
     "samples": [],
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+72163&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006"
    },
-   "seen_at": 1797664965,
+   "seen_at": 1797666769,
    "resale": 44.0,
    "resale_range": [
     40.0,
@@ -1417,6 +1299,118 @@
    ]
   },
   {
+   "id": "2898043",
+   "title": "LEGO Iconic 40820 Große Weihnachtsmann-Minifigur (761 Teile) mit GS Kauf nur 32,49€, ohne 35,99€ [OTTO UP Plus]",
+   "category": "lego",
+   "category_label": "LEGO",
+   "merchant": "OTTO",
+   "price": 35.99,
+   "list_price": null,
+   "deal_url": "https://www.mydealz.de/deals/lego-iconic-40820-grosse-weihnachtsmann-minifigur-761-teile-fur-3599eur-otto-up-plus-2898043?utm_source=rss&utm_medium=rss&utm_campaign=group-lego&utm_content=lego-iconic-40820-grosse-weihnachtsmann-minifigur-761-teile-fur-3599eur-otto-up-plus-2898043",
+   "shop_url": "https://www.mydealz.de/visit/threadmain/2898043",
+   "image": "",
+   "temperature": 0.0,
+   "published": 1797627445,
+   "product": {
+    "key": "lego-40820",
+    "query": "lego 40820",
+    "core": [
+     "40820"
+    ],
+    "strict": true,
+    "name": "LEGO 40820"
+   },
+   "valuation": {
+    "source": "ki",
+    "basis": "KI-Schätzung mit Websuche",
+    "n": 0,
+    "median": 35.0,
+    "p25": 28.0,
+    "p75": 45.0,
+    "lowest": null,
+    "cv": 0.18,
+    "trend": 0.0,
+    "sold_total": null,
+    "sold_per_30d": 0.0,
+    "days_to_sell": 120.0,
+    "confidence": 0.2,
+    "active": null,
+    "reason": "Die Websuche war während der Recherche nicht mehr verfügbar, daher liegen keine geprüften eBay-Verkaufspreise oder aktuellen Händlerpreise vor; der Wert von 35 € ist eine vorsichtige Schätzung nahe am Deal-Preis von 36,54 € und sollte vor einem Ankauf auf eBay (verkauft, Neu) überprüft werden.",
+    "product_name": "LEGO 40820 Große Weihnachtsmann-Minifigur",
+    "samples": [],
+    "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+40820&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006"
+   },
+   "seen_at": 1797666769,
+   "resale": 35.0,
+   "resale_range": [
+    28.0,
+    45.0
+   ],
+   "days_to_sell": 120.0,
+   "calibration": {
+    "price_factor": 1.0,
+    "days_factor": 1.0
+   },
+   "channels": {
+    "ebay": {
+     "label": "eBay (gewerblich)",
+     "sale": 35.0,
+     "fees": 4.2,
+     "profit": -6.69,
+     "roi_pct": -18.6
+    },
+    "kleinanzeigen": {
+     "label": "Kleinanzeigen",
+     "sale": 32.55,
+     "fees": 0.0,
+     "profit": -3.44,
+     "roi_pct": -9.6
+    }
+   },
+   "best_channel": "kleinanzeigen",
+   "risk": {
+    "score": 81,
+    "label": "hoch",
+    "parts": {
+     "daten": 0.8,
+     "streuung": 0.51,
+     "liquiditaet": 1,
+     "puffer": 1.0,
+     "storno": 0.0,
+     "markt": 0.25
+    },
+    "reasons": [
+     "wenig Vergleichsdaten (0 passende Verkäufe)",
+     "Verkauf dauert eher lange (~120 Tage)",
+     "kleiner Puffer: Marktpreis darf nur 0 % fallen",
+     "Marktwert ist eine KI-Schätzung, kurz die eBay-Verkäufe prüfen"
+    ],
+    "storno_p": 0.0
+   },
+   "success_p": 0.43,
+   "success_source": "Schätzung aus Risiko",
+   "expected_profit": -1.49,
+   "qualifies": false,
+   "status": "ok",
+   "history": [
+    [
+     "2026-12-17",
+     35.0,
+     0
+    ],
+    [
+     "2026-12-18",
+     35.0,
+     0
+    ],
+    [
+     "2026-12-19",
+     35.0,
+     0
+    ]
+   ]
+  },
+  {
    "id": "2896693",
    "title": "LEGO Große Weihnachtsmann-Minifigur (40820) für 36,54 Euro [Amazon Prime/myMediaMarkt oder mySaturn-Clubmitgliedschaft]",
    "category": "lego",
@@ -1458,7 +1452,7 @@
     "samples": [],
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+40820&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006"
    },
-   "seen_at": 1797664965,
+   "seen_at": 1797666769,
    "resale": 35.0,
    "resale_range": [
     28.0,
@@ -1579,7 +1573,7 @@
     ],
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+31168&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006"
    },
-   "seen_at": 1797664965,
+   "seen_at": 1797666769,
    "resale": 78.0,
    "resale_range": [
     72.0,
@@ -1794,7 +1788,7 @@
     "samples": [],
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+11387&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006"
    },
-   "seen_at": 1797664965,
+   "seen_at": 1797666769,
    "resale": 89.99,
    "resale_range": [
     80.0,
@@ -2005,7 +1999,7 @@
     "samples": [],
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+60367&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006"
    },
-   "seen_at": 1797664965,
+   "seen_at": 1797666769,
    "resale": 58.0,
    "resale_range": [
     50.0,
@@ -2108,7 +2102,7 @@
     "samples": [],
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+31387&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006"
    },
-   "seen_at": 1797664965,
+   "seen_at": 1797666769,
    "resale": 55.0,
    "resale_range": [
     50.0,
@@ -2225,7 +2219,7 @@
     "samples": [],
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=apple+airtag+gen+4er+pack+tracker&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000"
    },
-   "seen_at": 1797664965,
+   "seen_at": 1797666769,
    "resale": 65.0,
    "resale_range": [
     55.0,
@@ -2334,7 +2328,7 @@
     "samples": [],
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+72306&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006"
    },
-   "seen_at": 1797664965,
+   "seen_at": 1797666769,
    "resale": 110.0,
    "resale_range": [
     100.0,
@@ -2449,7 +2443,7 @@
     ],
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+75442&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006"
    },
-   "seen_at": 1797664965,
+   "seen_at": 1797666769,
    "resale": 200.0,
    "resale_range": [
     185.0,
@@ -2681,7 +2675,7 @@
     "samples": [],
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+77984&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006"
    },
-   "seen_at": 1797664965,
+   "seen_at": 1797666769,
    "resale": 105.0,
    "resale_range": [
     90.0,
@@ -2916,7 +2910,7 @@
     "samples": [],
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+42172&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006"
    },
-   "seen_at": 1797664965,
+   "seen_at": 1797666769,
    "resale": 260.0,
    "resale_range": [
     220.0,
@@ -3140,7 +3134,7 @@
     "samples": [],
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=macbook+pro+14+2021+apple+m1+max&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000"
    },
-   "seen_at": 1797664965,
+   "seen_at": 1797666769,
    "resale": 1900.0,
    "resale_range": [
     1600.0,
@@ -3269,7 +3263,7 @@
     ],
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=macbook+air+13+m5+silber+2026+m5&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000"
    },
-   "seen_at": 1797664965,
+   "seen_at": 1797666769,
    "resale": 1650.0,
    "resale_range": [
     1550.0,
@@ -3372,7 +3366,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=apple+airtag+generation+4er+pack+lieferando+tracker&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000",
     "note": "KI hat keinen belastbaren Marktwert gefunden: Die Websuche war nicht verfügbar (Limit erreicht), daher gibt es keine verifizierten eBay-Verkaufs- oder Preisdaten. Der Wert von etwa 49 € orientiert sich nur grob am Deal-Preis und ist eine unbelegt"
    },
-   "seen_at": 1797664965,
+   "seen_at": 1797666769,
    "status": "kein_marktwert"
   },
   {
@@ -3405,7 +3399,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+42241&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
     "note": "KI hat keinen belastbaren Marktwert gefunden: Die Websuche lieferte keine verwertbaren Ergebnisse, daher gibt es keinen belegten Verkaufspreis; die Werte 0 bedeuten 'unbekannt', nicht einen tatsächlichen Wert. Der Deal-Preis von 44,50 € wirkt für"
    },
-   "seen_at": 1797664965,
+   "seen_at": 1797666769,
    "status": "kein_marktwert"
   },
   {
@@ -3444,7 +3438,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=dock+pro+40+cm+16+zoll+2019&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000",
     "note": "KI hat keinen belastbaren Marktwert gefunden: Das Produkt ist unklar: Unter dem Namen „Dock Pro“ ist kein offizielles Apple-Produkt für das MacBook Pro 16\" (A2141) bekannt, vermutlich handelt es sich um ein Drittanbieter-Zubehör. Ohne eindeutige "
    },
-   "seen_at": 1797664965,
+   "seen_at": 1797666769,
    "status": "kein_marktwert"
   },
   {
@@ -3478,7 +3472,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=apple+airpods&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000",
     "note": "KI hat keinen belastbaren Marktwert gefunden: Die Websuche nach verkauften eBay-Angeboten und aktuellen Preisen zu 'AirPods 5' lieferte keine Treffer, und mir ist kein Apple-Modell dieses Namens bekannt (aktuell bekannt ist der AirPods 4). Ohne e"
    },
-   "seen_at": 1797664965,
+   "seen_at": 1797666769,
    "status": "kein_marktwert"
   },
   {
@@ -3511,7 +3505,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+43014&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
     "note": "KI hat keinen belastbaren Marktwert gefunden: Die Websuche war nicht verfügbar (Limit erreicht), daher liegen keine verifizierten eBay-Verkaufspreise oder aktuellen Handelspreise vor und ich nenne bewusst keinen Marktwert. Ich konnte auch nicht b"
    },
-   "seen_at": 1797664965,
+   "seen_at": 1797666769,
    "status": "kein_marktwert"
   },
   {
@@ -3550,7 +3544,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=bensheim+vodafone+netz+apple+iphone+18+pro&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000",
     "note": "KI hat keinen belastbaren Marktwert gefunden: Die Websuche war nicht verfügbar, daher liegen keine verkauften eBay-Neupreise oder aktuellen Marktpreise vor, und ich schätze keinen Wert. Der Deal-Preis von 1168,76 € ist ein Vertragspaket mit Mobil"
    },
-   "seen_at": 1797664965,
+   "seen_at": 1797666769,
    "status": "kein_marktwert"
   },
   {
@@ -3589,7 +3583,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=bensheim+vodafone+netz+apple+iphone+18+pro&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000",
     "note": "KI hat keinen belastbaren Marktwert gefunden: Die Websuche war nicht verfügbar, daher liegen keine verkauften eBay-Neupreise oder aktuellen Marktpreise vor, und ich schätze keinen Wert. Der Deal-Preis von 1168,76 € ist ein Vertragspaket mit Mobil"
    },
-   "seen_at": 1797664965,
+   "seen_at": 1797666769,
    "status": "kein_marktwert"
   },
   {
@@ -3622,7 +3616,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+72051&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
     "note": "KI hat keinen belastbaren Marktwert gefunden: Die Websuche nach verkauften eBay-Angeboten und aktuellen Preisen lieferte keine Treffer, und ich konnte die Set-Nummer 72051 nicht eindeutig als dieses Produkt bestätigen, daher nenne ich keinen Wert"
    },
-   "seen_at": 1797664965,
+   "seen_at": 1797666769,
    "status": "kein_marktwert"
   },
   {
@@ -3655,7 +3649,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+42241&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
     "note": "KI hat keinen belastbaren Marktwert gefunden: Die Websuche lieferte keine verwertbaren Ergebnisse, daher gibt es keinen belegten Verkaufspreis; die Werte 0 bedeuten 'unbekannt', nicht einen tatsächlichen Wert. Der Deal-Preis von 44,50 € wirkt für"
    },
-   "seen_at": 1797664965,
+   "seen_at": 1797666769,
    "status": "kein_marktwert"
   },
   {
