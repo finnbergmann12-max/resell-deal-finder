@@ -1,6 +1,38 @@
 {
- "stand": "2026-12-19T19:40:00Z",
+ "stand": "2026-12-19T19:55:05Z",
  "meldungen": [
+  {
+   "key": "165317747106e7:NVDA",
+   "ticker": "NVDA",
+   "titel": "Gerüchte: \"Sam might get replaced\" bei OpenAI, laut Gary Marcus. Microsoft-Halter sollten sich vorbereiten",
+   "titel_original": "Rumors Say “Sam Might Get Replaced” at OpenAI, per Gary Marcus. Microsoft Holders Should Brace",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVTJJb3JQY3ZETUZvekZwWDRWbm9kUElhQ1NKNVdnLWYzTmw0cXRYQ2plbFBMbXdQZnhnZEJzbnpNcVRNTENWWG1MWFYwSldRRU1INmtnaHdtTGMtZUhsc28tdVh1cUJkUlRnSTg5YVl0dDZUUGRoaEhoU0ZOcVJiUkdJbEV2M1oyVHVna21ianpmSVNmd1hCaURhRkdtY1c3T3NJUG5HNWRYZ1R6S3VZVVpadWFBQXJI?oc=5",
+   "quelle": "TIKR.com",
+   "zeit": "2026-12-19T19:46:39Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "ki-boom",
+    "microsoft"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Management",
+   "zusammenfassung": "Ein Analyst verbreitet Gerüchte über einen möglichen Wechsel an der Spitze von OpenAI, einem Partner von Microsoft. Die Quelle ist eine Zusammenfassung und keine bestätigte Nachricht.",
+   "wirkung": "Microsoft hält einen großen Anteil an OpenAI, daher könnte Unsicherheit über die Führung die Erwartungen an die KI-Strategie von Microsoft dämpfen. Da es sich um unbestätigte Gerüchte handelt, ist der Effekt auf den Kurs voraussichtlich gering und Nvidia nur indirekt betroffen.",
+   "sicherheit": 0.4,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T19:52:30Z",
+   "reaktion": {
+    "start": 141.22,
+    "seit": 0.0
+   }
+  },
   {
    "key": "a35b915e885ae4:MP",
    "ticker": "MP",
@@ -131,6 +163,72 @@
    "gefunden": "2026-12-19T19:37:27Z",
    "reaktion": {
     "start": 141.22,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "da77f2a26c8de4:NBIS",
+   "ticker": "NBIS",
+   "titel": "Nebius steigt auf Tradegate um 4,4 %, da KI-Infrastrukturwerte gefragt sind",
+   "titel_original": "Nebius Rallies 4.4% on Tradegate as AI Infrastructure Names Catch a Bid",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQeUZKMG1TRGZ0MzhxR25qbDdELUpncDdSSnFFZHJsdVN3V1dmSGZfLUFESHJzN2NRbGZHWmVEZHVkYWgwdVNkMWVEZ0FROWxEMnFmWTFCQ0pXaDNHb0J4V0lSNTFaT1BQZzdnM1VHVVNwOXdRUmpjWnlndDNzM3o2QXdGWWhkQnVRN05LX0lPWVA1dFJLQkRDWi1pTldqSnJyek52MkZhTWFYRlI2enlhREVIdnF2OHNZVlU1Z2d5enM2UWdhb2YxcjRXTlVIM1hRVWlGcFF3ajllSG5PVEk4T3JmQWY?oc=5",
+   "quelle": "AD HOC NEWS",
+   "zeit": "2026-12-19T19:23:02Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "ki-boom",
+    "nebius-cloud"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Die Nebius-Aktie legte auf Tradegate um 4,4 % zu, im Umfeld einer allgemeinen Kaufnachfrage nach KI-Infrastrukturwerten. Die Bewegung betrifft den Sektor insgesamt.",
+   "wirkung": "Der Anstieg spiegelt vor allem Sektorstimmung wider und ist kein neuer Firmenfakt. Solche Sektorbewegungen können schnell wieder drehen, weshalb die Einschätzung unsicher bleibt.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    -2.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T19:52:38Z",
+   "reaktion": {
+    "start": 106.17,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "bf45eb56c8a742:QBTS",
+   "ticker": "QBTS",
+   "titel": "D-Wave legt 13 % zu, da NSA-Warnung zur Verschlüsselung den Quantensektor anhebt; QuantumCT-Deal und Davidson-Übernahme",
+   "titel_original": "D-Wave Gains 13% as NSA Encryption Warning Lifts Quantum Sector; QuantumCT Deal and Davidson Takeove",
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOVWNUMXoxTXJ0VGVWWTBmTnduaHhxWGt3cG5WZmh6Z2RUSUpUbWluZE95V3g1Wm5vU0g1aWh2c0RxUTZfMS1ia0dJbk8yYWJnZGluLWRNNmhJNW1QT0w3X1J1VXgzRGlqckJTdEJnT21rNmRxRHVOdnAtbEJrRnZpdVozd201V0ttWFV2Q3RNRlIwWWp5Q3FTb1FwLXNOSkl0MWFRSHFVSDYwMmVNUnJHUlA3YVM0NnVmcWhQdUMzeG53SU1Dc293bjJVVnh6RVh2eXcyUV9NclV6LVIxdl9qQlA3T1RxVkJkd2MxV1BWdzFFSGtTcHhJUzdYN2tDbEE?oc=5",
+   "quelle": "AD HOC NEWS",
+   "zeit": "2026-12-19T19:23:02Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "annealing",
+    "dwave-gate",
+    "pqc",
+    "quanten-thema"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Die Aktie von D-Wave ist deutlich gestiegen, nachdem eine Warnung der NSA zu Verschlüsselungsrisiken durch Quantencomputer den gesamten Sektor angehoben hat. Zusätzlich werden ein Geschäft mit QuantumCT und eine Davidson-Übernahme genannt.",
+   "wirkung": "Der Kurssprung wurde vor allem durch das Thema Quantencomputing-Hype und die Verschlüsselungsdebatte getrieben, nicht zwingend durch neue Fundamentaldaten. Die genannten Geschäfte sind in der Meldung nur angerissen, ihr Umfang und ihre Bedeutung sind unklar. Solche Hype-getriebenen Sprünge sind häufig kurzlebig und können schnell wieder abgegeben werden.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -8.0,
+    4.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T19:52:44Z",
+   "reaktion": {
+    "start": 10.42,
     "seit": 0.0
    }
   },
@@ -293,7 +391,8 @@
    "gefunden": "2026-12-19T19:06:49Z",
    "reaktion": {
     "start": 106.17,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -326,7 +425,8 @@
    "gefunden": "2026-12-19T18:51:55Z",
    "reaktion": {
     "start": 10.42,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -6595,6 +6695,40 @@
     "start": 10.42,
     "seit": 0.0,
     "1h": null
+   }
+  },
+  {
+   "key": "5830eeb8e4ff0b:IONQ",
+   "ticker": "IONQ",
+   "titel": "IonQ steigt um 11,1 % – NSA-Warnung zur Verschlüsselung befeuert Quanten-Rally",
+   "titel_original": "IonQ surges 11.1% as NSA encryption warning fuels quantum rally",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdHVQdjZFbWFEUU5hcjRUVk1iWHRvX09NRG5WY3dkdndjMEdBZXJZbW9kcHJ2OVZqNTAzSGtmVDJsUGUxb0piZHRIWkFiMGRWOG9YMVJoOXhTR0lhc3hOUjlsbmdXX1pidVRFYzFROFRzdWN2SjlqeElTTTdkYmtXMm91TWRITi01azNwcENUSmZJMVY1bUlKdWtjS24wN3RrMTdv?oc=5",
+   "quelle": "JournalArta",
+   "zeit": "2026-12-19T05:29:44Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "ionen-fallen",
+    "pqc",
+    "quanten-thema"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Die IonQ-Aktie legte um rund 11 % zu, nachdem eine Warnung der NSA zu Verschlüsselungsrisiken durch Quantencomputer die allgemeine Quanten-Rally angeheizt hat. Der Text der Meldung ist nur sehr knapp, weshalb das Detail unklar bleibt.",
+   "wirkung": "Der Kursanstieg dürfte eher stimmungsgetrieben sein und vom Quanten-Hype profitieren, ohne dass sich an den Fundamentaldaten von IonQ etwas ändert. Solche Sprünge sind oft kurzlebig und können sich schnell wieder umkehren. Die Meldung enthält zudem kaum belastbare Informationen zur Firma selbst.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -4.0,
+    3.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T19:52:41Z",
+   "reaktion": {
+    "start": 36.72,
+    "1h": null,
+    "seit": 0.0
    }
   },
   {
@@ -13048,7 +13182,8 @@
    "reaktion": {
     "start": 10.1349,
     "seit": 2.81,
-    "1h": 2.81
+    "1h": 2.81,
+    "1d": null
    }
   },
   {
@@ -13082,7 +13217,8 @@
    "reaktion": {
     "start": 337.93,
     "1h": -0.05,
-    "seit": -0.05
+    "seit": -0.05,
+    "1d": null
    }
   },
   {
@@ -13115,7 +13251,8 @@
    "reaktion": {
     "start": 337.93,
     "seit": -0.05,
-    "1h": -0.18
+    "1h": -0.18,
+    "1d": null
    }
   },
   {
@@ -13149,7 +13286,8 @@
    "reaktion": {
     "start": 139.91,
     "seit": 0.94,
-    "1h": 0.05
+    "1h": 0.05,
+    "1d": null
    }
   },
   {
@@ -13183,7 +13321,8 @@
    "reaktion": {
     "start": 104.75,
     "seit": 1.36,
-    "1h": 0.94
+    "1h": 0.94,
+    "1d": null
    }
   },
   {
@@ -13219,7 +13358,8 @@
    "reaktion": {
     "start": 36.24,
     "seit": 1.32,
-    "1h": 0.86
+    "1h": 0.86,
+    "1d": null
    }
   },
   {
@@ -13253,7 +13393,8 @@
    "reaktion": {
     "start": 10.165,
     "seit": 2.51,
-    "1h": 1.07
+    "1h": 1.07,
+    "1d": null
    }
   },
   {
@@ -13286,7 +13427,8 @@
    "reaktion": {
     "start": 12.84,
     "seit": 2.88,
-    "1h": 1.65
+    "1h": 1.65,
+    "1d": null
    }
   },
   {
@@ -13321,7 +13463,8 @@
    "reaktion": {
     "start": 337.86,
     "seit": -0.03,
-    "1h": -0.14
+    "1h": -0.14,
+    "1d": null
    }
   },
   {
@@ -13355,7 +13498,8 @@
    "reaktion": {
     "start": 139.335,
     "seit": 1.35,
-    "1h": 0.5
+    "1h": 0.5,
+    "1d": null
    }
   },
   {
@@ -42441,6 +42585,39 @@
     "seit": 2.5,
     "1h": -1.28,
     "1d": null
+   }
+  },
+  {
+   "key": "5776fa3c874a21:NVDA",
+   "ticker": "NVDA",
+   "titel": "NVIDIA-Aktie springt an: Anklage gegen Ex-Geliebte von Jensen Huang steht bevor",
+   "titel_original": "NVIDIA-Aktie springt an: Anklage gegen Ex-Geliebte von Jensen Huang steht bevor",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQXl1QVpYaUNWSmFlazVEd0s4NWMtMzJvWVF6Rmp6Q0ZPWk1Wdkp3V1VRZld2dzdQOW9mVTlNa2RBV3hWd2JCTG5rNng0ZUQ4eFhNYWRCOEV5YXdBZmxLWEs1UW9qaEJXNkZWamxyVWhoLUEyMFZlX01zZF9VSHZfVllmVGZaSTVEYVRPSGh2Z21TTlhKXzBWYXV6X3hVOFQ1eVJyUzlvVTFhOGNNUTVKLXdza09HWVZtWXoxalNOU1RvMTFWU1VldWxjZjY?oc=5",
+   "quelle": "finanzen.ch",
+   "zeit": "2026-12-17T21:06:50Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "jensen-huang"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Management",
+   "zusammenfassung": "Die Aktie hat an einem Tag zugelegt, Hintergrund ist eine bevorstehende Anklage gegen eine ehemalige Partnerin von CEO Jensen Huang. Ein inhaltlicher Bezug zum Geschäft fehlt.",
+   "wirkung": "Ein privater Rechtsstreit einer Person ohne operative Rolle dürfte die Geschäftszahlen nicht verändern. Der Kursanstieg ist eher ein kurzfristiges Stimmungssignal, das nach wenigen Tagen meist wieder verfliegt.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -1.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T19:52:30Z",
+   "reaktion": {
+    "start": 137.949,
+    "1h": -1.17,
+    "1d": null,
+    "seit": 2.37
    }
   },
   {
