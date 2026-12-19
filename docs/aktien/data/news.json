@@ -1,6 +1,71 @@
 {
- "stand": "2026-12-19T09:53:00Z",
+ "stand": "2026-12-19T10:08:08Z",
  "meldungen": [
+  {
+   "key": "6e2bafaa151b7d:NVDA",
+   "ticker": "NVDA",
+   "titel": "Microsoft-Aktie: Am Freitag kräftig hochgesprungen",
+   "titel_original": "Microsoft Aktie: Am Freitag kräftig hochgesprungen!",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUTh4V1VoTnYzcDJoeFNVaG9OajJqLU5CQXRQM2ZOZks3WnBYNUhHeTZPMlpOamtCTzd6ZG5oRXB6UW05VGZNbUtDTlFza0hiODI4ZUhUcXJRcTNwM3FObkdlbm90bW9NZHRHTWZIOS12WFowU2lST3hxTkJKdWpCc1BlX1BuZmZuSS1CdWVvZ29OZV9nUWhwUHdOVE1IS1VUSG1YYg?oc=5",
+   "quelle": "Börse Express",
+   "zeit": "2026-12-19T09:56:06Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft",
+    "nvidia-datacenter"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Die Microsoft-Aktie ist am Freitag deutlich gestiegen. Der Artikel nennt keine konkreten Auslöser im Text.",
+   "wirkung": "Ein starker Kurs bei Microsoft, einem großen GPU-Kunden, spricht für gute Nachfrage nach KI-Infrastruktur und kann Nvidia leicht stützen. Der Zusammenhang ist indirekt und die Ursache unklar.",
+   "sicherheit": 0.4,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T10:05:37Z",
+   "reaktion": {
+    "start": 141.22,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "6e2bafaa151b7d:NBIS",
+   "ticker": "NBIS",
+   "titel": "Microsoft Aktie: Am Freitag kräftig hochgesprungen!",
+   "titel_original": "Microsoft Aktie: Am Freitag kräftig hochgesprungen!",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUTh4V1VoTnYzcDJoeFNVaG9OajJqLU5CQXRQM2ZOZks3WnBYNUhHeTZPMlpOamtCTzd6ZG5oRXB6UW05VGZNbUtDTlFza0hiODI4ZUhUcXJRcTNwM3FObkdlbm90bW9NZHRHTWZIOS12WFowU2lST3hxTkJKdWpCc1BlX1BuZmZuSS1CdWVvZ29OZV9nUWhwUHdOVE1IS1VUSG1YYg?oc=5",
+   "quelle": "Börse Express",
+   "zeit": "2026-12-19T09:56:06Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "ki-boom",
+    "microsoft",
+    "nebius-cloud"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Die Microsoft-Aktie ist am Freitag deutlich gestiegen. Eine Ursache wird in der Meldung nicht genannt.",
+   "wirkung": "Ein starker Kurs bei Microsoft, einem wichtigen Kunden mit Vertrag über rund 17,4 Mrd. $, kann ein Zeichen für stabile KI-Nachfrage sein. Der direkte Effekt auf Nebius ist aber gering und unsicher.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T10:05:46Z",
+   "reaktion": {
+    "start": 106.17,
+    "seit": 0.0
+   }
+  },
   {
    "key": "112b441794144e:NVDA",
    "ticker": "NVDA",
@@ -190,7 +255,8 @@
    "gefunden": "2026-12-19T09:20:07Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -223,7 +289,8 @@
    "gefunden": "2026-12-19T09:05:18Z",
    "reaktion": {
     "start": 106.17,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -624,6 +691,75 @@
     "start": 10.42,
     "seit": 0.0,
     "1h": null
+   }
+  },
+  {
+   "key": "23d2ddab9cc315:NVDA",
+   "ticker": "NVDA",
+   "titel": "Kennzahlen: Microsoft Azure soll um 49–50 % wachsen; Umsatz GJ26 plus 18 %; Investitionen im ersten Quartal plus 30 %",
+   "titel_original": "Key facts: Microsoft Azure projected up 49%-50%; FY26 revenue up 18%; Q1 capex up 30%",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNaVg5M3RMTk5YdWRvMi1XMW9CcF93eXFXMVEzZnBIY3J2dVFNWUh3UHVvOU5Ra19iZ2lXVEVZWEdEcnN2cmp6ZjladjlabUdqUGVfTXM2XzRLNG1wY2htMmhhRjVtSGl1VHlzaGx1ek1yekNPYnpSbXVFMVhCNVc1TVM0ak1WSGJoelRnNF9DdDlPSnAxQlhFdEVwUlpCWDIxUU9ScjlSQTllWEQ1enNhOEplWEozUjdwb1hqNE1HWFpyRnNWQ0R3SEZwZy1Td2E5c2xDUWE4WQ?oc=5",
+   "quelle": "TradingView",
+   "zeit": "2026-12-19T08:00:00Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "ki-boom",
+    "microsoft",
+    "nvidia-datacenter"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 3,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Zahlen",
+   "zusammenfassung": "Microsoft erwartet für Azure ein Wachstum von rund 49 bis 50 Prozent. Die Investitionsausgaben im ersten Quartal sind um 30 Prozent gestiegen.",
+   "wirkung": "Steigende Investitionen von Microsoft in Cloud und KI sind ein starkes Signal für die Nachfrage nach Rechenzentrums-GPUs von Nvidia. Das stützt den Kurs, zumal die Erwartungen ohnehin hoch sind und Nvidia nicht direkt genannt wird.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    1.0,
+    3.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T10:05:37Z",
+   "reaktion": {
+    "start": 141.22,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "23d2ddab9cc315:NBIS",
+   "ticker": "NBIS",
+   "titel": "Kernzahlen: Microsoft Azure soll um 49–50 % wachsen; Umsatz GJ26 +18 %; Investitionen im ersten Quartal +30 %",
+   "titel_original": "Key facts: Microsoft Azure projected up 49%-50%; FY26 revenue up 18%; Q1 capex up 30%",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNaVg5M3RMTk5YdWRvMi1XMW9CcF93eXFXMVEzZnBIY3J2dVFNWUh3UHVvOU5Ra19iZ2lXVEVZWEdEcnN2cmp6ZjladjlabUdqUGVfTXM2XzRLNG1wY2htMmhhRjVtSGl1VHlzaGx1ek1yekNPYnpSbXVFMVhCNVc1TVM0ak1WSGJoelRnNF9DdDlPSnAxQlhFdEVwUlpCWDIxUU9ScjlSQTllWEQ1enNhOEplWEozUjdwb1hqNE1HWFpyRnNWQ0R3SEZwZy1Td2E5c2xDUWE4WQ?oc=5",
+   "quelle": "TradingView",
+   "zeit": "2026-12-19T08:00:00Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "ki-boom",
+    "microsoft",
+    "nebius-cloud",
+    "rz-ausbau"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 3,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Zahlen",
+   "zusammenfassung": "Microsoft erwartet für die Cloud-Sparte Azure ein Wachstum von rund 49–50 %. Gleichzeitig steigen die Investitionen im ersten Quartal um 30 %.",
+   "wirkung": "Steigende Investitionen von Microsoft in Rechenzentren deuten auf hohe KI-Nachfrage hin, was für Nebius als GPU-Vermieter und Microsoft-Lieferant positiv ist. Ob Microsoft dabei zusätzliche Kapazität bei Nebius bucht, ist offen. Hohe Ausgaben der Kunden können auch Zweifel an der Nachhaltigkeit des KI-Booms auslösen.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    3.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T10:05:46Z",
+   "reaktion": {
+    "start": 106.17,
+    "1h": null,
+    "seit": 0.0
    }
   },
   {
@@ -5390,6 +5526,71 @@
    "gefunden": "2026-12-19T08:05:01Z",
    "reaktion": {
     "start": 141.22,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "ef1d77143352bd:NVDA",
+   "ticker": "NVDA",
+   "titel": "Microsoft setzt Frist für Post-Quanten-Sicherheit auf Ende 2027 vor",
+   "titel_original": "Microsoft Advances Post-Quantum Security Deadline to End of 2027",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTGVkMHd5OUVLMVJFQ2F2TWFIMVRYLVhlWHNnUlUzVUNUZkM1YTRicWpBUkl3Sl9CcVZxTTc3TVc3S3habkpPd0FjLV94dW9rUmtsbFlvTmQtM2xwTUc2a0VnVm5LUnk1d3N0SVNybm81d2xiUHo1clJZNjJIcUx1clVmWFJfNzY4SFBRYXhJS3NqOU5sYUhJQldvbGh6dEs2Y2dWcW56cmRsY1dENDBQSFBsSDRTUTBEME5DQS1Qejh1eXJuM2c?oc=5",
+   "quelle": "TradingView",
+   "zeit": "2026-12-18T22:02:44Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "langfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "Microsoft beschleunigt die Umstellung auf post-quantensichere Verschlüsselung und nennt Ende 2027 als Ziel. Es geht um Sicherheitsstandards.",
+   "wirkung": "Für Nvidia kaum direkte Wirkung auf Umsatz oder Kurs. Möglicherweise entsteht langfristig etwas Nachfrage nach sicherer Hardware, das ist aber sehr unsicher.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T10:05:37Z",
+   "reaktion": {
+    "start": 141.22,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "ef1d77143352bd:NBIS",
+   "ticker": "NBIS",
+   "titel": "Microsoft verlegt Frist für Post-Quanten-Sicherheit auf Ende 2027 vor",
+   "titel_original": "Microsoft Advances Post-Quantum Security Deadline to End of 2027",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTGVkMHd5OUVLMVJFQ2F2TWFIMVRYLVhlWHNnUlUzVUNUZkM1YTRicWpBUkl3Sl9CcVZxTTc3TVc3S3habkpPd0FjLV94dW9rUmtsbFlvTmQtM2xwTUc2a0VnVm5LUnk1d3N0SVNybm81d2xiUHo1clJZNjJIcUx1clVmWFJfNzY4SFBRYXhJS3NqOU5sYUhJQldvbGh6dEs2Y2dWcW56cmRsY1dENDBQSFBsSDRTUTBEME5DQS1Qejh1eXJuM2c?oc=5",
+   "quelle": "TradingView",
+   "zeit": "2026-12-18T22:02:44Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft",
+    "nebius-cloud"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "langfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "Microsoft beschleunigt die Umstellung auf post-quantensichere Verschlüsselung und setzt die Frist auf Ende 2027.",
+   "wirkung": "Für Nebius ergibt sich daraus eher ein Nebenbei-Effekt, etwa für Kundenanforderungen an Cloud-Sicherheit. Eine spürbare Kursbewegung ist nicht zu erwarten.",
+   "sicherheit": 0.8,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T10:05:46Z",
+   "reaktion": {
+    "start": 106.17,
     "1h": null,
     "seit": 0.0
    }
@@ -23192,7 +23393,8 @@
    "reaktion": {
     "start": 102.34,
     "seit": 3.74,
-    "1h": 1.9
+    "1h": 1.9,
+    "1d": null
    }
   },
   {
@@ -23226,7 +23428,8 @@
    "reaktion": {
     "start": 137.77,
     "seit": 2.5,
-    "1h": -1.28
+    "1h": -1.28,
+    "1d": null
    }
   },
   {
@@ -36729,6 +36932,75 @@
     "seit": 2.16,
     "1h": -1.62,
     "1d": 1.4
+   }
+  },
+  {
+   "key": "5940c31de79a3d:AAPL",
+   "ticker": "AAPL",
+   "titel": "Szenarien für den TSMC-Aktienkurs 2030 reichen von 4 bis über 10 Dollar",
+   "titel_original": "TSMC’s 2030 share-price scenarios range from $4...",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZ0pXQ25LSS10SUVFLV84UXczUzk5WHBvOUdheHF5aFRqRTdCaDBFNjVFRmVxaldLU3RsXzNWdUxYMzc3Qzh4YU1QYUowa0FmcUdPaXI5aDcxWkVCVjYwZVpGdUJVY1FHa1RmWkFhTmp1N2M0UWloVFozVldaRnZCVkNwNA?oc=5",
+   "quelle": "Pluang",
+   "zeit": "2026-12-17T20:24:08Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "iphone",
+    "mac",
+    "tsmc"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "langfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Eine Plattform veröffentlicht Kursszenarien für TSMC bis 2030, die eine große Spanne abdecken. Es handelt sich um Prognosen ohne neue Fakten zum Geschäft.",
+   "wirkung": "TSMC fertigt alle A- und M-Chips für Apple, daher hängt die Lieferkette eng an diesem Zulieferer. Solche langfristigen Szenarien sind jedoch spekulativ und dürften den Apple-Kurs kaum bewegen. Die Unsicherheit bleibt hoch.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T10:05:29Z",
+   "reaktion": {
+    "start": 328.93,
+    "1h": -0.49,
+    "1d": 2.62,
+    "seit": 2.68
+   }
+  },
+  {
+   "key": "5940c31de79a3d:NVDA",
+   "ticker": "NVDA",
+   "titel": "Szenarien für den TSMC-Aktienkurs 2030 reichen von 4 bis ...",
+   "titel_original": "TSMC’s 2030 share-price scenarios range from $4...",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZ0pXQ25LSS10SUVFLV84UXczUzk5WHBvOUdheHF5aFRqRTdCaDBFNjVFRmVxaldLU3RsXzNWdUxYMzc3Qzh4YU1QYUowa0FmcUdPaXI5aDcxWkVCVjYwZVpGdUJVY1FHa1RmWkFhTmp1N2M0UWloVFozVldaRnZCVkNwNA?oc=5",
+   "quelle": "Pluang",
+   "zeit": "2026-12-17T20:24:08Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "nvidia-datacenter",
+    "tsmc"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 2,
+   "zeitraum": "langfristig",
+   "kategorie": "Zulieferer",
+   "zusammenfassung": "Ein Artikel zeigt Kursszenarien für TSMC bis 2030. Die Spanne ist im Ausschnitt nur teilweise sichtbar.",
+   "wirkung": "TSMC fertigt alle Nvidia-GPUs, daher hängt Nvidia an der Kapazität und Preisgestaltung des Fertigers. Die Szenarien sind jedoch spekulativ und ohne konkrete neue Fakten, daher nur geringe Wirkung auf den Kurs.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -1.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T10:05:37Z",
+   "reaktion": {
+    "start": 138.24,
+    "1h": -1.38,
+    "1d": 1.18,
+    "seit": 2.16
    }
   },
   {
@@ -55444,6 +55716,40 @@
     "1h": -0.01,
     "seit": 3.45,
     "1d": 1.01
+   }
+  },
+  {
+   "key": "e7830a82a0a2c6:AAPL",
+   "ticker": "AAPL",
+   "titel": "Apple-Aktienprognose: Schlusskurs 342,96 $, Bullenszenario 446,52 $, Bärenszenario 320,32 $",
+   "titel_original": "Apple stock prediction: $342.96 close, bull $446.52, bear $320.32",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPc0FrdnJSSFRBZUdyOFpTZFlkNkx2U19ZZUpFdVdaZks2U2F2WktUSVlKWXBKQV9uY3dFY0x3eGp5Z2pnb1AzTTRkN2RpWFFQbV9pZU1waE9EdC16UXltN3NUWFFfYnJSbzhUS3NhanlqaTFYYWdTYjN0eThZaFZ6VWhhYjQ3UQ?oc=5",
+   "quelle": "FinanceFeeds",
+   "zeit": "2026-12-17T12:40:51Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "apple-services",
+    "iphone"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Ein Finanzportal nennt einen Schlusskurs von 342,96 Dollar und zwei Szenarien mit 446,52 Dollar im optimistischen und 320,32 Dollar im pessimistischen Fall. Die Meldung enthält keine neuen Unternehmensdaten.",
+   "wirkung": "Die Szenarien sind eine rein technische oder modellbasierte Einschätzung ohne neuen Auslöser. Sie können Anleger kurzfristig beeinflussen, haben aber meist wenig Substanz. Die Richtung bleibt unsicher.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -2.0,
+    2.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T10:05:29Z",
+   "reaktion": {
+    "start": 326.49,
+    "1h": -0.01,
+    "1d": 0.26,
+    "seit": 3.45
    }
   },
   {
