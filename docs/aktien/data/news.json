@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-19T18:24:25Z",
+ "stand": "2026-12-19T18:39:25Z",
  "meldungen": [
   {
    "key": "a6b3e21e51e549:NVDA",
@@ -255,7 +255,8 @@
    "gefunden": "2026-12-19T17:36:52Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -1503,6 +1504,40 @@
     "start": 35.11,
     "seit": 0.0,
     "1h": null
+   }
+  },
+  {
+   "key": "ebed2d1b05a221:NBIS",
+   "ticker": "NBIS",
+   "titel": "CoreWeave-Aktie schließt bei 55,51 $, plus 7,56 %",
+   "titel_original": "CoreWeave stock Analysis closes at $55.51, up 7.56%",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWFZ4SXJHdWxONW1TVEphSnJLOGlrM2U4SkpxWU9Ob05qOEQ0dlFlVFVwLXlnQlJzMkJRWXNEV3hpakdpS0Y3czdTVGhMd3J6SVdQYUdLaWlQMFJiSUh6aTM2OHBCbllOVE9EQ1A0MnNrU3V1eXNSSHV1UWFJOFNyejRTdi1kUUItVldSYlBfOA?oc=5",
+   "quelle": "The Cryptonomist",
+   "zeit": "2026-12-19T14:57:08Z",
+   "via": "coreweave",
+   "via_name": "CoreWeave",
+   "knoten": [
+    "coreweave",
+    "ki-boom",
+    "nebius-cloud"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Die Aktie des Konkurrenten CoreWeave ist am Berichtstag deutlich gestiegen und hat 55,51 $ erreicht. Die Quelle nennt keine neuen Unternehmensnachrichten.",
+   "wirkung": "Ein starker Kurs bei CoreWeave deutet auf eine positive Stimmung für KI-Cloud-Anbieter insgesamt hin, was Nebius indirekt stützen kann. Da der Kursanstieg ohne erkennbaren Anlass kommt, ist die Aussagekraft gering und kann schnell wieder umkehren.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T18:36:56Z",
+   "reaktion": {
+    "start": 106.17,
+    "1h": null,
+    "seit": 0.0
    }
   },
   {
@@ -10345,6 +10380,40 @@
    }
   },
   {
+   "key": "28a120573e9554:NBIS",
+   "ticker": "NBIS",
+   "titel": "CoreWeave und Reddit: Kurse steigen innerhalb von 24 Stunden um etwa 11 %",
+   "titel_original": "CoreWeave and Reddit Share Quotes Rise About 11% in 24 Hours",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5SalVybERvb19id2hWR3lxTFdKWHc2ME1ZSjVpZjl1OF9PRFhlRklXWUNad0UyR2M0NDY5dy1xci1yaUJfXzFjY25FQ1RweFFxSVNqYVNwOWhBZw?oc=5",
+   "quelle": "TOKENPOST",
+   "zeit": "2026-12-18T21:54:52Z",
+   "via": "coreweave",
+   "via_name": "CoreWeave",
+   "knoten": [
+    "coreweave",
+    "ki-boom",
+    "nebius-cloud"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Konkurrenz",
+   "zusammenfassung": "Die Aktien von CoreWeave und Reddit sind innerhalb eines Tages um rund 11 % gestiegen. Eine konkrete Ursache wird in der Meldung nicht genannt.",
+   "wirkung": "Kursbewegungen beim Konkurrenten CoreWeave wirken sich oft auf den gesamten KI-Cloud-Sektor aus, was Nebius tendenziell mitziehen kann. Ohne bekannten Auslöser ist unklar, ob der Anstieg Bestand hat.",
+   "sicherheit": 0.45,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T18:36:56Z",
+   "reaktion": {
+    "start": 106.17,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
    "key": "0bd594ff463922:NVDA",
    "ticker": "NVDA",
    "titel": "Brief wirft Fragen auf, wann der Nvidia-Vorstand Jensen Huang als CEO zurückholte",
@@ -14227,7 +14296,8 @@
    "reaktion": {
     "start": 105.95,
     "seit": 0.21,
-    "1h": -1.02
+    "1h": -1.02,
+    "1d": null
    }
   },
   {
@@ -14259,7 +14329,8 @@
    "reaktion": {
     "start": 337.8061,
     "seit": -0.01,
-    "1h": 0.13
+    "1h": 0.13,
+    "1d": null
    }
   },
   {
@@ -14291,7 +14362,8 @@
    "reaktion": {
     "start": 139.03,
     "seit": 1.58,
-    "1h": 0.35
+    "1h": 0.35,
+    "1d": null
    }
   },
   {
@@ -14326,7 +14398,8 @@
    "reaktion": {
     "start": 10.115,
     "seit": 3.02,
-    "1h": 0.25
+    "1h": 0.25,
+    "1d": null
    }
   },
   {
@@ -14359,7 +14432,8 @@
    "reaktion": {
     "start": 139.03,
     "1h": 0.63,
-    "seit": 1.58
+    "seit": 1.58,
+    "1d": null
    }
   },
   {
@@ -14392,7 +14466,8 @@
    "reaktion": {
     "start": 139.16,
     "seit": 1.48,
-    "1h": 0.04
+    "1h": 0.04,
+    "1d": null
    }
   },
   {
@@ -14426,7 +14501,8 @@
    "reaktion": {
     "start": 139.16,
     "seit": 1.48,
-    "1h": 0.04
+    "1h": 0.04,
+    "1d": null
    }
   },
   {
@@ -14460,7 +14536,8 @@
    "reaktion": {
     "start": 139.16,
     "1h": 0.13,
-    "seit": 1.48
+    "seit": 1.48,
+    "1d": null
    }
   },
   {
@@ -36056,6 +36133,40 @@
     "seit": 2.5,
     "1h": -1.28,
     "1d": null
+   }
+  },
+  {
+   "key": "31547b00c5c5c0:AAPL",
+   "ticker": "AAPL",
+   "titel": "Foxconn kooperiert mit Polizei nach gemeldetem Diebstahl von Nvidia-Chips in Taiwan",
+   "titel_original": "Foxconn cooperating with police after reported Nvidia chip theft in Taiwan, World News",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNelUxVUZ3cndkZl9KQWhBUjNwMVlVSF9wRmlPZzFrOTBHM3JMOERiclZwWjMxZ2swWWZIWnpSbnhmMFJna21VT0lLQVl1VXZvbk5JckVXeUlqcFNMUU1ZRXR2LUtWSHhncVBteEFMQkhqYUVobEItWHJzcGdLZmQ3NnNja1FpRWlJb3BjN09fWTRWa1gxNEY2T0E1YjA?oc=5",
+   "quelle": "AsiaOne.com",
+   "zeit": "2026-12-18T03:18:09Z",
+   "via": "foxconn",
+   "via_name": "Foxconn",
+   "knoten": [
+    "foxconn",
+    "iphone"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "Beim Zulieferer Foxconn, der iPhones montiert, wurde laut Bericht der Diebstahl von Nvidia-Chips in Taiwan gemeldet, und das Unternehmen arbeitet mit der Polizei zusammen. Es geht dabei um Chips eines fremden Herstellers, nicht um Apple-Komponenten.",
+   "wirkung": "Ein direkter Effekt auf Apple ist unwahrscheinlich, da keine Apple-Bauteile betroffen scheinen. Sollte der Vorfall Sicherheitsprobleme oder Produktionsstörungen bei Foxconn nach sich ziehen, könnte das die Montagekapazität belasten; dafür gibt es bisher keine Hinweise.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T18:36:46Z",
+   "reaktion": {
+    "start": 328.7,
+    "1h": -0.42,
+    "1d": null,
+    "seit": 2.76
    }
   },
   {
