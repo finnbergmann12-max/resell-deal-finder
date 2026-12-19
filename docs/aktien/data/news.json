@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-19T10:54:05Z",
+ "stand": "2026-12-19T11:08:08Z",
  "meldungen": [
   {
    "key": "979fbed36b5701:NVDA",
@@ -226,7 +226,8 @@
    "gefunden": "2026-12-19T10:20:33Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -257,7 +258,8 @@
    "gefunden": "2026-12-19T10:51:28Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -289,7 +291,8 @@
    "gefunden": "2026-12-19T10:51:33Z",
    "reaktion": {
     "start": 106.17,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -321,7 +324,8 @@
    "gefunden": "2026-12-19T10:05:37Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -354,7 +358,8 @@
    "gefunden": "2026-12-19T10:05:46Z",
    "reaktion": {
     "start": 106.17,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -422,6 +427,102 @@
     "start": 337.76,
     "seit": 0.0,
     "1h": null
+   }
+  },
+  {
+   "key": "585bfd3c49521f:IONQ",
+   "ticker": "IONQ",
+   "titel": "IBM-Entlassungen 2026: Wie 230 Mitarbeiter in Costa Rica in einem 10-minütigen Teams-Call gekündigt wurden",
+   "titel_original": "IBM Layoffs 2026: How 230 Costa Rica Employees Were Fired in a 10 Minute Teams Call",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQSHBPWktLcHJabW55VldPYXFOaTNCdHNJZVNrcW5xZDAtRVpxMC1yN29ibmpUSFpnZnI1OVVlNlRvT2pyLVdicTltUlE4Y05ySENQeHltbG9BZHpjdE5aa0E4WTJxeWdRd0tYME1Xd2taZXJDaUVUQnFNV0dXemFLcExOUFVHb1ZBaHAzWndnczRyeHB5ajFQaHJLQkdzV2ppek5Jc2Jkb1plTnVaeWpYTFhLWXlFaW1rOE5ZNjctV3FQd3dOdy1Fa0dyV1ZWRi1j?oc=5",
+   "quelle": "Telugu Times",
+   "zeit": "2026-12-19T09:31:13Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Konkurrenz",
+   "zusammenfassung": "Bei IBM in Costa Rica sollen rund 230 Beschäftigte in einem kurzen Teams-Call entlassen worden sein. Die Meldung betrifft einen Konkurrenten im Umfeld des Quantencomputings, ohne neue Fakten zu Produkten oder Geschäftszahlen.",
+   "wirkung": "Für IonQ dürfte die Meldung kaum direkte Auswirkungen haben. Eventuell wird IBM als Konkurrent kurzfristig etwas schwächer wahrgenommen, Umstrukturierungen bei Großkonzernen sind aber üblich und meist schon eingepreist. Die Aussagekraft bleibt gering.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T11:05:41Z",
+   "reaktion": {
+    "start": 36.72,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "585bfd3c49521f:QBTS",
+   "ticker": "QBTS",
+   "titel": "IBM-Entlassungen 2026: 230 Beschäftigte in Costa Rica in einem 10-minütigen Teams-Call entlassen",
+   "titel_original": "IBM Layoffs 2026: How 230 Costa Rica Employees Were Fired in a 10 Minute Teams Call",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQSHBPWktLcHJabW55VldPYXFOaTNCdHNJZVNrcW5xZDAtRVpxMC1yN29ibmpUSFpnZnI1OVVlNlRvT2pyLVdicTltUlE4Y05ySENQeHltbG9BZHpjdE5aa0E4WTJxeWdRd0tYME1Xd2taZXJDaUVUQnFNV0dXemFLcExOUFVHb1ZBaHAzWndnczRyeHB5ajFQaHJLQkdzV2ppek5Jc2Jkb1plTnVaeWpYTFhLWXlFaW1rOE5ZNjctV3FQd3dOdy1Fa0dyV1ZWRi1j?oc=5",
+   "quelle": "Telugu Times",
+   "zeit": "2026-12-19T09:31:13Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Management",
+   "zusammenfassung": "Bei IBM in Costa Rica sollen rund 230 Beschäftigte in einem kurzen Videocall entlassen worden sein. Die Meldung stammt aus einer wenig bekannten Quelle und betrifft einen Konkurrenten, nicht D-Wave selbst.",
+   "wirkung": "Für den Kurs von D-Wave ist das vermutlich kaum relevant, da es um interne Personalmaßnahmen eines Konkurrenten geht. Ein indirekter Effekt wäre allenfalls eine Verschiebung der Wettbewerbslage im Quantencomputing-Umfeld, was aber sehr unsicher ist. Eine Bewegung der Aktie ist aus dieser Meldung nicht ableitbar.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T11:05:43Z",
+   "reaktion": {
+    "start": 10.42,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "585bfd3c49521f:RGTI",
+   "ticker": "RGTI",
+   "titel": "IBM-Entlassungen 2026: Wie 230 Mitarbeiter in Costa Rica in einem 10-minütigen Teams-Call entlassen wurden",
+   "titel_original": "IBM Layoffs 2026: How 230 Costa Rica Employees Were Fired in a 10 Minute Teams Call",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQSHBPWktLcHJabW55VldPYXFOaTNCdHNJZVNrcW5xZDAtRVpxMC1yN29ibmpUSFpnZnI1OVVlNlRvT2pyLVdicTltUlE4Y05ySENQeHltbG9BZHpjdE5aa0E4WTJxeWdRd0tYME1Xd2taZXJDaUVUQnFNV0dXemFLcExOUFVHb1ZBaHAzWndnczRyeHB5ajFQaHJLQkdzV2ppek5Jc2Jkb1plTnVaeWpYTFhLWXlFaW1rOE5ZNjctV3FQd3dOdy1Fa0dyV1ZWRi1j?oc=5",
+   "quelle": "Telugu Times",
+   "zeit": "2026-12-19T09:31:13Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Konkurrenz",
+   "zusammenfassung": "IBM soll in Costa Rica rund 230 Beschäftigte in einem kurzen Videocall entlassen haben. Die Meldung stammt von einer kleinen Nachrichtenquelle und betrifft einen Wettbewerber, nicht Rigetti selbst.",
+   "wirkung": "Für den Rigetti-Kurs dürfte das kaum Bedeutung haben. Ein Stellenabbau bei IBM könnte allenfalls als Zeichen für Kostendruck im Konzern gelesen werden, der Einfluss auf den Quantencomputing-Markt ist aber nicht erkennbar.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T11:05:47Z",
+   "reaktion": {
+    "start": 13.21,
+    "1h": null,
+    "seit": 0.0
    }
   },
   {
@@ -22821,7 +22922,8 @@
    "reaktion": {
     "start": 102.34,
     "seit": 3.74,
-    "1h": 1.9
+    "1h": 1.9,
+    "1d": null
    }
   },
   {
@@ -22856,7 +22958,8 @@
    "reaktion": {
     "start": 328.73,
     "seit": 2.75,
-    "1h": 0.32
+    "1h": 0.32,
+    "1d": null
    }
   },
   {
@@ -22890,7 +22993,8 @@
    "reaktion": {
     "start": 137.77,
     "seit": 2.5,
-    "1h": -1.28
+    "1h": -1.28,
+    "1d": null
    }
   },
   {
@@ -22925,7 +23029,8 @@
    "reaktion": {
     "start": 137.77,
     "1h": -1.28,
-    "seit": 2.5
+    "seit": 2.5,
+    "1d": null
    }
   },
   {
@@ -22958,7 +23063,8 @@
    "reaktion": {
     "start": 328.7,
     "1h": -0.42,
-    "seit": 2.76
+    "seit": 2.76,
+    "1d": null
    }
   },
   {
@@ -22990,7 +23096,8 @@
    "reaktion": {
     "start": 137.77,
     "1h": -1.28,
-    "seit": 2.5
+    "seit": 2.5,
+    "1d": null
    }
   },
   {
@@ -23024,7 +23131,8 @@
    "reaktion": {
     "start": 137.77,
     "1h": -1.28,
-    "seit": 2.5
+    "seit": 2.5,
+    "1d": null
    }
   },
   {
