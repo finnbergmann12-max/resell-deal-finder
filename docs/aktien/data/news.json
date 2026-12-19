@@ -1,6 +1,133 @@
 {
- "stand": "2026-12-19T11:08:08Z",
+ "stand": "2026-12-19T11:23:11Z",
  "meldungen": [
+  {
+   "key": "304b7d5bdf7719:NBIS",
+   "ticker": "NBIS",
+   "titel": "CoreWeave Aktie: Freitagsplus von 8 Prozent",
+   "titel_original": "CoreWeave Aktie: Freitagsplus von 8 Prozent",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBVZVY4eW9WaUlla2Nralh0X1Y3Y1EzdVV0azlKUW14SnhWMjlTclZibEY5UWlPZU85LUtsSFE3NzRnU1lOQTE0U0NQSkl1QzdwNklVX3h1aVRRWXp4SkNFbGJFLThpX2lvaHIzV19TNmFRVjdFR1drS2I4V3VGdw?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-19T11:19:06Z",
+   "via": "coreweave",
+   "via_name": "CoreWeave",
+   "knoten": [
+    "coreweave",
+    "ki-boom"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Die CoreWeave-Aktie hat am Freitag um 8 Prozent zugelegt. Die Meldung nennt keinen konkreten Auslöser.",
+   "wirkung": "CoreWeave ist direkter Konkurrent von Nebius im Markt für KI-Cloud-Kapazität. Ein Kursanstieg bei CoreWeave deutet auf positive Stimmung im Sektor hin, sagt aber wenig über Nebius' eigene Geschäftsentwicklung aus. Die Ursache des Anstiegs ist unklar.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T11:20:49Z",
+   "reaktion": {
+    "start": 106.17,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "000d320dd99d1e:NBIS",
+   "ticker": "NBIS",
+   "titel": "Nebius Aktie: Der GPU-Marktplatz kommt",
+   "titel_original": "Nebius Aktie: Der GPU-Marktplatz kommt",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUEZRRGhDM0NPNHY5Q0U0UUlMQ2dpYnRUalhNOHVHVHdVTGxVUHhKNzVsejJPdDc4bUhXWkVFOXd1T19OX09JMmk3elBBcDE2NTdQRlBIeGFJRkRGUmQ0dVlXaDQ0RUpSMTRVZ3JBcWhKRnNsZjBwZWRkdmNpZnpGUFRpZi1sUWZ3NVg2b3VtOFV5MkE?oc=5",
+   "quelle": "Börse Express",
+   "zeit": "2026-12-19T11:15:07Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "nebius-cloud"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "Nebius kündigt einen GPU-Marktplatz an, auf dem Rechenkapazität gehandelt werden kann. Details zu Start, Umfang und Umsatzwirkung fehlen in der Meldung.",
+   "wirkung": "Ein Marktplatz für GPU-Kapazität könnte das Angebot von Nebius verbreitern und neue Kunden gewinnen. Ob daraus relevante Umsätze entstehen, ist offen, da die Meldung keine Zahlen enthält. Die Nachricht dürfte den Kurs nur begrenzt bewegen.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -1.0,
+    2.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T11:20:49Z",
+   "reaktion": {
+    "start": 106.17,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "98cc26c2732dbc:NBIS",
+   "ticker": "NBIS",
+   "titel": "Microsoft-Patchday: 1.329 CVE-Einträge und vier Zero-Day-Lücken",
+   "titel_original": "Microsoft-Patchday: 1.329 CVE-Einträge und vier Zero-Day-Lücken",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZG5GX2ZLUklMRVFJY2VNMDF6UkdFb2JXY1QyYllZQWdwQVlVZ1cybjJiQW5KN25TOXZNdE51NEN5Q2pzWnNXdU1WbTdYbzRZQ1lKZnpYcE4xOE0wdEhVRnh1cWV4bjJiN0ZtSFpzWGx5dWEzSDRUQk1HZTliTWpmQWJ1N1BGRnR6WDM2UmdTNlpRMUdhRmc?oc=5",
+   "quelle": "BornCity",
+   "zeit": "2026-12-19T11:10:07Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Recht",
+   "zusammenfassung": "Microsoft hat einen Patchday mit 1.329 CVE-Einträgen und vier Zero-Day-Lücken veröffentlicht. Es handelt sich um routinemäßige Sicherheitsupdates.",
+   "wirkung": "Für Nebius hat der Patchday als Kunden-Anbieter von Microsoft praktisch keine direkte Auswirkung auf den Kurs. Die Meldung ist Routine und dürfte kaum Einfluss haben.",
+   "sicherheit": 0.8,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T11:20:49Z",
+   "reaktion": {
+    "start": 106.17,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "ea86aee7a41d55:NBIS",
+   "ticker": "NBIS",
+   "titel": "CoreWeave meiden, Hyperscaler halten? Der Unterschied liegt in der Finanzierung",
+   "titel_original": "CoreWeave meiden, Hyperscaler halten? Der Unterschied liegt in der Finanzierung",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZXU3Z2F3UTZTQlplZVZzZm5ua1FHRmJMLXB5aGJSbTVTR2dSYm5Hb09qNEZ5OWc2S1Vib3diV1dCVzlLVjY3cldXOHZFbDY3NzdvM0IxNXVGVm9BTDFiWXJHUmlqUWFDY1ZDSWpfN2JMVno5dWZaMjhKQXRYUW9rc2dlUDN1QzFINk9UTlg5c2pNaTNLZlpvVXFTOElTVUR2d0ZYVFBONncwNF83Rm1ONGhraEVYWXBDUDhwd1IybTFFYVRub3dqRnJuOU1LRlVlQ1ZibVpYaHRJWkdpbGFkTQ?oc=5",
+   "quelle": "FinanzNachrichten.de",
+   "zeit": "2026-12-19T10:54:00Z",
+   "via": "coreweave",
+   "via_name": "CoreWeave",
+   "knoten": [
+    "coreweave",
+    "finanzierung",
+    "rz-ausbau"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Finanzierung",
+   "zusammenfassung": "Ein Artikel vergleicht CoreWeave mit großen Hyperscalern und argumentiert, dass der Unterschied vor allem in der Finanzierung liegt. CoreWeave wird als stärker verschuldet dargestellt.",
+   "wirkung": "Da Nebius im selben Markt aktiv ist und ebenfalls auf Fremdkapital für Rechenzentren angewiesen ist, kann die Diskussion über Verschuldung auch auf Nebius ausstrahlen. Der Artikel ist eine Meinung und keine neue Faktenlage, die Wirkung dürfte begrenzt sein.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -2.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T11:20:49Z",
+   "reaktion": {
+    "start": 106.17,
+    "seit": 0.0
+   }
+  },
   {
    "key": "979fbed36b5701:NVDA",
    "ticker": "NVDA",
@@ -95,7 +222,8 @@
    "gefunden": "2026-12-19T10:35:37Z",
    "reaktion": {
     "start": 337.76,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -127,7 +255,8 @@
    "gefunden": "2026-12-19T10:35:43Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -160,7 +289,8 @@
    "gefunden": "2026-12-19T10:20:26Z",
    "reaktion": {
     "start": 337.76,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -193,7 +323,8 @@
    "gefunden": "2026-12-19T10:35:37Z",
    "reaktion": {
     "start": 337.76,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -1218,6 +1349,38 @@
    ],
    "methode": "ki",
    "gefunden": "2026-12-19T10:05:46Z",
+   "reaktion": {
+    "start": 106.17,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "44934d8edc5ebe:NBIS",
+   "ticker": "NBIS",
+   "titel": "CoreWeave-Aktie über 50-Tage-Linie",
+   "titel_original": "CoreWeave-Aktie über 50-Tage-Linie",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOeTJpZlQ3WUJZSXJMekhzTjFEUjVNZVNfUlh1ZFphOHBmMTVocTVkbkJPTGVweTNPcnJNN1lzZU1pdVJwTTlyM215dHFaZU5aWWg5cGl5akYtSlZfaFhra2RueU9XMjI1WkxpNTktcXNBTXB4TkFSWTRnNGROM0FlSU5VTkQ?oc=5",
+   "quelle": "boerse.de",
+   "zeit": "2026-12-19T07:57:00Z",
+   "via": "coreweave",
+   "via_name": "CoreWeave",
+   "knoten": [
+    "coreweave"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Die CoreWeave-Aktie hat die 50-Tage-Linie nach oben überschritten. Das ist eine rein technische Marke ohne neue Unternehmensinformation.",
+   "wirkung": "Ein technisches Signal bei einem Konkurrenten hat für Nebius kaum fundamentale Bedeutung. Es kann die Sektorstimmung leicht beeinflussen, mehr aber nicht.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T11:20:49Z",
    "reaktion": {
     "start": 106.17,
     "1h": null,
@@ -22754,7 +22917,8 @@
    "reaktion": {
     "start": 328.7,
     "1h": -0.42,
-    "seit": 2.76
+    "seit": 2.76,
+    "1d": null
    }
   },
   {
@@ -22787,7 +22951,8 @@
    "reaktion": {
     "start": 137.949,
     "1h": -1.17,
-    "seit": 2.37
+    "seit": 2.37,
+    "1d": null
    }
   },
   {
@@ -22821,7 +22986,8 @@
    "reaktion": {
     "start": 137.77,
     "seit": 2.5,
-    "1h": -1.28
+    "1h": -1.28,
+    "1d": null
    }
   },
   {
@@ -22855,7 +23021,8 @@
    "reaktion": {
     "start": 137.77,
     "seit": 2.5,
-    "1h": -1.28
+    "1h": -1.28,
+    "1d": null
    }
   },
   {
@@ -22889,7 +23056,8 @@
    "reaktion": {
     "start": 137.77,
     "seit": 2.5,
-    "1h": -1.28
+    "1h": -1.28,
+    "1d": null
    }
   },
   {
@@ -26030,6 +26198,40 @@
     "seit": 2.5,
     "1h": -1.28,
     "1d": null
+   }
+  },
+  {
+   "key": "fd7d573ddd9ba7:NVDA",
+   "ticker": "NVDA",
+   "titel": "TSMC (TSM) Stock Price Prediction: Goldman’s 700-Dollar-Ziel trifft auf 349,07-Dollar-Rücksetzer und gemischte Dynamik",
+   "titel_original": "TSMC (TSM) Stock Price Prediction: Goldman’s $700 target meets a $349.07 pullback and mixed momentum",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdWxFcXMtYXZ3OW5UMHIxMFhJRUtNM1ROMHVka2FFYjkwRXFiY1ZoWXpRaFk2Q0tiYnFhRG9vRzdYVUdOZE8ydFdYaDhkOEktYU9qZ2tXLXZSZlNSdUo1UUdMd1NfODROTlI4R2p5OE04WVFoX0Q1dS1FdlpULTFKa19EVmo1LWVHV3Q5M0Q3X1BRVnRBbkphcWdCckFaNzNHbWpR?oc=5",
+   "quelle": "Blockchain News",
+   "zeit": "2026-12-18T08:22:00Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "nvidia-datacenter",
+    "tsmc"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Goldman Sachs sieht ein Kursziel von 700 Dollar für TSMC, die Aktie fiel zuletzt auf 349,07 Dollar; die Momentum-Signale sind gemischt.",
+   "wirkung": "TSMC fertigt alle Nvidia-GPUs, daher wirkt eine starke Einschätzung des Zulieferers indirekt positiv auf die Erwartungen an Nvidias Liefersicherheit. Der Effekt auf den Nvidia-Kurs ist aber gering, da es sich um eine Analystenmeinung zu TSMC handelt.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -0.5,
+    0.5
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T11:20:41Z",
+   "reaktion": {
+    "start": 137.949,
+    "1h": -1.17,
+    "1d": null,
+    "seit": 2.37
    }
   },
   {
@@ -45108,6 +45310,76 @@
    }
   },
   {
+   "key": "be3e8ad37cad0c:AAPL",
+   "ticker": "AAPL",
+   "titel": "TSMC-Werk offiziell in Zentral-Texas angekündigt",
+   "titel_original": "TSMC facility officially coming to Central Texas",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQ3pWaFFLbUJ6YXVTcUZzZzhSdHRnc21PZTVvc2dnVWdUblhHLXJ4M21ERzdqS242Q00wdkM0aXN2SWN0cVdTY1dwdC15V01WU1pnekNLZHdEUm1VeG9qeThySlNXUG4zTHRUdkVYbHNkWWRZRnRWZkhNVGRrUjc2TTdoSkZxdVJPUUxRSnV6YVpDaHZycElJSmh0YjVfZHhoX3c?oc=5",
+   "quelle": "NewsBreak: Local News & Alerts",
+   "zeit": "2026-12-17T16:53:43Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "apple-intelligence",
+    "tsmc",
+    "zoelle"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "langfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "TSMC bestätigt den Bau einer Fabrik in Zentral-Texas. Die Meldung stammt von einem lokalen Nachrichtenportal und wiederholt eine bereits bekannte Investition.",
+   "wirkung": "Eine stärkere US-Fertigung von TSMC kann Apple langfristig bei Lieferkettenrisiken und Zöllen entlasten. Der Effekt auf den Kurs dürfte gering sein, da die Investition bereits bekannt ist und erst in Jahren Produktion liefert.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    0.5
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T11:20:32Z",
+   "reaktion": {
+    "start": 328.985,
+    "1h": 0.22,
+    "1d": 2.74,
+    "seit": 2.67
+   }
+  },
+  {
+   "key": "be3e8ad37cad0c:NVDA",
+   "ticker": "NVDA",
+   "titel": "TSMC-Anlage kommt offiziell nach Zentral-Texas",
+   "titel_original": "TSMC facility officially coming to Central Texas",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQ3pWaFFLbUJ6YXVTcUZzZzhSdHRnc21PZTVvc2dnVWdUblhHLXJ4M21ERzdqS242Q00wdkM0aXN2SWN0cVdTY1dwdC15V01WU1pnekNLZHdEUm1VeG9qeThySlNXUG4zTHRUdkVYbHNkWWRZRnRWZkhNVGRrUjc2TTdoSkZxdVJPUUxRSnV6YVpDaHZycElJSmh0YjVfZHhoX3c?oc=5",
+   "quelle": "NewsBreak: Local News & Alerts",
+   "zeit": "2026-12-17T16:53:43Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "exportverbot",
+    "nvidia-datacenter",
+    "tsmc"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "langfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "Die geplante TSMC-Fabrik in Zentral-Texas ist nun offiziell bestätigt.",
+   "wirkung": "Eine US-Fertigung bei TSMC kann die Lieferkette für Nvidia langfristig diversifizieren und Risiken durch Exportregeln oder Taiwan-Konflikte senken. Kurzfristig ist der Effekt auf den Kurs gering, da die Anlage erst in Jahren produziert.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T11:20:41Z",
+   "reaktion": {
+    "start": 136.26,
+    "1h": 0.74,
+    "1d": 2.02,
+    "seit": 3.64
+   }
+  },
+  {
    "key": "508b89d90f9034:NVDA",
    "ticker": "NVDA",
    "titel": "NVIDIA Aktie: Lutnicks Anhörung treibt Aktie um rund 9 Prozent",
@@ -49008,6 +49280,78 @@
    }
   },
   {
+   "key": "418c8d4ddfffd2:AAPL",
+   "ticker": "AAPL",
+   "titel": "TSMC baut 22,6-Milliarden-Dollar-Chipwerk für 2-Nanometer-Chips in Texas",
+   "titel_original": "TSMC to Build $22.6 Billion 2nm Chip Plant in Texas",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB4bTJORTJDQTVUM2w2OFdxdFEzeTkxV1ROempqdFJpYy1GQkF2cmRXaTdpS2h2ZEtLT1RnZnRsdW5aZkFmM00zQUtXdjZKcTdjZzk5Z2pCSHZVMGdza04zZFZR?oc=5",
+   "quelle": "Altcoin Buzz",
+   "zeit": "2026-12-17T15:27:19Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "apple-intelligence",
+    "iphone",
+    "mac",
+    "tsmc",
+    "zoelle"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 3,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "TSMC plant eine Fabrik mit einem Volumen von 22,6 Milliarden Dollar für 2-Nanometer-Chips in Texas. Die Meldung stammt von einem Krypto-Nachrichtenportal, die Zahl ist aber plausibel.",
+   "wirkung": "Ein US-Werk mit modernster Fertigung stärkt die Versorgung von Apple mit A- und M-Chips und mindert Zoll- und Geopolitikrisiken. Ob die Kapazität für Apple reserviert ist, bleibt unklar, daher nur leicht positiv.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T11:20:32Z",
+   "reaktion": {
+    "start": 327.028,
+    "1h": 0.55,
+    "1d": 2.36,
+    "seit": 3.28
+   }
+  },
+  {
+   "key": "418c8d4ddfffd2:NVDA",
+   "ticker": "NVDA",
+   "titel": "TSMC baut 22,6-Milliarden-Dollar-Chipwerk für 2-Nanometer in Texas",
+   "titel_original": "TSMC to Build $22.6 Billion 2nm Chip Plant in Texas",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB4bTJORTJDQTVUM2w2OFdxdFEzeTkxV1ROempqdFJpYy1GQkF2cmRXaTdpS2h2ZEtLT1RnZnRsdW5aZkFmM00zQUtXdjZKcTdjZzk5Z2pCSHZVMGdza04zZFZR?oc=5",
+   "quelle": "Altcoin Buzz",
+   "zeit": "2026-12-17T15:27:19Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "ki-boom",
+    "nvidia-datacenter",
+    "tsmc"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "langfristig",
+   "kategorie": "Investition",
+   "zusammenfassung": "TSMC plant eine Investition von 22,6 Milliarden Dollar in ein 2-Nanometer-Werk in Texas.",
+   "wirkung": "Die Investition stärkt die Kapazität für modernste Chips, von denen Nvidias künftige GPUs abhängen könnten. Positiv für die Versorgungssicherheit, aber die Auswirkungen auf den Nvidia-Kurs sind mittelfristig und unsicher.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T11:20:41Z",
+   "reaktion": {
+    "start": 132.89,
+    "1h": 2.28,
+    "1d": 2.78,
+    "seit": 6.27
+   }
+  },
+  {
    "key": "0106d6c40ef490:AAPL",
    "ticker": "AAPL",
    "titel": "Erneut betrachtet: TSMC wählt Texas für 22,6 Milliarden Dollar Investition",
@@ -50493,6 +50837,41 @@
    ],
    "methode": "ki",
    "gefunden": "2026-12-18T16:47:14Z",
+   "reaktion": {
+    "start": 133.53,
+    "1h": 1.48,
+    "1d": 2.1,
+    "seit": 5.76
+   }
+  },
+  {
+   "key": "63e09fb0cc14ea:NVDA",
+   "ticker": "NVDA",
+   "titel": "Bilanzen & Termine: Tesla, NVIDIA, Apple, Amazon & Co. – Ergebnisse der Tech-Riesen in der aktuellen Saison",
+   "titel_original": "Bilanzen & Termine: Tesla, NVIDIA, Apple, Amazon & Co. - Ergebnisse der Tech-Riesen in der aktuellen Saison",
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxORk9VVW4tMVhSNTY1LVliVi1MMmJRY3FGempueU1YQU44NndmSUM0QkFpeVdYTDZnQ2NMd25CZVFEa1pERHZNZGJIaUVUWG5ZZHUyUXAyZUZpRk51WjFydHgzeGZxVWluTG1EbjlocTAxUmtNTW15ZnZaVjNqeDVDOVlENldPLXR0eGtnODE5OHNYNWlpWUNxbThzNkdvTUtOcl9wUzA1Q19PYlJyX0lMUHNXN2cta0ZiMWVzUEV5aHo5SGZBSWYtNXlRbDN1NjFSVjdiN2FvRVUwRFdHMUF5Wm4tUGZnMUdzT1R4THlhSkxXYlpVcUp4TFFfQlRFdW8?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-17T15:00:33Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "amazon",
+    "ki-boom",
+    "nvidia-datacenter"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Zahlen",
+   "zusammenfassung": "Übersicht über anstehende und veröffentlichte Quartalszahlen mehrerer Tech-Konzerne, darunter Nvidia.",
+   "wirkung": "Eine Terminübersicht ohne neue Zahlen; der Kurs dürfte vor allem auf die tatsächlichen Ergebnisse und Prognosen von Nvidia reagieren. Die Meldung selbst hat kaum Einfluss.",
+   "sicherheit": 0.8,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T11:20:41Z",
    "reaktion": {
     "start": 133.53,
     "1h": 1.48,
