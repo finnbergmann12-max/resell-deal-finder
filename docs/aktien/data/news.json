@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-19T03:36:33Z",
+ "stand": "2026-12-19T03:51:39Z",
  "meldungen": [
   {
    "key": "e1e533c46f9388:AAPL",
@@ -160,7 +160,8 @@
    "gefunden": "2026-12-19T03:04:05Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -192,7 +193,8 @@
    "gefunden": "2026-12-19T02:44:29Z",
    "reaktion": {
     "start": 337.76,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -25854,7 +25856,8 @@
    "reaktion": {
     "start": 102.34,
     "1h": 1.9,
-    "seit": 3.74
+    "seit": 3.74,
+    "1d": null
    }
   },
   {
@@ -43578,6 +43581,41 @@
    }
   },
   {
+   "key": "2d3d7dcadc202a:AAPL",
+   "ticker": "AAPL",
+   "titel": "Taiwan Semiconductor Manufacturing Aktie: Taiwan Semiconductor Manufacturing verteuert sich am Nachmittag kräftig",
+   "titel_original": "Taiwan Semiconductor Manufacturing Aktie News: Taiwan Semiconductor Manufacturing verteuert sich am Nachmittag kräftig",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTk9YdVdoLW9IUUdZWjJMZmUtU18wWmJGUXRwU2IweWdwczdYUUZPLVBJdHhQeWJ5S0NnaVBsc3o2NEYzb2hTZmN0SlVGSE04dDdfUENnMkI1RDZ5ZVBzei1zc2EyZkVZaUtfcFMxdXpxem0zb0dYUG1lUmE4c09ObTNDbk5QWm5BN1ZsZjQ2dkw3eUNQaVVJYnVGNXJKdUhUaVpTdElqUXJVX2JNNWpDRDlDMzJMR2hRelE?oc=5",
+   "quelle": "finanzen.ch",
+   "zeit": "2026-12-17T15:29:00Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "iphone",
+    "mac",
+    "tsmc"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Markt",
+   "zusammenfassung": "Die Aktie des Apple-Zulieferers TSMC legte am Nachmittag deutlich zu. Die Meldung ist ein reiner Kursbericht ohne erkennbaren Anlass.",
+   "wirkung": "TSMC fertigt alle A- und M-Chips von Apple, daher kann ein starker TSMC-Kurs auf eine gute Stimmung in der Halbleiterbranche hindeuten. Die Ursache ist aus der Meldung nicht erkennbar, eine direkte Auswirkung auf Apple ist daher nur schwach und unsicher.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    -0.5,
+    0.5
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T03:49:06Z",
+   "reaktion": {
+    "start": 327.028,
+    "1h": 0.55,
+    "1d": 2.36,
+    "seit": 3.28
+   }
+  },
+  {
    "key": "8aace31f0d5832:AAPL",
    "ticker": "AAPL",
    "titel": "Apple-Aktie: Motley Fool sieht Ende 2027 nur 283 Dollar",
@@ -59319,6 +59357,40 @@
     "1h": 7.36,
     "seit": 19.91,
     "1d": 10.3
+   }
+  },
+  {
+   "key": "433ad3a44ef940:AAPL",
+   "ticker": "AAPL",
+   "titel": "Micron-Aktie springt nach Apple-Deal, nachdem Bernstein gesenkt hat",
+   "titel_original": "Micron Stock Jumps On Apple Deal After Bernstein Cut - Valuewalk",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZm1QVVYtb2lEZEk2T1p1NHN6N2hBbGFPUGR1NGZUSVFxVWphYUUwTkE4X1Noam9XVjNLcm5MWlVmTDA4S0dtVGtYdDFpcWxqdTVoYkU0bU1Na082OFRJZUN5dFNWd2dJY2JoZXhYWmpBTjlMV0M5V1NHYnZKUUppVWdoZ2VEcmJ3SjlrRjFmUzJ0ZEVSaXlB?oc=5",
+   "quelle": "Mena FN",
+   "zeit": "2026-12-17T07:08:24Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "iphone",
+    "mac"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Auftrag",
+   "zusammenfassung": "Die Micron-Aktie stieg deutlich nach Bekanntwerden eines Deals mit Apple, nachdem die Investmentbank Bernstein ihre Einschätzung gesenkt hatte. Details zum Deal sind aus der Überschrift nicht ersichtlich.",
+   "wirkung": "Ein Liefervertrag mit Apple für Speicherchips könnte auf Apples Lieferkette und Produktplanung hinweisen. Für Apple selbst dürfte die Auswirkung gering sein, da es sich um einen Zulieferer-Deal handelt und die Details unklar sind.",
+   "sicherheit": 0.4,
+   "erwartung": [
+    -0.5,
+    0.5
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-19T03:49:06Z",
+   "reaktion": {
+    "start": 326.49,
+    "1h": -0.01,
+    "1d": 0.26,
+    "seit": 3.45
    }
   },
   {
