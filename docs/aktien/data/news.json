@@ -1,6 +1,60 @@
 {
- "stand": "2026-12-20T00:25:14Z",
+ "stand": "2026-12-20T00:39:36Z",
  "meldungen": [
+  {
+   "key": "2fd99233e602ba:NVDA",
+   "ticker": "NVDA",
+   "titel": "Microsoft has a $33 billion business investors may overlook",
+   "titel_original": "Microsoft has a $33 billion business investors may overlook",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdWR1RFplNWwxNlAxcmtlWUdmQXdfQkxUQmxiMHFTNngxemtNUkYwQkQ4eDhlc3VoSnE5d0pyWXRSOTdEOFVyNjBqanR2ZHpZM0Q2Vy1feXd3Y1ZpZHgycDlDZUxGRzlhdG5uSU9DUEN5eWdaZjhtUWlFeG1YSkIxZ29PQ09VSHpxYk1nQjE0Y2lubWhJZDdHdlJB?oc=5",
+   "quelle": "TheStreet",
+   "zeit": "2026-12-20T00:33:00Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Microsoft has a $33 billion business investors may overlook",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-20T00:37:14Z",
+   "reaktion": {
+    "start": 141.22,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "2fd99233e602ba:NBIS",
+   "ticker": "NBIS",
+   "titel": "Microsoft has a $33 billion business investors may overlook",
+   "titel_original": "Microsoft has a $33 billion business investors may overlook",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdWR1RFplNWwxNlAxcmtlWUdmQXdfQkxUQmxiMHFTNngxemtNUkYwQkQ4eDhlc3VoSnE5d0pyWXRSOTdEOFVyNjBqanR2ZHpZM0Q2Vy1feXd3Y1ZpZHgycDlDZUxGRzlhdG5uSU9DUEN5eWdaZjhtUWlFeG1YSkIxZ29PQ09VSHpxYk1nQjE0Y2lubWhJZDdHdlJB?oc=5",
+   "quelle": "TheStreet",
+   "zeit": "2026-12-20T00:33:00Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Microsoft has a $33 billion business investors may overlook",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-20T00:37:15Z",
+   "reaktion": {
+    "start": 106.17,
+    "seit": 0.0
+   }
+  },
   {
    "key": "83c0e8ef625318:NVDA",
    "ticker": "NVDA",
@@ -159,7 +213,8 @@
    "gefunden": "2026-12-19T23:52:48Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -193,7 +248,8 @@
    "gefunden": "2026-12-19T23:37:53Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -1474,6 +1530,32 @@
     "start": 141.22,
     "seit": 0.0,
     "1h": null
+   }
+  },
+  {
+   "key": "a96bb8924819fe:AAPL",
+   "ticker": "AAPL",
+   "titel": "Apple Stock Up 2.75% to $337.76 on 146 Million Shares, Two Days After a Sixth Straight Loss",
+   "titel_original": "Apple Stock Up 2.75% to $337.76 on 146 Million Shares, Two Days After a Sixth Straight Loss",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQlNrWGtsNEJJWThfczg5dXlZa2lKVFoweHJseFhXbzJrZjRqOU9FNFVDQUpfNVA1cGN5bW1UeVpudG1IRzAwWmNYZFR1c01ORFk2blk3RGRtaHU4bVYxZXRvS3ZNaGhNWllZNFhsWDdOZHEyZXREakotaWVfcjd0YnU3bHlTX3VYRjB6dkdOZWJ5QXdSM240ODFLNnFJVDRKVDFKbEIyZzV6QkQyZUpDMEJtWGw?oc=5",
+   "quelle": "FinanceFeeds",
+   "zeit": "2026-12-19T19:02:40Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Apple Stock Up 2.75% to $337.76 on 146 Million Shares, Two Days After a Sixth Straight Loss",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-20T00:37:14Z",
+   "reaktion": {
+    "start": 337.76,
+    "1h": null,
+    "seit": 0.0
    }
   },
   {
@@ -10497,7 +10579,8 @@
    "reaktion": {
     "start": 337.76,
     "seit": 0.0,
-    "1h": null
+    "1h": null,
+    "1d": null
    }
   },
   {
@@ -10532,7 +10615,8 @@
    "reaktion": {
     "start": 141.22,
     "seit": 0.0,
-    "1h": null
+    "1h": null,
+    "1d": null
    }
   },
   {
@@ -10566,7 +10650,8 @@
    "reaktion": {
     "start": 106.17,
     "seit": 0.0,
-    "1h": null
+    "1h": null,
+    "1d": null
    }
   },
   {
@@ -10599,7 +10684,8 @@
    "reaktion": {
     "start": 141.22,
     "seit": 0.0,
-    "1h": null
+    "1h": null,
+    "1d": null
    }
   },
   {
@@ -10632,7 +10718,8 @@
    "reaktion": {
     "start": 36.72,
     "1h": null,
-    "seit": 0.0
+    "seit": 0.0,
+    "1d": null
    }
   },
   {
