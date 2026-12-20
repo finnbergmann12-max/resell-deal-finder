@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-20T02:55:37Z",
+ "stand": "2026-12-20T03:10:37Z",
  "meldungen": [
   {
    "key": "d02abd700343a7:NBIS",
@@ -180,7 +180,8 @@
    "gefunden": "2026-12-20T02:53:14Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -208,7 +209,8 @@
    "gefunden": "2026-12-20T02:23:06Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -235,7 +237,8 @@
    "gefunden": "2026-12-20T02:23:06Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -260,7 +263,8 @@
    "gefunden": "2026-12-20T02:08:09Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -1774,6 +1778,32 @@
     "start": 106.17,
     "seit": 0.0,
     "1h": null
+   }
+  },
+  {
+   "key": "2a5f129abf9463:NVDA",
+   "ticker": "NVDA",
+   "titel": "Über den NVIDIA-Boom, Gespräche mit SpaceX & die Aussicht auf 20-30% Wachstum",
+   "titel_original": "Über den NVIDIA-Boom, Gespräche mit SpaceX & die Aussicht auf 20-30% Wachstum",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNTXdiZENLeHI2OVZuZlNseDYyWjl0Um9JOXlVYnhrNTFmdjM2UFhQRUM1LW5fT3ZxOFRySTRGZkdfR0xpM05wbFJKVUFLOU5lUE5rSmtJUGYxQzNqUE4zRl82VTg3V2swTHd2UlNoRmFTajlzR1J0ZFA2YjZoQTZzSElPMDNnTTRMdlZJQmtmdW45MDNad2tXbDBHUnhreDRCTThHQjdfclh2UEtiV3JGSjlNVHF0cEpKaWdnNU81T2FwcXRJbE8xR2ZWTzU?oc=5",
+   "quelle": "wallstreetONLINE",
+   "zeit": "2026-12-19T20:15:00Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Über den NVIDIA-Boom, Gespräche mit SpaceX & die Aussicht auf 20-30% Wachstum",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-20T03:08:15Z",
+   "reaktion": {
+    "start": 141.22,
+    "1h": null,
+    "seit": 0.0
    }
   },
   {
@@ -10578,7 +10608,8 @@
    "reaktion": {
     "start": 106.17,
     "1h": null,
-    "seit": 0.0
+    "seit": 0.0,
+    "1d": null
    }
   },
   {
@@ -10611,7 +10642,8 @@
    "reaktion": {
     "start": 337.76,
     "seit": 0.0,
-    "1h": null
+    "1h": null,
+    "1d": null
    }
   },
   {
