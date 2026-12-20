@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-20T00:55:50Z",
+ "stand": "2026-12-20T01:10:23Z",
  "meldungen": [
   {
    "key": "2fd99233e602ba:NVDA",
@@ -84,7 +84,8 @@
    "gefunden": "2026-12-20T00:07:47Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -117,7 +118,8 @@
    "gefunden": "2026-12-20T00:22:45Z",
    "reaktion": {
     "start": 106.17,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -482,6 +484,34 @@
     "start": 141.22,
     "seit": 0.0,
     "1h": null
+   }
+  },
+  {
+   "key": "73075b4a5641ab:NVDA",
+   "ticker": "NVDA",
+   "titel": "1 US Dollar converts to 0.087184 GraniteShares 2x Long SK Hynix Daily ETF (bStocks Tokenized ETF)",
+   "titel_original": "1 US Dollar converts to 0.087184 GraniteShares 2x Long SK Hynix Daily ETF (bStocks Tokenized ETF)",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ncC1WUDdXZE5RTC1FdV9YRzZXblhmT0lTQlVTWnJ2c3V5c0Y0bXk0YWtwRUd3cm44VVdPNHJrb3gxc294ZGJtQTY2MndUb19XSUszb2lHMmR5NXNaZWFWRlVKYXc?oc=5",
+   "quelle": "Bleap",
+   "zeit": "2026-12-19T21:43:13Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "sk-hynix"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "1 US Dollar converts to 0.087184 GraniteShares 2x Long SK Hynix Daily ETF (bStocks Tokenized ETF)",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-20T01:08:00Z",
+   "reaktion": {
+    "start": 141.22,
+    "1h": null,
+    "seit": 0.0
    }
   },
   {
@@ -10100,7 +10130,8 @@
    "reaktion": {
     "start": 141.22,
     "seit": 0.0,
-    "1h": null
+    "1h": null,
+    "1d": null
    }
   },
   {
@@ -10132,7 +10163,8 @@
    "reaktion": {
     "start": 106.17,
     "seit": 0.0,
-    "1h": null
+    "1h": null,
+    "1d": null
    }
   },
   {
@@ -10164,7 +10196,8 @@
    "reaktion": {
     "start": 141.22,
     "1h": null,
-    "seit": 0.0
+    "seit": 0.0,
+    "1d": null
    }
   },
   {
@@ -10196,7 +10229,8 @@
    "reaktion": {
     "start": 141.22,
     "seit": 0.0,
-    "1h": null
+    "1h": null,
+    "1d": null
    }
   },
   {
@@ -10228,7 +10262,8 @@
    "reaktion": {
     "start": 106.17,
     "seit": 0.0,
-    "1h": null
+    "1h": null,
+    "1d": null
    }
   },
   {
@@ -10263,7 +10298,8 @@
    "reaktion": {
     "start": 337.76,
     "seit": 0.0,
-    "1h": null
+    "1h": null,
+    "1d": null
    }
   },
   {
@@ -10296,7 +10332,8 @@
    "reaktion": {
     "start": 141.22,
     "seit": 0.0,
-    "1h": null
+    "1h": null,
+    "1d": null
    }
   },
   {
@@ -13936,6 +13973,64 @@
     "seit": 0.0,
     "1h": null,
     "1d": null
+   }
+  },
+  {
+   "key": "f3c4008dd120a3:NVDA",
+   "ticker": "NVDA",
+   "titel": "HA05BJ | Turbo Bear Open End auf Microsoft von Unicredit | DE000HA05BJ8",
+   "titel_original": "HA05BJ | Turbo Bear Open End auf Microsoft von Unicredit | DE000HA05BJ8",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5GcE5EMFRQZFU5YnBfX1lCN2ZxUlY4MHZGbUN1MWZVby1YQTBJZGg2NWt1LWU2a0dOcklGckh6RFV3cVZuOE9CQU5mWnZPc0x2TnU4RWhGWHJqUmFiNXl0bmtCd2dnMlZfTlNldQ?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-18T20:59:59Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "HA05BJ | Turbo Bear Open End auf Microsoft von Unicredit | DE000HA05BJ8",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-20T01:08:00Z",
+   "reaktion": {
+    "start": 141.23,
+    "1h": null,
+    "1d": null,
+    "seit": -0.01
+   }
+  },
+  {
+   "key": "f3c4008dd120a3:NBIS",
+   "ticker": "NBIS",
+   "titel": "HA05BJ | Turbo Bear Open End auf Microsoft von Unicredit | DE000HA05BJ8",
+   "titel_original": "HA05BJ | Turbo Bear Open End auf Microsoft von Unicredit | DE000HA05BJ8",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5GcE5EMFRQZFU5YnBfX1lCN2ZxUlY4MHZGbUN1MWZVby1YQTBJZGg2NWt1LWU2a0dOcklGckh6RFV3cVZuOE9CQU5mWnZPc0x2TnU4RWhGWHJqUmFiNXl0bmtCd2dnMlZfTlNldQ?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-18T20:59:59Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "HA05BJ | Turbo Bear Open End auf Microsoft von Unicredit | DE000HA05BJ8",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-20T01:08:00Z",
+   "reaktion": {
+    "start": 106.19,
+    "1h": null,
+    "1d": null,
+    "seit": -0.02
    }
   },
   {
