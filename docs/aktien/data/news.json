@@ -1,6 +1,33 @@
 {
- "stand": "2026-12-20T17:58:07Z",
+ "stand": "2026-12-20T18:13:11Z",
  "meldungen": [
+  {
+   "key": "c2f290a6a6c3e4:AAPL",
+   "ticker": "AAPL",
+   "titel": "How NVIDIA, TSMC, and ASML control the world's most powerful AI chip supply chain",
+   "titel_original": "How NVIDIA, TSMC, and ASML control the world's most powerful AI chip supply chain",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNT1RUb2hJWVllaHZ5Z0tHdDN5YmRnRlZqbjc4UHE1aGFUeVpEZS13RlVTZDNfekZWREVULXlEc2FWaDhUM0k0WkVQODhlUlZsdU5VQnB6UWVlbmFWem56YmNUSmx5Y2NZX2VNbTRrd3B2YmpkZUVvMmFlR0tZeUI5N0psN0plVU1Ba2g2bU9NWDdrMjJ3ZG5ud1JsTDlaMUN5Q3RvM09PVjM1TnYySnIwS3pPc3Q4UENn?oc=5",
+   "quelle": "The Business Standard",
+   "zeit": "2026-12-20T17:59:27Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "tsmc"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "How NVIDIA, TSMC, and ASML control the world's most powerful AI chip supply chain",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-20T18:10:48Z",
+   "reaktion": {
+    "start": 337.76,
+    "seit": 0.0
+   }
+  },
   {
    "key": "125e636299c483:NVDA",
    "ticker": "NVDA",
@@ -264,7 +291,8 @@
    "gefunden": "2026-12-20T17:26:19Z",
    "reaktion": {
     "start": 36.72,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -291,7 +319,8 @@
    "gefunden": "2026-12-20T17:26:19Z",
    "reaktion": {
     "start": 10.42,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -318,7 +347,8 @@
    "gefunden": "2026-12-20T17:26:19Z",
    "reaktion": {
     "start": 13.21,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -345,7 +375,8 @@
    "gefunden": "2026-12-20T17:26:18Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -372,7 +403,8 @@
    "gefunden": "2026-12-20T17:26:18Z",
    "reaktion": {
     "start": 106.17,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -399,7 +431,8 @@
    "gefunden": "2026-12-20T17:26:18Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -426,7 +459,8 @@
    "gefunden": "2026-12-20T17:26:18Z",
    "reaktion": {
     "start": 106.17,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -1735,6 +1769,62 @@
     "start": 106.17,
     "seit": 0.0,
     "1h": null
+   }
+  },
+  {
+   "key": "3eaacb04e759a5:NVDA",
+   "ticker": "NVDA",
+   "titel": "Microsoft Steps Up Encryption Development For Post-Quantum Era: Reuters",
+   "titel_original": "Microsoft Steps Up Encryption Development For Post-Quantum Era: Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWXNFZU5SYjVtV2dpOTVMZndRWWItcmlhVWVrM2ZnOWhoc2Fndk5JZmJQMDRmZmM2T3MxTmtrMHNNS29GN0JmVFNwZ3ZVWm93T3FEN01yMmJZMXFXZWNyRkZtWkR3aXNfSkdFV2RQZVpndVdrUlFNRXU0a3VpX0Z5TXl2enc4VjV4NVdETE1wd2VSNG9UU0pPdG9OM1B3dEk5WVE?oc=5",
+   "quelle": "Mena FN",
+   "zeit": "2026-12-20T14:30:14Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Microsoft Steps Up Encryption Development For Post-Quantum Era: Reuters",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-20T18:10:48Z",
+   "reaktion": {
+    "start": 141.22,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "3eaacb04e759a5:NBIS",
+   "ticker": "NBIS",
+   "titel": "Microsoft Steps Up Encryption Development For Post-Quantum Era: Reuters",
+   "titel_original": "Microsoft Steps Up Encryption Development For Post-Quantum Era: Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWXNFZU5SYjVtV2dpOTVMZndRWWItcmlhVWVrM2ZnOWhoc2Fndk5JZmJQMDRmZmM2T3MxTmtrMHNNS29GN0JmVFNwZ3ZVWm93T3FEN01yMmJZMXFXZWNyRkZtWkR3aXNfSkdFV2RQZVpndVdrUlFNRXU0a3VpX0Z5TXl2enc4VjV4NVdETE1wd2VSNG9UU0pPdG9OM1B3dEk5WVE?oc=5",
+   "quelle": "Mena FN",
+   "zeit": "2026-12-20T14:30:14Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Microsoft Steps Up Encryption Development For Post-Quantum Era: Reuters",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-20T18:10:49Z",
+   "reaktion": {
+    "start": 106.17,
+    "1h": null,
+    "seit": 0.0
    }
   },
   {
@@ -3148,6 +3238,90 @@
    "gefunden": "2026-12-20T15:40:27Z",
    "reaktion": {
     "start": 106.17,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "5ccbc0e91caf84:IONQ",
+   "ticker": "IONQ",
+   "titel": "IBM Dec 2026 305.000 put (IBM261224P00305000) Interactive Stock Chart - Yahoo Finance",
+   "titel_original": "IBM Dec 2026 305.000 put (IBM261224P00305000) Interactive Stock Chart - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBDbkwyVHNJbkNmeTFmeElvc0lHU0VMZHpYY2lIalpYSnpmTlo4S2hyQ1RPWC1XaVdlLThBV0FDa3lGVmJOLURWbThhN3ZLWFpvRHVWQnFrc1pzeTZCQWowLWR1bkNLWWJYOWdXZg?oc=5",
+   "quelle": "Yahoo! Finance Canada",
+   "zeit": "2026-12-20T12:52:41Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM Dec 2026 305.000 put (IBM261224P00305000) Interactive Stock Chart - Yahoo Finance",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-20T18:10:49Z",
+   "reaktion": {
+    "start": 36.72,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "5ccbc0e91caf84:QBTS",
+   "ticker": "QBTS",
+   "titel": "IBM Dec 2026 305.000 put (IBM261224P00305000) Interactive Stock Chart - Yahoo Finance",
+   "titel_original": "IBM Dec 2026 305.000 put (IBM261224P00305000) Interactive Stock Chart - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBDbkwyVHNJbkNmeTFmeElvc0lHU0VMZHpYY2lIalpYSnpmTlo4S2hyQ1RPWC1XaVdlLThBV0FDa3lGVmJOLURWbThhN3ZLWFpvRHVWQnFrc1pzeTZCQWowLWR1bkNLWWJYOWdXZg?oc=5",
+   "quelle": "Yahoo! Finance Canada",
+   "zeit": "2026-12-20T12:52:41Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM Dec 2026 305.000 put (IBM261224P00305000) Interactive Stock Chart - Yahoo Finance",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-20T18:10:49Z",
+   "reaktion": {
+    "start": 10.42,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "5ccbc0e91caf84:RGTI",
+   "ticker": "RGTI",
+   "titel": "IBM Dec 2026 305.000 put (IBM261224P00305000) Interactive Stock Chart - Yahoo Finance",
+   "titel_original": "IBM Dec 2026 305.000 put (IBM261224P00305000) Interactive Stock Chart - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBDbkwyVHNJbkNmeTFmeElvc0lHU0VMZHpYY2lIalpYSnpmTlo4S2hyQ1RPWC1XaVdlLThBV0FDa3lGVmJOLURWbThhN3ZLWFpvRHVWQnFrc1pzeTZCQWowLWR1bkNLWWJYOWdXZg?oc=5",
+   "quelle": "Yahoo! Finance Canada",
+   "zeit": "2026-12-20T12:52:41Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM Dec 2026 305.000 put (IBM261224P00305000) Interactive Stock Chart - Yahoo Finance",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-20T18:10:49Z",
+   "reaktion": {
+    "start": 13.21,
     "1h": null,
     "seit": 0.0
    }
@@ -14824,7 +14998,8 @@
    "reaktion": {
     "start": 141.22,
     "1h": null,
-    "seit": 0.0
+    "seit": 0.0,
+    "1d": null
    }
   },
   {
@@ -14852,7 +15027,8 @@
    "reaktion": {
     "start": 106.17,
     "1h": null,
-    "seit": 0.0
+    "seit": 0.0,
+    "1d": null
    }
   },
   {
@@ -14886,7 +15062,8 @@
    "reaktion": {
     "start": 141.22,
     "seit": 0.0,
-    "1h": null
+    "1h": null,
+    "1d": null
    }
   },
   {
@@ -14918,7 +15095,8 @@
    "reaktion": {
     "start": 141.22,
     "seit": 0.0,
-    "1h": null
+    "1h": null,
+    "1d": null
    }
   },
   {
@@ -27941,6 +28119,33 @@
    }
   },
   {
+   "key": "3549f38beb0468:AAPL",
+   "ticker": "AAPL",
+   "titel": "APPLE AKTIE Börsenplätze | Arbitrage | Spanne | 865985",
+   "titel_original": "APPLE AKTIE Börsenplätze | Arbitrage | Spanne | 865985",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE45WVVPZHJ5R0VlalVEa0ctVmVSdkFaeVlqVmpVbVpPS3VKWDhXVGZKazlqc2ZFZjRXalpuX252NE1BN0txdEtUZVFLM1RUUURaRUtOQk54ZWg?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-18T21:55:32Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "APPLE AKTIE Börsenplätze | Arbitrage | Spanne | 865985",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-20T18:10:48Z",
+   "reaktion": {
+    "start": 337.76,
+    "1h": null,
+    "1d": null,
+    "seit": 0.0
+   }
+  },
+  {
    "key": "4764b77bf26e11:AAPL",
    "ticker": "AAPL",
    "titel": "Börse heute, 18. Dez.: Apple steigt nach Liefervereinbarung für Micron-Speicherchips",
@@ -31511,6 +31716,35 @@
    "sicherheit": 0.15,
    "methode": "regel",
    "gefunden": "2026-12-20T17:40:42Z",
+   "reaktion": {
+    "start": 141.23,
+    "1h": null,
+    "1d": null,
+    "seit": -0.01
+   }
+  },
+  {
+   "key": "30edc5d53508df:NVDA",
+   "ticker": "NVDA",
+   "titel": "HF255R | Open End Turbo auf SK Hynix Inc von HSBC | DE000HF255R1",
+   "titel_original": "HF255R | Open End Turbo auf SK Hynix Inc von HSBC | DE000HF255R1",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAyNnp3M2V1M0FWb3VXN0JOblNNSTZxcEU2VnRENWhoSnNwdDAzWlZtTjkyLUd2U3JHd2FTLXpOWU9WQl9MOGJ6eHpDcnI3Uk52bXotNERVcWZIOUQ0aXNTWDlVUDdldDA1elE?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-18T20:59:13Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "sk-hynix"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "HF255R | Open End Turbo auf SK Hynix Inc von HSBC | DE000HF255R1",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-20T18:10:48Z",
    "reaktion": {
     "start": 141.23,
     "1h": null,
