@@ -1,6 +1,61 @@
 {
- "stand": "2026-12-20T23:14:15Z",
+ "stand": "2026-12-20T23:29:14Z",
  "meldungen": [
+  {
+   "key": "91fd85cedd55f4:NVDA",
+   "ticker": "NVDA",
+   "titel": "Costco & Walmart vs. Nvidia & Micron: KGV 45 gegen 4",
+   "titel_original": "Costco & Walmart vs. Nvidia & Micron: KGV 45 gegen 4",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBmbC01WTN1T3Boa1pzU0hLUkVBMUNOWjQ3NzFNUGdBWDkyR25Id2xnMTI1d3JYZWNhSUtoY2pDVnJzUmh6SThyZ0JvVnJBRlpSRHNzOTlxYThaTllRQlNESmppU3hEaHNwTzJMeHg3REJBbDBESHpKd0tJVWtKdw?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-20T23:10:00Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "micron"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Costco & Walmart vs. Nvidia & Micron: KGV 45 gegen 4",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-20T23:26:53Z",
+   "reaktion": {
+    "start": 141.22,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "d8403b30442f55:NVDA",
+   "ticker": "NVDA",
+   "titel": "Samsung, SK hynix shares may rebound as earnings fears are priced in",
+   "titel_original": "Samsung, SK hynix shares may rebound as earnings fears are priced in",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcUo4MjRJRGZpUGNKRF9mYWZLeDV3bTJhaDNvQm82U3M5NDV3cnJVT01mSTA4RUZMTEJxYXZuaVFRYUY2aTlLdE5HVG9NVTZNR0lSNU91TUtHMkJUMVB3bkdLbFRHN3YxR1ZlZjdnSVJ5TlNGdEEzWVJEV3NETUNGR9IBlAFBVV95cUxOdTNyeXRONkM0Nmo0bTRkXzBMTkt6S0F1TS1VcXY3dWRPcnYwSVpHN0F4MHkxWmVLRm84Q1d4UWhOb0wxWllXa1MxeHptTGFQMzFJNHl2UzcyV0dNX2c1dHhzSXhldE1qUEdCanRGdndoWFVKbFlQbEtoMmxaZEFwRnpnbnFXcHB2TUFOZ3dhb2JZM29I?oc=5",
+   "quelle": "Chosunbiz",
+   "zeit": "2026-12-20T22:58:00Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "samsung",
+    "sk-hynix"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Zahlen",
+   "zusammenfassung": "Samsung, SK hynix shares may rebound as earnings fears are priced in",
+   "wirkung": "Quartalszahlen im Vergleich zu den Erwartungen der Analysten bestimmen die Kursreaktion.",
+   "sicherheit": 0.3,
+   "methode": "regel",
+   "gefunden": "2026-12-20T23:26:53Z",
+   "reaktion": {
+    "start": 141.22,
+    "seit": 0.0
+   }
+  },
   {
    "key": "7d8bb9c10397a3:NVDA",
    "ticker": "NVDA",
@@ -293,7 +348,8 @@
    "gefunden": "2026-12-20T23:11:52Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -320,7 +376,8 @@
    "gefunden": "2026-12-20T23:11:52Z",
    "reaktion": {
     "start": 106.17,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -347,7 +404,8 @@
    "gefunden": "2026-12-20T22:26:40Z",
    "reaktion": {
     "start": 337.76,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -2449,6 +2507,34 @@
    "gefunden": "2026-12-20T21:41:36Z",
    "reaktion": {
     "start": 106.17,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "87235ff5709c3c:NVDA",
+   "ticker": "NVDA",
+   "titel": "Jensen Huang Vermögen wieder bei 123,5 Milliarden Dollar, Nvidia-Vorstand begründet Rückkehr",
+   "titel_original": "Jensen Huang Vermögen wieder bei 123,5 Milliarden Dollar, Nvidia-Vorstand begründet Rückkehr",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWFhkWlVsQjJld2FDeWlpMTdCTlRBemc3TU5hb0E0cDZjenp4akNQZzhkMTNBUzU1cFozYVdkbWQ4UEJBNmhiZDAtNXktYnozRk5WT2lTSTlzWWR3WmtMYl8xNHVUNWNPNmhzeVg5ZzZIRFJKLWtweXJTb0xfR2c5QU5waw?oc=5",
+   "quelle": "FinanceFeeds",
+   "zeit": "2026-12-20T17:20:18Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "jensen-huang"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Jensen Huang Vermögen wieder bei 123,5 Milliarden Dollar, Nvidia-Vorstand begründet Rückkehr",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-20T23:26:53Z",
+   "reaktion": {
+    "start": 141.22,
     "1h": null,
     "seit": 0.0
    }
@@ -16826,7 +16912,8 @@
    "reaktion": {
     "start": 35.11,
     "1h": null,
-    "seit": 0.0
+    "seit": 0.0,
+    "1d": null
    }
   },
   {
@@ -16854,7 +16941,8 @@
    "reaktion": {
     "start": 141.22,
     "1h": null,
-    "seit": 0.0
+    "seit": 0.0,
+    "1d": null
    }
   },
   {
