@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-20T22:29:04Z",
+ "stand": "2026-12-20T22:44:06Z",
  "meldungen": [
   {
    "key": "caab5ac260a18f:AAPL",
@@ -104,6 +104,33 @@
    "gefunden": "2026-12-20T22:26:40Z",
    "reaktion": {
     "start": 337.76,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "c8a337a8b3393f:QBTS",
+   "ticker": "QBTS",
+   "titel": "D-Wave Quantum Stock Gets A Quantum Security Boost From Bank Cyber Deadlines",
+   "titel_original": "D-Wave Quantum Stock Gets A Quantum Security Boost From Bank Cyber Deadlines",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdDd6al9vVXNHdHBpSS12UFk0M0lKd2FMX0pkZ2pxb0NWeVlsWDhfMnc1eWxzSHljdTF4NmNjblV3a3FlcjAtdWItNktyOElmWUQxMUVaTjFZdV9iZXRNX3FpRXVOR2tWcjhBa0xOQlZyTVZab1pXUXEzTjZ3eHhrMVpma0pSTklvVTJDMkNzcUJMUGFDUExFYm1OZF84dUVEc01OY05yenY5cTRrc2tTekk4WXoxRDJDSjdpQ2N5NlFwZGVBdV8xYVVMN29MQdIB0wFBVV95cUxOMTVFNFZ4Z2syM3BEVkVIajl3VGFsN2tEVi1jdlpEdF9TOG9xRUcwa0lFVWVvTElMeHBPejlmS3hJQi1pZUFlcC1DeXc1OUVuNTdFTWlWQUFiX0ZQRDY3ZWNQUV81dDkxM181UVFOQUp5akhublE0cF9MQ0t1aDZLTFRvNFpiU1JUUE1nTEtIc2lMYjZvcHNUR1k5Tl93V1dIbmJHdTdybXFPZW5aTzM2UTQ0Q2lPT3Y3eXFkbml5VmRMWDV5bjgtc25Md0U4SVlmZGpV?oc=5",
+   "quelle": "Simply Wall St",
+   "zeit": "2026-12-20T22:09:05Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "quanten-thema"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "D-Wave Quantum Stock Gets A Quantum Security Boost From Bank Cyber Deadlines",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-20T22:41:44Z",
+   "reaktion": {
+    "start": 10.42,
     "seit": 0.0
    }
   },
@@ -319,7 +346,8 @@
    "gefunden": "2026-12-20T21:56:38Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -402,6 +430,62 @@
     "start": 337.76,
     "seit": 0.0,
     "1h": null
+   }
+  },
+  {
+   "key": "648aeca93387ac:NVDA",
+   "ticker": "NVDA",
+   "titel": "Open-Shell on Windows 11: Restore Classic Start Menus and Keep Microsoft’s Menu",
+   "titel_original": "Open-Shell on Windows 11: Restore Classic Start Menus and Keep Microsoft’s Menu",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORWlsRVBBc3lId29UazNFNUVQbDJ0aU5Da2Y2R2htTmRQV2lNY3ZCQU9CaGNtU1FZT3RpZ1VlNnpqdXRMOUpYYUw3SVhxbHV0OUJ5d1lDakxIT09YSmRyTjZmRzdWYnBlalJodHBqRTd4M3N2Ry0xUXJjYUJtbkxFNUtMallVYWF3MGpvX2NlZ2c5SjdmVm41TFMtM05sQlJEeVZLQndyLVhrTjd4dS11aGRMMnQ0QQ?oc=5",
+   "quelle": "Windows Forum",
+   "zeit": "2026-12-20T21:12:24Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Open-Shell on Windows 11: Restore Classic Start Menus and Keep Microsoft’s Menu",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-20T22:41:44Z",
+   "reaktion": {
+    "start": 141.22,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "648aeca93387ac:NBIS",
+   "ticker": "NBIS",
+   "titel": "Open-Shell on Windows 11: Restore Classic Start Menus and Keep Microsoft’s Menu",
+   "titel_original": "Open-Shell on Windows 11: Restore Classic Start Menus and Keep Microsoft’s Menu",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORWlsRVBBc3lId29UazNFNUVQbDJ0aU5Da2Y2R2htTmRQV2lNY3ZCQU9CaGNtU1FZT3RpZ1VlNnpqdXRMOUpYYUw3SVhxbHV0OUJ5d1lDakxIT09YSmRyTjZmRzdWYnBlalJodHBqRTd4M3N2Ry0xUXJjYUJtbkxFNUtMallVYWF3MGpvX2NlZ2c5SjdmVm41TFMtM05sQlJEeVZLQndyLVhrTjd4dS11aGRMMnQ0QQ?oc=5",
+   "quelle": "Windows Forum",
+   "zeit": "2026-12-20T21:12:24Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Open-Shell on Windows 11: Restore Classic Start Menus and Keep Microsoft’s Menu",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-20T22:41:44Z",
+   "reaktion": {
+    "start": 106.17,
+    "1h": null,
+    "seit": 0.0
    }
   },
   {
@@ -3142,6 +3226,62 @@
     "start": 141.22,
     "seit": 0.0,
     "1h": null
+   }
+  },
+  {
+   "key": "7986d2f213b4ff:AAPL",
+   "ticker": "AAPL",
+   "titel": "TSMC Tumbles Below NT$2,400; Taiwan Stocks Plunge 874 Points Intraday, Briefly Breaching 44,000",
+   "titel_original": "TSMC Tumbles Below NT$2,400; Taiwan Stocks Plunge 874 Points Intraday, Briefly Breaching 44,000",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5zLXlva3JHLWJoU1JqV0QxQnBBM2hOUVZYS3BCWGVJUnpKTVZ2U3RmTEMyckRIUVZ6SWxsQVJZYmRtTzF0TjN6bHljT2lWTjNBbnp1YUtsS1lZMlc4VHd5WjRiY3ZjRzlCSE11MlFrV3F6eG5JVHc?oc=5",
+   "quelle": "BigGo Finance",
+   "zeit": "2026-12-20T15:14:19Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "tsmc"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Kurs",
+   "zusammenfassung": "TSMC Tumbles Below NT$2,400; Taiwan Stocks Plunge 874 Points Intraday, Briefly Breaching 44,000",
+   "wirkung": "Bericht über eine Kursbewegung, eher Folge als Ursache.",
+   "sicherheit": 0.3,
+   "methode": "regel",
+   "gefunden": "2026-12-20T22:41:44Z",
+   "reaktion": {
+    "start": 337.76,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "7986d2f213b4ff:NVDA",
+   "ticker": "NVDA",
+   "titel": "TSMC Tumbles Below NT$2,400; Taiwan Stocks Plunge 874 Points Intraday, Briefly Breaching 44,000",
+   "titel_original": "TSMC Tumbles Below NT$2,400; Taiwan Stocks Plunge 874 Points Intraday, Briefly Breaching 44,000",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5zLXlva3JHLWJoU1JqV0QxQnBBM2hOUVZYS3BCWGVJUnpKTVZ2U3RmTEMyckRIUVZ6SWxsQVJZYmRtTzF0TjN6bHljT2lWTjNBbnp1YUtsS1lZMlc4VHd5WjRiY3ZjRzlCSE11MlFrV3F6eG5JVHc?oc=5",
+   "quelle": "BigGo Finance",
+   "zeit": "2026-12-20T15:14:19Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "tsmc"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Kurs",
+   "zusammenfassung": "TSMC Tumbles Below NT$2,400; Taiwan Stocks Plunge 874 Points Intraday, Briefly Breaching 44,000",
+   "wirkung": "Bericht über eine Kursbewegung, eher Folge als Ursache.",
+   "sicherheit": 0.3,
+   "methode": "regel",
+   "gefunden": "2026-12-20T22:41:44Z",
+   "reaktion": {
+    "start": 141.22,
+    "1h": null,
+    "seit": 0.0
    }
   },
   {
@@ -12439,6 +12579,62 @@
    "gefunden": "2026-12-20T10:39:55Z",
    "reaktion": {
     "start": 141.22,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "2561feafa16a6d:NVDA",
+   "ticker": "NVDA",
+   "titel": "‘Evading human control’: Microsoft calls on feds to regulate AI",
+   "titel_original": "‘Evading human control’: Microsoft calls on feds to regulate AI",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPRk1TQl90MXU4Uy1meXhmODU5TWg5RVRiTHpFczBwTUE1M1lrZWF4Mmx1Q1JYbXJpOFV5Z0VMeFcwUXR6a3Z3N1hzZ0tuOUQ4TG43aU5mVEJIYXNRRHQ3NWZSb1dnc3JGYjFZM0UzdTlFeWptMXotV1hDeFA3dEhYSUZ2WjRVLUZIbjVBTDFuMzNvUWNaazdmZklXVHpUZXNDazBZRWQ0WjRVV3k0M3piTDBjQnJMV2VpMElGbFBrRTRMT3dXdVBxdHdyU0R5YkU2RVlDNzFNaFJpZ0g0T1U0bEdCY20?oc=5",
+   "quelle": "The Guam Daily Post",
+   "zeit": "2026-12-20T05:05:19Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "‘Evading human control’: Microsoft calls on feds to regulate AI",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-20T22:41:44Z",
+   "reaktion": {
+    "start": 141.22,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "2561feafa16a6d:NBIS",
+   "ticker": "NBIS",
+   "titel": "‘Evading human control’: Microsoft calls on feds to regulate AI",
+   "titel_original": "‘Evading human control’: Microsoft calls on feds to regulate AI",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPRk1TQl90MXU4Uy1meXhmODU5TWg5RVRiTHpFczBwTUE1M1lrZWF4Mmx1Q1JYbXJpOFV5Z0VMeFcwUXR6a3Z3N1hzZ0tuOUQ4TG43aU5mVEJIYXNRRHQ3NWZSb1dnc3JGYjFZM0UzdTlFeWptMXotV1hDeFA3dEhYSUZ2WjRVLUZIbjVBTDFuMzNvUWNaazdmZklXVHpUZXNDazBZRWQ0WjRVV3k0M3piTDBjQnJMV2VpMElGbFBrRTRMT3dXdVBxdHdyU0R5YkU2RVlDNzFNaFJpZ0g0T1U0bEdCY20?oc=5",
+   "quelle": "The Guam Daily Post",
+   "zeit": "2026-12-20T05:05:19Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "‘Evading human control’: Microsoft calls on feds to regulate AI",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-20T22:41:44Z",
+   "reaktion": {
+    "start": 106.17,
     "1h": null,
     "seit": 0.0
    }
