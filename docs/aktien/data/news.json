@@ -1,6 +1,31 @@
 {
- "stand": "2026-12-20T01:55:26Z",
+ "stand": "2026-12-20T02:10:31Z",
  "meldungen": [
+  {
+   "key": "53b24bba334560:NVDA",
+   "ticker": "NVDA",
+   "titel": "An opinion column argues Nvidia’s stock decline...",
+   "titel_original": "An opinion column argues Nvidia’s stock decline...",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQaVFzdmFXMlFDeDBKOVBwMXRIUl9WbldHTW14QUk2SjNPelEyMDBUSUc0ZFlvN2tVcjVlZy1VZkZ0WTNKUHloNC1UN2h0QVN0Z3MtNHo1WmVoQjU2UkVFRUJVV0ZDWjdkQ2hYZ0NBMVVaSEhrNkI0TThKanBtZ20wRHRqVUJDY08yYkpmS2ZzanpOQQ?oc=5",
+   "quelle": "Pluang",
+   "zeit": "2026-12-20T01:57:02Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "An opinion column argues Nvidia’s stock decline...",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-20T02:08:09Z",
+   "reaktion": {
+    "start": 141.22,
+    "seit": 0.0
+   }
+  },
   {
    "key": "f6eca323b513be:NVDA",
    "ticker": "NVDA",
@@ -21,6 +46,31 @@
    "sicherheit": 0.15,
    "methode": "regel",
    "gefunden": "2026-12-20T01:53:02Z",
+   "reaktion": {
+    "start": 141.22,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "4dbd192f3294e5:NVDA",
+   "ticker": "NVDA",
+   "titel": "Nvidia Aktie: Bewertung trotzt dem Chaos",
+   "titel_original": "Nvidia Aktie: Bewertung trotzt dem Chaos",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9PaG5CYWdOZHc1RC05b2ZBSVFGVG5VeTUyYnNPUTFoWC14LWp2b3kwV05zdGo0d216WVl1eFNod0hlSlZHSGlpeTQtYzAwRm5yR2VEUzUtejB2Tl93Mkd0RURiblNYYlpibWR0aExCczNkUDdoeUN0dDN3?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-20T01:18:07Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Nvidia Aktie: Bewertung trotzt dem Chaos",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-20T02:08:09Z",
    "reaktion": {
     "start": 141.22,
     "seit": 0.0
@@ -104,7 +154,8 @@
    "gefunden": "2026-12-20T01:38:16Z",
    "reaktion": {
     "start": 35.11,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -131,7 +182,8 @@
    "gefunden": "2026-12-20T01:38:15Z",
    "reaktion": {
     "start": 337.76,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -159,7 +211,8 @@
    "gefunden": "2026-12-20T01:38:15Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -283,6 +336,90 @@
     "start": 106.17,
     "seit": 0.0,
     "1h": null
+   }
+  },
+  {
+   "key": "9f4afaea658af8:IONQ",
+   "ticker": "IONQ",
+   "titel": "IBM Jan 2027 155.000 put (IBM270108P00155000) Stock Price, News, Quote & History",
+   "titel_original": "IBM Jan 2027 155.000 put (IBM270108P00155000) Stock Price, News, Quote & History",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5NS2JSS1lsa1RCVlVHNUE3TnlMdlpzYzU1LUwycDNhczZSd1FSOHp0a2R6djRESmNRUkFVUzB3VVVaRERla19SNGZMZy1SdjJJcmJnd25ZaFZtWDVMN29sa2tkWFM?oc=5",
+   "quelle": "Yahoo! Finance Canada",
+   "zeit": "2026-12-19T23:52:37Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM Jan 2027 155.000 put (IBM270108P00155000) Stock Price, News, Quote & History",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-20T02:08:09Z",
+   "reaktion": {
+    "start": 36.72,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "9f4afaea658af8:QBTS",
+   "ticker": "QBTS",
+   "titel": "IBM Jan 2027 155.000 put (IBM270108P00155000) Stock Price, News, Quote & History",
+   "titel_original": "IBM Jan 2027 155.000 put (IBM270108P00155000) Stock Price, News, Quote & History",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5NS2JSS1lsa1RCVlVHNUE3TnlMdlpzYzU1LUwycDNhczZSd1FSOHp0a2R6djRESmNRUkFVUzB3VVVaRERla19SNGZMZy1SdjJJcmJnd25ZaFZtWDVMN29sa2tkWFM?oc=5",
+   "quelle": "Yahoo! Finance Canada",
+   "zeit": "2026-12-19T23:52:37Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM Jan 2027 155.000 put (IBM270108P00155000) Stock Price, News, Quote & History",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-20T02:08:09Z",
+   "reaktion": {
+    "start": 10.42,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "9f4afaea658af8:RGTI",
+   "ticker": "RGTI",
+   "titel": "IBM Jan 2027 155.000 put (IBM270108P00155000) Stock Price, News, Quote & History",
+   "titel_original": "IBM Jan 2027 155.000 put (IBM270108P00155000) Stock Price, News, Quote & History",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5NS2JSS1lsa1RCVlVHNUE3TnlMdlpzYzU1LUwycDNhczZSd1FSOHp0a2R6djRESmNRUkFVUzB3VVVaRERla19SNGZMZy1SdjJJcmJnd25ZaFZtWDVMN29sa2tkWFM?oc=5",
+   "quelle": "Yahoo! Finance Canada",
+   "zeit": "2026-12-19T23:52:37Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM Jan 2027 155.000 put (IBM270108P00155000) Stock Price, News, Quote & History",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-20T02:08:09Z",
+   "reaktion": {
+    "start": 13.21,
+    "1h": null,
+    "seit": 0.0
    }
   },
   {
@@ -4307,6 +4444,34 @@
    "sicherheit": 0.15,
    "methode": "regel",
    "gefunden": "2026-12-20T01:22:59Z",
+   "reaktion": {
+    "start": 337.76,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "ecabf417a76871:AAPL",
+   "ticker": "AAPL",
+   "titel": "Apple Stock Outlook: AAPL Faces CEO Change, iPhone 18 Launch and EU Risks",
+   "titel_original": "Apple Stock Outlook: AAPL Faces CEO Change, iPhone 18 Launch and EU Risks",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWGtZR0ljYlJySk9ucWtGcEVGTGtoQ1drdXduNVRpMFB6YVczOVJqVkgxblB1azZGZmxkLUY0VUQtbTI2cjU5aFo3d2xUTGx3MW82WGczMnk2cTBiSzFXcmJuY0hZSG9NcTN6amZ2VUt0S2NfNUlabllTam1iQlJvMTlSSmNfSGVLT3J5TkRvdHFJN1pvZUtJVDI1SGE3U2NGQnhxeU00TkVMbk5SUHA3TWV3TkNieUJPUnczTm5wLU0?oc=5",
+   "quelle": "TradingKey",
+   "zeit": "2026-12-19T13:53:27Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "iphone"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "Apple Stock Outlook: AAPL Faces CEO Change, iPhone 18 Launch and EU Risks",
+   "wirkung": "Produktnachrichten beeinflussen die Umsatzerwartung.",
+   "sicherheit": 0.3,
+   "methode": "regel",
+   "gefunden": "2026-12-20T02:08:09Z",
    "reaktion": {
     "start": 337.76,
     "1h": null,
@@ -10294,7 +10459,8 @@
    "reaktion": {
     "start": 106.17,
     "1h": null,
-    "seit": 0.0
+    "seit": 0.0,
+    "1d": null
    }
   },
   {
@@ -10327,7 +10493,8 @@
    "reaktion": {
     "start": 106.17,
     "seit": 0.0,
-    "1h": null
+    "1h": null,
+    "1d": null
    }
   },
   {
@@ -14451,6 +14618,35 @@
    "sicherheit": 0.15,
    "methode": "regel",
    "gefunden": "2026-12-20T00:53:26Z",
+   "reaktion": {
+    "start": 141.23,
+    "1h": null,
+    "1d": null,
+    "seit": -0.01
+   }
+  },
+  {
+   "key": "284a0d29efc1cf:NVDA",
+   "ticker": "NVDA",
+   "titel": "BY8V8V | Unlimited Turbo Optionsschein auf SK Hynix ADR von BNP Paribas | DE000BY8V8V8",
+   "titel_original": "BY8V8V | Unlimited Turbo Optionsschein auf SK Hynix ADR von BNP Paribas | DE000BY8V8V8",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1kVlhwR3hBZE00QTRuaGFhaTNUOGhfVjl3M2g0eGFhX3NuMzNnZloyQk9QZjZhMkRWWjg0RVBwWFlxMFdfOXlZVi16dDlQTmFiMU0wanpEOUtyLXZHVHlFcGJaR0xQTlpSUnl3V1RqRQ?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-18T20:58:32Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "sk-hynix"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "BY8V8V | Unlimited Turbo Optionsschein auf SK Hynix ADR von BNP Paribas | DE000BY8V8V8",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-20T02:08:09Z",
    "reaktion": {
     "start": 141.23,
     "1h": null,
