@@ -1,6 +1,31 @@
 {
- "stand": "2026-12-20T20:43:57Z",
+ "stand": "2026-12-20T20:59:10Z",
  "meldungen": [
+  {
+   "key": "664894b6b1ca95:NVDA",
+   "ticker": "NVDA",
+   "titel": "Nvidia Aktie: Anthropic verhandelt über 17 Mrd!",
+   "titel_original": "Nvidia Aktie: Anthropic verhandelt über 17 Mrd!",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcmRLTFBaeHZiM3ZpU2E5MktjQVF4Q3hEXzJEVmpKWFgtMnRsUWh3MlR2bWZYOGF2S3dRT1poZWZTVXA4VzY0dmpDa0xLVG9NdVNSaEt0N2QwR1pVZzJ3Nld2OHJmR0lYUER1cWdCMWFsUy0wNGdDcWN5QjU3dkJ4cVVvUWh0elZGd0phYUFkVWdTdzNSVzlONTU4eExDT1E?oc=5",
+   "quelle": "Börse Express",
+   "zeit": "2026-12-20T20:46:06Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Nvidia Aktie: Anthropic verhandelt über 17 Mrd!",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-20T20:56:48Z",
+   "reaktion": {
+    "start": 141.22,
+    "seit": 0.0
+   }
+  },
   {
    "key": "cb3e90150c6a62:NVDA",
    "ticker": "NVDA",
@@ -134,7 +159,8 @@
    "gefunden": "2026-12-20T20:08:55Z",
    "reaktion": {
     "start": 106.17,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -159,7 +185,8 @@
    "gefunden": "2026-12-20T20:08:55Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -15605,7 +15632,8 @@
    "reaktion": {
     "start": 106.17,
     "seit": 0.0,
-    "1h": null
+    "1h": null,
+    "1d": null
    }
   },
   {
@@ -15639,7 +15667,8 @@
    "reaktion": {
     "start": 36.72,
     "1h": null,
-    "seit": 0.0
+    "seit": 0.0,
+    "1d": null
    }
   },
   {
@@ -15673,7 +15702,8 @@
    "reaktion": {
     "start": 10.42,
     "1h": null,
-    "seit": 0.0
+    "seit": 0.0,
+    "1d": null
    }
   },
   {
@@ -15707,7 +15737,8 @@
    "reaktion": {
     "start": 13.21,
     "1h": null,
-    "seit": 0.0
+    "seit": 0.0,
+    "1d": null
    }
   },
   {
@@ -27203,6 +27234,35 @@
     "seit": 0.0,
     "1h": null,
     "1d": null
+   }
+  },
+  {
+   "key": "5f6c0219d58181:QBTS",
+   "ticker": "QBTS",
+   "titel": "D-Wave Quantum (QBTS) Jumps 11.8%, GF Score 56/100",
+   "titel_original": "D-Wave Quantum (QBTS) Jumps 11.8%, GF Score 56/100",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUnBLUktneHdpMDgzd1hmSWxWajNjbm9mRDBWblZibWFOZkZYVnhQMVBQN3FEc3N1bkYwbUZZYjZEbDcwa3NSN0E5V085aHotZHphRjh3VFdQQWpZa3Y3Tll2dFE2cG9KRjIxLUxSb05hUjR6M29OT2xLNzVMNnNjVWROTjNxZThaWkE?oc=5",
+   "quelle": "GuruFocus",
+   "zeit": "2026-12-19T00:55:17Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "quanten-thema"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Kurs",
+   "zusammenfassung": "D-Wave Quantum (QBTS) Jumps 11.8%, GF Score 56/100",
+   "wirkung": "Bericht über eine Kursbewegung, eher Folge als Ursache.",
+   "sicherheit": 0.3,
+   "methode": "regel",
+   "gefunden": "2026-12-20T20:56:48Z",
+   "reaktion": {
+    "start": 10.42,
+    "1h": null,
+    "1d": null,
+    "seit": 0.0
    }
   },
   {
