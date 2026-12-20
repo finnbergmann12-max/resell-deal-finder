@@ -1,6 +1,33 @@
 {
- "stand": "2026-12-20T03:41:09Z",
+ "stand": "2026-12-20T03:55:43Z",
  "meldungen": [
+  {
+   "key": "a511d6a780434c:NVDA",
+   "ticker": "NVDA",
+   "titel": "Nvidia Aktie: Reuters meldet China-Lieferstopp!",
+   "titel_original": "Nvidia Aktie: Reuters meldet China-Lieferstopp!",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZW1QMEczZFlac2dvdUMySnBabzNfOEQtdjNUcFRuN3RXOGtLanVoblFoNkk5RHdYWWdiUkg0am9hMEdKdHpmYWRRdVJyMk9UVkFYZHBGTkhOWlFOUnhQakljVDdUb0hZbzJoQlZ4R1lqWnFsamYtaVRsaWRXQ1g5dExOMWpON1VMYUd6MUJKZ0FYUHFqWEdRMjVOM2pfdw?oc=5",
+   "quelle": "Börse Express",
+   "zeit": "2026-12-20T03:43:07Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "china"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Nvidia Aktie: Reuters meldet China-Lieferstopp!",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-20T03:53:22Z",
+   "reaktion": {
+    "start": 141.22,
+    "seit": 0.0
+   }
+  },
   {
    "key": "cb08e7d77b41d6:NVDA",
    "ticker": "NVDA",
@@ -244,7 +271,8 @@
    "gefunden": "2026-12-20T03:38:48Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -272,7 +300,8 @@
    "gefunden": "2026-12-20T03:38:48Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -11034,7 +11063,8 @@
    "reaktion": {
     "start": 141.22,
     "seit": 0.0,
-    "1h": null
+    "1h": null,
+    "1d": null
    }
   },
   {
@@ -15830,6 +15860,35 @@
    "sicherheit": 0.15,
    "methode": "regel",
    "gefunden": "2026-12-20T00:53:26Z",
+   "reaktion": {
+    "start": 141.23,
+    "1h": null,
+    "1d": null,
+    "seit": -0.01
+   }
+  },
+  {
+   "key": "437fc4c6d74845:NVDA",
+   "ticker": "NVDA",
+   "titel": "BY8YQA | Unlimited Turbo Optionsschein auf SK Hynix ADR von BNP Paribas | DE000BY8YQA7",
+   "titel_original": "BY8YQA | Unlimited Turbo Optionsschein auf SK Hynix ADR von BNP Paribas | DE000BY8YQA7",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5hc3FNSzNxTjVpTXRoeVdwaWkyZXNmeUFCaFpYQXB0VXlZSHBwMFhEU3VzeVJEbTA3V0drRkQ5bWM1RGx0SFhtZW1TclRRZk1OcW1zTGFkeU1Tall2TkxXaV81alpRVTJXdXl1MEVOWQ?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-18T20:58:45Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "sk-hynix"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "BY8YQA | Unlimited Turbo Optionsschein auf SK Hynix ADR von BNP Paribas | DE000BY8YQA7",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-20T03:53:22Z",
    "reaktion": {
     "start": 141.23,
     "1h": null,
