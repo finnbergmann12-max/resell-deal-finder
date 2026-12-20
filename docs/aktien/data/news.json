@@ -1,6 +1,33 @@
 {
- "stand": "2026-12-20T20:59:10Z",
+ "stand": "2026-12-20T21:14:20Z",
  "meldungen": [
+  {
+   "key": "dee38946146ab7:NVDA",
+   "ticker": "NVDA",
+   "titel": "SK Hynix Aktie: Chinesische Kunden feilschen um Mengen",
+   "titel_original": "SK Hynix Aktie: Chinesische Kunden feilschen um Mengen",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVzZQVEJGOUlsWUYxbkxUYURzMGFDeEppOUY1dnk3UnJaaGlKbEExNXpaVVlnclcxY1k4QUllM3lnVmNVVkQycHJoaktoTS1vdUZHTUJSamZ0emNyNTdBT3lYdnRmTkp0eDdBeTN5WUNWR3kxUTVBSEV2SzR0N09nWkhJUktyeGo5TTBGbE1CY3c?oc=5",
+   "quelle": "Finanztrends",
+   "zeit": "2026-12-20T20:56:45Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "sk-hynix"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "SK Hynix Aktie: Chinesische Kunden feilschen um Mengen",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-20T21:11:57Z",
+   "reaktion": {
+    "start": 141.22,
+    "seit": 0.0
+   }
+  },
   {
    "key": "664894b6b1ca95:NVDA",
    "ticker": "NVDA",
@@ -131,7 +158,8 @@
    "gefunden": "2026-12-20T20:08:55Z",
    "reaktion": {
     "start": 106.17,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -8614,6 +8642,62 @@
    }
   },
   {
+   "key": "ab011bb620fc90:NVDA",
+   "ticker": "NVDA",
+   "titel": "Fünf wichtige KI-Einstufungen: Anthropic wird Top-Pick, Microsoft bietet Einstiegschance",
+   "titel_original": "Fünf wichtige KI-Einstufungen: Anthropic wird Top-Pick, Microsoft bietet Einstiegschance",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPcGRoRHBXUXhuU2FYdUxnSHgzTzQxN2huUGFmeDZHbDR1NzFaSDZTVVRYYUotZXppY0lsQlFBaXFNOG5qR0tUTy1ZZFo4TUw4MGhCeENDR2pZeGxYWE5XRDVIendGNDRtVEFXeEZUdDhJTGM4V2VqTkd6Z2Q4cmx6SWVOZ2VvR2ZrRVdwdzQzYU0zNEN4MnAzQzJXX1NneVhQN0JPVnhzbnMyVXozN2FfZDR2aDJCbWgyNU5BWUtJanRBS3l1bTA0dklDeFRPX1RtMVJmYkRjWms3NHRwV25qSS1CMHM3cDAtYW1FWjdyOVVVUQ?oc=5",
+   "quelle": "Investing.com Deutsch",
+   "zeit": "2026-12-20T09:00:00Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Fünf wichtige KI-Einstufungen: Anthropic wird Top-Pick, Microsoft bietet Einstiegschance",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-20T21:11:57Z",
+   "reaktion": {
+    "start": 141.22,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "ab011bb620fc90:NBIS",
+   "ticker": "NBIS",
+   "titel": "Fünf wichtige KI-Einstufungen: Anthropic wird Top-Pick, Microsoft bietet Einstiegschance",
+   "titel_original": "Fünf wichtige KI-Einstufungen: Anthropic wird Top-Pick, Microsoft bietet Einstiegschance",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPcGRoRHBXUXhuU2FYdUxnSHgzTzQxN2huUGFmeDZHbDR1NzFaSDZTVVRYYUotZXppY0lsQlFBaXFNOG5qR0tUTy1ZZFo4TUw4MGhCeENDR2pZeGxYWE5XRDVIendGNDRtVEFXeEZUdDhJTGM4V2VqTkd6Z2Q4cmx6SWVOZ2VvR2ZrRVdwdzQzYU0zNEN4MnAzQzJXX1NneVhQN0JPVnhzbnMyVXozN2FfZDR2aDJCbWgyNU5BWUtJanRBS3l1bTA0dklDeFRPX1RtMVJmYkRjWms3NHRwV25qSS1CMHM3cDAtYW1FWjdyOVVVUQ?oc=5",
+   "quelle": "Investing.com Deutsch",
+   "zeit": "2026-12-20T09:00:00Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Fünf wichtige KI-Einstufungen: Anthropic wird Top-Pick, Microsoft bietet Einstiegschance",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-20T21:11:58Z",
+   "reaktion": {
+    "start": 106.17,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
    "key": "63ac3c9da8dcbc:NVDA",
    "ticker": "NVDA",
    "titel": "Oracle Is Down 33% in a Year. What Will It Take to Get ORCL Stock Back to $175?",
@@ -14250,6 +14334,34 @@
    }
   },
   {
+   "key": "df907371b6cea5:NBIS",
+   "ticker": "NBIS",
+   "titel": "CoreWeave Aktie: Kurs, Kennzahlen & Nachrichten",
+   "titel_original": "CoreWeave Aktie: Kurs, Kennzahlen & Nachrichten",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB3MmNESzJEQnpUSVMxd0VFZUtjVkdxVy1Rdmh5Z084UEwzbUMtb2hfZXlFUzVmSTlRdUN2b3FRUV9ZeVNPSGpvQnFXd0xvT2s1?oc=5",
+   "quelle": "aktien.news",
+   "zeit": "2026-12-20T00:03:41Z",
+   "via": "coreweave",
+   "via_name": "CoreWeave",
+   "knoten": [
+    "coreweave"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "CoreWeave Aktie: Kurs, Kennzahlen & Nachrichten",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-20T21:11:58Z",
+   "reaktion": {
+    "start": 106.17,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
    "key": "6c503ba0924262:NBIS",
    "ticker": "NBIS",
    "titel": "Im Fokus: CoreWeave (CRWV) gewinnt 36 % durch eine große Entwicklung",
@@ -14335,6 +14447,32 @@
    "gefunden": "2026-12-20T09:24:16Z",
    "reaktion": {
     "start": 106.17,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "edcaae8629dac5:IONQ",
+   "ticker": "IONQ",
+   "titel": "IonQ, Inc. (IONQ) latest stock news and headlines",
+   "titel_original": "IonQ, Inc. (IONQ) latest stock news and headlines",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9mVmxpTDV3bkdHeTRjc2hWalI5SHFfZHhrS3lxQUIwZ1BabE45cHV1UzhjOFJ3UXpQZnhiclk1bC1VUVdYaFhZSlkydmQ0YUhNTVQyS3FtN3I?oc=5",
+   "quelle": "Yahoo Finance UK",
+   "zeit": "2026-12-19T23:58:34Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IonQ, Inc. (IONQ) latest stock news and headlines",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-20T21:11:58Z",
+   "reaktion": {
+    "start": 36.72,
     "1h": null,
     "seit": 0.0
    }
@@ -15412,7 +15550,8 @@
    "reaktion": {
     "start": 106.17,
     "1h": null,
-    "seit": 0.0
+    "seit": 0.0,
+    "1d": null
    }
   },
   {
@@ -15445,7 +15584,8 @@
    "reaktion": {
     "start": 141.22,
     "seit": 0.0,
-    "1h": null
+    "1h": null,
+    "1d": null
    }
   },
   {
@@ -15473,7 +15613,8 @@
    "reaktion": {
     "start": 36.72,
     "1h": null,
-    "seit": 0.0
+    "seit": 0.0,
+    "1d": null
    }
   },
   {
@@ -15501,7 +15642,8 @@
    "reaktion": {
     "start": 10.42,
     "1h": null,
-    "seit": 0.0
+    "seit": 0.0,
+    "1d": null
    }
   },
   {
@@ -15529,7 +15671,8 @@
    "reaktion": {
     "start": 13.21,
     "1h": null,
-    "seit": 0.0
+    "seit": 0.0,
+    "1d": null
    }
   },
   {
@@ -15564,7 +15707,8 @@
    "reaktion": {
     "start": 337.76,
     "seit": 0.0,
-    "1h": null
+    "1h": null,
+    "1d": null
    }
   },
   {
@@ -15597,7 +15741,8 @@
    "reaktion": {
     "start": 141.22,
     "seit": 0.0,
-    "1h": null
+    "1h": null,
+    "1d": null
    }
   },
   {
@@ -30533,6 +30678,64 @@
    }
   },
   {
+   "key": "cc40810fe11c22:NVDA",
+   "ticker": "NVDA",
+   "titel": "MICROSOFT AKTIE Chart | Chartanalyse | Indikatoren | 870747",
+   "titel_original": "MICROSOFT AKTIE Chart | Chartanalyse | Indikatoren | 870747",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8zb0VtSHl3TzhBM3AwbXVZVE01QnVhbnFBV3dkaTFZd3RQX2VTM1R0Tk5lRm5Ccm1DRGNsQXlUVUJ6SDVNOXJaNDZNbC1EQXB1aFE?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-18T21:57:41Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "MICROSOFT AKTIE Chart | Chartanalyse | Indikatoren | 870747",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-20T21:11:57Z",
+   "reaktion": {
+    "start": 141.22,
+    "1h": null,
+    "1d": null,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "cc40810fe11c22:NBIS",
+   "ticker": "NBIS",
+   "titel": "MICROSOFT AKTIE Chart | Chartanalyse | Indikatoren | 870747",
+   "titel_original": "MICROSOFT AKTIE Chart | Chartanalyse | Indikatoren | 870747",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8zb0VtSHl3TzhBM3AwbXVZVE01QnVhbnFBV3dkaTFZd3RQX2VTM1R0Tk5lRm5Ccm1DRGNsQXlUVUJ6SDVNOXJaNDZNbC1EQXB1aFE?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-18T21:57:41Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "MICROSOFT AKTIE Chart | Chartanalyse | Indikatoren | 870747",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-20T21:11:58Z",
+   "reaktion": {
+    "start": 106.17,
+    "1h": null,
+    "1d": null,
+    "seit": 0.0
+   }
+  },
+  {
    "key": "af32fdfc457655:NVDA",
    "ticker": "NVDA",
    "titel": "KI-Hackerangriffe: Microsoft reagiert auf Warnung von Geheimdiensten",
@@ -30667,6 +30870,33 @@
    "sicherheit": 0.15,
    "methode": "regel",
    "gefunden": "2026-12-20T18:10:48Z",
+   "reaktion": {
+    "start": 337.76,
+    "1h": null,
+    "1d": null,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "376e3207487e3e:AAPL",
+   "ticker": "AAPL",
+   "titel": "APPLE AKTIE | Kursziele | Analystenschätzungen | 865985",
+   "titel_original": "APPLE AKTIE | Kursziele | Analystenschätzungen | 865985",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE56SHVaUVJkM0ZXWUNqN2ltOUFrZDJsRHFNT2diOWYyRmtPeVhPTkluS05wYXNYSk9YNWpuMDNLSmZoYlVHNUVpMVNMLWM1R2k5SEE?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-18T21:55:32Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "APPLE AKTIE | Kursziele | Analystenschätzungen | 865985",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-20T21:11:57Z",
    "reaktion": {
     "start": 337.76,
     "1h": null,
@@ -30957,6 +31187,35 @@
    "sicherheit": 0.15,
    "methode": "regel",
    "gefunden": "2026-12-20T16:14:09Z",
+   "reaktion": {
+    "start": 141.22,
+    "1h": null,
+    "1d": null,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "b078547bf354d6:NVDA",
+   "ticker": "NVDA",
+   "titel": "SK HYNIX AKTIE Dividende | Hauptversammlung | Dividendenrendite | A1JWRE",
+   "titel_original": "SK HYNIX AKTIE Dividende | Hauptversammlung | Dividendenrendite | A1JWRE",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1FajZ0QkhHbHZ2bXRmVVVkSlBCVWhrZ2Y4V21mRlpCYXh3d055czF4Q0ppUDlyN2RLQU5oenY4dWVLRHJ2SXBhcTExaHlJWnJlRVNfVmtn?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-18T21:54:10Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "sk-hynix"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "SK HYNIX AKTIE Dividende | Hauptversammlung | Dividendenrendite | A1JWRE",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-20T21:11:57Z",
    "reaktion": {
     "start": 141.22,
     "1h": null,
@@ -31577,6 +31836,93 @@
    "sicherheit": 0.15,
    "methode": "regel",
    "gefunden": "2026-12-20T15:55:24Z",
+   "reaktion": {
+    "start": 13.21,
+    "1h": null,
+    "1d": null,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "57505590e5f0b9:IONQ",
+   "ticker": "IONQ",
+   "titel": "IBM AKTIE Unternehmensprofil | Aktionärsstruktur | 851399",
+   "titel_original": "IBM AKTIE Unternehmensprofil | Aktionärsstruktur | 851399",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE83TFdBVl9ackxlQ1BrVkNITEZCYkxUUE9WaHYtWWVRdEZ0STdqQk9Bdlp3U3lhMzlCLWcxLVNsMGw1V2VYRUVPSzlHNVBvSjk2cmpGSUxvWW45MDA?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-18T21:49:40Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM AKTIE Unternehmensprofil | Aktionärsstruktur | 851399",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-20T21:11:58Z",
+   "reaktion": {
+    "start": 36.72,
+    "1h": null,
+    "1d": null,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "57505590e5f0b9:QBTS",
+   "ticker": "QBTS",
+   "titel": "IBM AKTIE Unternehmensprofil | Aktionärsstruktur | 851399",
+   "titel_original": "IBM AKTIE Unternehmensprofil | Aktionärsstruktur | 851399",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE83TFdBVl9ackxlQ1BrVkNITEZCYkxUUE9WaHYtWWVRdEZ0STdqQk9Bdlp3U3lhMzlCLWcxLVNsMGw1V2VYRUVPSzlHNVBvSjk2cmpGSUxvWW45MDA?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-18T21:49:40Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM AKTIE Unternehmensprofil | Aktionärsstruktur | 851399",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-20T21:11:58Z",
+   "reaktion": {
+    "start": 10.42,
+    "1h": null,
+    "1d": null,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "57505590e5f0b9:RGTI",
+   "ticker": "RGTI",
+   "titel": "IBM AKTIE Unternehmensprofil | Aktionärsstruktur | 851399",
+   "titel_original": "IBM AKTIE Unternehmensprofil | Aktionärsstruktur | 851399",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE83TFdBVl9ackxlQ1BrVkNITEZCYkxUUE9WaHYtWWVRdEZ0STdqQk9Bdlp3U3lhMzlCLWcxLVNsMGw1V2VYRUVPSzlHNVBvSjk2cmpGSUxvWW45MDA?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-18T21:49:40Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM AKTIE Unternehmensprofil | Aktionärsstruktur | 851399",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-20T21:11:58Z",
    "reaktion": {
     "start": 13.21,
     "1h": null,
