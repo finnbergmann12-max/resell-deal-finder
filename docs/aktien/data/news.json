@@ -1,6 +1,71 @@
 {
- "stand": "2026-12-19T23:55:15Z",
+ "stand": "2026-12-20T00:10:16Z",
  "meldungen": [
+  {
+   "key": "83c0e8ef625318:NVDA",
+   "ticker": "NVDA",
+   "titel": "Microsoft beschleunigt Umstellung auf post-Quanten-Verschlüsselung auf 2027 nach NSA-Warnung",
+   "titel_original": "Microsoft accelerates post-quantum encryption timeline to 2027 after NSA warning",
+   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNRDBxcW5aeExjanpxSGkzVzRGVnROQWZCN2NlSTNTNWt6SkZyYXRFSU9hblU2eEwwZDNhVXdJemlEYXpqWS1CNWNwZ0xoa21sRlNkdmlVRVlwbkFDOHZYQ29NWUhGeWJzZExxZmMzTXc1TmxjRDNHR0tXeUdGYlJ4eDdIQktGd3RDZHhXYVZEamlJcmZpSUZKdUlwWE9wOXhESVBxYnpheGRkR2piOEgybkJLUGY3UGJ6RmRwR19rN0N0N0h0Wnpnd2V3TGtyX1RQTUY2cjhsczJLbnlFUUI3Y1RwWFRrTUhfUU1kSmRvZmVEZ3FVRU5ZQ3h6Y1FKelBRSURRWdIBzgFBVV95cUxPMUlJdVJUdVA3UWhxbDRCcXRHWXFtSnF5LUdXd056YS1FRWtRdGtYaU5zblhKNUNmYzNENmNiSkgyUll1YWJmaEZscFJsamc0bndBNTl4TURfelRmRjNTUU1ySEtUMEdEWUhJV1hHdEhfQnVCYTZFaFFLZFk4b0l5UFBESWdWQjBKYjdEWkhsNUFHa0lpZXRhQ3ZpeENGeTVjcHVJa2JtMXpYTEZUeExjVml0TVFQVDZLRS1OT3lLWEwzRE4tTS0xUF9VZzdtdw?oc=5",
+   "quelle": "TechGig",
+   "zeit": "2026-12-20T00:04:20Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft",
+    "nvidia-datacenter"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "langfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "Microsoft will seine Verschlüsselung früher auf quantensichere Verfahren umstellen, nachdem die NSA vor Risiken durch Quantencomputer gewarnt hat. Die Meldung ist knapp und enthält keine Angaben zu Nvidia.",
+   "wirkung": "Für Nvidia hat die Meldung kaum direkten Einfluss, da es um Sicherheitssoftware von Microsoft geht und nicht um Rechenzentrum-GPUs. Mittelbar könnten Sicherheitsinvestitionen bei Großkunden die Ausgaben für Infrastruktur leicht verschieben, was aber rein spekulativ ist.",
+   "sicherheit": 0.5,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-20T00:07:47Z",
+   "reaktion": {
+    "start": 141.22,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "98abab02c86f44:NVDA",
+   "ticker": "NVDA",
+   "titel": "Samsung und SK Hynix verschärfen NAND-Wettlauf, da der Fokus von Zellstapelung auf mehr Datenspeicherung wechselt",
+   "titel_original": "Samsung, SK hynix step up NAND race as focus shifts from stacking cells to storing more data",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5YZ09LYkpXaVk2Yy1Ecm85dTFzbkRwdDBrUDVqTFhVSDJnaWc3Tlh5dkNRd01IOUkwS0F0c0VrRGxPVnlSVzVjVlc0SWpQRUQxbXJrOUVWdEsySHJrY2lfTi1fZEdOYjM4WThSYnpqbjY?oc=5",
+   "quelle": "머니투데이",
+   "zeit": "2026-12-19T23:50:00Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "nvidia-datacenter",
+    "samsung",
+    "sk-hynix"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "Samsung und SK Hynix konkurrieren im NAND-Flash-Bereich stärker um höhere Speicherdichte statt nur um mehr Lagen. Der Artikel behandelt vor allem NAND-Flash für Speicherlösungen, nicht den HBM-Speicher für KI-GPUs.",
+   "wirkung": "SK Hynix ist für Nvidia vor allem als HBM-Lieferant wichtig, sodass der NAND-Wettlauf den Kurs von Nvidia nur indirekt berührt. Ein intensiverer Wettbewerb kann Preise und Verfügbarkeit bei Speicher beeinflussen, doch der Effekt auf HBM und damit auf Nvidia ist unsicher und eher gering.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    0.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-20T00:07:47Z",
+   "reaktion": {
+    "start": 141.22,
+    "seit": 0.0
+   }
+  },
   {
    "key": "57c4ff5b6fb92f:NVDA",
    "ticker": "NVDA",
@@ -128,7 +193,8 @@
    "gefunden": "2026-12-19T23:52:48Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -10633,7 +10699,8 @@
    "reaktion": {
     "start": 106.17,
     "1h": null,
-    "seit": 0.0
+    "seit": 0.0,
+    "1d": null
    }
   },
   {
@@ -10666,7 +10733,8 @@
    "reaktion": {
     "start": 13.21,
     "seit": 0.0,
-    "1h": null
+    "1h": null,
+    "1d": null
    }
   },
   {
@@ -10698,7 +10766,8 @@
    "reaktion": {
     "start": 141.22,
     "seit": 0.0,
-    "1h": null
+    "1h": null,
+    "1d": null
    }
   },
   {
@@ -10732,7 +10801,8 @@
    "reaktion": {
     "start": 141.22,
     "seit": 0.0,
-    "1h": null
+    "1h": null,
+    "1d": null
    }
   },
   {
@@ -13412,6 +13482,42 @@
     "1h": null,
     "seit": 0.0,
     "1d": null
+   }
+  },
+  {
+   "key": "148be328143da4:NBIS",
+   "ticker": "NBIS",
+   "titel": "NYT: Schuldenprobleme bei CoreWeave könnten auf die KI-Branche und Wall Street übergreifen",
+   "titel_original": "NYT: CoreWeave debt woes threaten to ripple through the AI industry and Wall Street",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdHVQTUF2S0t0bFZSRDJQUmwzX1JfQ252SFphdk9TQm5udzlPOXhZU19GSzNZTGtLbHE3UGRzRnZBSFBkMTYtQ1k5TVQzRjFKTUpuTFRtUjdCS3dsRU1MQVk1TndvX3NSeFQ2Unp5ajE0VWlTVnNEaGpXb1FOQ1Y2MmxYZEpNcVBYX0hGWmU0bTI4cjhfSW5EbFNuZEhkYURVUFdsRFZhYmZZdXhNOGdwaDdQblQ?oc=5",
+   "quelle": "Oninvest",
+   "zeit": "2026-12-18T21:05:29Z",
+   "via": "coreweave",
+   "via_name": "CoreWeave",
+   "knoten": [
+    "coreweave",
+    "finanzierung",
+    "ki-boom",
+    "nebius-cloud"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Finanzierung",
+   "zusammenfassung": "Die New York Times berichtet über Schuldenprobleme beim KI-Cloud-Konkurrenten CoreWeave mit möglichen Folgen für die gesamte Branche. Der Artikel warnt vor Ansteckungseffekten an den Finanzmärkten.",
+   "wirkung": "Nebius ist mit CoreWeave direkter Konkurrent und ähnlich von Fremdfinanzierung abhängig. Schwierigkeiten dort können die Finanzierungskosten der ganzen Branche erhöhen und die Stimmung gegenüber KI-Cloud-Anbietern belasten. Das Ausmaß ist unsicher.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -6.0,
+    -1.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-20T00:07:54Z",
+   "reaktion": {
+    "start": 106.17,
+    "1h": null,
+    "1d": null,
+    "seit": 0.0
    }
   },
   {
@@ -23073,6 +23179,41 @@
    }
   },
   {
+   "key": "e3042facb2c0d0:NBIS",
+   "ticker": "NBIS",
+   "titel": "CoreWeave mit Finanzierungsrisiken trotz starker KI-Nachfrage",
+   "titel_original": "CoreWeave Faces Funding Risks Despite Strong AI Demand",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBpYUNDSEVfbXJ4SnZUMnotXzVRak5iZnRBMWFmUzZBRno2TUNiQTB1UzB5NFNCSnJva1JZOTJmRUNnVWF5WEJiNWdBbGE0N2l4YlF0d2hQWldJY19UUFdudXNKMmg?oc=5",
+   "quelle": "Demokratis.co.id",
+   "zeit": "2026-12-18T15:31:22Z",
+   "via": "coreweave",
+   "via_name": "CoreWeave",
+   "knoten": [
+    "coreweave",
+    "finanzierung",
+    "nebius-cloud"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Finanzierung",
+   "zusammenfassung": "Ein Bericht sieht bei CoreWeave trotz hoher Nachfrage nach KI-Rechenleistung Risiken bei der Finanzierung. Es handelt sich um eine Wiederholung des Themas der NYT-Meldung.",
+   "wirkung": "Der Bericht verstärkt die Sorge um Finanzierungsbedingungen im Sektor, enthält aber wenig neue Information. Die Nachfrage nach GPU-Kapazität bleibt als positiver Faktor bestehen.",
+   "sicherheit": 0.6,
+   "erwartung": [
+    -3.0,
+    0.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-20T00:07:54Z",
+   "reaktion": {
+    "start": 104.05,
+    "1h": 1.66,
+    "1d": null,
+    "seit": 2.04
+   }
+  },
+  {
    "key": "9f2cd83c50da88:QBTS",
    "ticker": "QBTS",
    "titel": "IBM Aktienanalyse: Wie viel Softwarewachstum ist gekauft?",
@@ -28378,6 +28519,41 @@
     "seit": 3.74,
     "1h": 1.9,
     "1d": null
+   }
+  },
+  {
+   "key": "448f2323c51d62:NBIS",
+   "ticker": "NBIS",
+   "titel": "Nebius Group (NBIS) erhält Genehmigung für 50-MW-Rechenzentrum in Spartanburg",
+   "titel_original": "Nebius Group (NBIS) Cleared To Build 50 MW Spartanburg Data Center",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRmNYZjBVa1FVT1BCdVF3MnJxUy1TTkZRTzhIc2pvUERzUjNnZi1tY3MyOU1pdUR4ZFpNVnJYVEk4Y1BkSlRGQmtsdHpLSzhVMTZPczF1Slk2TjNKRzdHcTkxbnJQNF83bFpwRkZfUEJWYmZNRGxvRjZUVEc1Q2xiMzlQdzFhLVhPSjJYMFBfSjNvVUN2T3dSWGlkNTlHQjFBZVJNSnppZkFSX05yeGVpM2NyLTJEbWppWWRvNGpPSmw1UVNFRThWYTdDMNIB0AFBVV95cUxOY25ydjdLcmxTaW0weFJ6RVRCeW9jMy0zV0p1UE1xYkxMY0NyekJHekxKb3p2ZFBlSmY1LUJ6UHZmVk1SYjBMRnRfSG80ZXNVQm1uZVVOY20zX0c2RXozSy1qMW1kclRNNU9NV2V0Nko1MUlKWFRxenhhd1M2QmZ1SDZ6UEx4WkwtemZlSERrMHJvZFVPcVdRYU91d0V3emRlOUcxczhDdWcyeFBPQ2xRWUdtWkZNVl8wZGZrdmFhazNqZ3ZKcHlLRHFnazU4dzZB?oc=5",
+   "quelle": "Simply Wall St",
+   "zeit": "2026-12-18T12:14:26Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "ki-boom",
+    "nebius-cloud",
+    "rz-ausbau"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "mittelfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "Nebius darf ein Rechenzentrum mit 50 Megawatt Leistung in Spartanburg bauen. Die Genehmigung ist ein Schritt beim Ausbau der eigenen Kapazität.",
+   "wirkung": "Die Genehmigung stützt den Ausbau der Rechenzentrumskapazität, der für das KI-Cloud-Geschäft zentral ist. Ob und wann daraus zusätzliche Umsätze entstehen, hängt von Bau, Finanzierung und GPU-Lieferung ab.",
+   "sicherheit": 0.7,
+   "erwartung": [
+    0.0,
+    2.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-20T00:07:54Z",
+   "reaktion": {
+    "start": 102.3,
+    "1h": 3.84,
+    "1d": null,
+    "seit": 3.78
    }
   },
   {
