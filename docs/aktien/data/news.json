@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-20T00:10:16Z",
+ "stand": "2026-12-20T00:25:14Z",
  "meldungen": [
   {
    "key": "83c0e8ef625318:NVDA",
@@ -30,6 +30,39 @@
    "gefunden": "2026-12-20T00:07:47Z",
    "reaktion": {
     "start": 141.22,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "6c503ba0924262:NBIS",
+   "ticker": "NBIS",
+   "titel": "Im Fokus: CoreWeave (CRWV) gewinnt 36 % durch eine große Entwicklung",
+   "titel_original": "In Spotlight: CoreWeave (CRWV) Gets 36% Boost From This Major Development",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWE14YWs2UkdxbGd4M2pxVWo1TmhXQ2ljOTNlRTBCUVkzOFJwZjl5WjQ0NVhtTGNlejhyTTNOY3Z5ZFZFZ0tYT2VlV3F6SnNfYll3UlJObW93UEYxaW01RFZxSE9uQ3Z2V1Uzdm03SHF0S1JIenJRTFU3VWJlMDFUUXV6Q3dLbUFiTUZ1S216blZtZU1jTFhUWms4V0g?oc=5",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-20T00:01:00Z",
+   "via": "coreweave",
+   "via_name": "CoreWeave",
+   "knoten": [
+    "coreweave",
+    "ki-boom",
+    "nebius-cloud"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Konkurrenz",
+   "zusammenfassung": "Die Aktie des KI-Cloud-Konkurrenten CoreWeave ist laut Meldung deutlich gestiegen, ausgelöst durch eine nicht näher beschriebene große Entwicklung. Der Artikel selbst enthält kaum Details.",
+   "wirkung": "Ein starker Kursanstieg bei CoreWeave kann auf eine wieder gestiegene Nachfrage nach GPU-Cloud-Kapazität hindeuten, was auch Nebius als Wettbewerber stützen könnte. Gleichzeitig kann es Kapital aus dem Sektor abziehen oder Vergleiche verschärfen. Ohne Kenntnis des Auslösers ist die Übertragbarkeit unsicher.",
+   "sicherheit": 0.3,
+   "erwartung": [
+    0.0,
+    2.0
+   ],
+   "methode": "ki",
+   "gefunden": "2026-12-20T00:22:45Z",
+   "reaktion": {
+    "start": 106.17,
     "seit": 0.0
    }
   },
@@ -10633,7 +10666,8 @@
    "reaktion": {
     "start": 141.22,
     "1h": null,
-    "seit": 0.0
+    "seit": 0.0,
+    "1d": null
    }
   },
   {
@@ -10666,7 +10700,8 @@
    "reaktion": {
     "start": 13.21,
     "seit": 0.0,
-    "1h": null
+    "1h": null,
+    "1d": null
    }
   },
   {
