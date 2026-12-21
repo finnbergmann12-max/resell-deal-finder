@@ -1,6 +1,60 @@
 {
- "stand": "2026-12-21T01:14:22Z",
+ "stand": "2026-12-21T01:29:37Z",
  "meldungen": [
+  {
+   "key": "1179cda36978ae:NVDA",
+   "ticker": "NVDA",
+   "titel": "H-F mandates Microsoft course, but some question its relevancy",
+   "titel_original": "H-F mandates Microsoft course, but some question its relevancy",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaTZWOWpJekZkRG9YRVJUVUVabW1wSkRRdjkxUXZ0NmdwOUowN2R6MGVETlpRR1N1aFAwNlNvV0Q1eGNmSEg2NEpMRjMwMTR6OXBINUdETUdhaDl3N1FhTXJyemM5VnpFZlF6V1NrNFAwZk9PeGhhanpQU1JfU0xSaU84dE5sNzRmZFdHWTN6TGMtSWVVdjk5eHRZRUxkaXZTU05N?oc=5",
+   "quelle": "HF Chronicle",
+   "zeit": "2026-12-21T01:21:10Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "H-F mandates Microsoft course, but some question its relevancy",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-21T01:27:15Z",
+   "reaktion": {
+    "start": 141.22,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "1179cda36978ae:NBIS",
+   "ticker": "NBIS",
+   "titel": "H-F mandates Microsoft course, but some question its relevancy",
+   "titel_original": "H-F mandates Microsoft course, but some question its relevancy",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaTZWOWpJekZkRG9YRVJUVUVabW1wSkRRdjkxUXZ0NmdwOUowN2R6MGVETlpRR1N1aFAwNlNvV0Q1eGNmSEg2NEpMRjMwMTR6OXBINUdETUdhaDl3N1FhTXJyemM5VnpFZlF6V1NrNFAwZk9PeGhhanpQU1JfU0xSaU84dE5sNzRmZFdHWTN6TGMtSWVVdjk5eHRZRUxkaXZTU05N?oc=5",
+   "quelle": "HF Chronicle",
+   "zeit": "2026-12-21T01:21:10Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "H-F mandates Microsoft course, but some question its relevancy",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-21T01:27:16Z",
+   "reaktion": {
+    "start": 106.17,
+    "seit": 0.0
+   }
+  },
   {
    "key": "60bdc5a2d3a048:NVDA",
    "ticker": "NVDA",
@@ -426,7 +480,8 @@
    "gefunden": "2026-12-21T00:26:58Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -453,7 +508,8 @@
    "gefunden": "2026-12-21T00:26:58Z",
    "reaktion": {
     "start": 106.17,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -5318,6 +5374,62 @@
     "start": 10.42,
     "seit": 0.0,
     "1h": null
+   }
+  },
+  {
+   "key": "db9b02ccc9bbf8:AAPL",
+   "ticker": "AAPL",
+   "titel": "TSMC Technology Forum Signals Strong Momentum: N2 and CoWoS Capacity Surge, Glass Substrate Packaging Ignites New Opportunities",
+   "titel_original": "TSMC Technology Forum Signals Strong Momentum: N2 and CoWoS Capacity Surge, Glass Substrate Packaging Ignites New Opportunities",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5vSDZqSDVObkxHdGQ3WHRFU2w0R2lLNThreG1VdHE0OElMSFZxYWxTQXN6OTZoY1QxTm1mSnJPcHNxdDFzTEJ6Z1NsUVFyWFZocEZtYUNYR3hkd1Rrb3hubmNSQzN5LWlBRU1GTjRwY0pvbEFBREE?oc=5",
+   "quelle": "finance.biggo.com",
+   "zeit": "2026-12-20T15:01:58Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "tsmc"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Kurs",
+   "zusammenfassung": "TSMC Technology Forum Signals Strong Momentum: N2 and CoWoS Capacity Surge, Glass Substrate Packaging Ignites New Opportunities",
+   "wirkung": "Bericht über eine Kursbewegung, eher Folge als Ursache.",
+   "sicherheit": 0.3,
+   "methode": "regel",
+   "gefunden": "2026-12-21T01:27:15Z",
+   "reaktion": {
+    "start": 337.76,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "db9b02ccc9bbf8:NVDA",
+   "ticker": "NVDA",
+   "titel": "TSMC Technology Forum Signals Strong Momentum: N2 and CoWoS Capacity Surge, Glass Substrate Packaging Ignites New Opportunities",
+   "titel_original": "TSMC Technology Forum Signals Strong Momentum: N2 and CoWoS Capacity Surge, Glass Substrate Packaging Ignites New Opportunities",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5vSDZqSDVObkxHdGQ3WHRFU2w0R2lLNThreG1VdHE0OElMSFZxYWxTQXN6OTZoY1QxTm1mSnJPcHNxdDFzTEJ6Z1NsUVFyWFZocEZtYUNYR3hkd1Rrb3hubmNSQzN5LWlBRU1GTjRwY0pvbEFBREE?oc=5",
+   "quelle": "finance.biggo.com",
+   "zeit": "2026-12-20T15:01:58Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "tsmc"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Kurs",
+   "zusammenfassung": "TSMC Technology Forum Signals Strong Momentum: N2 and CoWoS Capacity Surge, Glass Substrate Packaging Ignites New Opportunities",
+   "wirkung": "Bericht über eine Kursbewegung, eher Folge als Ursache.",
+   "sicherheit": 0.3,
+   "methode": "regel",
+   "gefunden": "2026-12-21T01:27:15Z",
+   "reaktion": {
+    "start": 141.22,
+    "1h": null,
+    "seit": 0.0
    }
   },
   {
@@ -10824,6 +10936,34 @@
    "gefunden": "2026-12-21T01:12:00Z",
    "reaktion": {
     "start": 106.17,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "e1a759218baf6b:NVDA",
+   "ticker": "NVDA",
+   "titel": "Microsoft Moves Post-Quantum Target From 2029 to 2027",
+   "titel_original": "Microsoft Moves Post-Quantum Target From 2029 to 2027",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQempxRHowai1vR3ZsRXE0aXZpUHRJYnpmZGlyYU1UaEM2YXVXZXdJcmc3a1QyX3YxQ0NweUpqenR2a25ha2FIMHVGWFUzX1QxQW52ZWQ1YUx2Q2RBWWxmdjRoS3lhZl9BSzh3aHBmWXA0Q3JmX1oyR0pTQ3JMaDloQkZnWVdkSjZXRENEb2VUUlNjZw?oc=5",
+   "quelle": "shattered.io",
+   "zeit": "2026-12-20T10:18:18Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Microsoft Moves Post-Quantum Target From 2029 to 2027",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-21T01:27:15Z",
+   "reaktion": {
+    "start": 141.22,
     "1h": null,
     "seit": 0.0
    }
@@ -16679,7 +16819,8 @@
    "reaktion": {
     "start": 337.76,
     "1h": null,
-    "seit": 0.0
+    "seit": 0.0,
+    "1d": null
    }
   },
   {
@@ -16707,7 +16848,8 @@
    "reaktion": {
     "start": 141.22,
     "1h": null,
-    "seit": 0.0
+    "seit": 0.0,
+    "1d": null
    }
   },
   {
@@ -16735,7 +16877,8 @@
    "reaktion": {
     "start": 36.72,
     "1h": null,
-    "seit": 0.0
+    "seit": 0.0,
+    "1d": null
    }
   },
   {
@@ -16763,7 +16906,8 @@
    "reaktion": {
     "start": 10.42,
     "1h": null,
-    "seit": 0.0
+    "seit": 0.0,
+    "1d": null
    }
   },
   {
@@ -16791,7 +16935,8 @@
    "reaktion": {
     "start": 13.21,
     "1h": null,
-    "seit": 0.0
+    "seit": 0.0,
+    "1d": null
    }
   },
   {
@@ -16819,7 +16964,8 @@
    "reaktion": {
     "start": 141.22,
     "1h": null,
-    "seit": 0.0
+    "seit": 0.0,
+    "1d": null
    }
   },
   {
@@ -16847,7 +16993,8 @@
    "reaktion": {
     "start": 36.72,
     "1h": null,
-    "seit": 0.0
+    "seit": 0.0,
+    "1d": null
    }
   },
   {
@@ -16875,7 +17022,8 @@
    "reaktion": {
     "start": 10.42,
     "1h": null,
-    "seit": 0.0
+    "seit": 0.0,
+    "1d": null
    }
   },
   {
@@ -16903,7 +17051,8 @@
    "reaktion": {
     "start": 13.21,
     "1h": null,
-    "seit": 0.0
+    "seit": 0.0,
+    "1d": null
    }
   },
   {
@@ -16929,7 +17078,8 @@
    "reaktion": {
     "start": 141.22,
     "seit": 0.0,
-    "1h": null
+    "1h": null,
+    "1d": null
    }
   },
   {
@@ -16957,7 +17107,8 @@
    "reaktion": {
     "start": 141.22,
     "seit": 0.0,
-    "1h": null
+    "1h": null,
+    "1d": null
    }
   },
   {
@@ -16985,7 +17136,8 @@
    "reaktion": {
     "start": 106.17,
     "seit": 0.0,
-    "1h": null
+    "1h": null,
+    "1d": null
    }
   },
   {
@@ -18403,6 +18555,35 @@
    "gefunden": "2026-12-21T01:12:00Z",
    "reaktion": {
     "start": 337.76,
+    "1h": null,
+    "1d": null,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "8c906d2a71ffe1:NVDA",
+   "ticker": "NVDA",
+   "titel": "Taiwan Stocks Plunge 1,254 Points Intraday Before Reversing Higher; TSMC Reclaims NT$2,000 to Lead Rebound",
+   "titel_original": "Taiwan Stocks Plunge 1,254 Points Intraday Before Reversing Higher; TSMC Reclaims NT$2,000 to Lead Rebound",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE93TTJmOFo1cktWdDlSR0hGNDBJS0dycEhGT1BrSEZOQ2QtV3l3SEdqTUR6YVI3aTdxTmZRLVQwU0ZZTDhlSDFHUUNlYnl4MFA1NTl1eWtFcl9WbTdFMTVtb29iZGY4UEZfWE90MS1BN0YzUTI4ZlE?oc=5",
+   "quelle": "BigGo Finance",
+   "zeit": "2026-12-19T23:13:50Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "tsmc"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Kurs",
+   "zusammenfassung": "Taiwan Stocks Plunge 1,254 Points Intraday Before Reversing Higher; TSMC Reclaims NT$2,000 to Lead Rebound",
+   "wirkung": "Bericht über eine Kursbewegung, eher Folge als Ursache.",
+   "sicherheit": 0.3,
+   "methode": "regel",
+   "gefunden": "2026-12-21T01:27:15Z",
+   "reaktion": {
+    "start": 141.22,
     "1h": null,
     "1d": null,
     "seit": 0.0
