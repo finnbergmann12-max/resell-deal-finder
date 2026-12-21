@@ -1,6 +1,6 @@
 {
- "stand": "2026-12-21T18:18:07Z",
- "faelle": 573,
+ "stand": "2026-12-21T18:33:02Z",
+ "faelle": 574,
  "offen": 44,
  "kurve": [
   {
@@ -12,9 +12,9 @@
   },
   {
    "woche": "2026-W51",
-   "faelle": 570,
+   "faelle": 571,
    "treffer": 0.54,
-   "fehler": 4.25,
+   "fehler": 4.23,
    "fehler_ki": 4.27
   }
  ],
@@ -71,7 +71,7 @@
    "mittel": 2.37,
    "streuung": 4.7,
    "treffer": null,
-   "mittel_3d": 8.77
+   "mittel_3d": 8.76
   },
   {
    "kategorie": "Produkt",
@@ -96,9 +96,9 @@
    "richtung": 0,
    "n": 22,
    "mittel": 1.25,
-   "streuung": 3.08,
+   "streuung": 3.07,
    "treffer": null,
-   "mittel_3d": 4.32
+   "mittel_3d": 4.23
   },
   {
    "kategorie": "Markt",
@@ -116,7 +116,7 @@
    "mittel": 1.93,
    "streuung": 4.05,
    "treffer": 0.78,
-   "mittel_3d": 6.41
+   "mittel_3d": 6.42
   },
   {
    "kategorie": "Konkurrenz",
@@ -215,7 +215,7 @@
    "mittel": 1.48,
    "streuung": 6.34,
    "treffer": 0.36,
-   "mittel_3d": 2.62
+   "mittel_3d": 2.61
   },
   {
    "kategorie": "Lieferkette",
@@ -227,6 +227,15 @@
    "mittel_3d": 1.08
   },
   {
+   "kategorie": "Zahlen",
+   "richtung": 1,
+   "n": 10,
+   "mittel": 0.29,
+   "streuung": 4.2,
+   "treffer": 0.6,
+   "mittel_3d": 1.0
+  },
+  {
    "kategorie": "Kurs",
    "richtung": 1,
    "n": 10,
@@ -234,15 +243,6 @@
    "streuung": 2.89,
    "treffer": 0.7,
    "mittel_3d": -1.65
-  },
-  {
-   "kategorie": "Zahlen",
-   "richtung": 1,
-   "n": 9,
-   "mittel": 0.25,
-   "streuung": 4.46,
-   "treffer": 0.56,
-   "mittel_3d": 1.0
   },
   {
    "kategorie": "Zahlen",
@@ -323,7 +323,7 @@
    "mittel": 1.12,
    "streuung": 3.92,
    "treffer": null,
-   "mittel_3d": 3.9
+   "mittel_3d": 3.91
   },
   {
    "kategorie": "Auftrag",
