@@ -1,6 +1,35 @@
 {
- "stand": "2026-12-21T04:00:01Z",
+ "stand": "2026-12-21T04:15:10Z",
  "meldungen": [
+  {
+   "key": "74154e786284a6:NVDA",
+   "ticker": "NVDA",
+   "titel": "Micron's Stock Mirrors Samsung and SK Hynix Pattern",
+   "titel_original": "Micron's Stock Mirrors Samsung and SK Hynix Pattern",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTXB1XzQtMXNQbFVKQVNZOWs3c1RfT01RVkRpT2hSUElrVXBQZDNYWVJyZ256dXZ3VzMxRHpsRHRpYzVXZkpwLVhuNkNQeWhzOWRvV0lLQlZDdlJlNkV5N0V4OFVvNjFRbHNsSjlybl9Zek9nT2NtYVdac1NwWUVqU3hDOS0xTzhQckNOaE1B?oc=5",
+   "quelle": "조선일보",
+   "zeit": "2026-12-21T04:03:35Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "micron",
+    "samsung",
+    "sk-hynix"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Micron's Stock Mirrors Samsung and SK Hynix Pattern",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-21T04:12:47Z",
+   "reaktion": {
+    "start": 141.22,
+    "seit": 0.0
+   }
+  },
   {
    "key": "b29b9730bdd683:NVDA",
    "ticker": "NVDA",
@@ -52,6 +81,33 @@
    "gefunden": "2026-12-21T03:57:39Z",
    "reaktion": {
     "start": 106.17,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "ec879f3d3959c7:QBTS",
+   "ticker": "QBTS",
+   "titel": "D-Wave Quantum Aktie: Davidson-Kauf soll 2027 im Kasten sein",
+   "titel_original": "D-Wave Quantum Aktie: Davidson-Kauf soll 2027 im Kasten sein",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWWsxaVFEN3pORVBPUTZKQTNwT2IyeXhHd1oxbkhMQWQ1TUNQbFJlUWM1RUZxRjhNaGNFNEp1ZzZGSDUxWkh4TUZuUHBONjlRR1ZEZldUa2xRSHZ5VkpBUTBNX2luRHktOVB4ejV5Y2JHellLQ3VzM21HdEhwT1lwN19vc3o0SWJickRaWjYybmYxeFc1UF9BTXBrQQ?oc=5",
+   "quelle": "Börse Global",
+   "zeit": "2026-12-21T03:55:20Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "quanten-thema"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "D-Wave Quantum Aktie: Davidson-Kauf soll 2027 im Kasten sein",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-21T04:12:48Z",
+   "reaktion": {
+    "start": 10.42,
     "seit": 0.0
    }
   },
@@ -264,7 +320,8 @@
    "gefunden": "2026-12-21T03:23:37Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -291,7 +348,8 @@
    "gefunden": "2026-12-21T03:23:37Z",
    "reaktion": {
     "start": 106.17,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -319,7 +377,8 @@
    "gefunden": "2026-12-21T03:23:37Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -2302,6 +2361,62 @@
    }
   },
   {
+   "key": "71aae3f9eb7c8c:NVDA",
+   "ticker": "NVDA",
+   "titel": "AI can launch cyberattacks in minutes: Microsoft's Satya Nadella warns of a new security crisis",
+   "titel_original": "AI can launch cyberattacks in minutes: Microsoft's Satya Nadella warns of a new security crisis",
+   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQYkQ3OThKRmtscmJ4bE1nV2FSZmVVQ1p2R1JsajJUUWVmcDRLQnlrNUNGTU5pRlN6UXM5WVkxSDF6WjFvZUg4NnVoZklYelVrdEEtZFpuWEZUZ3plaTFOQjJlNXIzRUhNR1V0REdncmtLUHVLSllNU3pGZkJKX3hWbDc3cUNfN0dzVEJSdU00OUg4QzNVV0FvcWVtVC12bTB4YU5CT0pxNnNSVFVNSUV0NE5jT0NtUGtRaGZxbnJ6cnlXc29oY3hlcENCUXJ5WmtBNUJkQjVrY1ZQTmRtc1RNX0VVakEwdDVlSU9NMS1hYXdRWmp0MTFqNHhjZk5OTmp0UDBPNnllcVp0bS1jNEE?oc=5",
+   "quelle": "Business Today",
+   "zeit": "2026-12-21T01:11:00Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "AI can launch cyberattacks in minutes: Microsoft's Satya Nadella warns of a new security crisis",
+   "wirkung": "Produktnachrichten beeinflussen die Umsatzerwartung.",
+   "sicherheit": 0.3,
+   "methode": "regel",
+   "gefunden": "2026-12-21T04:12:47Z",
+   "reaktion": {
+    "start": 141.22,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "71aae3f9eb7c8c:NBIS",
+   "ticker": "NBIS",
+   "titel": "AI can launch cyberattacks in minutes: Microsoft's Satya Nadella warns of a new security crisis",
+   "titel_original": "AI can launch cyberattacks in minutes: Microsoft's Satya Nadella warns of a new security crisis",
+   "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQYkQ3OThKRmtscmJ4bE1nV2FSZmVVQ1p2R1JsajJUUWVmcDRLQnlrNUNGTU5pRlN6UXM5WVkxSDF6WjFvZUg4NnVoZklYelVrdEEtZFpuWEZUZ3plaTFOQjJlNXIzRUhNR1V0REdncmtLUHVLSllNU3pGZkJKX3hWbDc3cUNfN0dzVEJSdU00OUg4QzNVV0FvcWVtVC12bTB4YU5CT0pxNnNSVFVNSUV0NE5jT0NtUGtRaGZxbnJ6cnlXc29oY3hlcENCUXJ5WmtBNUJkQjVrY1ZQTmRtc1RNX0VVakEwdDVlSU9NMS1hYXdRWmp0MTFqNHhjZk5OTmp0UDBPNnllcVp0bS1jNEE?oc=5",
+   "quelle": "Business Today",
+   "zeit": "2026-12-21T01:11:00Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "AI can launch cyberattacks in minutes: Microsoft's Satya Nadella warns of a new security crisis",
+   "wirkung": "Produktnachrichten beeinflussen die Umsatzerwartung.",
+   "sicherheit": 0.3,
+   "methode": "regel",
+   "gefunden": "2026-12-21T04:12:48Z",
+   "reaktion": {
+    "start": 106.17,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
    "key": "60bdc5a2d3a048:NVDA",
    "ticker": "NVDA",
    "titel": "Nvidia’s Stock Has Halved. Three Overlooked Stories Reveal Its Real Vulnerability｜Industry｜2026-12-21｜web only",
@@ -4144,6 +4259,32 @@
    }
   },
   {
+   "key": "b0974737182ceb:AAPL",
+   "ticker": "AAPL",
+   "titel": "Wie sich in den USA hergestellte 5G-Speicher auf die Apple-Aktie (AAPL) auswirken werden",
+   "titel_original": "Wie sich in den USA hergestellte 5G-Speicher auf die Apple-Aktie (AAPL) auswirken werden",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSDgtbTE3TXJCb1B1ZnYxcE5UcW9wQ3FqU2dwZDVxOFdoa1JHTXk0QkhYWlFrV2RyQ09UdnEzaTJhLXd1Zzk1TGx2RnBKUE9ldW5ncEU3ZU5udm5ySUdXNlQyN29jU3JXZElvTTFzQkM1amZ6dUFnaUt6bjE2eTlxTnlLZzZRaFE5X2NxZDhTOWRxdVFzdmFTTVZ0Qks0VUJ3NVF0S3FaalA5QmNLclJ3Wk1oV05JanZYczBrVG5zOFHSAcYBQVVfeXFMUERrcDlnMVhfSFlRNUpGdWRVOHdOa1ZmQmM5SE5zTFU0aEl6VlROZ0ZzUUpSRzVTdjBYYVNMUnZNY1hDNzNEM2dHMDhBYzJqNG5ZTDhBMzlvd1daaXFVRU1wbTNqVjVTZXUtNUgtSzV4X1k5OW16cjFIbkxBWUxMTXFfUGZoYTFHalp5MjZfQVp5eGFhME5DLWRfOFVUTUVfR3RPOEk3TV84UjM0dGtXWkFtakVKLUF0VWN1clIzVTVwQXRuTjhn?oc=5",
+   "quelle": "Simply Wall St",
+   "zeit": "2026-12-20T22:09:30Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Wie sich in den USA hergestellte 5G-Speicher auf die Apple-Aktie (AAPL) auswirken werden",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-21T04:12:47Z",
+   "reaktion": {
+    "start": 337.76,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
    "key": "c8a337a8b3393f:QBTS",
    "ticker": "QBTS",
    "titel": "D-Wave Quantum Stock Gets A Quantum Security Boost From Bank Cyber Deadlines",
@@ -4944,6 +5085,90 @@
     "start": 141.22,
     "seit": 0.0,
     "1h": null
+   }
+  },
+  {
+   "key": "d832295c3b40c5:IONQ",
+   "ticker": "IONQ",
+   "titel": "IBM270129C00320000 Interactive Stock Chart | IBM Jan 2027 320.000 call Stock",
+   "titel_original": "IBM270129C00320000 Interactive Stock Chart | IBM Jan 2027 320.000 call Stock",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA5aUlIejAxaHEtREUwUThBZFdqRHpQT3gzQkFnYzQ2czc3bEQyX2Yxa1A5U25XaXhvWmFta1EyYV9SYkp1YzZSRE0xa05hZzVsSzg4clU3dlN3cHEzNlYw?oc=5",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-20T20:33:00Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM270129C00320000 Interactive Stock Chart | IBM Jan 2027 320.000 call Stock",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-21T04:12:48Z",
+   "reaktion": {
+    "start": 36.72,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "d832295c3b40c5:QBTS",
+   "ticker": "QBTS",
+   "titel": "IBM270129C00320000 Interactive Stock Chart | IBM Jan 2027 320.000 call Stock",
+   "titel_original": "IBM270129C00320000 Interactive Stock Chart | IBM Jan 2027 320.000 call Stock",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA5aUlIejAxaHEtREUwUThBZFdqRHpQT3gzQkFnYzQ2czc3bEQyX2Yxa1A5U25XaXhvWmFta1EyYV9SYkp1YzZSRE0xa05hZzVsSzg4clU3dlN3cHEzNlYw?oc=5",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-20T20:33:00Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM270129C00320000 Interactive Stock Chart | IBM Jan 2027 320.000 call Stock",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-21T04:12:48Z",
+   "reaktion": {
+    "start": 10.42,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "d832295c3b40c5:RGTI",
+   "ticker": "RGTI",
+   "titel": "IBM270129C00320000 Interactive Stock Chart | IBM Jan 2027 320.000 call Stock",
+   "titel_original": "IBM270129C00320000 Interactive Stock Chart | IBM Jan 2027 320.000 call Stock",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA5aUlIejAxaHEtREUwUThBZFdqRHpQT3gzQkFnYzQ2czc3bEQyX2Yxa1A5U25XaXhvWmFta1EyYV9SYkp1YzZSRE0xa05hZzVsSzg4clU3dlN3cHEzNlYw?oc=5",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-20T20:33:00Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM270129C00320000 Interactive Stock Chart | IBM Jan 2027 320.000 call Stock",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-21T04:12:48Z",
+   "reaktion": {
+    "start": 13.21,
+    "1h": null,
+    "seit": 0.0
    }
   },
   {
@@ -18524,7 +18749,8 @@
    "reaktion": {
     "start": 141.22,
     "1h": null,
-    "seit": 0.0
+    "seit": 0.0,
+    "1d": null
    }
   },
   {
@@ -18552,7 +18778,8 @@
    "reaktion": {
     "start": 106.17,
     "1h": null,
-    "seit": 0.0
+    "seit": 0.0,
+    "1d": null
    }
   },
   {
@@ -18580,7 +18807,8 @@
    "reaktion": {
     "start": 141.22,
     "seit": 0.0,
-    "1h": null
+    "1h": null,
+    "1d": null
    }
   },
   {
@@ -18608,7 +18836,8 @@
    "reaktion": {
     "start": 106.17,
     "seit": 0.0,
-    "1h": null
+    "1h": null,
+    "1d": null
    }
   },
   {
@@ -18636,7 +18865,8 @@
    "reaktion": {
     "start": 141.22,
     "1h": null,
-    "seit": 0.0
+    "seit": 0.0,
+    "1d": null
    }
   },
   {
