@@ -1,6 +1,31 @@
 {
- "stand": "2026-12-21T03:25:59Z",
+ "stand": "2026-12-21T03:29:58Z",
  "meldungen": [
+  {
+   "key": "ab32e4e5b78964:AAPL",
+   "ticker": "AAPL",
+   "titel": "Apple Aktie: Watch-KI liegt erst mal auf Eis",
+   "titel_original": "Apple Aktie: Watch-KI liegt erst mal auf Eis",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdEh1THZCWlYtcDF2V3MybWVnem1SdFdUS25sWF9pMi1hUlV5WHVKUEhsRGlKVF9TVkVHcHRHUUVZU2t6b2wzcnlQRmJzRkU2a1g2MkM4VTBwaDV6cXB2d3NDZDc1UzhFb3dIdDZXLXEtU1ZTeU9nMHpWSmxjUHp3X0FOR3ZDOG9GSWF5UWwyZGd3azExcWVNVHgxSQ?oc=5",
+   "quelle": "Börse Express",
+   "zeit": "2026-12-21T03:24:06Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Apple Aktie: Watch-KI liegt erst mal auf Eis",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-21T03:27:36Z",
+   "reaktion": {
+    "start": 337.76,
+    "seit": 0.0
+   }
+  },
   {
    "key": "ed3b90df4cc798:NVDA",
    "ticker": "NVDA",
@@ -160,6 +185,85 @@
    "sicherheit": 0.15,
    "methode": "regel",
    "gefunden": "2026-12-21T03:23:37Z",
+   "reaktion": {
+    "start": 106.17,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "66996575a2c3ee:NVDA",
+   "ticker": "NVDA",
+   "titel": "Nvidia Stock (NVDA) Rises 2.5% for 3rd Straight Session (Dec 18)",
+   "titel_original": "Nvidia Stock (NVDA) Rises 2.5% for 3rd Straight Session (Dec 18)",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcE9XY1AxblNsNXpDWEd2X0duaHpWOVQzcVJGS1Baek56YThzMnpsOFg1cG1iZHhpeE1iMTN0ODBOZnMzWHBQeWRnT0w1aF91eG9tWndCcnd4ZVd4REdidVQ1Zm9DRjlIMmlMb25wenNFQnFQUHRpSGdod3RiaTByNA?oc=5",
+   "quelle": "Gotrade",
+   "zeit": "2026-12-21T03:00:00Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Nvidia Stock (NVDA) Rises 2.5% for 3rd Straight Session (Dec 18)",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-21T03:27:36Z",
+   "reaktion": {
+    "start": 141.22,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "21d9f6ac7b016d:NVDA",
+   "ticker": "NVDA",
+   "titel": "Why Is Microsoft Stock Up? MSFT Rises 2.9% as Tech Rallies (Dec 18)",
+   "titel_original": "Why Is Microsoft Stock Up? MSFT Rises 2.9% as Tech Rallies (Dec 18)",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOU1VzNkJ1SUUtV24tSXgtd1N4Q3VrX25sNzdaVHEwOUdSQkliV1RQSjktUmJxUi0yUTF0SGt0VU9EcnJtRUZmQlVuVUxfRUF4V3liLXlLdUE0M0dlU2UySnY2U1JHMVB2WW1uNnU1aUV4MHFFcG9rVHNzSGxHaVV3Q0d0WHc?oc=5",
+   "quelle": "Gotrade",
+   "zeit": "2026-12-21T03:00:00Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Kurs",
+   "zusammenfassung": "Why Is Microsoft Stock Up? MSFT Rises 2.9% as Tech Rallies (Dec 18)",
+   "wirkung": "Bericht über eine Kursbewegung, eher Folge als Ursache.",
+   "sicherheit": 0.3,
+   "methode": "regel",
+   "gefunden": "2026-12-21T03:27:36Z",
+   "reaktion": {
+    "start": 141.22,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "21d9f6ac7b016d:NBIS",
+   "ticker": "NBIS",
+   "titel": "Why Is Microsoft Stock Up? MSFT Rises 2.9% as Tech Rallies (Dec 18)",
+   "titel_original": "Why Is Microsoft Stock Up? MSFT Rises 2.9% as Tech Rallies (Dec 18)",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOU1VzNkJ1SUUtV24tSXgtd1N4Q3VrX25sNzdaVHEwOUdSQkliV1RQSjktUmJxUi0yUTF0SGt0VU9EcnJtRUZmQlVuVUxfRUF4V3liLXlLdUE0M0dlU2UySnY2U1JHMVB2WW1uNnU1aUV4MHFFcG9rVHNzSGxHaVV3Q0d0WHc?oc=5",
+   "quelle": "Gotrade",
+   "zeit": "2026-12-21T03:00:00Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Kurs",
+   "zusammenfassung": "Why Is Microsoft Stock Up? MSFT Rises 2.9% as Tech Rallies (Dec 18)",
+   "wirkung": "Bericht über eine Kursbewegung, eher Folge als Ursache.",
+   "sicherheit": 0.3,
+   "methode": "regel",
+   "gefunden": "2026-12-21T03:27:37Z",
    "reaktion": {
     "start": 106.17,
     "seit": 0.0
@@ -536,7 +640,8 @@
    "gefunden": "2026-12-21T02:42:30Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -563,7 +668,8 @@
    "gefunden": "2026-12-21T02:42:30Z",
    "reaktion": {
     "start": 106.17,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -591,7 +697,8 @@
    "gefunden": "2026-12-21T02:42:30Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -18327,7 +18434,8 @@
    "reaktion": {
     "start": 141.22,
     "seit": 0.0,
-    "1h": null
+    "1h": null,
+    "1d": null
    }
   },
   {
@@ -18355,7 +18463,8 @@
    "reaktion": {
     "start": 141.22,
     "1h": null,
-    "seit": 0.0
+    "seit": 0.0,
+    "1d": null
    }
   },
   {
@@ -18383,7 +18492,8 @@
    "reaktion": {
     "start": 106.17,
     "1h": null,
-    "seit": 0.0
+    "seit": 0.0,
+    "1d": null
    }
   },
   {
