@@ -1,0 +1,409 @@
+{
+ "stand": "2026-12-21T14:31:22Z",
+ "faelle": 353,
+ "offen": 254,
+ "kurve": [
+  {
+   "woche": "2026-W50",
+   "faelle": 3,
+   "treffer": 0.5,
+   "fehler": 1.72,
+   "fehler_ki": 1.72
+  },
+  {
+   "woche": "2026-W51",
+   "faelle": 350,
+   "treffer": 0.55,
+   "fehler": 5.27,
+   "fehler_ki": 5.27
+  }
+ ],
+ "arten": [
+  {
+   "kategorie": "Analysten",
+   "richtung": 0,
+   "n": 25,
+   "mittel": 3.03,
+   "streuung": 4.29,
+   "treffer": null,
+   "mittel_3d": 9.95
+  },
+  {
+   "kategorie": "Markt",
+   "richtung": 1,
+   "n": 20,
+   "mittel": 3.48,
+   "streuung": 3.99,
+   "treffer": 0.85,
+   "mittel_3d": 15.02
+  },
+  {
+   "kategorie": "Analysten",
+   "richtung": 1,
+   "n": 19,
+   "mittel": 2.42,
+   "streuung": 4.41,
+   "treffer": 0.68,
+   "mittel_3d": 10.87
+  },
+  {
+   "kategorie": "Konkurrenz",
+   "richtung": 0,
+   "n": 19,
+   "mittel": 4.25,
+   "streuung": 6.39,
+   "treffer": null,
+   "mittel_3d": 14.82
+  },
+  {
+   "kategorie": "Markt",
+   "richtung": 0,
+   "n": 18,
+   "mittel": 4.61,
+   "streuung": 5.13,
+   "treffer": null,
+   "mittel_3d": 16.39
+  },
+  {
+   "kategorie": "Management",
+   "richtung": 0,
+   "n": 17,
+   "mittel": 6.18,
+   "streuung": 6.08,
+   "treffer": null,
+   "mittel_3d": 15.8
+  },
+  {
+   "kategorie": "Produkt",
+   "richtung": 0,
+   "n": 16,
+   "mittel": 3.53,
+   "streuung": 5.19,
+   "treffer": null,
+   "mittel_3d": 15.59
+  },
+  {
+   "kategorie": "Markt",
+   "richtung": -1,
+   "n": 15,
+   "mittel": 2.4,
+   "streuung": 4.72,
+   "treffer": 0.27,
+   "mittel_3d": 11.1
+  },
+  {
+   "kategorie": "Produkt",
+   "richtung": 1,
+   "n": 14,
+   "mittel": 4.9,
+   "streuung": 4.32,
+   "treffer": 0.86,
+   "mittel_3d": 17.17
+  },
+  {
+   "kategorie": "Auftrag",
+   "richtung": 1,
+   "n": 12,
+   "mittel": 3.2,
+   "streuung": 4.01,
+   "treffer": 0.83,
+   "mittel_3d": 12.33
+  },
+  {
+   "kategorie": "Konkurrenz",
+   "richtung": -1,
+   "n": 12,
+   "mittel": 5.17,
+   "streuung": 6.65,
+   "treffer": 0.33,
+   "mittel_3d": 17.61
+  },
+  {
+   "kategorie": "Recht",
+   "richtung": 0,
+   "n": 12,
+   "mittel": 3.06,
+   "streuung": 3.94,
+   "treffer": null,
+   "mittel_3d": 18.32
+  },
+  {
+   "kategorie": "Konkurrenz",
+   "richtung": 1,
+   "n": 12,
+   "mittel": 6.31,
+   "streuung": 5.0,
+   "treffer": 0.92,
+   "mittel_3d": 17.33
+  },
+  {
+   "kategorie": "Analysten",
+   "richtung": -1,
+   "n": 10,
+   "mittel": 2.66,
+   "streuung": 4.94,
+   "treffer": 0.2,
+   "mittel_3d": 5.57
+  },
+  {
+   "kategorie": "Politik",
+   "richtung": 1,
+   "n": 10,
+   "mittel": 2.06,
+   "streuung": 3.93,
+   "treffer": 0.7,
+   "mittel_3d": 13.94
+  },
+  {
+   "kategorie": "Allgemein",
+   "richtung": 0,
+   "n": 10,
+   "mittel": 3.55,
+   "streuung": 1.46,
+   "treffer": null,
+   "mittel_3d": 17.21
+  },
+  {
+   "kategorie": "Recht",
+   "richtung": -1,
+   "n": 9,
+   "mittel": 6.03,
+   "streuung": 6.01,
+   "treffer": 0.11,
+   "mittel_3d": 14.56
+  },
+  {
+   "kategorie": "Politik",
+   "richtung": -1,
+   "n": 8,
+   "mittel": 1.79,
+   "streuung": 3.54,
+   "treffer": 0.38,
+   "mittel_3d": 5.72
+  },
+  {
+   "kategorie": "Kapital",
+   "richtung": 0,
+   "n": 8,
+   "mittel": 4.71,
+   "streuung": 6.16,
+   "treffer": null,
+   "mittel_3d": 16.52
+  },
+  {
+   "kategorie": "Kapital",
+   "richtung": 1,
+   "n": 6,
+   "mittel": 1.23,
+   "streuung": 6.42,
+   "treffer": 0.5,
+   "mittel_3d": null
+  },
+  {
+   "kategorie": "Zahlen",
+   "richtung": 0,
+   "n": 6,
+   "mittel": 3.26,
+   "streuung": 2.22,
+   "treffer": null,
+   "mittel_3d": 18.42
+  },
+  {
+   "kategorie": "Politik",
+   "richtung": 0,
+   "n": 6,
+   "mittel": 1.79,
+   "streuung": 4.72,
+   "treffer": null,
+   "mittel_3d": 15.44
+  },
+  {
+   "kategorie": "Lieferkette",
+   "richtung": 1,
+   "n": 5,
+   "mittel": -0.26,
+   "streuung": 4.92,
+   "treffer": 0.4,
+   "mittel_3d": null
+  },
+  {
+   "kategorie": "Zahlen",
+   "richtung": 1,
+   "n": 5,
+   "mittel": 0.56,
+   "streuung": 5.49,
+   "treffer": 0.4,
+   "mittel_3d": -2.79
+  },
+  {
+   "kategorie": "Kapital",
+   "richtung": -1,
+   "n": 5,
+   "mittel": 6.95,
+   "streuung": 5.7,
+   "treffer": 0.0,
+   "mittel_3d": 14.74
+  },
+  {
+   "kategorie": "Lieferkette",
+   "richtung": 0,
+   "n": 5,
+   "mittel": 0.17,
+   "streuung": 3.7,
+   "treffer": null,
+   "mittel_3d": null
+  },
+  {
+   "kategorie": "Prognose",
+   "richtung": 1,
+   "n": 5,
+   "mittel": 4.44,
+   "streuung": 3.97,
+   "treffer": 1.0,
+   "mittel_3d": 16.95
+  },
+  {
+   "kategorie": "Lieferkette",
+   "richtung": -1,
+   "n": 5,
+   "mittel": 4.36,
+   "streuung": 8.17,
+   "treffer": 0.4,
+   "mittel_3d": null
+  },
+  {
+   "kategorie": "Übernahme",
+   "richtung": 1,
+   "n": 4,
+   "mittel": 4.03,
+   "streuung": 2.21,
+   "treffer": 1.0,
+   "mittel_3d": 14.55
+  },
+  {
+   "kategorie": "Zahlen",
+   "richtung": -1,
+   "n": 4,
+   "mittel": 11.8,
+   "streuung": 7.05,
+   "treffer": 0.0,
+   "mittel_3d": 14.8
+  },
+  {
+   "kategorie": "Management",
+   "richtung": -1,
+   "n": 4,
+   "mittel": 5.85,
+   "streuung": 1.36,
+   "treffer": 0.0,
+   "mittel_3d": 21.13
+  },
+  {
+   "kategorie": "Produkt",
+   "richtung": -1,
+   "n": 4,
+   "mittel": -0.55,
+   "streuung": 4.29,
+   "treffer": 0.5,
+   "mittel_3d": null
+  },
+  {
+   "kategorie": "Partnerschaft",
+   "richtung": 1,
+   "n": 4,
+   "mittel": 7.81,
+   "streuung": 6.87,
+   "treffer": 1.0,
+   "mittel_3d": 18.47
+  },
+  {
+   "kategorie": "Auftrag",
+   "richtung": -1,
+   "n": 3,
+   "mittel": 4.45,
+   "streuung": 3.39,
+   "treffer": 0.0,
+   "mittel_3d": null
+  },
+  {
+   "kategorie": "Auftrag",
+   "richtung": 0,
+   "n": 3,
+   "mittel": 2.38,
+   "streuung": 5.77,
+   "treffer": null,
+   "mittel_3d": 18.55
+  },
+  {
+   "kategorie": "Prognose",
+   "richtung": -1,
+   "n": 3,
+   "mittel": 9.88,
+   "streuung": 5.98,
+   "treffer": 0.0,
+   "mittel_3d": null
+  },
+  {
+   "kategorie": "Prognose",
+   "richtung": 0,
+   "n": 2,
+   "mittel": 7.0,
+   "streuung": 11.57,
+   "treffer": null,
+   "mittel_3d": null
+  },
+  {
+   "kategorie": "Partnerschaft",
+   "richtung": 0,
+   "n": 2,
+   "mittel": -1.62,
+   "streuung": 3.11,
+   "treffer": null,
+   "mittel_3d": null
+  },
+  {
+   "kategorie": "Management",
+   "richtung": 1,
+   "n": 2,
+   "mittel": 3.77,
+   "streuung": 6.23,
+   "treffer": 0.5,
+   "mittel_3d": null
+  },
+  {
+   "kategorie": "Kurs",
+   "richtung": 1,
+   "n": 2,
+   "mittel": 0.14,
+   "streuung": 5.18,
+   "treffer": 0.5,
+   "mittel_3d": null
+  },
+  {
+   "kategorie": "Recht",
+   "richtung": 1,
+   "n": 1,
+   "mittel": 0.11,
+   "streuung": 0.0,
+   "treffer": 1.0,
+   "mittel_3d": null
+  },
+  {
+   "kategorie": "Sonstiges",
+   "richtung": 0,
+   "n": 1,
+   "mittel": 5.78,
+   "streuung": 0.0,
+   "treffer": null,
+   "mittel_3d": null
+  }
+ ],
+ "kosten": {
+  "heute_usd": 0.0,
+  "aufrufe_heute": 0,
+  "30_tage_usd": 0.0,
+  "budget_pro_tag_usd": 0.08,
+  "pause_bis": "2026-12-21T20:29:00Z",
+  "grund": "Guthaben leer"
+ }
+}
