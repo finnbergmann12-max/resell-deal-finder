@@ -1,6 +1,89 @@
 {
- "stand": "2026-12-21T00:29:20Z",
+ "stand": "2026-12-21T00:44:35Z",
  "meldungen": [
+  {
+   "key": "a5f3799cf891e6:NVDA",
+   "ticker": "NVDA",
+   "titel": "Microsoft CEO calls for cybersecurity professionals to get priority access to advanced AI tools",
+   "titel_original": "Microsoft CEO calls for cybersecurity professionals to get priority access to advanced AI tools",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdFNObzJWOVdRUVlCaWVDdDNQOFZfQTd2WHFTNW1icy00eDVHcGtsUVdPVTVLT2JWNEEyX0FJWmJPQmNPb1ZjaTJDSFlPY0dYT0t4SGlxQU56dGpHajhlRVhxZkxaSHdJa2tOU2NneU9rR09Md2JkMjl1RUxDUV81TUdIZ0dSUzRKNWxDb1NRTzdFd0lDcWRTT0g3TG5ya2FfUDJ4cHpoT1pabkZxZVlsck1QX2hFM1VvclRCTmpiZmFpMnc?oc=5",
+   "quelle": "联合早报",
+   "zeit": "2026-12-21T00:32:28Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Microsoft CEO calls for cybersecurity professionals to get priority access to advanced AI tools",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-21T00:42:13Z",
+   "reaktion": {
+    "start": 141.22,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "a5f3799cf891e6:NBIS",
+   "ticker": "NBIS",
+   "titel": "Microsoft CEO calls for cybersecurity professionals to get priority access to advanced AI tools",
+   "titel_original": "Microsoft CEO calls for cybersecurity professionals to get priority access to advanced AI tools",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdFNObzJWOVdRUVlCaWVDdDNQOFZfQTd2WHFTNW1icy00eDVHcGtsUVdPVTVLT2JWNEEyX0FJWmJPQmNPb1ZjaTJDSFlPY0dYT0t4SGlxQU56dGpHajhlRVhxZkxaSHdJa2tOU2NneU9rR09Md2JkMjl1RUxDUV81TUdIZ0dSUzRKNWxDb1NRTzdFd0lDcWRTT0g3TG5ya2FfUDJ4cHpoT1pabkZxZVlsck1QX2hFM1VvclRCTmpiZmFpMnc?oc=5",
+   "quelle": "联合早报",
+   "zeit": "2026-12-21T00:32:28Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Microsoft CEO calls for cybersecurity professionals to get priority access to advanced AI tools",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-21T00:42:13Z",
+   "reaktion": {
+    "start": 106.17,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "306a1aa67c386e:NVDA",
+   "ticker": "NVDA",
+   "titel": "Despite Micron's 6% Plunge, Samsung Electronics and SK hynix Trade Near Flat Early",
+   "titel_original": "Despite Micron's 6% Plunge, Samsung Electronics and SK hynix Trade Near Flat Early",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBSWGZ5Ym5MbFgxanhjTzc1YWIxUENBOWNqM19ZRkhaR2J4LVp2ZlowTzN5RFVObmZIbWZYOGFtcnFhV2gwS1I3RE5STS10c0JYQTVvUw?oc=5",
+   "quelle": "뉴스1",
+   "zeit": "2026-12-21T00:29:56Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "micron",
+    "samsung",
+    "sk-hynix"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Kurs",
+   "zusammenfassung": "Despite Micron's 6% Plunge, Samsung Electronics and SK hynix Trade Near Flat Early",
+   "wirkung": "Bericht über eine Kursbewegung, eher Folge als Ursache.",
+   "sicherheit": 0.3,
+   "methode": "regel",
+   "gefunden": "2026-12-21T00:42:13Z",
+   "reaktion": {
+    "start": 141.22,
+    "seit": 0.0
+   }
+  },
   {
    "key": "67626e3163b390:NVDA",
    "ticker": "NVDA",
@@ -297,7 +380,8 @@
    "gefunden": "2026-12-20T23:41:53Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -324,7 +408,8 @@
    "gefunden": "2026-12-20T23:41:53Z",
    "reaktion": {
     "start": 106.17,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -352,7 +437,8 @@
    "gefunden": "2026-12-21T00:26:58Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -964,6 +1050,62 @@
     "start": 10.42,
     "seit": 0.0,
     "1h": null
+   }
+  },
+  {
+   "key": "61ab25fdaf94e1:NVDA",
+   "ticker": "NVDA",
+   "titel": "Wie verändert KI unseren Alltag 2027? Microsoft-Führungskräfte sprechen über Agenten, Medizin, Forschung und neue Betrugsmaschen.",
+   "titel_original": "Wie verändert KI unseren Alltag 2027? Microsoft-Führungskräfte sprechen über Agenten, Medizin, Forschung und neue Betrugsmaschen.",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTzB3MFM4VXBxTGFONnp1YllLQk5nbGRvS3lmTUY3UGItVmtDY2Q4ZGIzUmROLUZiVC1GdzlvZ3lBd1lNdmxjYWQxZXFiMXh0MEpLSFNIeDFORzg3TFBFWDVUVmE4SWFMUHBIZUIwWDZWRnQwRURMYS11TmdfRmVYQzFWUm5wVXY1MU5EQzlWTkhoVFBVLWZZVUROd0hmLWJyb09BRQ?oc=5",
+   "quelle": "Heute",
+   "zeit": "2026-12-20T22:04:43Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Wie verändert KI unseren Alltag 2027? Microsoft-Führungskräfte sprechen über Agenten, Medizin, Forschung und neue Betrugsmaschen.",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-21T00:42:13Z",
+   "reaktion": {
+    "start": 141.22,
+    "1h": null,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "61ab25fdaf94e1:NBIS",
+   "ticker": "NBIS",
+   "titel": "Wie verändert KI unseren Alltag 2027? Microsoft-Führungskräfte sprechen über Agenten, Medizin, Forschung und neue Betrugsmaschen.",
+   "titel_original": "Wie verändert KI unseren Alltag 2027? Microsoft-Führungskräfte sprechen über Agenten, Medizin, Forschung und neue Betrugsmaschen.",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTzB3MFM4VXBxTGFONnp1YllLQk5nbGRvS3lmTUY3UGItVmtDY2Q4ZGIzUmROLUZiVC1GdzlvZ3lBd1lNdmxjYWQxZXFiMXh0MEpLSFNIeDFORzg3TFBFWDVUVmE4SWFMUHBIZUIwWDZWRnQwRURMYS11TmdfRmVYQzFWUm5wVXY1MU5EQzlWTkhoVFBVLWZZVUROd0hmLWJyb09BRQ?oc=5",
+   "quelle": "Heute",
+   "zeit": "2026-12-20T22:04:43Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Wie verändert KI unseren Alltag 2027? Microsoft-Führungskräfte sprechen über Agenten, Medizin, Forschung und neue Betrugsmaschen.",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-21T00:42:13Z",
+   "reaktion": {
+    "start": 106.17,
+    "1h": null,
+    "seit": 0.0
    }
   },
   {
@@ -16438,7 +16580,8 @@
    "reaktion": {
     "start": 36.72,
     "1h": null,
-    "seit": 0.0
+    "seit": 0.0,
+    "1d": null
    }
   },
   {
@@ -16466,7 +16609,8 @@
    "reaktion": {
     "start": 10.42,
     "1h": null,
-    "seit": 0.0
+    "seit": 0.0,
+    "1d": null
    }
   },
   {
@@ -16494,7 +16638,8 @@
    "reaktion": {
     "start": 13.21,
     "1h": null,
-    "seit": 0.0
+    "seit": 0.0,
+    "1d": null
    }
   },
   {
@@ -16522,7 +16667,8 @@
    "reaktion": {
     "start": 141.22,
     "seit": 0.0,
-    "1h": null
+    "1h": null,
+    "1d": null
    }
   },
   {
@@ -16550,7 +16696,8 @@
    "reaktion": {
     "start": 106.17,
     "seit": 0.0,
-    "1h": null
+    "1h": null,
+    "1d": null
    }
   },
   {
@@ -29345,6 +29492,33 @@
     "1h": null,
     "seit": 0.0,
     "1d": null
+   }
+  },
+  {
+   "key": "df3ef3b7c64860:AAPL",
+   "ticker": "AAPL",
+   "titel": "An opinion article says Apple's valuation is st...",
+   "titel_original": "An opinion article says Apple's valuation is st...",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZzZKN2RoTFdEQmhKTnRUMTEyQVNMNTJmNTBkc2JreDY2djhyVFFVblFjNTV6eVgtMjJFOGJOZUZ6TmNVejAwZzExeE14a0ZndERPem1xWlNqRVBueFdGeUU5SXJuZm55allsUENPUDI4S1hTNzR3SzFsMm1DVU1zZkRsZmxlclJuNDEweA?oc=5",
+   "quelle": "Pluang",
+   "zeit": "2026-12-19T03:05:10Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "An opinion article says Apple's valuation is st...",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-21T00:42:13Z",
+   "reaktion": {
+    "start": 337.76,
+    "1h": null,
+    "1d": null,
+    "seit": 0.0
    }
   },
   {
