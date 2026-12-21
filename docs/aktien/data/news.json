@@ -1,6 +1,34 @@
 {
- "stand": "2026-12-21T03:29:58Z",
+ "stand": "2026-12-21T03:45:02Z",
  "meldungen": [
+  {
+   "key": "2eb861c94faf8b:NVDA",
+   "ticker": "NVDA",
+   "titel": "Samsung Electronics Forecast to Take Top Spot With 40% of HBM Shipments Next Year ... SK hynix in Second Place",
+   "titel_original": "Samsung Electronics Forecast to Take Top Spot With 40% of HBM Shipments Next Year ... SK hynix in Second Place",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1Wa0Npa2tGbHNIRXVqLVRTQTRSRVVvM0paaFBkNWxPNVVRNXc5UzVEcWtCaHVkWUtTbU9rQVBqZy1lU0VHLVVmU2s1R0d1aU9DQXFN?oc=5",
+   "quelle": "매일경제",
+   "zeit": "2026-12-21T03:27:35Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "samsung",
+    "sk-hynix"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Samsung Electronics Forecast to Take Top Spot With 40% of HBM Shipments Next Year ... SK hynix in Second Place",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-21T03:42:40Z",
+   "reaktion": {
+    "start": 141.22,
+    "seit": 0.0
+   }
+  },
   {
    "key": "ab32e4e5b78964:AAPL",
    "ticker": "AAPL",
@@ -23,6 +51,85 @@
    "gefunden": "2026-12-21T03:27:36Z",
    "reaktion": {
     "start": 337.76,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "a0851df3881360:NVDA",
+   "ticker": "NVDA",
+   "titel": "AI advances could impose 'permanent tax' on world: Microsoft CEO | He called for industry-wide security standards | Inshorts",
+   "titel_original": "AI advances could impose 'permanent tax' on world: Microsoft CEO | He called for industry-wide security standards | Inshorts",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbzh4bzgtZC1PNlUzcHdnN1ZqellENkhscTVGLXFrRDBuUmxEbkgzUWpPdG4xT1FsODBuQm02RmUzS0lXNGlORlpFbjBPdVlnMEZIeEZSTDZYNUJTQkZmSGdhMnBKQ2NjcjQ1VFdyakh3R2pDbFlIU1NZTEx0N0tVNV9PdnRzajlkUDVrSGdPTXNfYl9mS0pzZXd2Y2pUZXYxQ28xaExjamhsR0XSAbABQVVfeXFMTW9Tcm9taktPR1U0U1dGLXpkSkJibnM5cnF1dnFIa25jZEtOSDI1SlEyNFRWT0lBeHgwV2lyT0tXSGhrQy02TTdRZklHc1NIZ0hUQWFyMzB2MWhObnA4d2xSczF6ZEVmU0drLW9tME9YdXhDakJHc2dVcW5FUUlGMklBektfS2UyR1VfdW0xZXFadUJuZTJZQ3ByMl91cTJvcnlzWEtaZTdYWC01RkZlXzI?oc=5",
+   "quelle": "Inshorts",
+   "zeit": "2026-12-21T03:23:39Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "AI advances could impose 'permanent tax' on world: Microsoft CEO | He called for industry-wide security standards | Inshorts",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-21T03:42:40Z",
+   "reaktion": {
+    "start": 141.22,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "a0851df3881360:NBIS",
+   "ticker": "NBIS",
+   "titel": "AI advances could impose 'permanent tax' on world: Microsoft CEO | He called for industry-wide security standards | Inshorts",
+   "titel_original": "AI advances could impose 'permanent tax' on world: Microsoft CEO | He called for industry-wide security standards | Inshorts",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbzh4bzgtZC1PNlUzcHdnN1ZqellENkhscTVGLXFrRDBuUmxEbkgzUWpPdG4xT1FsODBuQm02RmUzS0lXNGlORlpFbjBPdVlnMEZIeEZSTDZYNUJTQkZmSGdhMnBKQ2NjcjQ1VFdyakh3R2pDbFlIU1NZTEx0N0tVNV9PdnRzajlkUDVrSGdPTXNfYl9mS0pzZXd2Y2pUZXYxQ28xaExjamhsR0XSAbABQVVfeXFMTW9Tcm9taktPR1U0U1dGLXpkSkJibnM5cnF1dnFIa25jZEtOSDI1SlEyNFRWT0lBeHgwV2lyT0tXSGhrQy02TTdRZklHc1NIZ0hUQWFyMzB2MWhObnA4d2xSczF6ZEVmU0drLW9tME9YdXhDakJHc2dVcW5FUUlGMklBektfS2UyR1VfdW0xZXFadUJuZTJZQ3ByMl91cTJvcnlzWEtaZTdYWC01RkZlXzI?oc=5",
+   "quelle": "Inshorts",
+   "zeit": "2026-12-21T03:23:39Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "AI advances could impose 'permanent tax' on world: Microsoft CEO | He called for industry-wide security standards | Inshorts",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-21T03:42:40Z",
+   "reaktion": {
+    "start": 106.17,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "9670b6cf35c358:NVDA",
+   "ticker": "NVDA",
+   "titel": "Why does Nvidia matter? It's a pillar of AI industry, Wall Street and US economy",
+   "titel_original": "Why does Nvidia matter? It's a pillar of AI industry, Wall Street and US economy",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNOEpFOGZHeEFqR2hsMkl4SVFrV0EwcXRFYUVPaEJ1Ry1jQ21Xclc2ZTc3eVRWWmxxSFA2dW1ZbnBIRjZSMXBUOFpqdWF2Z0pBWUVyOXJ4WlJHaDJ1ZjFTa1B2TUc3MHBrRm5uMmpHdGtIcFhFano4ckxYdmxWUVpvck5leWVFVlNqNTFqMUNZNHQ3ZGU3aV9Nd3JYb3RNMHF0bXFyUWIybjEtWnVWYWxkcl9Ic0F6YU1mSFZnUW1HekpIaVRQNkhHTjlFN2VhRHpGY0xtcQ?oc=5",
+   "quelle": "People Matters - HR News",
+   "zeit": "2026-12-21T03:22:24Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Why does Nvidia matter? It's a pillar of AI industry, Wall Street and US economy",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-21T03:42:40Z",
+   "reaktion": {
+    "start": 141.22,
     "seit": 0.0
    }
   },
@@ -266,6 +373,31 @@
    "gefunden": "2026-12-21T03:27:37Z",
    "reaktion": {
     "start": 106.17,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "8d0babebbeb37d:IONQ",
+   "ticker": "IONQ",
+   "titel": "Why Is IonQ Stock Up? Shares Rise 11.1% as Tech Stocks Rally (Dec 18)",
+   "titel_original": "Why Is IonQ Stock Up? Shares Rise 11.1% as Tech Stocks Rally (Dec 18)",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1fLUlDOG1ZMGt6a1ZEeGFVSVRCTS1qczBQZEZnTkJhTGNFQm5ScTZlRDFxdUlwMWhPQV9qU1RtdWFuakcwbnowV0UxbmdxeUNzWkpJbVFrdzB3ZGlJSV9aSENlYk5iaUl4VHlBd1EwSy1EVGU5Zk9aWWFWbTc0UQ?oc=5",
+   "quelle": "Gotrade",
+   "zeit": "2026-12-21T03:00:00Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Why Is IonQ Stock Up? Shares Rise 11.1% as Tech Stocks Rally (Dec 18)",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-21T03:42:40Z",
+   "reaktion": {
+    "start": 36.72,
     "seit": 0.0
    }
   },
@@ -536,7 +668,8 @@
    "gefunden": "2026-12-21T03:23:37Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -563,7 +696,8 @@
    "gefunden": "2026-12-21T03:23:37Z",
    "reaktion": {
     "start": 106.17,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -588,7 +722,8 @@
    "gefunden": "2026-12-21T02:45:55Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -613,7 +748,8 @@
    "gefunden": "2026-12-21T02:42:30Z",
    "reaktion": {
     "start": 337.76,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -18322,7 +18458,8 @@
    "reaktion": {
     "start": 141.22,
     "seit": 0.0,
-    "1h": null
+    "1h": null,
+    "1d": null
    }
   },
   {
@@ -18350,7 +18487,8 @@
    "reaktion": {
     "start": 141.22,
     "1h": null,
-    "seit": 0.0
+    "seit": 0.0,
+    "1d": null
    }
   },
   {
@@ -18378,7 +18516,8 @@
    "reaktion": {
     "start": 141.22,
     "seit": 0.0,
-    "1h": null
+    "1h": null,
+    "1d": null
    }
   },
   {
@@ -18406,7 +18545,8 @@
    "reaktion": {
     "start": 106.17,
     "seit": 0.0,
-    "1h": null
+    "1h": null,
+    "1d": null
    }
   },
   {
