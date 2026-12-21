@@ -1,7 +1,7 @@
 {
- "stand": "2026-12-21T15:02:18Z",
- "faelle": 570,
- "offen": 37,
+ "stand": "2026-12-21T15:17:21Z",
+ "faelle": 571,
+ "offen": 39,
  "kurve": [
   {
    "woche": "2026-W50",
@@ -12,7 +12,7 @@
   },
   {
    "woche": "2026-W51",
-   "faelle": 567,
+   "faelle": 568,
    "treffer": 0.54,
    "fehler": 4.26,
    "fehler_ki": 4.27
@@ -35,7 +35,7 @@
    "mittel": 1.59,
    "streuung": 4.02,
    "treffer": 0.69,
-   "mittel_3d": 6.08
+   "mittel_3d": 6.09
   },
   {
    "kategorie": "Markt",
@@ -53,7 +53,7 @@
    "mittel": 3.2,
    "streuung": 6.05,
    "treffer": null,
-   "mittel_3d": 9.41
+   "mittel_3d": 9.36
   },
   {
    "kategorie": "Markt",
@@ -62,7 +62,7 @@
    "mittel": 3.35,
    "streuung": 5.16,
    "treffer": null,
-   "mittel_3d": 9.67
+   "mittel_3d": 9.66
   },
   {
    "kategorie": "Produkt",
@@ -71,7 +71,7 @@
    "mittel": 2.37,
    "streuung": 4.7,
    "treffer": null,
-   "mittel_3d": 8.99
+   "mittel_3d": 9.01
   },
   {
    "kategorie": "Produkt",
@@ -89,14 +89,14 @@
    "mittel": 5.18,
    "streuung": 5.73,
    "treffer": null,
-   "mittel_3d": 9.66
+   "mittel_3d": 9.68
   },
   {
    "kategorie": "Allgemein",
    "richtung": 0,
    "n": 22,
-   "mittel": 1.29,
-   "streuung": 3.1,
+   "mittel": 1.27,
+   "streuung": 3.09,
    "treffer": null,
    "mittel_3d": 8.91
   },
@@ -107,7 +107,7 @@
    "mittel": 1.78,
    "streuung": 4.44,
    "treffer": 0.26,
-   "mittel_3d": 4.73
+   "mittel_3d": 4.75
   },
   {
    "kategorie": "Auftrag",
@@ -143,7 +143,7 @@
    "mittel": 3.86,
    "streuung": 6.05,
    "treffer": 0.78,
-   "mittel_3d": 10.08
+   "mittel_3d": 9.38
   },
   {
    "kategorie": "Analysten",
@@ -170,7 +170,7 @@
    "mittel": 2.68,
    "streuung": 5.64,
    "treffer": null,
-   "mittel_3d": 4.68
+   "mittel_3d": 4.57
   },
   {
    "kategorie": "Politik",
@@ -188,7 +188,7 @@
    "mittel": 1.1,
    "streuung": 3.22,
    "treffer": null,
-   "mittel_3d": 6.32
+   "mittel_3d": 5.62
   },
   {
    "kategorie": "Politik",
@@ -215,7 +215,7 @@
    "mittel": 1.48,
    "streuung": 6.34,
    "treffer": 0.36,
-   "mittel_3d": 2.6
+   "mittel_3d": 2.64
   },
   {
    "kategorie": "Lieferkette",
@@ -224,14 +224,14 @@
    "mittel": 0.04,
    "streuung": 3.56,
    "treffer": 0.6,
-   "mittel_3d": 1.11
+   "mittel_3d": 1.1
   },
   {
    "kategorie": "Kurs",
    "richtung": 1,
    "n": 10,
-   "mittel": 0.24,
-   "streuung": 2.88,
+   "mittel": 0.26,
+   "streuung": 2.89,
    "treffer": 0.7,
    "mittel_3d": -1.65
   },
@@ -344,6 +344,15 @@
    "mittel_3d": 4.77
   },
   {
+   "kategorie": "Kurs",
+   "richtung": -1,
+   "n": 5,
+   "mittel": -0.33,
+   "streuung": 2.81,
+   "treffer": 0.2,
+   "mittel_3d": null
+  },
+  {
    "kategorie": "Übernahme",
    "richtung": 1,
    "n": 4,
@@ -369,15 +378,6 @@
    "streuung": 0.74,
    "treffer": 1.0,
    "mittel_3d": 2.93
-  },
-  {
-   "kategorie": "Kurs",
-   "richtung": -1,
-   "n": 4,
-   "mittel": -0.76,
-   "streuung": 3.06,
-   "treffer": 0.25,
-   "mittel_3d": null
   },
   {
    "kategorie": "Prognose",
