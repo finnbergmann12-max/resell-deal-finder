@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-21T09:31:37+00:00",
- "runs": 201,
+ "updated": "2026-12-21T10:01:35+00:00",
+ "runs": 202,
  "deals": [
   {
    "id": "2898325",
@@ -59,7 +59,7 @@
     ],
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=iphone+16+pro+titan+wustensand+128+gb&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000"
    },
-   "seen_at": 1797845485,
+   "seen_at": 1797847284,
    "resale": 1000.0,
    "resale_range": [
     950.0,
@@ -196,7 +196,7 @@
     ],
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=pokemon+pokemon-sammelkartenspiel+ultra-premium-kollektion+30+jahre+tag&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=183456"
    },
-   "seen_at": 1797845485,
+   "seen_at": 1797847284,
    "resale": 300.0,
    "resale_range": [
     270.0,
@@ -458,7 +458,7 @@
     ],
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=apple+iphone+13+mini+128gb+mitternacht+farbe&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000"
    },
-   "seen_at": 1797845485,
+   "seen_at": 1797847284,
    "resale": 315.0,
    "resale_range": [
     300.0,
@@ -662,130 +662,6 @@
    "stale": true
   },
   {
-   "id": "2895860",
-   "title": "[ESM Computer] Apple MacBook Air 13\" M2 (2022), 8 GB / 500 GB SSD, Zustand \"sehr gut\" für 689,09 € inkl. Versand (mit Code GESCHENK10)",
-   "category": "apple",
-   "category_label": "Apple",
-   "merchant": "ESM-Computer",
-   "price": 764.99,
-   "list_price": null,
-   "deal_url": "https://www.mydealz.de/deals/esm-computer-apple-macbook-air-13-m2-2022-8-gb-500-gb-ssd-zustand-sehr-gut-fur-68909-eur-inkl-versand-mit-code-geschenk10-2895860?utm_source=rss&utm_medium=rss&utm_campaign=group-apple&utm_content=esm-computer-apple-macbook-air-13-m2-2022-8-gb-500-gb-ssd-zustand-sehr-gut-fur-68909-eur-inkl-versand-mit-code-geschenk10-2895860",
-   "shop_url": "https://www.mydealz.de/visit/threadmain/2895860",
-   "image": "",
-   "temperature": 0.0,
-   "published": 1797328821,
-   "product": {
-    "key": "apple-apple-macbook-air-13-m2",
-    "query": "apple macbook air 13 m2 2022 gb",
-    "core": [
-     "apple",
-     "macbook",
-     "air",
-     "13",
-     "m2",
-     "2022",
-     "gb"
-    ],
-    "strict": false,
-    "name": "[ESM Computer] Apple MacBook Air 13\" M2 (2022), 8 GB / 500 GB SSD, Zustand \"sehr"
-   },
-   "valuation": {
-    "source": "ki",
-    "basis": "KI-Schätzung mit Websuche",
-    "n": 0,
-    "median": 850.0,
-    "p25": 700.0,
-    "p75": 1000.0,
-    "lowest": null,
-    "cv": 0.131,
-    "trend": -0.1,
-    "sold_total": null,
-    "sold_per_30d": 0.0,
-    "days_to_sell": 120.0,
-    "confidence": 0.2,
-    "active": null,
-    "reason": "Die Websuche war nicht verfügbar (Nutzungslimit erreicht), daher gibt es keine belegten Verkaufspreise; 850 € ist eine grobe Schätzung für Neuware aus Restbeständen, die wegen des Nachfolgers M4 (2025) eher sinkt. Das Angebot ist zudem kein Neuware-Zustand, sondern \"sehr gut\", was den Wiederverkaufswert als Neuware nicht abdeckt.",
-    "product_name": "Apple MacBook Air 13\" M2 (2022), 8 GB RAM / 512 GB SSD (Angebot als 500 GB, Zustand \"sehr gut\", also gebraucht/aufbereit",
-    "samples": [],
-    "search_url": "https://www.ebay.de/sch/i.html?_nkw=apple+macbook+air+13+m2+2022+gb&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000"
-   },
-   "seen_at": 1797587322,
-   "resale": 850.0,
-   "resale_range": [
-    700.0,
-    1000.0
-   ],
-   "days_to_sell": 120.0,
-   "calibration": {
-    "price_factor": 1.0,
-    "days_factor": 1.0
-   },
-   "channels": {
-    "ebay": {
-     "label": "eBay (gewerblich)",
-     "sale": 850.0,
-     "fees": 93.85,
-     "profit": -10.34,
-     "roi_pct": -1.4
-    },
-    "kleinanzeigen": {
-     "label": "Kleinanzeigen",
-     "sale": 790.5,
-     "fees": 0.0,
-     "profit": 25.51,
-     "roi_pct": 3.3
-    },
-    "amazon": {
-     "label": "Amazon (FBM)",
-     "sale": 875.5,
-     "fees": 131.32,
-     "profit": -22.32,
-     "roi_pct": -2.9
-    }
-   },
-   "best_channel": "kleinanzeigen",
-   "risk": {
-    "score": 79,
-    "label": "hoch",
-    "parts": {
-     "daten": 0.8,
-     "streuung": 0.37,
-     "liquiditaet": 1,
-     "puffer": 0.9,
-     "storno": 0.0,
-     "markt": 0.4
-    },
-    "reasons": [
-     "wenig Vergleichsdaten (0 passende Verkäufe)",
-     "Verkauf dauert eher lange (~120 Tage)",
-     "kleiner Puffer: Marktpreis darf nur 3 % fallen",
-     "Preise fallen gerade (-10 % in 3 Wochen)",
-     "Marktwert ist eine KI-Schätzung, kurz die eBay-Verkäufe prüfen"
-    ],
-    "storno_p": 0.0
-   },
-   "success_p": 0.45,
-   "success_source": "Schätzung aus Risiko",
-   "expected_profit": 11.4,
-   "qualifies": false,
-   "status": "ok",
-   "shop_url_resolved": "https://www.esm-computer.de/apple-macbook-air-a2681-13-2022-apple-m2-8-gb-500-gb-ssd-webcam-space-gray-sehr-gut-1035732?utm_medium=affiliate&source=aw&sv1=affiliate&sv_campaign_id=88787&awc=117833_1797553207_56bb8e3e776ce6a08155b17312aebdbd",
-   "checkout": {
-    "url": "https://www.esm-computer.de/apple-macbook-air-a2681-13-2022-apple-m2-8-gb-500-gb-ssd-webcam-space-gray-sehr-gut-1035732?utm_medium=affiliate&source=aw&sv1=affiliate&sv_campaign_id=88787&awc=117833_1797553207_56bb8e3e776ce6a08155b17312aebdbd",
-    "type": "product",
-    "label": "Zum Angebot im Shop"
-   },
-   "alerted": false,
-   "history": [
-    [
-     "2026-12-18",
-     850.0,
-     0
-    ]
-   ],
-   "stale": true
-  },
-  {
    "id": "2896411",
    "title": "Otto (UP+) Lego Botanicals Dunkles Blumengesteck 11513",
    "category": "lego",
@@ -973,7 +849,7 @@
     ],
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=apple+airpods+pro+in-ear+kopfhorer+bluetooth+white&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000"
    },
-   "seen_at": 1797845485,
+   "seen_at": 1797847284,
    "resale": 220.0,
    "resale_range": [
     200.0,
@@ -1430,7 +1306,7 @@
     "samples": [],
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+60492&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006"
    },
-   "seen_at": 1797845485,
+   "seen_at": 1797847284,
    "resale": 16.5,
    "resale_range": [
     14.0,
@@ -1777,7 +1653,7 @@
     "samples": [],
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+60496&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006"
    },
-   "seen_at": 1797845485,
+   "seen_at": 1797847284,
    "resale": 30.0,
    "resale_range": [
     27.0,
@@ -1884,7 +1760,7 @@
     "samples": [],
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+72163&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006"
    },
-   "seen_at": 1797845485,
+   "seen_at": 1797847284,
    "resale": 44.0,
    "resale_range": [
     40.0,
@@ -1996,7 +1872,7 @@
     "samples": [],
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+40820&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006"
    },
-   "seen_at": 1797845485,
+   "seen_at": 1797847284,
    "resale": 35.0,
    "resale_range": [
     28.0,
@@ -2578,7 +2454,7 @@
     ],
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+11381&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006"
    },
-   "seen_at": 1797845485,
+   "seen_at": 1797847284,
    "resale": 70.0,
    "resale_range": [
     60.0,
@@ -2795,7 +2671,7 @@
     "samples": [],
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+60497&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006"
    },
-   "seen_at": 1797845485,
+   "seen_at": 1797847284,
    "resale": 30.0,
    "resale_range": [
     27.0,
@@ -3129,7 +3005,7 @@
     "samples": [],
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=apple+airtag+gen+4er+pack+tracker&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000"
    },
-   "seen_at": 1797845485,
+   "seen_at": 1797847284,
    "resale": 65.0,
    "resale_range": [
     55.0,
@@ -3838,7 +3714,7 @@
     "samples": [],
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+42172&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006"
    },
-   "seen_at": 1797845485,
+   "seen_at": 1797847284,
    "resale": 260.0,
    "resale_range": [
     220.0,
@@ -4148,7 +4024,8 @@
      1900.0,
      0
     ]
-   ]
+   ],
+   "stale": true
   },
   {
    "id": "2897526",
@@ -4332,7 +4209,7 @@
     "samples": [],
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=13+apple+ipad+air+m4+2026+128gb&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000"
    },
-   "seen_at": 1797845485,
+   "seen_at": 1797847284,
    "resale": 850.0,
    "resale_range": [
     750.0,
@@ -4449,7 +4326,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=apple+iphone+17+pro+256gb+freenet+allnet&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1797845485,
+   "seen_at": 1797847284,
    "status": "kein_marktwert"
   },
   {
@@ -4481,7 +4358,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+76339&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1797845485,
+   "seen_at": 1797847284,
    "status": "kein_marktwert"
   },
   {
@@ -4519,7 +4396,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=apple+macbook+air+13+m5+24gb+1tb&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1797845485,
+   "seen_at": 1797847284,
    "status": "kein_marktwert"
   },
   {
@@ -4551,7 +4428,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+75452&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1797845485,
+   "seen_at": 1797847284,
    "status": "kein_marktwert"
   },
   {
@@ -4589,7 +4466,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=apple+iphone+18+pro+256+gb+burgunder&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1797845485,
+   "seen_at": 1797847284,
    "status": "kein_marktwert"
   },
   {
@@ -4621,7 +4498,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+40879&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1797845485,
+   "seen_at": 1797847284,
    "status": "kein_marktwert"
   },
   {
@@ -4655,7 +4532,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=apple+pencil+pro&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1797845485,
+   "seen_at": 1797847284,
    "status": "kein_marktwert"
   },
   {
@@ -4687,7 +4564,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+75379&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1797845485,
+   "seen_at": 1797847284,
    "status": "kein_marktwert"
   },
   {
@@ -4725,7 +4602,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=apple+watch+ultra+49+mm+titan+natur&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1797845485,
+   "seen_at": 1797847284,
    "status": "kein_marktwert"
   },
   {
@@ -4757,7 +4634,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+75389&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1797845485,
+   "seen_at": 1797847284,
    "status": "kein_marktwert"
   },
   {
@@ -4789,7 +4666,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+40806&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1797845485,
+   "seen_at": 1797847284,
    "status": "kein_marktwert"
   },
   {
@@ -4827,7 +4704,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=apple+ipad+pro+12+9-inch+space+grau&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1797845485,
+   "seen_at": 1797847284,
    "status": "kein_marktwert"
   },
   {
@@ -4861,7 +4738,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=apple+pencil+usb-c&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1797845485,
+   "seen_at": 1797847284,
    "status": "kein_marktwert"
   },
   {
@@ -4893,7 +4770,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+77238&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1797845485,
+   "seen_at": 1797847284,
    "status": "kein_marktwert"
   },
   {
@@ -4925,7 +4802,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+42221&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1797845485,
+   "seen_at": 1797847284,
    "status": "kein_marktwert"
   },
   {
@@ -4964,7 +4841,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=apple+iphone+18+pro+max+512+gb&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000",
     "note": "KI hat keinen belastbaren Marktwert gefunden: Die Suche fand nur US-eBay-Angebote mit Festpreisen von etwa 1.300 bis 1.540 USD, aber keine verkauften Neuware-Preise in Deutschland und keine aktuellen deutschen Handelspreise, daher lässt sich kein"
    },
-   "seen_at": 1797845485,
+   "seen_at": 1797847284,
    "status": "kein_marktwert"
   },
   {
@@ -4996,7 +4873,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+75446&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1797845485,
+   "seen_at": 1797847284,
    "status": "kein_marktwert"
   },
   {
@@ -5028,7 +4905,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+60494&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1797845485,
+   "seen_at": 1797847284,
    "status": "kein_marktwert"
   },
   {
@@ -5067,7 +4944,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=apple+airtag+generation+4er+pack+lieferando+tracker&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000",
     "note": "KI hat keinen belastbaren Marktwert gefunden: Die Websuche war nicht verfügbar (Limit erreicht), daher gibt es keine verifizierten eBay-Verkaufs- oder Preisdaten. Der Wert von etwa 49 € orientiert sich nur grob am Deal-Preis und ist eine unbelegt"
    },
-   "seen_at": 1797845485,
+   "seen_at": 1797847284,
    "status": "kein_marktwert"
   },
   {
@@ -5099,7 +4976,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+60454&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1797845485,
+   "seen_at": 1797847284,
    "status": "kein_marktwert"
   },
   {
@@ -5131,7 +5008,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+21591&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1797845485,
+   "seen_at": 1797847284,
    "status": "kein_marktwert"
   },
   {
@@ -5163,7 +5040,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+75447&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1797845485,
+   "seen_at": 1797847284,
    "status": "kein_marktwert"
   },
   {
