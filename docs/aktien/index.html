@@ -110,6 +110,13 @@ main{padding:14px 16px calc(env(safe-area-inset-bottom) + 30px)}
 
 .react{display:flex;flex-wrap:wrap;gap:4px 12px;margin-top:8px;font-size:12.5px;color:var(--muted)}
 .react b{font-variant-numeric:tabular-nums}
+.exp{margin-top:6px;font-size:12.5px;color:var(--muted);background:var(--bg);border:1px dashed var(--line);border-radius:8px;padding:5px 8px}
+.exp b{color:var(--text);font-variant-numeric:tabular-nums}
+.wbars{display:flex;align-items:flex-end;gap:6px;height:90px;margin:6px 0 4px;padding:0 2px}
+.wbars div{flex:1;min-width:14px;max-width:46px;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;font-size:10.5px;color:var(--muted)}
+.wbars i{display:block;width:100%;border-radius:4px 4px 0 0;background:var(--green);opacity:.85}
+.wbars i.low{background:var(--red)}
+.note{font-size:12.5px;padding:8px 10px;border-radius:8px;background:var(--card);border:1px solid var(--line);margin-bottom:10px}
 .hit{font-weight:800}.hit.ok{color:var(--green)}.hit.no{color:var(--red)}
 .rm{background:none;border:0;color:var(--muted);font-size:16px;cursor:pointer;padding:0 0 0 6px;line-height:1}
 .rm:hover{color:var(--red)}
@@ -160,7 +167,7 @@ dialog input{width:100%;font:inherit;padding:9px 10px;border-radius:10px;border:
       <button data-v="overview" class="on">Übersicht</button>
       <button data-v="news">News</button>
       <button data-v="graph">Zusammenhänge</button>
-      <button data-v="stats">Long/Short</button>
+      <button data-v="stats">Lernen</button>
       <button data-v="pos">Positionen</button>
     </nav>
   </div>
@@ -192,8 +199,16 @@ dialog input{width:100%;font:inherit;padding:9px 10px;border-radius:10px;border:
   </section>
 
   <section id="stats" class="view">
+    <h3 class="section" style="margin-top:0">🧠 Lernkurve</h3>
+    <div class="sub" style="margin-bottom:8px">Nach jeder Meldung misst das Radar, wie sich der Kurs wirklich bewegt hat, und rechnet die allgemeine Marktbewegung (Nasdaq) heraus. Gleiche Meldungen am selben Tag zählen als ein Fall. Daraus lernt es, wie stark ähnliche Meldungen den Kurs bewegen, und passt die erwartete Spanne neuer Meldungen daran an.</div>
+    <div id="lernNote"></div>
+    <div class="kpis" id="lernKpis"></div>
+    <div class="sub">Richtung getroffen je Woche</div>
+    <div class="wbars" id="lernBars"></div>
+    <div class="tablewrap"><table class="st" id="lernTable"></table></div>
+    <h3 class="section">Long- und Short-Signale</h3>
     <div class="kpis" id="statKpis"></div>
-    <div class="sub" style="margin-bottom:10px">Long-Signal = Meldung, die die KI als positiv einschätzt. Short-Signal = negativ. „Treffer“ heißt: Der Kurs hat sich einen Tag nach der Meldung in die erwartete Richtung bewegt. Darin steckt auch die allgemeine Marktbewegung, die Zahlen werden mit der Zeit aussagekräftiger.</div>
+    <div class="sub" style="margin-bottom:10px">Long-Signal = Meldung, die die KI als positiv einschätzt. Short-Signal = negativ. „Treffer“ heißt: Der Kurs hat sich einen Tag nach der Meldung in die erwartete Richtung bewegt, ohne die allgemeine Marktbewegung (wo schon gemessen).</div>
     <div class="tablewrap"><table class="st" id="statTable"></table></div>
     <h3 class="section">Leerverkäufe (Short Interest, US-Aktien)</h3>
     <div class="sub" style="margin-bottom:8px">Wie viele Aktien leerverkauft sind, laut Börsenmeldung zweimal im Monat. Steigende Zahlen heißen: mehr Marktteilnehmer setzen auf fallende Kurse. „Tage zum Eindecken“ = wie viele Handelstage die Leerverkäufer bräuchten, um ihre Position zurückzukaufen.</div>
@@ -265,7 +280,7 @@ function stats(list){
 
 /* ---------- Ausblenden (sofort, nur auf diesem Gerät) ---------- */
 const HID_KEY = 'radar-ausgeblendet';
-let RAW = null, RAW_NEWS = [];
+let RAW = null, RAW_NEWS = [], LERN = null;
 const getHidden = () => { try { return JSON.parse(localStorage.getItem(HID_KEY)) || []; } catch(e){ return []; } };
 function applyHidden(){
   const h = new Set(getHidden());
@@ -314,6 +329,7 @@ async function load(){
       fetch('data/radar.json' + bust).then(r => r.json()),
       fetch('data/news.json' + bust).then(r => r.json()).then(d => d.meldungen || [])
     ]);
+    LERN = await fetch('data/lernen.json' + bust).then(r => r.ok ? r.json() : null).catch(() => null);
   } catch(e){ document.getElementById('stand').textContent = 'Daten konnten nicht geladen werden.'; return; }
   applyHidden();
   const m = document.getElementById('method');
@@ -569,21 +585,26 @@ document.getElementById('pclose').onclick = clearSel;
 const pc = v => v == null ? '–' : (v > 0 ? '+' : '') + v.toFixed(1).replace('.', ',') + ' %';
 const pcCls = v => v == null ? 'flat' : v > 0 ? 'up' : v < 0 ? 'down' : 'flat';
 function hitOf(n){
-  const r = n.reaktion || {}, v = r['1d'] ?? null;
+  const r = n.reaktion || {}, v = r['1d_b'] ?? r['1d'] ?? null;
   if (v == null || !n.stimmung) return null;
   return Math.sign(v) === Math.sign(n.stimmung);
 }
 function reactHtml(n){
   const e = n.erwartung, r = n.reaktion || {};
   const parts = [];
-  if (e && (e[0] || e[1])) parts.push(`Erwartet: <b class="${pcCls((e[0] + e[1]) / 2)}">${e[0] === e[1] ? pc(e[0]) : pc(e[0]).replace(' %', '') + ' bis ' + pc(e[1])}</b>`);
-  if (r['1h'] != null) parts.push(`nach 1 Std: <b class="${pcCls(r['1h'])}">${pc(r['1h'])}</b>`);
-  if (r['1d'] != null) parts.push(`nach 1 Tag: <b class="${pcCls(r['1d'])}">${pc(r['1d'])}</b>`);
+  if (e && (e[0] || e[1])) parts.push(`Erwartet${n.erfahrung ? ' (mit Erfahrung)' : ''}: <b class="${pcCls((e[0] + e[1]) / 2)}">${e[0] === e[1] ? pc(e[0]) : pc(e[0]).replace(' %', '') + ' bis ' + pc(e[1])}</b>`);
+  for (const [k, lbl] of [['15m', 'nach 15 Min'], ['1h', 'nach 1 Std'], ['1d', 'nach 1 Tag'], ['3d', 'nach 3 Tagen']]){
+    if (r[k] == null) continue;
+    const b = r[k + '_b'];
+    parts.push(`${lbl}: <b class="${pcCls(r[k])}">${pc(r[k])}</b>` + (b != null && (k === '1d' || k === '3d') ? ` <span title="ohne allgemeine Marktbewegung">(ohne Markt <b class="${pcCls(b)}">${pc(b)}</b>)</span>` : ''));
+  }
   if (r.seit != null) parts.push(`seit Meldung: <b class="${pcCls(r.seit)}">${pc(r.seit)}</b>`);
   const h = hitOf(n);
   if (h != null) parts.push(`<span class="hit ${h ? 'ok' : 'no'}">${h ? '✓ Richtung getroffen' : '✗ Richtung verfehlt'}</span>`);
-  if (!parts.length) return '';
-  return `<div class="react">${parts.join('<span>·</span>')}</div>`;
+  const x = n.erfahrung;
+  const exp = x ? `<div class="exp">🧠 Erfahrung (${esc(x.kategorie)}, ${x.ebene === 'aktie' ? 'diese Aktie' : 'alle Aktien'}): Kurs nach 1 Tag im Schnitt <b class="${pcCls(x.mittel)}">${pc(x.mittel)}</b> ohne Markt${x.treffer != null ? `, Richtung stimmte <b>${Math.round(x.treffer * 100)} %</b>` : ''} · ${x.n} Fälle</div>` : '';
+  if (!parts.length) return exp;
+  return `<div class="react">${parts.join('<span>·</span>')}</div>` + exp;
 }
 
 /* ---------- Statistik ---------- */
@@ -603,7 +624,34 @@ function maxLev(s, t = 30, p = .10){ let best = 1; for (let L = 1; L <= 50; L +=
 const riskOf = p => p < .1 ? ['niedrig', 0] : p < .3 ? ['mittel', 1] : p < .6 ? ['hoch', 2] : ['sehr hoch', 3];
 const fmtN = v => v == null ? '–' : v >= 1e9 ? (v / 1e9).toFixed(2).replace('.', ',') + ' Mrd.' : v >= 1e6 ? (v / 1e6).toFixed(1).replace('.', ',') + ' Mio.' : Math.round(v).toLocaleString('de-DE');
 
+function renderLearn(){
+  const L = LERN, pr = x => x == null ? '–' : Math.round(x * 100) + ' %';
+  const note = document.getElementById('lernNote'), kpis = document.getElementById('lernKpis');
+  if (!L){ note.innerHTML = '<div class="note">Noch keine Lerndaten. Sie entstehen mit den nächsten Scans.</div>'; kpis.innerHTML = ''; return; }
+  const k = L.kosten || {};
+  note.innerHTML = k.pause_bis ? `<div class="note">⚠️ KI pausiert (${esc(k.grund || 'Budget')}). Bis dahin schätzt das Radar mit einfachen Regeln, das Lernen läuft trotzdem weiter.</div>` : '';
+  const last = (L.kurve || []).filter(w => w.treffer != null).slice(-1)[0];
+  const errs = (L.kurve || []).slice(-4);
+  const avgE = f => { const v = errs.map(w => w[f]).filter(x => x != null); return v.length ? v.reduce((a, b) => a + b, 0) / v.length : null; };
+  const e1 = avgE('fehler'), e2 = avgE('fehler_ki');
+  const usd = v => v == null ? '–' : v.toFixed(2).replace('.', ',') + ' $';
+  kpis.innerHTML = `
+    <div class="kpi"><span>Ausgewertete Fälle</span><b>${L.faelle}</b><span>${L.offen} warten noch auf den 1-Tages-Kurs</span></div>
+    <div class="kpi"><span>Richtung getroffen (letzte Woche)</span><b>${pr(last && last.treffer)}</b><span>${last ? last.faelle + ' Fälle' : 'noch keine'}</span></div>
+    <div class="kpi"><span>Ø Abweichung der Erwartung</span><b>${e1 == null ? '–' : e1.toFixed(1).replace('.', ',') + ' %-Pkt.'}</b><span>KI allein: ${e2 == null ? '–' : e2.toFixed(1).replace('.', ',') + ' %-Pkt.'}</span></div>
+    <div class="kpi"><span>KI-Kosten heute</span><b>${usd(k.heute_usd)}</b><span>30 Tage: ${usd(k['30_tage_usd'])}${k.budget_pro_tag_usd != null ? ' · Limit ' + usd(k.budget_pro_tag_usd) + '/Tag' : ''}</span></div>`;
+  const weeks = (L.kurve || []).slice(-10);
+  document.getElementById('lernBars').innerHTML = weeks.length ? weeks.map(w => w.treffer == null ? `<div>–<span>${esc(w.woche.slice(-3))}</span></div>` :
+    `<div><span>${Math.round(w.treffer * 100)}%</span><i class="${w.treffer < .5 ? 'low' : ''}" style="height:${Math.max(4, w.treffer * 70)}px"></i><span>${esc(w.woche.slice(-3))}</span></div>`).join('') : '<div class="sub">noch keine Wochen</div>';
+  const rName = {1: '<span class="up">positiv</span>', '-1': '<span class="down">negativ</span>', 0: 'neutral'};
+  const rows = (L.arten || []).filter(a => a.n >= 3).slice(0, 20);
+  document.getElementById('lernTable').innerHTML = '<tr><th>Art der Meldung</th><th>eingeschätzt</th><th>Fälle</th><th>Ø Kurs nach 1 Tag</th><th>Ø nach 3 Tagen</th><th>Richtung stimmt</th></tr>' +
+    (rows.length ? rows.map(a => `<tr><td><b>${esc(a.kategorie)}</b></td><td>${rName[a.richtung]}</td><td>${a.n}</td><td class="${pcCls(a.mittel)}">${pc(a.mittel)}</td><td class="${pcCls(a.mittel_3d)}">${pc(a.mittel_3d)}</td><td>${a.richtung ? pr(a.treffer) : '–'}</td></tr>`).join('')
+      : '<tr><td colspan="6" class="sub">Ab 3 Fällen je Art erscheint hier, wie der Kurs bisher reagiert hat.</td></tr>');
+}
+
 function renderStats(){
+  renderLearn();
   const all = NEWS.filter(n => n.methode === 'ki');
   const longs = all.filter(n => n.stimmung > 0), shorts = all.filter(n => n.stimmung < 0);
   const rate = l => { const h = l.map(hitOf).filter(x => x != null); return h.length ? [h.filter(Boolean).length / h.length, h.length] : [null, 0]; };

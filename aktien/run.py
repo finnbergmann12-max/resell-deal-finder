@@ -14,12 +14,17 @@ from pathlib import Path
 
 import yaml
 
-from . import analyze, matching, prices, shorts, sources
+import hashlib
+import re
+
+from . import analyze, lernen, matching, prices, shorts, sources
 
 ROOT = Path(__file__).resolve().parent.parent
 CONFIG = ROOT / "aktien.yaml"
 RELATIONS = Path(__file__).resolve().parent / "relations.yaml"
 STATE = ROOT / "data" / "aktien" / "seen.json"
+CASES = ROOT / "data" / "aktien" / "faelle.json"     # gelernte Fälle, dauerhaft (1 Jahr)
+COSTS = ROOT / "data" / "aktien" / "kosten.json"     # KI-Kosten je Tag
 OUT = ROOT / "docs" / "aktien" / "data"
 
 
@@ -89,28 +94,15 @@ def build_graph(watchlist, nodes, links) -> dict:
     return {"knoten": g_nodes, "kanten": g_edges}
 
 
-def _pct(a: float | None, b: float | None) -> float | None:
-    return round((b / a - 1) * 100, 2) if a and b else None
+def add_reaction(item: dict, quote: dict | None, market: dict | None = None) -> None:
+    """Misst, wie sich der Kurs nach der Meldung tatsächlich bewegt hat (siehe lernen.measure)."""
+    lernen.measure(item, quote, market, int(now().timestamp()))
 
 
-def add_reaction(item: dict, quote: dict | None) -> None:
-    """Misst, wie sich der Kurs nach der Meldung tatsächlich bewegt hat."""
-    if not quote:
-        return
-    intra = quote.get("intraday") or []
-    ts = int(parse_iso(item["zeit"]).timestamp())
-    r = dict(item.get("reaktion") or {})
-    if r.get("start") is None and intra and ts >= intra[0][0]:
-        r["start"] = prices.price_before(intra, ts)
-    start = r.get("start")
-    if start:
-        now_ts = int(now().timestamp())
-        for key, delta in (("1h", 3600), ("1d", 86400)):
-            if r.get(key) is None and now_ts >= ts + delta and intra:
-                r[key] = _pct(start, prices.price_after(intra, ts + delta))
-        r["seit"] = _pct(start, quote.get("preis"))
-    if r:
-        item["reaktion"] = r
+def title_key(ticker: str, title: str) -> str:
+    """Gleiche Nachricht aus mehreren Quellen erkennen: Überschrift vereinfacht vergleichen."""
+    t = re.sub(r"[^a-z0-9äöüß]+", " ", title.lower()).strip()
+    return f"t:{ticker}:" + hashlib.sha1(t.encode()).hexdigest()[:16]
 
 
 def push(item: dict, stock: dict) -> None:
@@ -133,7 +125,9 @@ def run(offline: bool = False) -> None:
     watchlist, settings, nodes, links = load_config()
     model = settings.get("ki_modell", "claude-opus-5-5")
     keep_days = int(settings.get("tage_behalten", 21))
-    max_new = int(settings.get("max_neu_pro_aktie", 12))
+    max_new = int(settings.get("max_neu_pro_aktie", 5))
+    budget = settings.get("ki_budget_pro_tag_usd")
+    market_ticker = settings.get("markt_index", "QQQ")
     push_min = int(settings.get("push_ab_wichtigkeit", 4))
     # Aktien im Depot (privat als Repo-Variable FOKUS_AKTIEN, z. B. "IONQ,QBTS"): mehr Meldungen, früherer Push
     fokus = {t.strip().upper() for t in os.environ.get("FOKUS_AKTIEN", "").split(",") if t.strip()}
@@ -145,6 +139,14 @@ def run(offline: bool = False) -> None:
     first_run = not seen
     old_news: list[dict] = load_json(OUT / "news.json", {}).get("meldungen", [])
     by_ticker = {s["ticker"]: s for s in watchlist}
+    cases: dict = load_json(CASES, {})
+    memory = lernen.build_memory(cases)
+
+    today = now().strftime("%Y-%m-%d")
+    costs: dict = load_json(COSTS, {})
+    day = costs.get(today) or {"usd": 0.0, "aufrufe": 0}
+    analyze.BUDGET.update(limit=float(budget) if budget is not None else None, heute=day["usd"],
+                          aufrufe=day["aufrufe"], pause_bis=costs.get("pause_bis"))
 
     print(f"Aktien-Radar: {len(watchlist)} Aktien, KI {'an (' + model + ')' if analyze.available() else 'aus (Regel-Schätzung)'}")
 
@@ -180,13 +182,20 @@ def run(offline: bool = False) -> None:
 
     # 3) neue Meldungen filtern und einschätzen
     new_items: list[dict] = []
-    for t, arts in candidates.items():
+    # Depot-Aktien zuerst, damit sie KI-Budget bekommen, bevor es aufgebraucht ist
+    for t, arts in sorted(candidates.items(), key=lambda kv: kv[0].upper() not in fokus):
         stock = by_ticker[t]
         uniq: dict[str, dict] = {}
-        for a in arts:
+        titles: set[str] = set()
+        for a in sorted(arts, key=lambda a: a["zeit"]):
             key = f"{a['id']}:{t}"
             if key in seen or parse_iso(a["zeit"]) < cutoff:
                 continue
+            tk = title_key(t, a["titel"])
+            if tk in seen or tk in titles:
+                seen[key] = iso(now())  # dieselbe Nachricht von einer anderen Seite: nicht noch einmal bewerten
+                continue
+            titles.add(tk)
             uniq.setdefault(key, a)
         limit = max_new * 2 if t.upper() in fokus else max_new
         fresh = sorted(uniq.values(), key=lambda a: a["zeit"], reverse=True)[:limit]
@@ -194,10 +203,15 @@ def run(offline: bool = False) -> None:
             continue
         stock_links = [l for l in links.get(t, []) if l["ziel"] in nodes or l["ziel"] in by_ticker]
         allowed = {l["ziel"] for l in stock_links}
-        verdicts = analyze.assess(stock, fresh, stock_links, nodes, model)
+        # Nur frische Meldungen (letzte 2 Tage) gehen an die KI, ältere bekommen die kostenlose Regel-Schätzung
+        recent = [a for a in fresh if parse_iso(a["zeit"]) >= fresh_cutoff]
+        older = [a for a in fresh if parse_iso(a["zeit"]) < fresh_cutoff]
+        verdicts = analyze.assess(stock, recent, stock_links, nodes, model, erfahrung=lernen.hint_text(memory, t))
+        verdicts.update(analyze.assess(stock, older, stock_links, nodes, model, ki=False))
         for a in fresh:
             key = f"{a['id']}:{t}"
             seen[key] = iso(now())
+            seen[title_key(t, a["titel"])] = iso(now())
             v = verdicts[a["id"]]
             if not v.pop("relevant", True):
                 continue
@@ -209,6 +223,7 @@ def run(offline: bool = False) -> None:
                     **{k: a[k] for k in ("link", "quelle", "zeit")},
                     "via": a.get("via"), "via_name": a.get("via_name"), "knoten": sorted(knoten), **v,
                     "gefunden": iso(now())}
+            lernen.apply_experience(item, memory)
             new_items.append(item)
         print(f"  {stock['name']}: {len(fresh)} neu eingeschätzt")
 
@@ -245,13 +260,34 @@ def run(offline: bool = False) -> None:
                 short = {**fresh_short, "geholt": iso(now())}
         aktien.append({"ticker": s["ticker"], "name": s["name"], "kurs": q, "leerverkauf": short})
 
-    # 6) tatsächliche Kursreaktion je Meldung (vor der Meldung -> 1 Std, 1 Tag, heute)
-    quotes = {a["ticker"]: a["kurs"] for a in aktien if a["kurs"]}
+    # 6) tatsächliche Kursreaktion je Meldung (15 Min, 1 Std, 1 Tag, 3 Tage; roh und ohne Marktbewegung)
+    quotes = {a["ticker"]: a["kurs"] for a in aktien if a["kurs"] and a["kurs"].get("intraday") is not None}
+    market = None if offline else prices.quote(market_ticker)
     for it in news:
-        add_reaction(it, quotes.get(it["ticker"]))
-    for a in aktien:  # Intraday-Kurse nur zum Rechnen, nicht für die App speichern
+        add_reaction(it, quotes.get(it["ticker"]), market)
+    for a in aktien:  # Intraday- und Rechenkurse nur zum Rechnen, nicht für die App speichern
         if a["kurs"]:
-            a["kurs"] = {k: v for k, v in a["kurs"].items() if k != "intraday"}
+            a["kurs"] = {k: v for k, v in a["kurs"].items() if k not in ("intraday", "taeglich")}
+
+    # 7) lernen: Fälle aktualisieren (1 Jahr behalten), Lernkurve für die App
+    cases = lernen.update_cases(cases, news)
+    year_ago = (now() - timedelta(days=365)).strftime("%Y-%m-%d")
+    cases = {k: v for k, v in cases.items() if v["datum"] >= year_ago and v["ticker"] in by_ticker}
+    lern = lernen.learning_curve(cases)
+
+    # KI-Kosten des Tages speichern (30 Tage)
+    costs[today] = {"usd": round(analyze.BUDGET["heute"], 4), "aufrufe": analyze.BUDGET["aufrufe"]}
+    if analyze.BUDGET.get("pause_bis"):
+        costs["pause_bis"] = analyze.BUDGET["pause_bis"]
+        costs["grund"] = analyze.BUDGET.get("grund", costs.get("grund"))
+    month_ago = (now() - timedelta(days=30)).strftime("%Y-%m-%d")
+    costs = {k: v for k, v in costs.items() if not k[:1].isdigit() or k >= month_ago}
+    tage = {k: v for k, v in costs.items() if k[:1].isdigit()}
+    lern["kosten"] = {"heute_usd": costs[today]["usd"], "aufrufe_heute": costs[today]["aufrufe"],
+                      "30_tage_usd": round(sum(v["usd"] for v in tage.values()), 2),
+                      "budget_pro_tag_usd": float(budget) if budget is not None else None,
+                      "pause_bis": costs.get("pause_bis") if costs.get("pause_bis", "") > iso(now()) else None,
+                      "grund": costs.get("grund") if costs.get("pause_bis", "") > iso(now()) else None}
 
     radar = {
         "stand": iso(now()),
@@ -263,6 +299,10 @@ def run(offline: bool = False) -> None:
     save_json(OUT / "news.json", {"stand": radar["stand"], "meldungen": news})
     save_json(OUT / "radar.json", radar)
     save_json(STATE, seen)
+    save_json(CASES, cases)
+    save_json(COSTS, costs)
+    save_json(OUT / "lernen.json", {"stand": radar["stand"], **lern})
+    print(f"Lernen: {lern['faelle']} ausgewertete Fälle, KI-Kosten heute {costs[today]['usd']:.3f} $ ({costs[today]['aufrufe']} Anfragen)")
     print(f"Fertig: {len(new_items)} neue Meldungen, {len(news)} insgesamt")
 
 

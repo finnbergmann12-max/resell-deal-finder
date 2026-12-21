@@ -70,4 +70,62 @@ def test_reaction_measurement():
     intra = [[t0 - 900, 100.0], [t0 + 3600, 102.0], [t0 + 86400, 95.0]]
     item = {"zeit": run.iso(run.datetime.fromtimestamp(t0, run.timezone.utc))}
     run.add_reaction(item, {"preis": 110.0, "intraday": intra})
-    assert item["reaktion"] == {"start": 100.0, "1h": 2.0, "1d": -5.0, "seit": 10.0}
+    assert item["reaktion"] == {"start": 100.0, "15m": 2.0, "1h": 2.0, "1d": -5.0, "seit": 10.0}
+
+
+def test_reaction_without_market_move():
+    from aktien import run
+    import time
+    t0 = int(time.time()) - 4 * 86400
+    stock = {"preis": 100.0, "intraday": [], "taeglich": [[t0 - 3600, 100.0], [t0 + 86400 + 60, 104.0], [t0 + 3 * 86400 + 60, 101.0]]}
+    market = {"preis": 50.0, "intraday": [], "taeglich": [[t0 - 3600, 50.0], [t0 + 86400 + 60, 51.0], [t0 + 3 * 86400 + 60, 49.0]]}
+    item = {"zeit": run.iso(run.datetime.fromtimestamp(t0, run.timezone.utc))}
+    run.add_reaction(item, stock, market)
+    r = item["reaktion"]
+    assert r["1d"] == 4.0 and r["1d_b"] == 2.0   # Aktie +4 %, Markt +2 % -> Meldung +2 %
+    assert r["3d"] == 1.0 and r["3d_b"] == 3.0
+
+
+def test_learning_memory_and_experience():
+    from aktien import lernen
+    news = []
+    for d in range(12):  # 12 Tage mit positiver Auftragsmeldung, danach jeweils +3 % ohne Markt
+        news.append({"ticker": "IONQ", "zeit": f"2026-11-{d + 1:02d}T15:00:00Z", "kategorie": "Auftrag",
+                     "stimmung": 1, "wichtigkeit": 3, "methode": "ki", "erwartung": [0.0, 1.0],
+                     "reaktion": {"1d_b": 3.0}})
+    news.append(dict(news[0], reaktion={"1d_b": 5.0}))  # gleiche Meldung am selben Tag zählt nicht doppelt
+    cases = lernen.update_cases({}, news)
+    assert len(cases) == 12
+    mem = lernen.build_memory(cases)
+    e = lernen.lookup(mem, "IONQ", "Auftrag", 1)
+    assert e["ebene"] == "aktie" and e["n"] == 12 and e["treffer"] == 1.0
+    item = {"ticker": "IONQ", "kategorie": "Großauftrag", "stimmung": 2, "erwartung": [0.0, 1.0]}
+    item["kategorie"] = "Auftrag"
+    lernen.apply_experience(item, mem)
+    assert item["erwartung_ki"] == [0.0, 1.0]
+    assert 1.0 < sum(item["erwartung"]) / 2 < 3.0   # Richtung Erfahrung (+3 %) verschoben
+    assert item["erfahrung"]["n"] == 12
+    curve = lernen.learning_curve(cases)
+    assert curve["faelle"] == 12 and curve["kurve"][0]["treffer"] == 1.0
+    assert "Auftrag, positiv" in lernen.hint_text(mem, "IONQ")
+
+
+def test_category_normalization():
+    from aktien import lernen
+    assert lernen.kategorie("Quartalszahlen") == "Zahlen"
+    assert lernen.kategorie("Analysten") == "Analysten"
+    assert lernen.kategorie("Kooperation") == "Partnerschaft"
+    assert lernen.kategorie("") == "Sonstiges"
+
+
+def test_budget_stops_ai(monkeypatch):
+    from aktien import analyze
+    monkeypatch.setenv("ANTHROPIC_API_KEY", "x")
+    monkeypatch.setitem(analyze.BUDGET, "limit", 0.05)
+    monkeypatch.setitem(analyze.BUDGET, "heute", 0.06)
+    assert analyze._call("claude-haiku-5-5", "s", "u", {}) is None
+
+
+def test_duplicate_titles_share_key():
+    from aktien import run
+    assert run.title_key("IONQ", "IonQ wins $50M contract!") == run.title_key("IONQ", "IonQ wins $50M contract")
