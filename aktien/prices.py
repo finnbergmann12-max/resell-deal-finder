@@ -46,6 +46,8 @@ def quote(ticker: str) -> dict | None:
         "veraenderung": change,
         "verlauf": series,
         "intraday": [[t, round(c, 4)] for t, c in _series(intra)] if intra else [],
+        # Tagesbalken tragen die Eröffnungszeit, der Wert ist aber der Schlusskurs: auf Handelsschluss schieben
+        "taeglich": [[t + 6 * 3600 + 1800, round(c, 4)] for t, c in daily],
         "stand": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
     }
 
@@ -67,3 +69,16 @@ def price_after(series: list, ts: int, max_gap: int = 4 * 86400) -> float | None
         if ts <= t <= ts + max_gap:
             return c
     return None
+
+
+def price_at(quote: dict | None, ts: int, after: bool) -> float | None:
+    """Kurs zum Zeitpunkt ts: aus 15-Minuten-Kursen, wenn vorhanden, sonst aus Tagesschlusskursen."""
+    if not quote:
+        return None
+    intra = quote.get("intraday") or []
+    if intra and ts >= intra[0][0]:
+        return price_after(intra, ts) if after else price_before(intra, ts)
+    daily = quote.get("taeglich") or []
+    if not daily or ts < daily[0][0]:
+        return None
+    return price_after(daily, ts) if after else price_before(daily, ts)

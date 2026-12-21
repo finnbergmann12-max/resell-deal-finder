@@ -32,5 +32,10 @@ einstellungen:
   push_ab_wichtigkeit: 4
   push_ab_wichtigkeit_depot: 3
   tage_behalten: 21
-  max_neu_pro_aktie: 8
+  max_neu_pro_aktie: 5
+  # Höchstens so viel KI-Kosten pro Tag (US-Dollar); danach schätzt das Radar mit Regeln weiter.
+  # 0.08 $/Tag sind rund 2,30 € im Monat.
+  ki_budget_pro_tag_usd: 0.08
+  # Marktindex, dessen Bewegung beim Lernen herausgerechnet wird (Nasdaq-100)
+  markt_index: QQQ
   verbundene_scannen: true

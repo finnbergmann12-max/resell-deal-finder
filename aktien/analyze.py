@@ -28,14 +28,17 @@ Regeln:
 - Alles, was du schreibst, ist auf Deutsch, auch wenn die Meldung englisch ist. Kein Englisch.
 - titel_de: die Überschrift auf Deutsch (übersetzt, wenn sie englisch ist; Firmen- und Produktnamen bleiben).
 - kategorie: ein deutsches Wort, z. B. Zahlen, Prognose, Auftrag, Übernahme, Analysten, Recht, Politik, Lieferkette, Produkt, Kapital, Management, Konkurrenz, Markt.
-- zusammenfassung: 1 bis 2 Sätze auf Deutsch, was passiert ist.
-- wirkung: 1 bis 3 Sätze auf Deutsch, wie sich das auf den Kurs auswirken kann und warum. Bleib vorsichtig,
+- zusammenfassung: 1 kurzer Satz auf Deutsch, was passiert ist.
+- wirkung: 1 bis 2 kurze Sätze auf Deutsch, wie sich das auf den Kurs auswirken kann und warum. Bleib vorsichtig,
   nenne Unsicherheit. Keine Kauf- oder Verkaufsempfehlung.
+- Bei relevant=false reichen leere Texte für zusammenfassung und wirkung.
 - betroffen: IDs aus der Knotenliste, die die Meldung betrifft (Produkte, Firmen, Themen). Nur IDs aus der Liste.
 - sicherheit: 0 bis 1, wie sicher du dir bei der Einschätzung bist.
 - erwartung_min / erwartung_max: grobe Spanne in Prozent, wie sich der Kurs wegen dieser Meldung im genannten
   Zeitraum bewegen könnte (z. B. -3 und -1). Berücksichtige, wie stark die Aktie üblicherweise schwankt und ob
   die Nachricht schon bekannt oder eingepreist ist. Bei unwichtigen Meldungen 0 und 0.
+  Wenn Erfahrungswerte mitgeliefert werden, richte die Spanne daran aus: so hat der Kurs bei ähnlichen
+  Meldungen bisher tatsächlich reagiert.
 - Sei kalibriert: die meisten Meldungen haben wichtigkeit 1 bis 2."""
 
 SCHEMA = {
@@ -71,6 +74,25 @@ SCHEMA = {
 }
 
 
+# Preise in US-Dollar pro 1 Mio. Tokens (Eingabe, Ausgabe); unbekannte Modelle vorsichtig teuer rechnen
+PREISE = {"claude-haiku-5-5": (0.10, 0.50), "claude-sonnet-5-5": (2.0, 10.0), "claude-opus-5-5": (4.0, 20.0)}
+
+# Tagesbudget: run.py setzt limit und bisherige Ausgaben, _call zählt mit und stoppt bei Erreichen
+BUDGET = {"limit": None, "heute": 0.0, "aufrufe": 0, "pause_bis": None, "gestoppt": False}
+
+
+def cost(model: str, usage) -> float:
+    pin, pout = PREISE.get(model, (5.0, 25.0))
+    return (getattr(usage, "input_tokens", 0) * pin + getattr(usage, "output_tokens", 0) * pout) / 1e6
+
+
+def budget_ok() -> bool:
+    from datetime import datetime, timezone
+    if BUDGET["pause_bis"] and datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ") < BUDGET["pause_bis"]:
+        return False
+    return BUDGET["limit"] is None or BUDGET["heute"] < BUDGET["limit"]
+
+
 def available() -> bool:
     return bool(os.environ.get("ANTHROPIC_API_KEY", "").strip())
 
@@ -82,6 +104,11 @@ def _client():
 
 def _call(model: str, system: str, user: str, schema: dict, effort: str = "low") -> dict | None:
     import anthropic
+    if not budget_ok():
+        if not BUDGET["gestoppt"]:
+            print("  ! KI-Tagesbudget erreicht oder pausiert, nutze Regel-Schätzung")
+            BUDGET["gestoppt"] = True
+        return None
     client = _client()
     kwargs = dict(
         model=model,
@@ -104,10 +131,17 @@ def _call(model: str, system: str, user: str, schema: dict, effort: str = "low")
         return None
     except anthropic.APIStatusError as e:
         print(f"  ! KI-Fehler {e.status_code}: {e.message}")
+        if "credit balance" in str(e.message).lower():
+            # Guthaben leer: 6 Stunden keine Anfragen mehr, statt bei jedem Lauf erneut zu scheitern
+            from datetime import datetime, timedelta, timezone
+            BUDGET["pause_bis"] = (datetime.now(timezone.utc) + timedelta(hours=6)).strftime("%Y-%m-%dT%H:%M:%SZ")
+            BUDGET["grund"] = "Guthaben leer"
         return None
     except anthropic.APIConnectionError as e:
         print(f"  ! KI nicht erreichbar: {e}")
         return None
+    BUDGET["heute"] += cost(model, resp.usage)
+    BUDGET["aufrufe"] += 1
     if resp.stop_reason in ("refusal", "max_tokens"):
         print(f"  ! KI-Antwort unvollständig ({resp.stop_reason})")
         return None
@@ -128,16 +162,17 @@ def _profile(stock: dict, links: list[dict], nodes: dict) -> str:
     return "\n".join(lines)
 
 
-def assess(stock: dict, articles: list[dict], links: list[dict], nodes: dict, model: str) -> dict[str, dict]:
+def assess(stock: dict, articles: list[dict], links: list[dict], nodes: dict, model: str,
+           ki: bool = True, erfahrung: str = "") -> dict[str, dict]:
     """Gibt pro Artikel-ID eine Einschätzung zurück (KI oder Regel)."""
     result: dict[str, dict] = {}
-    if articles and available():
+    if articles and ki and available():
         payload = [{
-            "id": a["id"], "titel": a["titel"], "text": a.get("text", ""), "quelle": a["quelle"],
+            "id": a["id"], "titel": a["titel"], "text": (a.get("text") or "")[:300], "quelle": a["quelle"],
             "zeit": a["zeit"],
             "über": ("verbundene Firma: " + a["via_name"]) if a.get("via") else "die Aktie direkt",
         } for a in articles]
-        user = _profile(stock, links, nodes) + "\n\nNeue Meldungen (JSON):\n" + json.dumps(payload, ensure_ascii=False, indent=1)
+        user = _profile(stock, links, nodes) + (("\n\n" + erfahrung) if erfahrung else "") + "\n\nNeue Meldungen (JSON):\n" + json.dumps(payload, ensure_ascii=False)
         data = _call(model, SYSTEM, user, SCHEMA)
         valid_nodes = {l["ziel"] for l in links}
         for m in (data or {}).get("meldungen", []):
