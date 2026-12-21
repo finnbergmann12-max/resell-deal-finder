@@ -1,6 +1,511 @@
 {
- "stand": "2026-12-21T09:00:53Z",
+ "stand": "2026-12-21T09:15:59Z",
  "meldungen": [
+  {
+   "key": "092d0ff6b71675:NVDA",
+   "ticker": "NVDA",
+   "titel": "The Microsoft CEO warned of a \"tax\" on protection against AI attacks. Whose stock prices rose?",
+   "titel_original": "The Microsoft CEO warned of a \"tax\" on protection against AI attacks. Whose stock prices rose?",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUjU4eHBZZGxaZGpvTURmRElvVV9aVGVOU3ZLNTFmS0l5XzM3d0cwdDJ4NDNhVjJYSzdzLWZPc25EQmp4akRIODByZEoxMV9McXhZMHJ6TXpXUm1DTWpod1RQN0Q2UE9seVdJZjVMUmtCcWhJdWlJVmttSlpVd3V0WHlsLWxaLVBpcnlLM3V0R0FXN0YyTklsTUN4REwxUWJiT2hVSjRXTzlYd0VkX3N1bDNWZGtjOWNIU3JIY1c4dw?oc=5",
+   "quelle": "Oninvest",
+   "zeit": "2026-12-21T09:10:13Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "The Microsoft CEO warned of a \"tax\" on protection against AI attacks. Whose stock prices rose?",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-21T09:13:36Z",
+   "reaktion": {
+    "start": 141.22,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "092d0ff6b71675:NBIS",
+   "ticker": "NBIS",
+   "titel": "The Microsoft CEO warned of a \"tax\" on protection against AI attacks. Whose stock prices rose?",
+   "titel_original": "The Microsoft CEO warned of a \"tax\" on protection against AI attacks. Whose stock prices rose?",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUjU4eHBZZGxaZGpvTURmRElvVV9aVGVOU3ZLNTFmS0l5XzM3d0cwdDJ4NDNhVjJYSzdzLWZPc25EQmp4akRIODByZEoxMV9McXhZMHJ6TXpXUm1DTWpod1RQN0Q2UE9seVdJZjVMUmtCcWhJdWlJVmttSlpVd3V0WHlsLWxaLVBpcnlLM3V0R0FXN0YyTklsTUN4REwxUWJiT2hVSjRXTzlYd0VkX3N1bDNWZGtjOWNIU3JIY1c4dw?oc=5",
+   "quelle": "Oninvest",
+   "zeit": "2026-12-21T09:10:13Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "The Microsoft CEO warned of a \"tax\" on protection against AI attacks. Whose stock prices rose?",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-21T09:13:36Z",
+   "reaktion": {
+    "start": 106.17,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "f66e8a4ab965a1:AAPL",
+   "ticker": "AAPL",
+   "titel": "Apple's earnings per share more than quadrupled...",
+   "titel_original": "Apple's earnings per share more than quadrupled...",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8zLVpEQjkwUUtDX0tQczVSeTYzclBCbV9tMVRERDJTVXc5aTNrdjBOQUhKb1ZocnVpaHBCTXZEcDFWTWY2bnNzT09EbmlMZURwOVVISFdaUy1BQUg0QjZrRjhvOFdqWWRoQklUMFRiSQ?oc=5",
+   "quelle": "Pluang",
+   "zeit": "2026-12-21T09:07:54Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [],
+   "stimmung": 0,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Zahlen",
+   "zusammenfassung": "Apple's earnings per share more than quadrupled...",
+   "wirkung": "Quartalszahlen im Vergleich zu den Erwartungen der Analysten bestimmen die Kursreaktion.",
+   "sicherheit": 0.3,
+   "methode": "regel",
+   "gefunden": "2026-12-21T09:13:36Z",
+   "reaktion": {
+    "start": 337.76,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "25b900a57d6419:NVDA",
+   "ticker": "NVDA",
+   "titel": "Microsoft-Chef Nadella warnt: KI-Labs verteuern Cyberabwehr dauerhaft",
+   "titel_original": "Microsoft-Chef Nadella warnt: KI-Labs verteuern Cyberabwehr dauerhaft",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObUVpYkJmSm9Ibk9ERzhtcXZqQ3AzTkNORzladEhRMzVEZlZzSXV3NmxhTEtIVTdxek9FM2lfa1REbzJqa19OenFTc1Q4V3JDdVZSci1vZDkwOGFBQTFyZkFxMzdZM2t0SjVkZkltNVhDd1pLUjV6NDROX2h5SjV2Ukc5QldDckwyZGNDTEVsWlZOSk1iS1NwUXdZeDRvWHdUSHlIcjZR?oc=5",
+   "quelle": "Euronews.com",
+   "zeit": "2026-12-21T09:07:04Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Microsoft-Chef Nadella warnt: KI-Labs verteuern Cyberabwehr dauerhaft",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-21T09:13:36Z",
+   "reaktion": {
+    "start": 141.22,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "25b900a57d6419:NBIS",
+   "ticker": "NBIS",
+   "titel": "Microsoft-Chef Nadella warnt: KI-Labs verteuern Cyberabwehr dauerhaft",
+   "titel_original": "Microsoft-Chef Nadella warnt: KI-Labs verteuern Cyberabwehr dauerhaft",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObUVpYkJmSm9Ibk9ERzhtcXZqQ3AzTkNORzladEhRMzVEZlZzSXV3NmxhTEtIVTdxek9FM2lfa1REbzJqa19OenFTc1Q4V3JDdVZSci1vZDkwOGFBQTFyZkFxMzdZM2t0SjVkZkltNVhDd1pLUjV6NDROX2h5SjV2Ukc5QldDckwyZGNDTEVsWlZOSk1iS1NwUXdZeDRvWHdUSHlIcjZR?oc=5",
+   "quelle": "Euronews.com",
+   "zeit": "2026-12-21T09:07:04Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Microsoft-Chef Nadella warnt: KI-Labs verteuern Cyberabwehr dauerhaft",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-21T09:13:36Z",
+   "reaktion": {
+    "start": 106.17,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "1ec38d1fbecec6:NVDA",
+   "ticker": "NVDA",
+   "titel": "Artificial intelligence is changing the rules of the game, warns Microsoft chief.",
+   "titel_original": "Artificial intelligence is changing the rules of the game, warns Microsoft chief.",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWHhNSGx6R2dZLTg4dkVIY0VRSXd4bHF0cHZQd0RLTjBVWC1KYndDcmxtMnR4V2xIZWRuZ1VTcVl3VTJKWmVPenlmdVZvblhBVWhQV3ZzMDBhVUZHUWJjZ3FaN2NuZ2dvLVdmRWVsWFc3OHZxbURaZDVxNUd3UXFJX1hFQzgwNFdBeU1jdFhodHl0NDZVbF8yUQ?oc=5",
+   "quelle": "www.dukagjini.com",
+   "zeit": "2026-12-21T09:06:39Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Artificial intelligence is changing the rules of the game, warns Microsoft chief.",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-21T09:13:36Z",
+   "reaktion": {
+    "start": 141.22,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "1ec38d1fbecec6:NBIS",
+   "ticker": "NBIS",
+   "titel": "Artificial intelligence is changing the rules of the game, warns Microsoft chief.",
+   "titel_original": "Artificial intelligence is changing the rules of the game, warns Microsoft chief.",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWHhNSGx6R2dZLTg4dkVIY0VRSXd4bHF0cHZQd0RLTjBVWC1KYndDcmxtMnR4V2xIZWRuZ1VTcVl3VTJKWmVPenlmdVZvblhBVWhQV3ZzMDBhVUZHUWJjZ3FaN2NuZ2dvLVdmRWVsWFc3OHZxbURaZDVxNUd3UXFJX1hFQzgwNFdBeU1jdFhodHl0NDZVbF8yUQ?oc=5",
+   "quelle": "www.dukagjini.com",
+   "zeit": "2026-12-21T09:06:39Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Artificial intelligence is changing the rules of the game, warns Microsoft chief.",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-21T09:13:36Z",
+   "reaktion": {
+    "start": 106.17,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "911d1b42af396c:NVDA",
+   "ticker": "NVDA",
+   "titel": "AI labs risk imposing 'permanent tax' on cyber defence, says Microsoft",
+   "titel_original": "AI labs risk imposing 'permanent tax' on cyber defence, says Microsoft",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdkVpN1NVblhpZ3VmeGtBRmktTWhBTTBUdThYNmRNa0NJNmNQQWRXQWdGdTYtVElkRnpHZjdhUlBFWEN1am9zVkdHTk9TVmlpOVR1MXM3ei1BSDZqdF90anZhM1oxSUJ6UHRPNmxlZUZTeG14YUJ4VHNBYl9WQ0o0YlBrT3JUV1hoMnZyYmFHSzJlNENkenYxMzlxNW9VNk5yTFYxMHBxM3JSZmdwdzhYVm5Ga1dPZw?oc=5",
+   "quelle": "Euronews.com",
+   "zeit": "2026-12-21T09:05:33Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "AI labs risk imposing 'permanent tax' on cyber defence, says Microsoft",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-21T09:13:36Z",
+   "reaktion": {
+    "start": 141.22,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "911d1b42af396c:NBIS",
+   "ticker": "NBIS",
+   "titel": "AI labs risk imposing 'permanent tax' on cyber defence, says Microsoft",
+   "titel_original": "AI labs risk imposing 'permanent tax' on cyber defence, says Microsoft",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdkVpN1NVblhpZ3VmeGtBRmktTWhBTTBUdThYNmRNa0NJNmNQQWRXQWdGdTYtVElkRnpHZjdhUlBFWEN1am9zVkdHTk9TVmlpOVR1MXM3ei1BSDZqdF90anZhM1oxSUJ6UHRPNmxlZUZTeG14YUJ4VHNBYl9WQ0o0YlBrT3JUV1hoMnZyYmFHSzJlNENkenYxMzlxNW9VNk5yTFYxMHBxM3JSZmdwdzhYVm5Ga1dPZw?oc=5",
+   "quelle": "Euronews.com",
+   "zeit": "2026-12-21T09:05:33Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "AI labs risk imposing 'permanent tax' on cyber defence, says Microsoft",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-21T09:13:36Z",
+   "reaktion": {
+    "start": 106.17,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "3da17723ba2da1:NVDA",
+   "ticker": "NVDA",
+   "titel": "Börse am Morgen: Nvidia, EZB, erneuerbare Energien und Konjunkturdaten - Nord/LB",
+   "titel_original": "Börse am Morgen: Nvidia, EZB, erneuerbare Energien und Konjunkturdaten - Nord/LB",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4yVXZmOWNiSThlQUZycGk3U21OMmpqS3UzRzZKM3F2U0J4blY5OWk0aXdfNFpkWW9vSVdqbnlqWG5IOVNDUVhoaXNnNGdId2czekYwNlJmeWZobTQzTFg4dGJoZW0xLWt4enh0aG55MEpJdUswdmhMVmVGRGI?oc=5",
+   "quelle": "4investors.de",
+   "zeit": "2026-12-21T09:03:38Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Börse am Morgen: Nvidia, EZB, erneuerbare Energien und Konjunkturdaten - Nord/LB",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-21T09:13:36Z",
+   "reaktion": {
+    "start": 141.22,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "99f8919d05f97b:NVDA",
+   "ticker": "NVDA",
+   "titel": "Could Nvidia Stock Double By the End of 2027? Here’s My Honest Take.",
+   "titel_original": "Could Nvidia Stock Double By the End of 2027? Here’s My Honest Take.",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQd0ZBaGdPbGRvTFMyZFpDeEhWSjNnOXh2TXdYLWlWRm5ieU9IY3hYeTBJRzNxV2t0V1dJU0w0YTkyaWY5VzNPUUFmNkctak1QS0MwOXNXU2pSOGthNHA5NUtzdG9hZXMyc0ZxYjJadUlrZzQwOWJZUm5sS3FjMU9OdzQ3bnUtdUJOZm4zWTR6MTIzQlN4ZTdEeTVPNjZVcWhMaTI3bjFVNGVOOUtGRmc?oc=5",
+   "quelle": "The Motley Fool",
+   "zeit": "2026-12-21T09:02:01Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Could Nvidia Stock Double By the End of 2027? Here’s My Honest Take.",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-21T09:13:36Z",
+   "reaktion": {
+    "start": 141.22,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "37c4476ee212c5:NVDA",
+   "ticker": "NVDA",
+   "titel": "New year, new PC setup — get 2 Microsoft licenses for $45",
+   "titel_original": "New year, new PC setup — get 2 Microsoft licenses for $45",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNmVWQUVZTVJlWE15WklFM1lRZTdHVzB0aXZpdjRJUFotdlBXRWtYQ21sOU41UGJpOU1HS0V5ajFKYWwyN2xnOU16TnhIYVoybGZsZVFhOGpSOHMyRzI0ZmFFYTJRTEx6eU83enAxUkNxek1WTzVkV0JMNDNmWEl6VWRISDdXejBDMWxHa0VabjhzMGxPdDZHYW9sYWhIQQ?oc=5",
+   "quelle": "Mashable",
+   "zeit": "2026-12-21T09:00:00Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "New year, new PC setup — get 2 Microsoft licenses for $45",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-21T09:13:36Z",
+   "reaktion": {
+    "start": 141.22,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "37c4476ee212c5:NBIS",
+   "ticker": "NBIS",
+   "titel": "New year, new PC setup — get 2 Microsoft licenses for $45",
+   "titel_original": "New year, new PC setup — get 2 Microsoft licenses for $45",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNmVWQUVZTVJlWE15WklFM1lRZTdHVzB0aXZpdjRJUFotdlBXRWtYQ21sOU41UGJpOU1HS0V5ajFKYWwyN2xnOU16TnhIYVoybGZsZVFhOGpSOHMyRzI0ZmFFYTJRTEx6eU83enAxUkNxek1WTzVkV0JMNDNmWEl6VWRISDdXejBDMWxHa0VabjhzMGxPdDZHYW9sYWhIQQ?oc=5",
+   "quelle": "Mashable",
+   "zeit": "2026-12-21T09:00:00Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "New year, new PC setup — get 2 Microsoft licenses for $45",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-21T09:13:36Z",
+   "reaktion": {
+    "start": 106.17,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "e0b119da76d79e:IONQ",
+   "ticker": "IONQ",
+   "titel": "IBM Aktie: Dezember-Plus von 13 % steht heute auf der Probe",
+   "titel_original": "IBM Aktie: Dezember-Plus von 13 % steht heute auf der Probe",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9rRkc2amlVb1dUclBxZVFrY0ZBMW9tNE1LNXZ1bnFZRm1vd1J6WTlFXzhWcEFsTXN0dkVvSnhGdXlMNC1qQlR2YWhfOU5kWER1YVRncXVJZnRYWlJyUjBSaVBxRzBFNk5YY2tVMGU3cFMxQzBlbV9V?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-21T08:58:07Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Recht",
+   "zusammenfassung": "IBM Aktie: Dezember-Plus von 13 % steht heute auf der Probe",
+   "wirkung": "Rechtliche Risiken können Strafen oder Auflagen bedeuten.",
+   "sicherheit": 0.3,
+   "methode": "regel",
+   "gefunden": "2026-12-21T09:13:36Z",
+   "reaktion": {
+    "start": 36.72,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "e0b119da76d79e:QBTS",
+   "ticker": "QBTS",
+   "titel": "IBM Aktie: Dezember-Plus von 13 % steht heute auf der Probe",
+   "titel_original": "IBM Aktie: Dezember-Plus von 13 % steht heute auf der Probe",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9rRkc2amlVb1dUclBxZVFrY0ZBMW9tNE1LNXZ1bnFZRm1vd1J6WTlFXzhWcEFsTXN0dkVvSnhGdXlMNC1qQlR2YWhfOU5kWER1YVRncXVJZnRYWlJyUjBSaVBxRzBFNk5YY2tVMGU3cFMxQzBlbV9V?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-21T08:58:07Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Recht",
+   "zusammenfassung": "IBM Aktie: Dezember-Plus von 13 % steht heute auf der Probe",
+   "wirkung": "Rechtliche Risiken können Strafen oder Auflagen bedeuten.",
+   "sicherheit": 0.3,
+   "methode": "regel",
+   "gefunden": "2026-12-21T09:13:37Z",
+   "reaktion": {
+    "start": 10.42,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "e0b119da76d79e:RGTI",
+   "ticker": "RGTI",
+   "titel": "IBM Aktie: Dezember-Plus von 13 % steht heute auf der Probe",
+   "titel_original": "IBM Aktie: Dezember-Plus von 13 % steht heute auf der Probe",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9rRkc2amlVb1dUclBxZVFrY0ZBMW9tNE1LNXZ1bnFZRm1vd1J6WTlFXzhWcEFsTXN0dkVvSnhGdXlMNC1qQlR2YWhfOU5kWER1YVRncXVJZnRYWlJyUjBSaVBxRzBFNk5YY2tVMGU3cFMxQzBlbV9V?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-21T08:58:07Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Recht",
+   "zusammenfassung": "IBM Aktie: Dezember-Plus von 13 % steht heute auf der Probe",
+   "wirkung": "Rechtliche Risiken können Strafen oder Auflagen bedeuten.",
+   "sicherheit": 0.3,
+   "methode": "regel",
+   "gefunden": "2026-12-21T09:13:37Z",
+   "reaktion": {
+    "start": 13.21,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "d008dd9f993624:AAPL",
+   "ticker": "AAPL",
+   "titel": "Apple Aktie in der Weihnachtswoche: 7 von 11 Jahren im Plus",
+   "titel_original": "Apple Aktie in der Weihnachtswoche: 7 von 11 Jahren im Plus",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE92M2phNWJ4RHNUQ2FiYWpRSTR1QllraG1tTDZTYTUtbWNsejNfeE1wSmhJSEhzcjdTY2RreDB1Sk91alRCOVdhTWt6ak96LXNjMTF5NTVaM1Y4bEtKU3laWkRHQm9WLWFEOVAzSGJiQWc?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-21T08:58:06Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Apple Aktie in der Weihnachtswoche: 7 von 11 Jahren im Plus",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-21T09:13:36Z",
+   "reaktion": {
+    "start": 337.76,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "714c4eb7ed2cfc:NVDA",
+   "ticker": "NVDA",
+   "titel": "Microsoft Aktie: Bleibt der Softwareriese das Dow-Zugpferd?",
+   "titel_original": "Microsoft Aktie: Bleibt der Softwareriese das Dow-Zugpferd?",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE45MlJhY1Y5VWEtZ2dMd2ktQmV3a0kzRDFKMU1PdS14YkYwV1BHdi1EUU1JWFhBT1FpTEd1aVREamtpT0hfa3l0dDlZelNrUWp0ZVA5c0JGUlpYN3ZoTG9jUVF5b25MNFpBbjVr?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-21T08:58:06Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Microsoft Aktie: Bleibt der Softwareriese das Dow-Zugpferd?",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-21T09:13:36Z",
+   "reaktion": {
+    "start": 141.22,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "714c4eb7ed2cfc:NBIS",
+   "ticker": "NBIS",
+   "titel": "Microsoft Aktie: Bleibt der Softwareriese das Dow-Zugpferd?",
+   "titel_original": "Microsoft Aktie: Bleibt der Softwareriese das Dow-Zugpferd?",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE45MlJhY1Y5VWEtZ2dMd2ktQmV3a0kzRDFKMU1PdS14YkYwV1BHdi1EUU1JWFhBT1FpTEd1aVREamtpT0hfa3l0dDlZelNrUWp0ZVA5c0JGUlpYN3ZoTG9jUVF5b25MNFpBbjVr?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-21T08:58:06Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Microsoft Aktie: Bleibt der Softwareriese das Dow-Zugpferd?",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-21T09:13:36Z",
+   "reaktion": {
+    "start": 106.17,
+    "seit": 0.0
+   }
+  },
   {
    "key": "50d21f1975a783:NVDA",
    "ticker": "NVDA",
@@ -23,6 +528,33 @@
    "gefunden": "2026-12-21T08:58:31Z",
    "reaktion": {
     "start": 141.22,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "c5de1e350dbeb9:NBIS",
+   "ticker": "NBIS",
+   "titel": "Microsoft Becomes Top Target of AI-Powered Hacking",
+   "titel_original": "Microsoft Becomes Top Target of AI-Powered Hacking",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVE9mZGVrYVVfdHhUTEFBNWE1MC1Sc1NaN09wOWZLUW1HYmx3Y2tFVzQ1WkZNQkw0M3gwN2dqQ3VMXzlZUGlla2tBS3JjekNJWS1iLTVkeVdpX2t5a1VlV1RtTjRuYzE0Wk13Yk5UWDRCSFhQR3FNS3A5ZDZPNWVGdnZBcmt3Y2xVOHE0LUgtMmRVUXNv?oc=5",
+   "quelle": "Seoul Economic Daily",
+   "zeit": "2026-12-21T08:49:09Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Microsoft Becomes Top Target of AI-Powered Hacking",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-21T09:13:36Z",
+   "reaktion": {
+    "start": 106.17,
     "seit": 0.0
    }
   },
@@ -917,6 +1449,33 @@
    }
   },
   {
+   "key": "ce21a4c70e2d5d:NBIS",
+   "ticker": "NBIS",
+   "titel": "Cybersecurity Concerns Surge! Microsoft CEO Explains: How Has AI Progress Become a \"Permanent Tax Bill\"?",
+   "titel_original": "Cybersecurity Concerns Surge! Microsoft CEO Explains: How Has AI Progress Become a \"Permanent Tax Bill\"?",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQd0RTRkcwTWRRRFRURjZLcHQzb1YxZGZ0Z1RsRVhaQVhMRkc3ZE5yOUZid0lqZGg0Tml0OV9vZVFncnZJUU14UUVhRUxnQmRmSEFNT0lJZFgyVV8ybUlTSTRRVllld3lpNzZ4NXJNWGx6YThvXzQzaFViUGZkYm9ySWl3NlZYXzlpaWJjSWNZSTRDbE9PbWMwTXVZdVdwZTdyQkV4aEVRUXR2Rk96MlMwRkZoMGR4dw?oc=5",
+   "quelle": "Moomoo",
+   "zeit": "2026-12-21T08:16:24Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Kurs",
+   "zusammenfassung": "Cybersecurity Concerns Surge! Microsoft CEO Explains: How Has AI Progress Become a \"Permanent Tax Bill\"?",
+   "wirkung": "Bericht über eine Kursbewegung, eher Folge als Ursache.",
+   "sicherheit": 0.3,
+   "methode": "regel",
+   "gefunden": "2026-12-21T09:13:36Z",
+   "reaktion": {
+    "start": 106.17,
+    "seit": 0.0
+   }
+  },
+  {
    "key": "a564d855616d15:AAPL",
    "ticker": "AAPL",
    "titel": "EMP and Foxconn sign a joint venture for electric vehicles in Poland",
@@ -967,7 +1526,8 @@
    "gefunden": "2026-12-21T08:58:31Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -994,7 +1554,8 @@
    "gefunden": "2026-12-21T08:58:31Z",
    "reaktion": {
     "start": 106.17,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -1021,7 +1582,8 @@
    "gefunden": "2026-12-21T08:13:42Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -1048,7 +1610,8 @@
    "gefunden": "2026-12-21T08:13:42Z",
    "reaktion": {
     "start": 106.17,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -1075,7 +1638,8 @@
    "gefunden": "2026-12-21T08:13:42Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -1102,7 +1666,8 @@
    "gefunden": "2026-12-21T08:13:42Z",
    "reaktion": {
     "start": 106.17,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -1130,7 +1695,8 @@
    "gefunden": "2026-12-21T08:28:29Z",
    "reaktion": {
     "start": 36.72,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -1158,7 +1724,8 @@
    "gefunden": "2026-12-21T08:28:29Z",
    "reaktion": {
     "start": 10.42,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -1186,7 +1753,8 @@
    "gefunden": "2026-12-21T08:28:29Z",
    "reaktion": {
     "start": 13.21,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -1211,7 +1779,8 @@
    "gefunden": "2026-12-21T08:13:42Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -1238,7 +1807,8 @@
    "gefunden": "2026-12-21T08:13:42Z",
    "reaktion": {
     "start": 106.17,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -1265,7 +1835,8 @@
    "gefunden": "2026-12-21T08:13:42Z",
    "reaktion": {
     "start": 141.22,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -1292,7 +1863,8 @@
    "gefunden": "2026-12-21T08:13:42Z",
    "reaktion": {
     "start": 106.17,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -1317,7 +1889,8 @@
    "gefunden": "2026-12-21T08:13:42Z",
    "reaktion": {
     "start": 337.76,
-    "seit": 0.0
+    "seit": 0.0,
+    "1h": null
    }
   },
   {
@@ -23124,7 +23697,8 @@
    "reaktion": {
     "start": 106.17,
     "seit": 0.0,
-    "1h": null
+    "1h": null,
+    "1d": null
    }
   },
   {
@@ -23153,7 +23727,8 @@
    "reaktion": {
     "start": 141.22,
     "seit": 0.0,
-    "1h": null
+    "1h": null,
+    "1d": null
    }
   },
   {
@@ -23181,7 +23756,8 @@
    "reaktion": {
     "start": 141.22,
     "seit": 0.0,
-    "1h": null
+    "1h": null,
+    "1d": null
    }
   },
   {
@@ -23209,7 +23785,8 @@
    "reaktion": {
     "start": 106.17,
     "seit": 0.0,
-    "1h": null
+    "1h": null,
+    "1d": null
    }
   },
   {
