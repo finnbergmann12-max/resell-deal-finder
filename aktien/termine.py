@@ -31,7 +31,7 @@ def next_earnings(ticker: str) -> str | None:
     if "." in ticker:
         return None
     try:
-        r = requests.get(URL.format(sym=ticker), headers=HEADERS, timeout=20)
+        r = requests.get(URL.format(sym=ticker), headers=HEADERS, timeout=8)
         data = r.json().get("data") or {}
     except (requests.RequestException, ValueError, AttributeError) as e:
         print(f"  ! Termine {ticker}: {e}")

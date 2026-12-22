@@ -262,15 +262,19 @@ def run(offline: bool = False) -> None:
         q = None if offline else prices.quote(s["ticker"])
         q = q or (old_by.get(s["ticker"]) or {}).get("kurs")
         short = (old_by.get(s["ticker"]) or {}).get("leerverkauf")
-        if not offline and (not short or short.get("geholt", "") < iso(now() - timedelta(hours=20))):
+        day_ago = iso(now() - timedelta(hours=20))
+        if (not offline and "." not in s["ticker"] and (not short or short.get("geholt", "") < day_ago)
+                and (short or {}).get("versucht", "") < day_ago):
             fresh_short = shorts.short_interest(s["ticker"])
-            if fresh_short:
-                short = {**fresh_short, "geholt": iso(now())}
+            # bei Fehlschlag erst in 20 Stunden wieder versuchen, damit der Scan nicht jedes Mal wartet
+            short = {**fresh_short, "geholt": iso(now())} if fresh_short else {**(short or {}), "versucht": iso(now())}
         term = (old_by.get(s["ticker"]) or {}).get("termine") or {}
         if not offline and term.get("geholt", "") < iso(now() - timedelta(hours=20)):
             term = {**termine.update(term, termine.next_earnings(s["ticker"]), today), "geholt": iso(now())}
         else:
             term = {**termine.update(term, None, today), "geholt": term.get("geholt", "")}
+        if s.get("zahlen"):  # von Hand eingetragener Termin in aktien.yaml (z. B. zahlen: 2027-01-29)
+            term = {**termine.update(term, str(s["zahlen"]), today), "geholt": term.get("geholt", "")}
         v = s.get("vergleich") or market_ticker
         aktien.append({"ticker": s["ticker"], "name": s["name"], "kurs": q, "leerverkauf": short, "termine": term,
                        "vergleich": ",".join(v) if isinstance(v, list) else str(v)})
