@@ -1,7 +1,7 @@
 {
- "stand": "2026-12-22T19:05:23Z",
- "faelle": 622,
- "offen": 55,
+ "stand": "2026-12-22T19:20:27Z",
+ "faelle": 623,
+ "offen": 54,
  "kurve": [
   {
    "woche": "2026-W50",
@@ -19,9 +19,9 @@
   },
   {
    "woche": "2026-W52",
-   "faelle": 47,
-   "treffer": 0.46,
-   "fehler": 2.55,
+   "faelle": 48,
+   "treffer": 0.47,
+   "fehler": 2.54,
    "fehler_ki": null
   }
  ],
@@ -130,7 +130,7 @@
    "kategorie": "Analysten",
    "richtung": -1,
    "n": 19,
-   "mittel": -0.09,
+   "mittel": -0.08,
    "streuung": 3.09,
    "treffer": 0.42,
    "mittel_3d": -0.15,
@@ -247,6 +247,16 @@
    "verlaesslich": "unklar"
   },
   {
+   "kategorie": "Kapital",
+   "richtung": 1,
+   "n": 12,
+   "mittel": -0.56,
+   "streuung": 3.78,
+   "treffer": 0.67,
+   "mittel_3d": -1.51,
+   "verlaesslich": "unklar"
+  },
+  {
    "kategorie": "Zahlen",
    "richtung": 1,
    "n": 12,
@@ -257,23 +267,13 @@
    "verlaesslich": "unklar"
   },
   {
-   "kategorie": "Kapital",
-   "richtung": 1,
-   "n": 11,
-   "mittel": -0.62,
-   "streuung": 3.96,
-   "treffer": 0.64,
-   "mittel_3d": -1.51,
-   "verlaesslich": "unklar"
-  },
-  {
    "kategorie": "Lieferkette",
    "richtung": 1,
    "n": 10,
    "mittel": -0.61,
    "streuung": 3.96,
    "treffer": 0.6,
-   "mittel_3d": 0.84,
+   "mittel_3d": 0.83,
    "verlaesslich": "unklar"
   },
   {
@@ -393,7 +393,7 @@
    "mittel": 0.92,
    "streuung": 3.4,
    "treffer": 0.4,
-   "mittel_3d": 1.31,
+   "mittel_3d": 1.29,
    "verlaesslich": "unklar"
   },
   {
@@ -507,10 +507,10 @@
    "verlaesslich": "unklar"
   },
   "NVDA": {
-   "n": 148,
-   "mittel": 2.56,
-   "streuung": 1.06,
-   "treffer": 0.46,
+   "n": 149,
+   "mittel": 2.54,
+   "streuung": 1.08,
+   "treffer": 0.47,
    "mittel_3d": 4.33,
    "verlaesslich": "unklar"
   }
@@ -571,6 +571,12 @@
    "treffer": 0.29
   },
   {
+   "regel": "Kapital: aktienrückkauf",
+   "richtung": 1,
+   "n": 5,
+   "treffer": 1.0
+  },
+  {
    "regel": "Management: rücktritt",
    "richtung": -1,
    "n": 4,
@@ -581,12 +587,6 @@
    "richtung": 2,
    "n": 4,
    "treffer": 0.75
-  },
-  {
-   "regel": "Kapital: aktienrückkauf",
-   "richtung": 1,
-   "n": 4,
-   "treffer": 1.0
   },
   {
    "regel": "Politik: zoll",
