@@ -1,7 +1,7 @@
 {
- "stand": "2026-12-22T14:19:28Z",
- "faelle": 575,
- "offen": 94,
+ "stand": "2026-12-22T14:34:38Z",
+ "faelle": 609,
+ "offen": 60,
  "kurve": [
   {
    "woche": "2026-W50",
@@ -14,8 +14,15 @@
    "woche": "2026-W51",
    "faelle": 572,
    "treffer": 0.48,
-   "fehler": 2.84,
+   "fehler": 2.85,
    "fehler_ki": 2.86
+  },
+  {
+   "woche": "2026-W52",
+   "faelle": 34,
+   "treffer": 0.4,
+   "fehler": 3.38,
+   "fehler_ki": null
   }
  ],
  "arten": [
@@ -26,17 +33,17 @@
    "mittel": 0.71,
    "streuung": 3.07,
    "treffer": null,
-   "mittel_3d": 1.02,
+   "mittel_3d": 0.94,
    "verlaesslich": "unklar"
   },
   {
    "kategorie": "Analysten",
    "richtung": 1,
-   "n": 29,
-   "mittel": 0.2,
-   "streuung": 3.24,
-   "treffer": 0.59,
-   "mittel_3d": -0.47,
+   "n": 31,
+   "mittel": 0.07,
+   "streuung": 3.32,
+   "treffer": 0.58,
+   "mittel_3d": -0.33,
    "verlaesslich": "unklar"
   },
   {
@@ -46,7 +53,27 @@
    "mittel": 0.15,
    "streuung": 3.04,
    "treffer": 0.54,
-   "mittel_3d": 0.67,
+   "mittel_3d": 0.52,
+   "verlaesslich": "unklar"
+  },
+  {
+   "kategorie": "Allgemein",
+   "richtung": 0,
+   "n": 28,
+   "mittel": 0.46,
+   "streuung": 3.04,
+   "treffer": null,
+   "mittel_3d": 0.99,
+   "verlaesslich": "unklar"
+  },
+  {
+   "kategorie": "Produkt",
+   "richtung": 1,
+   "n": 27,
+   "mittel": 0.18,
+   "streuung": 3.18,
+   "treffer": 0.59,
+   "mittel_3d": 0.17,
    "verlaesslich": "unklar"
   },
   {
@@ -56,7 +83,7 @@
    "mittel": 0.07,
    "streuung": 3.06,
    "treffer": null,
-   "mittel_3d": 0.66,
+   "mittel_3d": 0.38,
    "verlaesslich": "unklar"
   },
   {
@@ -66,7 +93,7 @@
    "mittel": 0.13,
    "streuung": 2.65,
    "treffer": null,
-   "mittel_3d": 0.64,
+   "mittel_3d": 0.45,
    "verlaesslich": "unklar"
   },
   {
@@ -76,18 +103,18 @@
    "mittel": -0.23,
    "streuung": 2.8,
    "treffer": null,
-   "mittel_3d": -0.12,
+   "mittel_3d": -0.1,
    "verlaesslich": "unklar"
   },
   {
-   "kategorie": "Produkt",
-   "richtung": 1,
+   "kategorie": "Recht",
+   "richtung": -1,
    "n": 24,
-   "mittel": 0.19,
-   "streuung": 3.02,
-   "treffer": 0.58,
-   "mittel_3d": 0.18,
-   "verlaesslich": "unklar"
+   "mittel": 0.61,
+   "streuung": 2.92,
+   "treffer": 0.29,
+   "mittel_3d": 0.33,
+   "verlaesslich": "mittel"
   },
   {
    "kategorie": "Management",
@@ -96,17 +123,17 @@
    "mittel": 1.27,
    "streuung": 3.9,
    "treffer": null,
-   "mittel_3d": 1.28,
+   "mittel_3d": 1.73,
    "verlaesslich": "unklar"
   },
   {
-   "kategorie": "Allgemein",
-   "richtung": 0,
-   "n": 22,
-   "mittel": 0.55,
-   "streuung": 2.9,
-   "treffer": null,
-   "mittel_3d": -0.33,
+   "kategorie": "Analysten",
+   "richtung": -1,
+   "n": 19,
+   "mittel": -0.19,
+   "streuung": 3.25,
+   "treffer": 0.42,
+   "mittel_3d": -0.14,
    "verlaesslich": "unklar"
   },
   {
@@ -126,7 +153,7 @@
    "mittel": -0.44,
    "streuung": 3.62,
    "treffer": 0.44,
-   "mittel_3d": 0.02,
+   "mittel_3d": -0.01,
    "verlaesslich": "unklar"
   },
   {
@@ -136,7 +163,7 @@
    "mittel": -0.56,
    "streuung": 3.7,
    "treffer": 0.5,
-   "mittel_3d": -0.78,
+   "mittel_3d": -1.03,
    "verlaesslich": "unklar"
   },
   {
@@ -146,18 +173,8 @@
    "mittel": -0.97,
    "streuung": 3.25,
    "treffer": null,
-   "mittel_3d": 0.87,
+   "mittel_3d": 0.51,
    "verlaesslich": "unklar"
-  },
-  {
-   "kategorie": "Recht",
-   "richtung": -1,
-   "n": 18,
-   "mittel": 0.76,
-   "streuung": 2.71,
-   "treffer": 0.28,
-   "mittel_3d": 0.4,
-   "verlaesslich": "mittel"
   },
   {
    "kategorie": "Konkurrenz",
@@ -166,17 +183,17 @@
    "mittel": -0.12,
    "streuung": 2.83,
    "treffer": 0.5,
-   "mittel_3d": -0.23,
+   "mittel_3d": -0.24,
    "verlaesslich": "unklar"
   },
   {
-   "kategorie": "Analysten",
-   "richtung": -1,
-   "n": 17,
-   "mittel": 0.01,
-   "streuung": 3.12,
-   "treffer": 0.41,
-   "mittel_3d": -0.03,
+   "kategorie": "Zahlen",
+   "richtung": 0,
+   "n": 16,
+   "mittel": 0.26,
+   "streuung": 3.36,
+   "treffer": null,
+   "mittel_3d": 1.56,
    "verlaesslich": "unklar"
   },
   {
@@ -186,7 +203,27 @@
    "mittel": -0.05,
    "streuung": 3.16,
    "treffer": null,
-   "mittel_3d": 0.16,
+   "mittel_3d": -0.14,
+   "verlaesslich": "unklar"
+  },
+  {
+   "kategorie": "Lieferkette",
+   "richtung": -1,
+   "n": 14,
+   "mittel": 0.46,
+   "streuung": 3.11,
+   "treffer": 0.29,
+   "mittel_3d": -0.32,
+   "verlaesslich": "unklar"
+  },
+  {
+   "kategorie": "Politik",
+   "richtung": -1,
+   "n": 13,
+   "mittel": 1.36,
+   "streuung": 1.82,
+   "treffer": 0.15,
+   "mittel_3d": 1.47,
    "verlaesslich": "unklar"
   },
   {
@@ -196,37 +233,17 @@
    "mittel": 0.24,
    "streuung": 2.82,
    "treffer": 0.62,
-   "mittel_3d": 2.14,
+   "mittel_3d": 2.11,
    "verlaesslich": "unklar"
   },
   {
-   "kategorie": "Zahlen",
-   "richtung": 0,
+   "kategorie": "Kurs",
+   "richtung": 1,
    "n": 13,
-   "mittel": 0.29,
-   "streuung": 3.12,
-   "treffer": null,
-   "mittel_3d": 0.36,
-   "verlaesslich": "unklar"
-  },
-  {
-   "kategorie": "Politik",
-   "richtung": -1,
-   "n": 12,
-   "mittel": 1.32,
-   "streuung": 1.89,
-   "treffer": 0.17,
-   "mittel_3d": 1.46,
-   "verlaesslich": "unklar"
-  },
-  {
-   "kategorie": "Lieferkette",
-   "richtung": -1,
-   "n": 12,
-   "mittel": 0.03,
-   "streuung": 3.11,
-   "treffer": 0.33,
-   "mittel_3d": -0.51,
+   "mittel": 0.4,
+   "streuung": 3.48,
+   "treffer": 0.69,
+   "mittel_3d": -0.26,
    "verlaesslich": "unklar"
   },
   {
@@ -234,9 +251,19 @@
    "richtung": 1,
    "n": 11,
    "mittel": -0.62,
-   "streuung": 3.97,
+   "streuung": 3.96,
    "treffer": 0.64,
-   "mittel_3d": -1.75,
+   "mittel_3d": -1.51,
+   "verlaesslich": "unklar"
+  },
+  {
+   "kategorie": "Zahlen",
+   "richtung": 1,
+   "n": 11,
+   "mittel": 0.4,
+   "streuung": 3.65,
+   "treffer": 0.64,
+   "mittel_3d": -0.26,
    "verlaesslich": "unklar"
   },
   {
@@ -246,27 +273,7 @@
    "mittel": -0.61,
    "streuung": 3.96,
    "treffer": 0.6,
-   "mittel_3d": 0.22,
-   "verlaesslich": "unklar"
-  },
-  {
-   "kategorie": "Zahlen",
-   "richtung": 1,
-   "n": 10,
-   "mittel": 0.01,
-   "streuung": 3.6,
-   "treffer": 0.6,
-   "mittel_3d": 0.2,
-   "verlaesslich": "unklar"
-  },
-  {
-   "kategorie": "Kurs",
-   "richtung": 1,
-   "n": 10,
-   "mittel": 0.46,
-   "streuung": 3.2,
-   "treffer": 0.7,
-   "mittel_3d": -3.31,
+   "mittel_3d": 0.84,
    "verlaesslich": "unklar"
   },
   {
@@ -276,7 +283,7 @@
    "mittel": 0.67,
    "streuung": 4.3,
    "treffer": 0.44,
-   "mittel_3d": -0.51,
+   "mittel_3d": -0.26,
    "verlaesslich": "unklar"
   },
   {
@@ -286,7 +293,7 @@
    "mittel": 0.94,
    "streuung": 3.11,
    "treffer": 0.22,
-   "mittel_3d": -0.42,
+   "mittel_3d": -0.83,
    "verlaesslich": "unklar"
   },
   {
@@ -296,7 +303,17 @@
    "mittel": 0.47,
    "streuung": 2.92,
    "treffer": null,
-   "mittel_3d": 0.96,
+   "mittel_3d": 1.43,
+   "verlaesslich": "unklar"
+  },
+  {
+   "kategorie": "Management",
+   "richtung": -1,
+   "n": 9,
+   "mittel": 0.33,
+   "streuung": 3.72,
+   "treffer": 0.33,
+   "mittel_3d": 2.84,
    "verlaesslich": "unklar"
   },
   {
@@ -306,7 +323,7 @@
    "mittel": -0.12,
    "streuung": 3.73,
    "treffer": null,
-   "mittel_3d": 0.17,
+   "mittel_3d": 0.34,
    "verlaesslich": "unklar"
   },
   {
@@ -316,17 +333,7 @@
    "mittel": -0.79,
    "streuung": 3.57,
    "treffer": 0.33,
-   "mittel_3d": -1.17,
-   "verlaesslich": "unklar"
-  },
-  {
-   "kategorie": "Management",
-   "richtung": -1,
-   "n": 8,
-   "mittel": 0.14,
-   "streuung": 3.93,
-   "treffer": 0.38,
-   "mittel_3d": 3.15,
+   "mittel_3d": -0.23,
    "verlaesslich": "unklar"
   },
   {
@@ -346,7 +353,7 @@
    "mittel": -0.1,
    "streuung": 3.75,
    "treffer": 0.5,
-   "mittel_3d": -1.44,
+   "mittel_3d": -1.03,
    "verlaesslich": "unklar"
   },
   {
@@ -356,7 +363,27 @@
    "mittel": -1.01,
    "streuung": 3.43,
    "treffer": null,
-   "mittel_3d": -1.82,
+   "mittel_3d": -1.3,
+   "verlaesslich": "unklar"
+  },
+  {
+   "kategorie": "Kurs",
+   "richtung": -1,
+   "n": 7,
+   "mittel": 1.2,
+   "streuung": 2.58,
+   "treffer": 0.14,
+   "mittel_3d": null,
+   "verlaesslich": "unklar"
+  },
+  {
+   "kategorie": "Übernahme",
+   "richtung": 1,
+   "n": 6,
+   "mittel": -0.38,
+   "streuung": 3.59,
+   "treffer": 0.5,
+   "mittel_3d": -2.07,
    "verlaesslich": "unklar"
   },
   {
@@ -366,7 +393,7 @@
    "mittel": 0.92,
    "streuung": 3.4,
    "treffer": 0.4,
-   "mittel_3d": 1.16,
+   "mittel_3d": 1.29,
    "verlaesslich": "unklar"
   },
   {
@@ -377,26 +404,6 @@
    "streuung": 1.31,
    "treffer": 0.0,
    "mittel_3d": 0.89,
-   "verlaesslich": "unklar"
-  },
-  {
-   "kategorie": "Kurs",
-   "richtung": -1,
-   "n": 5,
-   "mittel": 0.45,
-   "streuung": 2.59,
-   "treffer": 0.2,
-   "mittel_3d": null,
-   "verlaesslich": "unklar"
-  },
-  {
-   "kategorie": "Übernahme",
-   "richtung": 1,
-   "n": 4,
-   "mittel": 0.13,
-   "streuung": 2.95,
-   "treffer": 0.5,
-   "mittel_3d": -2.07,
    "verlaesslich": "unklar"
   },
   {
@@ -416,7 +423,7 @@
    "mittel": 1.55,
    "streuung": 1.68,
    "treffer": 1.0,
-   "mittel_3d": 3.34,
+   "mittel_3d": 3.59,
    "verlaesslich": "unklar"
   },
   {
@@ -456,55 +463,55 @@
    "mittel": 2.25,
    "streuung": 3.65,
    "treffer": 0.5,
-   "mittel_3d": 4.27,
+   "mittel_3d": 4.83,
    "verlaesslich": "unklar"
   },
   "RGTI": {
-   "n": 60,
-   "mittel": 0.32,
-   "streuung": 2.51,
-   "treffer": 0.45,
-   "mittel_3d": 3.84,
+   "n": 62,
+   "mittel": 0.21,
+   "streuung": 2.54,
+   "treffer": 0.47,
+   "mittel_3d": 2.62,
    "verlaesslich": "unklar"
   },
   "AAPL": {
-   "n": 104,
-   "mittel": -1.82,
-   "streuung": 3.12,
+   "n": 112,
+   "mittel": -1.37,
+   "streuung": 3.41,
    "treffer": 0.48,
-   "mittel_3d": -1.93,
+   "mittel_3d": -0.94,
    "verlaesslich": "unklar"
   },
   "IONQ": {
-   "n": 66,
-   "mittel": -0.6,
-   "streuung": 2.24,
-   "treffer": 0.41,
-   "mittel_3d": -1.07,
+   "n": 68,
+   "mittel": -0.56,
+   "streuung": 2.21,
+   "treffer": 0.4,
+   "mittel_3d": -0.77,
    "verlaesslich": "mittel"
   },
   "QBTS": {
-   "n": 77,
-   "mittel": 0.53,
-   "streuung": 3.19,
-   "treffer": 0.62,
-   "mittel_3d": -0.38,
-   "verlaesslich": "mittel"
+   "n": 80,
+   "mittel": 0.61,
+   "streuung": 3.15,
+   "treffer": 0.61,
+   "mittel_3d": 0.08,
+   "verlaesslich": "unklar"
   },
   "NBIS": {
-   "n": 109,
-   "mittel": -1.48,
-   "streuung": 3.21,
-   "treffer": 0.46,
-   "mittel_3d": -4.48,
+   "n": 117,
+   "mittel": -1.76,
+   "streuung": 3.27,
+   "treffer": 0.45,
+   "mittel_3d": -4.7,
    "verlaesslich": "unklar"
   },
   "NVDA": {
-   "n": 134,
-   "mittel": 2.72,
-   "streuung": 0.97,
-   "treffer": 0.47,
-   "mittel_3d": 5.35,
+   "n": 145,
+   "mittel": 2.65,
+   "streuung": 0.96,
+   "treffer": 0.46,
+   "mittel_3d": 4.36,
    "verlaesslich": "unklar"
   }
  },
@@ -512,56 +519,68 @@
   {
    "regel": "Kurs: steigt",
    "richtung": 1,
-   "n": 31,
-   "treffer": 0.61
+   "n": 34,
+   "treffer": 0.62
+  },
+  {
+   "regel": "Recht: klage",
+   "richtung": -1,
+   "n": 25,
+   "treffer": 0.28
   },
   {
    "regel": "Analysten: upgrade",
+   "richtung": 1,
+   "n": 24,
+   "treffer": 0.58
+  },
+  {
+   "regel": "Produkt: launch",
    "richtung": 1,
    "n": 22,
    "treffer": 0.59
   },
   {
-   "regel": "Produkt: launch",
-   "richtung": 1,
-   "n": 19,
-   "treffer": 0.58
-  },
-  {
-   "regel": "Recht: klage",
-   "richtung": -1,
-   "n": 19,
-   "treffer": 0.26
-  },
-  {
    "regel": "Kurs: stürzt",
    "richtung": -1,
-   "n": 18,
-   "treffer": 0.39
+   "n": 20,
+   "treffer": 0.35
   },
   {
    "regel": "Übernahme: übernahme",
    "richtung": 1,
+   "n": 11,
+   "treffer": 0.55
+  },
+  {
+   "regel": "Analysten: downgrade",
+   "richtung": -1,
    "n": 9,
    "treffer": 0.56
   },
   {
    "regel": "Lieferkette: streik",
    "richtung": -1,
-   "n": 7,
-   "treffer": 0.57
-  },
-  {
-   "regel": "Analysten: downgrade",
-   "richtung": -1,
-   "n": 7,
-   "treffer": 0.57
+   "n": 8,
+   "treffer": 0.5
   },
   {
    "regel": "Politik: export ban",
    "richtung": -1,
-   "n": 6,
-   "treffer": 0.33
+   "n": 7,
+   "treffer": 0.29
+  },
+  {
+   "regel": "Management: rücktritt",
+   "richtung": -1,
+   "n": 4,
+   "treffer": 0.0
+  },
+  {
+   "regel": "Zahlen: übertrifft",
+   "richtung": 2,
+   "n": 4,
+   "treffer": 0.75
   },
   {
    "regel": "Kapital: aktienrückkauf",
@@ -570,16 +589,10 @@
    "treffer": 1.0
   },
   {
-   "regel": "Management: rücktritt",
+   "regel": "Politik: zoll",
    "richtung": -1,
-   "n": 3,
-   "treffer": 0.0
-  },
-  {
-   "regel": "Zahlen: übertrifft",
-   "richtung": 2,
-   "n": 3,
-   "treffer": 0.67
+   "n": 2,
+   "treffer": 0.5
   }
  ],
  "vergleich": {
