@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-22T08:06:43+00:00",
- "runs": 249,
+ "updated": "2026-12-22T09:06:48+00:00",
+ "runs": 250,
  "deals": [
   {
    "id": "2898325",
@@ -59,7 +59,7 @@
     ],
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=iphone+16+pro+titan+wustensand+128+gb&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000"
    },
-   "seen_at": 1797926792,
+   "seen_at": 1797930396,
    "resale": 1000.0,
    "resale_range": [
     950.0,
@@ -201,7 +201,7 @@
     ],
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=pokemon+pokemon-sammelkartenspiel+ultra-premium-kollektion+30+jahre+tag&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=183456"
    },
-   "seen_at": 1797926792,
+   "seen_at": 1797930396,
    "resale": 300.0,
    "resale_range": [
     270.0,
@@ -277,139 +277,6 @@
      1
     ]
    ]
-  },
-  {
-   "id": "2896386",
-   "title": "Gewinn, Lokal NRW, Vodafone Netz: Apple iPhone 17 & GigaKombi Allnet/SMS Flat 50GB 5G 29,99€/Monat & 49€, 100€ RNM | +120€ ohne GK",
-   "category": "apple",
-   "category_label": "Apple",
-   "merchant": "Berlet",
-   "price": 708.75,
-   "list_price": null,
-   "deal_url": "https://www.mydealz.de/deals/lokal-nrw-vodafone-netz-apple-iphone-17-gigakombi-allnetsms-flat-50gb-5g-2999eurmonat-49eur-100eur-rnm-120eur-ohne-gk-2896386?utm_source=rss&utm_medium=rss&utm_campaign=group-apple&utm_content=lokal-nrw-vodafone-netz-apple-iphone-17-gigakombi-allnetsms-flat-50gb-5g-2999eurmonat-49eur-100eur-rnm-120eur-ohne-gk-2896386",
-   "shop_url": "https://www.mydealz.de/visit/threadmain/2896386",
-   "image": "",
-   "temperature": 0.0,
-   "published": 1797410665,
-   "product": {
-    "key": "apple-gewinn-nrw-vodafone-netz-apple",
-    "query": "gewinn nrw vodafone netz apple iphone 17",
-    "core": [
-     "gewinn",
-     "nrw",
-     "vodafone",
-     "netz",
-     "apple",
-     "iphone",
-     "17"
-    ],
-    "strict": false,
-    "name": "Gewinn, Lokal NRW, Vodafone Netz: Apple iPhone 17 & GigaKombi Allnet/SMS Flat 50"
-   },
-   "valuation": {
-    "source": "ki",
-    "basis": "KI-Schätzung mit Websuche",
-    "n": 1,
-    "median": 799.0,
-    "p25": 740.0,
-    "p75": 820.0,
-    "lowest": null,
-    "cv": 0.037,
-    "trend": 0.0,
-    "sold_total": null,
-    "sold_per_30d": 0.0,
-    "days_to_sell": 120.0,
-    "confidence": 0.25,
-    "active": null,
-    "reason": "Einziger gefundener Verkauf: eBay.de-Angebot 'Apple iPhone 17 256GB Schwarz, Neu OVP versiegelt' für 799 EUR inkl. Preisvorschlag akzeptiert. Der Deal nennt keinen Speicher, eine zweite Preisquelle (idealo/Handel) fand die Suche nicht, daher ist die Spanne breit und die Sicherheit niedrig; der Deal-Preis von 708,75 EUR ist wegen des Vertragsbestandteils nicht mit dem Gerätewert vergleichbar.",
-    "product_name": "Apple iPhone 17 (Speicher im Deal nicht angegeben, Referenz 256GB Schwarz neu OVP versiegelt)",
-    "samples": [
-     {
-      "t": "https://www.ebay.de/itm/147365607586",
-      "u": "https://www.ebay.de/itm/147365607586"
-     }
-    ],
-    "search_url": "https://www.ebay.de/sch/i.html?_nkw=gewinn+nrw+vodafone+netz+apple+iphone+17&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000"
-   },
-   "seen_at": 1797668571,
-   "resale": 799.0,
-   "resale_range": [
-    740.0,
-    820.0
-   ],
-   "days_to_sell": 120.0,
-   "calibration": {
-    "price_factor": 1.0,
-    "days_factor": 1.0
-   },
-   "channels": {
-    "ebay": {
-     "label": "eBay (gewerblich)",
-     "sale": 799.0,
-     "fees": 88.24,
-     "profit": 0.51,
-     "roi_pct": 0.1
-    },
-    "kleinanzeigen": {
-     "label": "Kleinanzeigen",
-     "sale": 743.07,
-     "fees": 0.0,
-     "profit": 34.32,
-     "roi_pct": 4.8
-    },
-    "amazon": {
-     "label": "Amazon (FBM)",
-     "sale": 822.97,
-     "fees": 123.45,
-     "profit": -10.73,
-     "roi_pct": -1.5
-    }
-   },
-   "best_channel": "kleinanzeigen",
-   "risk": {
-    "score": 71,
-    "label": "hoch",
-    "parts": {
-     "daten": 0.75,
-     "streuung": 0.11,
-     "liquiditaet": 1,
-     "puffer": 0.86,
-     "storno": 0.0,
-     "markt": 0.2
-    },
-    "reasons": [
-     "wenig Vergleichsdaten (1 passende Verkäufe)",
-     "Verkauf dauert eher lange (~120 Tage)",
-     "kleiner Puffer: Marktpreis darf nur 4 % fallen",
-     "Marktwert ist eine KI-Schätzung, kurz die eBay-Verkäufe prüfen"
-    ],
-    "storno_p": 0.0
-   },
-   "success_p": 0.5,
-   "success_source": "Schätzung aus Risiko",
-   "expected_profit": 17.26,
-   "qualifies": false,
-   "status": "ok",
-   "shop_url_resolved": "https://t.adcell.com/forward?promoId=357564&slotId=25971&subId=ppr-de-2479410757&param0=https%3A%2F%2Feubemo.de%2Fkampagnen&referer=&aclid=6b247c351aa934702a06c3eb",
-   "checkout": {
-    "url": "https://t.adcell.com/forward?promoId=357564&slotId=25971&subId=ppr-de-2479410757&param0=https%3A%2F%2Feubemo.de%2Fkampagnen&referer=&aclid=6b247c351aa934702a06c3eb",
-    "type": "product",
-    "label": "Zum Angebot im Shop"
-   },
-   "alerted": false,
-   "history": [
-    [
-     "2026-12-18",
-     799.0,
-     1
-    ],
-    [
-     "2026-12-19",
-     799.0,
-     1
-    ]
-   ],
-   "stale": true
   },
   {
    "id": "2898039",
@@ -673,133 +540,6 @@
    "stale": true
   },
   {
-   "id": "2896411",
-   "title": "Otto (UP+) Lego Botanicals Dunkles Blumengesteck 11513",
-   "category": "lego",
-   "category_label": "LEGO",
-   "merchant": "OTTO",
-   "price": 35.99,
-   "list_price": 59.99,
-   "deal_url": "https://www.mydealz.de/deals/otto-up-lego-botanicals-dunkles-blumengesteck-11513-2896411?utm_source=rss&utm_medium=rss&utm_campaign=group-lego&utm_content=otto-up-lego-botanicals-dunkles-blumengesteck-11513-2896411",
-   "shop_url": "https://www.mydealz.de/visit/threadmain/2896411",
-   "image": "",
-   "temperature": 0.0,
-   "published": 1797412881,
-   "product": {
-    "key": "lego-11513",
-    "query": "lego 11513",
-    "core": [
-     "11513"
-    ],
-    "strict": true,
-    "name": "LEGO 11513"
-   },
-   "valuation": {
-    "source": "ki",
-    "basis": "KI-Schätzung mit Websuche",
-    "n": 2,
-    "median": 52.0,
-    "p25": 45.0,
-    "p75": 60.0,
-    "lowest": null,
-    "cv": 0.107,
-    "trend": 0.0,
-    "sold_total": null,
-    "sold_per_30d": 20.0,
-    "days_to_sell": 4.5,
-    "confidence": 0.35,
-    "active": null,
-    "reason": "Ein gewerblicher eBay.de-Neuangebot verlangt 59,80 € inkl. MwSt. bei 29 bereits verkauften Exemplaren, und Brickowl listet das Set ab etwa 54 USD (gebraucht/komplett). Der Marktwert von 52 € ist eine Schätzung unter dem eBay-Angebotspreis, da ich keinen aktuellen Handelspreis und keine bestätigten Verkaufspreise für Neuware gefunden habe, und der Deal-Preis von 35,99 € liegt deutlich darunter.",
-    "product_name": "LEGO Botanicals 11513 Dunkles Blumengesteck (Dark Flower Arrangement, 562 Teile, Neuheit 2026)",
-    "samples": [
-     {
-      "t": "https://www.ebay.de/itm/336723798576",
-      "u": "https://www.ebay.de/itm/336723798576"
-     },
-     {
-      "t": "https://www.brickowl.com/catalog/lego-dark-flower-arrangement-set-11513",
-      "u": "https://www.brickowl.com/catalog/lego-dark-flower-arrangement-set-11513"
-     }
-    ],
-    "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+11513&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006"
-   },
-   "seen_at": 1797670390,
-   "resale": 52.0,
-   "resale_range": [
-    45.0,
-    60.0
-   ],
-   "days_to_sell": 4.5,
-   "calibration": {
-    "price_factor": 1.0,
-    "days_factor": 1.0
-   },
-   "channels": {
-    "ebay": {
-     "label": "eBay (gewerblich)",
-     "sale": 52.0,
-     "fees": 6.07,
-     "profit": 8.44,
-     "roi_pct": 23.5
-    },
-    "kleinanzeigen": {
-     "label": "Kleinanzeigen",
-     "sale": 48.36,
-     "fees": 0.0,
-     "profit": 12.37,
-     "roi_pct": 34.4
-    }
-   },
-   "best_channel": "kleinanzeigen",
-   "risk": {
-    "score": 35,
-    "label": "mittel",
-    "parts": {
-     "daten": 0.65,
-     "streuung": 0.31,
-     "liquiditaet": 0.05,
-     "puffer": 0.21,
-     "storno": 0.0,
-     "markt": 0.25
-    },
-    "reasons": [
-     "wenig Vergleichsdaten (2 passende Verkäufe)",
-     "Marktwert ist eine KI-Schätzung, kurz die eBay-Verkäufe prüfen"
-    ],
-    "storno_p": 0.0
-   },
-   "success_p": 0.76,
-   "success_source": "Schätzung aus Risiko",
-   "expected_profit": 9.34,
-   "qualifies": false,
-   "status": "ok",
-   "shop_url_resolved": "https://www.otto.de/p/dunkles-blumengesteck-11513-lego-botanicals-konstruktionsspielsteine-562-st-made-in-europe-C2079370132/#ech=29956871",
-   "checkout": {
-    "url": "https://www.otto.de/p/dunkles-blumengesteck-11513-lego-botanicals-konstruktionsspielsteine-562-st-made-in-europe-C2079370132/#ech=29956871",
-    "type": "product",
-    "label": "Zum Angebot im Shop"
-   },
-   "alerted": false,
-   "history": [
-    [
-     "2026-12-17",
-     52.0,
-     2
-    ],
-    [
-     "2026-12-18",
-     52.0,
-     2
-    ],
-    [
-     "2026-12-19",
-     52.0,
-     2
-    ]
-   ],
-   "stale": true
-  },
-  {
    "id": "2898640",
    "title": "[Expert] APPLE AirPods Pro 3, In-ear Kopfhörer Bluetooth White für 189€ bei Zahlung mit PayPal",
    "category": "apple",
@@ -860,7 +600,7 @@
     ],
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=apple+airpods+pro+in-ear+kopfhorer+bluetooth+white&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000"
    },
-   "seen_at": 1797926792,
+   "seen_at": 1797930396,
    "resale": 220.0,
    "resale_range": [
     200.0,
@@ -1325,7 +1065,7 @@
     "samples": [],
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+60496&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006"
    },
-   "seen_at": 1797926792,
+   "seen_at": 1797930396,
    "resale": 30.0,
    "resale_range": [
     27.0,
@@ -2143,7 +1883,7 @@
     "samples": [],
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+60497&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006"
    },
-   "seen_at": 1797926792,
+   "seen_at": 1797930396,
    "resale": 30.0,
    "resale_range": [
     27.0,
@@ -2664,132 +2404,6 @@
      "2026-12-20",
      110.0,
      0
-    ]
-   ],
-   "stale": true
-  },
-  {
-   "id": "2896382",
-   "title": "LEGO Star Wars 75442 N-1 Starfighter des Mandalorianers - inkl. 2 Figuren, eine exklusiv",
-   "category": "lego",
-   "category_label": "LEGO",
-   "merchant": "Smyths Toys",
-   "price": 199.99,
-   "list_price": 249.99,
-   "deal_url": "https://www.mydealz.de/deals/lego-star-wars-75442-n-1-starfighter-des-mandalorianers-inkl-2-figuren-eine-exklusiv-aktueller-bestpreis-2896382?utm_source=rss&utm_medium=rss&utm_campaign=group-lego&utm_content=lego-star-wars-75442-n-1-starfighter-des-mandalorianers-inkl-2-figuren-eine-exklusiv-aktueller-bestpreis-2896382",
-   "shop_url": "https://www.mydealz.de/visit/threadmain/2896382",
-   "image": "",
-   "temperature": 0.0,
-   "published": 1797409887,
-   "product": {
-    "key": "lego-75442",
-    "query": "lego 75442",
-    "core": [
-     "75442"
-    ],
-    "strict": true,
-    "name": "LEGO 75442"
-   },
-   "valuation": {
-    "source": "ki",
-    "basis": "KI-Schätzung mit Websuche",
-    "n": 3,
-    "median": 200.0,
-    "p25": 185.0,
-    "p75": 225.0,
-    "lowest": null,
-    "cv": 0.074,
-    "trend": -0.1,
-    "sold_total": null,
-    "sold_per_30d": 0.0,
-    "days_to_sell": 120.0,
-    "confidence": 0.5,
-    "active": null,
-    "reason": "Der günstigste Neupreis in Deutschland liegt laut mydealz bei 199,99 € (Smyths Toys) und laut Geizhals bei rund 201 €, und diese Handelspreise begrenzen den schnellen Wiederverkauf nach oben; die UVP beträgt 249,99 €. Die gefundenen eBay-Verkäufe sind überwiegend US-Angebote (ca. 220 USD) bzw. deutsche Neuangebote um 225–300 €, echte deutsche eBay-Verkaufsdaten habe ich nicht gefunden, weshalb die",
-    "product_name": "LEGO Star Wars 75442 N-1 Starfighter des Mandalorianers (UCS, 1809 Teile, inkl. 2 Figuren, eine exklusiv)",
-    "samples": [
-     {
-      "t": "https://www.mydealz.de/deals/lego-star-wars-75442-n-1-starfighter-des-mandalorianers-inkl-2-figuren-eine-exklusiv-aktueller-bestpreis-2896382",
-      "u": "https://www.mydealz.de/deals/lego-star-wars-75442-n-1-starfighter-des-mandalorianers-inkl-2-figuren-eine-exklusiv-aktueller-bestpreis-2896382"
-     },
-     {
-      "t": "https://geizhals.de/lego-star-wars-n-1-starfighter-des-mandalorianers-75442-a3797503.html?hloc=at&hloc=de",
-      "u": "https://geizhals.de/lego-star-wars-n-1-starfighter-des-mandalorianers-75442-a3797503.html?hloc=at&hloc=de"
-     },
-     {
-      "t": "https://www.ebay.com/itm/178448866709",
-      "u": "https://www.ebay.com/itm/178448866709"
-     }
-    ],
-    "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+75442&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006"
-   },
-   "seen_at": 1797668571,
-   "resale": 200.0,
-   "resale_range": [
-    185.0,
-    225.0
-   ],
-   "days_to_sell": 120.0,
-   "calibration": {
-    "price_factor": 1.0,
-    "days_factor": 1.0
-   },
-   "channels": {
-    "ebay": {
-     "label": "eBay (gewerblich)",
-     "sale": 200.0,
-     "fees": 22.35,
-     "profit": -23.84,
-     "roi_pct": -11.9
-    },
-    "kleinanzeigen": {
-     "label": "Kleinanzeigen",
-     "sale": 186.0,
-     "fees": 0.0,
-     "profit": -13.99,
-     "roi_pct": -7.0
-    }
-   },
-   "best_channel": "kleinanzeigen",
-   "risk": {
-    "score": 73,
-    "label": "hoch",
-    "parts": {
-     "daten": 0.5,
-     "streuung": 0.21,
-     "liquiditaet": 1,
-     "puffer": 1.0,
-     "storno": 0.0,
-     "markt": 0.45
-    },
-    "reasons": [
-     "Verkauf dauert eher lange (~120 Tage)",
-     "kleiner Puffer: Marktpreis darf nur 0 % fallen",
-     "Preise fallen gerade (-10 % in 3 Wochen)",
-     "Marktwert ist eine KI-Schätzung, kurz die eBay-Verkäufe prüfen"
-    ],
-    "storno_p": 0.0
-   },
-   "success_p": 0.49,
-   "success_source": "Schätzung aus Risiko",
-   "expected_profit": -6.84,
-   "qualifies": false,
-   "status": "ok",
-   "history": [
-    [
-     "2026-12-17",
-     200.0,
-     3
-    ],
-    [
-     "2026-12-18",
-     200.0,
-     3
-    ],
-    [
-     "2026-12-19",
-     200.0,
-     3
     ]
    ],
    "stale": true
@@ -3415,38 +3029,77 @@
      850.0,
      0
     ]
-   ]
+   ],
+   "stale": true
   },
   {
-   "id": "2899927",
-   "title": "LEGO Pokémon 72168 Rayquaza",
-   "category": "lego",
-   "category_label": "LEGO",
-   "merchant": "Smyths Toys",
-   "price": 79.99,
+   "id": "2900005",
+   "title": "[Netto] Pokémon TCG Ascended Heroes Booster Bundle (Englisch, 6 Booster, Mega Evolution) für 75,94 € inkl. Versand",
+   "category": "pokemon",
+   "category_label": "Pokémon TCG",
+   "merchant": "Netto Marken-Discount",
+   "price": 75.94,
    "list_price": null,
-   "deal_url": "https://www.mydealz.de/deals/lego-pokemon-72168-rayquaza-2899927?utm_source=rss&utm_medium=rss&utm_campaign=group-lego&utm_content=lego-pokemon-72168-rayquaza-2899927",
-   "shop_url": "https://www.mydealz.de/visit/threadmain/2899927",
+   "deal_url": "https://www.mydealz.de/deals/netto-pokemon-tcg-ascended-heroes-booster-bundle-englisch-6-booster-mega-evolution-fur-7594-eur-inkl-versand-2900005?utm_source=rss&utm_medium=rss&utm_campaign=group-pokemon&utm_content=netto-pokemon-tcg-ascended-heroes-booster-bundle-englisch-6-booster-mega-evolution-fur-7594-eur-inkl-versand-2900005",
+   "shop_url": "https://www.mydealz.de/visit/threadmain/2900005",
    "image": "",
    "temperature": 0.0,
-   "published": 1797921612,
+   "published": 1797929118,
    "product": {
-    "key": "lego-72168",
-    "query": "lego 72168",
+    "key": "pkm-en-bundle-ascended-heroes-booster-bundle",
+    "query": "pokemon ascended heroes booster bundle englisch",
     "core": [
-     "72168"
+     "ascended",
+     "heroes",
+     "booster",
+     "bundle",
+     "englisch"
     ],
-    "strict": true,
-    "name": "LEGO 72168"
+    "strict": false,
+    "name": "[Netto] Pokémon TCG Ascended Heroes Booster Bundle (Englisch, 6 Booster, Mega Ev",
+    "ptype": "bundle",
+    "lang": "en"
    },
    "valuation": {
     "n": 0,
     "median": null,
     "confidence": 0.0,
-    "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+72168&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
+    "search_url": "https://www.ebay.de/sch/i.html?_nkw=pokemon+ascended+heroes+booster+bundle+englisch&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=183456",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1797926792,
+   "seen_at": 1797930396,
+   "status": "kein_marktwert"
+  },
+  {
+   "id": "2899993",
+   "title": "LEGO Icons 11385 Star Trek: U.S.S. Enterprise NCC-1701 Brücke",
+   "category": "lego",
+   "category_label": "LEGO",
+   "merchant": "Coolshop",
+   "price": 159.0,
+   "list_price": 179.99,
+   "deal_url": "https://www.mydealz.de/deals/lego-icons-11385-star-trek-uss-enterprise-ncc-1701-brucke-2899993?utm_source=rss&utm_medium=rss&utm_campaign=group-lego&utm_content=lego-icons-11385-star-trek-uss-enterprise-ncc-1701-brucke-2899993",
+   "shop_url": "https://www.mydealz.de/visit/threadmain/2899993",
+   "image": "",
+   "temperature": 0.0,
+   "published": 1797927139,
+   "product": {
+    "key": "lego-11385",
+    "query": "lego 11385",
+    "core": [
+     "11385"
+    ],
+    "strict": true,
+    "name": "LEGO 11385"
+   },
+   "valuation": {
+    "n": 0,
+    "median": null,
+    "confidence": 0.0,
+    "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+11385&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
+    "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
+   },
+   "seen_at": 1797930396,
    "status": "kein_marktwert"
   },
   {
@@ -3484,39 +3137,39 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=iphone+16+pro+titan+schwarz+128+gb&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1797926792,
+   "seen_at": 1797930396,
    "status": "kein_marktwert"
   },
   {
-   "id": "2899906",
-   "title": "LEGO Pokémon 72154 Pokéball mit beeindruckenden Trainermomenten",
+   "id": "2899927",
+   "title": "LEGO Pokémon 72168 Rayquaza",
    "category": "lego",
    "category_label": "LEGO",
    "merchant": "Smyths Toys",
-   "price": 169.99,
+   "price": 79.99,
    "list_price": null,
-   "deal_url": "https://www.mydealz.de/deals/lego-pokemon-72154-pokeball-mit-beeindruckenden-trainermomenten-2899906?utm_source=rss&utm_medium=rss&utm_campaign=group-lego&utm_content=lego-pokemon-72154-pokeball-mit-beeindruckenden-trainermomenten-2899906",
-   "shop_url": "https://www.mydealz.de/visit/threadmain/2899906",
+   "deal_url": "https://www.mydealz.de/deals/lego-pokemon-72168-rayquaza-2899927?utm_source=rss&utm_medium=rss&utm_campaign=group-lego&utm_content=lego-pokemon-72168-rayquaza-2899927",
+   "shop_url": "https://www.mydealz.de/visit/threadmain/2899927",
    "image": "",
    "temperature": 0.0,
-   "published": 1797919403,
+   "published": 1797921612,
    "product": {
-    "key": "lego-72154",
-    "query": "lego 72154",
+    "key": "lego-72168",
+    "query": "lego 72168",
     "core": [
-     "72154"
+     "72168"
     ],
     "strict": true,
-    "name": "LEGO 72154"
+    "name": "LEGO 72168"
    },
    "valuation": {
     "n": 0,
     "median": null,
     "confidence": 0.0,
-    "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+72154&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
+    "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+72168&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1797926792,
+   "seen_at": 1797930396,
    "status": "kein_marktwert"
   },
   {
@@ -3554,39 +3207,39 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=apple+macbook+air+13+2026+m5+16&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1797926792,
+   "seen_at": 1797930396,
    "status": "kein_marktwert"
   },
   {
-   "id": "2899833",
-   "title": "LEGO Icons 11390 Dragon Ball: Shenlong & Goku",
+   "id": "2899906",
+   "title": "LEGO Pokémon 72154 Pokéball mit beeindruckenden Trainermomenten",
    "category": "lego",
    "category_label": "LEGO",
-   "merchant": "Alza",
-   "price": 138.89,
+   "merchant": "Smyths Toys",
+   "price": 169.99,
    "list_price": null,
-   "deal_url": "https://www.mydealz.de/deals/lego-icons-11390-dragon-ball-shenron-goku-2899833?utm_source=rss&utm_medium=rss&utm_campaign=group-lego&utm_content=lego-icons-11390-dragon-ball-shenron-goku-2899833",
-   "shop_url": "https://www.mydealz.de/visit/threadmain/2899833",
+   "deal_url": "https://www.mydealz.de/deals/lego-pokemon-72154-pokeball-mit-beeindruckenden-trainermomenten-2899906?utm_source=rss&utm_medium=rss&utm_campaign=group-lego&utm_content=lego-pokemon-72154-pokeball-mit-beeindruckenden-trainermomenten-2899906",
+   "shop_url": "https://www.mydealz.de/visit/threadmain/2899906",
    "image": "",
    "temperature": 0.0,
-   "published": 1797891131,
+   "published": 1797919403,
    "product": {
-    "key": "lego-11390",
-    "query": "lego 11390",
+    "key": "lego-72154",
+    "query": "lego 72154",
     "core": [
-     "11390"
+     "72154"
     ],
     "strict": true,
-    "name": "LEGO 11390"
+    "name": "LEGO 72154"
    },
    "valuation": {
     "n": 0,
     "median": null,
     "confidence": 0.0,
-    "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+11390&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
+    "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+72154&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1797926792,
+   "seen_at": 1797930396,
    "status": "kein_marktwert"
   },
   {
@@ -3624,39 +3277,39 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=apple+11+ipad+air+m4+liquid+retina&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1797926792,
+   "seen_at": 1797930396,
    "status": "kein_marktwert"
   },
   {
-   "id": "2899827",
-   "title": "LEGO Ideas Home Alone (21330)",
+   "id": "2899833",
+   "title": "LEGO Icons 11390 Dragon Ball: Shenlong & Goku (ab 1.2.)",
    "category": "lego",
    "category_label": "LEGO",
-   "merchant": "Galaxus",
-   "price": 271.95,
-   "list_price": 329.99,
-   "deal_url": "https://www.mydealz.de/deals/lego-ideas-home-alone-21330-2899827?utm_source=rss&utm_medium=rss&utm_campaign=group-lego&utm_content=lego-ideas-home-alone-21330-2899827",
-   "shop_url": "https://www.mydealz.de/visit/threadmain/2899827",
+   "merchant": "Alza",
+   "price": 138.89,
+   "list_price": null,
+   "deal_url": "https://www.mydealz.de/deals/lego-icons-11390-dragon-ball-shenron-goku-2899833?utm_source=rss&utm_medium=rss&utm_campaign=group-lego&utm_content=lego-icons-11390-dragon-ball-shenron-goku-2899833",
+   "shop_url": "https://www.mydealz.de/visit/threadmain/2899833",
    "image": "",
    "temperature": 0.0,
-   "published": 1797890634,
+   "published": 1797891131,
    "product": {
-    "key": "lego-21330",
-    "query": "lego 21330",
+    "key": "lego-11390",
+    "query": "lego 11390",
     "core": [
-     "21330"
+     "11390"
     ],
     "strict": true,
-    "name": "LEGO 21330"
+    "name": "LEGO 11390"
    },
    "valuation": {
     "n": 0,
     "median": null,
     "confidence": 0.0,
-    "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+21330&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
+    "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+11390&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1797926792,
+   "seen_at": 1797930396,
    "status": "kein_marktwert"
   },
   {
@@ -3694,39 +3347,39 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=apple+iphone+17+pro+256gb+freenet+allnet&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1797926792,
+   "seen_at": 1797930396,
    "status": "kein_marktwert"
   },
   {
-   "id": "2899768",
-   "title": "LEGO Botanicals Mini-Orchidee 10343 - Prime",
+   "id": "2899827",
+   "title": "LEGO Ideas Home Alone (21330)",
    "category": "lego",
    "category_label": "LEGO",
-   "merchant": "Amazon",
-   "price": 19.99,
-   "list_price": null,
-   "deal_url": "https://www.mydealz.de/deals/lego-botanicals-mini-orchidee-10343-2899768?utm_source=rss&utm_medium=rss&utm_campaign=group-lego&utm_content=lego-botanicals-mini-orchidee-10343-2899768",
-   "shop_url": "https://www.mydealz.de/visit/threadmain/2899768",
+   "merchant": "Galaxus",
+   "price": 271.95,
+   "list_price": 329.99,
+   "deal_url": "https://www.mydealz.de/deals/lego-ideas-home-alone-21330-2899827?utm_source=rss&utm_medium=rss&utm_campaign=group-lego&utm_content=lego-ideas-home-alone-21330-2899827",
+   "shop_url": "https://www.mydealz.de/visit/threadmain/2899827",
    "image": "",
    "temperature": 0.0,
-   "published": 1797882206,
+   "published": 1797890634,
    "product": {
-    "key": "lego-10343",
-    "query": "lego 10343",
+    "key": "lego-21330",
+    "query": "lego 21330",
     "core": [
-     "10343"
+     "21330"
     ],
     "strict": true,
-    "name": "LEGO 10343"
+    "name": "LEGO 21330"
    },
    "valuation": {
     "n": 0,
     "median": null,
     "confidence": 0.0,
-    "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+10343&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
+    "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+21330&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1797926792,
+   "seen_at": 1797930396,
    "status": "kein_marktwert"
   },
   {
@@ -3764,39 +3417,39 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=apple+macbook+air+13+m5+24gb+1tb&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1797926792,
+   "seen_at": 1797930396,
    "status": "kein_marktwert"
   },
   {
-   "id": "2899730",
-   "title": "[ROSSMANN Lokal] LEGO Star Wars 40806 Lebkuchen AT-AT für 35,99 € (mit 10% App-Coupon) – PVG 38,24 €",
+   "id": "2899768",
+   "title": "LEGO Botanicals Mini-Orchidee 10343 - Prime",
    "category": "lego",
    "category_label": "LEGO",
-   "merchant": "ROSSMANN",
-   "price": 35.99,
-   "list_price": 38.24,
-   "deal_url": "https://www.mydealz.de/deals/rossmann-lokal-lego-star-wars-40806-lebkuchen-at-at-fur-3599-eur-mit-10-app-coupon-pvg-3824-eur-2899730?utm_source=rss&utm_medium=rss&utm_campaign=group-lego&utm_content=rossmann-lokal-lego-star-wars-40806-lebkuchen-at-at-fur-3599-eur-mit-10-app-coupon-pvg-3824-eur-2899730",
-   "shop_url": "https://www.mydealz.de/visit/threadmain/2899730",
+   "merchant": "Amazon",
+   "price": 19.99,
+   "list_price": null,
+   "deal_url": "https://www.mydealz.de/deals/lego-botanicals-mini-orchidee-10343-2899768?utm_source=rss&utm_medium=rss&utm_campaign=group-lego&utm_content=lego-botanicals-mini-orchidee-10343-2899768",
+   "shop_url": "https://www.mydealz.de/visit/threadmain/2899768",
    "image": "",
    "temperature": 0.0,
-   "published": 1797876905,
+   "published": 1797882206,
    "product": {
-    "key": "lego-40806",
-    "query": "lego 40806",
+    "key": "lego-10343",
+    "query": "lego 10343",
     "core": [
-     "40806"
+     "10343"
     ],
     "strict": true,
-    "name": "LEGO 40806"
+    "name": "LEGO 10343"
    },
    "valuation": {
     "n": 0,
     "median": null,
     "confidence": 0.0,
-    "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+40806&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
+    "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+10343&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1797926792,
+   "seen_at": 1797930396,
    "status": "kein_marktwert"
   },
   {
@@ -3834,39 +3487,39 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=apple+iphone+18+pro+256+gb+burgunder&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1797926792,
+   "seen_at": 1797930396,
    "status": "kein_marktwert"
   },
   {
-   "id": "2899717",
-   "title": "LEGO Ideas - Baumhaus (21318) / EOL seit 12/2024 [eBay]",
+   "id": "2899730",
+   "title": "[ROSSMANN Lokal] LEGO Star Wars 40806 Lebkuchen AT-AT für 35,99 € (mit 10% App-Coupon) – PVG 38,24 €",
    "category": "lego",
    "category_label": "LEGO",
-   "merchant": "eBay",
-   "price": 169.11,
-   "list_price": 209.99,
-   "deal_url": "https://www.mydealz.de/deals/lego-ideas-baumhaus-21318-eol-seit-122024-ebay-2899717?utm_source=rss&utm_medium=rss&utm_campaign=group-lego&utm_content=lego-ideas-baumhaus-21318-eol-seit-122024-ebay-2899717",
-   "shop_url": "https://www.mydealz.de/visit/threadmain/2899717",
+   "merchant": "ROSSMANN",
+   "price": 35.99,
+   "list_price": 38.24,
+   "deal_url": "https://www.mydealz.de/deals/rossmann-lokal-lego-star-wars-40806-lebkuchen-at-at-fur-3599-eur-mit-10-app-coupon-pvg-3824-eur-2899730?utm_source=rss&utm_medium=rss&utm_campaign=group-lego&utm_content=rossmann-lokal-lego-star-wars-40806-lebkuchen-at-at-fur-3599-eur-mit-10-app-coupon-pvg-3824-eur-2899730",
+   "shop_url": "https://www.mydealz.de/visit/threadmain/2899730",
    "image": "",
    "temperature": 0.0,
-   "published": 1797875103,
+   "published": 1797876905,
    "product": {
-    "key": "lego-21318",
-    "query": "lego 21318",
+    "key": "lego-40806",
+    "query": "lego 40806",
     "core": [
-     "21318"
+     "40806"
     ],
     "strict": true,
-    "name": "LEGO 21318"
+    "name": "LEGO 40806"
    },
    "valuation": {
     "n": 0,
     "median": null,
     "confidence": 0.0,
-    "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+21318&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
+    "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+40806&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1797926792,
+   "seen_at": 1797930396,
    "status": "kein_marktwert"
   },
   {
@@ -3900,39 +3553,39 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=apple+pencil+pro&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1797926792,
+   "seen_at": 1797930396,
    "status": "kein_marktwert"
   },
   {
-   "id": "2899682",
-   "title": "MediaMarkt: LEGO 40809 Weihnachtliches Lebkuchenhaus (498 Teile) für 28,04 € mit myMediaMarkt – Marktabholung, ohne myMM 32,99 €",
+   "id": "2899717",
+   "title": "LEGO Ideas - Baumhaus (21318) / EOL seit 12/2024 [eBay]",
    "category": "lego",
    "category_label": "LEGO",
-   "merchant": "MediaMarkt",
-   "price": 28.04,
-   "list_price": 34.99,
-   "deal_url": "https://www.mydealz.de/deals/mediamarkt-lego-40809-weihnachtliches-lebkuchenhaus-498-teile-fur-2804-eur-mit-mymediamarkt-marktabholung-ohne-mymm-3299-eur-2899682?utm_source=rss&utm_medium=rss&utm_campaign=group-lego&utm_content=mediamarkt-lego-40809-weihnachtliches-lebkuchenhaus-498-teile-fur-2804-eur-mit-mymediamarkt-marktabholung-ohne-mymm-3299-eur-2899682",
-   "shop_url": "https://www.mydealz.de/visit/threadmain/2899682",
+   "merchant": "eBay",
+   "price": 169.11,
+   "list_price": 209.99,
+   "deal_url": "https://www.mydealz.de/deals/lego-ideas-baumhaus-21318-eol-seit-122024-ebay-2899717?utm_source=rss&utm_medium=rss&utm_campaign=group-lego&utm_content=lego-ideas-baumhaus-21318-eol-seit-122024-ebay-2899717",
+   "shop_url": "https://www.mydealz.de/visit/threadmain/2899717",
    "image": "",
    "temperature": 0.0,
-   "published": 1797868696,
+   "published": 1797875103,
    "product": {
-    "key": "lego-40809",
-    "query": "lego 40809",
+    "key": "lego-21318",
+    "query": "lego 21318",
     "core": [
-     "40809"
+     "21318"
     ],
     "strict": true,
-    "name": "LEGO 40809"
+    "name": "LEGO 21318"
    },
    "valuation": {
     "n": 0,
     "median": null,
     "confidence": 0.0,
-    "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+40809&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
+    "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+21318&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1797926792,
+   "seen_at": 1797930396,
    "status": "kein_marktwert"
   },
   {
@@ -3970,7 +3623,39 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=apple+watch+ultra+49+mm+titan+natur&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1797926792,
+   "seen_at": 1797930396,
+   "status": "kein_marktwert"
+  },
+  {
+   "id": "2899682",
+   "title": "MediaMarkt: LEGO 40809 Weihnachtliches Lebkuchenhaus (498 Teile) für 28,04 € mit myMediaMarkt – Marktabholung, ohne myMM 32,99 €",
+   "category": "lego",
+   "category_label": "LEGO",
+   "merchant": "MediaMarkt",
+   "price": 28.04,
+   "list_price": 34.99,
+   "deal_url": "https://www.mydealz.de/deals/mediamarkt-lego-40809-weihnachtliches-lebkuchenhaus-498-teile-fur-2804-eur-mit-mymediamarkt-marktabholung-ohne-mymm-3299-eur-2899682?utm_source=rss&utm_medium=rss&utm_campaign=group-lego&utm_content=mediamarkt-lego-40809-weihnachtliches-lebkuchenhaus-498-teile-fur-2804-eur-mit-mymediamarkt-marktabholung-ohne-mymm-3299-eur-2899682",
+   "shop_url": "https://www.mydealz.de/visit/threadmain/2899682",
+   "image": "",
+   "temperature": 0.0,
+   "published": 1797868696,
+   "product": {
+    "key": "lego-40809",
+    "query": "lego 40809",
+    "core": [
+     "40809"
+    ],
+    "strict": true,
+    "name": "LEGO 40809"
+   },
+   "valuation": {
+    "n": 0,
+    "median": null,
+    "confidence": 0.0,
+    "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+40809&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
+    "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
+   },
+   "seen_at": 1797930396,
    "status": "kein_marktwert"
   },
   {
@@ -4002,39 +3687,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+75192&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1797926792,
-   "status": "kein_marktwert"
-  },
-  {
-   "id": "2899533",
-   "title": "[LEGO Shop] LEGO 40819 Große Rennfahrer-Minifigur (694 Teile, Exklusiv, EOL) für 45,49€ inkl. Versand (41,99€ ab 55€ MBW)",
-   "category": "lego",
-   "category_label": "LEGO",
-   "merchant": "LEGO",
-   "price": 45.49,
-   "list_price": null,
-   "deal_url": "https://www.mydealz.de/deals/lego-shop-lego-40819-grosse-rennfahrer-minifigur-694-teile-exklusiv-eol-fur-4549eur-inkl-versand-4199eur-ab-55eur-mbw-2899533?utm_source=rss&utm_medium=rss&utm_campaign=group-lego&utm_content=lego-shop-lego-40819-grosse-rennfahrer-minifigur-694-teile-exklusiv-eol-fur-4549eur-inkl-versand-4199eur-ab-55eur-mbw-2899533",
-   "shop_url": "https://www.mydealz.de/visit/threadmain/2899533",
-   "image": "",
-   "temperature": 0.0,
-   "published": 1797853029,
-   "product": {
-    "key": "lego-40819",
-    "query": "lego 40819",
-    "core": [
-     "40819"
-    ],
-    "strict": true,
-    "name": "LEGO 40819"
-   },
-   "valuation": {
-    "n": 0,
-    "median": null,
-    "confidence": 0.0,
-    "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+40819&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
-    "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
-   },
-   "seen_at": 1797926792,
+   "seen_at": 1797930396,
    "status": "kein_marktwert"
   },
   {
@@ -4072,7 +3725,39 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=apple+ipad+pro+12+9-inch+space+grau&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1797926792,
+   "seen_at": 1797930396,
+   "status": "kein_marktwert"
+  },
+  {
+   "id": "2899533",
+   "title": "[LEGO Shop] LEGO 40819 Große Rennfahrer-Minifigur (694 Teile, Exklusiv, EOL) für 45,49€ inkl. Versand (41,99€ ab 55€ MBW)",
+   "category": "lego",
+   "category_label": "LEGO",
+   "merchant": "LEGO",
+   "price": 45.49,
+   "list_price": null,
+   "deal_url": "https://www.mydealz.de/deals/lego-shop-lego-40819-grosse-rennfahrer-minifigur-694-teile-exklusiv-eol-fur-4549eur-inkl-versand-4199eur-ab-55eur-mbw-2899533?utm_source=rss&utm_medium=rss&utm_campaign=group-lego&utm_content=lego-shop-lego-40819-grosse-rennfahrer-minifigur-694-teile-exklusiv-eol-fur-4549eur-inkl-versand-4199eur-ab-55eur-mbw-2899533",
+   "shop_url": "https://www.mydealz.de/visit/threadmain/2899533",
+   "image": "",
+   "temperature": 0.0,
+   "published": 1797853029,
+   "product": {
+    "key": "lego-40819",
+    "query": "lego 40819",
+    "core": [
+     "40819"
+    ],
+    "strict": true,
+    "name": "LEGO 40819"
+   },
+   "valuation": {
+    "n": 0,
+    "median": null,
+    "confidence": 0.0,
+    "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+40819&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
+    "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
+   },
+   "seen_at": 1797930396,
    "status": "kein_marktwert"
   },
   {
@@ -4104,39 +3789,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+76339&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1797926792,
-   "status": "kein_marktwert"
-  },
-  {
-   "id": "2899215",
-   "title": "LEGO Star Wars BB-8 Astromech-Droide (75452) - Prime",
-   "category": "lego",
-   "category_label": "LEGO",
-   "merchant": "Amazon",
-   "price": 44.7,
-   "list_price": null,
-   "deal_url": "https://www.mydealz.de/deals/lego-star-wars-bb-8-astromech-droide-75452-prime-2899215?utm_source=rss&utm_medium=rss&utm_campaign=group-lego&utm_content=lego-star-wars-bb-8-astromech-droide-75452-prime-2899215",
-   "shop_url": "https://www.mydealz.de/visit/threadmain/2899215",
-   "image": "",
-   "temperature": 0.0,
-   "published": 1797808397,
-   "product": {
-    "key": "lego-75452",
-    "query": "lego 75452",
-    "core": [
-     "75452"
-    ],
-    "strict": true,
-    "name": "LEGO 75452"
-   },
-   "valuation": {
-    "n": 0,
-    "median": null,
-    "confidence": 0.0,
-    "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+75452&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
-    "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
-   },
-   "seen_at": 1797926792,
+   "seen_at": 1797930396,
    "status": "kein_marktwert"
   },
   {
@@ -4170,7 +3823,39 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=apple+pencil+usb-c&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1797926792,
+   "seen_at": 1797930396,
+   "status": "kein_marktwert"
+  },
+  {
+   "id": "2899215",
+   "title": "LEGO Star Wars BB-8 Astromech-Droide (75452) - Prime",
+   "category": "lego",
+   "category_label": "LEGO",
+   "merchant": "Amazon",
+   "price": 44.7,
+   "list_price": null,
+   "deal_url": "https://www.mydealz.de/deals/lego-star-wars-bb-8-astromech-droide-75452-prime-2899215?utm_source=rss&utm_medium=rss&utm_campaign=group-lego&utm_content=lego-star-wars-bb-8-astromech-droide-75452-prime-2899215",
+   "shop_url": "https://www.mydealz.de/visit/threadmain/2899215",
+   "image": "",
+   "temperature": 0.0,
+   "published": 1797808397,
+   "product": {
+    "key": "lego-75452",
+    "query": "lego 75452",
+    "core": [
+     "75452"
+    ],
+    "strict": true,
+    "name": "LEGO 75452"
+   },
+   "valuation": {
+    "n": 0,
+    "median": null,
+    "confidence": 0.0,
+    "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+75452&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
+    "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
+   },
+   "seen_at": 1797930396,
    "status": "kein_marktwert"
   },
   {
@@ -4202,7 +3887,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+40879&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1797926792,
+   "seen_at": 1797930396,
    "status": "kein_marktwert"
   },
   {
@@ -4234,7 +3919,135 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+75379&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1797926792,
+   "seen_at": 1797930396,
+   "status": "kein_marktwert"
+  },
+  {
+   "id": "2898833",
+   "title": "[my Media Markt] Lego Star Wars 75389 Dunkler Millennium Falke (+12.340 Punkte in der app; EOL 12/26)",
+   "category": "lego",
+   "category_label": "LEGO",
+   "merchant": "MediaMarkt",
+   "price": 123.24,
+   "list_price": 179.99,
+   "deal_url": "https://www.mydealz.de/deals/my-media-markt-lego-star-wars-75389-dunkler-millennium-falke-20fach-punkte-in-der-app-2898833?utm_source=rss&utm_medium=rss&utm_campaign=group-lego&utm_content=my-media-markt-lego-star-wars-75389-dunkler-millennium-falke-20fach-punkte-in-der-app-2898833",
+   "shop_url": "https://www.mydealz.de/visit/threadmain/2898833",
+   "image": "",
+   "temperature": 0.0,
+   "published": 1797758921,
+   "product": {
+    "key": "lego-75389",
+    "query": "lego 75389",
+    "core": [
+     "75389"
+    ],
+    "strict": true,
+    "name": "LEGO 75389"
+   },
+   "valuation": {
+    "n": 0,
+    "median": null,
+    "confidence": 0.0,
+    "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+75389&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
+    "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
+   },
+   "seen_at": 1797930396,
+   "status": "kein_marktwert"
+  },
+  {
+   "id": "2898809",
+   "title": "LEGO Star Wars Lebkuchen AT-AT (40806) für 38,24 € für MyMediaMarkt-App Kunden (Marktabholung)",
+   "category": "lego",
+   "category_label": "LEGO",
+   "merchant": "MediaMarkt",
+   "price": 38.24,
+   "list_price": null,
+   "deal_url": "https://www.mydealz.de/deals/lego-star-wars-lebkuchen-at-at-40806-fur-3824-eur-3840-extra-punkte-fur-mymediamarkt-kunden-marktabholung-2898809?utm_source=rss&utm_medium=rss&utm_campaign=group-lego&utm_content=lego-star-wars-lebkuchen-at-at-40806-fur-3824-eur-3840-extra-punkte-fur-mymediamarkt-kunden-marktabholung-2898809",
+   "shop_url": "https://www.mydealz.de/visit/threadmain/2898809",
+   "image": "",
+   "temperature": 0.0,
+   "published": 1797756629,
+   "product": {
+    "key": "lego-40806",
+    "query": "lego 40806",
+    "core": [
+     "40806"
+    ],
+    "strict": true,
+    "name": "LEGO 40806"
+   },
+   "valuation": {
+    "n": 0,
+    "median": null,
+    "confidence": 0.0,
+    "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+40806&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
+    "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
+   },
+   "seen_at": 1797930396,
+   "status": "kein_marktwert"
+  },
+  {
+   "id": "2898573",
+   "title": "LEGO Speed Champions Lamborghini Revuelto und Huracán STO (77238) [Amazon Prime/myMediaMarkt oder mySaturn-Clubmitgliedschaft+Filialabhol.]",
+   "category": "lego",
+   "category_label": "LEGO",
+   "merchant": "Amazon",
+   "price": 29.74,
+   "list_price": 38.94,
+   "deal_url": "https://www.mydealz.de/deals/lego-speed-champions-lamborghini-revuelto-und-huracan-sto-77238-amazon-primemymediamarkt-oder-mysaturn-clubmitgliedschaftfilialabhol-2898573?utm_source=rss&utm_medium=rss&utm_campaign=group-lego&utm_content=lego-speed-champions-lamborghini-revuelto-und-huracan-sto-77238-amazon-primemymediamarkt-oder-mysaturn-clubmitgliedschaftfilialabhol-2898573",
+   "shop_url": "https://www.mydealz.de/visit/threadmain/2898573",
+   "image": "",
+   "temperature": 0.0,
+   "published": 1797707157,
+   "product": {
+    "key": "lego-77238",
+    "query": "lego 77238",
+    "core": [
+     "77238"
+    ],
+    "strict": true,
+    "name": "LEGO 77238"
+   },
+   "valuation": {
+    "n": 0,
+    "median": null,
+    "confidence": 0.0,
+    "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+77238&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
+    "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
+   },
+   "seen_at": 1797930396,
+   "status": "kein_marktwert"
+  },
+  {
+   "id": "2898552",
+   "title": "LEGO Technic 42221 NASA Artemis SLS-Schwerlastrakete",
+   "category": "lego",
+   "category_label": "LEGO",
+   "merchant": "Joybuy",
+   "price": 31.99,
+   "list_price": 59.99,
+   "deal_url": "https://www.mydealz.de/deals/lego-technic-42221-nasa-artemis-sls-schwerlastrakete-2898552?utm_source=rss&utm_medium=rss&utm_campaign=group-lego&utm_content=lego-technic-42221-nasa-artemis-sls-schwerlastrakete-2898552",
+   "shop_url": "https://www.mydealz.de/visit/threadmain/2898552",
+   "image": "",
+   "temperature": 0.0,
+   "published": 1797703967,
+   "product": {
+    "key": "lego-42221",
+    "query": "lego 42221",
+    "core": [
+     "42221"
+    ],
+    "strict": true,
+    "name": "LEGO 42221"
+   },
+   "valuation": {
+    "n": 0,
+    "median": null,
+    "confidence": 0.0,
+    "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+42221&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
+    "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
+   },
+   "seen_at": 1797930396,
    "status": "kein_marktwert"
   },
   {
@@ -4274,135 +4087,8 @@
     "note": "KI hat keinen belastbaren Marktwert gefunden: Die Suche fand nur US-eBay-Angebote mit Festpreisen von etwa 1.300 bis 1.540 USD, aber keine verkauften Neuware-Preise in Deutschland und keine aktuellen deutschen Handelspreise, daher lässt sich kein"
    },
    "seen_at": 1797926792,
-   "status": "kein_marktwert"
-  },
-  {
-   "id": "2898833",
-   "title": "[my Media Markt] Lego Star Wars 75389 Dunkler Millennium Falke (+12.340 Punkte in der app; EOL 12/26)",
-   "category": "lego",
-   "category_label": "LEGO",
-   "merchant": "MediaMarkt",
-   "price": 123.24,
-   "list_price": 179.99,
-   "deal_url": "https://www.mydealz.de/deals/my-media-markt-lego-star-wars-75389-dunkler-millennium-falke-20fach-punkte-in-der-app-2898833?utm_source=rss&utm_medium=rss&utm_campaign=group-lego&utm_content=my-media-markt-lego-star-wars-75389-dunkler-millennium-falke-20fach-punkte-in-der-app-2898833",
-   "shop_url": "https://www.mydealz.de/visit/threadmain/2898833",
-   "image": "",
-   "temperature": 0.0,
-   "published": 1797758921,
-   "product": {
-    "key": "lego-75389",
-    "query": "lego 75389",
-    "core": [
-     "75389"
-    ],
-    "strict": true,
-    "name": "LEGO 75389"
-   },
-   "valuation": {
-    "n": 0,
-    "median": null,
-    "confidence": 0.0,
-    "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+75389&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
-    "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
-   },
-   "seen_at": 1797926792,
-   "status": "kein_marktwert"
-  },
-  {
-   "id": "2898809",
-   "title": "LEGO Star Wars Lebkuchen AT-AT (40806) für 38,24 € für MyMediaMarkt-App Kunden (Marktabholung)",
-   "category": "lego",
-   "category_label": "LEGO",
-   "merchant": "MediaMarkt",
-   "price": 38.24,
-   "list_price": null,
-   "deal_url": "https://www.mydealz.de/deals/lego-star-wars-lebkuchen-at-at-40806-fur-3824-eur-3840-extra-punkte-fur-mymediamarkt-kunden-marktabholung-2898809?utm_source=rss&utm_medium=rss&utm_campaign=group-lego&utm_content=lego-star-wars-lebkuchen-at-at-40806-fur-3824-eur-3840-extra-punkte-fur-mymediamarkt-kunden-marktabholung-2898809",
-   "shop_url": "https://www.mydealz.de/visit/threadmain/2898809",
-   "image": "",
-   "temperature": 0.0,
-   "published": 1797756629,
-   "product": {
-    "key": "lego-40806",
-    "query": "lego 40806",
-    "core": [
-     "40806"
-    ],
-    "strict": true,
-    "name": "LEGO 40806"
-   },
-   "valuation": {
-    "n": 0,
-    "median": null,
-    "confidence": 0.0,
-    "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+40806&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
-    "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
-   },
-   "seen_at": 1797926792,
-   "status": "kein_marktwert"
-  },
-  {
-   "id": "2898573",
-   "title": "LEGO Speed Champions Lamborghini Revuelto und Huracán STO (77238) [Amazon Prime/myMediaMarkt oder mySaturn-Clubmitgliedschaft+Filialabhol.]",
-   "category": "lego",
-   "category_label": "LEGO",
-   "merchant": "Amazon",
-   "price": 29.74,
-   "list_price": 38.94,
-   "deal_url": "https://www.mydealz.de/deals/lego-speed-champions-lamborghini-revuelto-und-huracan-sto-77238-amazon-primemymediamarkt-oder-mysaturn-clubmitgliedschaftfilialabhol-2898573?utm_source=rss&utm_medium=rss&utm_campaign=group-lego&utm_content=lego-speed-champions-lamborghini-revuelto-und-huracan-sto-77238-amazon-primemymediamarkt-oder-mysaturn-clubmitgliedschaftfilialabhol-2898573",
-   "shop_url": "https://www.mydealz.de/visit/threadmain/2898573",
-   "image": "",
-   "temperature": 0.0,
-   "published": 1797707157,
-   "product": {
-    "key": "lego-77238",
-    "query": "lego 77238",
-    "core": [
-     "77238"
-    ],
-    "strict": true,
-    "name": "LEGO 77238"
-   },
-   "valuation": {
-    "n": 0,
-    "median": null,
-    "confidence": 0.0,
-    "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+77238&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
-    "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
-   },
-   "seen_at": 1797926792,
-   "status": "kein_marktwert"
-  },
-  {
-   "id": "2898552",
-   "title": "LEGO Technic 42221 NASA Artemis SLS-Schwerlastrakete",
-   "category": "lego",
-   "category_label": "LEGO",
-   "merchant": "Joybuy",
-   "price": 31.99,
-   "list_price": 59.99,
-   "deal_url": "https://www.mydealz.de/deals/lego-technic-42221-nasa-artemis-sls-schwerlastrakete-2898552?utm_source=rss&utm_medium=rss&utm_campaign=group-lego&utm_content=lego-technic-42221-nasa-artemis-sls-schwerlastrakete-2898552",
-   "shop_url": "https://www.mydealz.de/visit/threadmain/2898552",
-   "image": "",
-   "temperature": 0.0,
-   "published": 1797703967,
-   "product": {
-    "key": "lego-42221",
-    "query": "lego 42221",
-    "core": [
-     "42221"
-    ],
-    "strict": true,
-    "name": "LEGO 42221"
-   },
-   "valuation": {
-    "n": 0,
-    "median": null,
-    "confidence": 0.0,
-    "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+42221&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
-    "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
-   },
-   "seen_at": 1797926792,
-   "status": "kein_marktwert"
+   "status": "kein_marktwert",
+   "stale": true
   },
   {
    "id": "2898459",
@@ -4895,86 +4581,6 @@
     "note": "KI hat keinen belastbaren Marktwert gefunden: Die Websuche lieferte keine verwertbaren Ergebnisse, daher gibt es keinen belegten Verkaufspreis; die Werte 0 bedeuten 'unbekannt', nicht einen tatsächlichen Wert. Der Deal-Preis von 44,50 € wirkt für"
    },
    "seen_at": 1797681282,
-   "status": "kein_marktwert",
-   "stale": true
-  },
-  {
-   "id": "2896383",
-   "title": "Lokal Bensheim, Vodafone Netz: Apple iPhone 18 Pro & GigaKombi Allnet/SMS Flat 50GB 5G 29,99€/Monat & 549€, 100€ RNM | +120€ ohne GK",
-   "category": "apple",
-   "category_label": "Apple",
-   "merchant": "EURONICS",
-   "price": 1168.76,
-   "list_price": null,
-   "deal_url": "https://www.mydealz.de/deals/lokal-bensheim-vodafone-netz-apple-iphone-18-pro-gigakombi-allnetsms-flat-50gb-5g-2999eurmonat-549eur-100eur-rnm-120eur-ohne-gk-2896383?utm_source=rss&utm_medium=rss&utm_campaign=group-apple&utm_content=lokal-bensheim-vodafone-netz-apple-iphone-18-pro-gigakombi-allnetsms-flat-50gb-5g-2999eurmonat-549eur-100eur-rnm-120eur-ohne-gk-2896383",
-   "shop_url": "https://www.mydealz.de/visit/threadmain/2896383",
-   "image": "",
-   "temperature": 0.0,
-   "published": 1797410457,
-   "product": {
-    "key": "apple-bensheim-vodafone-netz-apple-iphone",
-    "query": "bensheim vodafone netz apple iphone 18 pro",
-    "core": [
-     "bensheim",
-     "vodafone",
-     "netz",
-     "apple",
-     "iphone",
-     "18",
-     "pro"
-    ],
-    "strict": false,
-    "name": "Lokal Bensheim, Vodafone Netz: Apple iPhone 18 Pro & GigaKombi Allnet/SMS Flat 5"
-   },
-   "valuation": {
-    "n": 0,
-    "median": null,
-    "confidence": 0.0,
-    "source": "ki",
-    "search_url": "https://www.ebay.de/sch/i.html?_nkw=bensheim+vodafone+netz+apple+iphone+18+pro&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000",
-    "note": "KI hat keinen belastbaren Marktwert gefunden: Die Websuche war nicht verfügbar, daher liegen keine verkauften eBay-Neupreise oder aktuellen Marktpreise vor, und ich schätze keinen Wert. Der Deal-Preis von 1168,76 € ist ein Vertragspaket mit Mobil"
-   },
-   "seen_at": 1797668571,
-   "status": "kein_marktwert",
-   "stale": true
-  },
-  {
-   "id": "2896380",
-   "title": "Lokal Bensheim, Vodafone Netz: Apple iPhone 17 & GigaKombi Allnet/SMS Flat 50GB 5G 29,99€/Monat & 99€, 100€ RNM | +120€ ohne GK",
-   "category": "apple",
-   "category_label": "Apple",
-   "merchant": "EURONICS",
-   "price": 718.76,
-   "list_price": null,
-   "deal_url": "https://www.mydealz.de/deals/lokal-bensheim-vodafone-netz-apple-iphone-17-gigakombi-allnetsms-flat-50gb-5g-2999eurmonat-99eur-100eur-rnm-120eur-ohne-gk-2896380?utm_source=rss&utm_medium=rss&utm_campaign=group-apple&utm_content=lokal-bensheim-vodafone-netz-apple-iphone-17-gigakombi-allnetsms-flat-50gb-5g-2999eurmonat-99eur-100eur-rnm-120eur-ohne-gk-2896380",
-   "shop_url": "https://www.mydealz.de/visit/threadmain/2896380",
-   "image": "",
-   "temperature": 0.0,
-   "published": 1797409766,
-   "product": {
-    "key": "apple-bensheim-vodafone-netz-apple-iphone",
-    "query": "bensheim vodafone netz apple iphone 17 gigakombi",
-    "core": [
-     "bensheim",
-     "vodafone",
-     "netz",
-     "apple",
-     "iphone",
-     "17",
-     "gigakombi"
-    ],
-    "strict": false,
-    "name": "Lokal Bensheim, Vodafone Netz: Apple iPhone 17 & GigaKombi Allnet/SMS Flat 50GB "
-   },
-   "valuation": {
-    "n": 0,
-    "median": null,
-    "confidence": 0.0,
-    "source": "ki",
-    "search_url": "https://www.ebay.de/sch/i.html?_nkw=bensheim+vodafone+netz+apple+iphone+18+pro&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000",
-    "note": "KI hat keinen belastbaren Marktwert gefunden: Die Websuche war nicht verfügbar, daher liegen keine verkauften eBay-Neupreise oder aktuellen Marktpreise vor, und ich schätze keinen Wert. Der Deal-Preis von 1168,76 € ist ein Vertragspaket mit Mobil"
-   },
-   "seen_at": 1797668571,
    "status": "kein_marktwert",
    "stale": true
   }
