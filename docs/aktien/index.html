@@ -491,7 +491,7 @@ function stockRow(a){
   return `<div class="row" data-open="${esc(a.ticker)}">
     ${avatar(a.ticker)}
     <div class="mid"><div class="nm">${esc(a.name)}${depotSet().has(a.ticker) ? '<span class="depotmark">Depot</span>' : ''}</div>
-      <div class="meta">${st.n ? `${st.n} News · ${moodTxt(st)}` : 'keine News in 7 Tagen'}${hot ? ` · <span style="color:var(--yellow)">${hot} wichtig</span>` : ''}${zd != null && zd <= 14 ? ` · <span style="color:var(--yellow)">📅 Zahlen ${zd === 0 ? 'heute' : zd === 1 ? 'morgen' : 'in ' + zd + ' Tagen'}</span>` : ''}</div></div>
+      <div class="meta">${st.n ? `${st.n} News · ${moodTxt(st)}` : 'keine News in 7 Tagen'}${hot ? ` · <span style="color:var(--yellow)">${hot} wichtig</span>` : ''}${zd != null && zd <= 14 ? ` · <span style="color:var(--yellow)">📅 Zahlen ${(a.termine || {}).geschaetzt ? 'ca. ' : ''}${zd === 0 ? 'heute' : zd === 1 ? 'morgen' : 'in ' + zd + ' Tagen'}</span>` : ''}</div></div>
     ${spark(series)}
     <div class="right"><div class="px">${fmtPx(k.preis, k.waehrung)}</div><div class="ch ${pcCls(ch)}">${pc(ch)}</div></div>
   </div>`;
@@ -652,7 +652,7 @@ function renderDetail(){
       <div><span>Schwankung/Tag</span><b>${s ? '±' + (s * 100).toFixed(1).replace('.', ',') + ' %' : '–'}</b></div>
       <div><span>Leerverkauft</span><b>${sh.aktien ? fmtN(sh.aktien) : '–'}</b></div>
       <div><span>Tage zum Eindecken</span><b>${sh.tage_eindecken == null ? '–' : sh.tage_eindecken.toFixed(1).replace('.', ',')}</b></div>
-      <div><span>Quartalszahlen</span><b>${fmtDate((a.termine || {}).zahlen)}</b></div>
+      <div><span>Quartalszahlen</span><b>${fmtDate((a.termine || {}).zahlen)}${(a.termine || {}).geschaetzt ? ' <span class="sub">(geschätzt)</span>' : ''}</b></div>
       <div><span>Vergleich (Branche)</span><b>${esc((a.vergleich || '–').replace(/,/g, ', '))}</b></div>
       <div><span>Hebel bis 10 % KO-Risiko</span><b>${s ? 'bis ' + String(maxLev(s)).replace('.', ',') + '×' : '–'}</b></div>
     </div>

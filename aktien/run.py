@@ -270,11 +270,20 @@ def run(offline: bool = False) -> None:
             short = {**fresh_short, "geholt": iso(now())} if fresh_short else {**(short or {}), "versucht": iso(now())}
         term = (old_by.get(s["ticker"]) or {}).get("termine") or {}
         if not offline and term.get("geholt", "") < iso(now() - timedelta(hours=20)):
-            term = {**termine.update(term, termine.next_earnings(s["ticker"]), today), "geholt": iso(now())}
+            auto = termine.next_earnings(s["ticker"])
+            term = {**termine.update(term, auto, today), "geholt": iso(now())}
+            if auto:
+                term["auto"] = auto
         else:
             term = {**termine.update(term, None, today), "geholt": term.get("geholt", "")}
-        if s.get("zahlen"):  # von Hand eingetragener Termin in aktien.yaml (z. B. zahlen: 2027-01-29)
-            term = {**termine.update(term, str(s["zahlen"]), today), "geholt": term.get("geholt", "")}
+        hand = str(s.get("zahlen") or "")  # von Hand eingetragener Termin in aktien.yaml (z. B. zahlen: 2027-01-29)
+        if hand and term.get("auto", "") < today:
+            # nur nutzen, solange die automatische Abfrage keinen eigenen Termin geliefert hat
+            term = {**termine.update(term, hand, today), "geholt": term.get("geholt", "")}
+            if term.get("zahlen") == hand:
+                term["geschaetzt"] = not s.get("zahlen_bestaetigt", False)
+        elif term.get("zahlen") != hand:
+            term.pop("geschaetzt", None)
         v = s.get("vergleich") or market_ticker
         aktien.append({"ticker": s["ticker"], "name": s["name"], "kurs": q, "leerverkauf": short, "termine": term,
                        "vergleich": ",".join(v) if isinstance(v, list) else str(v)})
