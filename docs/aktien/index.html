@@ -281,14 +281,18 @@ dialog h3{margin:0 0 6px;font-size:20px}
 
   <section id="stats" class="view">
     <h1 class="title">Lernen</h1>
-    <div class="sub">Nach jeder Meldung misst das Radar, wie sich der Kurs wirklich bewegt hat, ohne die allgemeine Marktbewegung. Daraus lernt es, wie stark ähnliche Meldungen den Kurs bewegen.</div>
+    <div class="sub">Nach jeder Meldung misst das Radar, wie sich der Kurs wirklich bewegt hat, und zieht die Bewegung ähnlicher Aktien ab (z. B. der anderen Quanten-Aktien). Tage rund um Quartalszahlen zählen nur für Zahlen-Meldungen. Daraus lernt es, wie stark ähnliche Meldungen den Kurs bewegen.</div>
     <div id="lernNote"></div>
     <div class="hero" id="lernHero"></div>
     <div class="tiles" id="lernKpis"></div>
     <h2 class="sec">Richtung getroffen <small>je Woche</small></h2>
     <div class="card"><div class="wbars" id="lernBars"></div></div>
-    <h2 class="sec">Was Meldungen bewirken <small>Ø nach 1 Tag, ohne Markt</small></h2>
+    <h2 class="sec">Was Meldungen bewirken <small>Ø nach 1 Tag, ohne Branche</small></h2>
     <div class="tablewrap"><table class="st" id="lernTable"></table></div>
+    <details class="more"><summary>Stichwort-Regeln (Schätzung ohne KI)</summary>
+      <div class="sub" style="margin:10px 0 4px">Jede Regel wird an echten Kursreaktionen geprüft. Trifft eine Regel bei mindestens 15 Fällen seltener als in 45 % der Fälle, zählt ihre Richtung nicht mehr.</div>
+      <div class="tablewrap"><table class="st" id="ruleTable"></table></div>
+    </details>
     <details class="more"><summary>Long- und Short-Signale</summary>
       <div class="tiles" id="statKpis" style="margin-top:12px"></div>
       <div class="tablewrap"><table class="st" id="statTable"></table></div>
@@ -460,6 +464,8 @@ function spark(series, w = 64, h = 30){
   return `<svg class="spark" viewBox="0 0 ${w} ${h}" preserveAspectRatio="none"><polyline points="${pts}" fill="none" stroke="${col}" stroke-width="1.6" vector-effect="non-scaling-stroke" stroke-linejoin="round"/></svg>`;
 }
 const dayChange = a => (a.kurs || {}).veraenderung ?? null;
+function daysTo(d){ if (!d) return null; const t = new Date(d + 'T12:00:00'), n = new Date(); n.setHours(12, 0, 0, 0); return Math.round((t - n) / 864e5); }
+const fmtDate = d => d ? new Date(d + 'T12:00:00').toLocaleDateString('de-DE', {day: 'numeric', month: 'short', year: 'numeric'}) : '–';
 
 /* ---------- Übersicht ---------- */
 const depotSet = () => new Set(getPos().map(p => p.ticker));
@@ -480,11 +486,12 @@ function depotTotals(){
 function stockRow(a){
   const k = a.kurs || {}, ch = dayChange(a), st = stats(recent().filter(n => n.ticker === a.ticker));
   const hot = recent(1).filter(n => n.ticker === a.ticker && n.wichtigkeit >= 4).length;
+  const zd = daysTo((a.termine || {}).zahlen);
   const series = (k.heute && k.heute.length > 3) ? k.heute : (k.verlauf || []).slice(-22);
   return `<div class="row" data-open="${esc(a.ticker)}">
     ${avatar(a.ticker)}
     <div class="mid"><div class="nm">${esc(a.name)}${depotSet().has(a.ticker) ? '<span class="depotmark">Depot</span>' : ''}</div>
-      <div class="meta">${st.n ? `${st.n} News · ${moodTxt(st)}` : 'keine News in 7 Tagen'}${hot ? ` · <span style="color:var(--yellow)">${hot} wichtig</span>` : ''}</div></div>
+      <div class="meta">${st.n ? `${st.n} News · ${moodTxt(st)}` : 'keine News in 7 Tagen'}${hot ? ` · <span style="color:var(--yellow)">${hot} wichtig</span>` : ''}${zd != null && zd <= 14 ? ` · <span style="color:var(--yellow)">📅 Zahlen ${zd === 0 ? 'heute' : zd === 1 ? 'morgen' : 'in ' + zd + ' Tagen'}</span>` : ''}</div></div>
     ${spark(series)}
     <div class="right"><div class="px">${fmtPx(k.preis, k.waehrung)}</div><div class="ch ${pcCls(ch)}">${pc(ch)}</div></div>
   </div>`;
@@ -516,10 +523,12 @@ function renderOverview(){
 
 /* ---------- Pillen für News ---------- */
 function sentPill(n){ return `<span class="pill ${n.stimmung > 0 ? 'up' : n.stimmung < 0 ? 'down' : ''}">${sentTxt(n.stimmung)}</span>`; }
+const VL = {gut: 'verlässlich', mittel: 'mittel verlässlich', unklar: 'noch unklar'};
 function expPill(n){
+  if (n.verlaesslich === 'unklar') return '<span class="pill ghost" title="Zu wenig ähnliche Fälle oder Trefferquote auf Zufallsniveau">Wirkung noch unklar</span>';
   const e = n.erwartung; if (!e || !(e[0] || e[1])) return '';
   const m = (e[0] + e[1]) / 2;
-  return `<span class="pill ghost" title="Erwartete Kursbewegung${n.erfahrung ? ', mit Erfahrung angepasst' : ''}">Erwartet ${e[0] === e[1] ? pc1(e[0]) : pc1(e[0]).replace(' %', '') + ' bis ' + pc1(e[1])}</span>`;
+  return `<span class="pill ghost" title="Erwartete Kursbewegung${n.erfahrung ? ', mit Erfahrung angepasst' : ''}">Erwartet ${e[0] === e[1] ? pc1(e[0]) : pc1(e[0]).replace(' %', '') + ' bis ' + pc1(e[1])}${n.verlaesslich === 'gut' ? ' ✓' : ''}</span>`;
 }
 function hitOf(n){
   const r = n.reaktion || {}, v = r['1d_b'] ?? r['1d'] ?? null;
@@ -538,19 +547,19 @@ const impBars = w => `<span class="imp" title="Wichtigkeit ${w} von 5">${[1,2,3,
 function newsRow(n, withStock = true){
   const r = n.reaktion || {}, x = n.erfahrung;
   const cells = [['15m', '15 Min'], ['1h', '1 Std'], ['1d', '1 Tag'], ['3d', '3 Tage']].map(([k, l]) =>
-    `<div><span>${l}</span><b class="${pcCls(r[k])}">${r[k] == null ? '–' : pc1(r[k])}</b>${r[k + '_b'] != null ? `<small>ohne Markt ${pc1(r[k + '_b'])}</small>` : ''}</div>`).join('');
+    `<div><span>${l}</span><b class="${pcCls(r[k])}">${r[k] == null ? '–' : pc1(r[k])}</b>${r[k + '_b'] != null ? `<small>ohne Branche ${pc1(r[k + '_b'])}</small>` : ''}</div>`).join('');
   return `<article class="nrow" data-key="${esc(n.key)}">
     <div class="h">${withStock ? avatar(n.ticker, 1) + `<b>${esc(stockName(n.ticker))}</b>` : ''}<span class="rest">${n.via ? 'über ' + esc(n.via_name) + ' · ' : ''}${esc(n.kategorie)} · ${ago(n.zeit)} · ${esc(n.quelle)}</span></div>
     <h3>${esc(n.titel)}</h3>
     ${n.zusammenfassung && n.zusammenfassung !== n.titel ? `<p>${esc(n.zusammenfassung)}</p>` : ''}
-    <div class="tags">${sentPill(n)}${expPill(n)}${reactPill(n)}${impBars(n.wichtigkeit)}${n.methode !== 'ki' ? '<span class="badge">Regel</span>' : ''}</div>
+    <div class="tags">${sentPill(n)}${expPill(n)}${reactPill(n)}${impBars(n.wichtigkeit)}${n.zahlen_tag ? '<span class="pill warn" title="Rund um Quartalszahlen: Kurs bewegt sich oft aus anderen Gründen">📅 Zahlen-Tag</span>' : ''}${n.methode !== 'ki' ? '<span class="badge">Regel</span>' : ''}</div>
     <div class="nmore">
-      <div class="box"><span class="k">Mögliche Kurswirkung · ${esc(n.zeitraum)}</span>${esc(n.wirkung)}</div>
-      ${x ? `<div class="box"><span class="k">🧠 Erfahrung · ${esc(x.kategorie)}, ${x.ebene === 'aktie' ? 'diese Aktie' : 'alle Aktien'}</span>Ähnliche Meldungen bewegten den Kurs nach 1 Tag im Schnitt um <b class="${pcCls(x.mittel)}">${pc1(x.mittel)}</b> (ohne Markt)${x.treffer != null ? `, die Richtung stimmte in <b>${Math.round(x.treffer * 100)} %</b> der Fälle` : ''}. ${x.n} Fälle.</div>` : ''}
+      <div class="box"><span class="k">Mögliche Kurswirkung · ${esc(n.zeitraum)}</span>${esc(n.wirkung)}${n.verlaesslich === 'unklar' && n.erwartung && (n.erwartung[0] || n.erwartung[1]) ? `<div class="sub" style="margin-top:6px">Grobe Schätzung ${pc1(n.erwartung[0]).replace(' %', '')} bis ${pc1(n.erwartung[1])}, noch nicht durch genug ähnliche Fälle bestätigt.</div>` : ''}</div>
+      ${x ? `<div class="box"><span class="k">🧠 Erfahrung · ${esc(x.kategorie)}, ${x.ebene === 'aktie' ? 'diese Aktie' : 'alle Aktien'}</span>Ähnliche Meldungen bewegten den Kurs nach 1 Tag im Schnitt um <b class="${pcCls(x.mittel)}">${pc1(x.mittel)}</b> (ohne Branchenbewegung)${x.treffer != null ? `, die Richtung stimmte in <b>${Math.round(x.treffer * 100)} %</b> der Fälle` : ''}. ${x.n} Fälle.</div>` : ''}
       ${r.start ? `<div class="rgrid">${cells}</div>` : ''}
       <div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:10px;align-items:center">
         ${(n.knoten || []).map(k => nodeById(k) ? `<button class="tag" data-n="${esc(k)}" style="color:${css('--t-' + nodeById(k).typ)}">${esc(nodeById(k).name)}</button>` : '').join('')}
-        <span class="sub">Sicherheit ${Math.round((n.sicherheit || 0) * 100)} %</span>
+        <span class="sub">${n.verlaesslich ? 'Verlässlichkeit: ' + VL[n.verlaesslich] : 'Sicherheit ' + Math.round((n.sicherheit || 0) * 100) + ' %'}</span>
         <a class="lnk" style="margin-left:auto" href="${esc(n.link)}" target="_blank" rel="noopener">Artikel lesen ↗</a>
       </div>
     </div>
@@ -631,7 +640,7 @@ function renderDetail(){
     <div class="card">
       <div style="display:flex;justify-content:space-between;align-items:baseline"><b style="font-size:17px;color:${sentCol(st.avg)}">${st.n ? moodTxt(st)[0].toUpperCase() + moodTxt(st).slice(1) : 'Keine News'}</b><span class="sub">${st.n} News${st.imp ? ` · ${st.imp} wichtig` : ''}</span></div>
       <div class="meter"><i style="left:50%;width:1px;background:var(--line)"></i><i style="left:${left}%;width:${pct}%;background:${sentCol(st.avg)}"></i></div>
-      ${bil ? `<div class="sub" style="margin-top:12px">🧠 Bilanz bisher: Richtung getroffen <b style="color:var(--text)">${bil.treffer == null ? '–' : Math.round(bil.treffer * 100) + ' %'}</b> · Ø Bewegung 1 Tag nach Meldungen <b class="${pcCls(bil.mittel)}">${pc1(bil.mittel)}</b> ohne Markt · ${bil.n} Fälle</div>` : ''}
+      ${bil ? `<div class="sub" style="margin-top:12px">🧠 Bilanz bisher: Richtung getroffen <b style="color:var(--text)">${bil.treffer == null ? '–' : Math.round(bil.treffer * 100) + ' %'}</b> · Ø Bewegung 1 Tag nach Meldungen <b class="${pcCls(bil.mittel)}">${pc1(bil.mittel)}</b> ohne Branche · ${bil.n} Fälle · <b style="color:var(--text)">${VL[bil.verlaesslich] || ''}</b></div>` : ''}
     </div>
 
     ${ps.length ? `<h2 class="sec">Deine Position${ps.length > 1 ? 'en' : ''}</h2>${ps.map(([p, i]) => posCard(p, i, false)).join('')}` : ''}
@@ -643,6 +652,8 @@ function renderDetail(){
       <div><span>Schwankung/Tag</span><b>${s ? '±' + (s * 100).toFixed(1).replace('.', ',') + ' %' : '–'}</b></div>
       <div><span>Leerverkauft</span><b>${sh.aktien ? fmtN(sh.aktien) : '–'}</b></div>
       <div><span>Tage zum Eindecken</span><b>${sh.tage_eindecken == null ? '–' : sh.tage_eindecken.toFixed(1).replace('.', ',')}</b></div>
+      <div><span>Quartalszahlen</span><b>${fmtDate((a.termine || {}).zahlen)}</b></div>
+      <div><span>Vergleich (Branche)</span><b>${esc((a.vergleich || '–').replace(/,/g, ', '))}</b></div>
       <div><span>Hebel bis 10 % KO-Risiko</span><b>${s ? 'bis ' + String(maxLev(s)).replace('.', ',') + '×' : '–'}</b></div>
     </div>
 
@@ -769,9 +780,14 @@ function renderLearn(){
     `<div><span>${Math.round(w.treffer * 100)}%</span><i class="${w.treffer < .5 ? 'low' : ''}" style="height:${Math.max(6, w.treffer * 80)}px"></i><span>${esc(w.woche.slice(-3).replace('W', 'KW '))}</span></div>`).join('') : '<div class="sub">noch keine Wochen</div>';
   const rName = {1: '<span class="up">▲ positiv</span>', '-1': '<span class="down">▼ negativ</span>', 0: '<span class="flat">● neutral</span>'};
   const rows = (L.arten || []).filter(a => a.n >= 3).slice(0, 20);
-  document.getElementById('lernTable').innerHTML = '<tr><th>Art</th><th>Einschätzung</th><th>Fälle</th><th>1 Tag</th><th>3 Tage</th><th>Treffer</th></tr>' +
-    (rows.length ? rows.map(a => `<tr><td><b>${esc(a.kategorie)}</b></td><td>${rName[a.richtung]}</td><td>${a.n}</td><td class="${pcCls(a.mittel)}">${pc1(a.mittel)}</td><td class="${pcCls(a.mittel_3d)}">${pc1(a.mittel_3d)}</td><td>${a.richtung ? pr(a.treffer) : '–'}</td></tr>`).join('')
-      : '<tr><td colspan="6" class="sub">Ab 3 Fällen je Art erscheint hier, wie der Kurs bisher reagiert hat.</td></tr>');
+  const vl = v => v === 'gut' ? '<span class="risk r0">verlässlich</span>' : v === 'mittel' ? '<span class="risk r1">mittel</span>' : '<span class="sub">noch unklar</span>';
+  document.getElementById('lernTable').innerHTML = '<tr><th>Art</th><th>Einschätzung</th><th>Fälle</th><th>1 Tag</th><th>3 Tage</th><th>Treffer</th><th>Aussage</th></tr>' +
+    (rows.length ? rows.map(a => `<tr><td><b>${esc(a.kategorie)}</b></td><td>${rName[a.richtung]}</td><td>${a.n}</td><td class="${pcCls(a.mittel)}">${pc1(a.mittel)}</td><td class="${pcCls(a.mittel_3d)}">${pc1(a.mittel_3d)}</td><td>${a.richtung ? pr(a.treffer) : '–'}</td><td>${vl(a.verlaesslich)}</td></tr>`).join('')
+      : '<tr><td colspan="7" class="sub">Ab 3 Fällen je Art erscheint hier, wie der Kurs bisher reagiert hat.</td></tr>');
+  const rl = (L.regeln || []).filter(g => g.n >= 3);
+  document.getElementById('ruleTable').innerHTML = '<tr><th>Regel</th><th>Richtung</th><th>Fälle</th><th>Treffer</th><th>Status</th></tr>' +
+    (rl.length ? rl.map(g => { const off = g.n >= 15 && g.treffer < .45; return `<tr><td><b>${esc(g.regel)}</b></td><td>${g.richtung > 0 ? '<span class="up">▲</span>' : '<span class="down">▼</span>'}</td><td>${g.n}</td><td>${pr(g.treffer)}</td><td>${off ? '<span class="risk r2">abgeschaltet</span>' : g.n >= 15 ? '<span class="risk r0">aktiv</span>' : '<span class="sub">wird geprüft</span>'}</td></tr>`; }).join('')
+      : '<tr><td colspan="5" class="sub">Noch keine Auswertung.</td></tr>');
 }
 function renderStats(){
   renderLearn();

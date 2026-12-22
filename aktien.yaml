@@ -2,29 +2,37 @@
 # Neue Aktie: unten einen Eintrag ergänzen oder in der App auf "+ Aktie" tippen.
 # ticker  = Yahoo-Finance-Kürzel (US: AAPL, Xetra: SAP.DE, RHM.DE)
 # suche   = Begriffe, an denen eine Meldung der Aktie zugeordnet wird
+# vergleich = Branchen-ETF oder Liste ähnlicher Aktien; deren Bewegung wird beim Lernen herausgerechnet (sonst markt_index)
 
 watchlist:
 - ticker: AAPL
   name: Apple
   suche: [Apple, iPhone, Tim Cook, AAPL]
+  vergleich: XLK
 - ticker: NVDA
   name: Nvidia
   suche: [Nvidia, NVDA, Jensen Huang, Blackwell]
+  vergleich: SMH
 - ticker: NBIS
   name: Nebius
   suche: [Nebius, NBIS, Arkady Volozh]
+  vergleich: [CRWV, SMH]
 - ticker: IONQ
   name: IonQ
   suche: [IonQ, IONQ]
+  vergleich: [QBTS, RGTI]
 - ticker: QBTS
   name: D-Wave
   suche: [D-Wave, QBTS]
+  vergleich: [IONQ, RGTI]
 - ticker: RGTI
   name: Rigetti
   suche: [Rigetti, RGTI]
+  vergleich: [IONQ, QBTS]
 - ticker: MP
   name: MP Materials
   suche: [MP Materials, Mountain Pass]
+  vergleich: REMX
 
 einstellungen:
   # claude-haiku-5-5 kostet etwa 1/40 von claude-opus-5-5 und reicht für Einordnung und Übersetzung.

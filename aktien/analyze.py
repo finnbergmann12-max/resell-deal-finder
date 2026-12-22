@@ -163,7 +163,7 @@ def _profile(stock: dict, links: list[dict], nodes: dict) -> str:
 
 
 def assess(stock: dict, articles: list[dict], links: list[dict], nodes: dict, model: str,
-           ki: bool = True, erfahrung: str = "") -> dict[str, dict]:
+           ki: bool = True, erfahrung: str = "", guete: dict | None = None) -> dict[str, dict]:
     """Gibt pro Artikel-ID eine Einschätzung zurück (KI oder Regel)."""
     result: dict[str, dict] = {}
     if articles and ki and available():
@@ -193,7 +193,7 @@ def assess(stock: dict, articles: list[dict], links: list[dict], nodes: dict, mo
             }
     for a in articles:
         if a["id"] not in result:
-            est = rules.estimate(a)
+            est = rules.estimate(a, guete)
             est["relevant"] = True
             est["betroffen"] = []
             result[a["id"]] = est

@@ -71,10 +71,28 @@ def price_after(series: list, ts: int, max_gap: int = 4 * 86400) -> float | None
     return None
 
 
+def basket(quotes: list[dict | None]) -> dict | None:
+    """Korb aus mehreren Aktien als Vergleich: bewegt sich wie ihr Durchschnitt."""
+    qs = [q for q in quotes if q]
+    return {"korb": qs} if qs else None
+
+
 def price_at(quote: dict | None, ts: int, after: bool) -> float | None:
-    """Kurs zum Zeitpunkt ts: aus 15-Minuten-Kursen, wenn vorhanden, sonst aus Tagesschlusskursen."""
+    """Kurs zum Zeitpunkt ts: aus 15-Minuten-Kursen, wenn vorhanden, sonst aus Tagesschlusskursen.
+
+    Bei einem Korb das geometrische Mittel der Einzelkurse: dessen Veränderung ist die
+    durchschnittliche Veränderung der Korb-Aktien.
+    """
     if not quote:
         return None
+    if "korb" in quote:
+        vals = [price_at(q, ts, after) for q in quote["korb"]]
+        if not vals or any(v is None or v <= 0 for v in vals):
+            return None
+        prod = 1.0
+        for v in vals:
+            prod *= v
+        return prod ** (1 / len(vals))
     intra = quote.get("intraday") or []
     if intra and ts >= intra[0][0]:
         return price_after(intra, ts) if after else price_before(intra, ts)
