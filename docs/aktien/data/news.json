@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-22T10:44:45Z",
+ "stand": "2026-12-22T10:47:59Z",
  "meldungen": [
   {
    "key": "4e1eae3296c445:NVDA",
@@ -126,6 +126,50 @@
     "seit": 0.0,
     "vergleich": "CRWV,SMH",
     "markt_start": 159.87782773105218
+   }
+  },
+  {
+   "key": "7375626080db90:NVDA",
+   "ticker": "NVDA",
+   "titel": "Oracle Aktie: Neben Microsoft und Nvidia im KI-Hub",
+   "titel_original": "Oracle Aktie: Neben Microsoft und Nvidia im KI-Hub",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONWRMZUtrNDEzT3NOeWFxdEIyQS1sRUVNZHBUX3MwVHgwWDdtcWVXeW83c2RiVlFPN3Itc0kzRE1EbDdMUkNMdmVlOTVrX3Rfa3k0dEdhR25HQWR5eFpuY1JuMzFWRzVpWm5aOXNOX2hOcUJ2bHlkZFg5SDV6LUc4QlBwVFJuaGRmZVJ5b3drcFRPeWpKZ2FZNHp4eDh4VnMyQ25r?oc=5",
+   "quelle": "Börse Express",
+   "zeit": "2026-12-22T10:29:06Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "microsoft",
+    "oracle"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Oracle Aktie: Neben Microsoft und Nvidia im KI-Hub",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-22T10:47:00Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 22,
+    "mittel": 0.55,
+    "streuung": 2.9,
+    "treffer": null,
+    "mittel_3d": -0.33,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.2,
+    1.7
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 141.44,
+    "markt_start": 465.93,
+    "seit": 0.0
    }
   },
   {
@@ -843,6 +887,47 @@
     "vergleich": "CRWV,SMH",
     "start": 99.37,
     "markt_start": 159.87782773105218,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "f01a35cfe3e036:NVDA",
+   "ticker": "NVDA",
+   "titel": "NVIDIA Aktie: Prognose für 2027 um 500.000 GPUs gesenkt",
+   "titel_original": "NVIDIA Aktie: Prognose für 2027 um 500.000 GPUs gesenkt",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQd3lPRkRYQk15WnlEOWxxTTNMekZVODY5T3hzVlgwVnU5NTQxelFjX3Z3ZU13bWRORVZMSVBCOXY3VFlNOWtydWlZZWM3U2VZUUJNLWlfWFdyZFp3YmlPYlJWX2FzS3BVc0F0R1loWUE3SVlNY2M4cHMwUDhNU18xaWswWUJVOU1UUzFOd2Z3?oc=5",
+   "quelle": "Goldesel.de",
+   "zeit": "2026-12-22T10:15:11Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "NVIDIA Aktie: Prognose für 2027 um 500.000 GPUs gesenkt",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-22T10:47:00Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 22,
+    "mittel": 0.55,
+    "streuung": 2.9,
+    "treffer": null,
+    "mittel_3d": -0.33,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.2,
+    1.7
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 141.44,
+    "markt_start": 465.93,
     "seit": 0.0
    }
   },
@@ -2230,6 +2315,90 @@
    }
   },
   {
+   "key": "333d9eae51ae8f:NVDA",
+   "ticker": "NVDA",
+   "titel": "Microsoft’s voluntary buyout deadline passes, up to 3,000 employees expected to exit",
+   "titel_original": "Microsoft’s voluntary buyout deadline passes, up to 3,000 employees expected to exit",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOGxlNWh6elpBeklBZFE5eFJSOWhieEpFb1hJOUlKbHJJM1dqVjJQdllTeTZUSmxQcy1QUmk1TW9zektmNEJXdzlGdy1abGVfak1HcFhpZ1BxU05LMlJJVVBJSkppVGlHdUxEMlVGclZSel9ac3J3N3ZUaUJiLUNKU2M4b3BwQi1DMU1UOVdmT3UzVlFCUkVpUnZOU1VpTWlvbzAzQnE4M3RBTV91MElSZw?oc=5",
+   "quelle": "HR Katha",
+   "zeit": "2026-12-22T09:45:09Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Microsoft’s voluntary buyout deadline passes, up to 3,000 employees expected to exit",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-22T10:47:00Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 22,
+    "mittel": 0.55,
+    "streuung": 2.9,
+    "treffer": null,
+    "mittel_3d": -0.33,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.2,
+    1.7
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 141.44,
+    "markt_start": 465.93,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "901f52eda1755d:NVDA",
+   "ticker": "NVDA",
+   "titel": "Market Chatter: Nvidia Supplier Ibiden's AI Chip-Related Capacity Nearly Fully Booked Through 2035",
+   "titel_original": "Market Chatter: Nvidia Supplier Ibiden's AI Chip-Related Capacity Nearly Fully Booked Through 2035",
+   "link": "https://finance.yahoo.com/technology/ai/articles/market-chatter-nvidia-supplier-ibiden-094302217.html?.tsrc=rss",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-22T09:43:02Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Market Chatter: Nvidia Supplier Ibiden's AI Chip-Related Capacity Nearly Fully Booked Through 2035",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-22T10:47:00Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 22,
+    "mittel": 0.55,
+    "streuung": 2.9,
+    "treffer": null,
+    "mittel_3d": -0.33,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.2,
+    1.7
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 141.44,
+    "markt_start": 465.93,
+    "seit": 0.0
+   }
+  },
+  {
    "key": "4f4c1e6f1862ad:AAPL",
    "ticker": "AAPL",
    "titel": "Export-Schock für Chip-Aktien: US-Kongress verschärft China-Kurs – Was das für Samsung, TSMC & Co. bedeutet",
@@ -2315,6 +2484,47 @@
     "seit": 0.0,
     "vergleich": "SMH",
     "markt_start": 465.93
+   }
+  },
+  {
+   "key": "7db39bc73ab227:NVDA",
+   "ticker": "NVDA",
+   "titel": "Nvidia Stock Is Down 41%. Should You Buy the Dip, or Run for the Hills?",
+   "titel_original": "Nvidia Stock Is Down 41%. Should You Buy the Dip, or Run for the Hills?",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbUQ4UU51cU1MNnI0enprLTZHMGFIbjhLS2hxbmtkYnV0RVNZckF0SjYwSXdKSFNMQW8zYXMtcDRmbWU4c2tDVjJUU3JJUDFVTkY0MEc1Ql9WbkpUWnV2LVd4RXc1VmNodTMzbnpkb0tHNVhfc2cweWpicFZFdzlPbTVCb0wwNnRDQUp4UQ?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-22T09:39:00Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Nvidia Stock Is Down 41%. Should You Buy the Dip, or Run for the Hills?",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-22T10:47:00Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 22,
+    "mittel": 0.55,
+    "streuung": 2.9,
+    "treffer": null,
+    "mittel_3d": -0.33,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.2,
+    1.7
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 141.44,
+    "markt_start": 465.93,
+    "seit": 0.0
    }
   },
   {
@@ -2857,6 +3067,47 @@
     "seit": 0.0,
     "vergleich": "CRWV,SMH",
     "markt_start": 159.87782773105218
+   }
+  },
+  {
+   "key": "aa25247e7a519d:QBTS",
+   "ticker": "QBTS",
+   "titel": "QBTS Stock Quote Price and Forecast",
+   "titel_original": "QBTS Stock Quote Price and Forecast",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE45TnREUlBqSDRIbFhYWi1VOUZ0NUZnLW1INTJWaDlfVTUzWFFtSEpUOVlxQ0ozZ3BORTNYWE9Send1bnhrV3FaMWN3YW9FUVQ3?oc=5",
+   "quelle": "CNN",
+   "zeit": "2026-12-22T09:17:33Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "QBTS Stock Quote Price and Forecast",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-22T10:47:00Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 22,
+    "mittel": 0.55,
+    "streuung": 2.9,
+    "treffer": null,
+    "mittel_3d": -0.33,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.2,
+    1.7
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,RGTI",
+    "start": 10.49,
+    "markt_start": 21.517885583857908,
+    "seit": 0.0
    }
   },
   {
@@ -6744,6 +6995,49 @@
    }
   },
   {
+   "key": "f62f0c36a54839:NBIS",
+   "ticker": "NBIS",
+   "titel": "BE809U | Open-End Turbo-Optionsschein auf Microsoft von Vontobel | DE000BE809U6",
+   "titel_original": "BE809U | Open-End Turbo-Optionsschein auf Microsoft von Vontobel | DE000BE809U6",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4wU25rY1FfVlRTc3FwX1VlcHB0VzdIakhHN19xaDgtV0IxckRrYWJJTHg2b3o4UEZrYm5hQUtiUWYtcE1rS3hTeUcyeVZfX1E2VnN1ZnEyTnUzX3AwVDVUblk1Vy1SV3ZpekVwZw?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-22T07:02:15Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "BE809U | Open-End Turbo-Optionsschein auf Microsoft von Vontobel | DE000BE809U6",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-22T10:47:00Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 22,
+    "mittel": 0.55,
+    "streuung": 2.9,
+    "treffer": null,
+    "mittel_3d": -0.33,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.2,
+    1.7
+   ],
+   "reaktion": {
+    "vergleich": "CRWV,SMH",
+    "start": 99.37,
+    "markt_start": 159.87782773105218,
+    "seit": 0.0
+   }
+  },
+  {
    "key": "966af81f59e6ff:NVDA",
    "ticker": "NVDA",
    "titel": "Washington zieht die Zügel an: Nvidia unter Druck, Intel greift an",
@@ -9992,6 +10286,50 @@
     "seit": 0.0,
     "vergleich": "CRWV,SMH",
     "markt_start": 159.87782773105218
+   }
+  },
+  {
+   "key": "3150b88142a6ec:NBIS",
+   "ticker": "NBIS",
+   "titel": "Microsoft-linked data center in New Jersey fined $2 million",
+   "titel_original": "Microsoft-linked data center in New Jersey fined $2 million",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMjc0cFYzS2g4TE5rVUp1R3dsa0lsdUtUdGZQWVozc3V0bnM1c2kxSGlheDZmWFo3cmFvZGh0bTlDd0NVZ0lhUkZlTnAtRHpybmFjVVhDZ1J1TW9Obm9Zc0NZTHVEMHY0WUtPWVgtMTE5M0VQU1VlWWVja3JjRnVKUloybUJOZzE5Z205NG9sOHY?oc=5",
+   "quelle": "Neowin",
+   "zeit": "2026-12-22T04:36:00Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "ki-boom",
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Recht",
+   "zusammenfassung": "Microsoft-linked data center in New Jersey fined $2 million",
+   "wirkung": "Rechtliche Risiken können Strafen oder Auflagen bedeuten.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-22T10:47:00Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 18,
+    "mittel": -0.97,
+    "streuung": 3.25,
+    "treffer": null,
+    "mittel_3d": 0.87,
+    "ebene": "alle",
+    "kategorie": "Recht"
+   },
+   "erwartung": [
+    -2.1,
+    1.2
+   ],
+   "reaktion": {
+    "vergleich": "CRWV,SMH",
+    "start": 99.37,
+    "markt_start": 159.87782773105218,
+    "seit": 0.0
    }
   },
   {
