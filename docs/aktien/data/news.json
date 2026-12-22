@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-22T02:05:14Z",
+ "stand": "2026-12-22T02:19:22Z",
  "meldungen": [
   {
    "key": "6aebd36055c203:NVDA",
@@ -243,6 +243,45 @@
    ],
    "reaktion": {
     "start": 141.44,
+    "markt_start": 677.99,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "9bd45b2cbc7c96:AAPL",
+   "ticker": "AAPL",
+   "titel": "Apple Aktie: Bewertung bremst Fantasie",
+   "titel_original": "Apple Aktie: Bewertung bremst Fantasie",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBtbnpEYWRkQ3puXzFsQkJ5eEs3bjJ6Y2p1a19Kd0xOOEg0dlBSaEF0MHlCSEpWaVI0YTJsamdwNmgwTUZ3OEZsNlhLazdNZi1VNE4tVktXdWdHaC14bmFKOFRHZVV5OWFBamQ0SGs0TXZyVjBlbmc0?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-22T01:24:06Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Apple Aktie: Bewertung bremst Fantasie",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-22T02:16:59Z",
+   "erfahrung": {
+    "n": 22,
+    "mittel": 1.21,
+    "streuung": 3.06,
+    "treffer": null,
+    "mittel_3d": 2.79,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.9,
+    2.2
+   ],
+   "reaktion": {
+    "start": 342.01,
     "markt_start": 677.99,
     "seit": 0.0
    }
@@ -619,6 +658,48 @@
    }
   },
   {
+   "key": "782288cdbde146:NVDA",
+   "ticker": "NVDA",
+   "titel": "Microsoft cuts diesel generators at Wisconsin data center campus",
+   "titel_original": "Microsoft cuts diesel generators at Wisconsin data center campus",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNR21oSEt2UU9hQU1xYWtFdWwzWFJpdklaSGZiQjVqU1hUTWc1VGNqMzRYa3Z3YWpwQ3ZkcHBxeXp4MkJYeF9HMUpOZTRtM3BLWk12VzUxeThEbEM5R09rRTl0ZmwtMkcyeUlSOWpvZTFOYUYtTGNpUXFMRDNpU3J3NmpuVkxSaWloWDFVNkhyQWZ6QzJDYXBvYmlROFM2TEpK?oc=5",
+   "quelle": "Finance & Commerce",
+   "zeit": "2026-12-22T00:56:34Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "ki-boom",
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Microsoft cuts diesel generators at Wisconsin data center campus",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-22T02:16:59Z",
+   "erfahrung": {
+    "n": 22,
+    "mittel": 1.21,
+    "streuung": 3.06,
+    "treffer": null,
+    "mittel_3d": 2.79,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.9,
+    2.2
+   ],
+   "reaktion": {
+    "start": 141.44,
+    "markt_start": 677.99,
+    "seit": 0.0
+   }
+  },
+  {
    "key": "0f99936d2101b4:NVDA",
    "ticker": "NVDA",
    "titel": "Concerns Over U.S. Export Controls on China; Samsung Electronics, SK hynix Fall 2%",
@@ -642,6 +723,47 @@
    "sicherheit": 0.3,
    "methode": "regel",
    "gefunden": "2026-12-22T01:32:37Z",
+   "reaktion": {
+    "start": 141.44,
+    "markt_start": 677.99,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "bccf5562640efd:NVDA",
+   "ticker": "NVDA",
+   "titel": "SK Hynix stellt HBM-Plattform STCO der nächsten Generation für maßgeschneiderte KI-Speicher vor",
+   "titel_original": "SK Hynix stellt HBM-Plattform STCO der nächsten Generation für maßgeschneiderte KI-Speicher vor",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE05eXRoRktneWZUZXpTNTBtcjczWEx6RHNSbzZuOHlJRnoyQ2pGSEZXdkswN1RYTHdEdzdybjlmTjgwWHdWeUg3b0V5a1hvZzkzWkJiV1gyZTFHZU5VWUMwUw?oc=5",
+   "quelle": "재경일보",
+   "zeit": "2026-12-22T00:50:15Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "sk-hynix"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "SK Hynix stellt HBM-Plattform STCO der nächsten Generation für maßgeschneiderte KI-Speicher vor",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-22T02:16:59Z",
+   "erfahrung": {
+    "n": 22,
+    "mittel": 1.21,
+    "streuung": 3.06,
+    "treffer": null,
+    "mittel_3d": 2.79,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.9,
+    2.2
+   ],
    "reaktion": {
     "start": 141.44,
     "markt_start": 677.99,
@@ -26534,6 +26656,51 @@
    }
   },
   {
+   "key": "e1efc43d4d7d26:NVDA",
+   "ticker": "NVDA",
+   "titel": "Microsoft accelerates timeline for post-quantum cryptography",
+   "titel_original": "Microsoft accelerates timeline for post-quantum cryptography",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUGtXUWJLVzJmQm5QU2lsRUlBWGlxc2czQ3NLRk5yN1NnQmdMa0ZKTHl3cDdIXzNERGlZU3RBalNUa180ZVNmWHRwdkNYblp1T0ZrUk4yanBGRXV2N3pmNXc3Z0pqbkU5UjkzdzE4cjh2WnhIakdud2pKWEFfaHI5VXZjYjRRN0huTkNBT01XMllRcEFCT1lfR2FqQUYyZjRMczZBWWhROF9FdHc?oc=5",
+   "quelle": "IT Pro",
+   "zeit": "2026-12-21T14:28:06Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Microsoft accelerates timeline for post-quantum cryptography",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-22T02:16:59Z",
+   "erfahrung": {
+    "n": 22,
+    "mittel": 1.21,
+    "streuung": 3.06,
+    "treffer": null,
+    "mittel_3d": 2.79,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.9,
+    2.2
+   ],
+   "reaktion": {
+    "start": 141.23,
+    "markt_start": 677.8,
+    "15m": -0.19,
+    "15m_b": 0.31,
+    "1h": 1.51,
+    "1h_b": 1.77,
+    "seit": 0.15
+   }
+  },
+  {
    "key": "dcc43eacc3ad3b:NBIS",
    "ticker": "NBIS",
    "titel": "'Big Short' Investor Steve Eisman Says CoreWeave Could Go Bankrupt and Sketched a $100 Million Bet Against Its Debt. CRWV Still Soared 36% Last Week",
@@ -27129,6 +27296,36 @@
    }
   },
   {
+   "key": "4625ff7ea56d92:NVDA",
+   "ticker": "NVDA",
+   "titel": "Nvidia Aktie: Washington sanktioniert 51 Chip-Abnehmer",
+   "titel_original": "Nvidia Aktie: Washington sanktioniert 51 Chip-Abnehmer",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObEFoQWFOQmZRR3E1d1F3NERyZmZDczNQb2ZKdVZPdzI1MWxzQ1JJS2gyUzN3NWZxVmFBMjNFVDNJMTBfd29sN29ScDgwLXZCdU1HVGxyVFppTngzaS1ma2xCRXg5WUw4RlQ2ZWZRbVJuSGdJNWlKN2o5ZzQyLWZKUjNiNWloTEprbHV3NA?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-21T14:14:06Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [],
+   "stimmung": -1,
+   "wichtigkeit": 4,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Politik",
+   "zusammenfassung": "Nvidia Aktie: Washington sanktioniert 51 Chip-Abnehmer",
+   "wirkung": "Politische Entscheidungen können Absatz oder Kosten verändern.",
+   "sicherheit": 0.3,
+   "methode": "regel",
+   "gefunden": "2026-12-22T02:16:59Z",
+   "reaktion": {
+    "start": 141.23,
+    "markt_start": 677.8,
+    "15m": 0.51,
+    "15m_b": 0.66,
+    "1h": 1.23,
+    "1h_b": 1.71,
+    "seit": 0.15
+   }
+  },
+  {
    "key": "8dad529730b644:NBIS",
    "ticker": "NBIS",
    "titel": "BE85TP | Call Optionsschein auf Microsoft von Vontobel | DE000BE85TP4 | 29.01.2027",
@@ -27637,6 +27834,51 @@
     "1h": -5.94,
     "1h_b": -5.46,
     "seit": -6.42
+   }
+  },
+  {
+   "key": "4219406e5b1d15:NVDA",
+   "ticker": "NVDA",
+   "titel": "Microsoft (MSFT) Backs UK Grid Fees For Data Centres",
+   "titel_original": "Microsoft (MSFT) Backs UK Grid Fees For Data Centres",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNT0t3VDJjODFOTW9iTWVkRnVIcnpuYmd5N3dQeC1GbU14cDVZeW5wVF9wNUdzQS0zWWJjR2RxNlBEaWszTzZlYlpnR3MxbWxIbjhZUkVUYWR4cGxOYVBFX25oeW12ZU1NWGRvWW5pQlNRT1JFUlJ0bW5sRWZEUXpnQ3AzTWpBTFZUU19uTWVjZFBGckZJSXlj?oc=5",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-21T14:08:01Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Microsoft (MSFT) Backs UK Grid Fees For Data Centres",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-22T02:16:59Z",
+   "erfahrung": {
+    "n": 22,
+    "mittel": 1.21,
+    "streuung": 3.06,
+    "treffer": null,
+    "mittel_3d": 2.79,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.9,
+    2.2
+   ],
+   "reaktion": {
+    "start": 141.23,
+    "markt_start": 677.8,
+    "15m": 0.51,
+    "15m_b": 0.66,
+    "1h": 1.23,
+    "1h_b": 1.71,
+    "seit": 0.15
    }
   },
   {
@@ -37939,6 +38181,38 @@
     "1h": -5.51,
     "1h_b": -5.36,
     "seit": -6.42
+   }
+  },
+  {
+   "key": "1141aff8ae7708:AAPL",
+   "ticker": "AAPL",
+   "titel": "TSMC (TSM) Stock Forecast: June Revenue Up 68%, Q2 Earnings Tomorrow; Is $438 the Next Stop?",
+   "titel_original": "TSMC (TSM) Stock Forecast: June Revenue Up 68%, Q2 Earnings Tomorrow; Is $438 the Next Stop?",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZ1JnUDhUX2U1ZXlyTk1ZZlJZQUlCanB0VnhQVTE2RktleVdTd2Z5a2JxS25KZGJuYTIzc1duU2lvVkZXMU16WlVSRzB3a2tkQW11czBQUF80VFdJX1pQM2tBelY1akNLaEZlbXF3QVJ5eVNKNGM2TWh1S3ByREV5TDBmUmRTT05kSDNxMXhaZVhDSEhOYXc4WjRJVm9CN0xaLTVQbW1RLWR5WXhzb1RhZ0dFRFdCM3ltVmx3dy1VQ3JqSFlnMjU0ejFGN2V1cWNa?oc=5",
+   "quelle": "TradingKey",
+   "zeit": "2026-12-21T10:18:04Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "tsmc"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Zahlen",
+   "zusammenfassung": "TSMC (TSM) Stock Forecast: June Revenue Up 68%, Q2 Earnings Tomorrow; Is $438 the Next Stop?",
+   "wirkung": "Quartalszahlen im Vergleich zu den Erwartungen der Analysten bestimmen die Kursreaktion.",
+   "sicherheit": 0.3,
+   "methode": "regel",
+   "gefunden": "2026-12-22T02:16:59Z",
+   "reaktion": {
+    "start": 338.03,
+    "markt_start": 677.8,
+    "15m": 0.91,
+    "15m_b": 1.06,
+    "1h": 0.91,
+    "1h_b": 1.06,
+    "seit": 1.18
    }
   },
   {
