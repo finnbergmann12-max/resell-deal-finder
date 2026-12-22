@@ -1,6 +1,438 @@
 {
- "stand": "2026-12-22T13:04:17Z",
+ "stand": "2026-12-22T13:19:39Z",
  "meldungen": [
+  {
+   "key": "80757eea02e550:NBIS",
+   "ticker": "NBIS",
+   "titel": "CoreWeave picks Bastille for wireless security at AI data centers",
+   "titel_original": "CoreWeave picks Bastille for wireless security at AI data centers",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONXVic0ZvTDE5S25Vbnl2WnJ2SVpfYWdseVhuVllDWnlsRy1ITURQcDFTbkkzR2xpcHZuNDFEemgyTzRLQlZubW5laHh3a0tfeE9DaXZvU3FWWHNxTFNWMU9KejdBbmw4LU5DS3BfZUQwTFhxalpZOTdWVFZOSWNONjAyM2F6TzcyR1dVVXRlcHhNSVZRUV9hRVE1QktaQl80cGt0ODNsVmZkd1hhMlpNb2VITFNoNDdnQlo3Mkt6SzM3QQ?oc=5",
+   "quelle": "StreetInsider",
+   "zeit": "2026-12-22T13:17:08Z",
+   "via": "coreweave",
+   "via_name": "CoreWeave",
+   "knoten": [
+    "coreweave"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "CoreWeave picks Bastille for wireless security at AI data centers",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-22T13:19:37Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 22,
+    "mittel": 0.55,
+    "streuung": 2.9,
+    "treffer": null,
+    "mittel_3d": -0.33,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.2,
+    1.7
+   ],
+   "reaktion": {
+    "vergleich": "CRWV,SMH",
+    "start": 99.37,
+    "markt_start": 159.87782773105218,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "f36de79ba12dbb:NVDA",
+   "ticker": "NVDA",
+   "titel": "EPC Group Releases 10 Part Microsoft Fabric & Power BI 2027 Blueprint and 33-Minute Masterclass",
+   "titel_original": "EPC Group Releases 10 Part Microsoft Fabric & Power BI 2027 Blueprint and 33-Minute Masterclass",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWktTbDRkelhjdWRkS1NoMVhVZnF3d2NpNjFRb1JqSjMzUC1PSzlHQUtrUWZRdU5TUzYwdW5JNW9UVlc2SW5XQmtJRjdycFBWYUg1TWg4SHJ4ajR3WXVfUkFROGN2Q015cEtRZ0V1NHI5UUQ1YXhNTkVzTUFHR012dkVYakRCcmxoRkZsb1lldFNMa2JkNDI4TWdiOFlUN3BOTkFDcjFFMFZIZnp4R1UyMzFCbGk0REFXQUNkXzdfTmRULVNIYUQ3Mzh1TDBtS1Z0?oc=5",
+   "quelle": "EIN News",
+   "zeit": "2026-12-22T13:15:00Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "EPC Group Releases 10 Part Microsoft Fabric & Power BI 2027 Blueprint and 33-Minute Masterclass",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-22T13:19:37Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 22,
+    "mittel": 0.55,
+    "streuung": 2.9,
+    "treffer": null,
+    "mittel_3d": -0.33,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.2,
+    1.7
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 141.44,
+    "markt_start": 465.93,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "f36de79ba12dbb:NBIS",
+   "ticker": "NBIS",
+   "titel": "EPC Group Releases 10 Part Microsoft Fabric & Power BI 2027 Blueprint and 33-Minute Masterclass",
+   "titel_original": "EPC Group Releases 10 Part Microsoft Fabric & Power BI 2027 Blueprint and 33-Minute Masterclass",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWktTbDRkelhjdWRkS1NoMVhVZnF3d2NpNjFRb1JqSjMzUC1PSzlHQUtrUWZRdU5TUzYwdW5JNW9UVlc2SW5XQmtJRjdycFBWYUg1TWg4SHJ4ajR3WXVfUkFROGN2Q015cEtRZ0V1NHI5UUQ1YXhNTkVzTUFHR012dkVYakRCcmxoRkZsb1lldFNMa2JkNDI4TWdiOFlUN3BOTkFDcjFFMFZIZnp4R1UyMzFCbGk0REFXQUNkXzdfTmRULVNIYUQ3Mzh1TDBtS1Z0?oc=5",
+   "quelle": "EIN News",
+   "zeit": "2026-12-22T13:15:00Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "EPC Group Releases 10 Part Microsoft Fabric & Power BI 2027 Blueprint and 33-Minute Masterclass",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-22T13:19:37Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 22,
+    "mittel": 0.55,
+    "streuung": 2.9,
+    "treffer": null,
+    "mittel_3d": -0.33,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.2,
+    1.7
+   ],
+   "reaktion": {
+    "vergleich": "CRWV,SMH",
+    "start": 99.37,
+    "markt_start": 159.87782773105218,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "7d73904889f320:NBIS",
+   "ticker": "NBIS",
+   "titel": "CoreWeave adds wireless intrusion detection to data center security By Investing.com",
+   "titel_original": "CoreWeave adds wireless intrusion detection to data center security By Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVnBCTmNsNkV0cHVWdl9QdzRzd0dpUkpGQVlNcG1tcnhqS2FzUTNXbXl5T3VFRWZjYVl0UlV4akJpMXlmTU8xa0owVTFkQWxQTFNLR2xQbzJEMjJpeDZHUGQwNlVzZ1U3cXcxdEVReTRuUFV3anBfVTY0NDNyLWtPQXdrQXFYZkRVSkRNak5la2o1c2VQNVZkU1hKUmEzSEkzY3pQZk5hdmxObUViTXphdlVLR19FcE9FcDZrbGFxWWh1OHk3aTdR?oc=5",
+   "quelle": "Investing.com Canada",
+   "zeit": "2026-12-22T13:12:54Z",
+   "via": "coreweave",
+   "via_name": "CoreWeave",
+   "knoten": [
+    "coreweave",
+    "ki-boom"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "CoreWeave adds wireless intrusion detection to data center security By Investing.com",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-22T13:19:37Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 22,
+    "mittel": 0.55,
+    "streuung": 2.9,
+    "treffer": null,
+    "mittel_3d": -0.33,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.2,
+    1.7
+   ],
+   "reaktion": {
+    "vergleich": "CRWV,SMH",
+    "start": 99.37,
+    "markt_start": 159.87782773105218,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "b157e0c84475e4:AAPL",
+   "ticker": "AAPL",
+   "titel": "Why Apple Stock Beat Nvidia And Microsoft, And What Comes Next",
+   "titel_original": "Why Apple Stock Beat Nvidia And Microsoft, And What Comes Next",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWFJzNklwSm1DRjlRWjlNd0Y2eEZ4ZVZ1QWxmRk15aUczcjJxVjgxdVdEUGdxVzQ3NHJHVTU4SlNRWElIVDZ6bUdrdkxyOWY3RHNzSWw2bldlc1hvSkJreTl4WXZNNkMzdlEwWmcxcFBhc25DNy13b2tjNEtOOWk0STJzUmRYXzg5REJWaDVnNExvanR5cnJrTFo2eWpTNkU3LXp2V1VBeVJxSHBIM3U3Y2RjODdoWjc5OTFQQ2QwSQ?oc=5",
+   "quelle": "Trefis",
+   "zeit": "2026-12-22T13:10:10Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Why Apple Stock Beat Nvidia And Microsoft, And What Comes Next",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-22T13:19:37Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 22,
+    "mittel": 0.55,
+    "streuung": 2.9,
+    "treffer": null,
+    "mittel_3d": -0.33,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.2,
+    1.7
+   ],
+   "reaktion": {
+    "vergleich": "XLK",
+    "start": 342.01,
+    "markt_start": 168.59,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "b157e0c84475e4:NBIS",
+   "ticker": "NBIS",
+   "titel": "Why Apple Stock Beat Nvidia And Microsoft, And What Comes Next",
+   "titel_original": "Why Apple Stock Beat Nvidia And Microsoft, And What Comes Next",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWFJzNklwSm1DRjlRWjlNd0Y2eEZ4ZVZ1QWxmRk15aUczcjJxVjgxdVdEUGdxVzQ3NHJHVTU4SlNRWElIVDZ6bUdrdkxyOWY3RHNzSWw2bldlc1hvSkJreTl4WXZNNkMzdlEwWmcxcFBhc25DNy13b2tjNEtOOWk0STJzUmRYXzg5REJWaDVnNExvanR5cnJrTFo2eWpTNkU3LXp2V1VBeVJxSHBIM3U3Y2RjODdoWjc5OTFQQ2QwSQ?oc=5",
+   "quelle": "Trefis",
+   "zeit": "2026-12-22T13:10:10Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Why Apple Stock Beat Nvidia And Microsoft, And What Comes Next",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-22T13:19:37Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 22,
+    "mittel": 0.55,
+    "streuung": 2.9,
+    "treffer": null,
+    "mittel_3d": -0.33,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.2,
+    1.7
+   ],
+   "reaktion": {
+    "vergleich": "CRWV,SMH",
+    "start": 99.37,
+    "markt_start": 159.87782773105218,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "18c14de5531748:AAPL",
+   "ticker": "AAPL",
+   "titel": "SK Hynix, Samsung and TSMC shares fell after Co...",
+   "titel_original": "SK Hynix, Samsung and TSMC shares fell after Co...",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVWY1V3hiVjd0eDliRzU1QW5xSEN2MV9TZ1FxcGtQQkFuR2cwUkZiVTVLRGNrM3hSWllMdHZyWG5ybG1TUExWSUhmMjhhaWtaQTJRSGlTYVlEMDVGcS1ELUc5cmwwVWtZdUVrcXlfblVjQmtVd0luV1pZSHlBUlhPTUhyVFEtbnEx?oc=5",
+   "quelle": "Pluang",
+   "zeit": "2026-12-22T13:08:34Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "samsung",
+    "tsmc"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "SK Hynix, Samsung and TSMC shares fell after Co...",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-22T13:19:37Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 22,
+    "mittel": 0.55,
+    "streuung": 2.9,
+    "treffer": null,
+    "mittel_3d": -0.33,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.2,
+    1.7
+   ],
+   "reaktion": {
+    "vergleich": "XLK",
+    "start": 342.01,
+    "markt_start": 168.59,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "18c14de5531748:NVDA",
+   "ticker": "NVDA",
+   "titel": "SK Hynix, Samsung and TSMC shares fell after Co...",
+   "titel_original": "SK Hynix, Samsung and TSMC shares fell after Co...",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVWY1V3hiVjd0eDliRzU1QW5xSEN2MV9TZ1FxcGtQQkFuR2cwUkZiVTVLRGNrM3hSWllMdHZyWG5ybG1TUExWSUhmMjhhaWtaQTJRSGlTYVlEMDVGcS1ELUc5cmwwVWtZdUVrcXlfblVjQmtVd0luV1pZSHlBUlhPTUhyVFEtbnEx?oc=5",
+   "quelle": "Pluang",
+   "zeit": "2026-12-22T13:08:34Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "samsung",
+    "sk-hynix",
+    "tsmc"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "SK Hynix, Samsung and TSMC shares fell after Co...",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-22T13:19:37Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 22,
+    "mittel": 0.55,
+    "streuung": 2.9,
+    "treffer": null,
+    "mittel_3d": -0.33,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.2,
+    1.7
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 141.44,
+    "markt_start": 465.93,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "f03a6d93c0f731:NBIS",
+   "ticker": "NBIS",
+   "titel": "CoreWeave erweitert Rechenzentrumssicherheit um drahtlose Angriffserkennung",
+   "titel_original": "CoreWeave erweitert Rechenzentrumssicherheit um drahtlose Angriffserkennung",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOS1V1OWZpSk52OVFodHk1ajg5QkRyMmRqRnVmVmlmb1dRdUtJZjlwUW9iVzZiNEFaWE9SOE55SWZBdlpUS0o1SFpYdXd6Q18tZXFfdVczZlNwYWpBX1UzRE4zcXZ6QjBkTjNnd2xiUU5xMTAtRGdGdE5ZSkV2N1NaVzUxckRxUm14U3cyLW1xSVJOajNJclFhUVAydmVWcThza241SnFOWVBZTXB0WjJVTUtlUFZYQlotU1NIdk82ZlhJMTZNbGlkWVJ6Zw?oc=5",
+   "quelle": "Investing.com Deutsch",
+   "zeit": "2026-12-22T13:06:00Z",
+   "via": "coreweave",
+   "via_name": "CoreWeave",
+   "knoten": [
+    "coreweave"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "CoreWeave erweitert Rechenzentrumssicherheit um drahtlose Angriffserkennung",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-22T13:19:37Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 22,
+    "mittel": 0.55,
+    "streuung": 2.9,
+    "treffer": null,
+    "mittel_3d": -0.33,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.2,
+    1.7
+   ],
+   "reaktion": {
+    "vergleich": "CRWV,SMH",
+    "start": 99.37,
+    "markt_start": 159.87782773105218,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "f0a2fbbe63fd36:NVDA",
+   "ticker": "NVDA",
+   "titel": "Xbox Live Down? Microsoft Confirms Sign-In Issues, Says Team Is Investigating",
+   "titel_original": "Xbox Live Down? Microsoft Confirms Sign-In Issues, Says Team Is Investigating",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTEstazR4OGJZMU1FWkhpRjN5WjBfMXZVYVVkcXQ3Vk9CcGdJQ0s3OXJTZE5ySTA3djZLRkNlUmVFcEExUEZ3ckJVN0c5NEtPZkR0ZzdlSklfLWJwRVhrQnBlVlMtcDlRQzIxTXhCRDRwN0wtV1A4ckJyU3RTa1U0bVZTN2M3Q0JiVmNlU2xtY3JhVG1fSkc4eFB2WHNiZEo2cWpHbTNjYzB6QjQ3clVTaXNmTC1UUll0VTVaSWlGaw?oc=5",
+   "quelle": "NDTV Profit",
+   "zeit": "2026-12-22T13:05:14Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Xbox Live Down? Microsoft Confirms Sign-In Issues, Says Team Is Investigating",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-22T13:19:37Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 22,
+    "mittel": 0.55,
+    "streuung": 2.9,
+    "treffer": null,
+    "mittel_3d": -0.33,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.2,
+    1.7
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 141.44,
+    "markt_start": 465.93,
+    "seit": 0.0
+   }
+  },
   {
    "key": "e5adddfbf60b34:NBIS",
    "ticker": "NBIS",
@@ -45,6 +477,49 @@
    }
   },
   {
+   "key": "4fb5c8e27e945a:NVDA",
+   "ticker": "NVDA",
+   "titel": "Microsoft confirms Xbox outage, players face sign-in issues | World News",
+   "titel_original": "Microsoft confirms Xbox outage, players face sign-in issues | World News",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOEZhZzNXNDd6ZkM5R0JxSGJzMXhzWE5HSUt4eTlPZGxhSFpzc2hkWFlXVXYyVDJXazFkcjRlWmFEUjhtdjZMckRBdDdZaUdUV1hXUU0tSmRxX2t4dmZ6d2Q0S19NQzdJcnlBbGhtMmdhc1lGUGhKTGVqNWhVeWJkblk1M0FmekNIRkRpLUJJNUM0UUNlckUzRmpwN0d3NHdkZ182dkpUMUt4b3YybW1tZ3M4X0JNT25la0o4U1ln0gHDAUFVX3lxTE9ER0lRMjBPWm5Fb0F6amJwTnJpdm10QkN2ckN2Y2pweGo5NDdUWXQ1UmFZQVZ4NVp0cnJPMW5XX0lOUkJ5VjBleHpqTU1Ec2hmdU1BU2prX2NpZFdjSGt6aUdxb0llQ1RPYkUtTW1tMHQ2aU5HeG1FdFZFZ2ZVbXE0bHQydHRaZ05EZjJqc252b240T2FCcVQ1LWVoajhkdFhLYlIzNUZuMUItXzRVZURJQjNrRXRjeUdaaTQtMnlxTjB4MA?oc=5",
+   "quelle": "Hindustan Times",
+   "zeit": "2026-12-22T13:02:50Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Microsoft confirms Xbox outage, players face sign-in issues | World News",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-22T13:19:37Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 22,
+    "mittel": 0.55,
+    "streuung": 2.9,
+    "treffer": null,
+    "mittel_3d": -0.33,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.2,
+    1.7
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 141.44,
+    "markt_start": 465.93,
+    "seit": 0.0
+   }
+  },
+  {
    "key": "86d26f2cbaf43a:NBIS",
    "ticker": "NBIS",
    "titel": "Nebius-Aktie: 780 Mio. $ von Israel – und die Anleger verkaufen trotzdem",
@@ -82,6 +557,47 @@
     "vergleich": "CRWV,SMH",
     "start": 99.37,
     "markt_start": 159.87782773105218,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "a40ae5cf80358f:NVDA",
+   "ticker": "NVDA",
+   "titel": "Nebius Bags $778M AI Computing Deal In Israel – Set To Offer Access To Nvidia’s AI Accelerators",
+   "titel_original": "Nebius Bags $778M AI Computing Deal In Israel – Set To Offer Access To Nvidia’s AI Accelerators",
+   "link": "https://stocktwits.com/news-articles/markets/equity/nebius-bags-778-m-ai-computing-deal-in-israel-set-to-offer-access-to-nvidia-s-ai-accelerators/cNdhiccRa4M?.tsrc=rss",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-22T13:00:48Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Nebius Bags $778M AI Computing Deal In Israel – Set To Offer Access To Nvidia’s AI Accelerators",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-22T13:19:37Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 22,
+    "mittel": 0.55,
+    "streuung": 2.9,
+    "treffer": null,
+    "mittel_3d": -0.33,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.2,
+    1.7
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 141.44,
+    "markt_start": 465.93,
     "seit": 0.0
    }
   },
@@ -2082,6 +2598,93 @@
    }
   },
   {
+   "key": "dfee4d423c6005:IONQ",
+   "ticker": "IONQ",
+   "titel": "Rigetti Strengthens Quantum Roadmap With New Strategic Investments",
+   "titel_original": "Rigetti Strengthens Quantum Roadmap With New Strategic Investments",
+   "link": "https://finance.yahoo.com/technology/ai/articles/rigetti-strengthens-quantum-roadmap-strategic-120500809.html?.tsrc=rss",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-22T12:05:00Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "quanten-thema",
+    "quantinuum"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Rigetti Strengthens Quantum Roadmap With New Strategic Investments",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-22T13:19:37Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 22,
+    "mittel": 0.55,
+    "streuung": 2.9,
+    "treffer": null,
+    "mittel_3d": -0.33,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.2,
+    1.7
+   ],
+   "reaktion": {
+    "vergleich": "QBTS,RGTI",
+    "start": 36.23,
+    "markt_start": 11.578523221896651,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "dfee4d423c6005:RGTI",
+   "ticker": "RGTI",
+   "titel": "Rigetti Strengthens Quantum Roadmap With New Strategic Investments",
+   "titel_original": "Rigetti Strengthens Quantum Roadmap With New Strategic Investments",
+   "link": "https://finance.yahoo.com/technology/ai/articles/rigetti-strengthens-quantum-roadmap-strategic-120500809.html?.tsrc=rss",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-22T12:05:00Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "quanten-thema"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Rigetti Strengthens Quantum Roadmap With New Strategic Investments",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-22T13:19:37Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 22,
+    "mittel": 0.55,
+    "streuung": 2.9,
+    "treffer": null,
+    "mittel_3d": -0.33,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.2,
+    1.7
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,QBTS",
+    "start": 12.78,
+    "markt_start": 19.494940369234268,
+    "seit": 0.0
+   }
+  },
+  {
    "key": "8b30f5c8fbc633:QBTS",
    "ticker": "QBTS",
    "titel": "D-Wave to Demo Quantum Annealing at CES 2027 Jan. 6",
@@ -2660,6 +3263,47 @@
     "vergleich": "SMH",
     "start": 141.44,
     "markt_start": 465.93,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "5d049089f09f66:RGTI",
+   "ticker": "RGTI",
+   "titel": "Rigetti Computing, Inc. Market Cap – FWB:A00",
+   "titel_original": "Rigetti Computing, Inc. Market Cap – FWB:A00",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBhRUtkXzZ1d3VZRjNxb3hLb0pHZDZnV0RleFJPalNsYjBTbG5kbTZIZEhZdVJNRlhjZkFYWThzMFB3ZU9mZzRaLXZiR1dzeVBMM1o3WS1uam54Q3NnNFVFTS1kX3JIODE5UUZBRTNDSlpUVGpv?oc=5",
+   "quelle": "TradingView",
+   "zeit": "2026-12-22T11:34:26Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Rigetti Computing, Inc. Market Cap – FWB:A00",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-22T13:19:37Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 22,
+    "mittel": 0.55,
+    "streuung": 2.9,
+    "treffer": null,
+    "mittel_3d": -0.33,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.2,
+    1.7
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,QBTS",
+    "start": 12.78,
+    "markt_start": 19.494940369234268,
     "seit": 0.0
    }
   },
@@ -8041,6 +8685,135 @@
     "seit": 0.0,
     "vergleich": "SMH",
     "markt_start": 465.93
+   }
+  },
+  {
+   "key": "2b2dc70047cca7:IONQ",
+   "ticker": "IONQ",
+   "titel": "IBM Dec 2026 302.500 call (IBM261224C00302500) stock price, news, quote and history",
+   "titel_original": "IBM Dec 2026 302.500 call (IBM261224C00302500) stock price, news, quote and history",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAxOTRuVkk3aXZza2szdURZVjNvaUdRV2hWNVlCal9xVXY2OHI4Vk5lcXZCZkZuSHFFVzhCM1hMMlkzQXRjU0NVZWNXN3djZU9Ec2xSYjE3N29MNlg2czI0OTVWMk8?oc=5",
+   "quelle": "Yahoo Finance Australia",
+   "zeit": "2026-12-22T09:27:30Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM Dec 2026 302.500 call (IBM261224C00302500) stock price, news, quote and history",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-22T13:19:37Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 22,
+    "mittel": 0.55,
+    "streuung": 2.9,
+    "treffer": null,
+    "mittel_3d": -0.33,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.2,
+    1.7
+   ],
+   "reaktion": {
+    "vergleich": "QBTS,RGTI",
+    "start": 36.23,
+    "markt_start": 11.578523221896651,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "2b2dc70047cca7:QBTS",
+   "ticker": "QBTS",
+   "titel": "IBM Dec 2026 302.500 call (IBM261224C00302500) stock price, news, quote and history",
+   "titel_original": "IBM Dec 2026 302.500 call (IBM261224C00302500) stock price, news, quote and history",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAxOTRuVkk3aXZza2szdURZVjNvaUdRV2hWNVlCal9xVXY2OHI4Vk5lcXZCZkZuSHFFVzhCM1hMMlkzQXRjU0NVZWNXN3djZU9Ec2xSYjE3N29MNlg2czI0OTVWMk8?oc=5",
+   "quelle": "Yahoo Finance Australia",
+   "zeit": "2026-12-22T09:27:30Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM Dec 2026 302.500 call (IBM261224C00302500) stock price, news, quote and history",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-22T13:19:37Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 22,
+    "mittel": 0.55,
+    "streuung": 2.9,
+    "treffer": null,
+    "mittel_3d": -0.33,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.2,
+    1.7
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,RGTI",
+    "start": 10.49,
+    "markt_start": 21.517885583857908,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "2b2dc70047cca7:RGTI",
+   "ticker": "RGTI",
+   "titel": "IBM Dec 2026 302.500 call (IBM261224C00302500) stock price, news, quote and history",
+   "titel_original": "IBM Dec 2026 302.500 call (IBM261224C00302500) stock price, news, quote and history",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAxOTRuVkk3aXZza2szdURZVjNvaUdRV2hWNVlCal9xVXY2OHI4Vk5lcXZCZkZuSHFFVzhCM1hMMlkzQXRjU0NVZWNXN3djZU9Ec2xSYjE3N29MNlg2czI0OTVWMk8?oc=5",
+   "quelle": "Yahoo Finance Australia",
+   "zeit": "2026-12-22T09:27:30Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM Dec 2026 302.500 call (IBM261224C00302500) stock price, news, quote and history",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-22T13:19:37Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 22,
+    "mittel": 0.55,
+    "streuung": 2.9,
+    "treffer": null,
+    "mittel_3d": -0.33,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.2,
+    1.7
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,QBTS",
+    "start": 12.78,
+    "markt_start": 19.494940369234268,
+    "seit": 0.0
    }
   },
   {
