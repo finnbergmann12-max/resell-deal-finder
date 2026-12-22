@@ -22,7 +22,7 @@ def short_interest(ticker: str) -> dict | None:
     if "." in ticker:
         return None
     try:
-        r = requests.get(URL.format(sym=ticker), params={"assetClass": "stocks"}, headers=HEADERS, timeout=20)
+        r = requests.get(URL.format(sym=ticker), params={"assetClass": "stocks"}, headers=HEADERS, timeout=8)
         rows = ((r.json().get("data") or {}).get("shortInterestTable") or {}).get("rows") or []
     except (requests.RequestException, ValueError, AttributeError) as e:
         print(f"  ! Leerverkäufe {ticker}: {e}")

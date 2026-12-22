@@ -2,6 +2,7 @@
 # Neue Aktie: unten einen Eintrag ergänzen oder in der App auf "+ Aktie" tippen.
 # ticker  = Yahoo-Finance-Kürzel (US: AAPL, Xetra: SAP.DE, RHM.DE)
 # suche   = Begriffe, an denen eine Meldung der Aktie zugeordnet wird
+# zahlen  = optional: nächster Termin für Quartalszahlen (JJJJ-MM-TT), falls die automatische Abfrage nichts liefert
 # vergleich = Branchen-ETF oder Liste ähnlicher Aktien; deren Bewegung wird beim Lernen herausgerechnet (sonst markt_index)
 
 watchlist:
