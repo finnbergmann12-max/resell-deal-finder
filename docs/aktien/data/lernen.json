@@ -1,6 +1,6 @@
 {
- "stand": "2026-12-22T15:34:38Z",
- "faelle": 612,
+ "stand": "2026-12-22T15:50:25Z",
+ "faelle": 613,
  "offen": 58,
  "kurve": [
   {
@@ -19,9 +19,9 @@
   },
   {
    "woche": "2026-W52",
-   "faelle": 37,
+   "faelle": 38,
    "treffer": 0.39,
-   "fehler": 2.81,
+   "fehler": 2.79,
    "fehler_ki": null
   }
  ],
@@ -130,8 +130,8 @@
    "kategorie": "Analysten",
    "richtung": -1,
    "n": 19,
-   "mittel": -0.13,
-   "streuung": 3.15,
+   "mittel": -0.12,
+   "streuung": 3.14,
    "treffer": 0.42,
    "mittel_3d": -0.15,
    "verlaesslich": "unklar"
@@ -187,6 +187,16 @@
    "verlaesslich": "unklar"
   },
   {
+   "kategorie": "Zahlen",
+   "richtung": 0,
+   "n": 17,
+   "mittel": 0.28,
+   "streuung": 3.25,
+   "treffer": null,
+   "mittel_3d": 1.56,
+   "verlaesslich": "unklar"
+  },
+  {
    "kategorie": "Lieferkette",
    "richtung": -1,
    "n": 17,
@@ -195,16 +205,6 @@
    "treffer": 0.29,
    "mittel_3d": -0.32,
    "verlaesslich": "mittel"
-  },
-  {
-   "kategorie": "Zahlen",
-   "richtung": 0,
-   "n": 16,
-   "mittel": 0.21,
-   "streuung": 3.34,
-   "treffer": null,
-   "mittel_3d": 1.56,
-   "verlaesslich": "unklar"
   },
   {
    "kategorie": "Kapital",
@@ -491,16 +491,16 @@
    "verlaesslich": "mittel"
   },
   "QBTS": {
-   "n": 81,
-   "mittel": 0.58,
-   "streuung": 3.12,
+   "n": 82,
+   "mittel": 0.59,
+   "streuung": 3.1,
    "treffer": 0.6,
    "mittel_3d": 0.13,
    "verlaesslich": "unklar"
   },
   "NBIS": {
    "n": 117,
-   "mittel": -1.72,
+   "mittel": -1.71,
    "streuung": 3.22,
    "treffer": 0.45,
    "mittel_3d": -4.71,
