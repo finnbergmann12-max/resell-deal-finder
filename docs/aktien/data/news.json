@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-22T01:49:44Z",
+ "stand": "2026-12-22T01:56:25Z",
  "meldungen": [
   {
    "key": "6aebd36055c203:NVDA",
@@ -186,6 +186,48 @@
    "sicherheit": 0.15,
    "methode": "regel",
    "gefunden": "2026-12-22T01:47:22Z",
+   "erfahrung": {
+    "n": 22,
+    "mittel": 1.21,
+    "streuung": 3.06,
+    "treffer": null,
+    "mittel_3d": 2.79,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.9,
+    2.2
+   ],
+   "reaktion": {
+    "start": 141.44,
+    "markt_start": 677.99,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "af0abe9b3874f1:NVDA",
+   "ticker": "NVDA",
+   "titel": "Chip Equipment Stocks Slide Harder Than Samsung, SK hynix on Export Curbs",
+   "titel_original": "Chip Equipment Stocks Slide Harder Than Samsung, SK hynix on Export Curbs",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbWN3cTFIN1VwcWdhMHBkSVUxV1ltX1N2cURJeHhmZG5yd3hOUXFleDNlZ0p3dzJxdXhvTFRLVVotWjBWcUZZeHNLUHN0NUQ1ckEzenBYMm5Vc2Z2QW5zZkdPdVpsNnZPaXRGLVhDOU9zQ0RkY2g3VEhSR2c3b0JqZ183c0pfaFpHQ3NrU3doYi15YnI0d1JpWGtyNXBzS21XS2c?oc=5",
+   "quelle": "Seoul Economic Daily",
+   "zeit": "2026-12-22T01:27:28Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "samsung",
+    "sk-hynix"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Chip Equipment Stocks Slide Harder Than Samsung, SK hynix on Export Curbs",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-22T01:54:03Z",
    "erfahrung": {
     "n": 22,
     "mittel": 1.21,
@@ -4865,6 +4907,88 @@
    ],
    "reaktion": {
     "start": 12.78,
+    "markt_start": 677.99,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "dfa7d9b8fd4958:NVDA",
+   "ticker": "NVDA",
+   "titel": "DN897W | Discount-Zertifikat auf Microsoft von DZ BANK | DE000DN897W4 | 17.12.2027",
+   "titel_original": "DN897W | Discount-Zertifikat auf Microsoft von DZ BANK | DE000DN897W4 | 17.12.2027",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5mNW9fbEN5UkFjSzNUbERjMkdZdThwVjc0SnM2QXlBU1I1WWdRQmJVaDk3aF8tTkFNSHJQTTh6TmEwZW1mY0JCMnBJTmZCNkViSHMtcUVXMXpkR2M1dEttUU1xdThXUWM0U3Q1UUpWRQ?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-21T21:39:50Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "DN897W | Discount-Zertifikat auf Microsoft von DZ BANK | DE000DN897W4 | 17.12.2027",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-22T01:54:03Z",
+   "erfahrung": {
+    "n": 22,
+    "mittel": 1.21,
+    "streuung": 3.06,
+    "treffer": null,
+    "mittel_3d": 2.79,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.9,
+    2.2
+   ],
+   "reaktion": {
+    "start": 141.44,
+    "markt_start": 677.99,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "dfa7d9b8fd4958:NBIS",
+   "ticker": "NBIS",
+   "titel": "DN897W | Discount-Zertifikat auf Microsoft von DZ BANK | DE000DN897W4 | 17.12.2027",
+   "titel_original": "DN897W | Discount-Zertifikat auf Microsoft von DZ BANK | DE000DN897W4 | 17.12.2027",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5mNW9fbEN5UkFjSzNUbERjMkdZdThwVjc0SnM2QXlBU1I1WWdRQmJVaDk3aF8tTkFNSHJQTTh6TmEwZW1mY0JCMnBJTmZCNkViSHMtcUVXMXpkR2M1dEttUU1xdThXUWM0U3Q1UUpWRQ?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-21T21:39:50Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "DN897W | Discount-Zertifikat auf Microsoft von DZ BANK | DE000DN897W4 | 17.12.2027",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-22T01:54:03Z",
+   "erfahrung": {
+    "n": 22,
+    "mittel": 1.21,
+    "streuung": 3.06,
+    "treffer": null,
+    "mittel_3d": 2.79,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.9,
+    2.2
+   ],
+   "reaktion": {
+    "start": 99.37,
     "markt_start": 677.99,
     "seit": 0.0
    }
@@ -17955,6 +18079,36 @@
    }
   },
   {
+   "key": "52601b282a312e:AAPL",
+   "ticker": "AAPL",
+   "titel": "Apple-Aktie steigt dank dominierender Käufer und starkem Aufwärtsmomentum",
+   "titel_original": "Apple-Aktie steigt dank dominierender Käufer und starkem Aufwärtsmomentum",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTldISzhNTWMzbEtTYXVESmF1U0cwcHg4VjZrOUhFZmdkd0J4c1d0NHZUTkdhSTN4STRuNFBNdnMyTU90UjAzYnJWQzJ2MHRTVm9UUWtGb2RKQVZyU3c4Q2xfUXdmYjRVU0w0WU90eWVGWXpGSGNXbGFPcXhfLVphVHRLS20wZE84MzJWNmpKWQ?oc=5",
+   "quelle": "Traders Union",
+   "zeit": "2026-12-21T16:41:49Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Kurs",
+   "zusammenfassung": "Apple-Aktie steigt dank dominierender Käufer und starkem Aufwärtsmomentum",
+   "wirkung": "Bericht über eine Kursbewegung, eher Folge als Ursache.",
+   "sicherheit": 0.3,
+   "methode": "regel",
+   "gefunden": "2026-12-22T01:54:03Z",
+   "reaktion": {
+    "start": 339.62,
+    "markt_start": 673.915,
+    "15m": -0.18,
+    "15m_b": -0.15,
+    "1h": 0.36,
+    "1h_b": 0.07,
+    "seit": 0.7
+   }
+  },
+  {
    "key": "1bcd8e5c08da31:AAPL",
    "ticker": "AAPL",
    "titel": "Apple stock climbs amid buyer dominance and strong upward momentum",
@@ -24165,6 +24319,51 @@
    }
   },
   {
+   "key": "4595780f7084be:NVDA",
+   "ticker": "NVDA",
+   "titel": "GPT-Ada joins GPT-6.3 Astra in Microsoft Foundry",
+   "titel_original": "GPT-Ada joins GPT-6.3 Astra in Microsoft Foundry",
+   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQek1RT0dkUTlsQy1OajhhSngzWFRZdDNRM2x3dGxJVEcwUnFMdGVDUUxkb0oyemVUMmZGWkdiakhQMTFRdjF3LWVaVmw2Z0ZIMnBldWVpSU9vaVE1anVtMWswdXFwVXVFd25QZWpwVkpKSHRiQmo4Q3p4c0ZCZ3hNeHBfUE05QWl4S19OS0paZjd4dF9Kb1FfSHRPbzdoSFJBRDBNdzdSMWt1RkpNNWJJNEJKZFZJdFZLUW5MdE5TeEZBV2UxWHhKVGY4S2tWNWR2VDBYZGc0cXBHSXA0RTVOQlRtU3VEOWVpS2RvWm5pLXpGeFlGdFBsQ2ltNi00Zw?oc=5",
+   "quelle": "Microsoft Azure",
+   "zeit": "2026-12-21T14:59:50Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "GPT-Ada joins GPT-6.3 Astra in Microsoft Foundry",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-22T01:54:03Z",
+   "erfahrung": {
+    "n": 22,
+    "mittel": 1.21,
+    "streuung": 3.06,
+    "treffer": null,
+    "mittel_3d": 2.79,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.9,
+    2.2
+   ],
+   "reaktion": {
+    "start": 140.96,
+    "markt_start": 674.4,
+    "15m": 1.43,
+    "15m_b": 1.41,
+    "1h": 0.73,
+    "1h_b": 0.55,
+    "seit": 0.34
+   }
+  },
+  {
    "key": "3c3c93ca860770:NBIS",
    "ticker": "NBIS",
    "titel": "Why is Microsoft stock gaining today?",
@@ -24523,6 +24722,51 @@
    }
   },
   {
+   "key": "13654e1641d5f7:NVDA",
+   "ticker": "NVDA",
+   "titel": "Microsoft-Aktie legt zu: CEO Nadella rückt KI-getriebene Cybersecurity in den Fokus",
+   "titel_original": "Microsoft-Aktie legt zu: CEO Nadella rückt KI-getriebene Cybersecurity in den Fokus",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNdHpiSmxsQlZYeDFuaDdPRVFiVlJSRExPdUJjMi04NkE5X0R5Y1NnSHNtOEVSUUp6UVh0aHBVU1J5V2xzalpfcC1tbW1QZURBZ0M5N3lWMG1zajd3am14bFR2aG5VXzgzVWxNdXRaWXh5cnQ3UnBZQUdBMzlSSVVuSlVUcDAxY0dGV2NfaThfQ1NES25SckJNX1dLbmxzUUhnTjhXZXFnTld3S3d4ODBhTDhzVl9NTVlmMFNycVpMbzA1ZkNCQ2xWcVoyZWl4UVMzS2VtSlBFS0w?oc=5",
+   "quelle": "Investing.com Deutsch",
+   "zeit": "2026-12-21T14:55:00Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Microsoft-Aktie legt zu: CEO Nadella rückt KI-getriebene Cybersecurity in den Fokus",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-22T01:54:03Z",
+   "erfahrung": {
+    "n": 22,
+    "mittel": 1.21,
+    "streuung": 3.06,
+    "treffer": null,
+    "mittel_3d": 2.79,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.9,
+    2.2
+   ],
+   "reaktion": {
+    "start": 140.96,
+    "markt_start": 674.4,
+    "15m": 1.43,
+    "15m_b": 1.41,
+    "1h": 0.73,
+    "1h_b": 0.55,
+    "seit": 0.34
+   }
+  },
+  {
    "key": "f978bc5ae67aa9:NBIS",
    "ticker": "NBIS",
    "titel": "Opening Bell: Wall Street startet fester in Weihnachtswoche; Nvidia, Anthropic, Palo Alto Networks, Coreweave, Riot Platforms im Fokus",
@@ -24819,6 +25063,49 @@
     "1h": 0.79,
     "1h_b": 0.61,
     "seit": -0.23
+   }
+  },
+  {
+   "key": "c5981f2b9dc216:NVDA",
+   "ticker": "NVDA",
+   "titel": "Nvidia-Aktie konsolidiert, während die Unterstützung durch Käufer oberhalb der Marke von $129,98 anhält",
+   "titel_original": "Nvidia-Aktie konsolidiert, während die Unterstützung durch Käufer oberhalb der Marke von $129,98 anhält",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdlA5dHd4OGtYclU0b0FLMU03djNUSU04VjBfSUFWZ3FWeUdXb1ZWOFRwUTlaSlIxcnRKZzAxMDJlWEVCbjhaYWo0VkJ0MnVlNXNVRmZFakNieEhnV0NnREdCVHFka1RUMVlDZ1NCTGxHTjRtUDEwZy1tRUM5bmcxUEw1X0h4RE5fYlVNR2Z2bGV3cnpn?oc=5",
+   "quelle": "Traders Union",
+   "zeit": "2026-12-21T14:48:55Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Nvidia-Aktie konsolidiert, während die Unterstützung durch Käufer oberhalb der Marke von $129,98 anhält",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-22T01:54:03Z",
+   "erfahrung": {
+    "n": 22,
+    "mittel": 1.21,
+    "streuung": 3.06,
+    "treffer": null,
+    "mittel_3d": 2.79,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.9,
+    2.2
+   ],
+   "reaktion": {
+    "start": 140.96,
+    "markt_start": 674.4,
+    "15m": 1.43,
+    "15m_b": 1.41,
+    "1h": 0.73,
+    "1h_b": 0.55,
+    "seit": 0.34
    }
   },
   {
@@ -72258,6 +72545,51 @@
     "1h_b": -5.34,
     "1d": -5.49,
     "1d_b": -5.34
+   }
+  },
+  {
+   "key": "0457f8f1c7c288:AAPL",
+   "ticker": "AAPL",
+   "titel": "Aktien-CFDs handeln: Apple, Tesla, Amazon und weitere Titel",
+   "titel_original": "Aktien-CFDs handeln: Apple, Tesla, Amazon und weitere Titel",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9VVlFSOVFHUEJKS2ZKVm11Q0RGQTRRcVFHbkhHdk4yRlFQTG1RYnZXS0VCVW1hME1uZm5DX1JwdDV1cTAxQU5RTkJCNXFCaXJGakV3UUZ6Uy1DakJPV0xtZThqNkZwdw?oc=5",
+   "quelle": "ThinkMarkets",
+   "zeit": "2026-12-20T08:41:00Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Aktien-CFDs handeln: Apple, Tesla, Amazon und weitere Titel",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-22T01:54:03Z",
+   "erfahrung": {
+    "n": 22,
+    "mittel": 1.21,
+    "streuung": 3.06,
+    "treffer": null,
+    "mittel_3d": 2.79,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.9,
+    2.2
+   ],
+   "reaktion": {
+    "start": 338.03,
+    "markt_start": 677.8,
+    "15m": 0.91,
+    "15m_b": 1.06,
+    "1h": 0.91,
+    "1h_b": 1.06,
+    "1d": 0.91,
+    "1d_b": 1.06,
+    "seit": 1.18
    }
   },
   {
