@@ -1,7 +1,7 @@
 {
- "stand": "2026-12-22T08:20:44Z",
- "faelle": 574,
- "offen": 75,
+ "stand": "2026-12-22T08:35:41Z",
+ "faelle": 575,
+ "offen": 76,
  "kurve": [
   {
    "woche": "2026-W50",
@@ -12,7 +12,7 @@
   },
   {
    "woche": "2026-W51",
-   "faelle": 571,
+   "faelle": 572,
    "treffer": 0.54,
    "fehler": 4.23,
    "fehler_ki": 4.27
@@ -200,6 +200,15 @@
    "mittel_3d": 5.82
   },
   {
+   "kategorie": "Lieferkette",
+   "richtung": -1,
+   "n": 12,
+   "mittel": 1.45,
+   "streuung": 6.05,
+   "treffer": 0.33,
+   "mittel_3d": 2.61
+  },
+  {
    "kategorie": "Kapital",
    "richtung": 1,
    "n": 11,
@@ -207,15 +216,6 @@
    "streuung": 4.68,
    "treffer": 0.64,
    "mittel_3d": 0.11
-  },
-  {
-   "kategorie": "Lieferkette",
-   "richtung": -1,
-   "n": 11,
-   "mittel": 1.48,
-   "streuung": 6.34,
-   "treffer": 0.36,
-   "mittel_3d": 2.61
   },
   {
    "kategorie": "Lieferkette",
