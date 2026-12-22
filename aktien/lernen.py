@@ -200,7 +200,11 @@ def learning_curve(cases: dict) -> dict:
         arten.setdefault((c["kategorie"], c["richtung"]), []).append(c)
     tabelle = sorted(({"kategorie": k, "richtung": r, **_stats(v)} for (k, r), v in arten.items()),
                      key=lambda x: -x["n"])
-    return {"faelle": len(done), "offen": len(cases) - len(done), "kurve": kurve, "arten": tabelle}
+    je_aktie = {}
+    for c in done:
+        je_aktie.setdefault(c["ticker"], []).append(c)
+    aktien = {t: _stats(v) for t, v in je_aktie.items()}
+    return {"faelle": len(done), "offen": len(cases) - len(done), "kurve": kurve, "arten": tabelle, "aktien": aktien}
 
 
 def hint_text(memory: dict, ticker: str, limit: int = 8) -> str:

@@ -267,7 +267,13 @@ def run(offline: bool = False) -> None:
         add_reaction(it, quotes.get(it["ticker"]), market)
     for a in aktien:  # Intraday- und Rechenkurse nur zum Rechnen, nicht für die App speichern
         if a["kurs"]:
+            intra = a["kurs"].get("intraday") or []
             a["kurs"] = {k: v for k, v in a["kurs"].items() if k not in ("intraday", "taeglich")}
+            # letzter Handelstag in 15-Minuten-Schritten für die 1-Tages-Ansicht der App
+            if intra:
+                last_day = datetime.fromtimestamp(intra[-1][0], timezone.utc).date()
+                a["kurs"]["heute"] = [[t, round(c, 2)] for t, c in intra
+                                      if datetime.fromtimestamp(t, timezone.utc).date() == last_day]
 
     # 7) lernen: Fälle aktualisieren (1 Jahr behalten), Lernkurve für die App
     cases = lernen.update_cases(cases, news)
