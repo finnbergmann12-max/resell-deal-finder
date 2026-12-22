@@ -3,6 +3,8 @@
 # ticker  = Yahoo-Finance-Kürzel (US: AAPL, Xetra: SAP.DE, RHM.DE)
 # suche   = Begriffe, an denen eine Meldung der Aktie zugeordnet wird
 # zahlen  = optional: nächster Termin für Quartalszahlen (JJJJ-MM-TT), falls die automatische Abfrage nichts liefert
+#           zahlen_bestaetigt: true, sobald die Firma den Termin offiziell genannt hat (sonst zeigt die App "geschätzt")
+#           Stand 22.12.2026: kein Termin offiziell bestätigt, alle aus Vorjahres-Rhythmus geschätzt
 # vergleich = Branchen-ETF oder Liste ähnlicher Aktien; deren Bewegung wird beim Lernen herausgerechnet (sonst markt_index)
 
 watchlist:
@@ -10,30 +12,37 @@ watchlist:
   name: Apple
   suche: [Apple, iPhone, Tim Cook, AAPL]
   vergleich: XLK
+  zahlen: 2027-01-28
 - ticker: NVDA
   name: Nvidia
   suche: [Nvidia, NVDA, Jensen Huang, Blackwell]
   vergleich: SMH
+  zahlen: 2027-02-24
 - ticker: NBIS
   name: Nebius
   suche: [Nebius, NBIS, Arkady Volozh]
   vergleich: [CRWV, SMH]
+  zahlen: 2027-02-11
 - ticker: IONQ
   name: IonQ
   suche: [IonQ, IONQ]
   vergleich: [QBTS, RGTI]
+  zahlen: 2027-02-24
 - ticker: QBTS
   name: D-Wave
   suche: [D-Wave, QBTS]
   vergleich: [IONQ, RGTI]
+  zahlen: 2027-02-25
 - ticker: RGTI
   name: Rigetti
   suche: [Rigetti, RGTI]
   vergleich: [IONQ, QBTS]
+  zahlen: 2027-03-03
 - ticker: MP
   name: MP Materials
   suche: [MP Materials, Mountain Pass]
   vergleich: REMX
+  zahlen: 2027-02-25
 
 einstellungen:
   # claude-haiku-5-5 kostet etwa 1/40 von claude-opus-5-5 und reicht für Einordnung und Übersetzung.
