@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-22T21:32:21Z",
+ "stand": "2026-12-22T21:36:00Z",
  "meldungen": [
   {
    "key": "521840081702bf:NVDA",
@@ -116,6 +116,49 @@
    "erwartung": [
     -1.2,
     2.1
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 134.93,
+    "markt_start": 443.85,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "aa6006dcb194ad:NVDA",
+   "ticker": "NVDA",
+   "titel": "Chipmakers Were Hit By Congress' AI Export Control Bills. Stocks Ended a Four-Day Rally and Fell.",
+   "titel_original": "Chipmakers Were Hit By Congress' AI Export Control Bills. Stocks Ended a Four-Day Rally and Fell.",
+   "link": "https://www.ibtimes.com/stocks-fall-ai-export-controls-nvidia-credit-downgrade-3811224?.tsrc=rss",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-22T21:24:07Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "exportverbot"
+   ],
+   "stimmung": -2,
+   "wichtigkeit": 4,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Chipmakers Were Hit By Congress' AI Export Control Bills. Stocks Ended a Four-Day Rally and Fell.",
+   "wirkung": "Analysten-Einstufungen bewegen den Kurs oft kurzfristig.",
+   "sicherheit": 0.3,
+   "methode": "regel",
+   "gefunden": "2026-12-22T21:35:57Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 19,
+    "mittel": -0.08,
+    "streuung": 3.08,
+    "treffer": 0.42,
+    "mittel_3d": -0.15,
+    "ebene": "alle",
+    "kategorie": "Analysten"
+   },
+   "erwartung": [
+    -1.6,
+    1.5
    ],
    "reaktion": {
     "vergleich": "SMH",
@@ -420,6 +463,90 @@
    }
   },
   {
+   "key": "2caafa5d315da1:NVDA",
+   "ticker": "NVDA",
+   "titel": "What To Watch Before Buying Nvidia Stock In 2027",
+   "titel_original": "What To Watch Before Buying Nvidia Stock In 2027",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZE5XRkFKUVFfekNMTFIzSDQ0azNrbjZUZ0tYX2RXbkZaU1RkSG9tS2VlR2Z1eFBnTmVlY2wzSGdnQkVpbVVpbldQRWJhckV0YnctVndiREg1aU1fQjJrcjhacnA4WEMtX0ItbEZJRlowSzFwRkFpUkJQN1NiZUctVnJfMWtrbFFScDFaTnZSS2JWS294bnc?oc=5",
+   "quelle": "Forbes",
+   "zeit": "2026-12-22T21:16:08Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "What To Watch Before Buying Nvidia Stock In 2027",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-22T21:35:57Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 29,
+    "mittel": 0.78,
+    "streuung": 3.31,
+    "treffer": null,
+    "mittel_3d": 0.94,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.2,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 134.93,
+    "markt_start": 443.85,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "d7f614e19a6cf9:NVDA",
+   "ticker": "NVDA",
+   "titel": "Nvidia Export Rules Put These US AI Infrastructure Stocks On Watch",
+   "titel_original": "Nvidia Export Rules Put These US AI Infrastructure Stocks On Watch",
+   "link": "https://finance.yahoo.com/technology/ai/articles/nvidia-export-rules-put-us-211240150.html?.tsrc=rss",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-22T21:12:40Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "china"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Nvidia Export Rules Put These US AI Infrastructure Stocks On Watch",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-22T21:35:57Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 29,
+    "mittel": 0.78,
+    "streuung": 3.31,
+    "treffer": null,
+    "mittel_3d": 0.94,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.2,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 134.93,
+    "markt_start": 443.85,
+    "seit": 0.0
+   }
+  },
+  {
    "key": "9607f70deec7f2:NVDA",
    "ticker": "NVDA",
    "titel": "Nvidia Aktie: Huang will Aufpasser direkt im Management",
@@ -452,6 +579,47 @@
    "erwartung": [
     -1.2,
     2.1
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 134.93,
+    "markt_start": 443.85,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "f3c8cb296954ae:NVDA",
+   "ticker": "NVDA",
+   "titel": "Nvidia Stock Falls Nearly 5% as S&P Downgrades Its Credit Rating",
+   "titel_original": "Nvidia Stock Falls Nearly 5% as S&P Downgrades Its Credit Rating",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNejRzdEplWkVZLXVNZlJ5M0lZTzdMZ1JGREFqcHdXMjdad2xEQWZSd25NSy16dWx4bGNHTkxTUnl4d0lNR0hGb3hwaVBwaDQ4Vm40RmVHQlF6ZzYwVUtaLTJrTldkZS1IbXN4ck11eEdoY0RhUHV0NW1BOE5Md1JleFVVTmcwMFFlU2F2TDJRM2h0VkF6Y2ROaDV3TQ?oc=5",
+   "quelle": "Coinpaper",
+   "zeit": "2026-12-22T21:10:49Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [],
+   "stimmung": -1,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Nvidia Stock Falls Nearly 5% as S&P Downgrades Its Credit Rating",
+   "wirkung": "Analysten-Einstufungen bewegen den Kurs oft kurzfristig.",
+   "sicherheit": 0.3,
+   "methode": "regel",
+   "gefunden": "2026-12-22T21:35:57Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 19,
+    "mittel": -0.08,
+    "streuung": 3.08,
+    "treffer": 0.42,
+    "mittel_3d": -0.15,
+    "ebene": "alle",
+    "kategorie": "Analysten"
+   },
+   "erwartung": [
+    -1.6,
+    1.5
    ],
    "reaktion": {
     "vergleich": "SMH",
@@ -613,6 +781,47 @@
     "start": 93.07,
     "markt_start": 152.35845792078626,
     "seit": -0.04
+   }
+  },
+  {
+   "key": "b4658cbafb7833:NVDA",
+   "ticker": "NVDA",
+   "titel": "Nvidia’s credit downgrade tightens financing risks for neoclouds: analysis",
+   "titel_original": "Nvidia’s credit downgrade tightens financing risks for neoclouds: analysis",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-credit-downgrade-tightens-financing-205804421.html?.tsrc=rss",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-22T20:58:04Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [],
+   "stimmung": -1,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Nvidia’s credit downgrade tightens financing risks for neoclouds: analysis",
+   "wirkung": "Analysten-Einstufungen bewegen den Kurs oft kurzfristig.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-22T21:35:57Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 19,
+    "mittel": -0.08,
+    "streuung": 3.08,
+    "treffer": 0.42,
+    "mittel_3d": -0.15,
+    "ebene": "alle",
+    "kategorie": "Analysten"
+   },
+   "erwartung": [
+    -1.6,
+    1.5
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 134.91,
+    "markt_start": 443.93,
+    "seit": 0.01
    }
   },
   {
@@ -2771,6 +2980,53 @@
     "1h": 0.2,
     "1h_b": 0.16,
     "seit": 0.04
+   }
+  },
+  {
+   "key": "a7ad060410f442:NBIS",
+   "ticker": "NBIS",
+   "titel": "CoreWeave Aktie News: CoreWeave am Abend auf rotem Terrain",
+   "titel_original": "CoreWeave Aktie News: CoreWeave am Abend auf rotem Terrain",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOaWlTUlpZTW5EQmRPZDdCakFJbW0tckJMblQ4ZkNwbWliU3Rnc2hkSk40X1l6MTZ1V3hsQjdpeDFjWkswRFpGNDZ5bWZJeWxpZGpVZElUNC1nRzFQc2NYa1o2ZE9nSkRvUWRWQTl0eDJQOW92SzJMRDE2bFdBa2M4Q2FFMkdGTlJIOUw1REpwTGhSYlRTUlFLXw?oc=5",
+   "quelle": "finanzen.ch",
+   "zeit": "2026-12-22T19:27:13Z",
+   "via": "coreweave",
+   "via_name": "CoreWeave",
+   "knoten": [
+    "coreweave"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "CoreWeave Aktie News: CoreWeave am Abend auf rotem Terrain",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-22T21:35:57Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 29,
+    "mittel": 0.78,
+    "streuung": 3.31,
+    "treffer": null,
+    "mittel_3d": 0.94,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.2,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "CRWV,SMH",
+    "start": 93.435,
+    "markt_start": 152.599685779493,
+    "15m": -0.27,
+    "15m_b": -0.07,
+    "1h": -0.37,
+    "1h_b": -0.05,
+    "seit": -0.43
    }
   },
   {
@@ -32506,6 +32762,53 @@
    }
   },
   {
+   "key": "86e53c781ad16f:NBIS",
+   "ticker": "NBIS",
+   "titel": "Mozilla Thunderbird: Alles zur Integration von Microsoft Exchange im FAQ-Format",
+   "titel_original": "Mozilla Thunderbird: Alles zur Integration von Microsoft Exchange im FAQ-Format",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNclpTR2ViMnpBbHJ6al9GUmVUNUZucXFuMWEwM2hQbktVSE5MbXE0UDdDS2R6N3dhVzlTNjVvRUkyTHZGeEZOTlRfOXFyNW1Ia1BVU2hNV2VRYVBaeDR6VHhoMzZWbm81MVk1VHl3NlRxZUFMQ1hEdDNFczN6Z3FyTHpsM3pFbXVieWF5eW54b05GWmpjQ1VQNUFXS19vX3pNcWFRVHJQQ19ZcEFHRFR6S1liN2lkZnM2RGp0dDI5c2tpMklkNkFfZ242eU4?oc=5",
+   "quelle": "Dr. Windows",
+   "zeit": "2026-12-22T09:38:17Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Mozilla Thunderbird: Alles zur Integration von Microsoft Exchange im FAQ-Format",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-22T21:35:57Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 29,
+    "mittel": 0.78,
+    "streuung": 3.31,
+    "treffer": null,
+    "mittel_3d": 0.94,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.2,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "CRWV,SMH",
+    "start": 99.4,
+    "markt_start": 159.88597116382664,
+    "15m": -4.75,
+    "15m_b": -0.62,
+    "1h": -4.75,
+    "1h_b": -0.62,
+    "seit": -6.41
+   }
+  },
+  {
    "key": "135f3eb3cae135:NVDA",
    "ticker": "NVDA",
    "titel": "SK Hynix Stock Is Still Below Its $149 U.S. Offering Price. Here's What I Think of It Now.",
@@ -35547,6 +35850,53 @@
    }
   },
   {
+   "key": "b4a3c0f5d5b458:NBIS",
+   "ticker": "NBIS",
+   "titel": "Duke Kunshan English lecturer places fifth at Microsoft Excel World Championship - News",
+   "titel_original": "Duke Kunshan English lecturer places fifth at Microsoft Excel World Championship - News",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOY05mbmxJS2o2WWdRTmE2elFTeGtkc3lqZ3UyZEdIemczcEctMTJfTjRHbVFsUE9VMG5yTHlfSnR4VkFYaWhKZkl1eHQ0b3pZWnQzMFdBTzU0NFRFYXNfX2lYdUE1M2s1OF9leFVBOTY5dFZIczNYNFAwTFEtUnJ3YTI2UEdZeUpIRklMb3QzcVJIUGVGZHl2NURraWRYS05jbW9taGtWOTB3ODVFLTRZaGN2dWtyS3RRUkhpbkwxUTBabzA?oc=5",
+   "quelle": "Duke Kunshan University - DKU",
+   "zeit": "2026-12-22T08:21:08Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Duke Kunshan English lecturer places fifth at Microsoft Excel World Championship - News",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-22T21:35:57Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 29,
+    "mittel": 0.78,
+    "streuung": 3.31,
+    "treffer": null,
+    "mittel_3d": 0.94,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.2,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "CRWV,SMH",
+    "start": 99.4,
+    "markt_start": 159.88597116382664,
+    "15m": -4.75,
+    "15m_b": -0.62,
+    "1h": -4.75,
+    "1h_b": -0.62,
+    "seit": -6.41
+   }
+  },
+  {
    "key": "cff057953def72:MP",
    "ticker": "MP",
    "titel": "Beste Seltene-Erden-Aktientipps 2027: MP Materials vorn",
@@ -36145,6 +36495,100 @@
     "15m_b": -0.49,
     "1h": -4.54,
     "1h_b": -0.49
+   }
+  },
+  {
+   "key": "69bbaf1492f3c0:NBIS",
+   "ticker": "NBIS",
+   "titel": "FB2PQZ | Best Unlimited Turbo-Optionsschein auf Microsoft von Société Générale | DE000FB2PQZ8",
+   "titel_original": "FB2PQZ | Best Unlimited Turbo-Optionsschein auf Microsoft von Société Générale | DE000FB2PQZ8",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8zakdNMkdCUVlIZ3EtdWRTNEExSUN5UE5NRnZZWENlc2xwclhiQXdDRU9ZcFRaZnpqSWVQQm9EdHpNQjlJMGlubkIxLW9RUGxLTlo3R0lwSDdPcVdUVmdOSzBIdjl6SUsxV2g3YQ?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-22T08:04:01Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "FB2PQZ | Best Unlimited Turbo-Optionsschein auf Microsoft von Société Générale | DE000FB2PQZ8",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-22T21:35:57Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 29,
+    "mittel": 0.78,
+    "streuung": 3.31,
+    "treffer": null,
+    "mittel_3d": 0.94,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.2,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "CRWV,SMH",
+    "start": 99.4,
+    "markt_start": 159.88597116382664,
+    "15m": -4.75,
+    "15m_b": -0.62,
+    "1h": -4.75,
+    "1h_b": -0.62,
+    "seit": -6.41
+   }
+  },
+  {
+   "key": "4bd25435da86cd:NBIS",
+   "ticker": "NBIS",
+   "titel": "FB2PTD | Best Unlimited Turbo-Optionsschein auf Microsoft von Société Générale | DE000FB2PTD9",
+   "titel_original": "FB2PTD | Best Unlimited Turbo-Optionsschein auf Microsoft von Société Générale | DE000FB2PTD9",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBzZUZVX1J3b2g3NEttRGktdjVLUU1udkRGTGhUTnRwUkF6QXUzaG14QV9yWGluc0dScFdIbm9lNGVsVWE3VWlGeGk4REVZek1uUWJnb1BSSUM5NXRveTloRlAyQUJSOHRMbUNabg?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-22T08:02:19Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "FB2PTD | Best Unlimited Turbo-Optionsschein auf Microsoft von Société Générale | DE000FB2PTD9",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-22T21:35:57Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 29,
+    "mittel": 0.78,
+    "streuung": 3.31,
+    "treffer": null,
+    "mittel_3d": 0.94,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.2,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "CRWV,SMH",
+    "start": 99.4,
+    "markt_start": 159.88597116382664,
+    "15m": -4.75,
+    "15m_b": -0.62,
+    "1h": -4.75,
+    "1h_b": -0.62,
+    "seit": -6.41
    }
   },
   {
