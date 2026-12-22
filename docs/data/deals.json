@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-22T07:35:53+00:00",
- "runs": 247,
+ "updated": "2026-12-22T07:55:59+00:00",
+ "runs": 248,
  "deals": [
   {
    "id": "2898325",
@@ -59,7 +59,7 @@
     ],
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=iphone+16+pro+titan+wustensand+128+gb&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000"
    },
-   "seen_at": 1797924941,
+   "seen_at": 1797926147,
    "resale": 1000.0,
    "resale_range": [
     950.0,
@@ -201,7 +201,7 @@
     ],
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=pokemon+pokemon-sammelkartenspiel+ultra-premium-kollektion+30+jahre+tag&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=183456"
    },
-   "seen_at": 1797924941,
+   "seen_at": 1797926147,
    "resale": 300.0,
    "resale_range": [
     270.0,
@@ -860,7 +860,7 @@
     ],
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=apple+airpods+pro+in-ear+kopfhorer+bluetooth+white&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000"
    },
-   "seen_at": 1797924941,
+   "seen_at": 1797926147,
    "resale": 220.0,
    "resale_range": [
     200.0,
@@ -1284,128 +1284,6 @@
    "stale": true
   },
   {
-   "id": "2896374",
-   "title": "LEGO Jurassic World 77985 Dinosaurier-Fossilien: Triceratops (1.154 Teile) für 65,69€ (OTTO UP Basic)",
-   "category": "lego",
-   "category_label": "LEGO",
-   "merchant": "OTTO",
-   "price": 65.69,
-   "list_price": null,
-   "deal_url": "https://www.mydealz.de/deals/lego-jurassic-world-77985-dinosaurier-fossilien-triceratops-1154-teile-fur-6299eur-otto-2896374?utm_source=rss&utm_medium=rss&utm_campaign=group-lego&utm_content=lego-jurassic-world-77985-dinosaurier-fossilien-triceratops-1154-teile-fur-6299eur-otto-2896374",
-   "shop_url": "https://www.mydealz.de/visit/threadmain/2896374",
-   "image": "",
-   "temperature": 0.0,
-   "published": 1797409327,
-   "product": {
-    "key": "lego-77985",
-    "query": "lego 77985",
-    "core": [
-     "77985"
-    ],
-    "strict": true,
-    "name": "LEGO 77985"
-   },
-   "valuation": {
-    "source": "ki",
-    "basis": "KI-Schätzung mit Websuche",
-    "n": 2,
-    "median": 68.0,
-    "p25": 62.0,
-    "p75": 75.0,
-    "lowest": null,
-    "cv": 0.071,
-    "trend": -0.1,
-    "sold_total": null,
-    "sold_per_30d": 0.0,
-    "days_to_sell": 120.0,
-    "confidence": 0.5,
-    "active": null,
-    "reason": "Geizhals listet den Neupreis ab 69,99 € (52 Angebote, teils bis 104,95 €), der günstigste Handelspreis ist also die Obergrenze für schnelle Verkäufe, und der Deal-Preis von 65,69 € liegt darunter. Der eBay-Treffer ist ein gebrauchtes US-Exemplar für 84,99 USD und nur eingeschränkt vergleichbar; verlässliche Zahlen zu verkauften Neuware-Angeboten auf eBay.de habe ich nicht gefunden, daher bleibt di",
-    "product_name": "LEGO Jurassic World 77985 Dinosaurier-Fossilien: Triceratops (1.154 Teile), neu und originalverpackt",
-    "samples": [
-     {
-      "t": "https://geizhals.de/lego-jurassic-world-dinosaurier-fossilien-triceratops-77985-a3780434.html",
-      "u": "https://geizhals.de/lego-jurassic-world-dinosaurier-fossilien-triceratops-77985-a3780434.html"
-     },
-     {
-      "t": "https://www.ebay.com/itm/298610280320",
-      "u": "https://www.ebay.com/itm/298610280320"
-     }
-    ],
-    "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+77985&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006"
-   },
-   "seen_at": 1797666769,
-   "resale": 68.0,
-   "resale_range": [
-    62.0,
-    75.0
-   ],
-   "days_to_sell": 120.0,
-   "calibration": {
-    "price_factor": 1.0,
-    "days_factor": 1.0
-   },
-   "channels": {
-    "ebay": {
-     "label": "eBay (gewerblich)",
-     "sale": 68.0,
-     "fees": 7.83,
-     "profit": -7.02,
-     "roi_pct": -10.7
-    },
-    "kleinanzeigen": {
-     "label": "Kleinanzeigen",
-     "sale": 63.24,
-     "fees": 0.0,
-     "profit": -2.45,
-     "roi_pct": -3.7
-    }
-   },
-   "best_channel": "kleinanzeigen",
-   "risk": {
-    "score": 73,
-    "label": "hoch",
-    "parts": {
-     "daten": 0.5,
-     "streuung": 0.2,
-     "liquiditaet": 1,
-     "puffer": 1.0,
-     "storno": 0.0,
-     "markt": 0.45
-    },
-    "reasons": [
-     "Verkauf dauert eher lange (~120 Tage)",
-     "kleiner Puffer: Marktpreis darf nur 0 % fallen",
-     "Preise fallen gerade (-10 % in 3 Wochen)",
-     "Marktwert ist eine KI-Schätzung, kurz die eBay-Verkäufe prüfen"
-    ],
-    "storno_p": 0.0
-   },
-   "success_p": 0.49,
-   "success_source": "Schätzung aus Risiko",
-   "expected_profit": -1.2,
-   "qualifies": false,
-   "status": "ok",
-   "history": [
-    [
-     "2026-12-17",
-     68.0,
-     2
-    ],
-    [
-     "2026-12-18",
-     68.0,
-     2
-    ],
-    [
-     "2026-12-19",
-     68.0,
-     2
-    ]
-   ],
-   "stale": true
-  },
-  {
    "id": "2898657",
    "title": "[Amazon Prime] LEGO City 60496 Pizza-Liefererlebnis mit Fahrzeugen (494 Teile) für 30,59 € inkl. Versand",
    "category": "lego",
@@ -1447,7 +1325,7 @@
     "samples": [],
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+60496&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006"
    },
-   "seen_at": 1797924941,
+   "seen_at": 1797926147,
    "resale": 30.0,
    "resale_range": [
     27.0,
@@ -2265,7 +2143,7 @@
     "samples": [],
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+60497&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006"
    },
-   "seen_at": 1797924941,
+   "seen_at": 1797926147,
    "resale": 30.0,
    "resale_range": [
     27.0,
@@ -3452,7 +3330,7 @@
     "samples": [],
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=13+apple+ipad+air+m4+2026+128gb&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000"
    },
-   "seen_at": 1797924941,
+   "seen_at": 1797926147,
    "resale": 850.0,
    "resale_range": [
     750.0,
@@ -3568,7 +3446,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+72168&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1797924941,
+   "seen_at": 1797926147,
    "status": "kein_marktwert"
   },
   {
@@ -3606,7 +3484,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=iphone+16+pro+titan+schwarz+128+gb&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1797924941,
+   "seen_at": 1797926147,
    "status": "kein_marktwert"
   },
   {
@@ -3638,7 +3516,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+72154&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1797924941,
+   "seen_at": 1797926147,
    "status": "kein_marktwert"
   },
   {
@@ -3676,7 +3554,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=apple+macbook+air+13+2026+m5+16&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1797924941,
+   "seen_at": 1797926147,
    "status": "kein_marktwert"
   },
   {
@@ -3708,7 +3586,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+11390&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1797924941,
+   "seen_at": 1797926147,
    "status": "kein_marktwert"
   },
   {
@@ -3746,7 +3624,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=apple+11+ipad+air+m4+liquid+retina&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1797924941,
+   "seen_at": 1797926147,
    "status": "kein_marktwert"
   },
   {
@@ -3778,7 +3656,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+21330&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1797924941,
+   "seen_at": 1797926147,
    "status": "kein_marktwert"
   },
   {
@@ -3816,7 +3694,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=apple+iphone+17+pro+256gb+freenet+allnet&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1797924941,
+   "seen_at": 1797926147,
    "status": "kein_marktwert"
   },
   {
@@ -3848,7 +3726,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+10343&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1797924941,
+   "seen_at": 1797926147,
    "status": "kein_marktwert"
   },
   {
@@ -3886,7 +3764,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=apple+macbook+air+13+m5+24gb+1tb&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1797924941,
+   "seen_at": 1797926147,
    "status": "kein_marktwert"
   },
   {
@@ -3918,7 +3796,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+40806&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1797924941,
+   "seen_at": 1797926147,
    "status": "kein_marktwert"
   },
   {
@@ -3956,7 +3834,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=apple+iphone+18+pro+256+gb+burgunder&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1797924941,
+   "seen_at": 1797926147,
    "status": "kein_marktwert"
   },
   {
@@ -3988,7 +3866,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+21318&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1797924941,
+   "seen_at": 1797926147,
    "status": "kein_marktwert"
   },
   {
@@ -4022,7 +3900,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=apple+pencil+pro&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1797924941,
+   "seen_at": 1797926147,
    "status": "kein_marktwert"
   },
   {
@@ -4054,7 +3932,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+40809&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1797924941,
+   "seen_at": 1797926147,
    "status": "kein_marktwert"
   },
   {
@@ -4092,7 +3970,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=apple+watch+ultra+49+mm+titan+natur&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1797924941,
+   "seen_at": 1797926147,
    "status": "kein_marktwert"
   },
   {
@@ -4124,7 +4002,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+75192&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1797924941,
+   "seen_at": 1797926147,
    "status": "kein_marktwert"
   },
   {
@@ -4156,7 +4034,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+40819&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1797924941,
+   "seen_at": 1797926147,
    "status": "kein_marktwert"
   },
   {
@@ -4194,7 +4072,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=apple+ipad+pro+12+9-inch+space+grau&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1797924941,
+   "seen_at": 1797926147,
    "status": "kein_marktwert"
   },
   {
@@ -4226,7 +4104,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+76339&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1797924941,
+   "seen_at": 1797926147,
    "status": "kein_marktwert"
   },
   {
@@ -4258,7 +4136,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+75452&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1797924941,
+   "seen_at": 1797926147,
    "status": "kein_marktwert"
   },
   {
@@ -4292,7 +4170,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=apple+pencil+usb-c&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1797924941,
+   "seen_at": 1797926147,
    "status": "kein_marktwert"
   },
   {
@@ -4324,7 +4202,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+40879&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1797924941,
+   "seen_at": 1797926147,
    "status": "kein_marktwert"
   },
   {
@@ -4356,7 +4234,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+75379&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1797924941,
+   "seen_at": 1797926147,
    "status": "kein_marktwert"
   },
   {
@@ -4395,7 +4273,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=apple+iphone+18+pro+max+512+gb&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000",
     "note": "KI hat keinen belastbaren Marktwert gefunden: Die Suche fand nur US-eBay-Angebote mit Festpreisen von etwa 1.300 bis 1.540 USD, aber keine verkauften Neuware-Preise in Deutschland und keine aktuellen deutschen Handelspreise, daher lässt sich kein"
    },
-   "seen_at": 1797924941,
+   "seen_at": 1797926147,
    "status": "kein_marktwert"
   },
   {
@@ -4427,7 +4305,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+75389&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1797924941,
+   "seen_at": 1797926147,
    "status": "kein_marktwert"
   },
   {
@@ -4459,7 +4337,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+40806&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1797924941,
+   "seen_at": 1797926147,
    "status": "kein_marktwert"
   },
   {
@@ -4491,7 +4369,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+77238&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1797924941,
+   "seen_at": 1797926147,
    "status": "kein_marktwert"
   },
   {
@@ -4523,7 +4401,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+42221&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1797924941,
+   "seen_at": 1797926147,
    "status": "kein_marktwert"
   },
   {
