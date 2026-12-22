@@ -1,6 +1,6 @@
 {
- "stand": "2026-12-22T19:50:32Z",
- "faelle": 623,
+ "stand": "2026-12-22T20:05:31Z",
+ "faelle": 624,
  "offen": 55,
  "kurve": [
   {
@@ -19,9 +19,9 @@
   },
   {
    "woche": "2026-W52",
-   "faelle": 48,
-   "treffer": 0.47,
-   "fehler": 2.52,
+   "faelle": 49,
+   "treffer": 0.46,
+   "fehler": 2.51,
    "fehler_ki": null
   }
  ],
@@ -53,7 +53,7 @@
    "mittel": 0.78,
    "streuung": 3.32,
    "treffer": null,
-   "mittel_3d": 0.95,
+   "mittel_3d": 0.94,
    "verlaesslich": "unklar"
   },
   {
@@ -103,7 +103,7 @@
    "mittel": -0.23,
    "streuung": 2.8,
    "treffer": null,
-   "mittel_3d": 0.07,
+   "mittel_3d": 0.06,
    "verlaesslich": "unklar"
   },
   {
@@ -113,7 +113,7 @@
    "mittel": 0.67,
    "streuung": 2.65,
    "treffer": 0.29,
-   "mittel_3d": 0.33,
+   "mittel_3d": 0.29,
    "verlaesslich": "mittel"
   },
   {
@@ -131,7 +131,7 @@
    "richtung": -1,
    "n": 19,
    "mittel": -0.08,
-   "streuung": 3.09,
+   "streuung": 3.08,
    "treffer": 0.42,
    "mittel_3d": -0.15,
    "verlaesslich": "unklar"
@@ -217,6 +217,16 @@
    "verlaesslich": "unklar"
   },
   {
+   "kategorie": "Kurs",
+   "richtung": 1,
+   "n": 14,
+   "mittel": 0.37,
+   "streuung": 3.11,
+   "treffer": 0.64,
+   "mittel_3d": 1.21,
+   "verlaesslich": "unklar"
+  },
+  {
    "kategorie": "Politik",
    "richtung": -1,
    "n": 13,
@@ -234,16 +244,6 @@
    "streuung": 2.82,
    "treffer": 0.62,
    "mittel_3d": 2.11,
-   "verlaesslich": "unklar"
-  },
-  {
-   "kategorie": "Kurs",
-   "richtung": 1,
-   "n": 13,
-   "mittel": 0.4,
-   "streuung": 3.24,
-   "treffer": 0.69,
-   "mittel_3d": 1.21,
    "verlaesslich": "unklar"
   },
   {
@@ -471,7 +471,7 @@
    "mittel": 0.2,
    "streuung": 2.48,
    "treffer": 0.47,
-   "mittel_3d": 2.61,
+   "mittel_3d": 2.52,
    "verlaesslich": "unklar"
   },
   "AAPL": {
@@ -483,11 +483,11 @@
    "verlaesslich": "unklar"
   },
   "IONQ": {
-   "n": 70,
-   "mittel": -0.52,
-   "streuung": 2.2,
-   "treffer": 0.41,
-   "mittel_3d": -0.76,
+   "n": 71,
+   "mittel": -0.51,
+   "streuung": 2.18,
+   "treffer": 0.39,
+   "mittel_3d": -0.74,
    "verlaesslich": "unklar"
   },
   "QBTS": {
@@ -495,7 +495,7 @@
    "mittel": 0.58,
    "streuung": 3.08,
    "treffer": 0.61,
-   "mittel_3d": 0.17,
+   "mittel_3d": 0.21,
    "verlaesslich": "unklar"
   },
   "NBIS": {
@@ -503,7 +503,7 @@
    "mittel": -1.72,
    "streuung": 3.19,
    "treffer": 0.47,
-   "mittel_3d": -4.73,
+   "mittel_3d": -4.74,
    "verlaesslich": "unklar"
   },
   "NVDA": {
@@ -519,8 +519,8 @@
   {
    "regel": "Kurs: steigt",
    "richtung": 1,
-   "n": 34,
-   "treffer": 0.62
+   "n": 35,
+   "treffer": 0.6
   },
   {
    "regel": "Analysten: upgrade",

@@ -1,9 +1,9 @@
 {
- "18": {
-  "regel": "Produkt: launch",
+ "20": {
+  "regel": "Kurs: steigt",
   "richtung": 1,
-  "n": 22,
-  "treffer": 0.59
+  "n": 35,
+  "treffer": 0.6
  },
  "8": {
   "regel": "Analysten: downgrade",
@@ -11,17 +11,23 @@
   "n": 9,
   "treffer": 0.56
  },
- "15": {
-  "regel": "Kapital: aktienrückkauf",
-  "richtung": 1,
-  "n": 5,
-  "treffer": 1.0
- },
  "19": {
   "regel": "Kurs: stürzt",
   "richtung": -1,
   "n": 21,
   "treffer": 0.38
+ },
+ "18": {
+  "regel": "Produkt: launch",
+  "richtung": 1,
+  "n": 22,
+  "treffer": 0.59
+ },
+ "15": {
+  "regel": "Kapital: aktienrückkauf",
+  "richtung": 1,
+  "n": 5,
+  "treffer": 1.0
  },
  "9": {
   "regel": "Recht: klage",
@@ -46,12 +52,6 @@
   "richtung": -1,
   "n": 7,
   "treffer": 0.29
- },
- "20": {
-  "regel": "Kurs: steigt",
-  "richtung": 1,
-  "n": 34,
-  "treffer": 0.62
  },
  "12": {
   "regel": "Politik: zoll",
