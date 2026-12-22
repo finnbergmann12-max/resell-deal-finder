@@ -50,12 +50,57 @@ WIRKUNG = {
 }
 
 
-def estimate(article: dict) -> dict:
+# Lesbarer Name je Regel: Kategorie und das erste Stichwort des Musters
+LABELS = [f"{k}: {re.sub(r'\[[^\]]*\]|\\b|[()?]', '', p.split('|')[0]).strip()}" for p, _, _, k in RULES]
+
+MIN_PRUEF = 15       # ab so vielen ausgewerteten Fällen wird eine Regel bewertet
+SCHWACH = 0.45       # trifft eine Regel seltener, zählt ihre Richtung nicht mehr
+
+
+def matches(text: str) -> list[int]:
+    """Nummern der Regeln, deren Stichwörter im Text vorkommen."""
+    return [i for i, (rx, _, _, _) in enumerate(_COMPILED) if rx.search(text)]
+
+
+def rule_ok(guete: dict | None, i: int) -> bool:
+    g = (guete or {}).get(str(i))
+    return not (g and g["n"] >= MIN_PRUEF and g["treffer"] is not None and g["treffer"] < SCHWACH)
+
+
+def evaluate(items: list[dict]) -> dict:
+    """Prüft jede Regel an echten Kursreaktionen: Wie oft stimmte ihre Richtung 1 Tag später?
+
+    Gleiche Regel, Aktie und Tag zählen nur einmal, damit Mehrfachmeldungen nichts verzerren.
+    """
+    groups: dict[tuple, list[float]] = {}
+    for it in items:
+        v = (it.get("reaktion") or {}).get("1d_b")
+        if v is None:
+            continue
+        text = it.get("titel_original") or it.get("titel") or ""
+        for i in matches(text):
+            if RULES[i][1]:
+                groups.setdefault((i, it["ticker"], it["zeit"][:10]), []).append(v)
+    per: dict[int, list[bool]] = {}
+    for (i, _, _), vals in groups.items():
+        mean = sum(vals) / len(vals)
+        per.setdefault(i, []).append((mean > 0) == (RULES[i][1] > 0) and mean != 0)
+    out = {}
+    for i, hits in per.items():
+        out[str(i)] = {"regel": LABELS[i], "richtung": RULES[i][1], "n": len(hits),
+                       "treffer": round(sum(hits) / len(hits), 2)}
+    return out
+
+
+def estimate(article: dict, guete: dict | None = None) -> dict:
     text = f"{article['titel']} {article.get('text', '')}"
-    score, weight, cats = 0, 1, []
-    for rx, s, w, k in _COMPILED:
+    score, weight, cats, weak = 0, 1, [], False
+    for i, (rx, s, w, k) in enumerate(_COMPILED):
         if rx.search(text):
-            score += s
+            if rule_ok(guete, i):
+                score += s
+            else:
+                weak = True  # Regel hat sich an echten Kursen nicht bewährt: nur Kategorie, keine Richtung
             weight = max(weight, w)
             if k not in cats:
                 cats.append(k)
@@ -68,6 +113,6 @@ def estimate(article: dict) -> dict:
         "kategorie": kategorie,
         "zusammenfassung": article["titel"],
         "wirkung": WIRKUNG.get(kategorie, "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs."),
-        "sicherheit": 0.3 if cats else 0.15,
+        "sicherheit": 0.15 if (weak or not cats) else 0.3,
         "methode": "regel",
     }

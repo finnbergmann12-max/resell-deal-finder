@@ -63,12 +63,19 @@ def _ts(iso: str) -> int:
     return int(datetime.strptime(iso, "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc).timestamp())
 
 
-def measure(item: dict, quote: dict | None, market: dict | None, now_ts: int) -> None:
-    """Trägt die tatsächliche Kursreaktion in item["reaktion"] ein (roh und ohne Marktbewegung)."""
+def measure(item: dict, quote: dict | None, market: dict | None, now_ts: int, vergleich: str | None = None) -> None:
+    """Trägt die tatsächliche Kursreaktion in item["reaktion"] ein (roh und ohne Branchen-/Marktbewegung).
+
+    market ist der Vergleichswert der Aktie (z. B. ein Branchen-ETF). Wechselt der Vergleich,
+    werden die bereinigten Werte neu berechnet.
+    """
     if not quote:
         return
     ts = _ts(item["zeit"])
     r = dict(item.get("reaktion") or {})
+    if vergleich and market and r.get("vergleich") != vergleich:
+        r = {k: v for k, v in r.items() if not k.endswith("_b") and k != "markt_start"}
+        r["vergleich"] = vergleich
     if r.get("start") is None:
         r["start"] = prices.price_at(quote, ts, after=False)
     if r.get("markt_start") is None and market:
@@ -94,7 +101,22 @@ def _mid(e) -> float | None:
     return round((e[0] + e[1]) / 2, 2) if e else None
 
 
-def update_cases(cases: dict, news: list[dict]) -> dict:
+def near_earnings(ticker: str, datum: str, termine: dict | None, tage: int = 1) -> bool:
+    """Liegt der Tag höchstens `tage` Kalendertage vor oder 2 Tage nach Quartalszahlen der Aktie?"""
+    d = datetime.strptime(datum, "%Y-%m-%d")
+    for z in (termine or {}).get(ticker, []):
+        delta = (d - datetime.strptime(z, "%Y-%m-%d")).days
+        if -tage <= delta <= 2:
+            return True
+    return False
+
+
+def _counts(c: dict) -> bool:
+    """Fälle rund um Quartalszahlen zählen nur für die Art "Zahlen": sonst bewegen die Zahlen den Kurs, nicht die Meldung."""
+    return c.get("1d") is not None and (not c.get("zahlen_tag") or c["kategorie"] in ("Zahlen", "Prognose"))
+
+
+def update_cases(cases: dict, news: list[dict], termine: dict | None = None) -> dict:
     """Fasst Meldungen zu Fällen zusammen (Aktie, Tag, Art, Richtung) und speichert sie dauerhaft."""
     groups: dict[str, list[dict]] = {}
     for it in news:
@@ -119,6 +141,7 @@ def update_cases(cases: dict, news: list[dict]) -> dict:
             "ki": any(i.get("methode") == "ki" for i in items),
             "erwartung": round(sum(erw) / len(erw), 2) if erw else None,
             "erwartung_ki": round(sum(erw_ki) / len(erw_ki), 2) if erw_ki else None,
+            "zahlen_tag": near_earnings(ticker, datum, termine),
             **{h: avg(h + "_b") for h in ("15m", "1h", "1d", "3d")},
         }
     return cases
@@ -138,7 +161,7 @@ def _stats(cs: list[dict]) -> dict:
 
 
 def build_memory(cases: dict) -> dict:
-    done = [c for c in cases.values() if c.get("1d") is not None]
+    done = [c for c in cases.values() if _counts(c)]
     aktie: dict[str, list] = {}
     alle: dict[str, list] = {}
     for c in done:
@@ -158,10 +181,28 @@ def lookup(memory: dict, ticker: str, kat: str, sign: int) -> dict | None:
     return None
 
 
+def reliability(e: dict | None, sign: int) -> str:
+    """Wie belastbar ist die Erfahrung? "gut", "mittel" oder "unklar" (zu wenig Fälle oder Zufallsniveau)."""
+    if not e or e["n"] < 15:
+        return "unklar"
+    t = abs(e["mittel"]) / (e["streuung"] / math.sqrt(e["n"])) if e["streuung"] else 0.0
+    tr = e.get("treffer")
+    edge = abs(tr - 0.5) if (sign and tr is not None) else None
+    if edge is not None and edge < 0.08:
+        return "unklar"   # Richtung stimmt nicht öfter als beim Münzwurf
+    if t < 2 and (edge is None or edge < 0.12):
+        return "unklar"   # Durchschnitt nicht deutlich von Null verschieden
+    if e["n"] >= 30 and (t >= 3 or (edge is not None and edge >= 0.15)):
+        return "gut"
+    return "mittel"
+
+
 def apply_experience(item: dict, memory: dict) -> None:
     """Hängt die Erfahrung an eine neue Meldung und passt die erwartete Kursspanne an."""
     kat = kategorie(item.get("kategorie"))
-    e = lookup(memory, item["ticker"], kat, _sign(item.get("stimmung")))
+    sign = _sign(item.get("stimmung"))
+    e = lookup(memory, item["ticker"], kat, sign)
+    item["verlaesslich"] = reliability(e, sign)
     if not e:
         return
     item["erfahrung"] = {k: e[k] for k in ("n", "mittel", "streuung", "treffer", "mittel_3d", "ebene")}
@@ -179,7 +220,7 @@ def apply_experience(item: dict, memory: dict) -> None:
 
 def learning_curve(cases: dict) -> dict:
     """Für die App: Trefferquote je Woche, Fehler der Erwartung, Statistik je Art."""
-    done = sorted((c for c in cases.values() if c.get("1d") is not None), key=lambda c: c["datum"])
+    done = sorted((c for c in cases.values() if _counts(c)), key=lambda c: c["datum"])
     weeks: dict[str, list] = {}
     for c in done:
         y, w, _ = datetime.strptime(c["datum"], "%Y-%m-%d").isocalendar()
@@ -203,7 +244,9 @@ def learning_curve(cases: dict) -> dict:
     je_aktie = {}
     for c in done:
         je_aktie.setdefault(c["ticker"], []).append(c)
-    aktien = {t: _stats(v) for t, v in je_aktie.items()}
+    aktien = {t: {**_stats(v), "verlaesslich": reliability(_stats(v), 1)} for t, v in je_aktie.items()}
+    for row in tabelle:
+        row["verlaesslich"] = reliability(row, row["richtung"])
     return {"faelle": len(done), "offen": len(cases) - len(done), "kurve": kurve, "arten": tabelle, "aktien": aktien}
 
 
@@ -215,7 +258,7 @@ def hint_text(memory: dict, ticker: str, limit: int = 8) -> str:
     if not rows:
         return ""
     richt = {"1": "positiv", "-1": "negativ", "0": "neutral"}
-    lines = ["Bisherige Erfahrung mit dieser Aktie (Kursbewegung 1 Tag nach Meldungen, ohne Marktbewegung):"]
+    lines = ["Bisherige Erfahrung mit dieser Aktie (Kursbewegung 1 Tag nach Meldungen, ohne Branchenbewegung):"]
     for (_, kat, sign), v in rows[:limit]:
         t = f", Richtung stimmte {round(v['treffer'] * 100)} %" if v["treffer"] is not None else ""
         lines.append(f"- {kat}, {richt[sign]} eingeschätzt: Ø {v['mittel']:+.1f} % (Streuung {v['streuung']:.1f}){t}, {v['n']} Fälle")

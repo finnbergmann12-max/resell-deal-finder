@@ -17,7 +17,7 @@ import yaml
 import hashlib
 import re
 
-from . import analyze, lernen, matching, prices, shorts, sources
+from . import analyze, lernen, matching, prices, rules, shorts, sources, termine
 
 ROOT = Path(__file__).resolve().parent.parent
 CONFIG = ROOT / "aktien.yaml"
@@ -25,6 +25,7 @@ RELATIONS = Path(__file__).resolve().parent / "relations.yaml"
 STATE = ROOT / "data" / "aktien" / "seen.json"
 CASES = ROOT / "data" / "aktien" / "faelle.json"     # gelernte Fälle, dauerhaft (1 Jahr)
 COSTS = ROOT / "data" / "aktien" / "kosten.json"     # KI-Kosten je Tag
+RULES_Q = ROOT / "data" / "aktien" / "regeln.json"   # wie gut die Stichwort-Regeln an echten Kursen trafen
 OUT = ROOT / "docs" / "aktien" / "data"
 
 
@@ -94,9 +95,9 @@ def build_graph(watchlist, nodes, links) -> dict:
     return {"knoten": g_nodes, "kanten": g_edges}
 
 
-def add_reaction(item: dict, quote: dict | None, market: dict | None = None) -> None:
+def add_reaction(item: dict, quote: dict | None, market: dict | None = None, vergleich: str | None = None) -> None:
     """Misst, wie sich der Kurs nach der Meldung tatsächlich bewegt hat (siehe lernen.measure)."""
-    lernen.measure(item, quote, market, int(now().timestamp()))
+    lernen.measure(item, quote, market, int(now().timestamp()), vergleich)
 
 
 def title_key(ticker: str, title: str) -> str:
@@ -113,6 +114,9 @@ def push(item: dict, stock: dict) -> None:
     if item.get("depot"):
         title = "💼 " + title
     msg = f"{item['zusammenfassung']}\n\nMögliche Wirkung: {item['wirkung']}"
+    x = item.get("erfahrung")
+    if x and item.get("verlaesslich") in ("gut", "mittel"):
+        msg += f"\n\nErfahrung: ähnliche Meldungen bewegten den Kurs nach 1 Tag im Schnitt um {x['mittel']:+.1f} % ({x['n']} Fälle)."
     tags = ["chart_with_upwards_trend"] if item["stimmung"] > 0 else (["chart_with_downwards_trend"] if item["stimmung"] < 0 else ["newspaper"])
     url = app_url()
     notify.send(title=title, message=msg, click=item["link"] or url,
@@ -140,6 +144,7 @@ def run(offline: bool = False) -> None:
     old_news: list[dict] = load_json(OUT / "news.json", {}).get("meldungen", [])
     by_ticker = {s["ticker"]: s for s in watchlist}
     cases: dict = load_json(CASES, {})
+    guete: dict = load_json(RULES_Q, {})
     memory = lernen.build_memory(cases)
 
     today = now().strftime("%Y-%m-%d")
@@ -206,8 +211,8 @@ def run(offline: bool = False) -> None:
         # Nur frische Meldungen (letzte 2 Tage) gehen an die KI, ältere bekommen die kostenlose Regel-Schätzung
         recent = [a for a in fresh if parse_iso(a["zeit"]) >= fresh_cutoff]
         older = [a for a in fresh if parse_iso(a["zeit"]) < fresh_cutoff]
-        verdicts = analyze.assess(stock, recent, stock_links, nodes, model, erfahrung=lernen.hint_text(memory, t))
-        verdicts.update(analyze.assess(stock, older, stock_links, nodes, model, ki=False))
+        verdicts = analyze.assess(stock, recent, stock_links, nodes, model, erfahrung=lernen.hint_text(memory, t), guete=guete)
+        verdicts.update(analyze.assess(stock, older, stock_links, nodes, model, ki=False, guete=guete))
         for a in fresh:
             key = f"{a['id']}:{t}"
             seen[key] = iso(now())
@@ -233,10 +238,13 @@ def run(offline: bool = False) -> None:
         for it in sorted(new_items, key=lambda i: (i["ticker"].upper() not in fokus, -i["wichtigkeit"])):
             # dieselbe Nachricht kommt oft aus mehreren Quellen: pro Aktie und Thema nur ein Push
             topic = (it["ticker"], it["kategorie"].lower(), it["stimmung"])
-            if len(pushed) >= 5 or topic in pushed:
+            if len(pushed) >= 3 or topic in pushed:
                 continue
             need = push_min_fokus if it["ticker"].upper() in fokus else push_min
-            if it["wichtigkeit"] >= need and parse_iso(it["zeit"]) >= fresh_cutoff:
+            # Nur melden, wenn die Meldung sehr wichtig ist oder ähnliche Meldungen den Kurs nachweislich bewegt haben
+            e = it.get("erwartung") or [0, 0]
+            proven = it.get("verlaesslich") in ("gut", "mittel") and abs((e[0] + e[1]) / 2) >= 1.5
+            if (it["wichtigkeit"] >= 5 or (it["wichtigkeit"] >= need and proven)) and parse_iso(it["zeit"]) >= fresh_cutoff:
                 push({**it, "depot": it["ticker"].upper() in fokus}, by_ticker[it["ticker"]])
                 pushed.add(topic)
 
@@ -258,13 +266,50 @@ def run(offline: bool = False) -> None:
             fresh_short = shorts.short_interest(s["ticker"])
             if fresh_short:
                 short = {**fresh_short, "geholt": iso(now())}
-        aktien.append({"ticker": s["ticker"], "name": s["name"], "kurs": q, "leerverkauf": short})
+        term = (old_by.get(s["ticker"]) or {}).get("termine") or {}
+        if not offline and term.get("geholt", "") < iso(now() - timedelta(hours=20)):
+            term = {**termine.update(term, termine.next_earnings(s["ticker"]), today), "geholt": iso(now())}
+        else:
+            term = {**termine.update(term, None, today), "geholt": term.get("geholt", "")}
+        v = s.get("vergleich") or market_ticker
+        aktien.append({"ticker": s["ticker"], "name": s["name"], "kurs": q, "leerverkauf": short, "termine": term,
+                       "vergleich": ",".join(v) if isinstance(v, list) else str(v)})
+
+    # Erinnerung einen Tag vor Quartalszahlen (einmal je Termin)
+    tomorrow = (now() + timedelta(days=1)).strftime("%Y-%m-%d")
+    for a in aktien:
+        term = a["termine"]
+        if term.get("zahlen") in (today, tomorrow) and term.get("erinnert") != term["zahlen"] and not first_run and not offline:
+            from finder import notify
+            wann = "heute" if term["zahlen"] == today else "morgen"
+            depot = "💼 " if a["ticker"].upper() in fokus else ""
+            notify.send(title=f"📅 {depot}{a['name']}: Quartalszahlen {wann}",
+                        message="Rund um Quartalszahlen schwankt der Kurs oft stark. Das Radar wertet Meldungen dieser Tage beim Lernen gesondert.",
+                        click=app_url(), priority=3, tags=["calendar"])
+            term["erinnert"] = term["zahlen"]
+    earn = {a["ticker"]: termine.all_dates(a["termine"]) for a in aktien}
 
     # 6) tatsächliche Kursreaktion je Meldung (15 Min, 1 Std, 1 Tag, 3 Tage; roh und ohne Marktbewegung)
     quotes = {a["ticker"]: a["kurs"] for a in aktien if a["kurs"] and a["kurs"].get("intraday") is not None}
-    market = None if offline else prices.quote(market_ticker)
+    # Vergleich je Aktie: Branchen-ETF (z. B. QTUM für Quanten-Aktien), sonst der Marktindex
+    # Korb-Mitglieder, die selbst in der Watchlist sind, nicht doppelt laden
+    have = {a["ticker"]: a["kurs"] for a in aktien if a["kurs"] and a["kurs"].get("intraday") is not None}
+    single: dict[str, dict | None] = {}
+    def get(sym: str):
+        if sym not in single:
+            single[sym] = have.get(sym) or (None if offline else prices.quote(sym))
+        return single[sym]
+    bench = {}
+    for name in {a["vergleich"] for a in aktien} | {market_ticker}:
+        parts = [p.strip() for p in name.split(",") if p.strip()]
+        bench[name] = get(parts[0]) if len(parts) == 1 else prices.basket([get(p) for p in parts])
+    vergleich_of = {a["ticker"]: (a["vergleich"] if bench.get(a["vergleich"]) else market_ticker) for a in aktien}
     for it in news:
-        add_reaction(it, quotes.get(it["ticker"]), market)
+        v = vergleich_of.get(it["ticker"], market_ticker)
+        add_reaction(it, quotes.get(it["ticker"]), bench.get(v), v)
+        it["zahlen_tag"] = lernen.near_earnings(it["ticker"], it["zeit"][:10], earn) or None
+        if not it["zahlen_tag"]:
+            it.pop("zahlen_tag")
     for a in aktien:  # Intraday- und Rechenkurse nur zum Rechnen, nicht für die App speichern
         if a["kurs"]:
             intra = a["kurs"].get("intraday") or []
@@ -276,10 +321,14 @@ def run(offline: bool = False) -> None:
                                       if datetime.fromtimestamp(t, timezone.utc).date() == last_day]
 
     # 7) lernen: Fälle aktualisieren (1 Jahr behalten), Lernkurve für die App
-    cases = lernen.update_cases(cases, news)
+    cases = lernen.update_cases(cases, news, earn)
     year_ago = (now() - timedelta(days=365)).strftime("%Y-%m-%d")
     cases = {k: v for k, v in cases.items() if v["datum"] >= year_ago and v["ticker"] in by_ticker}
     lern = lernen.learning_curve(cases)
+    # Stichwort-Regeln an echten Kursreaktionen prüfen (für die Regel-Schätzung ohne KI)
+    guete = rules.evaluate(news)
+    lern["regeln"] = sorted(guete.values(), key=lambda g: -g["n"])
+    lern["vergleich"] = vergleich_of
 
     # KI-Kosten des Tages speichern (30 Tage)
     costs[today] = {"usd": round(analyze.BUDGET["heute"], 4), "aufrufe": analyze.BUDGET["aufrufe"]}
@@ -307,6 +356,7 @@ def run(offline: bool = False) -> None:
     save_json(STATE, seen)
     save_json(CASES, cases)
     save_json(COSTS, costs)
+    save_json(RULES_Q, guete)
     save_json(OUT / "lernen.json", {"stand": radar["stand"], **lern})
     print(f"Lernen: {lern['faelle']} ausgewertete Fälle, KI-Kosten heute {costs[today]['usd']:.3f} $ ({costs[today]['aufrufe']} Anfragen)")
     print(f"Fertig: {len(new_items)} neue Meldungen, {len(news)} insgesamt")
