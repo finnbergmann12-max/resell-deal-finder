@@ -1,7 +1,7 @@
 {
- "stand": "2026-12-22T17:04:54Z",
- "faelle": 615,
- "offen": 57,
+ "stand": "2026-12-22T17:20:07Z",
+ "faelle": 619,
+ "offen": 53,
  "kurve": [
   {
    "woche": "2026-W50",
@@ -19,13 +19,23 @@
   },
   {
    "woche": "2026-W52",
-   "faelle": 40,
-   "treffer": 0.41,
-   "fehler": 2.57,
+   "faelle": 44,
+   "treffer": 0.45,
+   "fehler": 2.29,
    "fehler_ki": null
   }
  ],
  "arten": [
+  {
+   "kategorie": "Analysten",
+   "richtung": 1,
+   "n": 34,
+   "mittel": 0.06,
+   "streuung": 3.17,
+   "treffer": 0.59,
+   "mittel_3d": 0.19,
+   "verlaesslich": "unklar"
+  },
   {
    "kategorie": "Analysten",
    "richtung": 0,
@@ -34,16 +44,6 @@
    "streuung": 3.07,
    "treffer": null,
    "mittel_3d": 0.94,
-   "verlaesslich": "unklar"
-  },
-  {
-   "kategorie": "Analysten",
-   "richtung": 1,
-   "n": 31,
-   "mittel": 0.07,
-   "streuung": 3.32,
-   "treffer": 0.58,
-   "mittel_3d": 0.19,
    "verlaesslich": "unklar"
   },
   {
@@ -61,7 +61,7 @@
    "richtung": 0,
    "n": 28,
    "mittel": 0.46,
-   "streuung": 2.95,
+   "streuung": 2.94,
    "treffer": null,
    "mittel_3d": 0.98,
    "verlaesslich": "unklar"
@@ -111,7 +111,7 @@
    "richtung": -1,
    "n": 24,
    "mittel": 0.67,
-   "streuung": 2.66,
+   "streuung": 2.65,
    "treffer": 0.29,
    "mittel_3d": 0.33,
    "verlaesslich": "mittel"
@@ -143,7 +143,7 @@
    "mittel": -0.83,
    "streuung": 3.55,
    "treffer": 0.53,
-   "mittel_3d": -0.3,
+   "mittel_3d": -0.14,
    "verlaesslich": "unklar"
   },
   {
@@ -190,8 +190,8 @@
    "kategorie": "Lieferkette",
    "richtung": -1,
    "n": 18,
-   "mittel": 0.16,
-   "streuung": 2.83,
+   "mittel": 0.15,
+   "streuung": 2.84,
    "treffer": 0.33,
    "mittel_3d": -0.32,
    "verlaesslich": "mittel"
@@ -220,8 +220,8 @@
    "kategorie": "Politik",
    "richtung": -1,
    "n": 13,
-   "mittel": 1.36,
-   "streuung": 1.82,
+   "mittel": 1.33,
+   "streuung": 1.81,
    "treffer": 0.15,
    "mittel_3d": 1.47,
    "verlaesslich": "unklar"
@@ -357,6 +357,16 @@
    "verlaesslich": "unklar"
   },
   {
+   "kategorie": "Kurs",
+   "richtung": -1,
+   "n": 8,
+   "mittel": 0.63,
+   "streuung": 2.88,
+   "treffer": 0.25,
+   "mittel_3d": null,
+   "verlaesslich": "unklar"
+  },
+  {
    "kategorie": "Auftrag",
    "richtung": 0,
    "n": 7,
@@ -364,16 +374,6 @@
    "streuung": 3.43,
    "treffer": null,
    "mittel_3d": -1.3,
-   "verlaesslich": "unklar"
-  },
-  {
-   "kategorie": "Kurs",
-   "richtung": -1,
-   "n": 7,
-   "mittel": 1.2,
-   "streuung": 2.58,
-   "treffer": 0.14,
-   "mittel_3d": null,
    "verlaesslich": "unklar"
   },
   {
@@ -467,10 +467,10 @@
    "verlaesslich": "unklar"
   },
   "RGTI": {
-   "n": 63,
-   "mittel": 0.21,
-   "streuung": 2.49,
-   "treffer": 0.49,
+   "n": 64,
+   "mittel": 0.2,
+   "streuung": 2.48,
+   "treffer": 0.47,
    "mittel_3d": 2.61,
    "verlaesslich": "unklar"
   },
@@ -483,33 +483,33 @@
    "verlaesslich": "unklar"
   },
   "IONQ": {
-   "n": 69,
-   "mittel": -0.54,
-   "streuung": 2.21,
-   "treffer": 0.39,
+   "n": 70,
+   "mittel": -0.52,
+   "streuung": 2.2,
+   "treffer": 0.41,
    "mittel_3d": -0.76,
-   "verlaesslich": "mittel"
+   "verlaesslich": "unklar"
   },
   "QBTS": {
-   "n": 82,
-   "mittel": 0.59,
-   "streuung": 3.1,
-   "treffer": 0.6,
-   "mittel_3d": 0.13,
+   "n": 83,
+   "mittel": 0.58,
+   "streuung": 3.08,
+   "treffer": 0.61,
+   "mittel_3d": 0.17,
    "verlaesslich": "unklar"
   },
   "NBIS": {
-   "n": 118,
-   "mittel": -1.72,
-   "streuung": 3.21,
-   "treffer": 0.46,
+   "n": 119,
+   "mittel": -1.73,
+   "streuung": 3.2,
+   "treffer": 0.47,
    "mittel_3d": -4.71,
    "verlaesslich": "unklar"
   },
   "NVDA": {
    "n": 146,
    "mittel": 2.6,
-   "streuung": 1.01,
+   "streuung": 1.02,
    "treffer": 0.46,
    "mittel_3d": 4.35,
    "verlaesslich": "unklar"
@@ -523,16 +523,16 @@
    "treffer": 0.62
   },
   {
+   "regel": "Analysten: upgrade",
+   "richtung": 1,
+   "n": 27,
+   "treffer": 0.59
+  },
+  {
    "regel": "Recht: klage",
    "richtung": -1,
    "n": 25,
    "treffer": 0.28
-  },
-  {
-   "regel": "Analysten: upgrade",
-   "richtung": 1,
-   "n": 24,
-   "treffer": 0.58
   },
   {
    "regel": "Produkt: launch",
@@ -543,8 +543,8 @@
   {
    "regel": "Kurs: stürzt",
    "richtung": -1,
-   "n": 20,
-   "treffer": 0.35
+   "n": 21,
+   "treffer": 0.38
   },
   {
    "regel": "Lieferkette: streik",
