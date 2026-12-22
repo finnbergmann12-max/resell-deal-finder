@@ -1,7 +1,7 @@
 {
- "stand": "2026-12-22T16:34:47Z",
- "faelle": 613,
- "offen": 58,
+ "stand": "2026-12-22T16:49:51Z",
+ "faelle": 615,
+ "offen": 57,
  "kurve": [
   {
    "woche": "2026-W50",
@@ -19,9 +19,9 @@
   },
   {
    "woche": "2026-W52",
-   "faelle": 38,
-   "treffer": 0.39,
-   "fehler": 2.72,
+   "faelle": 40,
+   "treffer": 0.41,
+   "fehler": 2.58,
    "fehler_ki": null
   }
  ],
@@ -133,7 +133,7 @@
    "mittel": -0.12,
    "streuung": 3.14,
    "treffer": 0.42,
-   "mittel_3d": -0.15,
+   "mittel_3d": -0.14,
    "verlaesslich": "unklar"
   },
   {
@@ -144,6 +144,16 @@
    "streuung": 3.55,
    "treffer": 0.53,
    "mittel_3d": -0.3,
+   "verlaesslich": "unklar"
+  },
+  {
+   "kategorie": "Recht",
+   "richtung": 0,
+   "n": 19,
+   "mittel": -0.93,
+   "streuung": 3.16,
+   "treffer": null,
+   "mittel_3d": 0.52,
    "verlaesslich": "unklar"
   },
   {
@@ -167,16 +177,6 @@
    "verlaesslich": "unklar"
   },
   {
-   "kategorie": "Recht",
-   "richtung": 0,
-   "n": 18,
-   "mittel": -0.97,
-   "streuung": 3.25,
-   "treffer": null,
-   "mittel_3d": 0.52,
-   "verlaesslich": "unklar"
-  },
-  {
    "kategorie": "Konkurrenz",
    "richtung": 1,
    "n": 18,
@@ -187,6 +187,16 @@
    "verlaesslich": "unklar"
   },
   {
+   "kategorie": "Lieferkette",
+   "richtung": -1,
+   "n": 18,
+   "mittel": 0.16,
+   "streuung": 2.83,
+   "treffer": 0.33,
+   "mittel_3d": -0.32,
+   "verlaesslich": "mittel"
+  },
+  {
    "kategorie": "Zahlen",
    "richtung": 0,
    "n": 17,
@@ -195,16 +205,6 @@
    "treffer": null,
    "mittel_3d": 1.56,
    "verlaesslich": "unklar"
-  },
-  {
-   "kategorie": "Lieferkette",
-   "richtung": -1,
-   "n": 17,
-   "mittel": 0.35,
-   "streuung": 2.81,
-   "treffer": 0.29,
-   "mittel_3d": -0.32,
-   "verlaesslich": "mittel"
   },
   {
    "kategorie": "Kapital",
@@ -240,8 +240,8 @@
    "kategorie": "Kurs",
    "richtung": 1,
    "n": 13,
-   "mittel": 0.41,
-   "streuung": 3.29,
+   "mittel": 0.39,
+   "streuung": 3.26,
    "treffer": 0.69,
    "mittel_3d": -0.26,
    "verlaesslich": "unklar"
@@ -273,7 +273,7 @@
    "mittel": -0.61,
    "streuung": 3.96,
    "treffer": 0.6,
-   "mittel_3d": 0.85,
+   "mittel_3d": 0.84,
    "verlaesslich": "unklar"
   },
   {
@@ -423,7 +423,7 @@
    "mittel": 1.55,
    "streuung": 1.68,
    "treffer": 1.0,
-   "mittel_3d": 3.59,
+   "mittel_3d": 3.52,
    "verlaesslich": "unklar"
   },
   {
@@ -499,19 +499,19 @@
    "verlaesslich": "unklar"
   },
   "NBIS": {
-   "n": 117,
-   "mittel": -1.71,
-   "streuung": 3.22,
-   "treffer": 0.45,
+   "n": 118,
+   "mittel": -1.72,
+   "streuung": 3.21,
+   "treffer": 0.46,
    "mittel_3d": -4.71,
    "verlaesslich": "unklar"
   },
   "NVDA": {
-   "n": 145,
-   "mittel": 2.63,
-   "streuung": 0.98,
+   "n": 146,
+   "mittel": 2.61,
+   "streuung": 1.0,
    "treffer": 0.46,
-   "mittel_3d": 4.35,
+   "mittel_3d": 4.36,
    "verlaesslich": "unklar"
   }
  },
@@ -549,8 +549,8 @@
   {
    "regel": "Lieferkette: streik",
    "richtung": -1,
-   "n": 11,
-   "treffer": 0.45
+   "n": 12,
+   "treffer": 0.5
   },
   {
    "regel": "Übernahme: übernahme",
