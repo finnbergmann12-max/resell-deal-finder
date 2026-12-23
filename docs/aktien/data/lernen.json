@@ -1,7 +1,7 @@
 {
- "stand": "2026-12-23T18:09:33Z",
- "faelle": 676,
- "offen": 50,
+ "stand": "2026-12-23T18:24:52Z",
+ "faelle": 677,
+ "offen": 49,
  "kurve": [
   {
    "woche": "2026-W50",
@@ -19,7 +19,7 @@
   },
   {
    "woche": "2026-W52",
-   "faelle": 101,
+   "faelle": 102,
    "treffer": 0.49,
    "fehler": 2.08,
    "fehler_ki": null
@@ -41,9 +41,9 @@
    "richtung": 0,
    "n": 36,
    "mittel": 0.92,
-   "streuung": 3.46,
+   "streuung": 3.47,
    "treffer": null,
-   "mittel_3d": 1.72,
+   "mittel_3d": 1.76,
    "verlaesslich": "unklar"
   },
   {
@@ -163,7 +163,7 @@
    "mittel": 0.63,
    "streuung": 2.96,
    "treffer": 0.67,
-   "mittel_3d": 0.33,
+   "mittel_3d": 0.32,
    "verlaesslich": "mittel"
   },
   {
@@ -219,11 +219,11 @@
   {
    "kategorie": "Politik",
    "richtung": -1,
-   "n": 16,
-   "mittel": 1.75,
-   "streuung": 2.37,
+   "n": 17,
+   "mittel": 1.68,
+   "streuung": 2.31,
    "treffer": 0.12,
-   "mittel_3d": 1.49,
+   "mittel_3d": 1.56,
    "verlaesslich": "mittel"
   },
   {
@@ -243,7 +243,7 @@
    "mittel": 0.25,
    "streuung": 3.36,
    "treffer": 0.54,
-   "mittel_3d": -0.26,
+   "mittel_3d": 0.1,
    "verlaesslich": "unklar"
   },
   {
@@ -450,8 +450,8 @@
    "kategorie": "Kurs",
    "richtung": 0,
    "n": 3,
-   "mittel": -0.59,
-   "streuung": 1.17,
+   "mittel": -0.71,
+   "streuung": 1.34,
    "treffer": null,
    "mittel_3d": null,
    "verlaesslich": "unklar"
@@ -473,7 +473,7 @@
    "mittel": 3.14,
    "streuung": 4.18,
    "treffer": 0.5,
-   "mittel_3d": 6.52,
+   "mittel_3d": 6.55,
    "verlaesslich": "unklar"
   },
   "RGTI": {
@@ -487,16 +487,16 @@
   "AAPL": {
    "n": 121,
    "mittel": -1.16,
-   "streuung": 3.37,
+   "streuung": 3.36,
    "treffer": 0.48,
    "mittel_3d": -0.63,
    "verlaesslich": "unklar"
   },
   "IONQ": {
-   "n": 75,
-   "mittel": -0.48,
-   "streuung": 2.13,
-   "treffer": 0.42,
+   "n": 76,
+   "mittel": -0.46,
+   "streuung": 2.12,
+   "treffer": 0.41,
    "mittel_3d": -0.7,
    "verlaesslich": "unklar"
   },
@@ -510,7 +510,7 @@
   },
   "NBIS": {
    "n": 131,
-   "mittel": -1.71,
+   "mittel": -1.72,
    "streuung": 3.02,
    "treffer": 0.46,
    "mittel_3d": -4.9,
@@ -547,8 +547,8 @@
   {
    "regel": "Kurs: stürzt",
    "richtung": -1,
-   "n": 25,
-   "treffer": 0.4
+   "n": 26,
+   "treffer": 0.38
   },
   {
    "regel": "Produkt: launch",
