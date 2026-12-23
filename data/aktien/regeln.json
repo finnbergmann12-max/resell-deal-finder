@@ -1,69 +1,69 @@
 {
- "20": {
-  "regel": "Kurs: steigt",
-  "richtung": 1,
-  "n": 35,
-  "treffer": 0.6
+ "13": {
+  "regel": "Lieferkette: streik",
+  "richtung": -1,
+  "n": 14,
+  "treffer": 0.5
  },
  "8": {
   "regel": "Analysten: downgrade",
   "richtung": -1,
-  "n": 9,
-  "treffer": 0.56
+  "n": 11,
+  "treffer": 0.55
  },
- "19": {
-  "regel": "Kurs: stürzt",
+ "20": {
+  "regel": "Kurs: steigt",
+  "richtung": 1,
+  "n": 42,
+  "treffer": 0.62
+ },
+ "9": {
+  "regel": "Recht: klage",
   "richtung": -1,
-  "n": 21,
-  "treffer": 0.38
+  "n": 27,
+  "treffer": 0.3
  },
  "18": {
   "regel": "Produkt: launch",
   "richtung": 1,
-  "n": 22,
-  "treffer": 0.59
+  "n": 25,
+  "treffer": 0.6
+ },
+ "19": {
+  "regel": "Kurs: stürzt",
+  "richtung": -1,
+  "n": 23,
+  "treffer": 0.39
+ },
+ "7": {
+  "regel": "Analysten: upgrade",
+  "richtung": 1,
+  "n": 30,
+  "treffer": 0.6
+ },
+ "11": {
+  "regel": "Politik: export ban",
+  "richtung": -1,
+  "n": 8,
+  "treffer": 0.25
+ },
+ "12": {
+  "regel": "Politik: zoll",
+  "richtung": -1,
+  "n": 3,
+  "treffer": 0.33
+ },
+ "6": {
+  "regel": "Übernahme: übernahme",
+  "richtung": 1,
+  "n": 15,
+  "treffer": 0.6
  },
  "15": {
   "regel": "Kapital: aktienrückkauf",
   "richtung": 1,
   "n": 5,
   "treffer": 1.0
- },
- "9": {
-  "regel": "Recht: klage",
-  "richtung": -1,
-  "n": 25,
-  "treffer": 0.28
- },
- "7": {
-  "regel": "Analysten: upgrade",
-  "richtung": 1,
-  "n": 27,
-  "treffer": 0.59
- },
- "13": {
-  "regel": "Lieferkette: streik",
-  "richtung": -1,
-  "n": 12,
-  "treffer": 0.5
- },
- "11": {
-  "regel": "Politik: export ban",
-  "richtung": -1,
-  "n": 7,
-  "treffer": 0.29
- },
- "12": {
-  "regel": "Politik: zoll",
-  "richtung": -1,
-  "n": 2,
-  "treffer": 0.5
- },
- "6": {
-  "regel": "Übernahme: übernahme",
-  "richtung": 1,
-  "n": 11,
-  "treffer": 0.55
  },
  "17": {
   "regel": "Management: rücktritt",
