@@ -1,7 +1,7 @@
 {
- "stand": "2026-12-23T16:24:26Z",
- "faelle": 673,
- "offen": 48,
+ "stand": "2026-12-23T16:39:26Z",
+ "faelle": 674,
+ "offen": 47,
  "kurve": [
   {
    "woche": "2026-W50",
@@ -19,8 +19,8 @@
   },
   {
    "woche": "2026-W52",
-   "faelle": 98,
-   "treffer": 0.52,
+   "faelle": 99,
+   "treffer": 0.51,
    "fehler": 2.07,
    "fehler_ki": null
   }
@@ -219,10 +219,10 @@
   {
    "kategorie": "Politik",
    "richtung": -1,
-   "n": 15,
-   "mittel": 1.33,
-   "streuung": 1.73,
-   "treffer": 0.13,
+   "n": 16,
+   "mittel": 1.75,
+   "streuung": 2.37,
+   "treffer": 0.12,
    "mittel_3d": 1.49,
    "verlaesslich": "mittel"
   },
@@ -469,10 +469,10 @@
  ],
  "aktien": {
   "MP": {
-   "n": 28,
-   "mittel": 2.9,
-   "streuung": 4.1,
-   "treffer": 0.55,
+   "n": 29,
+   "mittel": 3.08,
+   "streuung": 4.13,
+   "treffer": 0.5,
    "mittel_3d": 6.52,
    "verlaesslich": "unklar"
   },
@@ -577,8 +577,8 @@
   {
    "regel": "Politik: export ban",
    "richtung": -1,
-   "n": 8,
-   "treffer": 0.25
+   "n": 9,
+   "treffer": 0.22
   },
   {
    "regel": "Kapital: aktienrückkauf",
