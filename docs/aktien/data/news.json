@@ -1,6 +1,80 @@
 {
- "stand": "2026-12-23T01:36:30Z",
+ "stand": "2026-12-23T01:47:50Z",
  "meldungen": [
+  {
+   "key": "df06bc16d3697c:MP",
+   "ticker": "MP",
+   "titel": "MP Materials Aktie: Kurssprung vor neuen Pentagon-Regeln",
+   "titel_original": "MP Materials Aktie: Kurssprung vor neuen Pentagon-Regeln",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMWZxc0k2NlhHN1U2Y19YWW8teXU0NmYwcExpd0VOSjJhalMtRFVQdm9wQkYzTHhFaG5CZFVsRjR1S2c3YloxVDVKek9Ec3JROUpFWmNsa2VBZU9QNmRIM09rQVd4YWpGVHRIZTVyM1ZpY3k5QnZjWDNLa0ZsSkdVd1J2UVFLQUdidHZvaHA0cmEzenVWQVI3cGMwUGR0a1pUZzN4OThIS0J6NE0?oc=5",
+   "quelle": "Börse Express",
+   "zeit": "2026-12-23T01:36:08Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "pentagon"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "MP Materials Aktie: Kurssprung vor neuen Pentagon-Regeln",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-23T01:47:45Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 29,
+    "mittel": 0.78,
+    "streuung": 3.31,
+    "treffer": null,
+    "mittel_3d": 0.94,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.2,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "REMX",
+    "start": 40.83,
+    "markt_start": 46.59,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "534b12b18a5fe2:NVDA",
+   "ticker": "NVDA",
+   "titel": "Samsung Electronics and SK Hynix rebound in early trading despite slump in U.S. semiconductor stocks",
+   "titel_original": "Samsung Electronics and SK Hynix rebound in early trading despite slump in U.S. semiconductor stocks",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB5RUY5N25fbC1WSkhRejBUMFZXYVdsa3FUdjMzVjVqdnJuaVY1cDN6aHhLMHE4T1Bxbm52ak5qd2J5ZXR3a1dlSHJKWHg1cDBYc01sZTN4cUZCa0FrUWhXVWJR?oc=5",
+   "quelle": "재경일보",
+   "zeit": "2026-12-23T01:35:05Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "samsung",
+    "sk-hynix"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Kurs",
+   "zusammenfassung": "Samsung Electronics and SK Hynix rebound in early trading despite slump in U.S. semiconductor stocks",
+   "wirkung": "Bericht über eine Kursbewegung, eher Folge als Ursache.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-23T01:47:45Z",
+   "verlaesslich": "unklar",
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 134.93,
+    "markt_start": 443.85,
+    "seit": 0.0
+   }
+  },
   {
    "key": "6abf3d3183e266:NBIS",
    "ticker": "NBIS",
@@ -45,6 +119,47 @@
    }
   },
   {
+   "key": "f7415264f40c73:AAPL",
+   "ticker": "AAPL",
+   "titel": "From SpaceX To Apple: Jim Cramer Names 5 Stocks Worth Gifting Your Kids This Christmas",
+   "titel_original": "From SpaceX To Apple: Jim Cramer Names 5 Stocks Worth Gifting Your Kids This Christmas",
+   "link": "https://stocktwits.com/news-articles/markets/equity/jim-cramer-5-stocks-to-gift-kids-spacex-ant-aapl-lly-amzn/cNdKdoARaIK?.tsrc=rss",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-23T01:27:22Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "From SpaceX To Apple: Jim Cramer Names 5 Stocks Worth Gifting Your Kids This Christmas",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-23T01:47:45Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 29,
+    "mittel": 0.78,
+    "streuung": 3.31,
+    "treffer": null,
+    "mittel_3d": 0.94,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.2,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "XLK",
+    "start": 341.54,
+    "markt_start": 164.74,
+    "seit": 0.0
+   }
+  },
+  {
    "key": "705465f5a7d075:NVDA",
    "ticker": "NVDA",
    "titel": "SK Hynix Drops $45B US NAND Fab Plan Amid Market and Trade Uncertainty",
@@ -84,6 +199,178 @@
     "vergleich": "SMH",
     "start": 134.93,
     "markt_start": 443.85,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "5aa91549103e67:NVDA",
+   "ticker": "NVDA",
+   "titel": "Microsoft Teams Chat Files Folder Rename in Development for February 2027",
+   "titel_original": "Microsoft Teams Chat Files Folder Rename in Development for February 2027",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONlZpRTBxQVBhamY4aXcwU0tMdFUwemlZSTVpemVtbDVkOWFhMW1mdk1JYzRUX3RmcFdRSkNQWEhYdzRvLW43X3BCYXBIRXNZS29GOTBvVzU5TUlaOXlWSTUyZDQxVUFFd1pXdVhWSjlXQ05FRHM0NXp1aEhpLU9aejUybnRKTklacU5PV0JURGlTVzRuRDlSMHpKdW9na1FmNnpOOVVobUlpRGhXUXZCNA?oc=5",
+   "quelle": "Windows Forum",
+   "zeit": "2026-12-23T01:25:44Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Microsoft Teams Chat Files Folder Rename in Development for February 2027",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-23T01:47:45Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 29,
+    "mittel": 0.78,
+    "streuung": 3.31,
+    "treffer": null,
+    "mittel_3d": 0.94,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.2,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 134.93,
+    "markt_start": 443.85,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "5aa91549103e67:NBIS",
+   "ticker": "NBIS",
+   "titel": "Microsoft Teams Chat Files Folder Rename in Development for February 2027",
+   "titel_original": "Microsoft Teams Chat Files Folder Rename in Development for February 2027",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONlZpRTBxQVBhamY4aXcwU0tMdFUwemlZSTVpemVtbDVkOWFhMW1mdk1JYzRUX3RmcFdRSkNQWEhYdzRvLW43X3BCYXBIRXNZS29GOTBvVzU5TUlaOXlWSTUyZDQxVUFFd1pXdVhWSjlXQ05FRHM0NXp1aEhpLU9aejUybnRKTklacU5PV0JURGlTVzRuRDlSMHpKdW9na1FmNnpOOVVobUlpRGhXUXZCNA?oc=5",
+   "quelle": "Windows Forum",
+   "zeit": "2026-12-23T01:25:44Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Microsoft Teams Chat Files Folder Rename in Development for February 2027",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-23T01:47:45Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 29,
+    "mittel": 0.78,
+    "streuung": 3.31,
+    "treffer": null,
+    "mittel_3d": 0.94,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.2,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "CRWV,SMH",
+    "start": 93.03,
+    "markt_start": 152.31559178232544,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "fe2a729dac9488:NVDA",
+   "ticker": "NVDA",
+   "titel": "Microsoft Purview Plans DLP for Seven Cloud Apps in US Government by March 2027",
+   "titel_original": "Microsoft Purview Plans DLP for Seven Cloud Apps in US Government by March 2027",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTlplcEdhZHdZU1Z5UGQydmxpcEtpNUtfRUZiV1hIM3ZqUlNrbTUwTWhPcGczb3JRUThjZGNQVl9RN0JhYklLeC1xbEtMRTFrY292Vnl4dHQ4RlVBZE5Hclp1dHVzT1NPWjFBSWRmVUxUZUtVem1kTHh1Vmxsa3NXcHNUbE5UNXk2cVE3RmkyQXpsNlJ2M0NOYVczMFo2SDVFXzZvM3hJSExNTGVxV3pMWXpoWWJSdzFU?oc=5",
+   "quelle": "Windows Forum",
+   "zeit": "2026-12-23T01:23:09Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Microsoft Purview Plans DLP for Seven Cloud Apps in US Government by March 2027",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-23T01:47:45Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 29,
+    "mittel": 0.78,
+    "streuung": 3.31,
+    "treffer": null,
+    "mittel_3d": 0.94,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.2,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 134.93,
+    "markt_start": 443.85,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "fe2a729dac9488:NBIS",
+   "ticker": "NBIS",
+   "titel": "Microsoft Purview Plans DLP for Seven Cloud Apps in US Government by March 2027",
+   "titel_original": "Microsoft Purview Plans DLP for Seven Cloud Apps in US Government by March 2027",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOTlplcEdhZHdZU1Z5UGQydmxpcEtpNUtfRUZiV1hIM3ZqUlNrbTUwTWhPcGczb3JRUThjZGNQVl9RN0JhYklLeC1xbEtMRTFrY292Vnl4dHQ4RlVBZE5Hclp1dHVzT1NPWjFBSWRmVUxUZUtVem1kTHh1Vmxsa3NXcHNUbE5UNXk2cVE3RmkyQXpsNlJ2M0NOYVczMFo2SDVFXzZvM3hJSExNTGVxV3pMWXpoWWJSdzFU?oc=5",
+   "quelle": "Windows Forum",
+   "zeit": "2026-12-23T01:23:09Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Microsoft Purview Plans DLP for Seven Cloud Apps in US Government by March 2027",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-23T01:47:45Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 29,
+    "mittel": 0.78,
+    "streuung": 3.31,
+    "treffer": null,
+    "mittel_3d": 0.94,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.2,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "CRWV,SMH",
+    "start": 93.03,
+    "markt_start": 152.31559178232544,
     "seit": 0.0
    }
   },
@@ -152,6 +439,178 @@
    "sicherheit": 0.15,
    "methode": "regel",
    "gefunden": "2026-12-23T01:36:27Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 29,
+    "mittel": 0.78,
+    "streuung": 3.31,
+    "treffer": null,
+    "mittel_3d": 0.94,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.2,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "CRWV,SMH",
+    "start": 93.03,
+    "markt_start": 152.31559178232544,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "b24bcbf2a8a454:NVDA",
+   "ticker": "NVDA",
+   "titel": "Microsoft Edge Plans Password and Browsing Data Warnings for Managed PCs",
+   "titel_original": "Microsoft Edge Plans Password and Browsing Data Warnings for Managed PCs",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNzlQckxnNUgyUTAyQlhRMFFnQ3VIbERoT19RUklnY3JmNlYtZXBiTWpubUlBUzF5Nk40TWlBRkNVTVJfdWhNb2s4djFMbjVkNWltNkg2anNMNXlrY29YYVo1amNJUWRlbEVCNmZKVTVveVh6eExwQmVjVDhnRi1RaTlNdGNKbDhoMTExWjMtWW1wcExfVURvMFdtTzItVHN6dDg1Zi1lZTc2RnZxOFNyVmplRElEckhESkdrV2IyOA?oc=5",
+   "quelle": "Windows Forum",
+   "zeit": "2026-12-23T01:20:27Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Microsoft Edge Plans Password and Browsing Data Warnings for Managed PCs",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-23T01:47:45Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 29,
+    "mittel": 0.78,
+    "streuung": 3.31,
+    "treffer": null,
+    "mittel_3d": 0.94,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.2,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 134.93,
+    "markt_start": 443.85,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "b24bcbf2a8a454:NBIS",
+   "ticker": "NBIS",
+   "titel": "Microsoft Edge Plans Password and Browsing Data Warnings for Managed PCs",
+   "titel_original": "Microsoft Edge Plans Password and Browsing Data Warnings for Managed PCs",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNzlQckxnNUgyUTAyQlhRMFFnQ3VIbERoT19RUklnY3JmNlYtZXBiTWpubUlBUzF5Nk40TWlBRkNVTVJfdWhNb2s4djFMbjVkNWltNkg2anNMNXlrY29YYVo1amNJUWRlbEVCNmZKVTVveVh6eExwQmVjVDhnRi1RaTlNdGNKbDhoMTExWjMtWW1wcExfVURvMFdtTzItVHN6dDg1Zi1lZTc2RnZxOFNyVmplRElEckhESkdrV2IyOA?oc=5",
+   "quelle": "Windows Forum",
+   "zeit": "2026-12-23T01:20:27Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Microsoft Edge Plans Password and Browsing Data Warnings for Managed PCs",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-23T01:47:45Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 29,
+    "mittel": 0.78,
+    "streuung": 3.31,
+    "treffer": null,
+    "mittel_3d": 0.94,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.2,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "CRWV,SMH",
+    "start": 93.03,
+    "markt_start": 152.31559178232544,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "a8c8c3250aa28c:NVDA",
+   "ticker": "NVDA",
+   "titel": "Microsoft Purview DLP for Cowork in GCC High Targets January 2027 GA",
+   "titel_original": "Microsoft Purview DLP for Cowork in GCC High Targets January 2027 GA",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcWZDV3ZmWmFFczAybjNGMTBDTV83SWl3Z1JMc0w3cG1lMS1UbGZTWmhIMW9IdlB5U2NubzB3VWl3ZTRQNGNiYjFTOHViamVUTVZBX1d0U3FIekp0M0MwY0JsMk5GSENCZ3pPOU52ZVBVMktXRFIxU2t4dER2UDVsMlpjTzBKd3pfdWg5dE9abk8yNVNocjlkN1JVS01pM0xOZmhOTk1NYUFSdw?oc=5",
+   "quelle": "Windows Forum",
+   "zeit": "2026-12-23T01:17:48Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Microsoft Purview DLP for Cowork in GCC High Targets January 2027 GA",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-23T01:47:45Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 29,
+    "mittel": 0.78,
+    "streuung": 3.31,
+    "treffer": null,
+    "mittel_3d": 0.94,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.2,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 134.93,
+    "markt_start": 443.85,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "a8c8c3250aa28c:NBIS",
+   "ticker": "NBIS",
+   "titel": "Microsoft Purview DLP for Cowork in GCC High Targets January 2027 GA",
+   "titel_original": "Microsoft Purview DLP for Cowork in GCC High Targets January 2027 GA",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcWZDV3ZmWmFFczAybjNGMTBDTV83SWl3Z1JMc0w3cG1lMS1UbGZTWmhIMW9IdlB5U2NubzB3VWl3ZTRQNGNiYjFTOHViamVUTVZBX1d0U3FIekp0M0MwY0JsMk5GSENCZ3pPOU52ZVBVMktXRFIxU2t4dER2UDVsMlpjTzBKd3pfdWg5dE9abk8yNVNocjlkN1JVS01pM0xOZmhOTk1NYUFSdw?oc=5",
+   "quelle": "Windows Forum",
+   "zeit": "2026-12-23T01:17:48Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Microsoft Purview DLP for Cowork in GCC High Targets January 2027 GA",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-23T01:47:45Z",
    "verlaesslich": "unklar",
    "erfahrung": {
     "n": 29,
@@ -7653,6 +8112,53 @@
    }
   },
   {
+   "key": "94fe9aa402b243:MP",
+   "ticker": "MP",
+   "titel": "MP Materials (NYSE:MP) Reports Third Quarter 2026 Results and Magnet Ramp: Stock Sees Heavy Trading Activity",
+   "titel_original": "MP Materials (NYSE:MP) Reports Third Quarter 2026 Results and Magnet Ramp: Stock Sees Heavy Trading Activity",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQLTJlM0RDd0lDYkxpZ1c2b2JSRnVweXFDXzNOa3JxS1NFaVY0dzlmX1Rhajg4OWJCck5VSWJuNU5LMXVsWERhRGpfQk9mcEJKNVNBS1UxQWhYTjJDbDdXakZIOVluNkNhTmVjVk5aVGxGNW82UGNIb2FoLUJfeW54RnpYRTRkZFRnb1JDWVZfQ25OR0Q3MnVmVE0wU3ZsTEs3SWxmcUNqa19SbHZNMVV3Y1FWelBaNVZuZmJwcXRseHdHSUFSZkg4R1JicVhueF9ORGc?oc=5",
+   "quelle": "kalkine.com",
+   "zeit": "2026-12-22T19:58:00Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "mp-magnete"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "MP Materials (NYSE:MP) Reports Third Quarter 2026 Results and Magnet Ramp: Stock Sees Heavy Trading Activity",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-23T01:47:45Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 29,
+    "mittel": 0.78,
+    "streuung": 3.31,
+    "treffer": null,
+    "mittel_3d": 0.94,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.2,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "REMX",
+    "start": 41.49,
+    "markt_start": 46.68,
+    "15m": -1.96,
+    "15m_b": -1.85,
+    "1h": -1.59,
+    "1h_b": -1.4,
+    "seit": -1.59
+   }
+  },
+  {
    "key": "a502023c23ece7:IONQ",
    "ticker": "IONQ",
    "titel": "IonQ Sinks 9% After Registering 3.45 Million Shares for Resale by an Existing Holder as Chip Curbs Weigh on Tech Stocks",
@@ -13935,6 +14441,40 @@
     "seit": -1.48,
     "1h": 0.38,
     "1h_b": 0.12
+   }
+  },
+  {
+   "key": "9bae2bc3d90ca3:MP",
+   "ticker": "MP",
+   "titel": "Why Is MP Materials (NYSE:MP) Jumping 12% as Rare Earth Stocks Rally Ahead of a January Magnet Rule?",
+   "titel_original": "Why Is MP Materials (NYSE:MP) Jumping 12% as Rare Earth Stocks Rally Ahead of a January Magnet Rule?",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNMGFOMktWaXhqaGFuNm11cXJkUlM2Zm1HYWtRTGVTQnNDMG9aZFhXeWY1bHc3cnh1czhkeFdPX0dOV01UazhoU3VZWVpOczlfNUZyLTk2dlY2UUlST1d4VlhxcUlDWERuOXpJMVNaTkltVy1vVGNqRVFZRWRZWGxtT01iNmZVN0tmYlU4RXQ2UFQ2OTdkRGRHb3pKWDFhMUVlNzJTWUJZQnQxUk9wMV94emNUZGkxa1JaZ1FwN0pKUUxUYTFwRVE?oc=5",
+   "quelle": "kalkine.com",
+   "zeit": "2026-12-22T17:40:00Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "mp-magnete"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Kurs",
+   "zusammenfassung": "Why Is MP Materials (NYSE:MP) Jumping 12% as Rare Earth Stocks Rally Ahead of a January Magnet Rule?",
+   "wirkung": "Bericht über eine Kursbewegung, eher Folge als Ursache.",
+   "sicherheit": 0.3,
+   "methode": "regel",
+   "gefunden": "2026-12-23T01:47:45Z",
+   "verlaesslich": "unklar",
+   "reaktion": {
+    "vergleich": "REMX",
+    "start": 40.335,
+    "markt_start": 46.405,
+    "15m": 0.14,
+    "15m_b": 0.19,
+    "1h": 3.38,
+    "1h_b": 2.7,
+    "seit": 1.23
    }
   },
   {
