@@ -1,7 +1,7 @@
 {
- "stand": "2026-12-23T19:10:20Z",
- "faelle": 679,
- "offen": 49,
+ "stand": "2026-12-23T19:25:19Z",
+ "faelle": 680,
+ "offen": 48,
  "kurve": [
   {
    "woche": "2026-W50",
@@ -19,9 +19,9 @@
   },
   {
    "woche": "2026-W52",
-   "faelle": 104,
-   "treffer": 0.47,
-   "fehler": 2.09,
+   "faelle": 105,
+   "treffer": 0.48,
+   "fehler": 2.06,
    "fehler_ki": null
   }
  ],
@@ -59,10 +59,10 @@
   {
    "kategorie": "Produkt",
    "richtung": 1,
-   "n": 30,
-   "mittel": 0.2,
-   "streuung": 2.98,
-   "treffer": 0.6,
+   "n": 31,
+   "mittel": 0.23,
+   "streuung": 2.93,
+   "treffer": 0.61,
    "mittel_3d": 0.08,
    "verlaesslich": "unklar"
   },
@@ -493,10 +493,10 @@
    "verlaesslich": "unklar"
   },
   "IONQ": {
-   "n": 76,
-   "mittel": -0.46,
-   "streuung": 2.12,
-   "treffer": 0.41,
+   "n": 77,
+   "mittel": -0.44,
+   "streuung": 2.11,
+   "treffer": 0.43,
    "mittel_3d": -0.7,
    "verlaesslich": "unklar"
   },
@@ -545,16 +545,16 @@
    "treffer": 0.32
   },
   {
+   "regel": "Produkt: launch",
+   "richtung": 1,
+   "n": 26,
+   "treffer": 0.62
+  },
+  {
    "regel": "Kurs: stürzt",
    "richtung": -1,
    "n": 26,
    "treffer": 0.38
-  },
-  {
-   "regel": "Produkt: launch",
-   "richtung": 1,
-   "n": 25,
-   "treffer": 0.6
   },
   {
    "regel": "Übernahme: übernahme",
