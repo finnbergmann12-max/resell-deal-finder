@@ -1,6 +1,696 @@
 {
- "stand": "2026-12-23T21:25:19Z",
+ "stand": "2026-12-23T21:41:01Z",
  "meldungen": [
+  {
+   "key": "80eb3d93b363aa:IONQ",
+   "ticker": "IONQ",
+   "titel": "IBM Aktie verschnauft nach 14 Prozent Dezember-Plus",
+   "titel_original": "IBM Aktie verschnauft nach 14 Prozent Dezember-Plus",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNXdobi1fN1hwZHgxOW1mNUdmZTc5V0ZLMXZtSnVtZ3FxTlZKWUNuUTlDUnhGWFVhYzAxaFQwTllfb1Q4T253TGJ0LTNtRzM4a2J3WnIxc3ZhNGFTWkhDU01BdkljSFZUeUw1ZTVxQ0c0WEppYU1pOFRjV2Uzc1J2ekx3?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-23T21:36:50Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM Aktie verschnauft nach 14 Prozent Dezember-Plus",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-23T21:40:58Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 36,
+    "mittel": 0.91,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.75,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.1,
+    2.3
+   ],
+   "reaktion": {
+    "vergleich": "QBTS,RGTI",
+    "start": 31.21,
+    "markt_start": 9.77583244537262,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "80eb3d93b363aa:QBTS",
+   "ticker": "QBTS",
+   "titel": "IBM Aktie verschnauft nach 14 Prozent Dezember-Plus",
+   "titel_original": "IBM Aktie verschnauft nach 14 Prozent Dezember-Plus",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNXdobi1fN1hwZHgxOW1mNUdmZTc5V0ZLMXZtSnVtZ3FxTlZKWUNuUTlDUnhGWFVhYzAxaFQwTllfb1Q4T253TGJ0LTNtRzM4a2J3WnIxc3ZhNGFTWkhDU01BdkljSFZUeUw1ZTVxQ0c0WEppYU1pOFRjV2Uzc1J2ekx3?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-23T21:36:50Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM Aktie verschnauft nach 14 Prozent Dezember-Plus",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-23T21:40:58Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 36,
+    "mittel": 0.91,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.75,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.1,
+    2.3
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,RGTI",
+    "start": 8.965,
+    "markt_start": 18.240027412260105,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "80eb3d93b363aa:RGTI",
+   "ticker": "RGTI",
+   "titel": "IBM Aktie verschnauft nach 14 Prozent Dezember-Plus",
+   "titel_original": "IBM Aktie verschnauft nach 14 Prozent Dezember-Plus",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNXdobi1fN1hwZHgxOW1mNUdmZTc5V0ZLMXZtSnVtZ3FxTlZKWUNuUTlDUnhGWFVhYzAxaFQwTllfb1Q4T253TGJ0LTNtRzM4a2J3WnIxc3ZhNGFTWkhDU01BdkljSFZUeUw1ZTVxQ0c0WEppYU1pOFRjV2Uzc1J2ekx3?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-23T21:36:50Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM Aktie verschnauft nach 14 Prozent Dezember-Plus",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-23T21:40:58Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 36,
+    "mittel": 0.91,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.75,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.1,
+    2.3
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,QBTS",
+    "start": 10.66,
+    "markt_start": 16.727153075164942,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "0e0f19dd253d11:NVDA",
+   "ticker": "NVDA",
+   "titel": "Samsung Asset Expects Samsung Electronics, SK Hynix to Return $247.9 Billion to Shareholders in 2027, Supporting Kospi Floor",
+   "titel_original": "Samsung Asset Expects Samsung Electronics, SK Hynix to Return $247.9 Billion to Shareholders in 2027, Supporting Kospi Floor",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBsM040MzJuWnNMWEtOekl6eFBDMmN6UlJEOVFmejE4ZWlqTTdhU2szMjR4TDlPNVBtdE1GMUhWYXdqU1dnUkNPeUI3RU9lRnRBdThncg?oc=5",
+   "quelle": "bloomingbit",
+   "zeit": "2026-12-23T21:36:33Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "samsung",
+    "sk-hynix"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Samsung Asset Expects Samsung Electronics, SK Hynix to Return $247.9 Billion to Shareholders in 2027, Supporting Kospi Floor",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-23T21:40:58Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 36,
+    "mittel": 0.91,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.75,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.1,
+    2.3
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 140.81,
+    "markt_start": 451.68,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "6c297b5db92ab9:IONQ",
+   "ticker": "IONQ",
+   "titel": "Relocate or Resign: IBM workers on H-1B visas reportedly face year-end deadline",
+   "titel_original": "Relocate or Resign: IBM workers on H-1B visas reportedly face year-end deadline",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMW5sTEpxclkwSUozQU9iZ2RMekFscmJrbGNiMV96ZFJ4WS1HTUVlcUpqVXloY0RMUEpFUzNuX0YyNHc1aUxOclg1V3JPOVRZUlZ1cHNtWllPdHVJSkJ0OHpvV3hhWTNNaHpHZWtwdFZxU3VnMzhrbVktNU9JeEUyOHVQaXNkWUx4d3Vxd3dLamR0RHpNekxFaWkzdHhpN2QyVEFWVXhTZGZza2l2ckIwWVk2Z2JYUmtUWnphVVFObHJYdEw2MElB?oc=5",
+   "quelle": "New India Abroad",
+   "zeit": "2026-12-23T21:35:34Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Management",
+   "zusammenfassung": "Relocate or Resign: IBM workers on H-1B visas reportedly face year-end deadline",
+   "wirkung": "Führungswechsel sorgen oft für Unsicherheit.",
+   "sicherheit": 0.3,
+   "methode": "regel",
+   "gefunden": "2026-12-23T21:40:58Z",
+   "verlaesslich": "unklar",
+   "reaktion": {
+    "vergleich": "QBTS,RGTI",
+    "start": 31.21,
+    "markt_start": 9.77583244537262,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "6c297b5db92ab9:QBTS",
+   "ticker": "QBTS",
+   "titel": "Relocate or Resign: IBM workers on H-1B visas reportedly face year-end deadline",
+   "titel_original": "Relocate or Resign: IBM workers on H-1B visas reportedly face year-end deadline",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMW5sTEpxclkwSUozQU9iZ2RMekFscmJrbGNiMV96ZFJ4WS1HTUVlcUpqVXloY0RMUEpFUzNuX0YyNHc1aUxOclg1V3JPOVRZUlZ1cHNtWllPdHVJSkJ0OHpvV3hhWTNNaHpHZWtwdFZxU3VnMzhrbVktNU9JeEUyOHVQaXNkWUx4d3Vxd3dLamR0RHpNekxFaWkzdHhpN2QyVEFWVXhTZGZza2l2ckIwWVk2Z2JYUmtUWnphVVFObHJYdEw2MElB?oc=5",
+   "quelle": "New India Abroad",
+   "zeit": "2026-12-23T21:35:34Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Management",
+   "zusammenfassung": "Relocate or Resign: IBM workers on H-1B visas reportedly face year-end deadline",
+   "wirkung": "Führungswechsel sorgen oft für Unsicherheit.",
+   "sicherheit": 0.3,
+   "methode": "regel",
+   "gefunden": "2026-12-23T21:40:58Z",
+   "verlaesslich": "unklar",
+   "reaktion": {
+    "vergleich": "IONQ,RGTI",
+    "start": 8.965,
+    "markt_start": 18.240027412260105,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "6c297b5db92ab9:RGTI",
+   "ticker": "RGTI",
+   "titel": "Relocate or Resign: IBM workers on H-1B visas reportedly face year-end deadline",
+   "titel_original": "Relocate or Resign: IBM workers on H-1B visas reportedly face year-end deadline",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMW5sTEpxclkwSUozQU9iZ2RMekFscmJrbGNiMV96ZFJ4WS1HTUVlcUpqVXloY0RMUEpFUzNuX0YyNHc1aUxOclg1V3JPOVRZUlZ1cHNtWllPdHVJSkJ0OHpvV3hhWTNNaHpHZWtwdFZxU3VnMzhrbVktNU9JeEUyOHVQaXNkWUx4d3Vxd3dLamR0RHpNekxFaWkzdHhpN2QyVEFWVXhTZGZza2l2ckIwWVk2Z2JYUmtUWnphVVFObHJYdEw2MElB?oc=5",
+   "quelle": "New India Abroad",
+   "zeit": "2026-12-23T21:35:34Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Management",
+   "zusammenfassung": "Relocate or Resign: IBM workers on H-1B visas reportedly face year-end deadline",
+   "wirkung": "Führungswechsel sorgen oft für Unsicherheit.",
+   "sicherheit": 0.3,
+   "methode": "regel",
+   "gefunden": "2026-12-23T21:40:58Z",
+   "verlaesslich": "unklar",
+   "reaktion": {
+    "vergleich": "IONQ,QBTS",
+    "start": 10.66,
+    "markt_start": 16.727153075164942,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "00293a64ff7626:NVDA",
+   "ticker": "NVDA",
+   "titel": "S&P 500-Analyse des Tages: Nvidia schließt die Kurslücke",
+   "titel_original": "S&P 500-Analyse des Tages: Nvidia schließt die Kurslücke",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4wb1dCWVJ5VHpwcDVrS2Y0MzQtdVllbTkxbUc5MW00M1BDTXdKQjlJYU91aE44Mks2WGVBZ0ZWaXVEV2w0dkRwd2tha29Nc2g5VEN5SUJ6cm5WTlI3NGdZbkxGSE02VnpmbGNJZktId2U5MFRs?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-23T21:31:55Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "S&P 500-Analyse des Tages: Nvidia schließt die Kurslücke",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-23T21:40:58Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 36,
+    "mittel": 0.91,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.75,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.1,
+    2.3
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 140.81,
+    "markt_start": 451.68,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "fd898c07c734b6:NVDA",
+   "ticker": "NVDA",
+   "titel": "Hackers Behind Ivanti Breach Establish Persistent Access To Microsoft 365 and Azure Environments",
+   "titel_original": "Hackers Behind Ivanti Breach Establish Persistent Access To Microsoft 365 and Azure Environments",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQYXFyS3YtZGgteEtOZjBHX1l5SFNjVUNTbGpkNUVQdkdsemhFTGQ0djV1VWRsNXpKaWcwem5rY3VYcldKZ044TWRheW5meko5amhYM3VHNjRvcFdDLUNjUlM5aFotRlBjOGhUajJsS3M0dXRYbDFGUl93eTY3Um5MRFpoXy1zUTd5WXhNUGNOMA?oc=5",
+   "quelle": "LinkedIn",
+   "zeit": "2026-12-23T21:30:03Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Hackers Behind Ivanti Breach Establish Persistent Access To Microsoft 365 and Azure Environments",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-23T21:40:58Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 36,
+    "mittel": 0.91,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.75,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.1,
+    2.3
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 140.81,
+    "markt_start": 451.68,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "fd898c07c734b6:NBIS",
+   "ticker": "NBIS",
+   "titel": "Hackers Behind Ivanti Breach Establish Persistent Access To Microsoft 365 and Azure Environments",
+   "titel_original": "Hackers Behind Ivanti Breach Establish Persistent Access To Microsoft 365 and Azure Environments",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQYXFyS3YtZGgteEtOZjBHX1l5SFNjVUNTbGpkNUVQdkdsemhFTGQ0djV1VWRsNXpKaWcwem5rY3VYcldKZ044TWRheW5meko5amhYM3VHNjRvcFdDLUNjUlM5aFotRlBjOGhUajJsS3M0dXRYbDFGUl93eTY3Um5MRFpoXy1zUTd5WXhNUGNOMA?oc=5",
+   "quelle": "LinkedIn",
+   "zeit": "2026-12-23T21:30:03Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Hackers Behind Ivanti Breach Establish Persistent Access To Microsoft 365 and Azure Environments",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-23T21:40:58Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 36,
+    "mittel": 0.91,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.75,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.1,
+    2.3
+   ],
+   "reaktion": {
+    "vergleich": "CRWV,SMH",
+    "start": 95.31,
+    "markt_start": 158.67149460441848,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "f82d050a4f911b:NVDA",
+   "ticker": "NVDA",
+   "titel": "Anthropic or Nvidia: Which AI Stock Wins in 2027?",
+   "titel_original": "Anthropic or Nvidia: Which AI Stock Wins in 2027?",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNOFVWT3pDQ01ZODJZTktweHFaZ00xUlRLUzh1THp0Y1FhSjlkZjFWcVZEc3B1WFhaMkxHcVA4MWdEYThFSU8yakVyTWxvc0FISlNiMVBncVctb2tsYVJRQW1LQnA2cWxOZEJqcFlndnl3ZG1RbWkwV2lsUFE0OHNxMWlSWDdaTmVlaXVyS3VBU181X01H?oc=5",
+   "quelle": "The Motley Fool",
+   "zeit": "2026-12-23T21:30:02Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Anthropic or Nvidia: Which AI Stock Wins in 2027?",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-23T21:40:58Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 36,
+    "mittel": 0.91,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.75,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.1,
+    2.3
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 140.81,
+    "markt_start": 451.68,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "091d3ec4d26540:IONQ",
+   "ticker": "IONQ",
+   "titel": "IonQ files prospectus for resale of 3,450,179 shares",
+   "titel_original": "IonQ files prospectus for resale of 3,450,179 shares",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOM0NoclZ2a2VsLUM4M3hoTERoOWEyM1VsbllkM2Y5SW81NjBCOFh2X24yTjFTNmxsV2NZdFM4bDNETGFEYmV1TjM2cDBBUzdzOVlmVmVpc1Q0d2sxZDEwSW1oaDdRNzV4NGIzUlNfYjNLMmIyVGI4Zl9hTkhZUHhyV1ZQSDdvWkJEMm9WOTF3c1QwbHBRYTJKOGctajk?oc=5",
+   "quelle": "scanx.trade",
+   "zeit": "2026-12-23T21:29:09Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IonQ files prospectus for resale of 3,450,179 shares",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-23T21:40:58Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 36,
+    "mittel": 0.91,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.75,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.1,
+    2.3
+   ],
+   "reaktion": {
+    "vergleich": "QBTS,RGTI",
+    "start": 31.21,
+    "markt_start": 9.77583244537262,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "942b364055a692:NBIS",
+   "ticker": "NBIS",
+   "titel": "Cheaper Financing and New CoreWeave Investment Boost CRWV Stock",
+   "titel_original": "Cheaper Financing and New CoreWeave Investment Boost CRWV Stock",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObUYxSzRYdUp2VVM0MFFMeGJLWEF3d1Z0dHgyaWdEalk5SDVtSmx1b3YxSS1Kbm4yVjZqR0dVMHBuZ1hwMWhYM3hkVlJPc0U2X2I1dGFjMzd3RUxGVDdiRVRpbU84QnRhMThqbl9tdWZLbUhEblpqZnYtZUh3WThtN05GT21ZZ1l5SGxVZVFKWjJrb2UtU2NkXzg2YjVoYUJfYVFCbjlBSEZ6QQ?oc=5",
+   "quelle": "FXLeaders",
+   "zeit": "2026-12-23T21:27:21Z",
+   "via": "coreweave",
+   "via_name": "CoreWeave",
+   "knoten": [
+    "coreweave"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Cheaper Financing and New CoreWeave Investment Boost CRWV Stock",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-23T21:40:58Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 36,
+    "mittel": 0.91,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.75,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.1,
+    2.3
+   ],
+   "reaktion": {
+    "vergleich": "CRWV,SMH",
+    "start": 95.31,
+    "markt_start": 158.67149460441848,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "87be0756d2f496:NVDA",
+   "ticker": "NVDA",
+   "titel": "Dow Jones Check zum Handelsschluss: Nvidia, Disney und Caterpillar heben den Dow über 50.000 – Salesforce, IBM und Alphabet bleiben zurück",
+   "titel_original": "Dow Jones Check zum Handelsschluss: Nvidia, Disney und Caterpillar heben den Dow über 50.000 – Salesforce, IBM und Alphabet bleiben zurück",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPclZSOFV5TGU3YzlXaVp1VVZJWVFiVEtvM2l5RFo3V21JcTNmQlROSV9UVEJIVURDdW5ETTRjemNxYzJlWnpuQzhLeFBQUkZjclJhZDBHc3FRZTlVTUl3bGN6QndxUDBYSzk2MW5XSGQ2T0xvSVJ0TmM5UGwtNnhuTUFjOS1sblViekVWdC14ZHcycGNYUVVJNjRXSnljM205a01pRTdqUWhnaGtObkE?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-23T21:26:47Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "alphabet"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Dow Jones Check zum Handelsschluss: Nvidia, Disney und Caterpillar heben den Dow über 50.000 – Salesforce, IBM und Alphabet bleiben zurück",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-23T21:40:58Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 36,
+    "mittel": 0.91,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.75,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.1,
+    2.3
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 140.81,
+    "markt_start": 451.68,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "87be0756d2f496:IONQ",
+   "ticker": "IONQ",
+   "titel": "Dow Jones Check zum Handelsschluss: Nvidia, Disney und Caterpillar heben den Dow über 50.000 – Salesforce, IBM und Alphabet bleiben zurück",
+   "titel_original": "Dow Jones Check zum Handelsschluss: Nvidia, Disney und Caterpillar heben den Dow über 50.000 – Salesforce, IBM und Alphabet bleiben zurück",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPclZSOFV5TGU3YzlXaVp1VVZJWVFiVEtvM2l5RFo3V21JcTNmQlROSV9UVEJIVURDdW5ETTRjemNxYzJlWnpuQzhLeFBQUkZjclJhZDBHc3FRZTlVTUl3bGN6QndxUDBYSzk2MW5XSGQ2T0xvSVJ0TmM5UGwtNnhuTUFjOS1sblViekVWdC14ZHcycGNYUVVJNjRXSnljM205a01pRTdqUWhnaGtObkE?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-23T21:26:47Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "alphabet",
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Dow Jones Check zum Handelsschluss: Nvidia, Disney und Caterpillar heben den Dow über 50.000 – Salesforce, IBM und Alphabet bleiben zurück",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-23T21:40:58Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 36,
+    "mittel": 0.91,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.75,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.1,
+    2.3
+   ],
+   "reaktion": {
+    "vergleich": "QBTS,RGTI",
+    "start": 31.21,
+    "markt_start": 9.77583244537262,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "87be0756d2f496:QBTS",
+   "ticker": "QBTS",
+   "titel": "Dow Jones Check zum Handelsschluss: Nvidia, Disney und Caterpillar heben den Dow über 50.000 – Salesforce, IBM und Alphabet bleiben zurück",
+   "titel_original": "Dow Jones Check zum Handelsschluss: Nvidia, Disney und Caterpillar heben den Dow über 50.000 – Salesforce, IBM und Alphabet bleiben zurück",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPclZSOFV5TGU3YzlXaVp1VVZJWVFiVEtvM2l5RFo3V21JcTNmQlROSV9UVEJIVURDdW5ETTRjemNxYzJlWnpuQzhLeFBQUkZjclJhZDBHc3FRZTlVTUl3bGN6QndxUDBYSzk2MW5XSGQ2T0xvSVJ0TmM5UGwtNnhuTUFjOS1sblViekVWdC14ZHcycGNYUVVJNjRXSnljM205a01pRTdqUWhnaGtObkE?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-23T21:26:47Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "alphabet",
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Dow Jones Check zum Handelsschluss: Nvidia, Disney und Caterpillar heben den Dow über 50.000 – Salesforce, IBM und Alphabet bleiben zurück",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-23T21:40:58Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 36,
+    "mittel": 0.91,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.75,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.1,
+    2.3
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,RGTI",
+    "start": 8.965,
+    "markt_start": 18.240027412260105,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "87be0756d2f496:RGTI",
+   "ticker": "RGTI",
+   "titel": "Dow Jones Check zum Handelsschluss: Nvidia, Disney und Caterpillar heben den Dow über 50.000 – Salesforce, IBM und Alphabet bleiben zurück",
+   "titel_original": "Dow Jones Check zum Handelsschluss: Nvidia, Disney und Caterpillar heben den Dow über 50.000 – Salesforce, IBM und Alphabet bleiben zurück",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPclZSOFV5TGU3YzlXaVp1VVZJWVFiVEtvM2l5RFo3V21JcTNmQlROSV9UVEJIVURDdW5ETTRjemNxYzJlWnpuQzhLeFBQUkZjclJhZDBHc3FRZTlVTUl3bGN6QndxUDBYSzk2MW5XSGQ2T0xvSVJ0TmM5UGwtNnhuTUFjOS1sblViekVWdC14ZHcycGNYUVVJNjRXSnljM205a01pRTdqUWhnaGtObkE?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-23T21:26:47Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "alphabet",
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Dow Jones Check zum Handelsschluss: Nvidia, Disney und Caterpillar heben den Dow über 50.000 – Salesforce, IBM und Alphabet bleiben zurück",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-23T21:40:58Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 36,
+    "mittel": 0.91,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.75,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.1,
+    2.3
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,QBTS",
+    "start": 10.66,
+    "markt_start": 16.727153075164942,
+    "seit": 0.0
+   }
+  },
   {
    "key": "0d9f2c6a285e60:AAPL",
    "ticker": "AAPL",
@@ -3883,6 +4573,53 @@
     "1h": 0.0,
     "1h_b": 0.34,
     "seit": 0.73
+   }
+  },
+  {
+   "key": "4fd694acd189ba:NBIS",
+   "ticker": "NBIS",
+   "titel": "CoreWeave Aktie News: CoreWeave springt am Mittwochabend an",
+   "titel_original": "CoreWeave Aktie News: CoreWeave springt am Mittwochabend an",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbmlMdmtjWC1YTVRBYnFuUEhGX2dCWTg5UnFnemo5U3VXc0w2Ny1Cc214UEczZ3ktNDRGRjJuSTdJX0wwTTVMaEF4YXlENExmemNXX19kcDJEaENuNHFVanJTWDJrcmYwcDRSZkI5ckVMSFFLZE0tMHJFOTFxNzZqYlc0ZTAxdVRuZFdsY0RFaVRXT2JVYUQ0Xw?oc=5",
+   "quelle": "finanzen.ch",
+   "zeit": "2026-12-23T19:27:13Z",
+   "via": "coreweave",
+   "via_name": "CoreWeave",
+   "knoten": [
+    "coreweave"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Kurs",
+   "zusammenfassung": "CoreWeave Aktie News: CoreWeave springt am Mittwochabend an",
+   "wirkung": "Bericht über eine Kursbewegung, eher Folge als Ursache.",
+   "sicherheit": 0.3,
+   "methode": "regel",
+   "gefunden": "2026-12-23T21:40:58Z",
+   "verlaesslich": "mittel",
+   "erfahrung": {
+    "n": 21,
+    "mittel": 0.62,
+    "streuung": 2.93,
+    "treffer": 0.67,
+    "mittel_3d": 0.32,
+    "ebene": "alle",
+    "kategorie": "Kurs"
+   },
+   "erwartung": [
+    -1.1,
+    1.8
+   ],
+   "reaktion": {
+    "vergleich": "CRWV,SMH",
+    "start": 94.25,
+    "markt_start": 157.94907549586986,
+    "15m": 0.08,
+    "15m_b": -0.04,
+    "1h": 0.49,
+    "1h_b": 1.06,
+    "seit": 1.12
    }
   },
   {
@@ -16351,6 +17088,53 @@
     "1h": 0.52,
     "1h_b": 1.54,
     "seit": -8.95
+   }
+  },
+  {
+   "key": "d75f5903c217be:IONQ",
+   "ticker": "IONQ",
+   "titel": "IonQ Stock (IONQ) Falls 10%; Two Quantum Rivals Fell More",
+   "titel_original": "IonQ Stock (IONQ) Falls 10%; Two Quantum Rivals Fell More",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYTBEV3B6MVhMR0NnTVhUZi1Jc0plOGpGcUdDTkpNN3VkbHd4ZzdhZTVaaWtvOFZkTzhrY29nTWZJdU5lUV9fZmk3NmdWOTAtRlFpQmZjQk1HVzNvUWNyLVp1em5aeGRGSmFsemd1elBrbWtTUURpQ3gzdDVPY0QyZFUzTEx2S2NSLTNyTnZNazRuVTJIa0xITktwUlRBbjBI?oc=5",
+   "quelle": "FourWeekMBA",
+   "zeit": "2026-12-23T14:54:10Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "quanten-thema"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IonQ Stock (IONQ) Falls 10%; Two Quantum Rivals Fell More",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-23T21:40:58Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 36,
+    "mittel": 0.91,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.75,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.1,
+    2.3
+   ],
+   "reaktion": {
+    "vergleich": "QBTS,RGTI",
+    "start": 31.76,
+    "markt_start": 10.1310335109504,
+    "15m": -3.07,
+    "15m_b": 0.1,
+    "1h": -1.72,
+    "1h_b": 0.11,
+    "seit": -1.73
    }
   },
   {
