@@ -1,7 +1,7 @@
 {
- "stand": "2026-12-23T18:39:33Z",
- "faelle": 678,
- "offen": 50,
+ "stand": "2026-12-23T18:54:59Z",
+ "faelle": 679,
+ "offen": 49,
  "kurve": [
   {
    "woche": "2026-W50",
@@ -19,9 +19,9 @@
   },
   {
    "woche": "2026-W52",
-   "faelle": 103,
-   "treffer": 0.48,
-   "fehler": 2.07,
+   "faelle": 104,
+   "treffer": 0.47,
+   "fehler": 2.09,
    "fehler_ki": null
   }
  ],
@@ -43,7 +43,7 @@
    "mittel": 0.92,
    "streuung": 3.47,
    "treffer": null,
-   "mittel_3d": 1.75,
+   "mittel_3d": 1.76,
    "verlaesslich": "unklar"
   },
   {
@@ -121,7 +121,7 @@
    "richtung": -1,
    "n": 22,
    "mittel": 0.04,
-   "streuung": 2.95,
+   "streuung": 2.96,
    "treffer": 0.41,
    "mittel_3d": -0.15,
    "verlaesslich": "unklar"
@@ -189,10 +189,10 @@
   {
    "kategorie": "Auftrag",
    "richtung": 1,
-   "n": 18,
-   "mittel": -0.44,
-   "streuung": 3.62,
-   "treffer": 0.44,
+   "n": 19,
+   "mittel": -0.59,
+   "streuung": 3.57,
+   "treffer": 0.42,
    "mittel_3d": 0.01,
    "verlaesslich": "unklar"
   },
@@ -220,7 +220,7 @@
    "kategorie": "Politik",
    "richtung": -1,
    "n": 17,
-   "mittel": 1.68,
+   "mittel": 1.69,
    "streuung": 2.31,
    "treffer": 0.12,
    "mittel_3d": 1.56,
@@ -450,8 +450,8 @@
    "kategorie": "Kurs",
    "richtung": 0,
    "n": 3,
-   "mittel": -0.71,
-   "streuung": 1.34,
+   "mittel": -0.64,
+   "streuung": 1.45,
    "treffer": null,
    "mittel_3d": null,
    "verlaesslich": "unklar"
@@ -509,9 +509,9 @@
    "verlaesslich": "mittel"
   },
   "NBIS": {
-   "n": 131,
-   "mittel": -1.72,
-   "streuung": 3.02,
+   "n": 132,
+   "mittel": -1.73,
+   "streuung": 3.01,
    "treffer": 0.46,
    "mittel_3d": -4.91,
    "verlaesslich": "unklar"
@@ -603,6 +603,12 @@
    "richtung": -1,
    "n": 3,
    "treffer": 0.33
+  },
+  {
+   "regel": "Auftrag: großauftrag",
+   "richtung": 2,
+   "n": 1,
+   "treffer": 0.0
   }
  ],
  "vergleich": {
