@@ -1,6 +1,47 @@
 {
- "stand": "2026-12-23T01:47:50Z",
+ "stand": "2026-12-23T01:51:58Z",
  "meldungen": [
+  {
+   "key": "60806d3dc4b8bb:NBIS",
+   "ticker": "NBIS",
+   "titel": "Nebius Slips as Washington's Chip Curbs and Two Downgrades Weigh on AI Infrastructure Names",
+   "titel_original": "Nebius Slips as Washington's Chip Curbs and Two Downgrades Weigh on AI Infrastructure Names",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOdjFmeHFNUlRsc2dud0RvRVJKQnlFYlhMQ0ZOR1gyZmRuNGkyS0FIckVucUVTSzFJNnlSd1pkNVVyVXQ2aWNxVnVWbklzSUtmMmxPMXc4bTg4V3F4WjZ0cldTM2pMdUNqbnNGWmVlVDBWdkVHTndKR09HRFpvbzFma2ZRNG5vWkdJbW9ENlVqUFhNMHJlb3FjOURIM25ZMVphZWdmaVlzMFJWSjVlVFEzV2ctQU5yT1dZTWhybGRuaDV0MWtFRFd0WUhKMFQxbks1ZVhzTUQ1YV9lQkNpM2EyVUhuRXY5WVEycXdxY1daYjNSQXE5OEE?oc=5",
+   "quelle": "AD HOC NEWS",
+   "zeit": "2026-12-23T01:41:57Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [],
+   "stimmung": -1,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Nebius Slips as Washington's Chip Curbs and Two Downgrades Weigh on AI Infrastructure Names",
+   "wirkung": "Analysten-Einstufungen bewegen den Kurs oft kurzfristig.",
+   "sicherheit": 0.3,
+   "methode": "regel",
+   "gefunden": "2026-12-23T01:51:56Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 19,
+    "mittel": -0.08,
+    "streuung": 3.08,
+    "treffer": 0.42,
+    "mittel_3d": -0.15,
+    "ebene": "alle",
+    "kategorie": "Analysten"
+   },
+   "erwartung": [
+    -1.6,
+    1.5
+   ],
+   "reaktion": {
+    "vergleich": "CRWV,SMH",
+    "start": 93.03,
+    "markt_start": 152.31559178232544,
+    "seit": 0.0
+   }
+  },
   {
    "key": "df06bc16d3697c:MP",
    "ticker": "MP",
@@ -1015,6 +1056,94 @@
    }
   },
   {
+   "key": "782f5ae7ed2b72:NVDA",
+   "ticker": "NVDA",
+   "titel": "Impact of tightened semiconductor regulations on China… Samsung Electronics and SK Hynix see decline",
+   "titel_original": "Impact of tightened semiconductor regulations on China… Samsung Electronics and SK Hynix see decline",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE03SkxQTXR3azI0QUlNazh6cXFIaS12aVMzRlhnbHVyckZzRTRGam13WDg2SVRqUmtZNU1zcElrNlFLMEdERnItWHhpemJoT25pWGFwcWFyb1VMX19GbDN4bFBR?oc=5",
+   "quelle": "재경일보",
+   "zeit": "2026-12-23T00:35:04Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "china",
+    "samsung",
+    "sk-hynix"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Impact of tightened semiconductor regulations on China… Samsung Electronics and SK Hynix see decline",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-23T01:51:56Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 29,
+    "mittel": 0.78,
+    "streuung": 3.31,
+    "treffer": null,
+    "mittel_3d": 0.94,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.2,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 134.93,
+    "markt_start": 443.85,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "cf31f4fa6769da:NVDA",
+   "ticker": "NVDA",
+   "titel": "Behind the HBM Boom, a Fight for Design Leadership: SK Hynix to Build AI Validation Center in Silicon Valley",
+   "titel_original": "Behind the HBM Boom, a Fight for Design Leadership: SK Hynix to Build AI Validation Center in Silicon Valley",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBhTWVfSXNaNGkxME1DSEVRZVRoeUZ5UXk0LTY2RTBGR1FaalNEcmpjc3VacmMyTTV2TXVCSEIyelU5S1NrSnUxc3JmNVhiSXRneEZWdFppLWo4ZGtfQ3E4dWI0VTFObi1Jcmp6bHUzZ1BYRzBfa2c?oc=5",
+   "quelle": "BigGo Finance",
+   "zeit": "2026-12-23T00:35:00Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "sk-hynix"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Behind the HBM Boom, a Fight for Design Leadership: SK Hynix to Build AI Validation Center in Silicon Valley",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-23T01:51:56Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 29,
+    "mittel": 0.78,
+    "streuung": 3.31,
+    "treffer": null,
+    "mittel_3d": 0.94,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.2,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 134.93,
+    "markt_start": 443.85,
+    "seit": 0.0
+   }
+  },
+  {
    "key": "a502b573b0815b:NBIS",
    "ticker": "NBIS",
    "titel": "Microsoft LiteBox v0.2.0 Adds Symlink and Socket Support with API Changes",
@@ -1054,6 +1183,134 @@
     "vergleich": "CRWV,SMH",
     "start": 93.03,
     "markt_start": 152.31559178232544,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "a502b573b0815b:NVDA",
+   "ticker": "NVDA",
+   "titel": "Microsoft LiteBox v0.2.0 Adds Symlink and Socket Support with API Changes",
+   "titel_original": "Microsoft LiteBox v0.2.0 Adds Symlink and Socket Support with API Changes",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdW9ZdDUxclNXOFZPNV8tT3lTbENrSWdtOTFGZU9rektuN1dFRHI5ZVNIczV1ZW1ua213TmZiNGZhUDk3dlNMU2wzWmZmOVpGcFRMc2V4c1dDWS1DTWFHaGtMV3QxbGxmRE5vSEQzaVdQbUVhZVgxLWh2QnFOdkVVaGxmN1EyZ09LOGR3X0ZQdVplYjlpbmM0ang2d2wwckhoTTBWM2p2WlhxYWdITldqUkE4VzFpazhJN0M4RnVLVzE?oc=5",
+   "quelle": "Windows Forum",
+   "zeit": "2026-12-23T00:32:23Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Microsoft LiteBox v0.2.0 Adds Symlink and Socket Support with API Changes",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-23T01:51:56Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 29,
+    "mittel": 0.78,
+    "streuung": 3.31,
+    "treffer": null,
+    "mittel_3d": 0.94,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.2,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 134.93,
+    "markt_start": 443.85,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "af2a0f0f06af76:NVDA",
+   "ticker": "NVDA",
+   "titel": "S&P 500, Nasdaq Drop On Chip Export Jitters, While Futures Gain Ahead Of PCE Data — NVDA, SPCX, BAC, INFQ, COHR In Focus",
+   "titel_original": "S&P 500, Nasdaq Drop On Chip Export Jitters, While Futures Gain Ahead Of PCE Data — NVDA, SPCX, BAC, INFQ, COHR In Focus",
+   "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-drop-on-chip-export-jitters-while-futures-gain-ahead-of-pce-data-nvda-spcx-bac-infq-cohr-in-focus/cNdKPEBRaIi?.tsrc=rss",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-23T00:30:20Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [],
+   "stimmung": -1,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "S&P 500, Nasdaq Drop On Chip Export Jitters, While Futures Gain Ahead Of PCE Data — NVDA, SPCX, BAC, INFQ, COHR In Focus",
+   "wirkung": "Analysten-Einstufungen bewegen den Kurs oft kurzfristig.",
+   "sicherheit": 0.3,
+   "methode": "regel",
+   "gefunden": "2026-12-23T01:51:56Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 19,
+    "mittel": -0.08,
+    "streuung": 3.08,
+    "treffer": 0.42,
+    "mittel_3d": -0.15,
+    "ebene": "alle",
+    "kategorie": "Analysten"
+   },
+   "erwartung": [
+    -1.6,
+    1.5
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 134.93,
+    "markt_start": 443.85,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "cf206b25d7a3e3:NVDA",
+   "ticker": "NVDA",
+   "titel": "South Korea's Samsung Electronics, SK Hynix Lean on Record Dividends as Investors Wait for January Payout Plans",
+   "titel_original": "South Korea's Samsung Electronics, SK Hynix Lean on Record Dividends as Investors Wait for January Payout Plans",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE04alZlNFBaTlgwU1YzYmg3N1FuTkxZXy11cVpFMmpXNkxrTmdaZDd6X1VLT0VDRHQzWTNqVjUzQ2ZOX3lYSE9jNzhidmc3WFNoU1JHb0V2QjBzMmcyclF5UWg4VU9rTXVsTEtYem9HM3F6clYtekE?oc=5",
+   "quelle": "BigGo Finance",
+   "zeit": "2026-12-23T00:25:00Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "samsung",
+    "sk-hynix"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "South Korea's Samsung Electronics, SK Hynix Lean on Record Dividends as Investors Wait for January Payout Plans",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-23T01:51:56Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 29,
+    "mittel": 0.78,
+    "streuung": 3.31,
+    "treffer": null,
+    "mittel_3d": 0.94,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.2,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 134.93,
+    "markt_start": 443.85,
     "seit": 0.0
    }
   },
@@ -4882,6 +5139,135 @@
     "vergleich": "SMH",
     "start": 134.93,
     "markt_start": 443.85,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "8d1eef264333c0:IONQ",
+   "ticker": "IONQ",
+   "titel": "IBM May 2027 400.000 call (IBM270521C00400000) Interactive Stock Chart - Yahoo Finance",
+   "titel_original": "IBM May 2027 400.000 call (IBM270521C00400000) Interactive Stock Chart - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBZZ2JuaDJscnV6T3Nma1dEZTFtdHdvZXBwVDd6UnlRQW1ocE9TempqakRaOGJQYmJJeTQ0QllWd3VrZnlMVkJBWVRxa2xYZWV5aWRvbXQwSWtKZ1VGTnVDNEVTVGNOX05McGpRZw?oc=5",
+   "quelle": "Yahoo! Finance Canada",
+   "zeit": "2026-12-22T21:49:05Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM May 2027 400.000 call (IBM270521C00400000) Interactive Stock Chart - Yahoo Finance",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-23T01:51:56Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 29,
+    "mittel": 0.78,
+    "streuung": 3.31,
+    "treffer": null,
+    "mittel_3d": 0.94,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.2,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "QBTS,RGTI",
+    "start": 32.7,
+    "markt_start": 10.336256575762814,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "8d1eef264333c0:QBTS",
+   "ticker": "QBTS",
+   "titel": "IBM May 2027 400.000 call (IBM270521C00400000) Interactive Stock Chart - Yahoo Finance",
+   "titel_original": "IBM May 2027 400.000 call (IBM270521C00400000) Interactive Stock Chart - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBZZ2JuaDJscnV6T3Nma1dEZTFtdHdvZXBwVDd6UnlRQW1ocE9TempqakRaOGJQYmJJeTQ0QllWd3VrZnlMVkJBWVRxa2xYZWV5aWRvbXQwSWtKZ1VGTnVDNEVTVGNOX05McGpRZw?oc=5",
+   "quelle": "Yahoo! Finance Canada",
+   "zeit": "2026-12-22T21:49:05Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM May 2027 400.000 call (IBM270521C00400000) Interactive Stock Chart - Yahoo Finance",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-23T01:51:56Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 29,
+    "mittel": 0.78,
+    "streuung": 3.31,
+    "treffer": null,
+    "mittel_3d": 0.94,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.2,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,RGTI",
+    "start": 9.38,
+    "markt_start": 19.299041426972483,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "8d1eef264333c0:RGTI",
+   "ticker": "RGTI",
+   "titel": "IBM May 2027 400.000 call (IBM270521C00400000) Interactive Stock Chart - Yahoo Finance",
+   "titel_original": "IBM May 2027 400.000 call (IBM270521C00400000) Interactive Stock Chart - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBZZ2JuaDJscnV6T3Nma1dEZTFtdHdvZXBwVDd6UnlRQW1ocE9TempqakRaOGJQYmJJeTQ0QllWd3VrZnlMVkJBWVRxa2xYZWV5aWRvbXQwSWtKZ1VGTnVDNEVTVGNOX05McGpRZw?oc=5",
+   "quelle": "Yahoo! Finance Canada",
+   "zeit": "2026-12-22T21:49:05Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM May 2027 400.000 call (IBM270521C00400000) Interactive Stock Chart - Yahoo Finance",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-23T01:51:56Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 29,
+    "mittel": 0.78,
+    "streuung": 3.31,
+    "treffer": null,
+    "mittel_3d": 0.94,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.2,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,QBTS",
+    "start": 11.39,
+    "markt_start": 17.513594719531454,
     "seit": 0.0
    }
   },
@@ -13369,6 +13755,53 @@
     "15m_b": -0.02,
     "1h": 0.68,
     "1h_b": -0.31
+   }
+  },
+  {
+   "key": "f8db4c6477b1be:NBIS",
+   "ticker": "NBIS",
+   "titel": "Nebius shares slide on downgrade and Microsoft delay risks",
+   "titel_original": "Nebius shares slide on downgrade and Microsoft delay risks",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQakJTVE5uYmR1NklTdnk2TVhMam10b01PSFUxVGthWjdQNllOV2ZtTXNhdnphNGtMb0pEenpGTHk3a2FTcHlFQ2RWOGR2ZlNNc25sczhlT1doV1VJb1NfcWppNWdicFNOcG4zYlhVVnZFR3V1TWFHS2p5OWhta3ZFdEpJTDNFYjRlUGlkT1g4Nm0xQzVZbXlSc3lNelFlQlNVU1VtZFREcHhQNGNTaXg4ZDhQZ3gwamM?oc=5",
+   "quelle": "scanx.trade",
+   "zeit": "2026-12-22T17:50:48Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Nebius shares slide on downgrade and Microsoft delay risks",
+   "wirkung": "Analysten-Einstufungen bewegen den Kurs oft kurzfristig.",
+   "sicherheit": 0.3,
+   "methode": "regel",
+   "gefunden": "2026-12-23T01:51:56Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 19,
+    "mittel": -0.08,
+    "streuung": 3.08,
+    "treffer": 0.42,
+    "mittel_3d": -0.15,
+    "ebene": "alle",
+    "kategorie": "Analysten"
+   },
+   "erwartung": [
+    -1.6,
+    1.5
+   ],
+   "reaktion": {
+    "vergleich": "CRWV,SMH",
+    "start": 92.45,
+    "markt_start": 149.94175993031428,
+    "15m": 0.47,
+    "15m_b": 0.1,
+    "1h": 1.27,
+    "1h_b": -0.6,
+    "seit": 0.63
    }
   },
   {
@@ -25620,6 +26053,147 @@
     "seit": -0.11,
     "1h": 0.61,
     "1h_b": 2.96
+   }
+  },
+  {
+   "key": "c254069f0bba34:IONQ",
+   "ticker": "IONQ",
+   "titel": "IBM Dec 2026 245.000 put (IBM261224P00245000) stock price, news, quote and history",
+   "titel_original": "IBM Dec 2026 245.000 put (IBM261224P00245000) stock price, news, quote and history",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBnSWtXaVRpWDJjaWNGWm9vRW5lSHRENzBSMUU3SWRJVTB1ZVNRbkpNVjdYWEhhTjRSOVlpWTlKXzdsaWJxTi1KVU1EUndWZElOdmYtb3hwM0lZa25KbXJaT0ZzTDg?oc=5",
+   "quelle": "Yahoo Finance UK",
+   "zeit": "2026-12-22T14:27:09Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM Dec 2026 245.000 put (IBM261224P00245000) stock price, news, quote and history",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-23T01:51:56Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 29,
+    "mittel": 0.78,
+    "streuung": 3.31,
+    "treffer": null,
+    "mittel_3d": 0.94,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.2,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "QBTS,RGTI",
+    "start": 36.2001,
+    "markt_start": 11.5880768464832,
+    "15m": -4.77,
+    "15m_b": 1.3,
+    "1h": -5.83,
+    "1h_b": 0.65,
+    "seit": -9.67
+   }
+  },
+  {
+   "key": "c254069f0bba34:QBTS",
+   "ticker": "QBTS",
+   "titel": "IBM Dec 2026 245.000 put (IBM261224P00245000) stock price, news, quote and history",
+   "titel_original": "IBM Dec 2026 245.000 put (IBM261224P00245000) stock price, news, quote and history",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBnSWtXaVRpWDJjaWNGWm9vRW5lSHRENzBSMUU3SWRJVTB1ZVNRbkpNVjdYWEhhTjRSOVlpWTlKXzdsaWJxTi1KVU1EUndWZElOdmYtb3hwM0lZa25KbXJaT0ZzTDg?oc=5",
+   "quelle": "Yahoo Finance UK",
+   "zeit": "2026-12-22T14:27:09Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM Dec 2026 245.000 put (IBM261224P00245000) stock price, news, quote and history",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-23T01:51:56Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 29,
+    "mittel": 0.78,
+    "streuung": 3.31,
+    "treffer": null,
+    "mittel_3d": 0.94,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.2,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,RGTI",
+    "start": 10.495,
+    "markt_start": 21.52162353308876,
+    "15m": -5.96,
+    "15m_b": -0.48,
+    "1h": -5.72,
+    "1h_b": 0.81,
+    "seit": -10.62
+   }
+  },
+  {
+   "key": "c254069f0bba34:RGTI",
+   "ticker": "RGTI",
+   "titel": "IBM Dec 2026 245.000 put (IBM261224P00245000) stock price, news, quote and history",
+   "titel_original": "IBM Dec 2026 245.000 put (IBM261224P00245000) stock price, news, quote and history",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBnSWtXaVRpWDJjaWNGWm9vRW5lSHRENzBSMUU3SWRJVTB1ZVNRbkpNVjdYWEhhTjRSOVlpWTlKXzdsaWJxTi1KVU1EUndWZElOdmYtb3hwM0lZa25KbXJaT0ZzTDg?oc=5",
+   "quelle": "Yahoo Finance UK",
+   "zeit": "2026-12-22T14:27:09Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM Dec 2026 245.000 put (IBM261224P00245000) stock price, news, quote and history",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-23T01:51:56Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 29,
+    "mittel": 0.78,
+    "streuung": 3.31,
+    "treffer": null,
+    "mittel_3d": 0.94,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.2,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,QBTS",
+    "start": 12.795,
+    "markt_start": 19.491537894686502,
+    "15m": -6.19,
+    "15m_b": -0.83,
+    "1h": -7.23,
+    "1h_b": -1.46,
+    "seit": -10.98
    }
   },
   {
