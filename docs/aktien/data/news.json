@@ -1,6 +1,148 @@
 {
- "stand": "2026-12-23T03:52:06Z",
+ "stand": "2026-12-23T04:07:15Z",
  "meldungen": [
+  {
+   "key": "0cb83cf75b118e:AAPL",
+   "ticker": "AAPL",
+   "titel": "Apple Aktie: Sicherheitslücke und Jahresbilanz",
+   "titel_original": "Apple Aktie: Sicherheitslücke und Jahresbilanz",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSUZLakhkXzE5dUt0RmJOUTJLZWk1Y1NBVzR2dTJ5TlliWVU1bHZyaFFycE1MN0dKY0lNZDR3cGt6eHVlSWZZZFJMMElONmltczFNSHpvRV9TaEFwOEtXbnFDZV9JSnMxNFkzWTA2ZThVS0FMZG9WNG1yT2dIMk1MZnlxWHQzem52Rko5c3FIVUpZTUxZUmlveEZBTXM3bTA?oc=5",
+   "quelle": "Börse Express",
+   "zeit": "2026-12-23T03:55:04Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [],
+   "stimmung": 0,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Zahlen",
+   "zusammenfassung": "Apple Aktie: Sicherheitslücke und Jahresbilanz",
+   "wirkung": "Quartalszahlen im Vergleich zu den Erwartungen der Analysten bestimmen die Kursreaktion.",
+   "sicherheit": 0.3,
+   "methode": "regel",
+   "gefunden": "2026-12-23T04:07:13Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 17,
+    "mittel": 0.28,
+    "streuung": 3.25,
+    "treffer": null,
+    "mittel_3d": 1.56,
+    "ebene": "alle",
+    "kategorie": "Zahlen"
+   },
+   "erwartung": [
+    -1.5,
+    1.8
+   ],
+   "reaktion": {
+    "vergleich": "XLK",
+    "start": 341.54,
+    "markt_start": 164.74,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "860c517e3df667:AAPL",
+   "ticker": "AAPL",
+   "titel": "$22.6bn Brazos County Semiconductor Plant Advances as TSMC Acquires 1,574 Acres in Texas",
+   "titel_original": "$22.6bn Brazos County Semiconductor Plant Advances as TSMC Acquires 1,574 Acres in Texas",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPLVBJa3NzSW1hSk5WLXNOTDJaTjNJVVFobkRDdFlSYVJUOWlBcHljblV4Vnh4dlBUTGw2VmtaZWR4Ym93MkRoWV9lTzVKUUVnZzhPblhDWUlXaVBENnMyZ3Y5eHpGR0xLQ0JtanNkRDNtWXpSSmFwUmdja3ZuSFBzU29zUWZjWlp4NlBPcW1TRDd1b3dXZEFiSzB0U0xod1o4M25tRzNaVWdXZ0NxR3pHcnh4cVJRVzVOQjBGbEFyYnBWQQ?oc=5",
+   "quelle": "Construction Review",
+   "zeit": "2026-12-23T03:51:48Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "tsmc"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 4,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Übernahme",
+   "zusammenfassung": "$22.6bn Brazos County Semiconductor Plant Advances as TSMC Acquires 1,574 Acres in Texas",
+   "wirkung": "Übernahmen verändern Wachstum und Schulden, die Reaktion hängt vom Preis ab.",
+   "sicherheit": 0.3,
+   "methode": "regel",
+   "gefunden": "2026-12-23T04:07:13Z",
+   "verlaesslich": "unklar",
+   "reaktion": {
+    "vergleich": "XLK",
+    "start": 341.54,
+    "markt_start": 164.74,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "860c517e3df667:NVDA",
+   "ticker": "NVDA",
+   "titel": "$22.6bn Brazos County Semiconductor Plant Advances as TSMC Acquires 1,574 Acres in Texas",
+   "titel_original": "$22.6bn Brazos County Semiconductor Plant Advances as TSMC Acquires 1,574 Acres in Texas",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPLVBJa3NzSW1hSk5WLXNOTDJaTjNJVVFobkRDdFlSYVJUOWlBcHljblV4Vnh4dlBUTGw2VmtaZWR4Ym93MkRoWV9lTzVKUUVnZzhPblhDWUlXaVBENnMyZ3Y5eHpGR0xLQ0JtanNkRDNtWXpSSmFwUmdja3ZuSFBzU29zUWZjWlp4NlBPcW1TRDd1b3dXZEFiSzB0U0xod1o4M25tRzNaVWdXZ0NxR3pHcnh4cVJRVzVOQjBGbEFyYnBWQQ?oc=5",
+   "quelle": "Construction Review",
+   "zeit": "2026-12-23T03:51:48Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "tsmc"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 4,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Übernahme",
+   "zusammenfassung": "$22.6bn Brazos County Semiconductor Plant Advances as TSMC Acquires 1,574 Acres in Texas",
+   "wirkung": "Übernahmen verändern Wachstum und Schulden, die Reaktion hängt vom Preis ab.",
+   "sicherheit": 0.3,
+   "methode": "regel",
+   "gefunden": "2026-12-23T04:07:13Z",
+   "verlaesslich": "unklar",
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 134.93,
+    "markt_start": 443.85,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "e5acd904aa846a:NBIS",
+   "ticker": "NBIS",
+   "titel": "Nebius Aktie: Washington will Chip-Fernzugriff zügeln",
+   "titel_original": "Nebius Aktie: Washington will Chip-Fernzugriff zügeln",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNM2JIQzY2YjVaQm1pSUJPWWlUQlZxVkRfeEwzOUVwQ19SZ0dydXlDZ1pzRXFGQ1JVRzVGRlZkd0xuNk5mUUdsSWJoRlo2RkJDVzhYY011MTk5eUtsWXlkeGkwNXMyN1FrR1BrY2w2RFgxdF9XeGM3Z2NxQkpLbFRjLUJpRXVFUFdQbWxiQVRlb1k?oc=5",
+   "quelle": "Finanztrends",
+   "zeit": "2026-12-23T03:50:10Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Nebius Aktie: Washington will Chip-Fernzugriff zügeln",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-23T04:07:13Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 29,
+    "mittel": 0.78,
+    "streuung": 3.31,
+    "treffer": null,
+    "mittel_3d": 0.94,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.2,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "CRWV,SMH",
+    "start": 93.03,
+    "markt_start": 152.31559178232544,
+    "seit": 0.0
+   }
+  },
   {
    "key": "45bc9e8a0259f8:NBIS",
    "ticker": "NBIS",
@@ -341,6 +483,135 @@
     "vergleich": "XLK",
     "start": 341.54,
     "markt_start": 164.74,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "0ae46782e22f83:IONQ",
+   "ticker": "IONQ",
+   "titel": "AI Risk, Security and Governance in 2027 – What CEOs and Boards Need to Know and Do",
+   "titel_original": "AI Risk, Security and Governance in 2027 – What CEOs and Boards Need to Know and Do",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVUtvNVkwdDhqWnNrV1FpMUN6Z194YlZhZkV0dldFaGZUay00Mmd1NXp5SGZha3QwUGNkTFBVUzFsS1kzOUFYTUVvRW9VQmg4UDVLWkpwTVFPYjJ6VHJ4LUdLbXVoSW5oaDduLVRyYUpseVdjZ3hlRnVkWF9SaFRPM29xRE9oR3k0WTNpNEJQbUdiWGhILXJpaW80YWRKaDBKeV82cnRJNUNxa28?oc=5",
+   "quelle": "IBM",
+   "zeit": "2026-12-23T03:15:16Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "AI Risk, Security and Governance in 2027 – What CEOs and Boards Need to Know and Do",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-23T04:07:13Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 29,
+    "mittel": 0.78,
+    "streuung": 3.31,
+    "treffer": null,
+    "mittel_3d": 0.94,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.2,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "QBTS,RGTI",
+    "start": 32.7,
+    "markt_start": 10.336256575762814,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "0ae46782e22f83:QBTS",
+   "ticker": "QBTS",
+   "titel": "AI Risk, Security and Governance in 2027 – What CEOs and Boards Need to Know and Do",
+   "titel_original": "AI Risk, Security and Governance in 2027 – What CEOs and Boards Need to Know and Do",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVUtvNVkwdDhqWnNrV1FpMUN6Z194YlZhZkV0dldFaGZUay00Mmd1NXp5SGZha3QwUGNkTFBVUzFsS1kzOUFYTUVvRW9VQmg4UDVLWkpwTVFPYjJ6VHJ4LUdLbXVoSW5oaDduLVRyYUpseVdjZ3hlRnVkWF9SaFRPM29xRE9oR3k0WTNpNEJQbUdiWGhILXJpaW80YWRKaDBKeV82cnRJNUNxa28?oc=5",
+   "quelle": "IBM",
+   "zeit": "2026-12-23T03:15:16Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "AI Risk, Security and Governance in 2027 – What CEOs and Boards Need to Know and Do",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-23T04:07:13Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 29,
+    "mittel": 0.78,
+    "streuung": 3.31,
+    "treffer": null,
+    "mittel_3d": 0.94,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.2,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,RGTI",
+    "start": 9.38,
+    "markt_start": 19.299041426972483,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "0ae46782e22f83:RGTI",
+   "ticker": "RGTI",
+   "titel": "AI Risk, Security and Governance in 2027 – What CEOs and Boards Need to Know and Do",
+   "titel_original": "AI Risk, Security and Governance in 2027 – What CEOs and Boards Need to Know and Do",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVUtvNVkwdDhqWnNrV1FpMUN6Z194YlZhZkV0dldFaGZUay00Mmd1NXp5SGZha3QwUGNkTFBVUzFsS1kzOUFYTUVvRW9VQmg4UDVLWkpwTVFPYjJ6VHJ4LUdLbXVoSW5oaDduLVRyYUpseVdjZ3hlRnVkWF9SaFRPM29xRE9oR3k0WTNpNEJQbUdiWGhILXJpaW80YWRKaDBKeV82cnRJNUNxa28?oc=5",
+   "quelle": "IBM",
+   "zeit": "2026-12-23T03:15:16Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "AI Risk, Security and Governance in 2027 – What CEOs and Boards Need to Know and Do",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-23T04:07:13Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 29,
+    "mittel": 0.78,
+    "streuung": 3.31,
+    "treffer": null,
+    "mittel_3d": 0.94,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.2,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,QBTS",
+    "start": 11.39,
+    "markt_start": 17.513594719531454,
     "seit": 0.0
    }
   },
@@ -3074,6 +3345,135 @@
     "vergleich": "SMH",
     "start": 134.93,
     "markt_start": 443.85,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "ef063ef1d78ff8:IONQ",
+   "ticker": "IONQ",
+   "titel": "IBM Dec 2026 257.500 put (IBM261224P00257500) interactive stock chart",
+   "titel_original": "IBM Dec 2026 257.500 put (IBM261224P00257500) interactive stock chart",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE93Z0wxcWVmNFBEVTkwY3A1MDhxVVFQSGUzYTV5X2wxNHR2WUU0SEx1OHB4UFh1cjFvY0gwQUxjSnl5RFhwQUhLdFJ1MzNvaG14LXMwbmd6ZGx5RlBKa1NtbmJScnllTG5fazkzRA?oc=5",
+   "quelle": "Yahoo Finance Australia",
+   "zeit": "2026-12-23T00:39:14Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM Dec 2026 257.500 put (IBM261224P00257500) interactive stock chart",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-23T04:07:13Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 29,
+    "mittel": 0.78,
+    "streuung": 3.31,
+    "treffer": null,
+    "mittel_3d": 0.94,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.2,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "QBTS,RGTI",
+    "start": 32.7,
+    "markt_start": 10.336256575762814,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "ef063ef1d78ff8:QBTS",
+   "ticker": "QBTS",
+   "titel": "IBM Dec 2026 257.500 put (IBM261224P00257500) interactive stock chart",
+   "titel_original": "IBM Dec 2026 257.500 put (IBM261224P00257500) interactive stock chart",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE93Z0wxcWVmNFBEVTkwY3A1MDhxVVFQSGUzYTV5X2wxNHR2WUU0SEx1OHB4UFh1cjFvY0gwQUxjSnl5RFhwQUhLdFJ1MzNvaG14LXMwbmd6ZGx5RlBKa1NtbmJScnllTG5fazkzRA?oc=5",
+   "quelle": "Yahoo Finance Australia",
+   "zeit": "2026-12-23T00:39:14Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM Dec 2026 257.500 put (IBM261224P00257500) interactive stock chart",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-23T04:07:13Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 29,
+    "mittel": 0.78,
+    "streuung": 3.31,
+    "treffer": null,
+    "mittel_3d": 0.94,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.2,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,RGTI",
+    "start": 9.38,
+    "markt_start": 19.299041426972483,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "ef063ef1d78ff8:RGTI",
+   "ticker": "RGTI",
+   "titel": "IBM Dec 2026 257.500 put (IBM261224P00257500) interactive stock chart",
+   "titel_original": "IBM Dec 2026 257.500 put (IBM261224P00257500) interactive stock chart",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE93Z0wxcWVmNFBEVTkwY3A1MDhxVVFQSGUzYTV5X2wxNHR2WUU0SEx1OHB4UFh1cjFvY0gwQUxjSnl5RFhwQUhLdFJ1MzNvaG14LXMwbmd6ZGx5RlBKa1NtbmJScnllTG5fazkzRA?oc=5",
+   "quelle": "Yahoo Finance Australia",
+   "zeit": "2026-12-23T00:39:14Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM Dec 2026 257.500 put (IBM261224P00257500) interactive stock chart",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-23T04:07:13Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 29,
+    "mittel": 0.78,
+    "streuung": 3.31,
+    "treffer": null,
+    "mittel_3d": 0.94,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.2,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,QBTS",
+    "start": 11.39,
+    "markt_start": 17.513594719531454,
     "seit": 0.0
    }
   },
@@ -21357,6 +21757,53 @@
    }
   },
   {
+   "key": "bff9065d02bd0f:NVDA",
+   "ticker": "NVDA",
+   "titel": "SK Hynix Aktie: TrendForce rudert bei DRAM zurück!",
+   "titel_original": "SK Hynix Aktie: TrendForce rudert bei DRAM zurück!",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOczZocXk0VHBEQktzS3RHV0VmOGhyZEtJZzRDMGtuX2g2bTlVelBxODhla094cDNnVEpTUmo3TDBfdHl0ZFkzN1BlTFo5Tzk5QnF5NzRuOUJiQnhPMnZTc3h3ZUZYcjBzdVNUdFo4dDk1RWJoek5DeFk1RUJvVTZYVS1fc1RrWFZJUzNr?oc=5",
+   "quelle": "Finanztrends",
+   "zeit": "2026-12-22T16:36:07Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "sk-hynix"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "SK Hynix Aktie: TrendForce rudert bei DRAM zurück!",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-23T04:07:13Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 29,
+    "mittel": 0.78,
+    "streuung": 3.31,
+    "treffer": null,
+    "mittel_3d": 0.94,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.2,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 135.38,
+    "markt_start": 440.64,
+    "15m": -0.43,
+    "15m_b": -0.16,
+    "1h": -0.63,
+    "1h_b": -0.3,
+    "seit": -0.33
+   }
+  },
+  {
    "key": "c78a88e23f606f:NBIS",
    "ticker": "NBIS",
    "titel": "Go.AI and Microsoft Bring a Private AI Option to Financial Services on Azure",
@@ -22494,6 +22941,54 @@
    }
   },
   {
+   "key": "cbc3e6103eb348:NVDA",
+   "ticker": "NVDA",
+   "titel": "This AI Stock Will Beat Nvidia in 2027 (Hint: It's Not Alphabet or Broadcom)",
+   "titel_original": "This AI Stock Will Beat Nvidia in 2027 (Hint: It's Not Alphabet or Broadcom)",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTXpLdUsyTE9MbkxnWVctMUt6VGhjeGI5aEs3QjV0LVBlMHo4aldJWWxwTFR5SzlralZuMUJnUzhJRDNRQ01tMEYwMTVNU2d0MUNtOGpqUGs4cjFINDV1Skk3NFVjOGwxWEphT0l5bzN6ZEptbkhGZy13OTlUNnV4M1BaYWYwd0sxNkdGdGJkV0IteXRjNFl2N1RZRnRIWWFCWjM3eC16Tkl5d0RMYU42YTk1UGo4NWM?oc=5",
+   "quelle": "The Motley Fool",
+   "zeit": "2026-12-22T16:12:01Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "alphabet",
+    "broadcom"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "This AI Stock Will Beat Nvidia in 2027 (Hint: It's Not Alphabet or Broadcom)",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-23T04:07:13Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 29,
+    "mittel": 0.78,
+    "streuung": 3.31,
+    "treffer": null,
+    "mittel_3d": 0.94,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.2,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 135.2301,
+    "markt_start": 440.02,
+    "15m": 0.11,
+    "15m_b": -0.03,
+    "1h": -0.83,
+    "1h_b": -0.29,
+    "seit": -0.22
+   }
+  },
+  {
    "key": "9a82821f643b32:NVDA",
    "ticker": "NVDA",
    "titel": "Xbox Live outage update: When it will end, what Microsoft is saying",
@@ -23429,6 +23924,53 @@
    }
   },
   {
+   "key": "fd1216e282da7e:NVDA",
+   "ticker": "NVDA",
+   "titel": "Could Trusted Enterprise Data Give Microsoft an Edge in the AI Agent Race?",
+   "titel_original": "Could Trusted Enterprise Data Give Microsoft an Edge in the AI Agent Race?",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQb05Ob1dZZnpSc3FqSTMxc2RCTElBTzRMeE0xMGtrdlFOVFVIVm95RDQ4X2FDTTZ1d1Z1NmFhWVVxemZEQk9vR0tYQTQxTU5mcW5BRG9qRzRETzRDalNuTW9KUzBtWXNCVFAtNURoQmJuME51TTNZSzNlUEZrZG5LTy0zemhOSkcwY3c2bmp4b3prOFhOVFNPcGdrYmJHZVdz?oc=5",
+   "quelle": "Cloud Wars",
+   "zeit": "2026-12-22T16:00:00Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Could Trusted Enterprise Data Give Microsoft an Edge in the AI Agent Race?",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-23T04:07:13Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 29,
+    "mittel": 0.78,
+    "streuung": 3.31,
+    "treffer": null,
+    "mittel_3d": 0.94,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.2,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 135.2301,
+    "markt_start": 440.02,
+    "15m": 0.13,
+    "15m_b": 0.17,
+    "1h": -0.32,
+    "1h_b": -0.19,
+    "seit": -0.22
+   }
+  },
+  {
    "key": "6736e77abc1da2:NVDA",
    "ticker": "NVDA",
    "titel": "Nvidia Stock Just Did Something It’s Done Only Twice Since April 2025. Here’s What History Says Is Coming Next.",
@@ -23610,6 +24152,53 @@
     "1h": -0.23,
     "1h_b": 0.21,
     "seit": 0.35
+   }
+  },
+  {
+   "key": "0f0ba04ca348c7:NVDA",
+   "ticker": "NVDA",
+   "titel": "Microsoft: Xbox-Live-Ausfall trifft Spieler mitten im Weihnachtsgeschäft",
+   "titel_original": "Microsoft: Xbox-Live-Ausfall trifft Spieler mitten im Weihnachtsgeschäft",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWC1wSV9qWTFpb3UxcW5HNzJ3YWg3dmkxdE54WG1kRkdtTExVWWU5VUt3TXNiWGxzYzBNUllLRkdLQjBlQjRneF9IdTQ2NEtDalM1RURzaUt4VG03NEFveXl6RlFRcy13Mld2Wm5XaTVLRWJ5eWhCOEM0UVFFQlNuT0F3MWFxRHlydHJXQlZqVl9MTUlvbk5jRGtRbHduLXVYMmhWTUM5YXhibUMzbFp0RTFXZ1Mta1E0b2ZoQVBvbkE0d0U?oc=5",
+   "quelle": "Investing.com Deutsch",
+   "zeit": "2026-12-22T15:53:00Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Microsoft: Xbox-Live-Ausfall trifft Spieler mitten im Weihnachtsgeschäft",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-23T04:07:13Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 29,
+    "mittel": 0.78,
+    "streuung": 3.31,
+    "treffer": null,
+    "mittel_3d": 0.94,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.2,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 135.345,
+    "markt_start": 440.43,
+    "15m": 0.05,
+    "15m_b": 0.18,
+    "1h": -0.4,
+    "1h_b": -0.17,
+    "seit": -0.31
    }
   },
   {
@@ -80490,6 +81079,56 @@
     "1h_b": -0.14,
     "1d": -8.46,
     "1d_b": -2.92
+   }
+  },
+  {
+   "key": "30b6c7e6993bf3:AAPL",
+   "ticker": "AAPL",
+   "titel": "Nvidia NVDA, AMD, TSMC Stock Face New China Export Risks as US Senate Advances Chip Control",
+   "titel_original": "Nvidia NVDA, AMD, TSMC Stock Face New China Export Risks as US Senate Advances Chip Control",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQWHp4b2xTc0JidWMyQzZOWVh0V1lKMktSV1JfVUpranFOOEF2WkFPMEhpalpNaTIzNkhwNUZuWEptdzJTcG5PNVBXSG1YdzJRQ3hwaHBNTWxfaGdGY0JYeFBudGxOcVJmVUh5dEM5SENsZmJjZ05VektYTlBfUjJhX05kSFJQLWVQVGc5cHRVM1JpM3JOUmhZZzRWY2Z0UkVvUXBja1N1cFdBcXdPRndZVVZxdWM0QjRHcTdjcmRLM29lTVJYY1BQVTFtM20?oc=5",
+   "quelle": "FXLeaders",
+   "zeit": "2026-12-21T17:14:42Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "china",
+    "tsmc"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Nvidia NVDA, AMD, TSMC Stock Face New China Export Risks as US Senate Advances Chip Control",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-23T04:07:13Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 29,
+    "mittel": 0.78,
+    "streuung": 3.31,
+    "treffer": null,
+    "mittel_3d": 0.94,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.2,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "XLK",
+    "start": 339.01,
+    "markt_start": 167.23,
+    "15m": 0.52,
+    "15m_b": 0.02,
+    "1h": 0.6,
+    "1h_b": 0.2,
+    "1d": 0.55,
+    "1d_b": 2.97,
+    "seit": 0.75
    }
   },
   {
