@@ -1,6 +1,292 @@
 {
- "stand": "2026-12-23T05:52:18Z",
+ "stand": "2026-12-23T06:07:27Z",
  "meldungen": [
+  {
+   "key": "9c7b2f9e65d4b4:MP",
+   "ticker": "MP",
+   "titel": "MP Materials stock surges 13%: What's driving the rally?",
+   "titel_original": "MP Materials stock surges 13%: What's driving the rally?",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQT0sxdzlZVHJsNlF6MkJaSlBKMDA2MzM0NjJlYTdSc1Nqa29HQlJ0VWJmU3NkSGgxVkdDMnNXRFFOUU5iUExla0VQZFR6bHphNWpkcjRyVWpzajYwdXhONUhwaFpYeTFKNkR2TFZUNEVhY3ZyRndlbV9zZUdnU0lWaVZHeTYzTDVpaUlPMWwxM0ttZlRPMUhxNGVpcG9pd3paOXpxcTgwc1lQc1BjU0o3cVFJSWJCZTYzc19LVmd2RFdzOGV6dFV4SDRtbHpDSFlsU1FkN0xIdw?oc=5",
+   "quelle": "The Economic Times",
+   "zeit": "2026-12-23T06:02:47Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Kurs",
+   "zusammenfassung": "MP Materials stock surges 13%: What's driving the rally?",
+   "wirkung": "Bericht über eine Kursbewegung, eher Folge als Ursache.",
+   "sicherheit": 0.3,
+   "methode": "regel",
+   "gefunden": "2026-12-23T06:07:24Z",
+   "verlaesslich": "unklar",
+   "reaktion": {
+    "vergleich": "REMX",
+    "start": 40.83,
+    "markt_start": 46.59,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "f427a283467b11:NBIS",
+   "ticker": "NBIS",
+   "titel": "Nebius Aktie: Cantor zweifelt am Vineland-Tempo!",
+   "titel_original": "Nebius Aktie: Cantor zweifelt am Vineland-Tempo!",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORmdiZmcxdHVWb2M4SjVkc0gwRjRHcUQydV96X1duc2dhaTJlSE5rMGRwNnZON2VTVTktUGI5dUVlMFNOc2RzOVJaOGtaakVBWWFGbGNkVVVVaE83Ny02RlZ3d0xFclB1SXd3QnNIaGFMa3RQdF8wV0FVMzhvUFN3QWljVGs0Y19UMEhEM0dHQVJhdS03TlJPM3hyZzBYYkk?oc=5",
+   "quelle": "Börse Express",
+   "zeit": "2026-12-23T06:01:05Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Nebius Aktie: Cantor zweifelt am Vineland-Tempo!",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-23T06:07:24Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 29,
+    "mittel": 0.78,
+    "streuung": 3.31,
+    "treffer": null,
+    "mittel_3d": 0.94,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.2,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "CRWV,SMH",
+    "start": 93.03,
+    "markt_start": 152.31559178232544,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "d41ec0b8ce3c8d:NVDA",
+   "ticker": "NVDA",
+   "titel": "Storm-3429: Angreifer nutzen Ivanti-Zugangsdaten für Microsoft Graph",
+   "titel_original": "Storm-3429: Angreifer nutzen Ivanti-Zugangsdaten für Microsoft Graph",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQeVJnd01HR05MdVRSaHFWQ05teUx3cW5UNHIyc2lvRDZmTjJLUVJLYnF2VFJXVmsxNUlPV3ZMTDJxdDZVb2YwUkQ5UWlaQTd1TkRhM0V1TlAyN0FNT3ZrbzhoZWRibmtmMjc2ZUxwSGJ1OFVxREJTYUJuY3FRVG55Q2Vva3JkZlZxdWt4cWVKdEF1WUU4YTBlYUo5dw?oc=5",
+   "quelle": "BornCity",
+   "zeit": "2026-12-23T05:52:06Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Storm-3429: Angreifer nutzen Ivanti-Zugangsdaten für Microsoft Graph",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-23T06:07:24Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 29,
+    "mittel": 0.78,
+    "streuung": 3.31,
+    "treffer": null,
+    "mittel_3d": 0.94,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.2,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 134.93,
+    "markt_start": 443.85,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "d41ec0b8ce3c8d:NBIS",
+   "ticker": "NBIS",
+   "titel": "Storm-3429: Angreifer nutzen Ivanti-Zugangsdaten für Microsoft Graph",
+   "titel_original": "Storm-3429: Angreifer nutzen Ivanti-Zugangsdaten für Microsoft Graph",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQeVJnd01HR05MdVRSaHFWQ05teUx3cW5UNHIyc2lvRDZmTjJLUVJLYnF2VFJXVmsxNUlPV3ZMTDJxdDZVb2YwUkQ5UWlaQTd1TkRhM0V1TlAyN0FNT3ZrbzhoZWRibmtmMjc2ZUxwSGJ1OFVxREJTYUJuY3FRVG55Q2Vva3JkZlZxdWt4cWVKdEF1WUU4YTBlYUo5dw?oc=5",
+   "quelle": "BornCity",
+   "zeit": "2026-12-23T05:52:06Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Storm-3429: Angreifer nutzen Ivanti-Zugangsdaten für Microsoft Graph",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-23T06:07:24Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 29,
+    "mittel": 0.78,
+    "streuung": 3.31,
+    "treffer": null,
+    "mittel_3d": 0.94,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.2,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "CRWV,SMH",
+    "start": 93.03,
+    "markt_start": 152.31559178232544,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "8c50c7001169ee:NVDA",
+   "ticker": "NVDA",
+   "titel": "Will US chip curbs buy Samsung, SK hynix time against Chinese rivals?",
+   "titel_original": "Will US chip curbs buy Samsung, SK hynix time against Chinese rivals?",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE40cFZ5a242SXFRVW5qRmpQTUlqS2V5VHJ6UnVsUTVGbnVQbGRZcUtLLUFyZjlmcGttNWpXUEEtLVNGd2VuY3BvVF9mSklXRHZaTWtmUGsxUQ?oc=5",
+   "quelle": "The Korea Herald",
+   "zeit": "2026-12-23T05:51:02Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "china",
+    "samsung",
+    "sk-hynix"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Will US chip curbs buy Samsung, SK hynix time against Chinese rivals?",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-23T06:07:24Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 29,
+    "mittel": 0.78,
+    "streuung": 3.31,
+    "treffer": null,
+    "mittel_3d": 0.94,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.2,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 134.93,
+    "markt_start": 443.85,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "7b712e1e9d60f3:NVDA",
+   "ticker": "NVDA",
+   "titel": "Dan Ives Says Jensen Huang Has The ‘Wrong View’ On Nvidia Succession — Warns Battle Will Spill Into 2027",
+   "titel_original": "Dan Ives Says Jensen Huang Has The ‘Wrong View’ On Nvidia Succession — Warns Battle Will Spill Into 2027",
+   "link": "https://stocktwits.com/news-articles/markets/equity/dan-ives-jensen-huang-wrong-nvidia-succession-battle-spill-into-2027/cNdKOFeRaIH?.tsrc=rss",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-23T05:48:49Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "jensen-huang"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Dan Ives Says Jensen Huang Has The ‘Wrong View’ On Nvidia Succession — Warns Battle Will Spill Into 2027",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-23T06:07:24Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 29,
+    "mittel": 0.78,
+    "streuung": 3.31,
+    "treffer": null,
+    "mittel_3d": 0.94,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.2,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 134.93,
+    "markt_start": 443.85,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "9ed02f4b93ea14:NVDA",
+   "ticker": "NVDA",
+   "titel": "Worker Seriously Injured in Elevator Pinch Accident at Yongin SK Hynix Construction Site",
+   "titel_original": "Worker Seriously Injured in Elevator Pinch Accident at Yongin SK Hynix Construction Site",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE00dTlHcF83NWVReXdTdzFVZ3AtamRHRFpsS3N4ODZxdURaWHJicGtXNnFGRG8ta0FDRkZVek9OVlh0UlZ6OGJsQlFzVS1XSU1qZ05kZEVKR1dBd0NOVzJSY2J2ZUEtZVFleEhleURR?oc=5",
+   "quelle": "news.sbs.co.kr",
+   "zeit": "2026-12-23T05:46:33Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "sk-hynix"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Worker Seriously Injured in Elevator Pinch Accident at Yongin SK Hynix Construction Site",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-23T06:07:24Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 29,
+    "mittel": 0.78,
+    "streuung": 3.31,
+    "treffer": null,
+    "mittel_3d": 0.94,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.2,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 134.93,
+    "markt_start": 443.85,
+    "seit": 0.0
+   }
+  },
   {
    "key": "4b10d1c603ea6a:AAPL",
    "ticker": "AAPL",
@@ -422,6 +708,49 @@
     "vergleich": "CRWV,SMH",
     "start": 93.03,
     "markt_start": 152.31559178232544,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "f4d0cc213235fa:NVDA",
+   "ticker": "NVDA",
+   "titel": "ChatGPT und Microsoft Office: Gemeinsamer Gesprächsverlauf",
+   "titel_original": "ChatGPT und Microsoft Office: Gemeinsamer Gesprächsverlauf",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTXhGV2c3MWQxY25mbHV4Sm9PSXlkWV9GaXFzTDFfaUxZMDRSTW1KRVJZYmhvQU8xN25BSktGam9Sa0RfOGFJWkExQmpxaUIwUDdEYTdLejVTYUtBMG5yN0REUDIweFc4NTVZcERpNXBpdDhXRTZuZjdrdlQwdktaalhkSVlRYkVUQzlWeWF4emhqZjV4aWpEcXV2WU1LeXUycE1tbkMyV2ZQWnlRTFc0U3FxVXgxZUc1ZEE?oc=5",
+   "quelle": "KarloBag.eu",
+   "zeit": "2026-12-23T05:20:23Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "ChatGPT und Microsoft Office: Gemeinsamer Gesprächsverlauf",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-23T06:07:24Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 29,
+    "mittel": 0.78,
+    "streuung": 3.31,
+    "treffer": null,
+    "mittel_3d": 0.94,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.2,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 134.93,
+    "markt_start": 443.85,
     "seit": 0.0
    }
   },
@@ -2381,6 +2710,49 @@
    "sicherheit": 0.15,
    "methode": "regel",
    "gefunden": "2026-12-23T03:21:51Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 29,
+    "mittel": 0.78,
+    "streuung": 3.31,
+    "treffer": null,
+    "mittel_3d": 0.94,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.2,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "CRWV,SMH",
+    "start": 93.03,
+    "markt_start": 152.31559178232544,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "77311d670aa709:NBIS",
+   "ticker": "NBIS",
+   "titel": "'Unduly Burdensome Regulation': White House Orders Agencies to Police AI Using Existing Laws as Microsoft, OpenAI, Anthropic Seek Tougher Rules",
+   "titel_original": "'Unduly Burdensome Regulation': White House Orders Agencies to Police AI Using Existing Laws as Microsoft, OpenAI, Anthropic Seek Tougher Rules",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZmNIQmVJbGF5NlJhUmlqRGg1a3NzZGZNMTJqSGk0RDhGLThERHdQeGZJeGlNcVF1UEVybHhfTnZPMWRzcVFSQzNGeU9XTzRCZV96aVNzZG84SXNvX3E3aG1BYVhMVDdoWE82VWx4cEduaFk3Y0tuVFZvdFJ0bkY2bUR6MTl2RHFQcHY5YVdXQ1J0MWhqWERBRDhPU3oxYUt2OWJrNl9IZw?oc=5",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-23T03:10:00Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "'Unduly Burdensome Regulation': White House Orders Agencies to Police AI Using Existing Laws as Microsoft, OpenAI, Anthropic Seek Tougher Rules",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-23T06:07:24Z",
    "verlaesslich": "unklar",
    "erfahrung": {
     "n": 29,
@@ -12337,6 +12709,49 @@
    }
   },
   {
+   "key": "c23581dbcc4313:NBIS",
+   "ticker": "NBIS",
+   "titel": "BY9KMF | Mini Future Optionsschein auf CoreWeave Inc von BNP Paribas | DE000BY9KMF2",
+   "titel_original": "BY9KMF | Mini Future Optionsschein auf CoreWeave Inc von BNP Paribas | DE000BY9KMF2",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5IeE5qZVBSZ19vNW1nVTA0UDJ5MEo3RFVFS0FyQmJiblluTnM1LWIxbmlLR3JQQTlGdzVZekE3SUE4UGxKeEhzemdQOWpkQzZxM2JfTFdsNm14WWtxQVRQVVRKQnlaTW9Hb19Z?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-22T20:59:13Z",
+   "via": "coreweave",
+   "via_name": "CoreWeave",
+   "knoten": [
+    "coreweave"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "BY9KMF | Mini Future Optionsschein auf CoreWeave Inc von BNP Paribas | DE000BY9KMF2",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-23T06:07:24Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 29,
+    "mittel": 0.78,
+    "streuung": 3.31,
+    "treffer": null,
+    "mittel_3d": 0.94,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.2,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "CRWV,SMH",
+    "start": 93.07,
+    "markt_start": 152.35845792078626,
+    "seit": -0.04
+   }
+  },
+  {
    "key": "055bd13c54f72b:NVDA",
    "ticker": "NVDA",
    "titel": "PowerToys 0.103.3551: Microsoft baut Leistungsmonitor in Command Palette um",
@@ -17277,6 +17692,147 @@
     "15m_b": -0.03,
     "1h": -0.14,
     "1h_b": -0.02
+   }
+  },
+  {
+   "key": "26693925ec5052:IONQ",
+   "ticker": "IONQ",
+   "titel": "Josh Brown Buys IBM, Says Buyers Are in Control",
+   "titel_original": "Josh Brown Buys IBM, Says Buyers Are in Control",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZ0NLOFRpLW9oV29hOGtpeUU5XzJIV3B4Uld5VHRBZTFKc0hfaUExWnZKWGVVcTltWVZ6aXhoaUJPRTF3QXo2eTVsMDZ1alE3LUVJTnlwUGM2Sl9oSEt5TmtIQ0JSTmpKaGhwNlI0T0ktb2VPRF9oeElNZjl2RnhhRmRUVHRHRV9nLUNTeHVCRkVNMFd2Q3RrNUcxdkI4THJKaHRHYl9QeElFMkVpN3c?oc=5",
+   "quelle": "TradingView",
+   "zeit": "2026-12-22T18:33:53Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Josh Brown Buys IBM, Says Buyers Are in Control",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-23T06:07:24Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 29,
+    "mittel": 0.78,
+    "streuung": 3.31,
+    "treffer": null,
+    "mittel_3d": 0.94,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.2,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "QBTS,RGTI",
+    "start": 33.04,
+    "markt_start": 10.541671594201746,
+    "15m": 0.61,
+    "15m_b": 0.01,
+    "1h": -0.47,
+    "1h_b": -0.04,
+    "seit": -1.03
+   }
+  },
+  {
+   "key": "26693925ec5052:QBTS",
+   "ticker": "QBTS",
+   "titel": "Josh Brown Buys IBM, Says Buyers Are in Control",
+   "titel_original": "Josh Brown Buys IBM, Says Buyers Are in Control",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZ0NLOFRpLW9oV29hOGtpeUU5XzJIV3B4Uld5VHRBZTFKc0hfaUExWnZKWGVVcTltWVZ6aXhoaUJPRTF3QXo2eTVsMDZ1alE3LUVJTnlwUGM2Sl9oSEt5TmtIQ0JSTmpKaGhwNlI0T0ktb2VPRF9oeElNZjl2RnhhRmRUVHRHRV9nLUNTeHVCRkVNMFd2Q3RrNUcxdkI4THJKaHRHYl9QeElFMkVpN3c?oc=5",
+   "quelle": "TradingView",
+   "zeit": "2026-12-22T18:33:53Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Josh Brown Buys IBM, Says Buyers Are in Control",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-23T06:07:24Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 29,
+    "mittel": 0.78,
+    "streuung": 3.31,
+    "treffer": null,
+    "mittel_3d": 0.94,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.2,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,RGTI",
+    "start": 9.5799,
+    "markt_start": 19.57712951379747,
+    "15m": 0.47,
+    "15m_b": -0.2,
+    "1h": -0.76,
+    "1h_b": -0.48,
+    "seit": -2.09
+   }
+  },
+  {
+   "key": "26693925ec5052:RGTI",
+   "ticker": "RGTI",
+   "titel": "Josh Brown Buys IBM, Says Buyers Are in Control",
+   "titel_original": "Josh Brown Buys IBM, Says Buyers Are in Control",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZ0NLOFRpLW9oV29hOGtpeUU5XzJIV3B4Uld5VHRBZTFKc0hfaUExWnZKWGVVcTltWVZ6aXhoaUJPRTF3QXo2eTVsMDZ1alE3LUVJTnlwUGM2Sl9oSEt5TmtIQ0JSTmpKaGhwNlI0T0ktb2VPRF9oeElNZjl2RnhhRmRUVHRHRV9nLUNTeHVCRkVNMFd2Q3RrNUcxdkI4THJKaHRHYl9QeElFMkVpN3c?oc=5",
+   "quelle": "TradingView",
+   "zeit": "2026-12-22T18:33:53Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Josh Brown Buys IBM, Says Buyers Are in Control",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-23T06:07:24Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 29,
+    "mittel": 0.78,
+    "streuung": 3.31,
+    "treffer": null,
+    "mittel_3d": 0.94,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.2,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,QBTS",
+    "start": 11.6,
+    "markt_start": 17.791006042379955,
+    "15m": 0.73,
+    "15m_b": 0.19,
+    "1h": -0.1,
+    "1h_b": 0.51,
+    "seit": -1.81
    }
   },
   {
@@ -56701,6 +57257,53 @@
     "15m_b": -0.49,
     "1h": -4.54,
     "1h_b": -0.49
+   }
+  },
+  {
+   "key": "4decc4639207fe:NBIS",
+   "ticker": "NBIS",
+   "titel": "Why Is Nebius Stock Falling Friday? Nscale Halts Data Center Work",
+   "titel_original": "Why Is Nebius Stock Falling Friday? Nscale Halts Data Center Work",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTWhYMFE0MzIxdDlaMGVsQnlhS252VWVJTXNwbVY5VC1CTjZUMXp1Q0dGcFg0QnVpLW9kQmtrbVgxSk9UQ09ES0YwdGdCV3BRakxaUXppWHRWOWp1LTZOQXRlY3dyT3JqTVBLUC1fbFNHejE5RTZFLWJCOFJHWWtWRmIwN2RJeGp4dDdCQXN1QmlYRHlyLVVNaHlKcjVoZXZTMXhvVnBLNVo1Vjl5Nndxc1oxYlRBdmxhU2VlaQ?oc=5",
+   "quelle": "scanx.trade",
+   "zeit": "2026-12-22T06:23:33Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "ki-boom"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Why Is Nebius Stock Falling Friday? Nscale Halts Data Center Work",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-23T06:07:24Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 29,
+    "mittel": 0.78,
+    "streuung": 3.31,
+    "treffer": null,
+    "mittel_3d": 0.94,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.2,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "CRWV,SMH",
+    "start": 99.4,
+    "markt_start": 159.88597116382664,
+    "15m": -4.75,
+    "15m_b": -0.62,
+    "1h": -4.75,
+    "1h_b": -0.62,
+    "seit": -6.41
    }
   },
   {
