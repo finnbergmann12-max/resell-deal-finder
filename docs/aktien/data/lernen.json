@@ -1,6 +1,6 @@
 {
- "stand": "2026-12-23T20:10:03Z",
- "faelle": 681,
+ "stand": "2026-12-23T20:25:09Z",
+ "faelle": 682,
  "offen": 48,
  "kurve": [
   {
@@ -19,8 +19,8 @@
   },
   {
    "woche": "2026-W52",
-   "faelle": 106,
-   "treffer": 0.48,
+   "faelle": 107,
+   "treffer": 0.49,
    "fehler": 2.06,
    "fehler_ki": null
   }
@@ -237,6 +237,16 @@
    "verlaesslich": "unklar"
   },
   {
+   "kategorie": "Kapital",
+   "richtung": 1,
+   "n": 13,
+   "mittel": -0.36,
+   "streuung": 3.69,
+   "treffer": 0.69,
+   "mittel_3d": -1.24,
+   "verlaesslich": "unklar"
+  },
+  {
    "kategorie": "Zahlen",
    "richtung": 1,
    "n": 13,
@@ -254,16 +264,6 @@
    "streuung": 2.82,
    "treffer": 0.62,
    "mittel_3d": 2.11,
-   "verlaesslich": "unklar"
-  },
-  {
-   "kategorie": "Kapital",
-   "richtung": 1,
-   "n": 12,
-   "mittel": -0.56,
-   "streuung": 3.78,
-   "treffer": 0.67,
-   "mittel_3d": -1.24,
    "verlaesslich": "unklar"
   },
   {
@@ -430,8 +430,8 @@
    "kategorie": "Kurs",
    "richtung": 0,
    "n": 4,
-   "mittel": -0.22,
-   "streuung": 1.45,
+   "mittel": -0.18,
+   "streuung": 1.49,
    "treffer": null,
    "mittel_3d": null,
    "verlaesslich": "unklar"
@@ -517,9 +517,9 @@
    "verlaesslich": "unklar"
   },
   "NVDA": {
-   "n": 165,
+   "n": 166,
    "mittel": 2.35,
-   "streuung": 1.19,
+   "streuung": 1.18,
    "treffer": 0.47,
    "mittel_3d": 4.13,
    "verlaesslich": "unklar"
@@ -581,16 +581,16 @@
    "treffer": 0.22
   },
   {
+   "regel": "Kapital: aktienrückkauf",
+   "richtung": 1,
+   "n": 6,
+   "treffer": 1.0
+  },
+  {
    "regel": "Zahlen: übertrifft",
    "richtung": 2,
    "n": 5,
    "treffer": 0.6
-  },
-  {
-   "regel": "Kapital: aktienrückkauf",
-   "richtung": 1,
-   "n": 5,
-   "treffer": 1.0
   },
   {
    "regel": "Management: rücktritt",
