@@ -1,6 +1,77 @@
 {
- "stand": "2026-12-22T23:51:18Z",
+ "stand": "2026-12-23T00:06:43Z",
  "meldungen": [
+  {
+   "key": "61239fd2443245:NVDA",
+   "ticker": "NVDA",
+   "titel": "Nvidia Stock Falls 40% in Q4 as Inverse NVDA ETFs Surge Over 40%",
+   "titel_original": "Nvidia Stock Falls 40% in Q4 as Inverse NVDA ETFs Surge Over 40%",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdGJaeDFtdGpySlJCLTNPN1hkdDNJMTJUb2wyS1J3c1h5aS1DUEo0anJiakI1UFNKQW0zNlB2enZjQml4dzV6Vy1nUndiMkNoVXRIU0szTC1fb0xwVWIxWEw3ZGtXeHI5Q2xjR05SQ0NxWkE4dlFkaGpFUm5UdV8xckR2SXdzaWZnWm1yN3RGU3luLVlRWVE?oc=5",
+   "quelle": "Coinpaper",
+   "zeit": "2026-12-22T23:55:54Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Kurs",
+   "zusammenfassung": "Nvidia Stock Falls 40% in Q4 as Inverse NVDA ETFs Surge Over 40%",
+   "wirkung": "Bericht über eine Kursbewegung, eher Folge als Ursache.",
+   "sicherheit": 0.3,
+   "methode": "regel",
+   "gefunden": "2026-12-23T00:06:40Z",
+   "verlaesslich": "unklar",
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 134.93,
+    "markt_start": 443.85,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "323b352f7ff2bc:AAPL",
+   "ticker": "AAPL",
+   "titel": "Who Could Overtake Nvidia Within a Decade? Foreign Media Names TSMC as the Most Likely, With the Lowest Growth Hurdle",
+   "titel_original": "Who Could Overtake Nvidia Within a Decade? Foreign Media Names TSMC as the Most Likely, With the Lowest Growth Hurdle",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1XOVVKcVBBUnAxVjNfVVJDNlBNQ19hcEJmRjJoV3VaMkpvYXJiQmV4MXF6RW9WeEY1Y1FPLXNSSmR3MkJmaXZjS1JqR2lnYXMyQ3M3dFk2T25iTFRMTHBhWjlPMTg4eFhIdWNFNll5Wk52cGhqdHc?oc=5",
+   "quelle": "BigGo Finance",
+   "zeit": "2026-12-22T23:55:00Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "tsmc"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Who Could Overtake Nvidia Within a Decade? Foreign Media Names TSMC as the Most Likely, With the Lowest Growth Hurdle",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-23T00:06:40Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 29,
+    "mittel": 0.78,
+    "streuung": 3.31,
+    "treffer": null,
+    "mittel_3d": 0.94,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.2,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "XLK",
+    "start": 341.54,
+    "markt_start": 164.74,
+    "seit": 0.0
+   }
+  },
   {
    "key": "93266e1a3710ee:NVDA",
    "ticker": "NVDA",
@@ -418,6 +489,49 @@
     "vergleich": "CRWV,SMH",
     "start": 93.03,
     "markt_start": 152.31559178232544,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "88e889c1724137:NVDA",
+   "ticker": "NVDA",
+   "titel": "SK hynix to build AI testbed in Silicon Valley to sharpen custom HBM edge",
+   "titel_original": "SK hynix to build AI testbed in Silicon Valley to sharpen custom HBM edge",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9PU3lIamQtNTdHTWlSdUh2RGVuQ1VKNFJIa0tsZEhrVVlob1dHZkxUNXlHRHVraU1vVnZLNlpfaHpEbVpSVmMxeWl2Q0Vod2RWNFlCcE5faw?oc=5",
+   "quelle": "헤럴드경제",
+   "zeit": "2026-12-22T22:54:34Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "sk-hynix"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "SK hynix to build AI testbed in Silicon Valley to sharpen custom HBM edge",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-23T00:06:40Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 29,
+    "mittel": 0.78,
+    "streuung": 3.31,
+    "treffer": null,
+    "mittel_3d": 0.94,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.2,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 134.93,
+    "markt_start": 443.85,
     "seit": 0.0
    }
   },
@@ -5905,6 +6019,53 @@
    }
   },
   {
+   "key": "eef36096ea2702:NVDA",
+   "ticker": "NVDA",
+   "titel": "Chest Extends Microsoft EES Ordering Through March 31",
+   "titel_original": "Chest Extends Microsoft EES Ordering Through March 31",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbVEtR3VMdzNGRDBVaWJSdGE3Mk12aTNVZmRCU05qYUhYV2VWZnNDTEE3enNuRzdGZ21zckpqOHB6bnhNTUlSbnNsY1FkTG5LZ3FwcHE4Vm9FOXNhSVF0QTdCUDVrOWN6dGRrSGlQeGFWSzBiRGZEaHpPaWd3RXNmZXAxZHRIb0hDVjh5SDIwdzB0ZnVJaVE?oc=5",
+   "quelle": "Channel Insider",
+   "zeit": "2026-12-22T19:37:58Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Chest Extends Microsoft EES Ordering Through March 31",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-23T00:06:40Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 29,
+    "mittel": 0.78,
+    "streuung": 3.31,
+    "treffer": null,
+    "mittel_3d": 0.94,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.2,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 135.52,
+    "markt_start": 444.14,
+    "15m": -0.44,
+    "15m_b": 0.09,
+    "1h": -0.45,
+    "1h_b": -0.4,
+    "seit": -0.44
+   }
+  },
+  {
    "key": "1534a0a5b9f476:AAPL",
    "ticker": "AAPL",
    "titel": "Kawasaki Heavy stock joins Foxconn in Taiwan AI robotics venture",
@@ -10628,6 +10789,100 @@
     "seit": 0.13,
     "1h": 0.25,
     "1h_b": -0.3
+   }
+  },
+  {
+   "key": "050e546481d85f:NVDA",
+   "ticker": "NVDA",
+   "titel": "TSMC stock drops more than 4% after sharp reversal and technical breakdown",
+   "titel_original": "TSMC stock drops more than 4% after sharp reversal and technical breakdown",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTE9wVmt2S2p3blRtYnFfdVNud0dweld1bHFWcHN2dFd1bHA0ZGNfLW5Kbjg5X0l3WTlLX0tVNklSU040c1p2anVBTThXVnlnVUhRRzM0bmkzWldDemp1TGZEeldsR0tZck04TlBWdDV4OU00TF9MM1dIV0RyMzgzRlNuNEw0ek9oMDB3?oc=5",
+   "quelle": "Traders Union",
+   "zeit": "2026-12-22T17:48:50Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "tsmc"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "TSMC stock drops more than 4% after sharp reversal and technical breakdown",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-23T00:06:40Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 29,
+    "mittel": 0.78,
+    "streuung": 3.31,
+    "treffer": null,
+    "mittel_3d": 0.94,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.2,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 134.53,
+    "markt_start": 439.19,
+    "15m": 0.39,
+    "15m_b": -0.11,
+    "1h": 0.69,
+    "1h_b": -0.21,
+    "seit": 0.3
+   }
+  },
+  {
+   "key": "774570bba4a02e:NVDA",
+   "ticker": "NVDA",
+   "titel": "SKHY News Today | Why did SK hynix stock drop today?",
+   "titel_original": "SKHY News Today | Why did SK hynix stock drop today?",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9wR0NsMmUzajcyVGNlTkhSWDJsd0JDZ25KSEJXaG5FSTEzTm1iSEdoRG1EQV9wM0ZhdW1JbUZqdXR6a1VOQVhBbG5xX1YyRXd2anVsdmhqQXkzUFFtalVrUw?oc=5",
+   "quelle": "MarketBeat",
+   "zeit": "2026-12-22T17:48:15Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "sk-hynix"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "SKHY News Today | Why did SK hynix stock drop today?",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-23T00:06:40Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 29,
+    "mittel": 0.78,
+    "streuung": 3.31,
+    "treffer": null,
+    "mittel_3d": 0.94,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.2,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 134.53,
+    "markt_start": 439.19,
+    "15m": 0.39,
+    "15m_b": -0.11,
+    "1h": 0.69,
+    "1h_b": -0.21,
+    "seit": 0.3
    }
   },
   {
@@ -41690,6 +41945,147 @@
    }
   },
   {
+   "key": "42a47418f855c6:NBIS",
+   "ticker": "NBIS",
+   "titel": "BE8086 | Open-End Turbo-Optionsschein auf Microsoft von Vontobel | DE000BE80868",
+   "titel_original": "BE8086 | Open-End Turbo-Optionsschein auf Microsoft von Vontobel | DE000BE80868",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1WbEV6T3BmdXhZZWRwblBSdzg4ek12cDdyRmRybmdUUHk1OFR0RzFrbHJZa0xqRVNuTjR6VGsxMFR6VEhYVWtya191YUJIdnZ0OHNBOXM4cU5maXlJcHl1RWJzZlpQaU9CQ0htOA?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-22T07:56:51Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "BE8086 | Open-End Turbo-Optionsschein auf Microsoft von Vontobel | DE000BE80868",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-23T00:06:40Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 29,
+    "mittel": 0.78,
+    "streuung": 3.31,
+    "treffer": null,
+    "mittel_3d": 0.94,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.2,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "CRWV,SMH",
+    "start": 99.4,
+    "markt_start": 159.88597116382664,
+    "15m": -4.75,
+    "15m_b": -0.62,
+    "1h": -4.75,
+    "1h_b": -0.62,
+    "seit": -6.41
+   }
+  },
+  {
+   "key": "9be629b05a7220:NBIS",
+   "ticker": "NBIS",
+   "titel": "BE81CB | Open-End Turbo-Optionsschein auf Microsoft von Vontobel | DE000BE81CB9",
+   "titel_original": "BE81CB | Open-End Turbo-Optionsschein auf Microsoft von Vontobel | DE000BE81CB9",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFByZkJISzBHT2JpQ3ZqX0N5V0tuZDhraDBOVWFIdzdvSHBKSzlXd3hrR1pqSXJJNFJ0SGh3ZXJwRVA2aTZzejQtUFR4Q1Z2SVl2eGtXaHhBVmhORjBNejRORG9xYW5rWlR1LVh6aQ?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-22T07:56:49Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "BE81CB | Open-End Turbo-Optionsschein auf Microsoft von Vontobel | DE000BE81CB9",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-23T00:06:40Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 29,
+    "mittel": 0.78,
+    "streuung": 3.31,
+    "treffer": null,
+    "mittel_3d": 0.94,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.2,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "CRWV,SMH",
+    "start": 99.4,
+    "markt_start": 159.88597116382664,
+    "15m": -4.75,
+    "15m_b": -0.62,
+    "1h": -4.75,
+    "1h_b": -0.62,
+    "seit": -6.41
+   }
+  },
+  {
+   "key": "94a2b26b204339:NBIS",
+   "ticker": "NBIS",
+   "titel": "BE809C | Open-End Turbo-Optionsschein auf Microsoft von Vontobel | DE000BE809C4",
+   "titel_original": "BE809C | Open-End Turbo-Optionsschein auf Microsoft von Vontobel | DE000BE809C4",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBaaURBc3pEOHNuMVFmUDRxTGpvVmtDekF6TU5fVVN2SHg3SWd3RmMwWTdQRTQ4YThObE1WbnVld0hJaHNiRklJdmV4ZWstMTIyX0tNY1otOWJhTEZoc2NmQm1MdDF3emRJaXN6eg?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-22T07:56:47Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "BE809C | Open-End Turbo-Optionsschein auf Microsoft von Vontobel | DE000BE809C4",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-23T00:06:40Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 29,
+    "mittel": 0.78,
+    "streuung": 3.31,
+    "treffer": null,
+    "mittel_3d": 0.94,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.2,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "CRWV,SMH",
+    "start": 99.4,
+    "markt_start": 159.88597116382664,
+    "15m": -4.75,
+    "15m_b": -0.62,
+    "1h": -4.75,
+    "1h_b": -0.62,
+    "seit": -6.41
+   }
+  },
+  {
    "key": "6d222a600f50b1:NBIS",
    "ticker": "NBIS",
    "titel": "BY9HHZ | Mini Future Optionsschein auf CoreWeave Inc von BNP Paribas | DE000BY9HHZ6",
@@ -42195,6 +42591,53 @@
     "15m_b": -0.49,
     "1h": -4.54,
     "1h_b": -0.49
+   }
+  },
+  {
+   "key": "c848602edbe72a:NBIS",
+   "ticker": "NBIS",
+   "titel": "BY9HKZ | Mini Future Optionsschein auf Microsoft von BNP Paribas | DE000BY9HKZ0",
+   "titel_original": "BY9HKZ | Mini Future Optionsschein auf Microsoft von BNP Paribas | DE000BY9HKZ0",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAtT3cyaG9NeVBPRkIwX1JWUjhydmFVQ3ZqSEtEcXY1cm5MajBGdlVyd3dlN01URjZoY1pRS0tEejZxcWxwbnVJeDBsTG9CN0UzM2tmMDk4N2dkVW1xZnhjOGFzOE5YSDBjSlBMaQ?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-22T07:48:36Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "BY9HKZ | Mini Future Optionsschein auf Microsoft von BNP Paribas | DE000BY9HKZ0",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-23T00:06:40Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 29,
+    "mittel": 0.78,
+    "streuung": 3.31,
+    "treffer": null,
+    "mittel_3d": 0.94,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.2,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "CRWV,SMH",
+    "start": 99.4,
+    "markt_start": 159.88597116382664,
+    "15m": -4.75,
+    "15m_b": -0.62,
+    "1h": -4.75,
+    "1h_b": -0.62,
+    "seit": -6.41
    }
   },
   {
@@ -45435,6 +45878,53 @@
     "15m_b": 0.77,
     "1h": -4.37,
     "1h_b": 0.77
+   }
+  },
+  {
+   "key": "bdf5f8f1f02b7d:NBIS",
+   "ticker": "NBIS",
+   "titel": "BE809J | Open-End Turbo-Optionsschein auf Microsoft von Vontobel | DE000BE809J9",
+   "titel_original": "BE809J | Open-End Turbo-Optionsschein auf Microsoft von Vontobel | DE000BE809J9",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1val96Zld3QVdDWXRaT1VxRjl1a1ZnNG5fOU5zNGhvLUc4NjNlQzN5LVpjNkxKMjZFTGJZYk5aWWdmeFFxNzJEVURydjNjcjRsRDVSUm5kOGFGQnphb01ZUWdTMzFSQXBKUG9maQ?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-22T06:28:29Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "BE809J | Open-End Turbo-Optionsschein auf Microsoft von Vontobel | DE000BE809J9",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-23T00:06:40Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 29,
+    "mittel": 0.78,
+    "streuung": 3.31,
+    "treffer": null,
+    "mittel_3d": 0.94,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.2,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "CRWV,SMH",
+    "start": 99.4,
+    "markt_start": 159.88597116382664,
+    "15m": -4.75,
+    "15m_b": -0.62,
+    "1h": -4.75,
+    "1h_b": -0.62,
+    "seit": -6.41
    }
   },
   {
