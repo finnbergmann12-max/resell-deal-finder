@@ -589,7 +589,7 @@
   "15m": -0.92,
   "1h": -0.92,
   "1d": -0.6,
-  "3d": 0.27
+  "3d": 0.3
  },
  "QBTS|2026-12-20|Allgemein|0": {
   "ticker": "QBTS",
@@ -605,7 +605,7 @@
   "15m": 4.08,
   "1h": 4.08,
   "1d": 3.75,
-  "3d": 3.27
+  "3d": 3.28
  },
  "RGTI|2026-12-20|Allgemein|0": {
   "ticker": "RGTI",
@@ -621,7 +621,7 @@
   "15m": 0.52,
   "1h": 0.52,
   "1d": -0.41,
-  "3d": -3.33
+  "3d": -3.36
  },
  "NVDA|2026-12-20|Zahlen|0": {
   "ticker": "NVDA",
@@ -10076,7 +10076,7 @@
   "zahlen_tag": false,
   "15m": -0.08,
   "1h": -0.11,
-  "1d": -0.7,
+  "1d": -0.72,
   "3d": null
  },
  "NBIS|2026-12-22|Allgemein|0": {
@@ -10916,7 +10916,7 @@
   "datum": "2026-12-23",
   "kategorie": "Allgemein",
   "richtung": 0,
-  "meldungen": 112,
+  "meldungen": 113,
   "wichtigkeit": 1,
   "ki": false,
   "erwartung": 0.51,
@@ -10932,7 +10932,7 @@
   "datum": "2026-12-23",
   "kategorie": "Allgemein",
   "richtung": 0,
-  "meldungen": 349,
+  "meldungen": 354,
   "wichtigkeit": 1,
   "ki": false,
   "erwartung": 0.51,
@@ -10970,7 +10970,7 @@
   "erwartung": 0.52,
   "erwartung_ki": null,
   "zahlen_tag": false,
-  "15m": -0.73,
+  "15m": -0.71,
   "1h": -0.72,
   "1d": null,
   "3d": null
@@ -10986,7 +10986,7 @@
   "erwartung": 0.52,
   "erwartung_ki": null,
   "zahlen_tag": false,
-  "15m": 0.74,
+  "15m": 0.73,
   "1h": 0.77,
   "1d": null,
   "3d": null
@@ -11060,10 +11060,10 @@
   "datum": "2026-12-23",
   "kategorie": "Allgemein",
   "richtung": 0,
-  "meldungen": 37,
+  "meldungen": 38,
   "wichtigkeit": 1,
   "ki": false,
-  "erwartung": 0.53,
+  "erwartung": 0.54,
   "erwartung_ki": null,
   "zahlen_tag": false,
   "15m": 2.06,
@@ -11676,6 +11676,22 @@
   "zahlen_tag": false,
   "15m": -0.06,
   "1h": null,
+  "1d": null,
+  "3d": null
+ },
+ "AAPL|2026-12-23|Kapital|1": {
+  "ticker": "AAPL",
+  "datum": "2026-12-23",
+  "kategorie": "Kapital",
+  "richtung": 1,
+  "meldungen": 1,
+  "wichtigkeit": 3,
+  "ki": false,
+  "erwartung": null,
+  "erwartung_ki": null,
+  "zahlen_tag": false,
+  "15m": -0.01,
+  "1h": -0.26,
   "1d": null,
   "3d": null
  }
