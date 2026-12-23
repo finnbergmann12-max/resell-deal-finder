@@ -1,15 +1,21 @@
 {
- "19": {
-  "regel": "Kurs: stürzt",
+ "8": {
+  "regel": "Analysten: downgrade",
   "richtung": -1,
-  "n": 25,
-  "treffer": 0.4
+  "n": 11,
+  "treffer": 0.55
  },
  "20": {
   "regel": "Kurs: steigt",
   "richtung": 1,
   "n": 42,
   "treffer": 0.62
+ },
+ "19": {
+  "regel": "Kurs: stürzt",
+  "richtung": -1,
+  "n": 25,
+  "treffer": 0.4
  },
  "9": {
   "regel": "Recht: klage",
@@ -34,12 +40,6 @@
   "richtung": -1,
   "n": 14,
   "treffer": 0.5
- },
- "8": {
-  "regel": "Analysten: downgrade",
-  "richtung": -1,
-  "n": 11,
-  "treffer": 0.55
  },
  "18": {
   "regel": "Produkt: launch",
