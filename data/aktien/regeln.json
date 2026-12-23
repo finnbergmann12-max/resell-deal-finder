@@ -1,4 +1,22 @@
 {
+ "19": {
+  "regel": "Kurs: stürzt",
+  "richtung": -1,
+  "n": 25,
+  "treffer": 0.4
+ },
+ "2": {
+  "regel": "Zahlen: übertrifft",
+  "richtung": 2,
+  "n": 5,
+  "treffer": 0.6
+ },
+ "18": {
+  "regel": "Produkt: launch",
+  "richtung": 1,
+  "n": 25,
+  "treffer": 0.6
+ },
  "8": {
   "regel": "Analysten: downgrade",
   "richtung": -1,
@@ -10,12 +28,6 @@
   "richtung": 1,
   "n": 42,
   "treffer": 0.62
- },
- "19": {
-  "regel": "Kurs: stürzt",
-  "richtung": -1,
-  "n": 25,
-  "treffer": 0.4
  },
  "9": {
   "regel": "Recht: klage",
@@ -41,12 +53,6 @@
   "n": 14,
   "treffer": 0.5
  },
- "18": {
-  "regel": "Produkt: launch",
-  "richtung": 1,
-  "n": 25,
-  "treffer": 0.6
- },
  "7": {
   "regel": "Analysten: upgrade",
   "richtung": 1,
@@ -70,11 +76,5 @@
   "richtung": -1,
   "n": 4,
   "treffer": 0.0
- },
- "2": {
-  "regel": "Zahlen: übertrifft",
-  "richtung": 2,
-  "n": 4,
-  "treffer": 0.75
  }
 }
