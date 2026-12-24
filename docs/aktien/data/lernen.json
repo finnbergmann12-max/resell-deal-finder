@@ -1,7 +1,7 @@
 {
- "stand": "2026-12-24T14:43:28Z",
+ "stand": "2026-12-24T14:58:48Z",
  "faelle": 722,
- "offen": 50,
+ "offen": 51,
  "kurve": [
   {
    "woche": "2026-W50",
@@ -53,7 +53,7 @@
    "mittel": 0.27,
    "streuung": 2.83,
    "treffer": 0.61,
-   "mittel_3d": 0.04,
+   "mittel_3d": 0.06,
    "verlaesslich": "unklar"
   },
   {
@@ -133,7 +133,7 @@
    "mittel": 0.18,
    "streuung": 2.93,
    "treffer": 0.42,
-   "mittel_3d": -0.32,
+   "mittel_3d": -0.3,
    "verlaesslich": "unklar"
   },
   {
@@ -150,10 +150,10 @@
    "kategorie": "Kurs",
    "richtung": 1,
    "n": 23,
-   "mittel": 0.4,
-   "streuung": 3.32,
+   "mittel": 0.39,
+   "streuung": 3.34,
    "treffer": 0.65,
-   "mittel_3d": 0.13,
+   "mittel_3d": 0.19,
    "verlaesslich": "mittel"
   },
   {
@@ -470,8 +470,8 @@
  "aktien": {
   "MP": {
    "n": 33,
-   "mittel": 1.82,
-   "streuung": 5.23,
+   "mittel": 1.81,
+   "streuung": 5.24,
    "treffer": 0.5,
    "mittel_3d": 6.55,
    "verlaesslich": "unklar"
@@ -481,7 +481,7 @@
    "mittel": -0.02,
    "streuung": 2.42,
    "treffer": 0.44,
-   "mittel_3d": 1.97,
+   "mittel_3d": 1.99,
    "verlaesslich": "unklar"
   },
   "AAPL": {
@@ -505,7 +505,7 @@
    "mittel": 0.63,
    "streuung": 2.95,
    "treffer": 0.63,
-   "mittel_3d": 0.5,
+   "mittel_3d": 0.48,
    "verlaesslich": "mittel"
   },
   "NBIS": {
@@ -513,7 +513,7 @@
    "mittel": -1.7,
    "streuung": 2.96,
    "treffer": 0.45,
-   "mittel_3d": -5.09,
+   "mittel_3d": -5.07,
    "verlaesslich": "unklar"
   },
   "NVDA": {
@@ -631,7 +631,7 @@
   "aufrufe_heute": 0,
   "30_tage_usd": 0.0,
   "budget_pro_tag_usd": 0.08,
-  "pause_bis": "2026-12-24T14:57:20Z",
+  "pause_bis": "2026-12-24T20:58:45Z",
   "grund": "Guthaben leer"
  }
 }
