@@ -1,7 +1,7 @@
 {
- "stand": "2026-12-24T17:44:12Z",
- "faelle": 726,
- "offen": 49,
+ "stand": "2026-12-24T17:59:13Z",
+ "faelle": 727,
+ "offen": 48,
  "kurve": [
   {
    "woche": "2026-W50",
@@ -19,9 +19,9 @@
   },
   {
    "woche": "2026-W52",
-   "faelle": 151,
-   "treffer": 0.48,
-   "fehler": 2.17,
+   "faelle": 152,
+   "treffer": 0.47,
+   "fehler": 2.14,
    "fehler_ki": null
   }
  ],
@@ -49,10 +49,10 @@
   {
    "kategorie": "Produkt",
    "richtung": 1,
-   "n": 36,
-   "mittel": 0.28,
-   "streuung": 2.81,
-   "treffer": 0.61,
+   "n": 37,
+   "mittel": 0.21,
+   "streuung": 2.77,
+   "treffer": 0.59,
    "mittel_3d": 0.05,
    "verlaesslich": "unklar"
   },
@@ -180,8 +180,8 @@
    "kategorie": "Politik",
    "richtung": -1,
    "n": 20,
-   "mittel": 1.16,
-   "streuung": 3.03,
+   "mittel": 1.2,
+   "streuung": 2.9,
    "treffer": 0.2,
    "mittel_3d": 1.74,
    "verlaesslich": "mittel"
@@ -470,8 +470,8 @@
  "aktien": {
   "MP": {
    "n": 33,
-   "mittel": 1.82,
-   "streuung": 5.22,
+   "mittel": 1.85,
+   "streuung": 5.18,
    "treffer": 0.5,
    "mittel_3d": 6.68,
    "verlaesslich": "unklar"
@@ -481,7 +481,7 @@
    "mittel": -0.02,
    "streuung": 2.38,
    "treffer": 0.42,
-   "mittel_3d": 1.85,
+   "mittel_3d": 1.86,
    "verlaesslich": "unklar"
   },
   "AAPL": {
@@ -509,10 +509,10 @@
    "verlaesslich": "mittel"
   },
   "NBIS": {
-   "n": 138,
+   "n": 139,
    "mittel": -1.69,
-   "streuung": 2.95,
-   "treffer": 0.45,
+   "streuung": 2.94,
+   "treffer": 0.44,
    "mittel_3d": -5.09,
    "verlaesslich": "unklar"
   },
@@ -539,16 +539,16 @@
    "treffer": 0.54
   },
   {
+   "regel": "Produkt: launch",
+   "richtung": 1,
+   "n": 32,
+   "treffer": 0.59
+  },
+  {
    "regel": "Kurs: stürzt",
    "richtung": -1,
    "n": 31,
    "treffer": 0.39
-  },
-  {
-   "regel": "Produkt: launch",
-   "richtung": 1,
-   "n": 31,
-   "treffer": 0.61
   },
   {
    "regel": "Recht: klage",
