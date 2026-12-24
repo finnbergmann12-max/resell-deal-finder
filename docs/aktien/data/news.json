@@ -1,6 +1,47 @@
 {
- "stand": "2026-12-24T02:41:47Z",
+ "stand": "2026-12-24T02:58:42Z",
  "meldungen": [
+  {
+   "key": "c3c37535fcfff6:AAPL",
+   "ticker": "AAPL",
+   "titel": "How to Find Apple Supplier Stocks by Following One Chip",
+   "titel_original": "How to Find Apple Supplier Stocks by Following One Chip",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9QYzlPZ0hWcld1RnZROFNDMTVPd09qZGFPN1FSMjdGQXltVmlsRVU4WEEzZ3ZjcU9kNF9ZUjcxTllfRklkQTNFZEZTbFgtZ3NCWFNqblVqVUNObmhsVnYwR2w4a01OMXlUMjZ6QXVYMUhlOHlmTzBJ?oc=5",
+   "quelle": "MEXC",
+   "zeit": "2026-12-24T02:46:53Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "How to Find Apple Supplier Stocks by Following One Chip",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-24T02:56:47Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 36,
+    "mittel": 0.91,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.75,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.1,
+    2.3
+   ],
+   "reaktion": {
+    "vergleich": "XLK",
+    "start": 342.43,
+    "markt_start": 166.81,
+    "seit": 0.0
+   }
+  },
   {
    "key": "4a0aa311bb1499:NVDA",
    "ticker": "NVDA",
@@ -84,6 +125,123 @@
     "vergleich": "SMH",
     "start": 140.81,
     "markt_start": 451.68,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "9635c202f4990a:NVDA",
+   "ticker": "NVDA",
+   "titel": "Nvidia stumbled in China; now Intel wants its spot",
+   "titel_original": "Nvidia stumbled in China; now Intel wants its spot",
+   "link": "https://www.thestreet.com/technology/intel-wants-nvidia-china-spot?.tsrc=rss",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-24T02:37:00Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "china",
+    "intel"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Kurs",
+   "zusammenfassung": "Nvidia stumbled in China; now Intel wants its spot",
+   "wirkung": "Bericht über eine Kursbewegung, eher Folge als Ursache.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-24T02:56:47Z",
+   "verlaesslich": "unklar",
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 140.81,
+    "markt_start": 451.68,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "64deb74a535d51:NVDA",
+   "ticker": "NVDA",
+   "titel": "Microsoft Says the New Windows 11 Photos Gallery Was Mostly Coded by AI",
+   "titel_original": "Microsoft Says the New Windows 11 Photos Gallery Was Mostly Coded by AI",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSVlhcFdnUlA2aG8tUWhKR3UzQjM5OU93WXllVUtBNXIxRFNBd0IzSEc5LVlkdDBmc0dQRjdfelVVZDdNblNoNmM2WWlONWZ3ZU15N2xVWHQ3VnhURGFCWTNXOFFmRHNMczNtNjF5azBmei1qZ2ZOU0htckxlLV9EaVY1aEpQNG00elIyYk0tU2xxb2tXeVdNYVZSdU9vT1ZyNFhRR01PM0dPd9IBrwFBVV95cUxQZnlWNS1weUtScXJINHJFTWRkRXVKRnF2WkIyNE90ZHJZTV9QZm5vNF82b0hOQVNzc1BwTXR5bHBaWm9KZ0I0U1lGT0dkVkdQSFlSNFNwbjRmSzFGT2FLZTYzMVFyd2EwM2x5SnlLYVNxMklRazk5cFB6LXc1c2NlUUNrZjN2QUE1QTI0S05hbU82UkFhcU4wQi1HeXE4cHRvVTlhVEtSMDdoQ0txUTVz?oc=5",
+   "quelle": "TechPowerUp",
+   "zeit": "2026-12-24T02:35:41Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Microsoft Says the New Windows 11 Photos Gallery Was Mostly Coded by AI",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-24T02:56:47Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 36,
+    "mittel": 0.91,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.75,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.1,
+    2.3
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 140.81,
+    "markt_start": 451.68,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "64deb74a535d51:NBIS",
+   "ticker": "NBIS",
+   "titel": "Microsoft Says the New Windows 11 Photos Gallery Was Mostly Coded by AI",
+   "titel_original": "Microsoft Says the New Windows 11 Photos Gallery Was Mostly Coded by AI",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSVlhcFdnUlA2aG8tUWhKR3UzQjM5OU93WXllVUtBNXIxRFNBd0IzSEc5LVlkdDBmc0dQRjdfelVVZDdNblNoNmM2WWlONWZ3ZU15N2xVWHQ3VnhURGFCWTNXOFFmRHNMczNtNjF5azBmei1qZ2ZOU0htckxlLV9EaVY1aEpQNG00elIyYk0tU2xxb2tXeVdNYVZSdU9vT1ZyNFhRR01PM0dPd9IBrwFBVV95cUxQZnlWNS1weUtScXJINHJFTWRkRXVKRnF2WkIyNE90ZHJZTV9QZm5vNF82b0hOQVNzc1BwTXR5bHBaWm9KZ0I0U1lGT0dkVkdQSFlSNFNwbjRmSzFGT2FLZTYzMVFyd2EwM2x5SnlLYVNxMklRazk5cFB6LXc1c2NlUUNrZjN2QUE1QTI0S05hbU82UkFhcU4wQi1HeXE4cHRvVTlhVEtSMDdoQ0txUTVz?oc=5",
+   "quelle": "TechPowerUp",
+   "zeit": "2026-12-24T02:35:41Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Microsoft Says the New Windows 11 Photos Gallery Was Mostly Coded by AI",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-24T02:56:47Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 36,
+    "mittel": 0.91,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.75,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.1,
+    2.3
+   ],
+   "reaktion": {
+    "vergleich": "CRWV,SMH",
+    "start": 95.31,
+    "markt_start": 158.67149460441848,
     "seit": 0.0
    }
   },
@@ -301,6 +459,49 @@
    }
   },
   {
+   "key": "f110edc289fbfd:NVDA",
+   "ticker": "NVDA",
+   "titel": "SK Hynix Shares Rebound Over 2% After $10 Billion AI and Semiconductor Investment",
+   "titel_original": "SK Hynix Shares Rebound Over 2% After $10 Billion AI and Semiconductor Investment",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOZVNMS3Q4RHRvQ2tKWlI3X2xRUDNyazYxM0dXamxTWHlsME9MekYwaGZ2X3ZKeW1SOXRRVjBwMWh5MndyalQ4YjBudnpnM2hsYjAzblYxdE0tUUY1SkRQcjZXU24wNjRiUklqOTUzWWRTb3hyYmUyOGdJNTFWN2F6N0FmYW5NU3BROVdqcl9CbmUwb3djejdCYnM0V25ZcFlzRGxFckRSa3IyOUxLWDMxakM3elA0Qk5WbnVWT3pZd1dzS09lTVVvd3NfaXZfbF9TWncxa1RxMA?oc=5",
+   "quelle": "NewsBreak: Local News & Alerts",
+   "zeit": "2026-12-24T02:16:37Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "sk-hynix"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "SK Hynix Shares Rebound Over 2% After $10 Billion AI and Semiconductor Investment",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-24T02:56:47Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 36,
+    "mittel": 0.91,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.75,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.1,
+    2.3
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 140.81,
+    "markt_start": 451.68,
+    "seit": 0.0
+   }
+  },
+  {
    "key": "cc57522ecdd808:NVDA",
    "ticker": "NVDA",
    "titel": "SK Hynix Lines Up $10B For AI And Chips Push, Completes $15B Buyback Ahead Of Deadline",
@@ -489,6 +690,92 @@
    "erwartung": [
     -1.3,
     1.6
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 140.81,
+    "markt_start": 451.68,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "353425eb98c4a1:AAPL",
+   "ticker": "AAPL",
+   "titel": "CTCI Says Reported TSMC U.S. Phase 3 Contract Award Did Not Occur",
+   "titel_original": "CTCI Says Reported TSMC U.S. Phase 3 Contract Award Did Not Occur",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORlMzakV5eHlfQXY3YlAxRGQ3eUU0UVc0MWI1UHcxTm1lV21Hd0ctcFMyUjNzLVNSbnZsUnhPMTc1V08zcDlIREFjSW50MU9tTjhhRDNUUDlkdHVuT2pUT1RiX3Q0cl9hVUV4ekUtaXhaQWstb3ZVSGdXOHFoeERWeVNoVzBlQndkN0hmcW9OR3JWZzdXVUJkNlBJN0czZEo3VE5Xejh5b3dFcThLanZLZGNnYko5MzQ?oc=5",
+   "quelle": "TipRanks",
+   "zeit": "2026-12-24T02:03:40Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "tsmc"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "CTCI Says Reported TSMC U.S. Phase 3 Contract Award Did Not Occur",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-24T02:56:47Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 36,
+    "mittel": 0.91,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.75,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.1,
+    2.3
+   ],
+   "reaktion": {
+    "vergleich": "XLK",
+    "start": 342.43,
+    "markt_start": 166.81,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "353425eb98c4a1:NVDA",
+   "ticker": "NVDA",
+   "titel": "CTCI Says Reported TSMC U.S. Phase 3 Contract Award Did Not Occur",
+   "titel_original": "CTCI Says Reported TSMC U.S. Phase 3 Contract Award Did Not Occur",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORlMzakV5eHlfQXY3YlAxRGQ3eUU0UVc0MWI1UHcxTm1lV21Hd0ctcFMyUjNzLVNSbnZsUnhPMTc1V08zcDlIREFjSW50MU9tTjhhRDNUUDlkdHVuT2pUT1RiX3Q0cl9hVUV4ekUtaXhaQWstb3ZVSGdXOHFoeERWeVNoVzBlQndkN0hmcW9OR3JWZzdXVUJkNlBJN0czZEo3VE5Xejh5b3dFcThLanZLZGNnYko5MzQ?oc=5",
+   "quelle": "TipRanks",
+   "zeit": "2026-12-24T02:03:40Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "tsmc"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "CTCI Says Reported TSMC U.S. Phase 3 Contract Award Did Not Occur",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-24T02:56:47Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 36,
+    "mittel": 0.91,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.75,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.1,
+    2.3
    ],
    "reaktion": {
     "vergleich": "SMH",
@@ -836,6 +1123,49 @@
     "vergleich": "XLK",
     "start": 342.43,
     "markt_start": 166.81,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "2b876cba652849:NVDA",
+   "ticker": "NVDA",
+   "titel": "U.S. Stocks Close Higher, Lifting Taiwan Shares 189 Points; TSMC Opens Up NT$45 to Reclaim NT$2,100",
+   "titel_original": "U.S. Stocks Close Higher, Lifting Taiwan Shares 189 Points; TSMC Opens Up NT$45 to Reclaim NT$2,100",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5vaDNYRF9ER2ZYMzhzV1QzbUZERHRPZVNHMW90NXEzQUNES0lEOWNsTUlWVzV2TW9mVFJBTWNENmU2c2FCMjB5QVVkYUdWS2pFSGE2cXFrT2lIV3Z1cGtBVWhsYnQ4YXRKOXRGSTQ1ZkxhNEVIR3c?oc=5",
+   "quelle": "BigGo Finance",
+   "zeit": "2026-12-24T01:55:00Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "tsmc"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "U.S. Stocks Close Higher, Lifting Taiwan Shares 189 Points; TSMC Opens Up NT$45 to Reclaim NT$2,100",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-24T02:56:47Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 36,
+    "mittel": 0.91,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.75,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.1,
+    2.3
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 140.81,
+    "markt_start": 451.68,
     "seit": 0.0
    }
   },
@@ -31804,6 +32134,53 @@
     "15m_b": 0.41,
     "1h": -0.63,
     "1h_b": 0.41
+   }
+  },
+  {
+   "key": "c6039483303fc8:NBIS",
+   "ticker": "NBIS",
+   "titel": "Microsoft (Securitize Tokenized Stock) Kurs Dollar (MSFT/USD): Chart & News",
+   "titel_original": "Microsoft (Securitize Tokenized Stock) Kurs Dollar (MSFT/USD): Chart & News",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1SdXhMR0prMnRwWGZIOWxRcXRkU2hjNHNvOEJqV2FpY3BIcUdEYXBSTE1wNmtINkRMU2Rxakd3U2dEQU1fc0pRdGNLR1dlaXc3SWtJQV83QmlReTBkVkJGeXU5bnlfN0toN2JpTGhoMHhDUlNFSEJvOEpCUQ?oc=5",
+   "quelle": "Coingecko",
+   "zeit": "2026-12-23T13:11:46Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Microsoft (Securitize Tokenized Stock) Kurs Dollar (MSFT/USD): Chart & News",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-24T02:56:47Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 36,
+    "mittel": 0.91,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.75,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.1,
+    2.3
+   ],
+   "reaktion": {
+    "vergleich": "CRWV,SMH",
+    "start": 93.07,
+    "markt_start": 152.35845792078626,
+    "15m": 0.18,
+    "15m_b": -0.2,
+    "1h": 0.18,
+    "1h_b": -0.2,
+    "seit": 2.41
    }
   },
   {
