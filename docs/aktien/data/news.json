@@ -1,6 +1,413 @@
 {
- "stand": "2026-12-24T13:43:38Z",
+ "stand": "2026-12-24T13:58:21Z",
  "meldungen": [
+  {
+   "key": "28bd3ab1e3b3ff:NVDA",
+   "ticker": "NVDA",
+   "titel": "Aktionäre haben es in der Hand, den nächsten Nvidia-Skandal zu verhindern",
+   "titel_original": "Aktionäre haben es in der Hand, den nächsten Nvidia-Skandal zu verhindern",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWUZFVllqZGNIQVpSVWZSWEoxTVpCclY1cDM3Z0hCV0gtRjF2LVo2NDRESHhQcHhQUXlDbi1WejdGdW4zX2hDSnlDLTJCRllwR09zQ01vVF9DVmFaWlV3bWUyZ3VMczBfRzMyTHFZZDhlbTdyenpHR1dFQ01rNWhrZkp2S3pkNjUtV3NBVmZKOEM5cEZJWFBLM2VUY2k?oc=5",
+   "quelle": "aktien.news",
+   "zeit": "2026-12-24T13:52:38Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Aktionäre haben es in der Hand, den nächsten Nvidia-Skandal zu verhindern",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-24T13:58:17Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 36,
+    "mittel": 0.91,
+    "streuung": 3.45,
+    "treffer": null,
+    "mittel_3d": 1.75,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.1,
+    2.3
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 140.81,
+    "markt_start": 451.68,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "c90223cfe646d5:IONQ",
+   "ticker": "IONQ",
+   "titel": "IBM is projected to rejoin the Dogs of the Dow, with its 2.4% yield ranking eighth at the Dec. 23 close.",
+   "titel_original": "IBM is projected to rejoin the Dogs of the Dow, with its 2.4% yield ranking eighth at the Dec. 23 close.",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE91YVVJc3I2ZC1GV0R1M3ZES2wxY0Vqc1M4SVBGdUN1dERLVjhFdHItclh2bWtZUUpHZlR6aFpqZWxkeXRJdVJ0NTNkVXNSSW44dWJjV3FYbnZ0Ym0yYWxnNllqSHhvdWllakw4N0ttZHNWNVpPUVE?oc=5",
+   "quelle": "Pluang",
+   "zeit": "2026-12-24T13:48:02Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM is projected to rejoin the Dogs of the Dow, with its 2.4% yield ranking eighth at the Dec. 23 close.",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-24T13:58:17Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 36,
+    "mittel": 0.91,
+    "streuung": 3.45,
+    "treffer": null,
+    "mittel_3d": 1.75,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.1,
+    2.3
+   ],
+   "reaktion": {
+    "vergleich": "QBTS,RGTI",
+    "start": 31.21,
+    "markt_start": 9.77583244537262,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "c90223cfe646d5:QBTS",
+   "ticker": "QBTS",
+   "titel": "IBM is projected to rejoin the Dogs of the Dow, with its 2.4% yield ranking eighth at the Dec. 23 close.",
+   "titel_original": "IBM is projected to rejoin the Dogs of the Dow, with its 2.4% yield ranking eighth at the Dec. 23 close.",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE91YVVJc3I2ZC1GV0R1M3ZES2wxY0Vqc1M4SVBGdUN1dERLVjhFdHItclh2bWtZUUpHZlR6aFpqZWxkeXRJdVJ0NTNkVXNSSW44dWJjV3FYbnZ0Ym0yYWxnNllqSHhvdWllakw4N0ttZHNWNVpPUVE?oc=5",
+   "quelle": "Pluang",
+   "zeit": "2026-12-24T13:48:02Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM is projected to rejoin the Dogs of the Dow, with its 2.4% yield ranking eighth at the Dec. 23 close.",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-24T13:58:17Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 36,
+    "mittel": 0.91,
+    "streuung": 3.45,
+    "treffer": null,
+    "mittel_3d": 1.75,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.1,
+    2.3
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,RGTI",
+    "start": 8.965,
+    "markt_start": 18.240027412260105,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "c90223cfe646d5:RGTI",
+   "ticker": "RGTI",
+   "titel": "IBM is projected to rejoin the Dogs of the Dow, with its 2.4% yield ranking eighth at the Dec. 23 close.",
+   "titel_original": "IBM is projected to rejoin the Dogs of the Dow, with its 2.4% yield ranking eighth at the Dec. 23 close.",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE91YVVJc3I2ZC1GV0R1M3ZES2wxY0Vqc1M4SVBGdUN1dERLVjhFdHItclh2bWtZUUpHZlR6aFpqZWxkeXRJdVJ0NTNkVXNSSW44dWJjV3FYbnZ0Ym0yYWxnNllqSHhvdWllakw4N0ttZHNWNVpPUVE?oc=5",
+   "quelle": "Pluang",
+   "zeit": "2026-12-24T13:48:02Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM is projected to rejoin the Dogs of the Dow, with its 2.4% yield ranking eighth at the Dec. 23 close.",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-24T13:58:17Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 36,
+    "mittel": 0.91,
+    "streuung": 3.45,
+    "treffer": null,
+    "mittel_3d": 1.75,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.1,
+    2.3
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,QBTS",
+    "start": 10.66,
+    "markt_start": 16.727153075164942,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "da52326bbb29d6:NBIS",
+   "ticker": "NBIS",
+   "titel": "NBIS Stock Gains 2.45% as Prepayments May Ease Funding Needs",
+   "titel_original": "NBIS Stock Gains 2.45% as Prepayments May Ease Funding Needs",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcGtadlBBSVFyMGpGbEIzOVF3Q1hpLTNzNWhsYnA5ek5vcjZ1S0EzcXdOajhaTUVmTGpiNmp4UWYyN05IOXRtMC1wNUpLR2Z5X1JmQXRSUGpsckc5NFRudlVpc04wMUtvSnkxb2JBYkpiRVAxYWZrT0YwMHAtTl8tSXU1SjRsTUgtbWFGV1lBSUVCLURQZ3AxcF9JVTNxUVF0WS11Q3BXNjdVazdyb1VTaTgwRUdRQQ?oc=5",
+   "quelle": "JournalArta",
+   "zeit": "2026-12-24T13:48:00Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "NBIS Stock Gains 2.45% as Prepayments May Ease Funding Needs",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-24T13:58:17Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 36,
+    "mittel": 0.91,
+    "streuung": 3.45,
+    "treffer": null,
+    "mittel_3d": 1.75,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.1,
+    2.3
+   ],
+   "reaktion": {
+    "vergleich": "CRWV,SMH",
+    "start": 95.31,
+    "markt_start": 158.67149460441848,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "69f51a75463282:MP",
+   "ticker": "MP",
+   "titel": "Why MP Materials Is Swinging Wildly—and Why That’s Good",
+   "titel_original": "Why MP Materials Is Swinging Wildly—and Why That’s Good",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNjVqYjk0c1M2X2RPY1FUSnlWWDh0U3hGbnlNZ3ZSOC1reFB2dTNITDVRczdrSEw3SnlIMHl2aU84SGNkeTRUejZUcWlBRm85TnFtTXZyLWxZTGp3S2RCdWR2akptdkVPRnI5cmxReno1M21SMTNYekF5cTYxdzl2eE43SXBZTHY4aS1vWg?oc=5",
+   "quelle": "Barron's",
+   "zeit": "2026-12-24T13:48:00Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Why MP Materials Is Swinging Wildly—and Why That’s Good",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-24T13:58:17Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 36,
+    "mittel": 0.91,
+    "streuung": 3.45,
+    "treffer": null,
+    "mittel_3d": 1.75,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.1,
+    2.3
+   ],
+   "reaktion": {
+    "vergleich": "REMX",
+    "start": 40.08,
+    "markt_start": 47.56,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "acdf7c0f35c27a:NVDA",
+   "ticker": "NVDA",
+   "titel": "Microsoft Surface Laptop Ultra With 48GB RAM Gets $1000 Discount at Micro Center",
+   "titel_original": "Microsoft Surface Laptop Ultra With 48GB RAM Gets $1000 Discount at Micro Center",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTmd6bnJGaEM3cHlONlQ0VjBaRWs1ZmsydWN4SXlHMHVzZlpPRkdseVp4NGROc1dzZ09JbzdKS0NnSUZTaHlKblI0TFY0QV9lUTZGcEI4M1BfTENVbWx1WXVSYXBZa055ZjdydVNYbXJnZlpvYWJzd0JNWnlyVEhQZkdiTFdkbGlMSWFjMzd3VldJdw?oc=5",
+   "quelle": "Gizmochina",
+   "zeit": "2026-12-24T13:41:57Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Microsoft Surface Laptop Ultra With 48GB RAM Gets $1000 Discount at Micro Center",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-24T13:58:17Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 36,
+    "mittel": 0.91,
+    "streuung": 3.45,
+    "treffer": null,
+    "mittel_3d": 1.75,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.1,
+    2.3
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 140.81,
+    "markt_start": 451.68,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "acdf7c0f35c27a:NBIS",
+   "ticker": "NBIS",
+   "titel": "Microsoft Surface Laptop Ultra With 48GB RAM Gets $1000 Discount at Micro Center",
+   "titel_original": "Microsoft Surface Laptop Ultra With 48GB RAM Gets $1000 Discount at Micro Center",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTmd6bnJGaEM3cHlONlQ0VjBaRWs1ZmsydWN4SXlHMHVzZlpPRkdseVp4NGROc1dzZ09JbzdKS0NnSUZTaHlKblI0TFY0QV9lUTZGcEI4M1BfTENVbWx1WXVSYXBZa055ZjdydVNYbXJnZlpvYWJzd0JNWnlyVEhQZkdiTFdkbGlMSWFjMzd3VldJdw?oc=5",
+   "quelle": "Gizmochina",
+   "zeit": "2026-12-24T13:41:57Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Microsoft Surface Laptop Ultra With 48GB RAM Gets $1000 Discount at Micro Center",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-24T13:58:17Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 36,
+    "mittel": 0.91,
+    "streuung": 3.45,
+    "treffer": null,
+    "mittel_3d": 1.75,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.1,
+    2.3
+   ],
+   "reaktion": {
+    "vergleich": "CRWV,SMH",
+    "start": 95.31,
+    "markt_start": 158.67149460441848,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "a7943d12b224d2:NVDA",
+   "ticker": "NVDA",
+   "titel": "Nvidia Has a Stronger Profit Shield Against a Brutal Slump",
+   "titel_original": "Nvidia Has a Stronger Profit Shield Against a Brutal Slump",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stronger-profit-shield-against-134143661.html?.tsrc=rss",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-24T13:41:43Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [],
+   "stimmung": 0,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Kurs",
+   "zusammenfassung": "Nvidia Has a Stronger Profit Shield Against a Brutal Slump",
+   "wirkung": "Bericht über eine Kursbewegung, eher Folge als Ursache.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-24T13:58:17Z",
+   "verlaesslich": "unklar",
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 140.81,
+    "markt_start": 451.68,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "e35a3c5cd7a780:NVDA",
+   "ticker": "NVDA",
+   "titel": "7 Reasons Why Nvidia (NVDA) Is a Strong Buy",
+   "titel_original": "7 Reasons Why Nvidia (NVDA) Is a Strong Buy",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOWVN6Ti1VeDdOajFiX0NnNzc0X0MzVnpUaUxzN1ZpRTN5SnFLcmVtT3ZBU3FyNGlhNUZjVHpaTGluRzg4b0F3XzF1Z2pISkozZzI5aXhrZV9zZFBtdkQwTEk2aDZNSlFWaW5NcmdBUUtJVXIxTHZGbHY3Y3lvY1dSbnpHb0o5dGNWMnc?oc=5",
+   "quelle": "Cabot Wealth Network",
+   "zeit": "2026-12-24T13:41:15Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "7 Reasons Why Nvidia (NVDA) Is a Strong Buy",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-24T13:58:17Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 36,
+    "mittel": 0.91,
+    "streuung": 3.45,
+    "treffer": null,
+    "mittel_3d": 1.75,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.1,
+    2.3
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 140.81,
+    "markt_start": 451.68,
+    "seit": 0.0
+   }
+  },
   {
    "key": "4cb2990b8f96c3:MP",
    "ticker": "MP",
@@ -762,6 +1169,49 @@
     "vergleich": "CRWV,SMH",
     "start": 95.31,
     "markt_start": 158.67149460441848,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "d3e73584d813ec:NVDA",
+   "ticker": "NVDA",
+   "titel": "Microsoft warns of unpatched SMB signing vulnerability in Windows",
+   "titel_original": "Microsoft warns of unpatched SMB signing vulnerability in Windows",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQM0tjTlFMb1RkUXI5bkdRSzlXWE1JNS1aajVsMGQzX1M2YmRoRnVOSmdFN1k3UUR3N3lOUWltMmd1c3l2UkdSdDFjNVRIR1ZieGZ4bm5OUndEdlU3VkUxaVg1RzNsdVJGWm9MX1B3ODlPLU51S09JMmxlUjVjSGlMcHppYS1LR0xBYUJ0dzY5SnZGSzlVRE1WNWlEcw?oc=5",
+   "quelle": "SC Media",
+   "zeit": "2026-12-24T13:19:38Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Microsoft warns of unpatched SMB signing vulnerability in Windows",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-24T13:58:17Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 36,
+    "mittel": 0.91,
+    "streuung": 3.45,
+    "treffer": null,
+    "mittel_3d": 1.75,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.1,
+    2.3
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 140.81,
+    "markt_start": 451.68,
     "seit": 0.0
    }
   },
@@ -3353,6 +3803,49 @@
     "vergleich": "XLK",
     "start": 342.43,
     "markt_start": 166.81,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "cbc8ba47b56b09:NBIS",
+   "ticker": "NBIS",
+   "titel": "1981 Rolling Stones Song That Sat Unused for Years Became the Sound of Microsoft's Windows 95 Launch",
+   "titel_original": "1981 Rolling Stones Song That Sat Unused for Years Became the Sound of Microsoft's Windows 95 Launch",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcHNuLV81aVVoMkFBVkFJTnJCa1F2UnYtOWZPUlZUQWNTQXZrcDNuYWNMb3N4WWU5NmpEczBkWGJaY290WUVCNzYtWEdYQVJPc01WVDc2Y3FWbk10OVpwMVdQOUlmY3h3MlEzUThzVDFwRG9YZUlRTWdmNFh4WmFZaC1LNGc2RXV5WUYzRThrbjdyQmN5dmxIV0p4YU4tU0NKek1ZY2dpdC1nMUhQWDZQWFZxeDRIX2dvUTdKTnNQMlJEc0FBUnRRWDVaLUs?oc=5",
+   "quelle": "Parade Magazine",
+   "zeit": "2026-12-24T12:03:00Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "1981 Rolling Stones Song That Sat Unused for Years Became the Sound of Microsoft's Windows 95 Launch",
+   "wirkung": "Produktnachrichten beeinflussen die Umsatzerwartung.",
+   "sicherheit": 0.3,
+   "methode": "regel",
+   "gefunden": "2026-12-24T13:58:17Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 31,
+    "mittel": 0.23,
+    "streuung": 2.93,
+    "treffer": 0.61,
+    "mittel_3d": 0.08,
+    "ebene": "alle",
+    "kategorie": "Produkt"
+   },
+   "erwartung": [
+    -1.3,
+    1.6
+   ],
+   "reaktion": {
+    "vergleich": "CRWV,SMH",
+    "start": 95.31,
+    "markt_start": 158.67149460441848,
     "seit": 0.0
    }
   },
@@ -43294,6 +43787,54 @@
     "seit": 2.61,
     "1h": 1.71,
     "1h_b": -0.8
+   }
+  },
+  {
+   "key": "228a96949b75cc:NBIS",
+   "ticker": "NBIS",
+   "titel": "CoreWeave teams with Bastille to boost data center security with wireless intrusion detection",
+   "titel_original": "CoreWeave teams with Bastille to boost data center security with wireless intrusion detection",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOY0R5SzdiWUpmSWxKUUF5VlI4dEcxOGtIZ3NLOVlpMHRORlExWGlxcHhuTTdpbF9MNVpCeFRGWm10QldVMVpYckF3aVFxWDJMN3JaTWh6YzlhMU4xRVI5NjlBcE1jS3hFUGJCaGtMdGdoU2dHZC15czZFUEZHaVNoTmFZcldoakV2aTFUWlpweEpYRGNUWTBack8xb041aDNOc2hiVlJUMS1WR3c1ekR2YkpCTE9YTWMxTkRnVVV5ekdfSzVNNTlYMGZhckxMUQ?oc=5",
+   "quelle": "ROI-NJ",
+   "zeit": "2026-12-23T17:00:51Z",
+   "via": "coreweave",
+   "via_name": "CoreWeave",
+   "knoten": [
+    "coreweave",
+    "ki-boom"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "CoreWeave teams with Bastille to boost data center security with wireless intrusion detection",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-24T13:58:17Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 36,
+    "mittel": 0.91,
+    "streuung": 3.45,
+    "treffer": null,
+    "mittel_3d": 1.75,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.1,
+    2.3
+   ],
+   "reaktion": {
+    "vergleich": "CRWV,SMH",
+    "start": 92.89,
+    "markt_start": 153.22500660792937,
+    "15m": 1.3,
+    "15m_b": -0.1,
+    "1h": 1.49,
+    "1h_b": -1.04,
+    "seit": 2.61
    }
   },
   {
