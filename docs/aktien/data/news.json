@@ -1,6 +1,223 @@
 {
- "stand": "2026-12-24T23:30:28Z",
+ "stand": "2026-12-24T23:45:26Z",
  "meldungen": [
+  {
+   "key": "3c49af4e6c8ec1:NBIS",
+   "ticker": "NBIS",
+   "titel": "Applied Digital (NASDAQ: APLD) Stock Price Trades At A Fraction Of Its Historical Valuation As CoreWeave Confidence Lifts Shares 8%",
+   "titel_original": "Applied Digital (NASDAQ: APLD) Stock Price Trades At A Fraction Of Its Historical Valuation As CoreWeave Confidence Lifts Shares 8%",
+   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNWW1uV0tLMGtsVzg0d1RLNE5fMmZrNzh2czBsTHJvb1czTUpVTllyRUYzLV9BRFVNaVl5X293Q2ZubzBsTXZWd2ZhS1JyOEVodmFIRFlOZi1TNC1xVXpBSzNXRUl2cmI3QXREOV9VSU10a2pyS0NtMWk3VG9vWHVlaDVjTHctXzh2Mi1CUjFqTU9LcVN0VXFxY3FlcW84Zy15TXFoc2xpWkFfTjdrVnhMcTg1c3NDZTZtdDZsZjlleEN2UHhvSzRzRWNvRHA0Ui1YbjE2djBCSGxGdTkyNFlfRElRRmVqTlF6RVR5OTB5UnVMMlZtaURXblE2cVhXRXp5UUphM3JxOA?oc=5",
+   "quelle": "www.foreignpolicyjournal.com",
+   "zeit": "2026-12-24T23:36:00Z",
+   "via": "coreweave",
+   "via_name": "CoreWeave",
+   "knoten": [
+    "coreweave"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Applied Digital (NASDAQ: APLD) Stock Price Trades At A Fraction Of Its Historical Valuation As CoreWeave Confidence Lifts Shares 8%",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-24T23:45:21Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 43,
+    "mittel": 0.59,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.62,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.3,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "CRWV,SMH",
+    "start": 94.51,
+    "markt_start": 158.8233461270729,
+    "seit": 0.7
+   }
+  },
+  {
+   "key": "226b4db5284871:IONQ",
+   "ticker": "IONQ",
+   "titel": "International Business Machines (IBM) Jumps 1.6%, GF Score 78/100",
+   "titel_original": "International Business Machines (IBM) Jumps 1.6%, GF Score 78/100",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUTFQSlA5OC1PSjZoRU5wWnRVQ2RwYU9DdklqejFHc09yTlRsdG04Nm1vNk5nUmgwODdLLUhHMVdVSHhYSVZEYV84aWQ2dXl3N3pWWXU4aFlCVXB2TUd2NlNUU3lGOUNVd2NGZVZmN3lobTJsSnRLMWNsRmQwN3lMXzc2ZFVXbnFKS2E4WXVlTDRmM1N2aDhIS2ZDVm9VbFk?oc=5",
+   "quelle": "GuruFocus",
+   "zeit": "2026-12-24T23:32:33Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Kurs",
+   "zusammenfassung": "International Business Machines (IBM) Jumps 1.6%, GF Score 78/100",
+   "wirkung": "Bericht über eine Kursbewegung, eher Folge als Ursache.",
+   "sicherheit": 0.3,
+   "methode": "regel",
+   "gefunden": "2026-12-24T23:45:21Z",
+   "verlaesslich": "mittel",
+   "erfahrung": {
+    "n": 23,
+    "mittel": 0.38,
+    "streuung": 3.32,
+    "treffer": 0.65,
+    "mittel_3d": 0.15,
+    "ebene": "alle",
+    "kategorie": "Kurs"
+   },
+   "erwartung": [
+    -1.5,
+    1.9
+   ],
+   "reaktion": {
+    "vergleich": "QBTS,RGTI",
+    "start": 30.91,
+    "markt_start": 9.906942010529788,
+    "seit": 0.36
+   }
+  },
+  {
+   "key": "226b4db5284871:QBTS",
+   "ticker": "QBTS",
+   "titel": "International Business Machines (IBM) Jumps 1.6%, GF Score 78/100",
+   "titel_original": "International Business Machines (IBM) Jumps 1.6%, GF Score 78/100",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUTFQSlA5OC1PSjZoRU5wWnRVQ2RwYU9DdklqejFHc09yTlRsdG04Nm1vNk5nUmgwODdLLUhHMVdVSHhYSVZEYV84aWQ2dXl3N3pWWXU4aFlCVXB2TUd2NlNUU3lGOUNVd2NGZVZmN3lobTJsSnRLMWNsRmQwN3lMXzc2ZFVXbnFKS2E4WXVlTDRmM1N2aDhIS2ZDVm9VbFk?oc=5",
+   "quelle": "GuruFocus",
+   "zeit": "2026-12-24T23:32:33Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Kurs",
+   "zusammenfassung": "International Business Machines (IBM) Jumps 1.6%, GF Score 78/100",
+   "wirkung": "Bericht über eine Kursbewegung, eher Folge als Ursache.",
+   "sicherheit": 0.3,
+   "methode": "regel",
+   "gefunden": "2026-12-24T23:45:21Z",
+   "verlaesslich": "mittel",
+   "erfahrung": {
+    "n": 23,
+    "mittel": 0.38,
+    "streuung": 3.32,
+    "treffer": 0.65,
+    "mittel_3d": 0.15,
+    "ebene": "alle",
+    "kategorie": "Kurs"
+   },
+   "erwartung": [
+    -1.5,
+    1.9
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,RGTI",
+    "start": 9.13,
+    "markt_start": 18.228617610778937,
+    "seit": 0.55
+   }
+  },
+  {
+   "key": "226b4db5284871:RGTI",
+   "ticker": "RGTI",
+   "titel": "International Business Machines (IBM) Jumps 1.6%, GF Score 78/100",
+   "titel_original": "International Business Machines (IBM) Jumps 1.6%, GF Score 78/100",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUTFQSlA5OC1PSjZoRU5wWnRVQ2RwYU9DdklqejFHc09yTlRsdG04Nm1vNk5nUmgwODdLLUhHMVdVSHhYSVZEYV84aWQ2dXl3N3pWWXU4aFlCVXB2TUd2NlNUU3lGOUNVd2NGZVZmN3lobTJsSnRLMWNsRmQwN3lMXzc2ZFVXbnFKS2E4WXVlTDRmM1N2aDhIS2ZDVm9VbFk?oc=5",
+   "quelle": "GuruFocus",
+   "zeit": "2026-12-24T23:32:33Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Kurs",
+   "zusammenfassung": "International Business Machines (IBM) Jumps 1.6%, GF Score 78/100",
+   "wirkung": "Bericht über eine Kursbewegung, eher Folge als Ursache.",
+   "sicherheit": 0.3,
+   "methode": "regel",
+   "gefunden": "2026-12-24T23:45:21Z",
+   "verlaesslich": "mittel",
+   "erfahrung": {
+    "n": 23,
+    "mittel": 0.38,
+    "streuung": 3.32,
+    "treffer": 0.65,
+    "mittel_3d": 0.15,
+    "ebene": "alle",
+    "kategorie": "Kurs"
+   },
+   "erwartung": [
+    -1.5,
+    1.9
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,QBTS",
+    "start": 10.75,
+    "markt_start": 16.799056521126417,
+    "seit": 0.28
+   }
+  },
+  {
+   "key": "61314a17459c78:NVDA",
+   "ticker": "NVDA",
+   "titel": "US Export Bill Passes 331-0, Gives Samsung and SK Hynix Breathing Room Against Chinese Memory Rivals",
+   "titel_original": "US Export Bill Passes 331-0, Gives Samsung and SK Hynix Breathing Room Against Chinese Memory Rivals",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9WZ2c2SkZsRU1Qald1Q0MtX1VJNmpqTFpfcmFiYmVUd1U0NXk2QjB4S2RPcTl4QVhKTEhSdncwWW1MZmFYWTBpRF9tWS1KWS1XMWJVMTFlanZFUU8yRkY4U1hidWJfUnRURWs4Vk5vdE5pRUtObFE?oc=5",
+   "quelle": "BigGo Finance",
+   "zeit": "2026-12-24T23:25:00Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "china",
+    "samsung",
+    "sk-hynix"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "US Export Bill Passes 331-0, Gives Samsung and SK Hynix Breathing Room Against Chinese Memory Rivals",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-24T23:45:21Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 43,
+    "mittel": 0.59,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.62,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.3,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 141.3272,
+    "markt_start": 447.25,
+    "seit": 0.36
+   }
+  },
   {
    "key": "80f885b9931b59:AAPL",
    "ticker": "AAPL",
@@ -40,6 +257,47 @@
     "start": 345.2248,
     "markt_start": 167.14,
     "seit": 0.13
+   }
+  },
+  {
+   "key": "cdf77c30e28347:NBIS",
+   "ticker": "NBIS",
+   "titel": "Can Nebius Group (NBIS) Deliver Its $778 Million Israel AI Deal?",
+   "titel_original": "Can Nebius Group (NBIS) Deliver Its $778 Million Israel AI Deal?",
+   "link": "https://finance.yahoo.com/technology/ai/articles/nebius-group-nbis-deliver-778-231433182.html?.tsrc=rss",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-24T23:14:33Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Can Nebius Group (NBIS) Deliver Its $778 Million Israel AI Deal?",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-24T23:45:21Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 43,
+    "mittel": 0.59,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.62,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.3,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "CRWV,SMH",
+    "start": 94.51,
+    "markt_start": 158.8233461270729,
+    "seit": 0.7
    }
   },
   {
@@ -325,6 +583,92 @@
     "start": 94.51,
     "markt_start": 158.8233461270729,
     "seit": 0.7
+   }
+  },
+  {
+   "key": "7b62ea3efb81f8:AAPL",
+   "ticker": "AAPL",
+   "titel": "Trump Says Chips Are \"All From Taiwan,\" but TSMC Investment Figures Still Diverge",
+   "titel_original": "Trump Says Chips Are \"All From Taiwan,\" but TSMC Investment Figures Still Diverge",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1UNHJhT3JlelFsUlhtbk9DLVZUdGFDOE9WNDhVY21PY180RFQtQkRvT21Ca2E1bVNUS2RfeEFHMUJLSF9LSG1TVEFUX0FRd3FJY3ZtbzJiZTN1dHR1UHBpNXFJR2Z1Z2lqcDlWbDlB?oc=5",
+   "quelle": "International Business Times",
+   "zeit": "2026-12-24T22:27:25Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "tsmc"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Trump Says Chips Are \"All From Taiwan,\" but TSMC Investment Figures Still Diverge",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-24T23:45:21Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 43,
+    "mittel": 0.59,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.62,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.3,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "XLK",
+    "start": 345.2248,
+    "markt_start": 167.14,
+    "seit": 0.13
+   }
+  },
+  {
+   "key": "7b62ea3efb81f8:NVDA",
+   "ticker": "NVDA",
+   "titel": "Trump Says Chips Are \"All From Taiwan,\" but TSMC Investment Figures Still Diverge",
+   "titel_original": "Trump Says Chips Are \"All From Taiwan,\" but TSMC Investment Figures Still Diverge",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1UNHJhT3JlelFsUlhtbk9DLVZUdGFDOE9WNDhVY21PY180RFQtQkRvT21Ca2E1bVNUS2RfeEFHMUJLSF9LSG1TVEFUX0FRd3FJY3ZtbzJiZTN1dHR1UHBpNXFJR2Z1Z2lqcDlWbDlB?oc=5",
+   "quelle": "International Business Times",
+   "zeit": "2026-12-24T22:27:25Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "tsmc"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Trump Says Chips Are \"All From Taiwan,\" but TSMC Investment Figures Still Diverge",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-24T23:45:21Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 43,
+    "mittel": 0.59,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.62,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.3,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 141.3272,
+    "markt_start": 447.25,
+    "seit": 0.36
    }
   },
   {
@@ -9201,6 +9545,53 @@
     "seit": -0.94,
     "1h": -0.57,
     "1h_b": -0.37
+   }
+  },
+  {
+   "key": "2961fd001d5312:NVDA",
+   "ticker": "NVDA",
+   "titel": "SK hynix Inc. (SKHY) stock price, news, quote and history",
+   "titel_original": "SK hynix Inc. (SKHY) stock price, news, quote and history",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE11cm9MY3lEMWNhZUh3Z2VoTjV6WTlhaVVHOWpzOUV4VDl5YVlRbVlTd3dXMzRLZ2VFaUxlWVdxaXRMVDAwVWI5U3VxSFNFWHd4aGc?oc=5",
+   "quelle": "Yahoo Finance UK",
+   "zeit": "2026-12-24T16:22:44Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "sk-hynix"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "SK hynix Inc. (SKHY) stock price, news, quote and history",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-24T23:45:21Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 43,
+    "mittel": 0.59,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.62,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.3,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 143.175,
+    "markt_start": 452.93,
+    "15m": -0.5,
+    "15m_b": -0.28,
+    "1h": -1.2,
+    "1h_b": -0.41,
+    "seit": -0.94
    }
   },
   {
@@ -20184,6 +20575,51 @@
    }
   },
   {
+   "key": "0e79b70e42c4f9:NVDA",
+   "ticker": "NVDA",
+   "titel": "Brad Gerstner Is Buying Nvidia and CoreWeave: \"Too Cheap to Ignore\"",
+   "titel_original": "Brad Gerstner Is Buying Nvidia and CoreWeave: \"Too Cheap to Ignore\"",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQYjNhMTlwU3BjdVBkZmVMMlV0eFdLR2ZQTTJhbk82LU1ibDVDQXZGbUlGZ3gyeGR1NEVSamJWVFM3VjVWUkEtcl9Iei1YRDlEc1ZnSDlwZk1DNHdpbUVFZXVGZ0wtckU5QnB1V2gxa3lpT0dMQVE4dVhORHlHZjNjbWJFenh4RFdXZEszSEpXRzNaREFGVjhIVUJzcEFpUWpHMlB0MUhSaVZVUkw1?oc=5",
+   "quelle": "24/7 Wall St.",
+   "zeit": "2026-12-24T12:52:00Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Brad Gerstner Is Buying Nvidia and CoreWeave: \"Too Cheap to Ignore\"",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-24T23:45:21Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 43,
+    "mittel": 0.59,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.62,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.3,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 140.72,
+    "markt_start": 451.83,
+    "15m": 0.99,
+    "15m_b": 0.91,
+    "1h": 0.99,
+    "1h_b": 0.91,
+    "seit": 0.79
+   }
+  },
+  {
    "key": "6f90f9313e719f:NVDA",
    "ticker": "NVDA",
    "titel": "Nvidia – Kurserholung trotz anhaltender Risiken",
@@ -20647,6 +21083,53 @@
     "1h": 1.22,
     "1h_b": 0.64,
     "seit": -0.12
+   }
+  },
+  {
+   "key": "2665360a15c6a9:NVDA",
+   "ticker": "NVDA",
+   "titel": "Microsoft Uses Claude AI to Rebuild Windows 11 Photos in Five Weeks",
+   "titel_original": "Microsoft Uses Claude AI to Rebuild Windows 11 Photos in Five Weeks",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNTktX2VKYzNJMjVpbjdWX0liXzlidk9HOXlJa2toUGJKNVFCYWljeEpzeUlPemVKdEFkWVdiSXJuRGxJaXVUZXd4UkptSVU1VVBYVHJfOXRHenBwLWhaMFBHNWNYUS1RMWpQcFhFWW5taW1EQl9VMHFSZk8tTy12aktZMDlIbEU1cWZxV2RtNnZsLVB3RktwazVQT3FabGUzTUs5WEpmNXlHUQ?oc=5",
+   "quelle": "Bitcoin Foundation",
+   "zeit": "2026-12-24T12:43:41Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Microsoft Uses Claude AI to Rebuild Windows 11 Photos in Five Weeks",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-24T23:45:21Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 43,
+    "mittel": 0.59,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.62,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.3,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 140.72,
+    "markt_start": 451.83,
+    "15m": 0.99,
+    "15m_b": 0.91,
+    "1h": 0.99,
+    "1h_b": 0.91,
+    "seit": 0.79
    }
   },
   {
