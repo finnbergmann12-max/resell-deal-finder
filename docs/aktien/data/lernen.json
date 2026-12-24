@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-24T16:44:18Z",
+ "stand": "2026-12-24T16:59:04Z",
  "faelle": 723,
  "offen": 52,
  "kurve": [
@@ -93,7 +93,7 @@
    "mittel": 0.57,
    "streuung": 2.58,
    "treffer": 0.31,
-   "mittel_3d": -0.02,
+   "mittel_3d": -0.03,
    "verlaesslich": "mittel"
   },
   {
@@ -173,7 +173,7 @@
    "mittel": 0.2,
    "streuung": 2.74,
    "treffer": 0.33,
-   "mittel_3d": -0.06,
+   "mittel_3d": -0.42,
    "verlaesslich": "mittel"
   },
   {
@@ -370,8 +370,8 @@
    "kategorie": "Kurs",
    "richtung": 0,
    "n": 9,
-   "mittel": 0.19,
-   "streuung": 1.98,
+   "mittel": 0.18,
+   "streuung": 1.96,
    "treffer": null,
    "mittel_3d": null,
    "verlaesslich": "unklar"
@@ -513,12 +513,12 @@
    "mittel": -1.69,
    "streuung": 2.95,
    "treffer": 0.45,
-   "mittel_3d": -5.06,
+   "mittel_3d": -5.07,
    "verlaesslich": "unklar"
   },
   "NVDA": {
    "n": 178,
-   "mittel": 2.43,
+   "mittel": 2.42,
    "streuung": 1.13,
    "treffer": 0.48,
    "mittel_3d": 4.13,
@@ -539,16 +539,16 @@
    "treffer": 0.56
   },
   {
-   "regel": "Produkt: launch",
-   "richtung": 1,
-   "n": 31,
-   "treffer": 0.61
-  },
-  {
    "regel": "Kurs: stürzt",
    "richtung": -1,
    "n": 31,
    "treffer": 0.39
+  },
+  {
+   "regel": "Produkt: launch",
+   "richtung": 1,
+   "n": 31,
+   "treffer": 0.61
   },
   {
    "regel": "Recht: klage",
