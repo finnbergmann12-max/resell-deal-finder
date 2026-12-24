@@ -1,6 +1,47 @@
 {
- "stand": "2026-12-24T07:54:45Z",
+ "stand": "2026-12-24T07:57:17Z",
  "meldungen": [
+  {
+   "key": "c280eaa87ed2e1:NVDA",
+   "ticker": "NVDA",
+   "titel": "SpaceX-Aktie steigt nach Double Catch und massiven Nvidia-Chipaufträgen",
+   "titel_original": "SpaceX-Aktie steigt nach Double Catch und massiven Nvidia-Chipaufträgen",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWXVGeEZZSTJpZVY3SEtqZG1INDY1R1ZfZ08xMFlvQjc5OG5CYlpWdnNiMU9jR0VLTVUydEphbXd0aVgyYUp1SURKX0w1cm5zM1JoaEc0X3FmMDF0cUhkdXNqQVVXRF8xMGhaWlBXMklGQVVFRlI2SEM4eHJ4S3RiamZZY0ZpZHBZazZzWUQ1YnR6cmdXU2lJSWYwNA?oc=5",
+   "quelle": "aktien.news",
+   "zeit": "2026-12-24T07:50:13Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Kurs",
+   "zusammenfassung": "SpaceX-Aktie steigt nach Double Catch und massiven Nvidia-Chipaufträgen",
+   "wirkung": "Bericht über eine Kursbewegung, eher Folge als Ursache.",
+   "sicherheit": 0.3,
+   "methode": "regel",
+   "gefunden": "2026-12-24T07:57:13Z",
+   "verlaesslich": "mittel",
+   "erfahrung": {
+    "n": 21,
+    "mittel": 0.62,
+    "streuung": 2.93,
+    "treffer": 0.67,
+    "mittel_3d": 0.32,
+    "ebene": "alle",
+    "kategorie": "Kurs"
+   },
+   "erwartung": [
+    -1.1,
+    1.8
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 140.81,
+    "markt_start": 451.68,
+    "seit": 0.0
+   }
+  },
   {
    "key": "1a868a3a6b17a0:QBTS",
    "ticker": "QBTS",
@@ -1622,6 +1663,49 @@
    }
   },
   {
+   "key": "2702c2cc0b542c:NVDA",
+   "ticker": "NVDA",
+   "titel": "SK Hynix Commits $10 Billion to New AI and Chip Fund",
+   "titel_original": "SK Hynix Commits $10 Billion to New AI and Chip Fund",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNOE5JcVg4SlZJbWVrcVhqb2RnQzJTX2lwQzBoVVlhc3A3cmhIaXduUVJCT2JrdzhkLXJNOE4wLVFNWXp1cW9ZRFFLQzMxb3B5OHRVaVVVVENrcE1Xa0t4Q0RvVDV6UTV2RF9PVkVGZDNPd3pUMGZla0R4QkFYTHFiNEJ2TEF3aUFjSjB1Um1kRHBQaHdWdHfSAZsBQVVfeXFMTURQTzJhY2JRdG9McERTYzZTekRLalcyNFhUOU5ab2lDZE53VEplYk50MXdEUTBST1FvUS13RlNZYUNOU3BpMHZDUVR4QXVhQjZfdU9ZckJvc1R5ajRacWh2TUxGcjdfdE9BX1NaZDNpN3pNem05TDZpdzBYbnh3MU1GR0poVWhLbzJlM3JhQUxxQVNpNjBFVElDTVU?oc=5",
+   "quelle": "Coinpedia",
+   "zeit": "2026-12-24T06:40:04Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "sk-hynix"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "SK Hynix Commits $10 Billion to New AI and Chip Fund",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-24T07:57:13Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 36,
+    "mittel": 0.91,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.75,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.1,
+    2.3
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 140.81,
+    "markt_start": 451.68,
+    "seit": 0.0
+   }
+  },
+  {
    "key": "7919d4712ec691:NVDA",
    "ticker": "NVDA",
    "titel": "SK Hynix To Invest $10 Bn In AI, Semiconductor Opportunities In 2027",
@@ -2198,6 +2282,49 @@
    "sicherheit": 0.15,
    "methode": "regel",
    "gefunden": "2026-12-24T06:27:03Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 36,
+    "mittel": 0.91,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.75,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.1,
+    2.3
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 140.81,
+    "markt_start": 451.68,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "76f283c2c606c5:NVDA",
+   "ticker": "NVDA",
+   "titel": "Nvidia’s China Chip Trail: Report Uncovers $512 Million in Deals, a Blacklisted AI Developer and Vanishing Paper Trails",
+   "titel_original": "Nvidia’s China Chip Trail: Report Uncovers $512 Million in Deals, a Blacklisted AI Developer and Vanishing Paper Trails",
+   "link": "https://finance.yahoo.com/technology/ai/articles/nvidia-china-chip-trail-report-061715703.html?.tsrc=rss",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-24T06:17:15Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "china"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Nvidia’s China Chip Trail: Report Uncovers $512 Million in Deals, a Blacklisted AI Developer and Vanishing Paper Trails",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-24T07:57:13Z",
    "verlaesslich": "unklar",
    "erfahrung": {
     "n": 36,
@@ -3498,6 +3625,49 @@
    }
   },
   {
+   "key": "c6e60b85b54dc8:NVDA",
+   "ticker": "NVDA",
+   "titel": "SK hynix Inc. Market Cap – KRX:000660",
+   "titel_original": "SK hynix Inc. Market Cap – KRX:000660",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA0MVhrS25EblRHX0Jua0lJVDFpRW9BOW5jbk1ZWXdEY05zLVlFRUUxTW1tTExfTzVyS0hjWkhRcmpqSkZadl9RUmZZUmZ4WERWS3VBT0wtdGtYeEl6NHBDQkJrSWNRYndNcFpURDRoV2wycmFQbXdneA?oc=5",
+   "quelle": "TradingView",
+   "zeit": "2026-12-24T04:58:06Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "sk-hynix"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "SK hynix Inc. Market Cap – KRX:000660",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-24T07:57:13Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 36,
+    "mittel": 0.91,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.75,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.1,
+    2.3
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 140.81,
+    "markt_start": 451.68,
+    "seit": 0.0
+   }
+  },
+  {
    "key": "cd07773bdad069:NVDA",
    "ticker": "NVDA",
    "titel": "SK Hynix pledges $10B investment in AI and semiconductor development fund",
@@ -3800,6 +3970,49 @@
    }
   },
   {
+   "key": "87e9098280666d:NVDA",
+   "ticker": "NVDA",
+   "titel": "AI cuts cost of cyberattacks, allows hackers to target multiple institutions for just 30$: Microsoft",
+   "titel_original": "AI cuts cost of cyberattacks, allows hackers to target multiple institutions for just 30$: Microsoft",
+   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNaVhrOFQyc3Q4ZUlvYk91MXJUWFRKck93Z0JDUFN4M09rTXU5WjlMcW1CM3U2RXJwUHY2QnB0QmVkVjNTa3NISFdmYk1naEFwV0NLU2pUSzR5eXRnaE1TOGp6WkxBRTlLeFZtaXVXYTFfVlFKZzgwaTMyUGpLZ2VBbW9CRjlWbHoyeU54dmVQZGlHQlgzWGQwTks0NVV4d3E5R1BWb1B0NEdtWXo2UjhubnZiMDNkTU1qUVhULU5LQ3V6RlJDUmppNkRXOTIySUpKeWdZdTRjS0V6LTRwUk43ejZZSFA1aHZjazNKTGZRMlNxWEpfb1hxTy1OY29OY1FER0Z3UUpTWWFIeUlV0gGSAkFVX3lxTE1CTUkwcGlOSV9QeF9URUh3WlYxeHBRSnZQZnd4LVRTREFYMjVQZlNUTFZuenRUVkRQZ2tZN19GTlhocjc1R185WXVYV3ZRMVk0Wl9VWXpudFl4N2wtZ2FvSTRYLUhha09yNUhMRVlFTlUyN2Y5eXhNVldMMy1MMXhpTHNndDVtOFlDanQxTk9YT2ZZWFZPZUJlLTMtUWZtaGNHcTAxRGJRaVFlODB4YmNYaTJkeXM3TXBTN0hESzRFLWxnWVRBcWFsSWcxQ1VJVGxRR2JtY0daaVJ1MURZZnU3c3dQemprcG53NHNiQzg2WFVKa3FVd05ZT0FlT3VTSGs0LVV1Um5DdHRBT2lzT3BjX2c?oc=5",
+   "quelle": "The Economic Times",
+   "zeit": "2026-12-24T04:41:49Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "AI cuts cost of cyberattacks, allows hackers to target multiple institutions for just 30$: Microsoft",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-24T07:57:13Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 36,
+    "mittel": 0.91,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.75,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.1,
+    2.3
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 140.81,
+    "markt_start": 451.68,
+    "seit": 0.0
+   }
+  },
+  {
    "key": "626e9d8169baf6:NVDA",
    "ticker": "NVDA",
    "titel": "Microsoft warnt davor, dass KI Unternehmen dazu zwingen wird, mehr für Cybersicherheit auszugeben.",
@@ -3864,6 +4077,49 @@
    "sicherheit": 0.15,
    "methode": "regel",
    "gefunden": "2026-12-24T04:56:55Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 36,
+    "mittel": 0.91,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.75,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.1,
+    2.3
+   ],
+   "reaktion": {
+    "vergleich": "CRWV,SMH",
+    "start": 95.31,
+    "markt_start": 158.67149460441848,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "965e3ce0ec5c34:NBIS",
+   "ticker": "NBIS",
+   "titel": "UNTRACED: Cold Case Detective – Download gratis, og spil i Windows",
+   "titel_original": "UNTRACED: Cold Case Detective – Download gratis, og spil i Windows",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOYkV2ekFXVWc1NmlIUTl1MHptVHgtV0daWFZMdEtvWS1CUmlzUEFTclhYS0RiRDJ4aUladEJnS1RoZ29panFzNkR0M0FEMWMzY1RtVFlRXzhoS2lJVWljVGltUWRkUU5OaGl6MVZYQXFxd3pPUnd1VC1ja0NiTUd5Mg?oc=5",
+   "quelle": "Microsoft",
+   "zeit": "2026-12-24T04:37:59Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "UNTRACED: Cold Case Detective – Download gratis, og spil i Windows",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-24T07:57:13Z",
    "verlaesslich": "unklar",
    "erfahrung": {
     "n": 36,
