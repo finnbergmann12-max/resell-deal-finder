@@ -1,6 +1,6 @@
 {
- "stand": "2026-12-24T14:58:48Z",
- "faelle": 722,
+ "stand": "2026-12-24T15:13:49Z",
+ "faelle": 723,
  "offen": 51,
  "kurve": [
   {
@@ -19,9 +19,9 @@
   },
   {
    "woche": "2026-W52",
-   "faelle": 147,
+   "faelle": 148,
    "treffer": 0.48,
-   "fehler": 2.27,
+   "fehler": 2.25,
    "fehler_ki": null
   }
  ],
@@ -103,7 +103,7 @@
    "mittel": 0.16,
    "streuung": 2.78,
    "treffer": null,
-   "mittel_3d": 0.73,
+   "mittel_3d": 0.67,
    "verlaesslich": "unklar"
   },
   {
@@ -131,17 +131,17 @@
    "richtung": -1,
    "n": 24,
    "mittel": 0.18,
-   "streuung": 2.93,
+   "streuung": 2.92,
    "treffer": 0.42,
-   "mittel_3d": -0.3,
+   "mittel_3d": -0.27,
    "verlaesslich": "unklar"
   },
   {
    "kategorie": "Recht",
    "richtung": 0,
-   "n": 23,
-   "mittel": -0.73,
-   "streuung": 3.0,
+   "n": 24,
+   "mittel": -0.75,
+   "streuung": 2.92,
    "treffer": null,
    "mittel_3d": 0.69,
    "verlaesslich": "unklar"
@@ -173,7 +173,7 @@
    "mittel": 0.2,
    "streuung": 2.74,
    "treffer": 0.33,
-   "mittel_3d": -0.08,
+   "mittel_3d": -0.06,
    "verlaesslich": "mittel"
   },
   {
@@ -481,7 +481,7 @@
    "mittel": -0.02,
    "streuung": 2.42,
    "treffer": 0.44,
-   "mittel_3d": 1.99,
+   "mittel_3d": 1.91,
    "verlaesslich": "unklar"
   },
   "AAPL": {
@@ -497,7 +497,7 @@
    "mittel": -0.35,
    "streuung": 2.07,
    "treffer": 0.44,
-   "mittel_3d": -0.62,
+   "mittel_3d": -0.6,
    "verlaesslich": "unklar"
   },
   "QBTS": {
@@ -505,13 +505,13 @@
    "mittel": 0.63,
    "streuung": 2.95,
    "treffer": 0.63,
-   "mittel_3d": 0.48,
+   "mittel_3d": 0.5,
    "verlaesslich": "mittel"
   },
   "NBIS": {
-   "n": 137,
-   "mittel": -1.7,
-   "streuung": 2.96,
+   "n": 138,
+   "mittel": -1.69,
+   "streuung": 2.95,
    "treffer": 0.45,
    "mittel_3d": -5.07,
    "verlaesslich": "unklar"
@@ -519,9 +519,9 @@
   "NVDA": {
    "n": 178,
    "mittel": 2.43,
-   "streuung": 1.14,
+   "streuung": 1.13,
    "treffer": 0.48,
-   "mittel_3d": 4.16,
+   "mittel_3d": 4.15,
    "verlaesslich": "unklar"
   }
  },
@@ -553,8 +553,8 @@
   {
    "regel": "Recht: klage",
    "richtung": -1,
-   "n": 29,
-   "treffer": 0.31
+   "n": 30,
+   "treffer": 0.33
   },
   {
    "regel": "Übernahme: übernahme",
