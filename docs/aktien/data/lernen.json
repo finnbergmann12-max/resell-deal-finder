@@ -1,7 +1,7 @@
 {
- "stand": "2026-12-24T14:28:23Z",
- "faelle": 682,
- "offen": 90,
+ "stand": "2026-12-24T14:43:28Z",
+ "faelle": 722,
+ "offen": 50,
  "kurve": [
   {
    "woche": "2026-W50",
@@ -19,51 +19,51 @@
   },
   {
    "woche": "2026-W52",
-   "faelle": 107,
-   "treffer": 0.49,
-   "fehler": 2.06,
+   "faelle": 147,
+   "treffer": 0.48,
+   "fehler": 2.27,
    "fehler_ki": null
   }
  ],
  "arten": [
   {
-   "kategorie": "Analysten",
-   "richtung": 1,
-   "n": 37,
-   "mittel": 0.09,
-   "streuung": 3.08,
-   "treffer": 0.59,
-   "mittel_3d": 0.15,
-   "verlaesslich": "unklar"
-  },
-  {
    "kategorie": "Allgemein",
    "richtung": 0,
-   "n": 36,
-   "mittel": 0.91,
-   "streuung": 3.45,
+   "n": 43,
+   "mittel": 0.59,
+   "streuung": 3.47,
    "treffer": null,
-   "mittel_3d": 1.75,
+   "mittel_3d": 1.33,
    "verlaesslich": "unklar"
   },
   {
    "kategorie": "Analysten",
-   "richtung": 0,
-   "n": 34,
-   "mittel": 0.64,
-   "streuung": 3.05,
-   "treffer": null,
-   "mittel_3d": 1.45,
+   "richtung": 1,
+   "n": 39,
+   "mittel": 0.03,
+   "streuung": 3.01,
+   "treffer": 0.56,
+   "mittel_3d": 0.03,
    "verlaesslich": "unklar"
   },
   {
    "kategorie": "Produkt",
    "richtung": 1,
-   "n": 31,
-   "mittel": 0.23,
-   "streuung": 2.93,
+   "n": 36,
+   "mittel": 0.27,
+   "streuung": 2.83,
    "treffer": 0.61,
-   "mittel_3d": 0.08,
+   "mittel_3d": 0.04,
+   "verlaesslich": "unklar"
+  },
+  {
+   "kategorie": "Analysten",
+   "richtung": 0,
+   "n": 35,
+   "mittel": 0.71,
+   "streuung": 3.04,
+   "treffer": null,
+   "mittel_3d": 1.45,
    "verlaesslich": "unklar"
   },
   {
@@ -93,8 +93,18 @@
    "mittel": 0.57,
    "streuung": 2.58,
    "treffer": 0.31,
-   "mittel_3d": -0.04,
+   "mittel_3d": -0.01,
    "verlaesslich": "mittel"
+  },
+  {
+   "kategorie": "Zahlen",
+   "richtung": 0,
+   "n": 26,
+   "mittel": 0.16,
+   "streuung": 2.78,
+   "treffer": null,
+   "mittel_3d": 0.73,
+   "verlaesslich": "unklar"
   },
   {
    "kategorie": "Markt",
@@ -119,32 +129,32 @@
   {
    "kategorie": "Analysten",
    "richtung": -1,
-   "n": 22,
-   "mittel": 0.06,
-   "streuung": 2.97,
-   "treffer": 0.41,
-   "mittel_3d": -0.15,
+   "n": 24,
+   "mittel": 0.18,
+   "streuung": 2.93,
+   "treffer": 0.42,
+   "mittel_3d": -0.32,
    "verlaesslich": "unklar"
   },
   {
    "kategorie": "Recht",
    "richtung": 0,
-   "n": 22,
-   "mittel": -0.91,
-   "streuung": 2.95,
+   "n": 23,
+   "mittel": -0.73,
+   "streuung": 3.0,
    "treffer": null,
    "mittel_3d": 0.69,
    "verlaesslich": "unklar"
   },
   {
-   "kategorie": "Zahlen",
-   "richtung": 0,
-   "n": 22,
-   "mittel": 0.25,
-   "streuung": 2.92,
-   "treffer": null,
-   "mittel_3d": 0.91,
-   "verlaesslich": "unklar"
+   "kategorie": "Kurs",
+   "richtung": 1,
+   "n": 23,
+   "mittel": 0.4,
+   "streuung": 3.32,
+   "treffer": 0.65,
+   "mittel_3d": 0.13,
+   "verlaesslich": "mittel"
   },
   {
    "kategorie": "Management",
@@ -157,24 +167,34 @@
    "verlaesslich": "unklar"
   },
   {
-   "kategorie": "Kurs",
-   "richtung": 1,
+   "kategorie": "Lieferkette",
+   "richtung": -1,
    "n": 21,
-   "mittel": 0.62,
-   "streuung": 2.93,
-   "treffer": 0.67,
-   "mittel_3d": 0.32,
+   "mittel": 0.2,
+   "streuung": 2.74,
+   "treffer": 0.33,
+   "mittel_3d": -0.08,
    "verlaesslich": "mittel"
   },
   {
-   "kategorie": "Lieferkette",
+   "kategorie": "Politik",
    "richtung": -1,
    "n": 20,
-   "mittel": 0.05,
-   "streuung": 2.72,
-   "treffer": 0.35,
-   "mittel_3d": -0.57,
+   "mittel": 1.16,
+   "streuung": 3.03,
+   "treffer": 0.2,
+   "mittel_3d": 1.77,
    "verlaesslich": "mittel"
+  },
+  {
+   "kategorie": "Auftrag",
+   "richtung": 1,
+   "n": 20,
+   "mittel": -0.6,
+   "streuung": 3.48,
+   "treffer": 0.4,
+   "mittel_3d": 0.01,
+   "verlaesslich": "unklar"
   },
   {
    "kategorie": "Markt",
@@ -184,16 +204,6 @@
    "streuung": 3.55,
    "treffer": 0.53,
    "mittel_3d": -0.14,
-   "verlaesslich": "unklar"
-  },
-  {
-   "kategorie": "Auftrag",
-   "richtung": 1,
-   "n": 19,
-   "mittel": -0.59,
-   "streuung": 3.57,
-   "treffer": 0.42,
-   "mittel_3d": 0.01,
    "verlaesslich": "unklar"
   },
   {
@@ -217,14 +227,24 @@
    "verlaesslich": "unklar"
   },
   {
-   "kategorie": "Politik",
-   "richtung": -1,
-   "n": 17,
-   "mittel": 1.69,
-   "streuung": 2.31,
-   "treffer": 0.12,
-   "mittel_3d": 1.56,
-   "verlaesslich": "mittel"
+   "kategorie": "Kapital",
+   "richtung": 1,
+   "n": 14,
+   "mittel": -0.11,
+   "streuung": 3.67,
+   "treffer": 0.71,
+   "mittel_3d": -1.16,
+   "verlaesslich": "unklar"
+  },
+  {
+   "kategorie": "Übernahme",
+   "richtung": 1,
+   "n": 14,
+   "mittel": 0.19,
+   "streuung": 2.21,
+   "treffer": 0.57,
+   "mittel_3d": -1.14,
+   "verlaesslich": "unklar"
   },
   {
    "kategorie": "Kapital",
@@ -237,23 +257,13 @@
    "verlaesslich": "unklar"
   },
   {
-   "kategorie": "Kapital",
-   "richtung": 1,
-   "n": 13,
-   "mittel": -0.36,
-   "streuung": 3.69,
-   "treffer": 0.69,
-   "mittel_3d": -1.24,
-   "verlaesslich": "unklar"
-  },
-  {
    "kategorie": "Zahlen",
    "richtung": 1,
    "n": 13,
    "mittel": 0.25,
    "streuung": 3.36,
    "treffer": 0.54,
-   "mittel_3d": 0.1,
+   "mittel_3d": 0.27,
    "verlaesslich": "unklar"
   },
   {
@@ -267,13 +277,13 @@
    "verlaesslich": "unklar"
   },
   {
-   "kategorie": "Übernahme",
-   "richtung": 1,
+   "kategorie": "Politik",
+   "richtung": 0,
    "n": 11,
-   "mittel": 0.02,
-   "streuung": 2.2,
-   "treffer": 0.64,
-   "mittel_3d": -0.74,
+   "mittel": -0.73,
+   "streuung": 4.02,
+   "treffer": null,
+   "mittel_3d": 0.34,
    "verlaesslich": "unklar"
   },
   {
@@ -303,17 +313,7 @@
    "mittel": 0.27,
    "streuung": 3.47,
    "treffer": 0.3,
-   "mittel_3d": 2.83,
-   "verlaesslich": "unklar"
-  },
-  {
-   "kategorie": "Politik",
-   "richtung": 0,
-   "n": 10,
-   "mittel": -0.06,
-   "streuung": 3.52,
-   "treffer": null,
-   "mittel_3d": 0.34,
+   "mittel_3d": 2.99,
    "verlaesslich": "unklar"
   },
   {
@@ -347,23 +347,33 @@
    "verlaesslich": "unklar"
   },
   {
+   "kategorie": "Prognose",
+   "richtung": 1,
+   "n": 9,
+   "mittel": 1.3,
+   "streuung": 3.01,
+   "treffer": 0.78,
+   "mittel_3d": 1.14,
+   "verlaesslich": "unklar"
+  },
+  {
    "kategorie": "Kurs",
    "richtung": -1,
    "n": 9,
    "mittel": 0.62,
    "streuung": 2.69,
    "treffer": 0.22,
-   "mittel_3d": 0.67,
+   "mittel_3d": 1.37,
    "verlaesslich": "unklar"
   },
   {
-   "kategorie": "Prognose",
-   "richtung": 1,
-   "n": 8,
-   "mittel": 1.06,
-   "streuung": 3.13,
-   "treffer": 0.75,
-   "mittel_3d": 1.14,
+   "kategorie": "Kurs",
+   "richtung": 0,
+   "n": 9,
+   "mittel": 0.19,
+   "streuung": 1.98,
+   "treffer": null,
+   "mittel_3d": null,
    "verlaesslich": "unklar"
   },
   {
@@ -427,16 +437,6 @@
    "verlaesslich": "unklar"
   },
   {
-   "kategorie": "Kurs",
-   "richtung": 0,
-   "n": 4,
-   "mittel": -0.15,
-   "streuung": 1.53,
-   "treffer": null,
-   "mittel_3d": null,
-   "verlaesslich": "unklar"
-  },
-  {
    "kategorie": "Prognose",
    "richtung": 0,
    "n": 3,
@@ -469,59 +469,59 @@
  ],
  "aktien": {
   "MP": {
-   "n": 29,
-   "mittel": 3.12,
-   "streuung": 4.17,
+   "n": 33,
+   "mittel": 1.82,
+   "streuung": 5.23,
    "treffer": 0.5,
    "mittel_3d": 6.55,
    "verlaesslich": "unklar"
   },
   "RGTI": {
-   "n": 69,
-   "mittel": 0.14,
-   "streuung": 2.39,
-   "treffer": 0.45,
-   "mittel_3d": 2.22,
+   "n": 73,
+   "mittel": -0.02,
+   "streuung": 2.42,
+   "treffer": 0.44,
+   "mittel_3d": 1.97,
    "verlaesslich": "unklar"
   },
   "AAPL": {
-   "n": 121,
+   "n": 128,
    "mittel": -1.17,
-   "streuung": 3.36,
-   "treffer": 0.48,
-   "mittel_3d": -0.63,
+   "streuung": 3.27,
+   "treffer": 0.47,
+   "mittel_3d": -0.44,
    "verlaesslich": "unklar"
   },
   "IONQ": {
-   "n": 78,
-   "mittel": -0.42,
-   "streuung": 2.1,
-   "treffer": 0.43,
-   "mittel_3d": -0.7,
+   "n": 82,
+   "mittel": -0.35,
+   "streuung": 2.07,
+   "treffer": 0.44,
+   "mittel_3d": -0.62,
    "verlaesslich": "unklar"
   },
   "QBTS": {
-   "n": 87,
-   "mittel": 0.58,
-   "streuung": 3.01,
-   "treffer": 0.62,
-   "mittel_3d": 0.37,
+   "n": 91,
+   "mittel": 0.63,
+   "streuung": 2.95,
+   "treffer": 0.63,
+   "mittel_3d": 0.5,
    "verlaesslich": "mittel"
   },
   "NBIS": {
-   "n": 132,
-   "mittel": -1.73,
-   "streuung": 3.01,
-   "treffer": 0.46,
-   "mittel_3d": -4.91,
+   "n": 137,
+   "mittel": -1.7,
+   "streuung": 2.96,
+   "treffer": 0.45,
+   "mittel_3d": -5.09,
    "verlaesslich": "unklar"
   },
   "NVDA": {
-   "n": 166,
-   "mittel": 2.35,
-   "streuung": 1.18,
-   "treffer": 0.47,
-   "mittel_3d": 4.13,
+   "n": 178,
+   "mittel": 2.43,
+   "streuung": 1.14,
+   "treffer": 0.48,
+   "mittel_3d": 4.16,
    "verlaesslich": "unklar"
   }
  },
@@ -529,61 +529,61 @@
   {
    "regel": "Kurs: steigt",
    "richtung": 1,
-   "n": 42,
-   "treffer": 0.62
+   "n": 44,
+   "treffer": 0.61
   },
   {
    "regel": "Analysten: upgrade",
    "richtung": 1,
-   "n": 30,
-   "treffer": 0.6
-  },
-  {
-   "regel": "Recht: klage",
-   "richtung": -1,
-   "n": 28,
-   "treffer": 0.32
-  },
-  {
-   "regel": "Kurs: stürzt",
-   "richtung": -1,
-   "n": 26,
-   "treffer": 0.38
+   "n": 32,
+   "treffer": 0.56
   },
   {
    "regel": "Produkt: launch",
    "richtung": 1,
-   "n": 26,
-   "treffer": 0.62
+   "n": 31,
+   "treffer": 0.61
+  },
+  {
+   "regel": "Kurs: stürzt",
+   "richtung": -1,
+   "n": 31,
+   "treffer": 0.39
+  },
+  {
+   "regel": "Recht: klage",
+   "richtung": -1,
+   "n": 29,
+   "treffer": 0.31
   },
   {
    "regel": "Übernahme: übernahme",
    "richtung": 1,
-   "n": 15,
-   "treffer": 0.6
+   "n": 19,
+   "treffer": 0.58
   },
   {
    "regel": "Lieferkette: streik",
+   "richtung": -1,
+   "n": 15,
+   "treffer": 0.47
+  },
+  {
+   "regel": "Analysten: downgrade",
    "richtung": -1,
    "n": 14,
    "treffer": 0.5
   },
   {
-   "regel": "Analysten: downgrade",
-   "richtung": -1,
-   "n": 12,
-   "treffer": 0.5
-  },
-  {
    "regel": "Politik: export ban",
    "richtung": -1,
-   "n": 9,
-   "treffer": 0.22
+   "n": 12,
+   "treffer": 0.33
   },
   {
    "regel": "Kapital: aktienrückkauf",
    "richtung": 1,
-   "n": 6,
+   "n": 7,
    "treffer": 1.0
   },
   {
@@ -607,8 +607,14 @@
   {
    "regel": "Auftrag: großauftrag",
    "richtung": 2,
-   "n": 1,
+   "n": 2,
    "treffer": 0.0
+  },
+  {
+   "regel": "Prognose: hebt die prognose",
+   "richtung": 2,
+   "n": 1,
+   "treffer": 1.0
   }
  ],
  "vergleich": {
