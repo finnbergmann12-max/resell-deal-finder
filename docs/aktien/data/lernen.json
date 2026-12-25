@@ -1,7 +1,7 @@
 {
- "stand": "2026-12-25T04:46:27Z",
- "faelle": 727,
- "offen": 62,
+ "stand": "2026-12-25T05:02:24Z",
+ "faelle": 728,
+ "offen": 61,
  "kurve": [
   {
    "woche": "2026-W50",
@@ -19,9 +19,9 @@
   },
   {
    "woche": "2026-W52",
-   "faelle": 152,
+   "faelle": 153,
    "treffer": 0.47,
-   "fehler": 2.14,
+   "fehler": 2.16,
    "fehler_ki": null
   }
  ],
@@ -30,7 +30,7 @@
    "kategorie": "Allgemein",
    "richtung": 0,
    "n": 43,
-   "mittel": 0.59,
+   "mittel": 0.6,
    "streuung": 3.46,
    "treffer": null,
    "mittel_3d": 1.62,
@@ -77,6 +77,16 @@
    "verlaesslich": "unklar"
   },
   {
+   "kategorie": "Zahlen",
+   "richtung": 0,
+   "n": 27,
+   "mittel": 0.29,
+   "streuung": 2.8,
+   "treffer": null,
+   "mittel_3d": 0.81,
+   "verlaesslich": "unklar"
+  },
+  {
    "kategorie": "Konkurrenz",
    "richtung": 0,
    "n": 26,
@@ -95,16 +105,6 @@
    "treffer": 0.31,
    "mittel_3d": -0.04,
    "verlaesslich": "mittel"
-  },
-  {
-   "kategorie": "Zahlen",
-   "richtung": 0,
-   "n": 26,
-   "mittel": 0.16,
-   "streuung": 2.78,
-   "treffer": null,
-   "mittel_3d": 0.81,
-   "verlaesslich": "unklar"
   },
   {
    "kategorie": "Markt",
@@ -517,8 +517,8 @@
    "verlaesslich": "unklar"
   },
   "NVDA": {
-   "n": 178,
-   "mittel": 2.42,
+   "n": 179,
+   "mittel": 2.43,
    "streuung": 1.13,
    "treffer": 0.48,
    "mittel_3d": 4.1,
