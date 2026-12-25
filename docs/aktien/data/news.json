@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-25T23:05:20Z",
+ "stand": "2026-12-25T23:19:44Z",
  "meldungen": [
   {
    "key": "65a214e770764a:AAPL",
@@ -430,6 +430,50 @@
     "start": 94.51,
     "markt_start": 158.8233461270729,
     "seit": 0.7
+   }
+  },
+  {
+   "key": "5ec327c483cdcb:NVDA",
+   "ticker": "NVDA",
+   "titel": "Not DRAM from Samsung or SK hynix... This Is the Memory Used in Today's AI Chips [Tech Talk]",
+   "titel_original": "Not DRAM from Samsung or SK hynix... This Is the Memory Used in Today's AI Chips [Tech Talk]",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE96U1UzNXRkMHJaTnVaRFBLc25feHlJVi1YR0RtNm9YWUZIV1JVSlU5T0g4QVJOMXVUdDB0TlZKYm0xMjRXQTQ0b09sMjNlUy0wREp5SmZWeWo0QmsyMjRzSGYtTUU?oc=5",
+   "quelle": "아시아경제",
+   "zeit": "2026-12-25T22:25:00Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "samsung",
+    "sk-hynix"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Not DRAM from Samsung or SK hynix... This Is the Memory Used in Today's AI Chips [Tech Talk]",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-25T23:19:40Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 43,
+    "mittel": 0.59,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.62,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.3,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 141.3272,
+    "markt_start": 447.25,
+    "seit": 0.36
    }
   },
   {
@@ -31352,6 +31396,51 @@
     "seit": -0.45,
     "1h": -0.42,
     "1h_b": 0.3
+   }
+  },
+  {
+   "key": "8f2627e3f7f6fe:IONQ",
+   "ticker": "IONQ",
+   "titel": "IONQ Dec 2026 13.000 call (IONQ261224C00013000) Stock Price, News, Quote & History",
+   "titel_original": "IONQ Dec 2026 13.000 call (IONQ261224C00013000) Stock Price, News, Quote & History",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1LQS03Y0c3YnZkaXFJTXJTTHdWbmhCUUs1TWlrWUlLb1JRYXBGeHBIaWppX0tER1NYSGo0S2ZSQTVDRE1WR25pMENqbDVLZDBEWFFZM1dCRjJUTm00STNPNDhFYV9udw?oc=5",
+   "quelle": "Yahoo! Finance Canada",
+   "zeit": "2026-12-24T16:55:47Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IONQ Dec 2026 13.000 call (IONQ261224C00013000) Stock Price, News, Quote & History",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-25T23:19:40Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 43,
+    "mittel": 0.59,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.62,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.3,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "QBTS,RGTI",
+    "start": 31.41,
+    "markt_start": 10.042788457395686,
+    "15m": -0.51,
+    "15m_b": -0.23,
+    "1h": -1.59,
+    "1h_b": -0.24,
+    "seit": -1.24
    }
   },
   {
@@ -75174,6 +75263,53 @@
     "15m_b": -3.63,
     "1h": -5.4,
     "1h_b": -3.63
+   }
+  },
+  {
+   "key": "9562a967dfa7bc:NVDA",
+   "ticker": "NVDA",
+   "titel": "SK hynix to invest $10 bln in AI, semiconductor fund",
+   "titel_original": "SK hynix to invest $10 bln in AI, semiconductor fund",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE84S2hrcjdEUHhMMkdaa1F3LS1rbEZqa0FFbTVLb2FXQUVWbXVWSkdsRFNfQ2FoQmpneEtMbFp6bk9wQ2MwWV83eVlzR3g3NlBGamh6MkxZbw?oc=5",
+   "quelle": "The Korea Herald",
+   "zeit": "2026-12-24T00:13:56Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "sk-hynix"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "SK hynix to invest $10 bln in AI, semiconductor fund",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-25T23:19:40Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 43,
+    "mittel": 0.59,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.62,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.3,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 140.72,
+    "markt_start": 451.83,
+    "15m": 0.99,
+    "15m_b": 0.91,
+    "1h": 0.99,
+    "1h_b": 0.91,
+    "seit": 0.79
    }
   },
   {
