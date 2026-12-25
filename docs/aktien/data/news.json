@@ -1,6 +1,47 @@
 {
- "stand": "2026-12-25T09:02:31Z",
+ "stand": "2026-12-25T09:17:17Z",
  "meldungen": [
+  {
+   "key": "4d008174480ca0:AAPL",
+   "ticker": "AAPL",
+   "titel": "Apple Aktie: Indien soll mit weniger iPhones mehr bringen",
+   "titel_original": "Apple Aktie: Indien soll mit weniger iPhones mehr bringen",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVktncnd4T21DUHNlaW1Nb2JORWxyOVRMLXYzN0d1ZFJ4QjF0QnZJZTV5OHVvNUFZSkJaNUpYbkNJbl9VOTI0UUVYeG9OcEFsYi1fcUhZX2phUktLZktlWVR6eU1aa19PR1hrTkJ0NHV4NVdkeW1EUmdFeGRMNEVhLUNwR3JvcEV6dVIwV1lfOWZPYVg0bElKN1cxVXBLTktrbEtDWTRXLW5UcVhr?oc=5",
+   "quelle": "Börse Express",
+   "zeit": "2026-12-25T09:10:06Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Apple Aktie: Indien soll mit weniger iPhones mehr bringen",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-25T09:17:13Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 43,
+    "mittel": 0.59,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.62,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.3,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "XLK",
+    "start": 345.2248,
+    "markt_start": 167.14,
+    "seit": 0.13
+   }
+  },
   {
    "key": "850678f5ffda9a:NVDA",
    "ticker": "NVDA",
@@ -298,6 +339,93 @@
     "start": 141.3272,
     "markt_start": 447.25,
     "seit": 0.36
+   }
+  },
+  {
+   "key": "0d392e6316f6ab:NVDA",
+   "ticker": "NVDA",
+   "titel": "China issues warning over worm exploiting newly disclosed Microsoft .NET Framework flaw",
+   "titel_original": "China issues warning over worm exploiting newly disclosed Microsoft .NET Framework flaw",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAtbWg2cVpvQWJxNnphTmcxZXZlWHZIUjMwaE9UQjh3NHhjb0RjSEotdWJ1UzN4YzNxY3JuUXUzQldUVUtDX1pCWmVuZmc2M05UTVQ3NlhzVGFfWWVFZGxjek9R?oc=5",
+   "quelle": "Global Times",
+   "zeit": "2026-12-25T08:08:00Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "china",
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "China issues warning over worm exploiting newly disclosed Microsoft .NET Framework flaw",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-25T09:17:13Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 43,
+    "mittel": 0.59,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.62,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.3,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 141.3272,
+    "markt_start": 447.25,
+    "seit": 0.36
+   }
+  },
+  {
+   "key": "0d392e6316f6ab:NBIS",
+   "ticker": "NBIS",
+   "titel": "China issues warning over worm exploiting newly disclosed Microsoft .NET Framework flaw",
+   "titel_original": "China issues warning over worm exploiting newly disclosed Microsoft .NET Framework flaw",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAtbWg2cVpvQWJxNnphTmcxZXZlWHZIUjMwaE9UQjh3NHhjb0RjSEotdWJ1UzN4YzNxY3JuUXUzQldUVUtDX1pCWmVuZmc2M05UTVQ3NlhzVGFfWWVFZGxjek9R?oc=5",
+   "quelle": "Global Times",
+   "zeit": "2026-12-25T08:08:00Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "China issues warning over worm exploiting newly disclosed Microsoft .NET Framework flaw",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-25T09:17:13Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 43,
+    "mittel": 0.59,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.62,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.3,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "CRWV,SMH",
+    "start": 94.51,
+    "markt_start": 158.8233461270729,
+    "seit": 0.7
    }
   },
   {
@@ -1953,6 +2081,93 @@
     "start": 141.3272,
     "markt_start": 447.25,
     "seit": 0.36
+   }
+  },
+  {
+   "key": "1261d1a0168438:NVDA",
+   "ticker": "NVDA",
+   "titel": "Baird Names Alphabet a ‘Best Idea’ for 2027, Says Microsoft Concerns Are ‘Likely Overdone’",
+   "titel_original": "Baird Names Alphabet a ‘Best Idea’ for 2027, Says Microsoft Concerns Are ‘Likely Overdone’",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSHlTVWxGZDRXRGkyVVQtRTI2Z1h0bEVIZE5acmpCOVpvOFptcmswRkVXU3ZTRWJ2NFQ5OXdGYUFZZW05UUM5c1A1VE9paVIyNE1uNUZwV0xmN2JpWmN0WVk1OWdId2taSnZlQlpiZURFNk9DQlF0TGxRTkNTR3FmZEJoa3NCT0ZKeGt6d2tKWWpWaVMyVmt6SF9VVjg4SF9yYnphR2JuVnJQZzkt?oc=5",
+   "quelle": "TipRanks",
+   "zeit": "2026-12-25T05:10:45Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "alphabet",
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Baird Names Alphabet a ‘Best Idea’ for 2027, Says Microsoft Concerns Are ‘Likely Overdone’",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-25T09:17:13Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 43,
+    "mittel": 0.59,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.62,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.3,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 141.3272,
+    "markt_start": 447.25,
+    "seit": 0.36
+   }
+  },
+  {
+   "key": "1261d1a0168438:NBIS",
+   "ticker": "NBIS",
+   "titel": "Baird Names Alphabet a ‘Best Idea’ for 2027, Says Microsoft Concerns Are ‘Likely Overdone’",
+   "titel_original": "Baird Names Alphabet a ‘Best Idea’ for 2027, Says Microsoft Concerns Are ‘Likely Overdone’",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSHlTVWxGZDRXRGkyVVQtRTI2Z1h0bEVIZE5acmpCOVpvOFptcmswRkVXU3ZTRWJ2NFQ5OXdGYUFZZW05UUM5c1A1VE9paVIyNE1uNUZwV0xmN2JpWmN0WVk1OWdId2taSnZlQlpiZURFNk9DQlF0TGxRTkNTR3FmZEJoa3NCT0ZKeGt6d2tKWWpWaVMyVmt6SF9VVjg4SF9yYnphR2JuVnJQZzkt?oc=5",
+   "quelle": "TipRanks",
+   "zeit": "2026-12-25T05:10:45Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Baird Names Alphabet a ‘Best Idea’ for 2027, Says Microsoft Concerns Are ‘Likely Overdone’",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-25T09:17:13Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 43,
+    "mittel": 0.59,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.62,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.3,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "CRWV,SMH",
+    "start": 94.51,
+    "markt_start": 158.8233461270729,
+    "seit": 0.7
    }
   },
   {
@@ -18769,6 +18984,53 @@
     "15m_b": -0.02,
     "1h": -0.04,
     "1h_b": 0.05
+   }
+  },
+  {
+   "key": "ffe1830aa9c602:NBIS",
+   "ticker": "NBIS",
+   "titel": "Altimeter Capital Reinvests in Nvidia and CoreWeave Amid Market Turmoil",
+   "titel_original": "Altimeter Capital Reinvests in Nvidia and CoreWeave Amid Market Turmoil",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMXdoY1c0R0t6bE1GTWJVSkdpLXV2S2NFWGZ3aHloZzU4OTlaT1lhbVRWMkE2amdrSXhnblJDMS1ZWVo3bkotUVNmQnVtc3VlSVBNd0JlS2ZQN2FDUFZ2WWkxcUN5ajdGNHlxR2Y2cW12Z3BkeEVUSXhTbzlyNThDRnN3NVYyM0xJMnZrcTFPM29oUU9JLXVsY05qVzBhdlVMbUZwRHpBck0?oc=5",
+   "quelle": "Intellectia AI",
+   "zeit": "2026-12-24T15:38:50Z",
+   "via": "coreweave",
+   "via_name": "CoreWeave",
+   "knoten": [
+    "coreweave"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Altimeter Capital Reinvests in Nvidia and CoreWeave Amid Market Turmoil",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-25T09:17:13Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 43,
+    "mittel": 0.59,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.62,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.3,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "CRWV,SMH",
+    "start": 96.842,
+    "markt_start": 160.43990183243068,
+    "15m": 0.56,
+    "15m_b": -0.28,
+    "1h": -0.33,
+    "1h_b": -1.02,
+    "seit": -1.73
    }
   },
   {
@@ -57394,6 +57656,51 @@
    }
   },
   {
+   "key": "89f907670ac24d:NVDA",
+   "ticker": "NVDA",
+   "titel": "Lohnt sich der Kauf der Nvidia-Aktie angesichts drohender US-Exportkontrollgesetze noch?",
+   "titel_original": "Lohnt sich der Kauf der Nvidia-Aktie angesichts drohender US-Exportkontrollgesetze noch?",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPUUgyblpOTjJIblQ2TXhSbk0wcXRiMi04V1k3STRwcFhEMlVjSGxiVlg1b1E5YTZScUNTd3lPaVFOM2JnSUFtZ1A1bS1hdk04N003RGN6ZG13SjdaRVVzU0lsR1Nxd01RRVZBdm9rcC1PTDczZWc4Sld5Q2d4VXFvejVEVnNDcE9sbDhoSEJOTTdjdF96emxDQkJuVGlCNWJTMlBZMzVQSkZ0VmJ0alc0R1JDNWlCV0N1M1A1X0o5VDZsQ1g1VWNGV3VGWW5rX2N1WXhybUFNOTF2dw?oc=5",
+   "quelle": "TradingKey",
+   "zeit": "2026-12-23T23:35:00Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Lohnt sich der Kauf der Nvidia-Aktie angesichts drohender US-Exportkontrollgesetze noch?",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-25T09:17:13Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 43,
+    "mittel": 0.59,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.62,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.3,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 140.72,
+    "markt_start": 451.83,
+    "15m": 0.99,
+    "15m_b": 0.91,
+    "1h": 0.99,
+    "1h_b": 0.91,
+    "seit": 0.79
+   }
+  },
+  {
    "key": "210cf8a9199dfe:NVDA",
    "ticker": "NVDA",
    "titel": "SK hynix commits $10 billion in cash to external AI and semiconductor fund",
@@ -88020,6 +88327,53 @@
    }
   },
   {
+   "key": "6bcd93cce4482d:NVDA",
+   "ticker": "NVDA",
+   "titel": "NVIDIA Aktie: Huang richtet Team für den CEO-Übergang ein",
+   "titel_original": "NVIDIA Aktie: Huang richtet Team für den CEO-Übergang ein",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOeEVCeVplZ0s4X3d4dXlGcDNycC12NkdnWWVGU0hsYUVBb0JkaUdndEtySHZkYWY0WjFVeHA2SVVDWkZqaGxuSzZINUVhb0F5NXJ3RzdxckpGRUx1a244cW5BX05yZDFhejVpMjF4aGtMa1VvaHpFQ3dTZmxiT1I1SWc5bExFZVNlYmh2U19qUVRUdw?oc=5",
+   "quelle": "Goldesel.de",
+   "zeit": "2026-12-23T14:06:07Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "NVIDIA Aktie: Huang richtet Team für den CEO-Übergang ein",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-25T09:17:13Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 43,
+    "mittel": 0.59,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.62,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.3,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 134.91,
+    "markt_start": 443.93,
+    "15m": 0.8,
+    "15m_b": 0.86,
+    "1h": 0.5,
+    "1h_b": 1.07,
+    "1d": 5.34,
+    "1d_b": 3.48,
+    "seit": 5.13
+   }
+  },
+  {
    "key": "6e8e8a5f209b11:NBIS",
    "ticker": "NBIS",
    "titel": "PU6S9H | Unlimited Turbo Optionsschein auf Microsoft von BNP Paribas | DE000PU6S9H0",
@@ -89140,6 +89494,153 @@
     "1h_b": 0.03,
     "1d": 0.54,
     "1d_b": -1.27
+   }
+  },
+  {
+   "key": "01e6a4fda921c5:IONQ",
+   "ticker": "IONQ",
+   "titel": "IBM Dec 2026 307.500 call (IBM261224C00307500) Stock Historical Prices & Data - Yahoo Finance",
+   "titel_original": "IBM Dec 2026 307.500 call (IBM261224C00307500) Stock Historical Prices & Data - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBmZERsYjE5ZHV0d1pNUlFNNDFidDV3M25TWDYyU3VBYnJpZ21ZZEFqYWthejVPcm1MemtYSExNTnBUVVU1TldOd0RKRXFLMEZCVUdrYnJ6a3hGZWtsckRfb3lacF9uS3RvaVVvY09RUQ?oc=5",
+   "quelle": "Yahoo! Finance Canada",
+   "zeit": "2026-12-23T13:42:20Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM Dec 2026 307.500 call (IBM261224C00307500) Stock Historical Prices & Data - Yahoo Finance",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-25T09:17:14Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 43,
+    "mittel": 0.59,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.62,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.3,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "QBTS,RGTI",
+    "start": 32.71,
+    "markt_start": 10.333501342720192,
+    "15m": -1.12,
+    "15m_b": -1.31,
+    "1h": -2.9,
+    "1h_b": -0.94,
+    "1d": -4.42,
+    "1d_b": 1.05,
+    "seit": -5.17
+   }
+  },
+  {
+   "key": "01e6a4fda921c5:QBTS",
+   "ticker": "QBTS",
+   "titel": "IBM Dec 2026 307.500 call (IBM261224C00307500) Stock Historical Prices & Data - Yahoo Finance",
+   "titel_original": "IBM Dec 2026 307.500 call (IBM261224C00307500) Stock Historical Prices & Data - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBmZERsYjE5ZHV0d1pNUlFNNDFidDV3M25TWDYyU3VBYnJpZ21ZZEFqYWthejVPcm1MemtYSExNTnBUVVU1TldOd0RKRXFLMEZCVUdrYnJ6a3hGZWtsckRfb3lacF9uS3RvaVVvY09RUQ?oc=5",
+   "quelle": "Yahoo! Finance Canada",
+   "zeit": "2026-12-23T13:42:20Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM Dec 2026 307.500 call (IBM261224C00307500) Stock Historical Prices & Data - Yahoo Finance",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-25T09:17:14Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 43,
+    "mittel": 0.59,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.62,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.3,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,RGTI",
+    "start": 9.375,
+    "markt_start": 19.30199212516677,
+    "15m": 0.64,
+    "15m_b": 1.33,
+    "1h": -1.23,
+    "1h_b": 1.57,
+    "1d": -3.84,
+    "1d_b": 1.91,
+    "seit": -2.08
+   }
+  },
+  {
+   "key": "01e6a4fda921c5:RGTI",
+   "ticker": "RGTI",
+   "titel": "IBM Dec 2026 307.500 call (IBM261224C00307500) Stock Historical Prices & Data - Yahoo Finance",
+   "titel_original": "IBM Dec 2026 307.500 call (IBM261224C00307500) Stock Historical Prices & Data - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBmZERsYjE5ZHV0d1pNUlFNNDFidDV3M25TWDYyU3VBYnJpZ21ZZEFqYWthejVPcm1MemtYSExNTnBUVVU1TldOd0RKRXFLMEZCVUdrYnJ6a3hGZWtsckRfb3lacF9uS3RvaVVvY09RUQ?oc=5",
+   "quelle": "Yahoo! Finance Canada",
+   "zeit": "2026-12-23T13:42:20Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM Dec 2026 307.500 call (IBM261224C00307500) Stock Historical Prices & Data - Yahoo Finance",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-25T09:17:14Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 43,
+    "mittel": 0.59,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.62,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.3,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,QBTS",
+    "start": 11.39,
+    "markt_start": 17.51160329610056,
+    "15m": -0.26,
+    "15m_b": -0.02,
+    "1h": -2.69,
+    "1h_b": -0.62,
+    "1d": -7.07,
+    "1d_b": -2.94,
+    "seit": -5.36
    }
   },
   {
@@ -99767,6 +100268,55 @@
     "1h_b": -0.19,
     "1d": 3.62,
     "1d_b": -0.97
+   }
+  },
+  {
+   "key": "adc20206d14210:NVDA",
+   "ticker": "NVDA",
+   "titel": "Kippt jetzt die Stimmung wieder? Nvidia, AMD & Co. vor turbulentem Jahresfinale",
+   "titel_original": "Kippt jetzt die Stimmung wieder? Nvidia, AMD & Co. vor turbulentem Jahresfinale",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNLVlqb3BTeGJJNHpVNERyTDVSdHMxa2ZxeGpfbHNvekdQMGp4YWsycjRNelNSby1aQ2FzZ1BxYUlGREN5dXFCTzRTVHhIMGlGRHpDdkd3REJlVGU2ZnltLTJOZ3dMaDVYLWlJVmxRSi1YMlNSdXBwQmREaExsckI5U1pXbVdZZXM5Si16eng0ZUtQWnpXY3hpQTJHQ200cVNYeEI5VnpVVkRWOEhhS1RLTjY0eW8xZ01QVDB1QXhNM3Q5SXRFdXJOV2l0ZXlIRk5tc2llLUdJZlNWVllE?oc=5",
+   "quelle": "FinanzNachrichten.de",
+   "zeit": "2026-12-23T10:27:00Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "amd"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Kippt jetzt die Stimmung wieder? Nvidia, AMD & Co. vor turbulentem Jahresfinale",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-25T09:17:13Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 43,
+    "mittel": 0.59,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.62,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.3,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 134.91,
+    "markt_start": 443.93,
+    "15m": 0.8,
+    "15m_b": 0.86,
+    "1h": 0.8,
+    "1h_b": 0.86,
+    "1d": 5.34,
+    "1d_b": 3.48,
+    "seit": 5.13
    }
   },
   {
