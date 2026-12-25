@@ -1,6 +1,49 @@
 {
- "stand": "2026-12-25T00:45:49Z",
+ "stand": "2026-12-25T01:00:49Z",
  "meldungen": [
+  {
+   "key": "34fbe6994f5cdf:NVDA",
+   "ticker": "NVDA",
+   "titel": "SK Hynix Aktie: Zehn Milliarden für KI-Fonds",
+   "titel_original": "SK Hynix Aktie: Zehn Milliarden für KI-Fonds",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaXd2YU5idEs3cWZPLVFuWXZqS00tT1c3OTgyYU9ZQl9LbzRPR05FSU1xT1FCZUF4S21hOXU4ZlVqSC1KYzJlb2k3S1BrclItRUNocGxyYkxlQ1lpajY5UzRwT0NRSHd5d256cHh3dnZBa2RMMXh2NVpzU1hLOF9jWVZrWWYydlk?oc=5",
+   "quelle": "Börse Global",
+   "zeit": "2026-12-25T00:53:22Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "sk-hynix"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "SK Hynix Aktie: Zehn Milliarden für KI-Fonds",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-25T01:00:44Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 43,
+    "mittel": 0.59,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.62,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.3,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 141.3272,
+    "markt_start": 447.25,
+    "seit": 0.36
+   }
+  },
   {
    "key": "520f2390fe83ad:NVDA",
    "ticker": "NVDA",
@@ -354,6 +397,135 @@
    "erwartung": [
     -1.5,
     1.9
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,QBTS",
+    "start": 10.75,
+    "markt_start": 16.799056521126417,
+    "seit": 0.28
+   }
+  },
+  {
+   "key": "735c94640af4ba:IONQ",
+   "ticker": "IONQ",
+   "titel": "HashiCorp and IBM propose Terraform integration with Concert for vulnerability remediation",
+   "titel_original": "HashiCorp and IBM propose Terraform integration with Concert for vulnerability remediation",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNdHhHcVE4VzN3TVV4eDczZTVRZ3NOTm9XM3JzbzlSMUhvSGhyOVhOeldZdURpNFVQMVhTUlhMcWhRWF9ldkhaQTBDcTRqZHJGVGhDV3pNT3BhUldfLW1lakZfMXVjd2M5NVVUdGFKdGJiWEpYTDJ2T1dzTkdFZTM5LVRpYmdNZHFua184ZXBVb2ZIU3liUndTc3Q0Y09pazNXa0c1Yjktdjd2d1otRzd2RlZWZ014Rk5QNWFXQzJYUlJSWF9RWEFZcVlwd1JHTUw3bzlhWDlKZGloR0ZrUFhTcHV2bmbSAeQBQVVfeXFMTXR4R3FROFczd01VeHg3M2U1UWdzTk5vVzNyc285UjFIb0hocjlYTnpXWXVEaTRVUDFYU1JYTHFoUVhfZXZIWkEwQ3E0amRyRlRoQ1d6TU9wYVJXXy1tZWpGXzF1Y3djOTVVVHRhSnRiYlhKWEwydk9Xc05HRWUzOS1UaWJnTWRxbmtfOGVwVW9mSFN5YlJ3U3N0NGNPaWszV2tHNWI5LXY3dndaLUc3dkZWVmdNeEZOUDVhV0MyWFJSUlhfUVhBWXFZcHdSR01MN285YVg5SmRpaEdGa1BYU3B1dm5m?oc=5",
+   "quelle": "TechGig",
+   "zeit": "2026-12-24T23:25:35Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "HashiCorp and IBM propose Terraform integration with Concert for vulnerability remediation",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-25T01:00:44Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 43,
+    "mittel": 0.59,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.62,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.3,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "QBTS,RGTI",
+    "start": 30.91,
+    "markt_start": 9.906942010529788,
+    "seit": 0.36
+   }
+  },
+  {
+   "key": "735c94640af4ba:QBTS",
+   "ticker": "QBTS",
+   "titel": "HashiCorp and IBM propose Terraform integration with Concert for vulnerability remediation",
+   "titel_original": "HashiCorp and IBM propose Terraform integration with Concert for vulnerability remediation",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNdHhHcVE4VzN3TVV4eDczZTVRZ3NOTm9XM3JzbzlSMUhvSGhyOVhOeldZdURpNFVQMVhTUlhMcWhRWF9ldkhaQTBDcTRqZHJGVGhDV3pNT3BhUldfLW1lakZfMXVjd2M5NVVUdGFKdGJiWEpYTDJ2T1dzTkdFZTM5LVRpYmdNZHFua184ZXBVb2ZIU3liUndTc3Q0Y09pazNXa0c1Yjktdjd2d1otRzd2RlZWZ014Rk5QNWFXQzJYUlJSWF9RWEFZcVlwd1JHTUw3bzlhWDlKZGloR0ZrUFhTcHV2bmbSAeQBQVVfeXFMTXR4R3FROFczd01VeHg3M2U1UWdzTk5vVzNyc285UjFIb0hocjlYTnpXWXVEaTRVUDFYU1JYTHFoUVhfZXZIWkEwQ3E0amRyRlRoQ1d6TU9wYVJXXy1tZWpGXzF1Y3djOTVVVHRhSnRiYlhKWEwydk9Xc05HRWUzOS1UaWJnTWRxbmtfOGVwVW9mSFN5YlJ3U3N0NGNPaWszV2tHNWI5LXY3dndaLUc3dkZWVmdNeEZOUDVhV0MyWFJSUlhfUVhBWXFZcHdSR01MN285YVg5SmRpaEdGa1BYU3B1dm5m?oc=5",
+   "quelle": "TechGig",
+   "zeit": "2026-12-24T23:25:35Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "HashiCorp and IBM propose Terraform integration with Concert for vulnerability remediation",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-25T01:00:44Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 43,
+    "mittel": 0.59,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.62,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.3,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,RGTI",
+    "start": 9.13,
+    "markt_start": 18.228617610778937,
+    "seit": 0.55
+   }
+  },
+  {
+   "key": "735c94640af4ba:RGTI",
+   "ticker": "RGTI",
+   "titel": "HashiCorp and IBM propose Terraform integration with Concert for vulnerability remediation",
+   "titel_original": "HashiCorp and IBM propose Terraform integration with Concert for vulnerability remediation",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNdHhHcVE4VzN3TVV4eDczZTVRZ3NOTm9XM3JzbzlSMUhvSGhyOVhOeldZdURpNFVQMVhTUlhMcWhRWF9ldkhaQTBDcTRqZHJGVGhDV3pNT3BhUldfLW1lakZfMXVjd2M5NVVUdGFKdGJiWEpYTDJ2T1dzTkdFZTM5LVRpYmdNZHFua184ZXBVb2ZIU3liUndTc3Q0Y09pazNXa0c1Yjktdjd2d1otRzd2RlZWZ014Rk5QNWFXQzJYUlJSWF9RWEFZcVlwd1JHTUw3bzlhWDlKZGloR0ZrUFhTcHV2bmbSAeQBQVVfeXFMTXR4R3FROFczd01VeHg3M2U1UWdzTk5vVzNyc285UjFIb0hocjlYTnpXWXVEaTRVUDFYU1JYTHFoUVhfZXZIWkEwQ3E0amRyRlRoQ1d6TU9wYVJXXy1tZWpGXzF1Y3djOTVVVHRhSnRiYlhKWEwydk9Xc05HRWUzOS1UaWJnTWRxbmtfOGVwVW9mSFN5YlJ3U3N0NGNPaWszV2tHNWI5LXY3dndaLUc3dkZWVmdNeEZOUDVhV0MyWFJSUlhfUVhBWXFZcHdSR01MN285YVg5SmRpaEdGa1BYU3B1dm5m?oc=5",
+   "quelle": "TechGig",
+   "zeit": "2026-12-24T23:25:35Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "HashiCorp and IBM propose Terraform integration with Concert for vulnerability remediation",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-25T01:00:44Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 43,
+    "mittel": 0.59,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.62,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.3,
+    2.1
    ],
    "reaktion": {
     "vergleich": "IONQ,QBTS",
@@ -4394,6 +4566,49 @@
    "sicherheit": 0.15,
    "methode": "regel",
    "gefunden": "2026-12-24T22:45:14Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 43,
+    "mittel": 0.59,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.62,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.3,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 141.3272,
+    "markt_start": 447.25,
+    "seit": 0.36
+   }
+  },
+  {
+   "key": "fdf9d96000be02:NVDA",
+   "ticker": "NVDA",
+   "titel": "SK Hynix Plans $10 Billion AI Fund",
+   "titel_original": "SK Hynix Plans $10 Billion AI Fund",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPT08zdmtCbWx5d0FhYjAybVFMR3ktaFhQcGhUb0hFY3NmUjlzeG9kNjVFUE11ZVd3OTZEeGsweHFnYnFmSVRJSjMyeWszRGtLVlNLRU1UVi1rejgzWHRIbjZhVHNlSjVLUi0wS3EwNDdFQ19kTXpWTk02dUNTVXEzUlIta1FCaWsxNG40VWhtNUYwaWhxQUI1MXhB?oc=5",
+   "quelle": "Brief IA",
+   "zeit": "2026-12-24T20:08:54Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "sk-hynix"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "SK Hynix Plans $10 Billion AI Fund",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-25T01:00:44Z",
    "verlaesslich": "unklar",
    "erfahrung": {
     "n": 43,
@@ -24494,6 +24709,100 @@
    }
   },
   {
+   "key": "05c5f42f69852e:AAPL",
+   "ticker": "AAPL",
+   "titel": "AI Demand Pushes TSMC Capacity Utilization to 97%, With 2nm/3nm/5nm Lines Nearly Full; Advanced Nodes to See 5%–10% Price Hike in 2027",
+   "titel_original": "AI Demand Pushes TSMC Capacity Utilization to 97%, With 2nm/3nm/5nm Lines Nearly Full; Advanced Nodes to See 5%–10% Price Hike in 2027",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1BTW9NYW9rNXhZSm1BdXc5Y2ZNR1JDanVkVjJoZUxoZU5XbHNGcFRmLU9Jb3BsY25YT3VJS3U1ZjY1TnJYUFM5Z1lqNE1FZnFGOXpGbjdhZ1ZBVVV5c2xyZ2VZdmFkZnNGNExudTFvS1p0SmpxZVE?oc=5",
+   "quelle": "BigGo Finance",
+   "zeit": "2026-12-24T11:54:32Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "tsmc"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "AI Demand Pushes TSMC Capacity Utilization to 97%, With 2nm/3nm/5nm Lines Nearly Full; Advanced Nodes to See 5%–10% Price Hike in 2027",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-25T01:00:44Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 43,
+    "mittel": 0.59,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.62,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.3,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "XLK",
+    "start": 342.34,
+    "markt_start": 166.81,
+    "15m": 0.31,
+    "15m_b": -0.25,
+    "1h": 0.31,
+    "1h_b": -0.25,
+    "seit": 0.97
+   }
+  },
+  {
+   "key": "05c5f42f69852e:NVDA",
+   "ticker": "NVDA",
+   "titel": "AI Demand Pushes TSMC Capacity Utilization to 97%, With 2nm/3nm/5nm Lines Nearly Full; Advanced Nodes to See 5%–10% Price Hike in 2027",
+   "titel_original": "AI Demand Pushes TSMC Capacity Utilization to 97%, With 2nm/3nm/5nm Lines Nearly Full; Advanced Nodes to See 5%–10% Price Hike in 2027",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1BTW9NYW9rNXhZSm1BdXc5Y2ZNR1JDanVkVjJoZUxoZU5XbHNGcFRmLU9Jb3BsY25YT3VJS3U1ZjY1TnJYUFM5Z1lqNE1FZnFGOXpGbjdhZ1ZBVVV5c2xyZ2VZdmFkZnNGNExudTFvS1p0SmpxZVE?oc=5",
+   "quelle": "BigGo Finance",
+   "zeit": "2026-12-24T11:54:32Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "tsmc"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "AI Demand Pushes TSMC Capacity Utilization to 97%, With 2nm/3nm/5nm Lines Nearly Full; Advanced Nodes to See 5%–10% Price Hike in 2027",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-25T01:00:44Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 43,
+    "mittel": 0.59,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.62,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.3,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 140.72,
+    "markt_start": 451.83,
+    "15m": 0.99,
+    "15m_b": 0.91,
+    "1h": 0.99,
+    "1h_b": 0.91,
+    "seit": 0.79
+   }
+  },
+  {
    "key": "edc39af8e54b59:NVDA",
    "ticker": "NVDA",
    "titel": "What's Going On With NVIDIA Stock Thursday?",
@@ -39110,6 +39419,53 @@
    }
   },
   {
+   "key": "5527032e4a2148:AAPL",
+   "ticker": "AAPL",
+   "titel": "Apple's Siri Could Become a $24 Billion Subscription Business, Analyst Says",
+   "titel_original": "Apple's Siri Could Become a $24 Billion Subscription Business, Analyst Says",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE11UjBEQlByRTBjOUlJaExzNVJ1YmUzRUNmMmFDNFliT0h2d3F1Z1l1V1hnVU1JU2J0NFZCQmZnR0l4b3R5VTRxTThzZzRKYlk5blpvMWRDdy1rcEtNUFFQcXVZVTlVVk9XWm5OS3RnWWVYREJvN0E?oc=5",
+   "quelle": "BigGo Finance",
+   "zeit": "2026-12-24T04:23:21Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "apple-intelligence"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Apple's Siri Could Become a $24 Billion Subscription Business, Analyst Says",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-25T01:00:44Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 43,
+    "mittel": 0.59,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.62,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.3,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "XLK",
+    "start": 342.34,
+    "markt_start": 166.81,
+    "15m": 0.31,
+    "15m_b": -0.25,
+    "1h": 0.31,
+    "1h_b": -0.25,
+    "seit": 0.97
+   }
+  },
+  {
    "key": "ecf8c7a51bfda6:NVDA",
    "ticker": "NVDA",
    "titel": "SK hynix commits $10 billion to AI and semiconductor funds",
@@ -39814,6 +40170,53 @@
     "15m_b": 0.75,
     "1h": 1.15,
     "1h_b": 0.75
+   }
+  },
+  {
+   "key": "7477563f98ba27:NVDA",
+   "ticker": "NVDA",
+   "titel": "Zones reduces order-verification time 50% with Microsoft Foundry agents",
+   "titel_original": "Zones reduces order-verification time 50% with Microsoft Foundry agents",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBDTUJkTHFyQ1NLZmFrcW5HSG9sX3lvc2ZMUWVTNUJ6SmNIZ01SazAwYnRZR3NxQmZ2NXFSTldBWTZsYlJhSTRLa01JU0FhV18yMDdWZEdudmV1VlFRcHN2ZTN2SUJ6bGI2TURhTmF5V0s5VjhqaGw5TExEZ3psNzA?oc=5",
+   "quelle": "Microsoft",
+   "zeit": "2026-12-24T04:10:23Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Zones reduces order-verification time 50% with Microsoft Foundry agents",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-25T01:00:44Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 43,
+    "mittel": 0.59,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.62,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.3,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 140.72,
+    "markt_start": 451.83,
+    "15m": 0.99,
+    "15m_b": 0.91,
+    "1h": 0.99,
+    "1h_b": 0.91,
+    "seit": 0.79
    }
   },
   {
@@ -42349,6 +42752,53 @@
     "1h": 0.31,
     "1h_b": -0.25,
     "seit": 0.97
+   }
+  },
+  {
+   "key": "140118c153450b:NVDA",
+   "ticker": "NVDA",
+   "titel": "Laut Trump könnte TSMC-Investition in Texas 450 Milliarden Dollar erreichen, massive Investition könnte Aktienkurs belasten",
+   "titel_original": "Laut Trump könnte TSMC-Investition in Texas 450 Milliarden Dollar erreichen, massive Investition könnte Aktienkurs belasten",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdmtkeTFRc2NZMmJWM0xkOWJPWk1PVlJoM1BfRk1hX0J1S1p6TEdPNXl6d1lGdTBHa203LWJBcTByS3ZzbHB1dGtIdHJxUndsblhTRmpIV1UzYTY2WWVxc3oyVDJrSWdlZVh4dzdDRUw3NEdJWkEtZUFJZEpvcDVZeVhwbVJwRHhiYmJadHI4eUliUWJyWG44blhicUVybmM4YmRiMExlSjdDVy00SzRHbXo5Yw?oc=5",
+   "quelle": "TradingKey",
+   "zeit": "2026-12-24T02:49:00Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "tsmc"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Laut Trump könnte TSMC-Investition in Texas 450 Milliarden Dollar erreichen, massive Investition könnte Aktienkurs belasten",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-25T01:00:44Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 43,
+    "mittel": 0.59,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.62,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.3,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 140.72,
+    "markt_start": 451.83,
+    "15m": 0.99,
+    "15m_b": 0.91,
+    "1h": 0.99,
+    "1h_b": 0.91,
+    "seit": 0.79
    }
   },
   {
