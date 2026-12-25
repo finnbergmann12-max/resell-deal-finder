@@ -1,6 +1,49 @@
 {
- "stand": "2026-12-25T03:46:09Z",
+ "stand": "2026-12-25T04:02:30Z",
  "meldungen": [
+  {
+   "key": "52a27499bccaca:NVDA",
+   "ticker": "NVDA",
+   "titel": "SK Hynix will hand $10 billion to an outside manager for AI and chip bets",
+   "titel_original": "SK Hynix will hand $10 billion to an outside manager for AI and chip bets",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcjI1akVZWUVfM2FBSWdLUHJOZ0VTNlhhXzcwWjlDa2w5b2UzRFNtMDl6NVdPdHdKME1kUWVYbU03VEc4M1pzSzRtczJ4WU9XYXhLX2s0SVowcUFZQy1zWUgxbjFpcHZYOEwtYi1vYVJjVGZZdC1EVm5Ic1hHaW5WYTdSNmxnN3BhaEdEV2R6c3BvZnZJS0M4b3NpRnF1bF9vRXc?oc=5",
+   "quelle": "Startup Fortune",
+   "zeit": "2026-12-25T03:44:45Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "sk-hynix"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "SK Hynix will hand $10 billion to an outside manager for AI and chip bets",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-25T04:02:27Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 43,
+    "mittel": 0.59,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.62,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.3,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 141.3272,
+    "markt_start": 447.25,
+    "seit": 0.36
+   }
+  },
   {
    "key": "c2028aecd96db8:AAPL",
    "ticker": "AAPL",
@@ -40404,6 +40447,147 @@
     "15m_b": -0.27,
     "1h": 0.28,
     "1h_b": -0.27
+   }
+  },
+  {
+   "key": "efa3c74a057c26:IONQ",
+   "ticker": "IONQ",
+   "titel": "IBM Jan 2027 210.000 call (IBM270122C00210000) Seasonal Returns Chart",
+   "titel_original": "IBM Jan 2027 210.000 call (IBM270122C00210000) Seasonal Returns Chart",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBsczF3cHQzTlZLWjBhbTlwOGtKQjdhZV9tejRDTWxYNUxtZHVfN0gycXVXdGpqSzZweEE5SlNjUy1fTU0tbFZ4aEhYdXViNnA1RDMzOWZYRXBQSkY0cmFYejVQWm02aENrNkNoSjR2dkdBMTlE?oc=5",
+   "quelle": "Yahoo! Finance Canada",
+   "zeit": "2026-12-24T05:27:09Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM Jan 2027 210.000 call (IBM270122C00210000) Seasonal Returns Chart",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-25T04:02:27Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 43,
+    "mittel": 0.59,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.62,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.3,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "QBTS,RGTI",
+    "start": 31.205,
+    "markt_start": 9.771246082255834,
+    "15m": 0.19,
+    "15m_b": 0.22,
+    "1h": 0.19,
+    "1h_b": 0.22,
+    "seit": -0.59
+   }
+  },
+  {
+   "key": "efa3c74a057c26:QBTS",
+   "ticker": "QBTS",
+   "titel": "IBM Jan 2027 210.000 call (IBM270122C00210000) Seasonal Returns Chart",
+   "titel_original": "IBM Jan 2027 210.000 call (IBM270122C00210000) Seasonal Returns Chart",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBsczF3cHQzTlZLWjBhbTlwOGtKQjdhZV9tejRDTWxYNUxtZHVfN0gycXVXdGpqSzZweEE5SlNjUy1fTU0tbFZ4aEhYdXViNnA1RDMzOWZYRXBQSkY0cmFYejVQWm02aENrNkNoSjR2dkdBMTlE?oc=5",
+   "quelle": "Yahoo! Finance Canada",
+   "zeit": "2026-12-24T05:27:09Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM Jan 2027 210.000 call (IBM270122C00210000) Seasonal Returns Chart",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-25T04:02:27Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 43,
+    "mittel": 0.59,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.62,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.3,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,RGTI",
+    "start": 8.965,
+    "markt_start": 18.230009599558635,
+    "15m": 0.56,
+    "15m_b": 0.77,
+    "1h": 0.56,
+    "1h_b": 0.77,
+    "seit": 2.4
+   }
+  },
+  {
+   "key": "efa3c74a057c26:RGTI",
+   "ticker": "RGTI",
+   "titel": "IBM Jan 2027 210.000 call (IBM270122C00210000) Seasonal Returns Chart",
+   "titel_original": "IBM Jan 2027 210.000 call (IBM270122C00210000) Seasonal Returns Chart",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBsczF3cHQzTlZLWjBhbTlwOGtKQjdhZV9tejRDTWxYNUxtZHVfN0gycXVXdGpqSzZweEE5SlNjUy1fTU0tbFZ4aEhYdXViNnA1RDMzOWZYRXBQSkY0cmFYejVQWm02aENrNkNoSjR2dkdBMTlE?oc=5",
+   "quelle": "Yahoo! Finance Canada",
+   "zeit": "2026-12-24T05:27:09Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM Jan 2027 210.000 call (IBM270122C00210000) Seasonal Returns Chart",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-25T04:02:27Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 43,
+    "mittel": 0.59,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.62,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.3,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,QBTS",
+    "start": 10.65,
+    "markt_start": 16.725813134194702,
+    "15m": -0.61,
+    "15m_b": -0.98,
+    "1h": -0.61,
+    "1h_b": -0.98,
+    "seit": 1.22
    }
   },
   {
@@ -91232,6 +91416,55 @@
    }
   },
   {
+   "key": "d8494d7674f935:NVDA",
+   "ticker": "NVDA",
+   "titel": "Microsoft warnt vor der KI-Sicherheitsfalle: Wenn Fortschritt die Schutzkosten erhöht",
+   "titel_original": "Microsoft warnt vor der KI-Sicherheitsfalle: Wenn Fortschritt die Schutzkosten erhöht",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1jQzZzaEo0WG1LWkRxanRYcWp2U0Z6akdLYUhHSnhBYW05bV9sWUFjUmRqdHdCaTVJRGJZZHlTWS1Ca2E3aFlzNVVyb3BwZzZOaUpFd1BJWUY1bVBsVXE4dE4tcEVCQlQ5bWQ5cEF1UFN4QXYw0gF8QVVfeXFMUHZBR1A1SVZHZ3Y1NHJmcmxWSVNCcktCMkI5UE55LWdyX29CV0JIV2FtLUVvUWJ4M2xkbnF5RS15NXZ2VUhEbnItbHF4c3BFaTd0QVV2eUk1UldNRF9JdjJwdnNmeGVZYXNLUkh0S2MtTkQ0M21iVEhFS2tkQg?oc=5",
+   "quelle": "Xpert.Digital - Konrad Wolfenstein",
+   "zeit": "2026-12-23T11:44:33Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Microsoft warnt vor der KI-Sicherheitsfalle: Wenn Fortschritt die Schutzkosten erhöht",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-25T04:02:27Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 43,
+    "mittel": 0.59,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.62,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.3,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 134.91,
+    "markt_start": 443.93,
+    "15m": 0.8,
+    "15m_b": 0.86,
+    "1h": 0.8,
+    "1h_b": 0.86,
+    "1d": 5.34,
+    "1d_b": 3.48,
+    "seit": 5.13
+   }
+  },
+  {
    "key": "44d0105d3c429b:RGTI",
    "ticker": "RGTI",
    "titel": "Rigetti Computing, Inc. (RGTI) Latest Stock News & Headlines - Yahoo Finance",
@@ -93561,6 +93794,55 @@
    }
   },
   {
+   "key": "09829c2ab6160e:NVDA",
+   "ticker": "NVDA",
+   "titel": "TSMC Aktie: Exportgesetz setzt Chipwerte unter Druck",
+   "titel_original": "TSMC Aktie: Exportgesetz setzt Chipwerte unter Druck",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdzZvemVuQWdMS2N6cXlDNVR3M1k3OHRWYzR5WG9uZDJzTHZtZ19McWtBLVEwTmtzUmo4cFRpcGVxQlRuM2tUVnhJdW81NGJ3Z3RJeDllYXR0TGluMkE3bEl6UjJiOXAxaWZCWm5yZTVVdjZVNU1SWjZkSm4ybWhBbGxwdnZpOXdLZTFF?oc=5",
+   "quelle": "Goldesel.de",
+   "zeit": "2026-12-23T11:04:00Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "tsmc"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "TSMC Aktie: Exportgesetz setzt Chipwerte unter Druck",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-25T04:02:27Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 43,
+    "mittel": 0.59,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.62,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.3,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 134.91,
+    "markt_start": 443.93,
+    "15m": 0.8,
+    "15m_b": 0.86,
+    "1h": 0.8,
+    "1h_b": 0.86,
+    "1d": 5.34,
+    "1d_b": 3.48,
+    "seit": 5.13
+   }
+  },
+  {
    "key": "a8ba18d0f7b1b6:AAPL",
    "ticker": "AAPL",
    "titel": "Apple: Great Products, Terrible Price (NASDAQ:AAPL)",
@@ -94405,6 +94687,42 @@
    }
   },
   {
+   "key": "3cbdd0690244cc:NVDA",
+   "ticker": "NVDA",
+   "titel": "Taiwan stocks sink 3.6% as TSMC drops; Hang Seng gains, Shanghai falls 0.7%",
+   "titel_original": "Taiwan stocks sink 3.6% as TSMC drops; Hang Seng gains, Shanghai falls 0.7%",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNeUFGTXduTDRGU0hlakxBVVZlcl9jcUtOWDV3QzEzbVpaNGVhdnNfY2h1dDNXOEt2UEUzN1BqR0Y2VTY5M1hzT2VaWXVmU0d0UDRuRG1tT3BQLThwaEJWS3EwNG9wSHBWd1ZSSGl6MkhSTWRxWllaVmZuN0x6emZtMzl3WS1YUWR3MjBkUE5ZTWpZYVE?oc=5",
+   "quelle": "MLQ.ai",
+   "zeit": "2026-12-23T10:31:00Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "tsmc"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Kurs",
+   "zusammenfassung": "Taiwan stocks sink 3.6% as TSMC drops; Hang Seng gains, Shanghai falls 0.7%",
+   "wirkung": "Bericht über eine Kursbewegung, eher Folge als Ursache.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-25T04:02:27Z",
+   "verlaesslich": "unklar",
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 134.91,
+    "markt_start": 443.93,
+    "15m": 0.8,
+    "15m_b": 0.86,
+    "1h": 0.8,
+    "1h_b": 0.86,
+    "1d": 5.34,
+    "1d_b": 3.48,
+    "seit": 5.13
+   }
+  },
+  {
    "key": "41b40040a84bfc:IONQ",
    "ticker": "IONQ",
    "titel": "IBM Jan 2027 305.000 call (IBM270129C00305000) stock price, news, quote and history",
@@ -94549,6 +94867,53 @@
     "1h_b": 0.03,
     "1d": -6.68,
     "1d_b": -2.75
+   }
+  },
+  {
+   "key": "5077f99ba797e6:NVDA",
+   "ticker": "NVDA",
+   "titel": "Nvidia Aktie: Herabstufung auf AA- und Auswirkungen",
+   "titel_original": "Nvidia Aktie: Herabstufung auf AA- und Auswirkungen",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMl9OU1N0dTI5dlk2XzJoNzZKZXUzUHlldTlCZzZzOFoyTTk5TTRCVUFwY0pfMXNCS3llVW9fc0thNUhyZXdLVjNoVmRXWldQQXZFQmpCVy14MTFPOUQxb3NWZlNsRkVkQVVZamo0TUlvV1kwOFVxQ0ItWTY3MWdoLUpZV0FKNG1wSjIwcA?oc=5",
+   "quelle": "FinanceFeeds",
+   "zeit": "2026-12-23T10:30:16Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Nvidia Aktie: Herabstufung auf AA- und Auswirkungen",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-25T04:02:27Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 43,
+    "mittel": 0.59,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.62,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.3,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 134.91,
+    "markt_start": 443.93,
+    "15m": 0.8,
+    "15m_b": 0.86,
+    "1h": 0.8,
+    "1h_b": 0.86,
+    "1d": 5.34,
+    "1d_b": 3.48,
+    "seit": 5.13
    }
   },
   {
