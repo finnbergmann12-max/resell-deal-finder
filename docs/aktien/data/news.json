@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-25T18:33:46Z",
+ "stand": "2026-12-25T18:48:53Z",
  "meldungen": [
   {
    "key": "69731fcbca679b:AAPL",
@@ -9626,6 +9626,135 @@
    "sicherheit": 0.15,
    "methode": "regel",
    "gefunden": "2026-12-25T09:32:14Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 43,
+    "mittel": 0.59,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.62,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.3,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,QBTS",
+    "start": 10.75,
+    "markt_start": 16.799056521126417,
+    "seit": 0.28
+   }
+  },
+  {
+   "key": "141de8bec6ca45:IONQ",
+   "ticker": "IONQ",
+   "titel": "IBM Jul 2027 130.000 call (IBM270716C00130000) stock price, news, quote and history",
+   "titel_original": "IBM Jul 2027 130.000 call (IBM270716C00130000) stock price, news, quote and history",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1GY2FDUmE4SVZwUnRCT0xLdWFOcXBQa2pLdDNtNGViemUyRDFoM3BvLTAyaTFOZ0s0S2lFUUJEaHZpV1F6U3UxLU5XMWdDRTZRN2JNa0FSLVNBbWZoWndKaFh2Vkg?oc=5",
+   "quelle": "Yahoo Finance UK",
+   "zeit": "2026-12-25T09:13:17Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM Jul 2027 130.000 call (IBM270716C00130000) stock price, news, quote and history",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-25T18:48:49Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 43,
+    "mittel": 0.59,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.62,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.3,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "QBTS,RGTI",
+    "start": 30.91,
+    "markt_start": 9.906942010529788,
+    "seit": 0.36
+   }
+  },
+  {
+   "key": "141de8bec6ca45:QBTS",
+   "ticker": "QBTS",
+   "titel": "IBM Jul 2027 130.000 call (IBM270716C00130000) stock price, news, quote and history",
+   "titel_original": "IBM Jul 2027 130.000 call (IBM270716C00130000) stock price, news, quote and history",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1GY2FDUmE4SVZwUnRCT0xLdWFOcXBQa2pLdDNtNGViemUyRDFoM3BvLTAyaTFOZ0s0S2lFUUJEaHZpV1F6U3UxLU5XMWdDRTZRN2JNa0FSLVNBbWZoWndKaFh2Vkg?oc=5",
+   "quelle": "Yahoo Finance UK",
+   "zeit": "2026-12-25T09:13:17Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM Jul 2027 130.000 call (IBM270716C00130000) stock price, news, quote and history",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-25T18:48:49Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 43,
+    "mittel": 0.59,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.62,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.3,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,RGTI",
+    "start": 9.13,
+    "markt_start": 18.228617610778937,
+    "seit": 0.55
+   }
+  },
+  {
+   "key": "141de8bec6ca45:RGTI",
+   "ticker": "RGTI",
+   "titel": "IBM Jul 2027 130.000 call (IBM270716C00130000) stock price, news, quote and history",
+   "titel_original": "IBM Jul 2027 130.000 call (IBM270716C00130000) stock price, news, quote and history",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1GY2FDUmE4SVZwUnRCT0xLdWFOcXBQa2pLdDNtNGViemUyRDFoM3BvLTAyaTFOZ0s0S2lFUUJEaHZpV1F6U3UxLU5XMWdDRTZRN2JNa0FSLVNBbWZoWndKaFh2Vkg?oc=5",
+   "quelle": "Yahoo Finance UK",
+   "zeit": "2026-12-25T09:13:17Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM Jul 2027 130.000 call (IBM270716C00130000) stock price, news, quote and history",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-25T18:48:49Z",
    "verlaesslich": "unklar",
    "erfahrung": {
     "n": 43,
