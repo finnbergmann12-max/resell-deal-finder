@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-25T04:32:15Z",
+ "stand": "2026-12-25T04:46:27Z",
  "meldungen": [
   {
    "key": "12db63ae5d62d7:MP",
@@ -150,6 +150,96 @@
    "sicherheit": 0.15,
    "methode": "regel",
    "gefunden": "2026-12-25T04:32:12Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 43,
+    "mittel": 0.59,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.62,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.3,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "CRWV,SMH",
+    "start": 94.51,
+    "markt_start": 158.8233461270729,
+    "seit": 0.7
+   }
+  },
+  {
+   "key": "6582e2edf5643b:NVDA",
+   "ticker": "NVDA",
+   "titel": "Microsoft, Amazon, and Google Renting AI Power to China? Former Biden Official Chris McGuire Says ‘They Still Do’ (UPDATED)",
+   "titel_original": "Microsoft, Amazon, and Google Renting AI Power to China? Former Biden Official Chris McGuire Says ‘They Still Do’ (UPDATED)",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcnNCeWlBQWF6RzdhUkwyUXQ1LXB6WTA5YTU4QkNneWQyM2VDemkxV29rRlViTmRlLUh3RjV3Yjg5bkVGT2JWVjZDaVRuYzlySkFIU3BISDBfZUpOaXYtVG5WVDZha2JKajhHOFZXV29aRFEyNThEVEU1TTNBVDdueHRCai1wMk1INzVWTE0teFFQX2gzc0xiY2p3?oc=5",
+   "quelle": "Yahoo",
+   "zeit": "2026-12-25T03:30:00Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "alphabet",
+    "amazon",
+    "china",
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Microsoft, Amazon, and Google Renting AI Power to China? Former Biden Official Chris McGuire Says ‘They Still Do’ (UPDATED)",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-25T04:46:23Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 43,
+    "mittel": 0.59,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.62,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.3,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 141.3272,
+    "markt_start": 447.25,
+    "seit": 0.36
+   }
+  },
+  {
+   "key": "6582e2edf5643b:NBIS",
+   "ticker": "NBIS",
+   "titel": "Microsoft, Amazon, and Google Renting AI Power to China? Former Biden Official Chris McGuire Says ‘They Still Do’ (UPDATED)",
+   "titel_original": "Microsoft, Amazon, and Google Renting AI Power to China? Former Biden Official Chris McGuire Says ‘They Still Do’ (UPDATED)",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcnNCeWlBQWF6RzdhUkwyUXQ1LXB6WTA5YTU4QkNneWQyM2VDemkxV29rRlViTmRlLUh3RjV3Yjg5bkVGT2JWVjZDaVRuYzlySkFIU3BISDBfZUpOaXYtVG5WVDZha2JKajhHOFZXV29aRFEyNThEVEU1TTNBVDdueHRCai1wMk1INzVWTE0teFFQX2gzc0xiY2p3?oc=5",
+   "quelle": "Yahoo",
+   "zeit": "2026-12-25T03:30:00Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "amazon",
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Microsoft, Amazon, and Google Renting AI Power to China? Former Biden Official Chris McGuire Says ‘They Still Do’ (UPDATED)",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-25T04:46:23Z",
    "verlaesslich": "unklar",
    "erfahrung": {
     "n": 43,
@@ -106299,6 +106389,55 @@
    }
   },
   {
+   "key": "b32e9ceeab993a:NVDA",
+   "ticker": "NVDA",
+   "titel": "Defying AI Jitters, Two TSMC Directors Spend $800,000 on Company ADRs",
+   "titel_original": "Defying AI Jitters, Two TSMC Directors Spend $800,000 on Company ADRs",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBKc1hFejFhTDdiSUtaVjAxOGptRURtakJPQ09yNzdwWkQ1eUwzdDBHNHU4Y2RxMlhHQW9oWFRibVBBemZyRkxmR2lwMzlkM0pwQUhlRHM3NUNqTmM0RDhLa0d6YlpTbEI2WDgwMHdEYy1mek5tT3c?oc=5",
+   "quelle": "BigGo Finance",
+   "zeit": "2026-12-23T07:08:23Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "tsmc"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Defying AI Jitters, Two TSMC Directors Spend $800,000 on Company ADRs",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-25T04:46:23Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 43,
+    "mittel": 0.59,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.62,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.3,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 134.91,
+    "markt_start": 443.93,
+    "15m": 0.8,
+    "15m_b": 0.85,
+    "1h": 0.8,
+    "1h_b": 0.85,
+    "1d": 5.34,
+    "1d_b": 3.48,
+    "seit": 5.13
+   }
+  },
+  {
    "key": "8d1b2064440429:NVDA",
    "ticker": "NVDA",
    "titel": "SK hynix to Purchase KRW 450 Billion Worth of Wafers from SK Siltron Next Year",
@@ -106526,6 +106665,42 @@
     "1h_b": 0.37,
     "1d": 0.54,
     "1d_b": -1.27
+   }
+  },
+  {
+   "key": "018541d6f5f8eb:NVDA",
+   "ticker": "NVDA",
+   "titel": "AI Chip Stocks Routed! TSMC Plunges NT$80 in a Single Day as Taiwan Stocks Crash 1,396 Points, Losing 38,000 Level",
+   "titel_original": "AI Chip Stocks Routed! TSMC Plunges NT$80 in a Single Day as Taiwan Stocks Crash 1,396 Points, Losing 38,000 Level",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9xUzRKTGtZZVhCSXI4ajlCU2tQbEluR09KeWpULU8tVk5uS0NoVWhZcGVBcWV2RXUtSjc2VWdhVnI4MnBLempxT1hTU3JmbldEazhxSWNibFNUX2NqRnVuLTFYWDFyb1pzNkVNZVlCTkE0R2twamc?oc=5",
+   "quelle": "BigGo Finance",
+   "zeit": "2026-12-23T07:05:00Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "tsmc"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Kurs",
+   "zusammenfassung": "AI Chip Stocks Routed! TSMC Plunges NT$80 in a Single Day as Taiwan Stocks Crash 1,396 Points, Losing 38,000 Level",
+   "wirkung": "Bericht über eine Kursbewegung, eher Folge als Ursache.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-25T04:46:23Z",
+   "verlaesslich": "unklar",
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 134.91,
+    "markt_start": 443.93,
+    "15m": 0.8,
+    "15m_b": 0.85,
+    "1h": 0.8,
+    "1h_b": 0.85,
+    "1d": 5.34,
+    "1d_b": 3.48,
+    "seit": 5.13
    }
   },
   {
@@ -108167,6 +108342,42 @@
    }
   },
   {
+   "key": "91228b29e45ea1:NVDA",
+   "ticker": "NVDA",
+   "titel": "Taiwan Stocks Plunge 1,396 Points, Falling Below 38,000; TSMC Drops NT$80 as 1,432 Stocks Close Lower",
+   "titel_original": "Taiwan Stocks Plunge 1,396 Points, Falling Below 38,000; TSMC Drops NT$80 as 1,432 Stocks Close Lower",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9hY0JNX1lwZUhYVnlDLVRwSHJQaXNxelBrWEFUX2RvOWpkYndGc0EwakJ5VHR2ZmpOdWRHOGtQWUF0ZGhMVVRiR3ZucHgwYWJFUjZQQkhOaFRhZzBvdkhrTVhxRWl5TmdZNjMxemxnY2locFVlZ1VKT1pmdw?oc=5",
+   "quelle": "VOCO News",
+   "zeit": "2026-12-23T06:34:21Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "tsmc"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Kurs",
+   "zusammenfassung": "Taiwan Stocks Plunge 1,396 Points, Falling Below 38,000; TSMC Drops NT$80 as 1,432 Stocks Close Lower",
+   "wirkung": "Bericht über eine Kursbewegung, eher Folge als Ursache.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-25T04:46:23Z",
+   "verlaesslich": "unklar",
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 134.91,
+    "markt_start": 443.93,
+    "15m": 0.8,
+    "15m_b": 0.85,
+    "1h": 0.8,
+    "1h_b": 0.85,
+    "1d": 5.34,
+    "1d_b": 3.48,
+    "seit": 5.13
+   }
+  },
+  {
    "key": "72fd06497bd0ee:NVDA",
    "ticker": "NVDA",
    "titel": "Worker seriously injured in lift accident at SK hynix construction site",
@@ -109054,6 +109265,55 @@
     "seit": 1.19,
     "1d": 0.53,
     "1d_b": -1.25
+   }
+  },
+  {
+   "key": "250ee49a3eed55:NVDA",
+   "ticker": "NVDA",
+   "titel": "Special TSMC podcast: What we know, what we don’t know and what comes next",
+   "titel_original": "Special TSMC podcast: What we know, what we don’t know and what comes next",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbUV5MVAyaFJLNEhLMTdmWm05cHdrenlpUldJNTZXeXMxcmxaRnE4SFRZUzNVSk9lMkdBTGVlSUdSel9CcU1vTlFFdHBWMXZRZUdXRU1SczdVbkhGYjVKZS1IWWxjUUpCRUZxNTFTYy1LOGJhZWpfc0tfaHhMZmZFUmdLbDJGU3QxcFk1bW1n?oc=5",
+   "quelle": "Waco Tribune-Herald",
+   "zeit": "2026-12-23T06:00:00Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "tsmc"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Special TSMC podcast: What we know, what we don’t know and what comes next",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-25T04:46:23Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 43,
+    "mittel": 0.59,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.62,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.3,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 134.91,
+    "markt_start": 443.93,
+    "15m": 0.8,
+    "15m_b": 0.85,
+    "1h": 0.8,
+    "1h_b": 0.85,
+    "1d": 5.34,
+    "1d_b": 3.48,
+    "seit": 5.13
    }
   },
   {
