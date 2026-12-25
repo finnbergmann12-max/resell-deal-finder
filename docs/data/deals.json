@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-25T13:48:46+00:00",
- "runs": 414,
+ "updated": "2026-12-25T14:18:53+00:00",
+ "runs": 415,
  "deals": [
   {
    "id": "2894343",
@@ -321,7 +321,7 @@
     "samples": [],
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+60497&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006"
    },
-   "seen_at": 1798206515,
+   "seen_at": 1798208321,
    "resale": 30.0,
    "resale_range": [
     27.0,
@@ -407,117 +407,42 @@
    ]
   },
   {
-   "id": "2898668",
-   "title": "[Amazon Prime] LEGO City 60497 Waschstraße (583 Teile) für 34,84 € inkl. Versand",
-   "category": "lego",
-   "category_label": "LEGO",
-   "merchant": "Amazon",
-   "price": 34.84,
-   "list_price": 54.99,
-   "deal_url": "https://www.mydealz.de/deals/amazon-prime-lego-city-60497-waschstrasse-583-teile-fur-3484-eur-inkl-versand-2898668?utm_source=rss&utm_medium=rss&utm_campaign=group-lego&utm_content=amazon-prime-lego-city-60497-waschstrasse-583-teile-fur-3484-eur-inkl-versand-2898668",
-   "shop_url": "https://www.mydealz.de/visit/threadmain/2898668",
+   "id": "2901616",
+   "title": "Pokémon Chasing Glory Together Jumbo Booster Display für 42,29€ | Slim Booster Display für 22,79€",
+   "category": "pokemon",
+   "category_label": "Pokémon TCG",
+   "merchant": "eBay",
+   "price": 49.28,
+   "list_price": null,
+   "deal_url": "https://www.mydealz.de/deals/pokemon-chasing-glory-together-jumbo-booster-display-fur-4229eur-slim-booster-display-fur-2279eur-2901616?utm_source=rss&utm_medium=rss&utm_campaign=group-pokemon&utm_content=pokemon-chasing-glory-together-jumbo-booster-display-fur-4229eur-slim-booster-display-fur-2279eur-2901616",
+   "shop_url": "https://www.mydealz.de/visit/threadmain/2901616",
    "image": "",
    "temperature": 0.0,
-   "published": 1797720405,
+   "published": 1798207775,
    "product": {
-    "key": "lego-60497",
-    "query": "lego 60497",
+    "key": "pkm-de-display-chasing-glory-together-jumbo",
+    "query": "pokemon chasing glory together jumbo booster",
     "core": [
-     "60497"
+     "chasing",
+     "glory",
+     "together",
+     "jumbo",
+     "booster"
     ],
-    "strict": true,
-    "name": "LEGO 60497"
+    "strict": false,
+    "name": "Pokémon Chasing Glory Together Jumbo Booster Display für 42,29€ | Slim Booster D",
+    "ptype": "display",
+    "lang": "de"
    },
    "valuation": {
-    "source": "ki",
-    "basis": "KI-Schätzung mit Websuche",
     "n": 0,
-    "median": 30.0,
-    "p25": 27.0,
-    "p75": 35.0,
-    "lowest": null,
-    "cv": 0.099,
-    "trend": 0.0,
-    "sold_total": null,
-    "sold_per_30d": 0.0,
-    "days_to_sell": 120.0,
-    "confidence": 0.2,
-    "active": null,
-    "reason": "Die Websuche war nicht verfügbar, daher gibt es keine verifizierten eBay-Verkaufspreise. Der Schätzwert orientiert sich am aktuellen Deal-Preis von 34,84 € als Obergrenze für schnelle Verkäufe, mit leichtem Abschlag für Wiederverkauf.",
-    "product_name": "LEGO City 60497 Waschstraße (583 Teile), neu und originalverpackt",
-    "samples": [],
-    "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+60497&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006"
+    "median": null,
+    "confidence": 0.0,
+    "search_url": "https://www.ebay.de/sch/i.html?_nkw=pokemon+chasing+glory+together+jumbo+booster&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=183456",
+    "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1797948302,
-   "resale": 30.0,
-   "resale_range": [
-    27.0,
-    35.0
-   ],
-   "days_to_sell": 120.0,
-   "calibration": {
-    "price_factor": 1.0,
-    "days_factor": 1.0
-   },
-   "channels": {
-    "ebay": {
-     "label": "eBay (gewerblich)",
-     "sale": 30.0,
-     "fees": 3.65,
-     "profit": -9.99,
-     "roi_pct": -28.7
-    },
-    "kleinanzeigen": {
-     "label": "Kleinanzeigen",
-     "sale": 27.9,
-     "fees": 0.0,
-     "profit": -6.94,
-     "roi_pct": -19.9
-    }
-   },
-   "best_channel": "kleinanzeigen",
-   "risk": {
-    "score": 78,
-    "label": "hoch",
-    "parts": {
-     "daten": 0.8,
-     "streuung": 0.28,
-     "liquiditaet": 1,
-     "puffer": 1.0,
-     "storno": 0.0,
-     "markt": 0.25
-    },
-    "reasons": [
-     "wenig Vergleichsdaten (0 passende Verkäufe)",
-     "Verkauf dauert eher lange (~120 Tage)",
-     "kleiner Puffer: Marktpreis darf nur 0 % fallen",
-     "Marktwert ist eine KI-Schätzung, kurz die eBay-Verkäufe prüfen"
-    ],
-    "storno_p": 0.0
-   },
-   "success_p": 0.45,
-   "success_source": "Schätzung aus Risiko",
-   "expected_profit": -3.15,
-   "qualifies": false,
-   "status": "ok",
-   "history": [
-    [
-     "2026-12-20",
-     30.0,
-     0
-    ],
-    [
-     "2026-12-21",
-     30.0,
-     0
-    ],
-    [
-     "2026-12-22",
-     30.0,
-     0
-    ]
-   ],
-   "stale": true
+   "seen_at": 1798208321,
+   "status": "kein_marktwert"
   },
   {
    "id": "2901576",
@@ -548,45 +473,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+43026&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1798206515,
-   "status": "kein_marktwert"
-  },
-  {
-   "id": "2881646",
-   "title": "Pokémon-Sammelkartenspiel: Illustrations-Kollektion Erste Partner: Serie 3 (Amazon Prime Einladung)",
-   "category": "pokemon",
-   "category_label": "Pokémon TCG",
-   "merchant": "Amazon",
-   "price": 17.99,
-   "list_price": null,
-   "deal_url": "https://www.mydealz.de/deals/pokemon-sammelkartenspiel-illustrations-kollektion-erste-partner-serie-3-amazon-prime-einladung-2881646?utm_source=rss&utm_medium=rss&utm_campaign=group-pokemon&utm_content=pokemon-sammelkartenspiel-illustrations-kollektion-erste-partner-serie-3-amazon-prime-einladung-2881646",
-   "shop_url": "https://www.mydealz.de/visit/threadmain/2881646",
-   "image": "",
-   "temperature": 0.0,
-   "published": 1798133216,
-   "product": {
-    "key": "pkm-de-collection-pokemon-sammelkartenspiel-illustrations-kollektion-erste-partner",
-    "query": "pokemon pokemon-sammelkartenspiel illustrations-kollektion erste partner serie",
-    "core": [
-     "pokemon-sammelkartenspiel",
-     "illustrations-kollektion",
-     "erste",
-     "partner",
-     "serie"
-    ],
-    "strict": false,
-    "name": "Pokémon-Sammelkartenspiel: Illustrations-Kollektion Erste Partner: Serie 3 (Amaz",
-    "ptype": "collection",
-    "lang": "de"
-   },
-   "valuation": {
-    "n": 0,
-    "median": null,
-    "confidence": 0.0,
-    "search_url": "https://www.ebay.de/sch/i.html?_nkw=pokemon+pokemon-sammelkartenspiel+illustrations-kollektion+erste+partner+serie&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=183456",
-    "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
-   },
-   "seen_at": 1798206515,
+   "seen_at": 1798208321,
    "status": "kein_marktwert"
   },
   {
@@ -624,7 +511,45 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=apple+ipad+pro+2025+m5+series+space&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1798206515,
+   "seen_at": 1798208321,
+   "status": "kein_marktwert"
+  },
+  {
+   "id": "2881646",
+   "title": "Pokémon-Sammelkartenspiel: Illustrations-Kollektion Erste Partner: Serie 3 (Amazon Prime Einladung)",
+   "category": "pokemon",
+   "category_label": "Pokémon TCG",
+   "merchant": "Amazon",
+   "price": 17.99,
+   "list_price": null,
+   "deal_url": "https://www.mydealz.de/deals/pokemon-sammelkartenspiel-illustrations-kollektion-erste-partner-serie-3-amazon-prime-einladung-2881646?utm_source=rss&utm_medium=rss&utm_campaign=group-pokemon&utm_content=pokemon-sammelkartenspiel-illustrations-kollektion-erste-partner-serie-3-amazon-prime-einladung-2881646",
+   "shop_url": "https://www.mydealz.de/visit/threadmain/2881646",
+   "image": "",
+   "temperature": 0.0,
+   "published": 1798133216,
+   "product": {
+    "key": "pkm-de-collection-pokemon-sammelkartenspiel-illustrations-kollektion-erste-partner",
+    "query": "pokemon pokemon-sammelkartenspiel illustrations-kollektion erste partner serie",
+    "core": [
+     "pokemon-sammelkartenspiel",
+     "illustrations-kollektion",
+     "erste",
+     "partner",
+     "serie"
+    ],
+    "strict": false,
+    "name": "Pokémon-Sammelkartenspiel: Illustrations-Kollektion Erste Partner: Serie 3 (Amaz",
+    "ptype": "collection",
+    "lang": "de"
+   },
+   "valuation": {
+    "n": 0,
+    "median": null,
+    "confidence": 0.0,
+    "search_url": "https://www.ebay.de/sch/i.html?_nkw=pokemon+pokemon-sammelkartenspiel+illustrations-kollektion+erste+partner+serie&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=183456",
+    "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
+   },
+   "seen_at": 1798208321,
    "status": "kein_marktwert"
   },
   {
@@ -656,45 +581,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+75413&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1798206515,
-   "status": "kein_marktwert"
-  },
-  {
-   "id": "2901272",
-   "title": "Pokémon TCG - 30th CELEBRATION Special Tin Englisch (5x Booster + Promo Karte) [Netto Online]",
-   "category": "pokemon",
-   "category_label": "Pokémon TCG",
-   "merchant": "Netto Marken-Discount",
-   "price": 60.94,
-   "list_price": null,
-   "deal_url": "https://www.mydealz.de/deals/pokemon-tcg-30th-celebration-special-tin-englisch-5x-booster-promo-karte-netto-online-2901272?utm_source=rss&utm_medium=rss&utm_campaign=group-pokemon&utm_content=pokemon-tcg-30th-celebration-special-tin-englisch-5x-booster-promo-karte-netto-online-2901272",
-   "shop_url": "https://www.mydealz.de/visit/threadmain/2901272",
-   "image": "",
-   "temperature": 0.0,
-   "published": 1798124573,
-   "product": {
-    "key": "pkm-en-tin-30th-celebration-special-tin",
-    "query": "pokemon 30th celebration special tin englisch",
-    "core": [
-     "30th",
-     "celebration",
-     "special",
-     "tin",
-     "englisch"
-    ],
-    "strict": false,
-    "name": "Pokémon TCG - 30th CELEBRATION Special Tin Englisch (5x Booster + Promo Karte) [",
-    "ptype": "tin",
-    "lang": "en"
-   },
-   "valuation": {
-    "n": 0,
-    "median": null,
-    "confidence": 0.0,
-    "search_url": "https://www.ebay.de/sch/i.html?_nkw=pokemon+30th+celebration+special+tin+englisch&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=183456",
-    "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
-   },
-   "seen_at": 1798206515,
+   "seen_at": 1798208321,
    "status": "kein_marktwert"
   },
   {
@@ -732,7 +619,45 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=vodafone+gigakombi+apple+iphone+18+pro+max&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1798206515,
+   "seen_at": 1798208321,
+   "status": "kein_marktwert"
+  },
+  {
+   "id": "2901272",
+   "title": "Pokémon TCG - 30th CELEBRATION Special Tin Englisch (5x Booster + Promo Karte) [Netto Online]",
+   "category": "pokemon",
+   "category_label": "Pokémon TCG",
+   "merchant": "Netto Marken-Discount",
+   "price": 60.94,
+   "list_price": null,
+   "deal_url": "https://www.mydealz.de/deals/pokemon-tcg-30th-celebration-special-tin-englisch-5x-booster-promo-karte-netto-online-2901272?utm_source=rss&utm_medium=rss&utm_campaign=group-pokemon&utm_content=pokemon-tcg-30th-celebration-special-tin-englisch-5x-booster-promo-karte-netto-online-2901272",
+   "shop_url": "https://www.mydealz.de/visit/threadmain/2901272",
+   "image": "",
+   "temperature": 0.0,
+   "published": 1798124573,
+   "product": {
+    "key": "pkm-en-tin-30th-celebration-special-tin",
+    "query": "pokemon 30th celebration special tin englisch",
+    "core": [
+     "30th",
+     "celebration",
+     "special",
+     "tin",
+     "englisch"
+    ],
+    "strict": false,
+    "name": "Pokémon TCG - 30th CELEBRATION Special Tin Englisch (5x Booster + Promo Karte) [",
+    "ptype": "tin",
+    "lang": "en"
+   },
+   "valuation": {
+    "n": 0,
+    "median": null,
+    "confidence": 0.0,
+    "search_url": "https://www.ebay.de/sch/i.html?_nkw=pokemon+30th+celebration+special+tin+englisch&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=183456",
+    "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
+   },
+   "seen_at": 1798208321,
    "status": "kein_marktwert"
   },
   {
@@ -764,7 +689,41 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+72153&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1798206515,
+   "seen_at": 1798208321,
+   "status": "kein_marktwert"
+  },
+  {
+   "id": "2901205",
+   "title": "Apple Watch Ultra 4",
+   "category": "apple",
+   "category_label": "Apple",
+   "merchant": "Galaxus",
+   "price": 769.0,
+   "list_price": null,
+   "deal_url": "https://www.mydealz.de/deals/apple-watch-ultra-4-2901205?utm_source=rss&utm_medium=rss&utm_campaign=group-apple&utm_content=apple-watch-ultra-4-2901205",
+   "shop_url": "https://www.mydealz.de/visit/threadmain/2901205",
+   "image": "",
+   "temperature": 0.0,
+   "published": 1798114918,
+   "product": {
+    "key": "apple-apple-watch-ultra",
+    "query": "apple watch ultra",
+    "core": [
+     "apple",
+     "watch",
+     "ultra"
+    ],
+    "strict": false,
+    "name": "Apple Watch Ultra 4"
+   },
+   "valuation": {
+    "n": 0,
+    "median": null,
+    "confidence": 0.0,
+    "search_url": "https://www.ebay.de/sch/i.html?_nkw=apple+watch+ultra&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000",
+    "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
+   },
+   "seen_at": 1798208321,
    "status": "kein_marktwert"
   },
   {
@@ -802,41 +761,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=pokemon+kollektion+mega-entwicklung+erhabene+helden+mega-flambirex-ex&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=183456",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1798206515,
-   "status": "kein_marktwert"
-  },
-  {
-   "id": "2901205",
-   "title": "Apple Watch Ultra 4",
-   "category": "apple",
-   "category_label": "Apple",
-   "merchant": "Galaxus",
-   "price": 769.0,
-   "list_price": null,
-   "deal_url": "https://www.mydealz.de/deals/apple-watch-ultra-4-2901205?utm_source=rss&utm_medium=rss&utm_campaign=group-apple&utm_content=apple-watch-ultra-4-2901205",
-   "shop_url": "https://www.mydealz.de/visit/threadmain/2901205",
-   "image": "",
-   "temperature": 0.0,
-   "published": 1798114918,
-   "product": {
-    "key": "apple-apple-watch-ultra",
-    "query": "apple watch ultra",
-    "core": [
-     "apple",
-     "watch",
-     "ultra"
-    ],
-    "strict": false,
-    "name": "Apple Watch Ultra 4"
-   },
-   "valuation": {
-    "n": 0,
-    "median": null,
-    "confidence": 0.0,
-    "search_url": "https://www.ebay.de/sch/i.html?_nkw=apple+watch+ultra&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000",
-    "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
-   },
-   "seen_at": 1798206515,
+   "seen_at": 1798208321,
    "status": "kein_marktwert"
   },
   {
@@ -868,45 +793,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+42239&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1798206515,
-   "status": "kein_marktwert"
-  },
-  {
-   "id": "2900668",
-   "title": "[Kaufland] Pokémon Delta-Herrschaft Top Trainer Box für effektiv 48 € mit Kaufland Card (7 € Coupon ab 60 € MBW)",
-   "category": "pokemon",
-   "category_label": "Pokémon TCG",
-   "merchant": "Kaufland",
-   "price": 55.0,
-   "list_price": null,
-   "deal_url": "https://www.mydealz.de/deals/kaufland-pokemon-delta-herrschaft-box-fur-effektiv-48-eur-mit-kaufland-card-7-eur-coupon-ab-60-eur-mbw-2900668?utm_source=rss&utm_medium=rss&utm_campaign=group-pokemon&utm_content=kaufland-pokemon-delta-herrschaft-box-fur-effektiv-48-eur-mit-kaufland-card-7-eur-coupon-ab-60-eur-mbw-2900668",
-   "shop_url": "https://www.mydealz.de/visit/threadmain/2900668",
-   "image": "",
-   "temperature": 0.0,
-   "published": 1798026996,
-   "product": {
-    "key": "pkm-de-etb-delta-herrschaft-top-trainer-box",
-    "query": "pokemon delta-herrschaft top trainer box effektiv",
-    "core": [
-     "delta-herrschaft",
-     "top",
-     "trainer",
-     "box",
-     "effektiv"
-    ],
-    "strict": false,
-    "name": "[Kaufland] Pokémon Delta-Herrschaft Top Trainer Box für effektiv 48 € mit Kaufla",
-    "ptype": "etb",
-    "lang": "de"
-   },
-   "valuation": {
-    "n": 0,
-    "median": null,
-    "confidence": 0.0,
-    "search_url": "https://www.ebay.de/sch/i.html?_nkw=pokemon+delta-herrschaft+top+trainer+box+effektiv&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=183456",
-    "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
-   },
-   "seen_at": 1798206515,
+   "seen_at": 1798208321,
    "status": "kein_marktwert"
   },
   {
@@ -944,7 +831,45 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=hassliches+macbook+pro+2021+m1+series+sticker-spuren&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1798206515,
+   "seen_at": 1798208321,
+   "status": "kein_marktwert"
+  },
+  {
+   "id": "2900668",
+   "title": "[Kaufland] Pokémon Delta-Herrschaft Top Trainer Box für effektiv 48 € mit Kaufland Card (7 € Coupon ab 60 € MBW)",
+   "category": "pokemon",
+   "category_label": "Pokémon TCG",
+   "merchant": "Kaufland",
+   "price": 55.0,
+   "list_price": null,
+   "deal_url": "https://www.mydealz.de/deals/kaufland-pokemon-delta-herrschaft-box-fur-effektiv-48-eur-mit-kaufland-card-7-eur-coupon-ab-60-eur-mbw-2900668?utm_source=rss&utm_medium=rss&utm_campaign=group-pokemon&utm_content=kaufland-pokemon-delta-herrschaft-box-fur-effektiv-48-eur-mit-kaufland-card-7-eur-coupon-ab-60-eur-mbw-2900668",
+   "shop_url": "https://www.mydealz.de/visit/threadmain/2900668",
+   "image": "",
+   "temperature": 0.0,
+   "published": 1798026996,
+   "product": {
+    "key": "pkm-de-etb-delta-herrschaft-top-trainer-box",
+    "query": "pokemon delta-herrschaft top trainer box effektiv",
+    "core": [
+     "delta-herrschaft",
+     "top",
+     "trainer",
+     "box",
+     "effektiv"
+    ],
+    "strict": false,
+    "name": "[Kaufland] Pokémon Delta-Herrschaft Top Trainer Box für effektiv 48 € mit Kaufla",
+    "ptype": "etb",
+    "lang": "de"
+   },
+   "valuation": {
+    "n": 0,
+    "median": null,
+    "confidence": 0.0,
+    "search_url": "https://www.ebay.de/sch/i.html?_nkw=pokemon+delta-herrschaft+top+trainer+box+effektiv&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=183456",
+    "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
+   },
+   "seen_at": 1798208321,
    "status": "kein_marktwert"
   },
   {
@@ -976,45 +901,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+11377&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1798206515,
-   "status": "kein_marktwert"
-  },
-  {
-   "id": "2900343",
-   "title": "Pokémon-Sammelkartenspiel: Aufgewerteter 2er-Pack-Blister (2 Boosterpacks, 3 holografische Karten & 1 Münze) (Prime)",
-   "category": "pokemon",
-   "category_label": "Pokémon TCG",
-   "merchant": "Amazon",
-   "price": 11.99,
-   "list_price": null,
-   "deal_url": "https://www.mydealz.de/deals/pokemon-sammelkartenspiel-aufgewerteter-2er-pack-blister-2-boosterpacks-3-holografische-karten-1-munze-2900343?utm_source=rss&utm_medium=rss&utm_campaign=group-pokemon&utm_content=pokemon-sammelkartenspiel-aufgewerteter-2er-pack-blister-2-boosterpacks-3-holografische-karten-1-munze-2900343",
-   "shop_url": "https://www.mydealz.de/visit/threadmain/2900343",
-   "image": "",
-   "temperature": 0.0,
-   "published": 1797967391,
-   "product": {
-    "key": "pkm-de-blister-pokemon-sammelkartenspiel-aufgewerteter-2er-pack-blister-boosterpacks",
-    "query": "pokemon pokemon-sammelkartenspiel aufgewerteter 2er-pack-blister boosterpacks holografische",
-    "core": [
-     "pokemon-sammelkartenspiel",
-     "aufgewerteter",
-     "2er-pack-blister",
-     "boosterpacks",
-     "holografische"
-    ],
-    "strict": false,
-    "name": "Pokémon-Sammelkartenspiel: Aufgewerteter 2er-Pack-Blister (2 Boosterpacks, 3 hol",
-    "ptype": "blister",
-    "lang": "de"
-   },
-   "valuation": {
-    "n": 0,
-    "median": null,
-    "confidence": 0.0,
-    "search_url": "https://www.ebay.de/sch/i.html?_nkw=pokemon+pokemon-sammelkartenspiel+aufgewerteter+2er-pack-blister+boosterpacks+holografische&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=183456",
-    "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
-   },
-   "seen_at": 1798206515,
+   "seen_at": 1798208321,
    "status": "kein_marktwert"
   },
   {
@@ -1052,7 +939,45 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=apple+ipad+air+11+2026+m4+12&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1798206515,
+   "seen_at": 1798208321,
+   "status": "kein_marktwert"
+  },
+  {
+   "id": "2900343",
+   "title": "Pokémon-Sammelkartenspiel: Aufgewerteter 2er-Pack-Blister (2 Boosterpacks, 3 holografische Karten & 1 Münze) (Prime)",
+   "category": "pokemon",
+   "category_label": "Pokémon TCG",
+   "merchant": "Amazon",
+   "price": 11.99,
+   "list_price": null,
+   "deal_url": "https://www.mydealz.de/deals/pokemon-sammelkartenspiel-aufgewerteter-2er-pack-blister-2-boosterpacks-3-holografische-karten-1-munze-2900343?utm_source=rss&utm_medium=rss&utm_campaign=group-pokemon&utm_content=pokemon-sammelkartenspiel-aufgewerteter-2er-pack-blister-2-boosterpacks-3-holografische-karten-1-munze-2900343",
+   "shop_url": "https://www.mydealz.de/visit/threadmain/2900343",
+   "image": "",
+   "temperature": 0.0,
+   "published": 1797967391,
+   "product": {
+    "key": "pkm-de-blister-pokemon-sammelkartenspiel-aufgewerteter-2er-pack-blister-boosterpacks",
+    "query": "pokemon pokemon-sammelkartenspiel aufgewerteter 2er-pack-blister boosterpacks holografische",
+    "core": [
+     "pokemon-sammelkartenspiel",
+     "aufgewerteter",
+     "2er-pack-blister",
+     "boosterpacks",
+     "holografische"
+    ],
+    "strict": false,
+    "name": "Pokémon-Sammelkartenspiel: Aufgewerteter 2er-Pack-Blister (2 Boosterpacks, 3 hol",
+    "ptype": "blister",
+    "lang": "de"
+   },
+   "valuation": {
+    "n": 0,
+    "median": null,
+    "confidence": 0.0,
+    "search_url": "https://www.ebay.de/sch/i.html?_nkw=pokemon+pokemon-sammelkartenspiel+aufgewerteter+2er-pack-blister+boosterpacks+holografische&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=183456",
+    "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
+   },
+   "seen_at": 1798208321,
    "status": "kein_marktwert"
   },
   {
@@ -1084,45 +1009,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+77037&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1798206515,
-   "status": "kein_marktwert"
-  },
-  {
-   "id": "2900245",
-   "title": "Pokémon TCG: 36er Display Flinke Fäuste - Vorbestellung",
-   "category": "pokemon",
-   "category_label": "Pokémon TCG",
-   "merchant": "",
-   "price": 154.99,
-   "list_price": null,
-   "deal_url": "https://www.mydealz.de/deals/pokemon-tcg-36er-display-flinke-fauste-vorbestellung-2900245?utm_source=rss&utm_medium=rss&utm_campaign=group-pokemon&utm_content=pokemon-tcg-36er-display-flinke-fauste-vorbestellung-2900245",
-   "shop_url": "https://www.mydealz.de/visit/threadmain/2900245",
-   "image": "",
-   "temperature": 0.0,
-   "published": 1797953422,
-   "product": {
-    "key": "pkm-de-display-36er-display-flinke-fauste",
-    "query": "pokemon 36er display flinke fauste vorbestellung",
-    "core": [
-     "36er",
-     "display",
-     "flinke",
-     "fauste",
-     "vorbestellung"
-    ],
-    "strict": false,
-    "name": "Pokémon TCG: 36er Display Flinke Fäuste - Vorbestellung",
-    "ptype": "display",
-    "lang": "de"
-   },
-   "valuation": {
-    "n": 0,
-    "median": null,
-    "confidence": 0.0,
-    "search_url": "https://www.ebay.de/sch/i.html?_nkw=pokemon+36er+display+flinke+fauste+vorbestellung&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=183456",
-    "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
-   },
-   "seen_at": 1798206515,
+   "seen_at": 1798208321,
    "status": "kein_marktwert"
   },
   {
@@ -1160,7 +1047,45 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=apple+ipad+air+2025+m3+series+blau&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1798206515,
+   "seen_at": 1798208321,
+   "status": "kein_marktwert"
+  },
+  {
+   "id": "2900245",
+   "title": "Pokémon TCG: 36er Display Flinke Fäuste - Vorbestellung",
+   "category": "pokemon",
+   "category_label": "Pokémon TCG",
+   "merchant": "",
+   "price": 154.99,
+   "list_price": null,
+   "deal_url": "https://www.mydealz.de/deals/pokemon-tcg-36er-display-flinke-fauste-vorbestellung-2900245?utm_source=rss&utm_medium=rss&utm_campaign=group-pokemon&utm_content=pokemon-tcg-36er-display-flinke-fauste-vorbestellung-2900245",
+   "shop_url": "https://www.mydealz.de/visit/threadmain/2900245",
+   "image": "",
+   "temperature": 0.0,
+   "published": 1797953422,
+   "product": {
+    "key": "pkm-de-display-36er-display-flinke-fauste",
+    "query": "pokemon 36er display flinke fauste vorbestellung",
+    "core": [
+     "36er",
+     "display",
+     "flinke",
+     "fauste",
+     "vorbestellung"
+    ],
+    "strict": false,
+    "name": "Pokémon TCG: 36er Display Flinke Fäuste - Vorbestellung",
+    "ptype": "display",
+    "lang": "de"
+   },
+   "valuation": {
+    "n": 0,
+    "median": null,
+    "confidence": 0.0,
+    "search_url": "https://www.ebay.de/sch/i.html?_nkw=pokemon+36er+display+flinke+fauste+vorbestellung&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=183456",
+    "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
+   },
+   "seen_at": 1798208321,
    "status": "kein_marktwert"
   },
   {
@@ -1192,7 +1117,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+40824&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1798206515,
+   "seen_at": 1798208321,
    "status": "kein_marktwert"
   },
   {
@@ -1230,7 +1155,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=apple+airpods+max+2024+usb-c+polarstern+mitternacht&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1798206515,
+   "seen_at": 1798208321,
    "status": "kein_marktwert"
   },
   {
@@ -1262,7 +1187,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+40802&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1798206515,
+   "seen_at": 1798208321,
    "status": "kein_marktwert"
   },
   {
@@ -1300,7 +1225,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=apple+watch+ultra+gps+cellular+49+mm&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1798206515,
+   "seen_at": 1798208321,
    "status": "kein_marktwert"
   },
   {
@@ -1332,7 +1257,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+77093&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1798206515,
+   "seen_at": 1798208321,
    "status": "kein_marktwert"
   },
   {
@@ -1370,7 +1295,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=apple+ipad+mini+gen+2024+512gb+wifi&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1798206515,
+   "seen_at": 1798208321,
    "status": "kein_marktwert"
   },
   {
@@ -1402,7 +1327,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+10448&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1798206515,
+   "seen_at": 1798208321,
    "status": "kein_marktwert"
   },
   {
@@ -1440,7 +1365,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=congstar+telekom+netz+apple+iphone+18+pro&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1798206515,
+   "seen_at": 1798208321,
    "status": "kein_marktwert"
   },
   {
@@ -1472,7 +1397,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+80119&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1798206515,
+   "seen_at": 1798208321,
    "status": "kein_marktwert"
   },
   {
@@ -1510,7 +1435,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=apple+ipad+pro+13+m4+2024+2tb&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1798206515,
+   "seen_at": 1798208321,
    "status": "kein_marktwert"
   },
   {
@@ -1542,7 +1467,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+10333&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1798206515,
+   "seen_at": 1798208321,
    "status": "kein_marktwert"
   },
   {
@@ -1574,7 +1499,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+10316&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1798206515,
+   "seen_at": 1798208321,
    "status": "kein_marktwert"
   },
   {
@@ -1606,7 +1531,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+72152&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1798206515,
+   "seen_at": 1798208321,
    "status": "kein_marktwert"
   },
   {
@@ -1638,7 +1563,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+42228&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1798206515,
+   "seen_at": 1798208321,
    "status": "kein_marktwert"
   },
   {
@@ -1670,7 +1595,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+40884&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1798206515,
+   "seen_at": 1798208321,
    "status": "kein_marktwert"
   },
   {
@@ -1702,7 +1627,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+10368&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1798206515,
+   "seen_at": 1798208321,
    "status": "kein_marktwert"
   },
   {
@@ -1734,7 +1659,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+76341&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1798206515,
+   "seen_at": 1798208321,
    "status": "kein_marktwert"
   },
   {
@@ -1767,7 +1692,8 @@
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
    "seen_at": 1798206515,
-   "status": "kein_marktwert"
+   "status": "kein_marktwert",
+   "stale": true
   },
   {
    "id": "2900180",
