@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-26T00:19:54Z",
+ "stand": "2026-12-26T00:34:54Z",
  "meldungen": [
   {
    "key": "1d8b6a22d81e9c:NVDA",
@@ -38108,6 +38108,147 @@
    }
   },
   {
+   "key": "9ef4929e78db39:IONQ",
+   "ticker": "IONQ",
+   "titel": "IBM270416C00250000 interactive stock chart | IBM Apr 2027 250.000 call stock",
+   "titel_original": "IBM270416C00250000 interactive stock chart | IBM Apr 2027 250.000 call stock",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBfSzUxeHVRMFNvbHdxM3RSYlU4bXhRb3dGT1lzcEpJdkZMTjhkalBKMWNmOFBncGg5Y2NwN1dXNTFUZVFEZ0JvSVVyQmZFaWdLRzN3RlJGLVY4OUgwMUcyQmVtTQ?oc=5",
+   "quelle": "Yahoo Finance Australia",
+   "zeit": "2026-12-24T15:16:16Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM270416C00250000 interactive stock chart | IBM Apr 2027 250.000 call stock",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-26T00:34:51Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 43,
+    "mittel": 0.59,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.62,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.3,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "QBTS,RGTI",
+    "start": 31.3405,
+    "markt_start": 9.952564996019872,
+    "15m": -0.32,
+    "15m_b": -0.07,
+    "1h": 0.48,
+    "1h_b": -0.86,
+    "seit": -1.02
+   }
+  },
+  {
+   "key": "9ef4929e78db39:QBTS",
+   "ticker": "QBTS",
+   "titel": "IBM270416C00250000 interactive stock chart | IBM Apr 2027 250.000 call stock",
+   "titel_original": "IBM270416C00250000 interactive stock chart | IBM Apr 2027 250.000 call stock",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBfSzUxeHVRMFNvbHdxM3RSYlU4bXhRb3dGT1lzcEpJdkZMTjhkalBKMWNmOFBncGg5Y2NwN1dXNTFUZVFEZ0JvSVVyQmZFaWdLRzN3RlJGLVY4OUgwMUcyQmVtTQ?oc=5",
+   "quelle": "Yahoo Finance Australia",
+   "zeit": "2026-12-24T15:16:16Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM270416C00250000 interactive stock chart | IBM Apr 2027 250.000 call stock",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-26T00:34:51Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 43,
+    "mittel": 0.59,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.62,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.3,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,RGTI",
+    "start": 9.21,
+    "markt_start": 18.359386631911207,
+    "15m": -0.22,
+    "15m_b": 0.08,
+    "1h": 0.96,
+    "1h_b": -0.14,
+    "seit": -0.33
+   }
+  },
+  {
+   "key": "9ef4929e78db39:RGTI",
+   "ticker": "RGTI",
+   "titel": "IBM270416C00250000 interactive stock chart | IBM Apr 2027 250.000 call stock",
+   "titel_original": "IBM270416C00250000 interactive stock chart | IBM Apr 2027 250.000 call stock",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBfSzUxeHVRMFNvbHdxM3RSYlU4bXhRb3dGT1lzcEpJdkZMTjhkalBKMWNmOFBncGg5Y2NwN1dXNTFUZVFEZ0JvSVVyQmZFaWdLRzN3RlJGLVY4OUgwMUcyQmVtTQ?oc=5",
+   "quelle": "Yahoo Finance Australia",
+   "zeit": "2026-12-24T15:16:16Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM270416C00250000 interactive stock chart | IBM Apr 2027 250.000 call stock",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-26T00:34:51Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 43,
+    "mittel": 0.59,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.62,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.3,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,QBTS",
+    "start": 10.755,
+    "markt_start": 16.98958519211108,
+    "15m": -0.28,
+    "15m_b": -0.01,
+    "1h": 1.72,
+    "1h_b": 1.0,
+    "seit": 0.23
+   }
+  },
+  {
    "key": "289d5857ea9cf9:NVDA",
    "ticker": "NVDA",
    "titel": "Microsoft Offers Some Buyers E7 at E5 Renewal Prices",
@@ -69119,6 +69260,147 @@
    "sicherheit": 0.15,
    "methode": "regel",
    "gefunden": "2026-12-25T02:00:55Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 43,
+    "mittel": 0.59,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.62,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.3,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,QBTS",
+    "start": 10.65,
+    "markt_start": 16.725813134194702,
+    "15m": -0.61,
+    "15m_b": -0.98,
+    "1h": -0.61,
+    "1h_b": -0.98,
+    "seit": 1.22
+   }
+  },
+  {
+   "key": "74a382466ed462:IONQ",
+   "ticker": "IONQ",
+   "titel": "IBM Jan 2027 285.000 call (IBM270129C00285000) Interactive Stock Chart - Yahoo Finance",
+   "titel_original": "IBM Jan 2027 285.000 call (IBM270129C00285000) Interactive Stock Chart - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1BNjVlWXlkcWlOVGN6RnFmVkRNQnpfZVJfT3dtem91SmRNQnI0dEVKS2d3aWdyekxTMUFELXNVVW10Mm9CTmZuQlZkNU1RYjdodG1MWmQtOUdUd2FNQkNXMmg1UDIxa1JuZDhQdQ?oc=5",
+   "quelle": "Yahoo! Finance Canada",
+   "zeit": "2026-12-24T02:56:42Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM Jan 2027 285.000 call (IBM270129C00285000) Interactive Stock Chart - Yahoo Finance",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-26T00:34:51Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 43,
+    "mittel": 0.59,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.62,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.3,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "QBTS,RGTI",
+    "start": 31.205,
+    "markt_start": 9.771246082255834,
+    "15m": 0.19,
+    "15m_b": 0.22,
+    "1h": 0.19,
+    "1h_b": 0.22,
+    "seit": -0.59
+   }
+  },
+  {
+   "key": "74a382466ed462:QBTS",
+   "ticker": "QBTS",
+   "titel": "IBM Jan 2027 285.000 call (IBM270129C00285000) Interactive Stock Chart - Yahoo Finance",
+   "titel_original": "IBM Jan 2027 285.000 call (IBM270129C00285000) Interactive Stock Chart - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1BNjVlWXlkcWlOVGN6RnFmVkRNQnpfZVJfT3dtem91SmRNQnI0dEVKS2d3aWdyekxTMUFELXNVVW10Mm9CTmZuQlZkNU1RYjdodG1MWmQtOUdUd2FNQkNXMmg1UDIxa1JuZDhQdQ?oc=5",
+   "quelle": "Yahoo! Finance Canada",
+   "zeit": "2026-12-24T02:56:42Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM Jan 2027 285.000 call (IBM270129C00285000) Interactive Stock Chart - Yahoo Finance",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-26T00:34:51Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 43,
+    "mittel": 0.59,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.62,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.3,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,RGTI",
+    "start": 8.965,
+    "markt_start": 18.230009599558635,
+    "15m": 0.56,
+    "15m_b": 0.77,
+    "1h": 0.56,
+    "1h_b": 0.77,
+    "seit": 2.4
+   }
+  },
+  {
+   "key": "74a382466ed462:RGTI",
+   "ticker": "RGTI",
+   "titel": "IBM Jan 2027 285.000 call (IBM270129C00285000) Interactive Stock Chart - Yahoo Finance",
+   "titel_original": "IBM Jan 2027 285.000 call (IBM270129C00285000) Interactive Stock Chart - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1BNjVlWXlkcWlOVGN6RnFmVkRNQnpfZVJfT3dtem91SmRNQnI0dEVKS2d3aWdyekxTMUFELXNVVW10Mm9CTmZuQlZkNU1RYjdodG1MWmQtOUdUd2FNQkNXMmg1UDIxa1JuZDhQdQ?oc=5",
+   "quelle": "Yahoo! Finance Canada",
+   "zeit": "2026-12-24T02:56:42Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM Jan 2027 285.000 call (IBM270129C00285000) Interactive Stock Chart - Yahoo Finance",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-26T00:34:51Z",
    "verlaesslich": "unklar",
    "erfahrung": {
     "n": 43,
