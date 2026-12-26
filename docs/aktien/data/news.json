@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-26T17:53:01Z",
+ "stand": "2026-12-26T18:08:02Z",
  "meldungen": [
   {
    "key": "a65324b378c65b:AAPL",
@@ -21,6 +21,49 @@
    "sicherheit": 0.15,
    "methode": "regel",
    "gefunden": "2026-12-26T17:52:57Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 43,
+    "mittel": 0.59,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.62,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.3,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "XLK",
+    "start": 345.2248,
+    "markt_start": 167.14,
+    "seit": 0.13
+   }
+  },
+  {
+   "key": "7312986bfc6fcf:AAPL",
+   "ticker": "AAPL",
+   "titel": "Interview: Foxconn gel-state batteries prepare for mass production with safety, performance goals",
+   "titel_original": "Interview: Foxconn gel-state batteries prepare for mass production with safety, performance goals",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcVFSRk1oblVfZDBLa3JSejI0TDB5dzR6c09YQl9ITkZsY2ZLNGk3RHlrdnhwVVUyLWZxUmVCYTZHRGNnUHotcEFMZ2gyZk9kMFFpSjFrUjF0ODN0WmJoQmJxQ05uNVlXZHZoVkMzbTBuWEdnRy05UUVBSHhYVnFkSzhaczFGVk94bEZMekc2RldmMXdIcjBZUXVCQnNXTmhnYzdxYw?oc=5",
+   "quelle": "digitimes",
+   "zeit": "2026-12-26T17:37:00Z",
+   "via": "foxconn",
+   "via_name": "Foxconn",
+   "knoten": [
+    "foxconn"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Interview: Foxconn gel-state batteries prepare for mass production with safety, performance goals",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-26T18:07:58Z",
    "verlaesslich": "unklar",
    "erfahrung": {
     "n": 43,
@@ -20105,6 +20148,49 @@
    }
   },
   {
+   "key": "db1f7f44877523:NVDA",
+   "ticker": "NVDA",
+   "titel": "SK Hynix Shareholders Face a Timing Question as Payouts Slip Toward 2027",
+   "titel_original": "SK Hynix Shareholders Face a Timing Question as Payouts Slip Toward 2027",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNOHRkeWVCdURZdEcyTjlzejJZVXVNemxENEVQdWZwSzY4WXdPZlRDME5XRU04RTJSRlh5dkNlTWZRd1JNWHlsRnJ1YkpZX2Rmc0FaVUhWTjN3V0tNdU5SZl9wN29lX1N1UzNKa1AyNWRVWjhmWE1qdndza0MtcmxaM0tQQ0UwTGdnQ2c2UWlITEQwSzVobi16eVI2Tmg2Z0xkb3l2b0paYVp5TlRhaDRra3hOZWxRbEFYdFFSQ3NJVFU2R1U5S0x4WW94d1M0NVZEMVg2NG0tNGU5ZEVn?oc=5",
+   "quelle": "AD HOC NEWS",
+   "zeit": "2026-12-25T14:51:56Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "sk-hynix"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "SK Hynix Shareholders Face a Timing Question as Payouts Slip Toward 2027",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-26T18:07:58Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 43,
+    "mittel": 0.59,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.62,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.3,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 141.3272,
+    "markt_start": 447.25,
+    "seit": 0.36
+   }
+  },
+  {
    "key": "b46d2a04525d3f:NVDA",
    "ticker": "NVDA",
    "titel": "Azure Acceleration Strengthens Microsoft Corp.’s (MSFT) Performance",
@@ -29920,6 +30006,49 @@
    }
   },
   {
+   "key": "54f3e00628bc72:NVDA",
+   "ticker": "NVDA",
+   "titel": "SK Hynix Puts a $10 Billion AI Fund on the Books Without Touching Its KRW 100 Trillion Payout Pledge",
+   "titel_original": "SK Hynix Puts a $10 Billion AI Fund on the Books Without Touching Its KRW 100 Trillion Payout Pledge",
+   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPUjNjbTliZzNyZFhUa3dHVDdfTnRjZ2ZYdVBKX1RRcDBLTnRFMGNXRko2MDFQRnM5OWl4bURhZFRidGw3Q2RzTlV2c09FZk1EZmIxTF9nUlZhLW9VbU1rTnk3TUl1WnhlQXpXektBSU9tYU1LakMydWRHZ0NzTGhKOEljZlBhb2ozcHBja285N1NaYnM2WXRPQnduWHhIRnAxSEM0Y25kamdXdGRFMFBRcjJHOUkyUXNMUFdYY3BRV0xkQXc4OTNaOGJhYnlBWloxcnlpSzNtREpqZVBKYUlFdWEyUkE5amRTc2tRQWRvbXFRb0c4aWNtV1BpazRkVC02?oc=5",
+   "quelle": "AD HOC NEWS",
+   "zeit": "2026-12-25T08:20:44Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "sk-hynix"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "SK Hynix Puts a $10 Billion AI Fund on the Books Without Touching Its KRW 100 Trillion Payout Pledge",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-26T18:07:58Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 43,
+    "mittel": 0.59,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.62,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.3,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 141.3272,
+    "markt_start": 447.25,
+    "seit": 0.36
+   }
+  },
+  {
    "key": "1e9dfde71fb5bc:NVDA",
    "ticker": "NVDA",
    "titel": "[Exclusive] SK hynix Sends Key Memory Executive to Taiwan to Expand Collaboration",
@@ -32833,6 +32962,49 @@
     "start": 94.51,
     "markt_start": 158.8233461270729,
     "seit": 0.7
+   }
+  },
+  {
+   "key": "afa49cf03c5fc5:NVDA",
+   "ticker": "NVDA",
+   "titel": "SK Hynix Extends Memory Supply Deals to Seven Years as Capital Returns Stay on Track",
+   "titel_original": "SK Hynix Extends Memory Supply Deals to Seven Years as Capital Returns Stay on Track",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQZklkb1UyNjZJZVp6ZWVTSDVaLV9xSlVoQVVWclJXREpuTjY2b1FSRUVOVzJSYjE2aVJvNmlBbFlzSTVxcTNOdGhaMDBjUTc4amdyMFFnek1xbnU0TGtjQkpXVTVuWUdtXzRFbUdPR255ZW1LSzNxNUduUlhWX0JHbWM3NHhudjVBc1BCcEdtU3hwVlk5QkRuZ3JVWkFJNE45WGhjZnpMZ29IUjB1cFVnZ3JoSnludFVFSnowcEdmVjN5TFEtMUVRTmxPZDBnM3F0cEhZQ1lYMmZncjVkWUZnNzRuUzY0WWFqYlNPQw?oc=5",
+   "quelle": "AD HOC NEWS",
+   "zeit": "2026-12-25T05:10:34Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "sk-hynix"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "SK Hynix Extends Memory Supply Deals to Seven Years as Capital Returns Stay on Track",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-26T18:07:58Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 43,
+    "mittel": 0.59,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.62,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.3,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 141.3272,
+    "markt_start": 447.25,
+    "seit": 0.36
    }
   },
   {
