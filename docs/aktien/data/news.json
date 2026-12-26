@@ -1,6 +1,183 @@
 {
- "stand": "2026-12-26T15:37:35Z",
+ "stand": "2026-12-26T15:52:31Z",
  "meldungen": [
+  {
+   "key": "368f3d50cb7799:QBTS",
+   "ticker": "QBTS",
+   "titel": "Could Investing $5,000 in D-Wave Quantum Help Make You a Millionaire?",
+   "titel_original": "Could Investing $5,000 in D-Wave Quantum Help Make You a Millionaire?",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWi10ZDRidnBteTBudy1UU2dxN2I3UEZIenhBUU9JWDI3a1p4VG1MU1gyTUJqQXFCOWRheDNIblF0Rkhld09nWWlvamsyeExBbGtTT0djVk9jaFdaT2Rpdy1JaVVERFF4UnIwVHVEZF9TMzhlMlV3SEU0c2NwR3FSWTV1U1FMVktXZUdPV2VXVkVuRTl0REdWRktoOWRUdWdtU2JIajY3SWlSNzN6em9ySmRR?oc=5",
+   "quelle": "The Motley Fool",
+   "zeit": "2026-12-26T15:45:02Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "quanten-thema"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Could Investing $5,000 in D-Wave Quantum Help Make You a Millionaire?",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-26T15:52:28Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 43,
+    "mittel": 0.59,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.62,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.3,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,RGTI",
+    "start": 9.13,
+    "markt_start": 18.228617610778937,
+    "seit": 0.55
+   }
+  },
+  {
+   "key": "cb9b2979b36625:AAPL",
+   "ticker": "AAPL",
+   "titel": "Apple Made Twice as Much Free Cash Flow as Microsoft, Meta, Alphabet and Amazon Combined",
+   "titel_original": "Apple Made Twice as Much Free Cash Flow as Microsoft, Meta, Alphabet and Amazon Combined",
+   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQVWlwNHhralUxbHh1d3RZM3M1bEdwZ2ZPWXhRWXVIZ2Z4RUFUUXBUZWxpMjJSeVhidW9HZmZiZW9McjljZEhvaHVTSG9BT2ExLUFtN3Jpc3IwYnREaWkxTFIzWVRaSlFRZHNUQmM0X1RUTUlEc2pldTNMMVBCNy10X204RGJDcWNwS2JRTGlpQV94TF9ZckdtV3pjTEJiNEdkQTVSWUFZTFVZblNVWVQ0THVqNXhlektqTVVyTkotUGxVVnVhbC02eWUwUmpSOHM4RWlXY1VNVW9nanktaGRuSjRGU05DaDJGbkhrZjFrUFZNc3czSzJkMmhlSzJZUzdE?oc=5",
+   "quelle": "The Globe and Mail",
+   "zeit": "2026-12-26T15:44:43Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "alphabet"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Apple Made Twice as Much Free Cash Flow as Microsoft, Meta, Alphabet and Amazon Combined",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-26T15:52:28Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 43,
+    "mittel": 0.59,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.62,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.3,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "XLK",
+    "start": 345.2248,
+    "markt_start": 167.14,
+    "seit": 0.13
+   }
+  },
+  {
+   "key": "cb9b2979b36625:NVDA",
+   "ticker": "NVDA",
+   "titel": "Apple Made Twice as Much Free Cash Flow as Microsoft, Meta, Alphabet and Amazon Combined",
+   "titel_original": "Apple Made Twice as Much Free Cash Flow as Microsoft, Meta, Alphabet and Amazon Combined",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPbDJCOUpjR0wwSklsSWs5OUZyNl9FR3IxTVMtYUNub2Zua3F0ckJIeWp0ZUxoVmNzQUNYUHdZeUJMTFMwd1ptdFVSdVY0ME5EM2RBZTBUZVJ2bWpaZWRuQ19iTmJNcy1ic3hteGVxSmtFeGlqdklNVHVtQWY1N01RUmRjZlNSQ2I5QU1HX05rM285dUFxcG9RaVZDbWVYY3V1cjdKZkNsUmxEME9WWmktazRTQ3pjNjdLZTlISklLbnJqNmZOa1RjaWF3?oc=5",
+   "quelle": "24/7 Wall St.",
+   "zeit": "2026-12-26T15:38:00Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "alphabet",
+    "amazon",
+    "meta",
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Apple Made Twice as Much Free Cash Flow as Microsoft, Meta, Alphabet and Amazon Combined",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-26T15:52:28Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 43,
+    "mittel": 0.59,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.62,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.3,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 141.3272,
+    "markt_start": 447.25,
+    "seit": 0.36
+   }
+  },
+  {
+   "key": "cb9b2979b36625:NBIS",
+   "ticker": "NBIS",
+   "titel": "Apple Made Twice as Much Free Cash Flow as Microsoft, Meta, Alphabet and Amazon Combined",
+   "titel_original": "Apple Made Twice as Much Free Cash Flow as Microsoft, Meta, Alphabet and Amazon Combined",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPbDJCOUpjR0wwSklsSWs5OUZyNl9FR3IxTVMtYUNub2Zua3F0ckJIeWp0ZUxoVmNzQUNYUHdZeUJMTFMwd1ptdFVSdVY0ME5EM2RBZTBUZVJ2bWpaZWRuQ19iTmJNcy1ic3hteGVxSmtFeGlqdklNVHVtQWY1N01RUmRjZlNSQ2I5QU1HX05rM285dUFxcG9RaVZDbWVYY3V1cjdKZkNsUmxEME9WWmktazRTQ3pjNjdLZTlISklLbnJqNmZOa1RjaWF3?oc=5",
+   "quelle": "24/7 Wall St.",
+   "zeit": "2026-12-26T15:38:00Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "amazon",
+    "meta",
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Apple Made Twice as Much Free Cash Flow as Microsoft, Meta, Alphabet and Amazon Combined",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-26T15:52:28Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 43,
+    "mittel": 0.59,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.62,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.3,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "CRWV,SMH",
+    "start": 94.51,
+    "markt_start": 158.8233461270729,
+    "seit": 0.7
+   }
+  },
   {
    "key": "1a8efd1cfb8aa0:NBIS",
    "ticker": "NBIS",
@@ -23,6 +200,92 @@
    "sicherheit": 0.15,
    "methode": "regel",
    "gefunden": "2026-12-26T15:37:31Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 43,
+    "mittel": 0.59,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.62,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.3,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "CRWV,SMH",
+    "start": 94.51,
+    "markt_start": 158.8233461270729,
+    "seit": 0.7
+   }
+  },
+  {
+   "key": "dde978f7fc3bc6:NVDA",
+   "ticker": "NVDA",
+   "titel": "Microsoft's December Windows 11 Update Overhauls Search, File Explorer and Copilot Key",
+   "titel_original": "Microsoft's December Windows 11 Update Overhauls Search, File Explorer and Copilot Key",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9obFhFMm9YT1RFbjZXYVRNYk1RMDh2eEFyN3VrTHJSampraldIY2VmeXoxUFE4cnZKZFRJZDM4bklobE1qcmxrMWhxc2VDU3hUSlNqS09NNGhiVUFPZXBJT3pwaXpCQ3BhWlliZTZXVVZRNHpjYkE?oc=5",
+   "quelle": "BigGo Finance",
+   "zeit": "2026-12-26T15:35:00Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Microsoft's December Windows 11 Update Overhauls Search, File Explorer and Copilot Key",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-26T15:52:28Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 43,
+    "mittel": 0.59,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.62,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.3,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 141.3272,
+    "markt_start": 447.25,
+    "seit": 0.36
+   }
+  },
+  {
+   "key": "dde978f7fc3bc6:NBIS",
+   "ticker": "NBIS",
+   "titel": "Microsoft's December Windows 11 Update Overhauls Search, File Explorer and Copilot Key",
+   "titel_original": "Microsoft's December Windows 11 Update Overhauls Search, File Explorer and Copilot Key",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9obFhFMm9YT1RFbjZXYVRNYk1RMDh2eEFyN3VrTHJSampraldIY2VmeXoxUFE4cnZKZFRJZDM4bklobE1qcmxrMWhxc2VDU3hUSlNqS09NNGhiVUFPZXBJT3pwaXpCQ3BhWlliZTZXVVZRNHpjYkE?oc=5",
+   "quelle": "BigGo Finance",
+   "zeit": "2026-12-26T15:35:00Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Microsoft's December Windows 11 Update Overhauls Search, File Explorer and Copilot Key",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-26T15:52:28Z",
    "verlaesslich": "unklar",
    "erfahrung": {
     "n": 43,
