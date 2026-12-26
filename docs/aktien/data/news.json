@@ -1,6 +1,49 @@
 {
- "stand": "2026-12-26T21:08:25Z",
+ "stand": "2026-12-26T21:23:26Z",
  "meldungen": [
+  {
+   "key": "b584ff46426bba:NBIS",
+   "ticker": "NBIS",
+   "titel": "$1,000 in 2025’s Famous IPOs: Figma $122, CoreWeave $1,426",
+   "titel_original": "$1,000 in 2025’s Famous IPOs: Figma $122, CoreWeave $1,426",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE11T1dtZnBxdjNiOXVOX19Sb0otLVJQM0tZUFQ2QUI1clRNZDZUOUtIeUxtOS1DWWc5a0wzNENVd25Sa2J0YnFkRFo5R3REZV9fUF9aVjctRjhXcnd1ZWhURmlBWWhZWDlNd1RRLUJNeHZ0WU0?oc=5",
+   "quelle": "FourWeekMBA",
+   "zeit": "2026-12-26T21:19:59Z",
+   "via": "coreweave",
+   "via_name": "CoreWeave",
+   "knoten": [
+    "coreweave"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "$1,000 in 2025’s Famous IPOs: Figma $122, CoreWeave $1,426",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-26T21:23:21Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 43,
+    "mittel": 0.59,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.62,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.3,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "CRWV,SMH",
+    "start": 94.51,
+    "markt_start": 158.8233461270729,
+    "seit": 0.7
+   }
+  },
   {
    "key": "df8352e87e57ec:NVDA",
    "ticker": "NVDA",
@@ -4251,6 +4294,47 @@
     "start": 345.2248,
     "markt_start": 167.14,
     "seit": 0.13
+   }
+  },
+  {
+   "key": "e176fad13389e8:MP",
+   "ticker": "MP",
+   "titel": "Q4 2023 MP Materials Corp Earnings Call Transcript",
+   "titel_original": "Q4 2023 MP Materials Corp Earnings Call Transcript",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5TVTlOZ3Z2dDRtdzBxejd2ZUlMcFk3RzZGVjFwZ1RlN1FYYlEtSXJTSVBBbnhwSGdQdkhONU1xN09ZSERGbGs3WVlBVW9neVNoRzZWbTVrMFlJTkg2WkpQaEIyUVJHVGVkN3d1ZQ?oc=5",
+   "quelle": "GuruFocus",
+   "zeit": "2026-12-26T15:29:01Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [],
+   "stimmung": 0,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Zahlen",
+   "zusammenfassung": "Q4 2023 MP Materials Corp Earnings Call Transcript",
+   "wirkung": "Quartalszahlen im Vergleich zu den Erwartungen der Analysten bestimmen die Kursreaktion.",
+   "sicherheit": 0.3,
+   "methode": "regel",
+   "gefunden": "2026-12-26T21:23:21Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 27,
+    "mittel": 0.29,
+    "streuung": 2.8,
+    "treffer": null,
+    "mittel_3d": 0.81,
+    "ebene": "alle",
+    "kategorie": "Zahlen"
+   },
+   "erwartung": [
+    -1.2,
+    1.6
+   ],
+   "reaktion": {
+    "vergleich": "REMX",
+    "start": 42.41,
+    "markt_start": 47.1,
+    "seit": -2.0
    }
   },
   {
