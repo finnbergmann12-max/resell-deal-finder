@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-26T13:48:10Z",
+ "stand": "2026-12-26T13:52:19Z",
  "meldungen": [
   {
    "key": "c20cb42f48f15a:IONQ",
@@ -1805,6 +1805,92 @@
    "sicherheit": 0.15,
    "methode": "regel",
    "gefunden": "2026-12-26T10:51:43Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 43,
+    "mittel": 0.59,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.62,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.3,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "CRWV,SMH",
+    "start": 94.51,
+    "markt_start": 158.8233461270729,
+    "seit": 0.7
+   }
+  },
+  {
+   "key": "524241fc87d193:NVDA",
+   "ticker": "NVDA",
+   "titel": "Do all green lights mean Microsoft stock must keep rising for NASDAQ:MSFT by chanceuponatrade",
+   "titel_original": "Do all green lights mean Microsoft stock must keep rising for NASDAQ:MSFT by chanceuponatrade",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNExFMm5TX2hmNUhHcWdaYUxqR0tvSWpsS2ZfX3NVOS1RWkRyd3JlQm5ZdE9fUUVwSDIweHA5WlY4d3FmUjAwcEw1a0ZGaGp4QzlDN29uOEwtYURoRGxMQUhMM2VXbUxnVml4NERNblRYMXJFRzJqSUt3Rl80aG1jSDNKTGp0NS1iVUw3QTY4VDZRQ3dsVVVSRnVZc1V1RnJMdFRnUTJRSExsQQ?oc=5",
+   "quelle": "TradingView",
+   "zeit": "2026-12-26T10:30:09Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Do all green lights mean Microsoft stock must keep rising for NASDAQ:MSFT by chanceuponatrade",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-26T13:52:13Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 43,
+    "mittel": 0.59,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.62,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.3,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 141.3272,
+    "markt_start": 447.25,
+    "seit": 0.36
+   }
+  },
+  {
+   "key": "524241fc87d193:NBIS",
+   "ticker": "NBIS",
+   "titel": "Do all green lights mean Microsoft stock must keep rising for NASDAQ:MSFT by chanceuponatrade",
+   "titel_original": "Do all green lights mean Microsoft stock must keep rising for NASDAQ:MSFT by chanceuponatrade",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNExFMm5TX2hmNUhHcWdaYUxqR0tvSWpsS2ZfX3NVOS1RWkRyd3JlQm5ZdE9fUUVwSDIweHA5WlY4d3FmUjAwcEw1a0ZGaGp4QzlDN29uOEwtYURoRGxMQUhMM2VXbUxnVml4NERNblRYMXJFRzJqSUt3Rl80aG1jSDNKTGp0NS1iVUw3QTY4VDZRQ3dsVVVSRnVZc1V1RnJMdFRnUTJRSExsQQ?oc=5",
+   "quelle": "TradingView",
+   "zeit": "2026-12-26T10:30:09Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Do all green lights mean Microsoft stock must keep rising for NASDAQ:MSFT by chanceuponatrade",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-26T13:52:13Z",
    "verlaesslich": "unklar",
    "erfahrung": {
     "n": 43,
