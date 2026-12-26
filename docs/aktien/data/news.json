@@ -1,6 +1,49 @@
 {
- "stand": "2026-12-26T07:36:12Z",
+ "stand": "2026-12-26T07:51:38Z",
  "meldungen": [
+  {
+   "key": "4b78bd33745ecc:NVDA",
+   "ticker": "NVDA",
+   "titel": "SK hynix to invest $10 billion in AI and semiconductors as memory demand surges",
+   "titel_original": "SK hynix to invest $10 billion in AI and semiconductors as memory demand surges",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1Gd092QzljZUlpbndpN1hiVXVTTnd0bDVFaF9UOUdaMHJ2NW5Oc084cFROTUFiUTJ6X0REcGlfaGFwa3V1dzZRdmlNY1BlRjY4QWZvalpGYlBJaTVFb2dVb2JQVURha0xQWktfb2xsSzRFa1U?oc=5",
+   "quelle": "CEO Magazyn",
+   "zeit": "2026-12-26T07:35:32Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "sk-hynix"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Kurs",
+   "zusammenfassung": "SK hynix to invest $10 billion in AI and semiconductors as memory demand surges",
+   "wirkung": "Bericht über eine Kursbewegung, eher Folge als Ursache.",
+   "sicherheit": 0.3,
+   "methode": "regel",
+   "gefunden": "2026-12-26T07:51:36Z",
+   "verlaesslich": "mittel",
+   "erfahrung": {
+    "n": 23,
+    "mittel": 0.39,
+    "streuung": 3.3,
+    "treffer": 0.65,
+    "mittel_3d": 0.15,
+    "ebene": "alle",
+    "kategorie": "Kurs"
+   },
+   "erwartung": [
+    -1.4,
+    1.9
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 141.3272,
+    "markt_start": 447.25,
+    "seit": 0.36
+   }
+  },
   {
    "key": "3c06502f4c7ae2:AAPL",
    "ticker": "AAPL",
@@ -2949,6 +2992,49 @@
     "start": 141.3272,
     "markt_start": 447.25,
     "seit": 0.36
+   }
+  },
+  {
+   "key": "f36c5f42e0b1fd:NBIS",
+   "ticker": "NBIS",
+   "titel": "Asian stocks rise as calm returns after CoreWeave shock; Indonesia faces market downgrade",
+   "titel_original": "Asian stocks rise as calm returns after CoreWeave shock; Indonesia faces market downgrade",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNd0IxekoxZWtvQ0tXQ3I5a203dDNfVl96al82bnFlLWhIcFBxelVPMW5SMmZfMVh6Z3hjcktHT2ktaFNlUThBM3A2TW8zWUZZZXUwU0RRTzB2NXd2RHY1NTNuUGQzOXU5LS1ycXA1SjFhcmVRajY4Nk5zNTRCanJ0VXQtTHV0LUlEa3p0cUJqWDZqVnNpYjRkcFFlcFZGazRFZ2dZY0RlT1lyS2Fzc3JsX2ZKaW8?oc=5",
+   "quelle": "DD News",
+   "zeit": "2026-12-26T03:31:23Z",
+   "via": "coreweave",
+   "via_name": "CoreWeave",
+   "knoten": [
+    "coreweave"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Asian stocks rise as calm returns after CoreWeave shock; Indonesia faces market downgrade",
+   "wirkung": "Analysten-Einstufungen bewegen den Kurs oft kurzfristig.",
+   "sicherheit": 0.3,
+   "methode": "regel",
+   "gefunden": "2026-12-26T07:51:36Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 24,
+    "mittel": 0.18,
+    "streuung": 2.92,
+    "treffer": 0.42,
+    "mittel_3d": -0.26,
+    "ebene": "alle",
+    "kategorie": "Analysten"
+   },
+   "erwartung": [
+    -1.4,
+    1.6
+   ],
+   "reaktion": {
+    "vergleich": "CRWV,SMH",
+    "start": 94.51,
+    "markt_start": 158.8233461270729,
+    "seit": 0.7
    }
   },
   {
