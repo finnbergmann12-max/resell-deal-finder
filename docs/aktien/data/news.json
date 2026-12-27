@@ -1,6 +1,49 @@
 {
- "stand": "2026-12-27T02:09:12Z",
+ "stand": "2026-12-27T02:24:24Z",
  "meldungen": [
+  {
+   "key": "251eb096024230:IONQ",
+   "ticker": "IONQ",
+   "titel": "IonQ (NASDAQ: IONQ) Surges On Multiple Expansion And NSA Encryption Alert, But Analysts Slash Price Targets",
+   "titel_original": "IonQ (NASDAQ: IONQ) Surges On Multiple Expansion And NSA Encryption Alert, But Analysts Slash Price Targets",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNeVNyaXcwR1ZsUG1XT0NnTHROVGJfNkRsU0dvLTFVQTFEUHN0SVRBakVUX25HcFlabDRBQ1k0RlFRSTdjRW5CTi1nZ0xLamd2RUFscGdLWjUzcWpQeWZDTjd6UEh6bjI4bGtETzYycUgtX2llRTExcjlRZ29kbFh2alI5UEV1RTQxUXlwTzczMS02QTRJNTNiZWVhVzllRl9NdTNGY1VLb0RlM244eF9NSjQyWEd0STZwUXdGLVVxQThNd1hjSXJ5WEd3c0Q4RGNSQ1NJVll4NHBQS19VNFUwSlhBWHhBYnc?oc=5",
+   "quelle": "Foreign Policy Journal",
+   "zeit": "2026-12-27T02:09:00Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "pqc"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Kurs",
+   "zusammenfassung": "IonQ (NASDAQ: IONQ) Surges On Multiple Expansion And NSA Encryption Alert, But Analysts Slash Price Targets",
+   "wirkung": "Bericht über eine Kursbewegung, eher Folge als Ursache.",
+   "sicherheit": 0.3,
+   "methode": "regel",
+   "gefunden": "2026-12-27T02:24:21Z",
+   "verlaesslich": "mittel",
+   "erfahrung": {
+    "n": 23,
+    "mittel": 0.39,
+    "streuung": 3.3,
+    "treffer": 0.65,
+    "mittel_3d": 0.15,
+    "ebene": "alle",
+    "kategorie": "Kurs"
+   },
+   "erwartung": [
+    -1.4,
+    1.9
+   ],
+   "reaktion": {
+    "vergleich": "QBTS,RGTI",
+    "start": 30.91,
+    "markt_start": 9.906942010529788,
+    "seit": 0.36
+   }
+  },
   {
    "key": "1f8bdf9331fdb8:NVDA",
    "ticker": "NVDA",
@@ -23,6 +66,49 @@
    "sicherheit": 0.15,
    "methode": "regel",
    "gefunden": "2026-12-27T02:09:08Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 43,
+    "mittel": 0.59,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.62,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.3,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 141.3272,
+    "markt_start": 447.25,
+    "seit": 0.36
+   }
+  },
+  {
+   "key": "141c72e77c9602:NVDA",
+   "ticker": "NVDA",
+   "titel": "SK Hynix Completes Development of Seventh-Generation HBM4E, Begins Mass Production",
+   "titel_original": "SK Hynix Completes Development of Seventh-Generation HBM4E, Begins Mass Production",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5mYjVDN2ltQmp6c1RqaXRmdXVIWm1RRnVsZ1pvWi1SZ2lVdzNEZWFjZ2FodFB3WFNJVFpwN0FhQlp1Zy12dzFpSEt1eUdHMGtGczQyUw?oc=5",
+   "quelle": "bloomingbit",
+   "zeit": "2026-12-27T02:07:27Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "sk-hynix"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "SK Hynix Completes Development of Seventh-Generation HBM4E, Begins Mass Production",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-27T02:24:21Z",
    "verlaesslich": "unklar",
    "erfahrung": {
     "n": 43,
@@ -110,6 +196,49 @@
    "sicherheit": 0.15,
    "methode": "regel",
    "gefunden": "2026-12-27T02:09:08Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 43,
+    "mittel": 0.59,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.62,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.3,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 141.3272,
+    "markt_start": 447.25,
+    "seit": 0.36
+   }
+  },
+  {
+   "key": "d5850ade93b0b0:NVDA",
+   "ticker": "NVDA",
+   "titel": "SK Hynix Ramps Up Next-Generation AI Memory Chip Production",
+   "titel_original": "SK Hynix Ramps Up Next-Generation AI Memory Chip Production",
+   "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxOQVZSMTRTMFo2cmZXci03Wjh1eURfSkJzTG95alYzbFhHeWFpdUN0NGI5VlZYYW5zNjVEMHFLbmgwc3FYZzRPTklBZ0Q2S1lTNFoxLXpucVJMRHhLa0IzcFloSldKTHl4aFN4cFZLQXVVbHJlUjRSSWhLQkl1NldEdHItckczOXpVU25XYXJfMDFTZDl6SmU4eEVQSnlsWEpUaWY4YnZnLWV1T2w4TFFpbU5tdWJVTmN4V2plVnhsaEp6c3hNQi12QUdDb2pYeFk3RGVQREpKbC1PYzljcG9kQ0lhSHNnNVUxX1lFbkJQTTF5RUlkV2hGc1BPNVZrOUxMUTB6ekd0WnhFMkNsSG8xMlpDdURkRkpWejFPSWRKZXlKYmZGUzdabTJQelE0a0h1?oc=5",
+   "quelle": "BusinessToday Malaysia",
+   "zeit": "2026-12-27T01:56:21Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "sk-hynix"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "SK Hynix Ramps Up Next-Generation AI Memory Chip Production",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-27T02:24:21Z",
    "verlaesslich": "unklar",
    "erfahrung": {
     "n": 43,
@@ -668,6 +797,50 @@
    "sicherheit": 0.15,
    "methode": "regel",
    "gefunden": "2026-12-27T01:09:01Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 43,
+    "mittel": 0.59,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.62,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.3,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 141.3272,
+    "markt_start": 447.25,
+    "seit": 0.36
+   }
+  },
+  {
+   "key": "2cb8a40f3def8b:NVDA",
+   "ticker": "NVDA",
+   "titel": "SK hynix to Build AI Data Center Test Bed in Silicon Valley",
+   "titel_original": "SK hynix to Build AI Data Center Test Bed in Silicon Valley",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcmhqMk4yNE93VWJ1dUxGdllZbHlQNnlvTGlyUGNKMEV5dmRQZEd0aXhwUkNwWlFIMVRfdDQwVy1waTNyVFdyb21rZFlTdE41MHowSVNxejEtTlNHbi1pTFMzb0hyTTJNaEVtYkpYRVE3WUU3c3FvUnRsc1Rud2ZPVVlnSDFIVHA1MWx6VjUxbnFhNVpSSm5nOU5TMXZMa0tfU0RHSw?oc=5",
+   "quelle": "Seoul Economic Daily",
+   "zeit": "2026-12-27T01:00:13Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "ki-boom",
+    "sk-hynix"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "SK hynix to Build AI Data Center Test Bed in Silicon Valley",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-27T02:24:21Z",
    "verlaesslich": "unklar",
    "erfahrung": {
     "n": 43,
@@ -2587,6 +2760,49 @@
    }
   },
   {
+   "key": "419692531784d0:NVDA",
+   "ticker": "NVDA",
+   "titel": "SK Hynix Completes R&D for HBM4E and Initiates Mass Production, Achieving Over 20% Improvement in Energy Efficiency",
+   "titel_original": "SK Hynix Completes R&D for HBM4E and Initiates Mass Production, Achieving Over 20% Improvement in Energy Efficiency",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOM2c3Q2NuZG82UURtcXBRME1sdV94YW8tY0p2ZFBLVUlCNXNNNTd3Y1NKSnVQRERiUS1CNlNmaWtqWGR2LTRvdjVIN0w3RDZyUVVxdHkzeGNnelBSVndmbXExWHNNWEl1SG1QdGxPekM4U0lael83ay1UQzdDZm1BX3UtTzZfQUNxbkt4SXJ5RU8yVl9HZEh1cWdn?oc=5",
+   "quelle": "富途牛牛",
+   "zeit": "2026-12-26T23:45:11Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "sk-hynix"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "SK Hynix Completes R&D for HBM4E and Initiates Mass Production, Achieving Over 20% Improvement in Energy Efficiency",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-27T02:24:21Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 43,
+    "mittel": 0.59,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.62,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.3,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 141.3272,
+    "markt_start": 447.25,
+    "seit": 0.36
+   }
+  },
+  {
    "key": "0bda1ef40a5e27:NVDA",
    "ticker": "NVDA",
    "titel": "Prediction: Nvidia Could Be the Safest Semiconductor Investment for 2027 Despite Export Restrictions",
@@ -2651,6 +2867,49 @@
    "sicherheit": 0.15,
    "methode": "regel",
    "gefunden": "2026-12-26T23:53:51Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 43,
+    "mittel": 0.59,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.62,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.3,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 141.3272,
+    "markt_start": 447.25,
+    "seit": 0.36
+   }
+  },
+  {
+   "key": "2422f8d27680b2:NVDA",
+   "ticker": "NVDA",
+   "titel": "SK Hynix beginnt mit 8-lagigem HBM4E, um proaktiv auf die sich wandelnde Kundennachfrage zu reagieren",
+   "titel_original": "SK Hynix beginnt mit 8-lagigem HBM4E, um proaktiv auf die sich wandelnde Kundennachfrage zu reagieren",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBpTUxFNGhMQjlPWjFtSkRuVUl1NUwtMmlwYVhJdXFhTEhYQ3RBUjBEWDRTUnBMSlJFWVNKN0g4bFJVUTdwWjUwQlpxdFZIcTZZeGZUZk9hdDJqY0YwUURaQ0pZYUY0X1RwekhtYXpKQXI1V25XeHNtQQ?oc=5",
+   "quelle": "TradingView",
+   "zeit": "2026-12-26T23:44:26Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "sk-hynix"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "SK Hynix beginnt mit 8-lagigem HBM4E, um proaktiv auf die sich wandelnde Kundennachfrage zu reagieren",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-27T02:24:21Z",
    "verlaesslich": "unklar",
    "erfahrung": {
     "n": 43,
