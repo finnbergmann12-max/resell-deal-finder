@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-27T02:39:23Z",
+ "stand": "2026-12-27T02:54:15Z",
  "meldungen": [
   {
    "key": "b1f63b032cbc07:NVDA",
@@ -797,6 +797,49 @@
    "sicherheit": 0.15,
    "methode": "regel",
    "gefunden": "2026-12-27T01:24:04Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 43,
+    "mittel": 0.59,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.62,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.3,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 141.3272,
+    "markt_start": 447.25,
+    "seit": 0.36
+   }
+  },
+  {
+   "key": "67fae6c72237a7:NVDA",
+   "ticker": "NVDA",
+   "titel": "SK hynix Starts World's First HBM4E Output, Targeting Big Tech Demand",
+   "titel_original": "SK hynix Starts World's First HBM4E Output, Targeting Big Tech Demand",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZ0lWd2oxbmdSVWZiUXlXNGtFYzNYWHdYNU5WY2dZYU9xaWFGa0d2RmhKWEFZQ3F1S0s0b3FYbEZSa1ZNaG40Ump6ZWdsZ0NaRU1NT0psQTJ6VUEzcENQVEpmSm5CQlNWTjRfVWJ3bE96YWpJS0dkXzVqUHZhdG1ZVUZTM1RlWVJObFh2cXVWVVJoYWJVUFlHd2hKV3d1LUU?oc=5",
+   "quelle": "Seoul Economic Daily",
+   "zeit": "2026-12-27T01:10:57Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "sk-hynix"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "SK hynix Starts World's First HBM4E Output, Targeting Big Tech Demand",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-27T02:54:12Z",
    "verlaesslich": "unklar",
    "erfahrung": {
     "n": 43,
@@ -3191,6 +3234,49 @@
    }
   },
   {
+   "key": "1da529399b3a86:NVDA",
+   "ticker": "NVDA",
+   "titel": "SK hynix says 32GB HBM4E has clocked in early for mass production",
+   "titel_original": "SK hynix says 32GB HBM4E has clocked in early for mass production",
+   "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFB2YUwzSTRIQnVCUU5ZazV3Yk5SZ0F1SU1hWjkxN0Vfb2tRUGRzSkVxM2lRMDBFMXNqZnBlUFBVd0w1QUho?oc=5",
+   "quelle": "Digg",
+   "zeit": "2026-12-26T23:30:34Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "sk-hynix"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "SK hynix says 32GB HBM4E has clocked in early for mass production",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-27T02:54:12Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 43,
+    "mittel": 0.59,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.62,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.3,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 141.3272,
+    "markt_start": 447.25,
+    "seit": 0.36
+   }
+  },
+  {
    "key": "b8887b2a7230d7:NVDA",
    "ticker": "NVDA",
    "titel": "Microsoft Copilot ersetzt: Lokale KI greift nur auf freigegebene Ordner zu",
@@ -3532,6 +3618,93 @@
     "start": 94.51,
     "markt_start": 158.8233461270729,
     "seit": 0.7
+   }
+  },
+  {
+   "key": "c98335eeba0eee:NVDA",
+   "ticker": "NVDA",
+   "titel": "Microsoft 2026 Layoffs: How 4,800 Role Cuts Relate to Xbox's 3,200-Role Reset",
+   "titel_original": "Microsoft 2026 Layoffs: How 4,800 Role Cuts Relate to Xbox's 3,200-Role Reset",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVnByMWR2WE1UaS1jUkhFM05rakxmazhPTkkwRDI3WWQ3ZC1PNl9vemVGR29Jd3l2Q2RPNFdVcjVUalBxSHhHclFIQTVYdVdSQ25nRlRQeDlfeGVObnVrUjFzYTdINDlaNmNTTkR4eEpwLXNOazlFcXlIMm5KZUo5RjFUbExILXhPVFVmNV9rOWdzc0JkMmV1NWV2bjZzbGNIeU45dHlXbjIxQWNNNVhjRTN6eld0Tzg4dU5V?oc=5",
+   "quelle": "Windows Forum",
+   "zeit": "2026-12-26T22:37:23Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Microsoft 2026 Layoffs: How 4,800 Role Cuts Relate to Xbox's 3,200-Role Reset",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-27T02:54:12Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 43,
+    "mittel": 0.59,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.62,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.3,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 141.3272,
+    "markt_start": 447.25,
+    "seit": 0.36
+   }
+  },
+  {
+   "key": "51429c5c8b145c:NVDA",
+   "ticker": "NVDA",
+   "titel": "‘$1.9B in Daily Operating Profit’: Samsung Electronics, SK hynix Face a Fourth Quarter With No Brakes",
+   "titel_original": "‘$1.9B in Daily Operating Profit’: Samsung Electronics, SK hynix Face a Fourth Quarter With No Brakes",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5VT0F0WU9mOURlX3J2X29KVHBRZkxHV2NWVzloNE1kZHdPVFU4LTR4Nnp4UEdvUU02MlRqQVBBbUZaLUlDY3YtQ0NyZlZScGN4VE9wMnlB?oc=5",
+   "quelle": "뉴스1",
+   "zeit": "2026-12-26T22:36:03Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "samsung",
+    "sk-hynix"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "‘$1.9B in Daily Operating Profit’: Samsung Electronics, SK hynix Face a Fourth Quarter With No Brakes",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-27T02:54:12Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 43,
+    "mittel": 0.59,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.62,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.3,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 141.3272,
+    "markt_start": 447.25,
+    "seit": 0.36
    }
   },
   {
@@ -4562,6 +4735,135 @@
     "start": 94.51,
     "markt_start": 158.8233461270729,
     "seit": 0.7
+   }
+  },
+  {
+   "key": "33e3ad12efb88b:IONQ",
+   "ticker": "IONQ",
+   "titel": "IBM Jan 2027 165.000 call (IBM270122C00165000) stock price, news, quote and history",
+   "titel_original": "IBM Jan 2027 165.000 call (IBM270122C00165000) stock price, news, quote and history",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBKTGJXVzB5SlBvSHY2ZXFfQVYtLUlmNG5IZ19oQ0I1VVc2M0RYdHNLYXN2NlNrbFJfNV9FZHdxMVFHS0VuOVZaejhMdGwtU2owbHRram5xUXNnSG5GWS1rNmJqdVA?oc=5",
+   "quelle": "Yahoo Finance Australia",
+   "zeit": "2026-12-26T21:24:37Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM Jan 2027 165.000 call (IBM270122C00165000) stock price, news, quote and history",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-27T02:54:12Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 43,
+    "mittel": 0.59,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.62,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.3,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "QBTS,RGTI",
+    "start": 30.91,
+    "markt_start": 9.906942010529788,
+    "seit": 0.36
+   }
+  },
+  {
+   "key": "33e3ad12efb88b:QBTS",
+   "ticker": "QBTS",
+   "titel": "IBM Jan 2027 165.000 call (IBM270122C00165000) stock price, news, quote and history",
+   "titel_original": "IBM Jan 2027 165.000 call (IBM270122C00165000) stock price, news, quote and history",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBKTGJXVzB5SlBvSHY2ZXFfQVYtLUlmNG5IZ19oQ0I1VVc2M0RYdHNLYXN2NlNrbFJfNV9FZHdxMVFHS0VuOVZaejhMdGwtU2owbHRram5xUXNnSG5GWS1rNmJqdVA?oc=5",
+   "quelle": "Yahoo Finance Australia",
+   "zeit": "2026-12-26T21:24:37Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM Jan 2027 165.000 call (IBM270122C00165000) stock price, news, quote and history",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-27T02:54:12Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 43,
+    "mittel": 0.59,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.62,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.3,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,RGTI",
+    "start": 9.13,
+    "markt_start": 18.228617610778937,
+    "seit": 0.55
+   }
+  },
+  {
+   "key": "33e3ad12efb88b:RGTI",
+   "ticker": "RGTI",
+   "titel": "IBM Jan 2027 165.000 call (IBM270122C00165000) stock price, news, quote and history",
+   "titel_original": "IBM Jan 2027 165.000 call (IBM270122C00165000) stock price, news, quote and history",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBKTGJXVzB5SlBvSHY2ZXFfQVYtLUlmNG5IZ19oQ0I1VVc2M0RYdHNLYXN2NlNrbFJfNV9FZHdxMVFHS0VuOVZaejhMdGwtU2owbHRram5xUXNnSG5GWS1rNmJqdVA?oc=5",
+   "quelle": "Yahoo Finance Australia",
+   "zeit": "2026-12-26T21:24:37Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM Jan 2027 165.000 call (IBM270122C00165000) stock price, news, quote and history",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-27T02:54:12Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 43,
+    "mittel": 0.59,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.62,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.3,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,QBTS",
+    "start": 10.75,
+    "markt_start": 16.799056521126417,
+    "seit": 0.28
    }
   },
   {
@@ -7393,6 +7695,49 @@
     "start": 94.51,
     "markt_start": 158.8233461270729,
     "seit": 0.7
+   }
+  },
+  {
+   "key": "c5a2790afbbb3f:NVDA",
+   "ticker": "NVDA",
+   "titel": "Microsoft introduces subscription for ad-free Solitaire",
+   "titel_original": "Microsoft introduces subscription for ad-free Solitaire",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObUtLMFI0cXFfeW02WjQ2VHEweWxWMHRneTJXYzhNeDh1bG1jUlkwOU9fQ1V4cElfeURnVWZyeVNVRFRPVGZERk9od2xqRTZDczgzY2JNNHM4dUp2ekYzNE5zU2NiRmszTDJfcUc1LUozYW1iczJCeTJISGRyTGRBcjh3SlMwZ3lLOHVfeE05UW5tVkZETmNj?oc=5",
+   "quelle": "www.mojkraj.hr",
+   "zeit": "2026-12-26T17:19:40Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Microsoft introduces subscription for ad-free Solitaire",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-27T02:54:12Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 43,
+    "mittel": 0.59,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.62,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.3,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 141.3272,
+    "markt_start": 447.25,
+    "seit": 0.36
    }
   },
   {
@@ -38593,6 +38938,49 @@
    "erwartung": [
     -1.3,
     2.1
+   ],
+   "reaktion": {
+    "vergleich": "XLK",
+    "start": 345.2248,
+    "markt_start": 167.14,
+    "seit": 0.13
+   }
+  },
+  {
+   "key": "da1e562b2b5046:AAPL",
+   "ticker": "AAPL",
+   "titel": "Foxconn AI Server Demand Drives 35% Profit Jump",
+   "titel_original": "Foxconn AI Server Demand Drives 35% Profit Jump",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQa1hGcDE3SWh5LTdjWVhnRG15T0NnaDN4S1dCeGhmMnBDSFlOVGJXcmEweUhxaUdUZkxRT21nbFMxWV83OU5xRW9xdjdHTmhQNk5OUWNjRzBxd1daa0N1U204Ylo5WnZaaVNRbXRYN203bHRsU2poYmZwSHhkNUk0REJmUVd2eHVNUW9hcmU3aEs?oc=5",
+   "quelle": "TechRepublic",
+   "zeit": "2026-12-25T08:00:00Z",
+   "via": "foxconn",
+   "via_name": "Foxconn",
+   "knoten": [
+    "foxconn"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Kurs",
+   "zusammenfassung": "Foxconn AI Server Demand Drives 35% Profit Jump",
+   "wirkung": "Bericht über eine Kursbewegung, eher Folge als Ursache.",
+   "sicherheit": 0.3,
+   "methode": "regel",
+   "gefunden": "2026-12-27T02:54:12Z",
+   "verlaesslich": "mittel",
+   "erfahrung": {
+    "n": 23,
+    "mittel": 0.39,
+    "streuung": 3.3,
+    "treffer": 0.65,
+    "mittel_3d": 0.15,
+    "ebene": "alle",
+    "kategorie": "Kurs"
+   },
+   "erwartung": [
+    -1.4,
+    1.9
    ],
    "reaktion": {
     "vergleich": "XLK",
