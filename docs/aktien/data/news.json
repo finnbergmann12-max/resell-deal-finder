@@ -1,6 +1,49 @@
 {
- "stand": "2026-12-27T03:54:38Z",
+ "stand": "2026-12-27T04:09:41Z",
  "meldungen": [
+  {
+   "key": "b8b683033c5ac5:QBTS",
+   "ticker": "QBTS",
+   "titel": "D-Wave Quantum-Aktie: Ganz plötzlich!",
+   "titel_original": "D-Wave Quantum-Aktie: Ganz plötzlich!",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQ0dRQmxZRVNYN1hYaE1hckpXVy1PaHRLSy1QTjN3Qng4eXJlV0ZKUnYtZXl3T2V0MThEbFkyNDVweFU1VmRySGpLYVFzWU5xU09aVmhsQ05tR1NLdVdqenh2NEs4Wm5kZTlnYTFfM3FYU2FyVFQtVnpVMUdtcWd1eDNmYUR0d3kxMnJRdmJMcUpCZw?oc=5",
+   "quelle": "Börse Express",
+   "zeit": "2026-12-27T03:54:34Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "quanten-thema"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "D-Wave Quantum-Aktie: Ganz plötzlich!",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-27T04:09:36Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 43,
+    "mittel": 0.59,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.62,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.3,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,RGTI",
+    "start": 9.13,
+    "markt_start": 18.228617610778937,
+    "seit": 0.55
+   }
+  },
   {
    "key": "750f9b658fb49a:NVDA",
    "ticker": "NVDA",
@@ -88,6 +131,92 @@
    }
   },
   {
+   "key": "eecdc6359cd793:NVDA",
+   "ticker": "NVDA",
+   "titel": "Microsoft may block Windows 11 27H2 installs without Secure Boot update",
+   "titel_original": "Microsoft may block Windows 11 27H2 installs without Secure Boot update",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUVdoSUU1TDQtMzI3OGFJeGk2bnJacjVSRFItTllQbUtFV2NjR0Q1TllhY0lVaUF4QzVXTEw5VlVuX3dOd1RUQzJlUTFMdXZEaWFRWHdtMTdYcTZHWW9mX1FPb0hsLTJCMm11b2ZUelF2bFN1RzdJMnc5QVR2VEg1RmJvM1FVWG5yT2FiNEN5YmFTaHBRekN3RjNtZF9TcjBwS1plekxpZE5sUTVuaHhwYlBmd1dBSkNS?oc=5",
+   "quelle": "Bangkok Post",
+   "zeit": "2026-12-27T03:41:00Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Microsoft may block Windows 11 27H2 installs without Secure Boot update",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-27T04:09:36Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 43,
+    "mittel": 0.59,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.62,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.3,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 141.3272,
+    "markt_start": 447.25,
+    "seit": 0.36
+   }
+  },
+  {
+   "key": "eecdc6359cd793:NBIS",
+   "ticker": "NBIS",
+   "titel": "Microsoft may block Windows 11 27H2 installs without Secure Boot update",
+   "titel_original": "Microsoft may block Windows 11 27H2 installs without Secure Boot update",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUVdoSUU1TDQtMzI3OGFJeGk2bnJacjVSRFItTllQbUtFV2NjR0Q1TllhY0lVaUF4QzVXTEw5VlVuX3dOd1RUQzJlUTFMdXZEaWFRWHdtMTdYcTZHWW9mX1FPb0hsLTJCMm11b2ZUelF2bFN1RzdJMnc5QVR2VEg1RmJvM1FVWG5yT2FiNEN5YmFTaHBRekN3RjNtZF9TcjBwS1plekxpZE5sUTVuaHhwYlBmd1dBSkNS?oc=5",
+   "quelle": "Bangkok Post",
+   "zeit": "2026-12-27T03:41:00Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Microsoft may block Windows 11 27H2 installs without Secure Boot update",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-27T04:09:36Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 43,
+    "mittel": 0.59,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.62,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.3,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "CRWV,SMH",
+    "start": 94.51,
+    "markt_start": 158.8233461270729,
+    "seit": 0.7
+   }
+  },
+  {
    "key": "22541484645dfa:NVDA",
    "ticker": "NVDA",
    "titel": "SK Hynix Starts Mass Production of Next-Gen HBM4E Chips as AI Memory Demand Surges",
@@ -122,6 +251,49 @@
    "erwartung": [
     -1.4,
     1.9
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 141.3272,
+    "markt_start": 447.25,
+    "seit": 0.36
+   }
+  },
+  {
+   "key": "982545a7cbcfe6:NVDA",
+   "ticker": "NVDA",
+   "titel": "SK hynix HBM4E Production Starts With 32GB",
+   "titel_original": "SK hynix HBM4E Production Starts With 32GB",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9ySm4xbS1pMVVTRTk2YXQxamdVdW9HZG1sXzJIaVU5WE9ab2pTQnVHanFfZVl5dVlaY2ltbDdRQmVqbFVScmcycHE0SG80YVRYcDNiUjEzR1Y2bkhEaHNlNHFDVTVBSjJSdU8tNmdNdENWaU50Y0ZtQW9mUS0?oc=5",
+   "quelle": "remio",
+   "zeit": "2026-12-27T03:17:35Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "sk-hynix"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "SK hynix HBM4E Production Starts With 32GB",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-27T04:09:36Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 43,
+    "mittel": 0.59,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.62,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.3,
+    2.1
    ],
    "reaktion": {
     "vergleich": "SMH",
@@ -2064,6 +2236,47 @@
    }
   },
   {
+   "key": "6d7054452adc92:NVDA",
+   "ticker": "NVDA",
+   "titel": "Davido Says He Made $1 Million on NVIDIA Stocks After CEO's Return",
+   "titel_original": "Davido Says He Made $1 Million on NVIDIA Stocks After CEO's Return",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeFlvUkt6WHRidFVXN0hnNHRPd0ZMWHd5bzRnOTVxWkI5SXpBYVp2eUZtUGdjUjJaRTFPUFJad1pPakVWUXAzQkNfbWVfUDk3emhpTTJRblY3RFl6cEtLNXE1SHVNdkNHS3VXV2VFM0VnRnotdnZ4M1lldlRrQUNWQjZlbWIyY0xwMnBwT1dkWFVKNjhodjhWVF8yTUI?oc=5",
+   "quelle": "Yahoo",
+   "zeit": "2026-12-27T00:45:00Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Davido Says He Made $1 Million on NVIDIA Stocks After CEO's Return",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-27T04:09:36Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 43,
+    "mittel": 0.59,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.62,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.3,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 141.3272,
+    "markt_start": 447.25,
+    "seit": 0.36
+   }
+  },
+  {
    "key": "4d839c0409471c:NVDA",
    "ticker": "NVDA",
    "titel": "SK Hynix begins mass production of HBM4E high-speed memory chips — Channel NewsAsia",
@@ -2147,6 +2360,92 @@
     "start": 141.3272,
     "markt_start": 447.25,
     "seit": 0.36
+   }
+  },
+  {
+   "key": "25451731d48e78:NVDA",
+   "ticker": "NVDA",
+   "titel": "Windows 11 KB5135566: Microsoft baut Taskleisten-Suche mit WinUI 3 um",
+   "titel_original": "Windows 11 KB5135566: Microsoft baut Taskleisten-Suche mit WinUI 3 um",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWW5qeVJMc3l2bUpBdlVIR3M0OUVXUHFwQUh5OEtTVE8xaUx5M3ptTkFvMU1TVjNBTW4yZlJlT1htQ2FvbzNibkdvRkFwN2swQlYteXNFMlR3eUhld2NKbEhwNFc0NmtYa3RnYVM4Rk51YWdaYktORUNpQ3A1UUFDYUNUeTE1NWhlaXFTNHJDV1pnY0xkTXVxYUFTTTJPNVo0N2U4SXFuVHZpMmdwTHI3bVpNUkFsSnJG?oc=5",
+   "quelle": "AD HOC NEWS",
+   "zeit": "2026-12-27T00:31:50Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Windows 11 KB5135566: Microsoft baut Taskleisten-Suche mit WinUI 3 um",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-27T04:09:36Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 43,
+    "mittel": 0.59,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.62,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.3,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 141.3272,
+    "markt_start": 447.25,
+    "seit": 0.36
+   }
+  },
+  {
+   "key": "25451731d48e78:NBIS",
+   "ticker": "NBIS",
+   "titel": "Windows 11 KB5135566: Microsoft baut Taskleisten-Suche mit WinUI 3 um",
+   "titel_original": "Windows 11 KB5135566: Microsoft baut Taskleisten-Suche mit WinUI 3 um",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWW5qeVJMc3l2bUpBdlVIR3M0OUVXUHFwQUh5OEtTVE8xaUx5M3ptTkFvMU1TVjNBTW4yZlJlT1htQ2FvbzNibkdvRkFwN2swQlYteXNFMlR3eUhld2NKbEhwNFc0NmtYa3RnYVM4Rk51YWdaYktORUNpQ3A1UUFDYUNUeTE1NWhlaXFTNHJDV1pnY0xkTXVxYUFTTTJPNVo0N2U4SXFuVHZpMmdwTHI3bVpNUkFsSnJG?oc=5",
+   "quelle": "AD HOC NEWS",
+   "zeit": "2026-12-27T00:31:50Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Windows 11 KB5135566: Microsoft baut Taskleisten-Suche mit WinUI 3 um",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-27T04:09:36Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 43,
+    "mittel": 0.59,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.62,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.3,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "CRWV,SMH",
+    "start": 94.51,
+    "markt_start": 158.8233461270729,
+    "seit": 0.7
    }
   },
   {
@@ -2665,6 +2964,137 @@
     "start": 141.3272,
     "markt_start": 447.25,
     "seit": 0.36
+   }
+  },
+  {
+   "key": "c9b07553f26459:NVDA",
+   "ticker": "NVDA",
+   "titel": "Microsoft 365 vs. Google Workspace 2027: $14 Plans, Gemini and the $23.50 Copilot Bundle",
+   "titel_original": "Microsoft 365 vs. Google Workspace 2027: $14 Plans, Gemini and the $23.50 Copilot Bundle",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZnNYWTkxX0FRbGtBcFJSMmlmeU5RbEhacFczU0N3QWdyRVdSeDlGX2JFRDhMNGZ2dy1yUW1yVUJCR3BfNWZNbW1XdUhiX2c5a3c3Y0QxQ2dkcWt6MnBGYTRrOGhJcmVlOGdXRTdxNFlFS1ZLOEljXzhZZUl5Y1JJX3hIYmhVaVVXRzg1Y2JfVVhvZVVGaVQ2OUprMVhpQkJqYVpIQXp5azBPczVYeDhadzBfMnExLW5XVVY0cC1n?oc=5",
+   "quelle": "Windows Forum",
+   "zeit": "2026-12-27T00:14:36Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "alphabet",
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Microsoft 365 vs. Google Workspace 2027: $14 Plans, Gemini and the $23.50 Copilot Bundle",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-27T04:09:36Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 43,
+    "mittel": 0.59,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.62,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.3,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 141.3272,
+    "markt_start": 447.25,
+    "seit": 0.36
+   }
+  },
+  {
+   "key": "c9b07553f26459:NBIS",
+   "ticker": "NBIS",
+   "titel": "Microsoft 365 vs. Google Workspace 2027: $14 Plans, Gemini and the $23.50 Copilot Bundle",
+   "titel_original": "Microsoft 365 vs. Google Workspace 2027: $14 Plans, Gemini and the $23.50 Copilot Bundle",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZnNYWTkxX0FRbGtBcFJSMmlmeU5RbEhacFczU0N3QWdyRVdSeDlGX2JFRDhMNGZ2dy1yUW1yVUJCR3BfNWZNbW1XdUhiX2c5a3c3Y0QxQ2dkcWt6MnBGYTRrOGhJcmVlOGdXRTdxNFlFS1ZLOEljXzhZZUl5Y1JJX3hIYmhVaVVXRzg1Y2JfVVhvZVVGaVQ2OUprMVhpQkJqYVpIQXp5azBPczVYeDhadzBfMnExLW5XVVY0cC1n?oc=5",
+   "quelle": "Windows Forum",
+   "zeit": "2026-12-27T00:14:36Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Microsoft 365 vs. Google Workspace 2027: $14 Plans, Gemini and the $23.50 Copilot Bundle",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-27T04:09:36Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 43,
+    "mittel": 0.59,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.62,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.3,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "CRWV,SMH",
+    "start": 94.51,
+    "markt_start": 158.8233461270729,
+    "seit": 0.7
+   }
+  },
+  {
+   "key": "b08632f8294560:NBIS",
+   "ticker": "NBIS",
+   "titel": "AWS Can Block Bedrock Requests; Microsoft Copilot Preview Requires Separate Tenant Spending Policies",
+   "titel_original": "AWS Can Block Bedrock Requests; Microsoft Copilot Preview Requires Separate Tenant Spending Policies",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZE9PYkVJOG5VTVpYZFpKeTFrbDhXWllzWl9LSFFCWkxhRk1fUW51VXRKOFdXR0NPTHNycFM3aDUxb0pBeENRZFZxQ1Qxb044QkdVMkZENGpMMDQwMkxVVWlVazlzSjFQTkZVOWhvVjJJUm9Hd3ZRNWtRU1RhX19ybHlXeVNWdmliLTNFMjg3YXdubWNseHhPQktwYlcwWEVKNTBmT3pJek50NGRmNmxPVmlTNloxTjB5dkRmQy0zbGlianZScVVmSGZnWUVQb25pSlV3?oc=5",
+   "quelle": "Windows Forum",
+   "zeit": "2026-12-27T00:14:04Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "amazon",
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "AWS Can Block Bedrock Requests; Microsoft Copilot Preview Requires Separate Tenant Spending Policies",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-27T04:09:36Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 43,
+    "mittel": 0.59,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.62,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.3,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "CRWV,SMH",
+    "start": 94.51,
+    "markt_start": 158.8233461270729,
+    "seit": 0.7
    }
   },
   {
@@ -4002,6 +4432,49 @@
     "start": 141.3272,
     "markt_start": 447.25,
     "seit": 0.36
+   }
+  },
+  {
+   "key": "fae46317cadf1c:NBIS",
+   "ticker": "NBIS",
+   "titel": "Mailspring 2.0 as an Outlook Alternative: Microsoft 365 Needs IMAP and May Require Admin Approval",
+   "titel_original": "Mailspring 2.0 as an Outlook Alternative: Microsoft 365 Needs IMAP and May Require Admin Approval",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNMDRES1JhNjRtYlpMV0NYQlY2Z0lBYVZ4Q284RWxwYXlIS25idUNNZmtUT0lGTVFxUHVhSkg1Tk1nYUR2Q1R3T21LdEd4QnB1TlVKTDdFdnowSmZaYkM5bHc2NWJrajZ3Y1dnd1o5a1lMRUQ0QTEtcHBUdzg5bFdYV2xwZ1VaZ0ZqMHZCdkltV2NHenVxeU5mRHlaWV8zbnNveVNhQkFqc1lhUXFXa3ZYUTVzcE5IVHhSMml4aU5OeDFkeUhlSmtKcUY4UzM1Nmc?oc=5",
+   "quelle": "Windows Forum",
+   "zeit": "2026-12-26T23:21:30Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Mailspring 2.0 as an Outlook Alternative: Microsoft 365 Needs IMAP and May Require Admin Approval",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-27T04:09:36Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 43,
+    "mittel": 0.59,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.62,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.3,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "CRWV,SMH",
+    "start": 94.51,
+    "markt_start": 158.8233461270729,
+    "seit": 0.7
    }
   },
   {
@@ -9491,6 +9964,49 @@
     "start": 42.41,
     "markt_start": 47.1,
     "seit": -2.0
+   }
+  },
+  {
+   "key": "42e58524e5aad7:AAPL",
+   "ticker": "AAPL",
+   "titel": "Apple Stock Pares Day’s Losses As iPhone 18 Pro, Pro Max Debut At First Launch Led By John Ternus",
+   "titel_original": "Apple Stock Pares Day’s Losses As iPhone 18 Pro, Pro Max Debut At First Launch Led By John Ternus",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNUHhtVldtMUpxQ004MTNJYjBzclR2ZUcxckNzVFFQUEVqbXhwWUxzdXBHb2d0dzZvYThia28tdDZKNERuOVpGZlNkeHV1Xy1IR19iR2UzU1dOXzRfWUVHMGpadUJ4T2lWVzBMNDRJalBjYTZvZ3RzVmJvZGJXR3lMWUdXbElXU3lMck5kMFpSUzZQZGw5NzlIMGZNVDY1M3hfNngtY3VORVlwVkhmbmwxQmZjRkl0Ym5tRGM5T0RLV2hFeWNSbEE?oc=5",
+   "quelle": "Stocktwits",
+   "zeit": "2026-12-26T16:17:55Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "iphone"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "Apple Stock Pares Day’s Losses As iPhone 18 Pro, Pro Max Debut At First Launch Led By John Ternus",
+   "wirkung": "Produktnachrichten beeinflussen die Umsatzerwartung.",
+   "sicherheit": 0.3,
+   "methode": "regel",
+   "gefunden": "2026-12-27T04:09:36Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 8,
+    "mittel": -0.13,
+    "streuung": 3.15,
+    "treffer": 0.62,
+    "mittel_3d": 0.77,
+    "ebene": "aktie",
+    "kategorie": "Produkt"
+   },
+   "erwartung": [
+    -1.6,
+    1.5
+   ],
+   "reaktion": {
+    "vergleich": "XLK",
+    "start": 345.2248,
+    "markt_start": 167.14,
+    "seit": 0.13
    }
   },
   {
