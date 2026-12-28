@@ -12541,7 +12541,7 @@
   "15m": -1.12,
   "1h": -1.12,
   "1d": -1.12,
-  "3d": -1.06
+  "3d": -1.04
  },
  "NBIS|2026-12-25|Allgemein|0": {
   "ticker": "NBIS",
@@ -12557,7 +12557,7 @@
   "15m": -1.13,
   "1h": -1.13,
   "1d": -1.13,
-  "3d": -1.29
+  "3d": -1.37
  },
  "AAPL|2026-12-25|Allgemein|0": {
   "ticker": "AAPL",
@@ -13516,7 +13516,7 @@
   "zahlen_tag": false,
   "15m": -1.12,
   "1h": -1.12,
-  "1d": -1.04,
+  "1d": -1.03,
   "3d": null
  },
  "NVDA|2026-12-27|Produkt|1": {
@@ -13548,7 +13548,7 @@
   "zahlen_tag": false,
   "15m": -1.13,
   "1h": -1.13,
-  "1d": -1.31,
+  "1d": -1.33,
   "3d": null
  },
  "AAPL|2026-12-27|Allgemein|0": {
@@ -13580,7 +13580,7 @@
   "zahlen_tag": false,
   "15m": -1.12,
   "1h": -1.12,
-  "1d": -1.12,
+  "1d": -0.69,
   "3d": null
  },
  "IONQ|2026-12-27|Kurs|1": {
@@ -13924,14 +13924,14 @@
   "datum": "2026-12-28",
   "kategorie": "Allgemein",
   "richtung": 0,
-  "meldungen": 256,
+  "meldungen": 260,
   "wichtigkeit": 1,
   "ki": false,
-  "erwartung": 0.38,
+  "erwartung": 0.37,
   "erwartung_ki": null,
   "zahlen_tag": false,
-  "15m": -0.95,
-  "1h": -0.94,
+  "15m": -0.93,
+  "1h": -0.93,
   "1d": null,
   "3d": null
  },
@@ -13940,13 +13940,13 @@
   "datum": "2026-12-28",
   "kategorie": "Allgemein",
   "richtung": 0,
-  "meldungen": 142,
+  "meldungen": 147,
   "wichtigkeit": 1,
   "ki": false,
-  "erwartung": 0.01,
+  "erwartung": -0.02,
   "erwartung_ki": null,
   "zahlen_tag": false,
-  "15m": -1.01,
+  "15m": -1.0,
   "1h": -1.19,
   "1d": null,
   "3d": null
@@ -14004,13 +14004,13 @@
   "datum": "2026-12-28",
   "kategorie": "Allgemein",
   "richtung": 0,
-  "meldungen": 66,
+  "meldungen": 67,
   "wichtigkeit": 1,
   "ki": false,
   "erwartung": 0.42,
   "erwartung_ki": null,
   "zahlen_tag": false,
-  "15m": 1.06,
+  "15m": 1.03,
   "1h": 0.94,
   "1d": null,
   "3d": null
@@ -14043,7 +14043,7 @@
   "erwartung_ki": null,
   "zahlen_tag": false,
   "15m": -0.83,
-  "1h": -0.92,
+  "1h": -0.79,
   "1d": null,
   "3d": null
  },
@@ -14059,7 +14059,7 @@
   "erwartung_ki": null,
   "zahlen_tag": false,
   "15m": -0.85,
-  "1h": -1.13,
+  "1h": -0.89,
   "1d": null,
   "3d": null
  },
@@ -14123,7 +14123,7 @@
   "erwartung_ki": null,
   "zahlen_tag": false,
   "15m": 0.05,
-  "1h": 0.26,
+  "1h": 0.27,
   "1d": null,
   "3d": null
  },
@@ -14171,7 +14171,7 @@
   "erwartung_ki": null,
   "zahlen_tag": false,
   "15m": 0.43,
-  "1h": 0.37,
+  "1h": 0.36,
   "1d": null,
   "3d": null
  },
@@ -14251,7 +14251,7 @@
   "erwartung_ki": null,
   "zahlen_tag": false,
   "15m": -0.42,
-  "1h": -1.12,
+  "1h": -0.45,
   "1d": null,
   "3d": null
  },
@@ -14267,7 +14267,7 @@
   "erwartung_ki": null,
   "zahlen_tag": false,
   "15m": -0.83,
-  "1h": -1.12,
+  "1h": -0.85,
   "1d": null,
   "3d": null
  },
@@ -14555,7 +14555,7 @@
   "erwartung_ki": null,
   "zahlen_tag": false,
   "15m": 0.28,
-  "1h": null,
+  "1h": 0.23,
   "1d": null,
   "3d": null
  },
@@ -14605,6 +14605,54 @@
   "15m": -1.94,
   "1h": -2.57,
   "1d": null,
+  "3d": null
+ },
+ "NVDA|2026-12-28|Politik|1": {
+  "ticker": "NVDA",
+  "datum": "2026-12-28",
+  "kategorie": "Politik",
+  "richtung": 1,
+  "meldungen": 1,
+  "wichtigkeit": 4,
+  "ki": false,
+  "erwartung": null,
+  "erwartung_ki": null,
+  "zahlen_tag": false,
+  "15m": null,
+  "1h": null,
+  "1d": null,
+  "3d": null
+ },
+ "MP|2026-12-28|Politik|1": {
+  "ticker": "MP",
+  "datum": "2026-12-28",
+  "kategorie": "Politik",
+  "richtung": 1,
+  "meldungen": 1,
+  "wichtigkeit": 4,
+  "ki": false,
+  "erwartung": null,
+  "erwartung_ki": null,
+  "zahlen_tag": false,
+  "15m": null,
+  "1h": null,
+  "1d": null,
+  "3d": null
+ },
+ "AAPL|2026-12-27|Recht|-1": {
+  "ticker": "AAPL",
+  "datum": "2026-12-27",
+  "kategorie": "Recht",
+  "richtung": -1,
+  "meldungen": 1,
+  "wichtigkeit": 3,
+  "ki": false,
+  "erwartung": 0.3,
+  "erwartung_ki": null,
+  "zahlen_tag": false,
+  "15m": 0.45,
+  "1h": 0.45,
+  "1d": 0.45,
   "3d": null
  }
 }
