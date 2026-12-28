@@ -1,135 +1,7 @@
 {
- "updated": "2026-12-28T18:00:54+00:00",
- "runs": 574,
+ "updated": "2026-12-28T18:32:15+00:00",
+ "runs": 575,
  "deals": [
-  {
-   "id": "2900324",
-   "title": "[MediaMarkt] LEGO City 60497 Waschstraße für 31,44 € bei Abholung",
-   "category": "lego",
-   "category_label": "LEGO",
-   "merchant": "MediaMarkt",
-   "price": 31.44,
-   "list_price": 54.99,
-   "deal_url": "https://www.mydealz.de/deals/mediamarkt-lego-city-60497-waschstrasse-fur-3144-eur-bei-abholung-2900324?utm_source=rss&utm_medium=rss&utm_campaign=group-lego&utm_content=mediamarkt-lego-city-60497-waschstrasse-fur-3144-eur-bei-abholung-2900324",
-   "shop_url": "https://www.mydealz.de/visit/threadmain/2900324",
-   "image": "",
-   "temperature": 0.0,
-   "published": 1797964373,
-   "product": {
-    "key": "lego-60497",
-    "query": "lego 60497",
-    "core": [
-     "60497"
-    ],
-    "strict": true,
-    "name": "LEGO 60497"
-   },
-   "valuation": {
-    "source": "ki",
-    "basis": "KI-Schätzung mit Websuche",
-    "n": 0,
-    "median": 30.0,
-    "p25": 27.0,
-    "p75": 35.0,
-    "lowest": null,
-    "cv": 0.099,
-    "trend": 0.0,
-    "sold_total": null,
-    "sold_per_30d": 0.0,
-    "days_to_sell": 120.0,
-    "confidence": 0.2,
-    "active": null,
-    "reason": "Die Websuche war nicht verfügbar, daher gibt es keine verifizierten eBay-Verkaufspreise. Der Schätzwert orientiert sich am aktuellen Deal-Preis von 34,84 € als Obergrenze für schnelle Verkäufe, mit leichtem Abschlag für Wiederverkauf.",
-    "product_name": "LEGO City 60497 Waschstraße (583 Teile), neu und originalverpackt",
-    "samples": [],
-    "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+60497&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006"
-   },
-   "seen_at": 1798222756,
-   "resale": 30.0,
-   "resale_range": [
-    27.0,
-    35.0
-   ],
-   "days_to_sell": 120.0,
-   "calibration": {
-    "price_factor": 1.0,
-    "days_factor": 1.0
-   },
-   "channels": {
-    "ebay": {
-     "label": "eBay (gewerblich)",
-     "sale": 30.0,
-     "fees": 3.65,
-     "profit": -6.59,
-     "roi_pct": -21.0
-    },
-    "kleinanzeigen": {
-     "label": "Kleinanzeigen",
-     "sale": 27.9,
-     "fees": 0.0,
-     "profit": -3.54,
-     "roi_pct": -11.3
-    }
-   },
-   "best_channel": "kleinanzeigen",
-   "risk": {
-    "score": 78,
-    "label": "hoch",
-    "parts": {
-     "daten": 0.8,
-     "streuung": 0.28,
-     "liquiditaet": 1,
-     "puffer": 1.0,
-     "storno": 0.0,
-     "markt": 0.25
-    },
-    "reasons": [
-     "wenig Vergleichsdaten (0 passende Verkäufe)",
-     "Verkauf dauert eher lange (~120 Tage)",
-     "kleiner Puffer: Marktpreis darf nur 0 % fallen",
-     "Marktwert ist eine KI-Schätzung, kurz die eBay-Verkäufe prüfen"
-    ],
-    "storno_p": 0.0
-   },
-   "success_p": 0.45,
-   "success_source": "Schätzung aus Risiko",
-   "expected_profit": -1.61,
-   "qualifies": false,
-   "status": "ok",
-   "history": [
-    [
-     "2026-12-20",
-     30.0,
-     0
-    ],
-    [
-     "2026-12-21",
-     30.0,
-     0
-    ],
-    [
-     "2026-12-22",
-     30.0,
-     0
-    ],
-    [
-     "2026-12-23",
-     30.0,
-     0
-    ],
-    [
-     "2026-12-24",
-     30.0,
-     0
-    ],
-    [
-     "2026-12-25",
-     30.0,
-     0
-    ]
-   ],
-   "stale": true
-  },
   {
    "id": "2866429",
    "title": "Apple iPhone Air Wolkenweiß/ Lichtgold • 1000 GB • eSim - Zustand: Premium + 12 Monate Garantie",
@@ -165,7 +37,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=apple+iphone+air+wolkenwei+lichtgold+1000+gb&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1798480842,
+   "seen_at": 1798482723,
    "status": "kein_marktwert"
   },
   {
@@ -197,7 +69,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+42140&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1798480842,
+   "seen_at": 1798482723,
    "status": "kein_marktwert"
   },
   {
@@ -235,7 +107,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=pokemon+scarlet+violet+prismatic+evolutions+elite&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=183456",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1798480842,
+   "seen_at": 1798482723,
    "status": "kein_marktwert"
   },
   {
@@ -273,7 +145,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=apple+iphone+17+pro+max+256gb+orange&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1798480842,
+   "seen_at": 1798482723,
    "status": "kein_marktwert"
   },
   {
@@ -305,7 +177,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+72161&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1798480842,
+   "seen_at": 1798482723,
    "status": "kein_marktwert"
   },
   {
@@ -343,7 +215,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=apple+iphone+18+pro+256gb+rot+vodafone&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1798480842,
+   "seen_at": 1798482723,
    "status": "kein_marktwert"
   },
   {
@@ -375,7 +247,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+11387&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1798480842,
+   "seen_at": 1798482723,
    "status": "kein_marktwert"
   },
   {
@@ -413,7 +285,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=apple+iphone+18+pro+iphone+18+pro&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1798480842,
+   "seen_at": 1798482723,
    "status": "kein_marktwert"
   },
   {
@@ -445,7 +317,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+31161&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1798480842,
+   "seen_at": 1798482723,
    "status": "kein_marktwert"
   },
   {
@@ -483,7 +355,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=apple+macbook+pro+14+2026+galaxus+cashback&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1798480842,
+   "seen_at": 1798482723,
    "status": "kein_marktwert"
   },
   {
@@ -515,7 +387,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+75420&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1798480842,
+   "seen_at": 1798482723,
    "status": "kein_marktwert"
   },
   {
@@ -553,7 +425,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=iphone+17+pro+max+256gb+cosmic+orange&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1798480842,
+   "seen_at": 1798482723,
    "status": "kein_marktwert"
   },
   {
@@ -585,7 +457,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+76332&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1798480842,
+   "seen_at": 1798482723,
    "status": "kein_marktwert"
   },
   {
@@ -623,7 +495,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=apple+iphone+17+pro+256gb+freenet+allnet&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1798480842,
+   "seen_at": 1798482723,
    "status": "kein_marktwert"
   },
   {
@@ -655,7 +527,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+11502&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1798480842,
+   "seen_at": 1798482723,
    "status": "kein_marktwert"
   },
   {
@@ -693,7 +565,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=vodafone+netz+otelo+allnet+sms+flat+50gb&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1798480842,
+   "seen_at": 1798482723,
    "status": "kein_marktwert"
   },
   {
@@ -725,7 +597,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+72153&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1798480842,
+   "seen_at": 1798482723,
    "status": "kein_marktwert"
   },
   {
@@ -763,7 +635,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=apple+macbook+pro+16+2026+cto+notebook&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1798480842,
+   "seen_at": 1798482723,
    "status": "kein_marktwert"
   },
   {
@@ -795,7 +667,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+76030&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1798480842,
+   "seen_at": 1798482723,
    "status": "kein_marktwert"
   },
   {
@@ -833,7 +705,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=mhff4d+macbook+neo+13+a18+6-core+cpu&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1798480842,
+   "seen_at": 1798482723,
    "status": "kein_marktwert"
   },
   {
@@ -865,7 +737,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+21063&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1798480842,
+   "seen_at": 1798482723,
    "status": "kein_marktwert"
   },
   {
@@ -903,7 +775,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=ipad+air+m4+2026+11+wlan+128&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1798480842,
+   "seen_at": 1798482723,
    "status": "kein_marktwert"
   },
   {
@@ -935,7 +807,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+21067&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1798480842,
+   "seen_at": 1798482723,
    "status": "kein_marktwert"
   },
   {
@@ -973,7 +845,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=macbook+neo+13+a18+6-core+cpu+5-core&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1798480842,
+   "seen_at": 1798482723,
    "status": "kein_marktwert"
   },
   {
@@ -1005,7 +877,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+71864&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1798480842,
+   "seen_at": 1798482723,
    "status": "kein_marktwert"
   },
   {
@@ -1043,7 +915,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=apple+iphone+15+pro+titan+wei+128&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1798480842,
+   "seen_at": 1798482723,
    "status": "kein_marktwert"
   },
   {
@@ -1075,7 +947,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+43018&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1798480842,
+   "seen_at": 1798482723,
    "status": "kein_marktwert"
   },
   {
@@ -1107,7 +979,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+60480&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1798480842,
+   "seen_at": 1798482723,
    "status": "kein_marktwert"
   },
   {
@@ -1139,7 +1011,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+77239&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1798480842,
+   "seen_at": 1798482723,
    "status": "kein_marktwert"
   },
   {
@@ -1171,7 +1043,7 @@
     "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+72423&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
-   "seen_at": 1798480842,
+   "seen_at": 1798482723,
    "status": "kein_marktwert"
   },
   {
@@ -2358,39 +2230,6 @@
     "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
    },
    "seen_at": 1798226372,
-   "status": "kein_marktwert",
-   "stale": true
-  },
-  {
-   "id": "2900319",
-   "title": "LEGO BrickHeadz 40884 Fortnite: Drift und Raven (280 Teile) für 20,99 € inkl. Versand",
-   "category": "lego",
-   "category_label": "LEGO",
-   "merchant": "LEGO",
-   "price": 20.99,
-   "list_price": null,
-   "deal_url": "https://www.mydealz.de/deals/lego-brickheadz-40884-fortnite-drift-und-raven-280-teile-fur-2099-eur-inkl-versand-2900319?utm_source=rss&utm_medium=rss&utm_campaign=group-lego&utm_content=lego-brickheadz-40884-fortnite-drift-und-raven-280-teile-fur-2099-eur-inkl-versand-2900319",
-   "shop_url": "https://www.mydealz.de/visit/threadmain/2900319",
-   "image": "",
-   "temperature": 0.0,
-   "published": 1797963852,
-   "product": {
-    "key": "lego-40884",
-    "query": "lego 40884",
-    "core": [
-     "40884"
-    ],
-    "strict": true,
-    "name": "LEGO 40884"
-   },
-   "valuation": {
-    "n": 0,
-    "median": null,
-    "confidence": 0.0,
-    "search_url": "https://www.ebay.de/sch/i.html?_nkw=lego+40884&LH_Sold=1&LH_Complete=1&LH_ItemCondition=1000&_sacat=19006",
-    "note": "Tageslimit der KI-Schätzung erreicht, wird morgen bewertet."
-   },
-   "seen_at": 1798222756,
    "status": "kein_marktwert",
    "stale": true
   }
