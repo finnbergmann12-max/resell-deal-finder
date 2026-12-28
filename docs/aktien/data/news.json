@@ -1,6 +1,179 @@
 {
- "stand": "2026-12-28T22:02:40Z",
+ "stand": "2026-12-28T22:17:26Z",
  "meldungen": [
+  {
+   "key": "2cadbdd07339df:NBIS",
+   "ticker": "NBIS",
+   "titel": "This Beaten-Down NeoCloud Stock Could Triple by 2027. Microsoft and Nvidia Are Pouring Billions Into Its AI Future.",
+   "titel_original": "This Beaten-Down NeoCloud Stock Could Triple by 2027. Microsoft and Nvidia Are Pouring Billions Into Its AI Future.",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOTjRBMGdRc0tiWXZMdmdkd2hIN3dBQmM5Y1hqZEs1ZFkzRUZuVWYxcVlxYk15MTB3U1J5VUgydDd2RWVTLUJYNnFCUGxFdGZ5dEpxLW1hbG1hX3ZsZGI3TWtmUzQtejd2QTlDT0c1Z3drVkdQaWZVdEhKdmRGTE5jWkFBREtHOXR4dTM4YjNQWVo1Qm1jY0xrcDdvX0xWZVhDR3YyRHd4SklsYlZsVzQ2VFlZWDVkVVdYUUZxb2R3djZwRUp1UjFERkt6YXlPeVhMR0w1UFVONEFKREVuYkJMQ1dSUTVaTXNhcU9HRkVn?oc=5",
+   "quelle": "Barchart.com",
+   "zeit": "2026-12-28T22:08:26Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft",
+    "nebius-cloud"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "This Beaten-Down NeoCloud Stock Could Triple by 2027. Microsoft and Nvidia Are Pouring Billions Into Its AI Future.",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-28T22:17:23Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 10,
+    "mittel": -2.56,
+    "streuung": 1.43,
+    "treffer": null,
+    "mittel_3d": -4.6,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.6,
+    -0.1
+   ],
+   "reaktion": {
+    "vergleich": "CRWV,SMH",
+    "start": 93.86,
+    "markt_start": 161.59871657906197,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "beea2372a02192:NBIS",
+   "ticker": "NBIS",
+   "titel": "CoreWeave (NASDAQ:CRWV) Shares Up 1.3% After Analyst Upgrade",
+   "titel_original": "CoreWeave (NASDAQ:CRWV) Shares Up 1.3% After Analyst Upgrade",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNODZaSjhaQXpSMjcwSkRWamJRRGFFcE5sVmlvcEJsQVVwOXpuM3JGVzZ5SzMtOVlBUnh4czhkbGotdTd3aDNjblRvWGxELVY2RERqRnJXbHh1SGZIVUtURnJtVUNaaUFwOElLRGhLOEtYdHl5MzM2SUxzQ0RMTWR4MjZYbkNDVDNTUWdNYl9JLTlqNTVwR3JST3E4dkpvV3AtOGl5S0ZvSnhrRnhmdXh4TXJCVXBmNVE?oc=5",
+   "quelle": "MarketBeat",
+   "zeit": "2026-12-28T22:04:10Z",
+   "via": "coreweave",
+   "via_name": "CoreWeave",
+   "knoten": [
+    "coreweave"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "CoreWeave (NASDAQ:CRWV) Shares Up 1.3% After Analyst Upgrade",
+   "wirkung": "Analysten-Einstufungen bewegen den Kurs oft kurzfristig.",
+   "sicherheit": 0.3,
+   "methode": "regel",
+   "gefunden": "2026-12-28T22:17:23Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 10,
+    "mittel": -1.93,
+    "streuung": 2.42,
+    "treffer": 0.1,
+    "mittel_3d": -4.47,
+    "ebene": "aktie",
+    "kategorie": "Analysten"
+   },
+   "erwartung": [
+    -1.9,
+    0.6
+   ],
+   "reaktion": {
+    "vergleich": "CRWV,SMH",
+    "start": 93.86,
+    "markt_start": 161.59871657906197,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "364c38021fe667:NVDA",
+   "ticker": "NVDA",
+   "titel": "Microsoft CEO pours cold water on Wall Street’s biggest bet",
+   "titel_original": "Microsoft CEO pours cold water on Wall Street’s biggest bet",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbzRkYmpvMDJ5ZUhUcjZ4RWRuS2JkTHR3RGt5MFB4QjR2UlBFUHNVU3Jfc2ZpLVpOSHdlNTZpLVBoVERyM3V2SWR6N0lfYVNqdVF2Q3dZRm1LRjBCMVcxN3RwWjFMMnp1ZlRZTGR2V3ZZNTMwcWtNcF9zYnY0d2VuT0NVazRsVE44NjI1bXBZdnZ6ZUxw?oc=5",
+   "quelle": "TheStreet",
+   "zeit": "2026-12-28T22:03:00Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Microsoft CEO pours cold water on Wall Street’s biggest bet",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-28T22:17:23Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 10,
+    "mittel": 0.73,
+    "streuung": 1.46,
+    "treffer": null,
+    "mittel_3d": 1.53,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    1.0
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 141.85,
+    "markt_start": 451.88,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "364c38021fe667:NBIS",
+   "ticker": "NBIS",
+   "titel": "Microsoft CEO pours cold water on Wall Street’s biggest bet",
+   "titel_original": "Microsoft CEO pours cold water on Wall Street’s biggest bet",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbzRkYmpvMDJ5ZUhUcjZ4RWRuS2JkTHR3RGt5MFB4QjR2UlBFUHNVU3Jfc2ZpLVpOSHdlNTZpLVBoVERyM3V2SWR6N0lfYVNqdVF2Q3dZRm1LRjBCMVcxN3RwWjFMMnp1ZlRZTGR2V3ZZNTMwcWtNcF9zYnY0d2VuT0NVazRsVE44NjI1bXBZdnZ6ZUxw?oc=5",
+   "quelle": "TheStreet",
+   "zeit": "2026-12-28T22:03:00Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Microsoft CEO pours cold water on Wall Street’s biggest bet",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-28T22:17:23Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 10,
+    "mittel": -2.56,
+    "streuung": 1.43,
+    "treffer": null,
+    "mittel_3d": -4.6,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.6,
+    -0.1
+   ],
+   "reaktion": {
+    "vergleich": "CRWV,SMH",
+    "start": 93.86,
+    "markt_start": 161.59871657906197,
+    "seit": 0.0
+   }
+  },
   {
    "key": "db07d053e8f757:IONQ",
    "ticker": "IONQ",
@@ -544,6 +717,50 @@
    "erwartung": [
     -0.6,
     1.3
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 141.85,
+    "markt_start": 451.88,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "47a1ec9025ec8b:NVDA",
+   "ticker": "NVDA",
+   "titel": "Samsung and SK Hynix Fade as Next Year's Top 5 Stocks Emerge",
+   "titel_original": "Samsung and SK Hynix Fade as Next Year's Top 5 Stocks Emerge",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYTdhWEZacFZhdVVrLUxMRlVONktVRU9HbGpLbFpsLWw0MzBNc2xjTExlNlhaYWZMcDJZZlc1aUdoTzNXRXU4UWZUczloUTk0VXh2Zk83YVh5Y3FGNHQxZnhKRmd1WUxkM2pkNXB6MjF2YzNNWDBOZVVmdEhqNDhrZVdEZmxBZlloTzRJMzRR?oc=5",
+   "quelle": "조선일보",
+   "zeit": "2026-12-28T21:20:45Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "samsung",
+    "sk-hynix"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Samsung and SK Hynix Fade as Next Year's Top 5 Stocks Emerge",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-28T22:17:23Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 10,
+    "mittel": 0.73,
+    "streuung": 1.46,
+    "treffer": null,
+    "mittel_3d": 1.53,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    1.0
    ],
    "reaktion": {
     "vergleich": "SMH",
@@ -1698,6 +1915,96 @@
     "15m": -0.02,
     "15m_b": -0.45,
     "seit": -0.04
+   }
+  },
+  {
+   "key": "c3df9618dd6011:NVDA",
+   "ticker": "NVDA",
+   "titel": "Cipher Rush – Lataa ja toista Windowsissa",
+   "titel_original": "Cipher Rush – Lataa ja toista Windowsissa",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE16dTBYYTFta0hoYXVGMktnNHl5Qkx5OVdvNnJjSncwRDZwV2VjUVM0R20zM3pET0FOd2RibTRmZjhqY1l6X3QydkVMQmdEQjlaRWppUk11a1ZFS2RhMWlJbVZIX2s0UDV2NEE?oc=5",
+   "quelle": "Microsoft",
+   "zeit": "2026-12-28T20:25:06Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Cipher Rush – Lataa ja toista Windowsissa",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-28T22:17:23Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 10,
+    "mittel": 0.73,
+    "streuung": 1.46,
+    "treffer": null,
+    "mittel_3d": 1.53,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    1.0
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 141.9,
+    "markt_start": 449.935,
+    "15m": -0.02,
+    "15m_b": -0.45,
+    "seit": -0.04
+   }
+  },
+  {
+   "key": "c3df9618dd6011:NBIS",
+   "ticker": "NBIS",
+   "titel": "Cipher Rush – Lataa ja toista Windowsissa",
+   "titel_original": "Cipher Rush – Lataa ja toista Windowsissa",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE16dTBYYTFta0hoYXVGMktnNHl5Qkx5OVdvNnJjSncwRDZwV2VjUVM0R20zM3pET0FOd2RibTRmZjhqY1l6X3QydkVMQmdEQjlaRWppUk11a1ZFS2RhMWlJbVZIX2s0UDV2NEE?oc=5",
+   "quelle": "Microsoft",
+   "zeit": "2026-12-28T20:25:06Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Cipher Rush – Lataa ja toista Windowsissa",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-28T22:17:23Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 10,
+    "mittel": -2.56,
+    "streuung": 1.43,
+    "treffer": null,
+    "mittel_3d": -4.6,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.6,
+    -0.1
+   ],
+   "reaktion": {
+    "vergleich": "CRWV,SMH",
+    "start": 92.97,
+    "markt_start": 160.4533598900316,
+    "15m": 0.96,
+    "15m_b": 0.26,
+    "seit": 0.96
    }
   },
   {
@@ -4565,6 +4872,53 @@
     "1h": 1.56,
     "1h_b": 1.0,
     "seit": 2.23
+   }
+  },
+  {
+   "key": "72d2cbc0993596:NVDA",
+   "ticker": "NVDA",
+   "titel": "Qatar’s Microsoft AI Push: Copilot Savings and QR40 Billion Target Need Clearer Evidence",
+   "titel_original": "Qatar’s Microsoft AI Push: Copilot Savings and QR40 Billion Target Need Clearer Evidence",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1jMnEzNDdhWS14UG1XNC1qampmRmJBbng2WVMzMEYtbGZXa2RfelRqSmxqTHBhMDg1X1NuTW5qQmhybXJRdk5JT3VrelNIRmhUaG4zb0ZiSjJlRnZRSHJXZWh5TE1hNEJqbnZr?oc=5",
+   "quelle": "Windows Forum",
+   "zeit": "2026-12-28T18:53:17Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Qatar’s Microsoft AI Push: Copilot Savings and QR40 Billion Target Need Clearer Evidence",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-28T22:17:23Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 10,
+    "mittel": 0.73,
+    "streuung": 1.46,
+    "treffer": null,
+    "mittel_3d": 1.53,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    1.0
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 140.4699,
+    "markt_start": 447.05,
+    "15m": 0.37,
+    "15m_b": 0.04,
+    "1h": 1.14,
+    "1h_b": 0.44,
+    "seit": 0.98
    }
   },
   {
@@ -10845,6 +11199,51 @@
     "streuung": 1.47,
     "treffer": null,
     "mittel_3d": 1.52,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    1.0
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 139.4599,
+    "markt_start": 444.0,
+    "15m": 0.38,
+    "15m_b": 0.41,
+    "1h": 0.91,
+    "1h_b": 0.36,
+    "seit": 1.71
+   }
+  },
+  {
+   "key": "62aa3d33552855:NVDA",
+   "ticker": "NVDA",
+   "titel": "Nvidia Aktie dreht 2,5 Prozent Minus in zwei Cent Plus",
+   "titel_original": "Nvidia Aktie dreht 2,5 Prozent Minus in zwei Cent Plus",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOeEpKc1JDNjgzVVJkdlp2cXN0Smc3RmtINEhzUTUxeGJGZ1VCYWNvUS1XNU1yMUtweGl6RHZpZ0ZiOXFEb0FGTVlhUG5fd1lzV3B0elZZSTZwNEtmUzQ2MDRISi1hbTN3X2UwdFRwUXpzUjJ2dnB5TGkxT3VVYmdGQkJfaV8wQQ?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-28T15:44:44Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Nvidia Aktie dreht 2,5 Prozent Minus in zwei Cent Plus",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-28T22:17:23Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 10,
+    "mittel": 0.73,
+    "streuung": 1.46,
+    "treffer": null,
+    "mittel_3d": 1.53,
     "ebene": "aktie",
     "kategorie": "Allgemein"
    },
@@ -20834,6 +21233,147 @@
     "15m_b": -1.12,
     "1h": -2.36,
     "1h_b": -1.12
+   }
+  },
+  {
+   "key": "358f8c9c88dce1:IONQ",
+   "ticker": "IONQ",
+   "titel": "IBM Dec 2026 247.500 put (IBM261231P00247500) Stock Price, News, Quote & History",
+   "titel_original": "IBM Dec 2026 247.500 put (IBM261231P00247500) Stock Price, News, Quote & History",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1pdHFkSlplMWE2UjNJb2NVcmRZT1VyVEpiTm1RSE5NNURyTzUtUlFqa2F0UXhrYWwtTzlXdHVYa2FhTFJKUldMbVI1MDdPS1ExVmY0WGJIanVTTk5RMU9TbEtkOFU?oc=5",
+   "quelle": "Yahoo! Finance Canada",
+   "zeit": "2026-12-28T13:18:02Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM Dec 2026 247.500 put (IBM261231P00247500) Stock Price, News, Quote & History",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-28T22:17:23Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 10,
+    "mittel": -0.36,
+    "streuung": 0.74,
+    "treffer": null,
+    "mittel_3d": -0.24,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    0.2
+   ],
+   "reaktion": {
+    "vergleich": "QBTS,RGTI",
+    "start": 30.91,
+    "markt_start": 9.906942010529788,
+    "15m": -4.11,
+    "15m_b": 0.19,
+    "1h": -4.11,
+    "1h_b": 0.19,
+    "seit": -4.34
+   }
+  },
+  {
+   "key": "358f8c9c88dce1:QBTS",
+   "ticker": "QBTS",
+   "titel": "IBM Dec 2026 247.500 put (IBM261231P00247500) Stock Price, News, Quote & History",
+   "titel_original": "IBM Dec 2026 247.500 put (IBM261231P00247500) Stock Price, News, Quote & History",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1pdHFkSlplMWE2UjNJb2NVcmRZT1VyVEpiTm1RSE5NNURyTzUtUlFqa2F0UXhrYWwtTzlXdHVYa2FhTFJKUldMbVI1MDdPS1ExVmY0WGJIanVTTk5RMU9TbEtkOFU?oc=5",
+   "quelle": "Yahoo! Finance Canada",
+   "zeit": "2026-12-28T13:18:02Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM Dec 2026 247.500 put (IBM261231P00247500) Stock Price, News, Quote & History",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-28T22:17:23Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 11,
+    "mittel": 1.29,
+    "streuung": 2.54,
+    "treffer": null,
+    "mittel_3d": 2.22,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.8,
+    1.7
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,RGTI",
+    "start": 9.13,
+    "markt_start": 18.228617610778937,
+    "15m": -3.67,
+    "15m_b": 0.85,
+    "1h": -3.67,
+    "1h_b": 0.85,
+    "seit": -4.49
+   }
+  },
+  {
+   "key": "358f8c9c88dce1:RGTI",
+   "ticker": "RGTI",
+   "titel": "IBM Dec 2026 247.500 put (IBM261231P00247500) Stock Price, News, Quote & History",
+   "titel_original": "IBM Dec 2026 247.500 put (IBM261231P00247500) Stock Price, News, Quote & History",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1pdHFkSlplMWE2UjNJb2NVcmRZT1VyVEpiTm1RSE5NNURyTzUtUlFqa2F0UXhrYWwtTzlXdHVYa2FhTFJKUldMbVI1MDdPS1ExVmY0WGJIanVTTk5RMU9TbEtkOFU?oc=5",
+   "quelle": "Yahoo! Finance Canada",
+   "zeit": "2026-12-28T13:18:02Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM Dec 2026 247.500 put (IBM261231P00247500) Stock Price, News, Quote & History",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-28T22:17:23Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 10,
+    "mittel": -0.6,
+    "streuung": 1.05,
+    "treffer": null,
+    "mittel_3d": -2.21,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.7,
+    0.3
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,QBTS",
+    "start": 10.75,
+    "markt_start": 16.799056521126417,
+    "15m": -4.93,
+    "15m_b": -1.04,
+    "1h": -4.93,
+    "1h_b": -1.04,
+    "seit": -4.84
    }
   },
   {
