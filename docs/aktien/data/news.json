@@ -1,6 +1,47 @@
 {
- "stand": "2026-12-28T05:44:27Z",
+ "stand": "2026-12-28T06:00:27Z",
  "meldungen": [
+  {
+   "key": "49dc5d264fa0ad:NVDA",
+   "ticker": "NVDA",
+   "titel": "NVIDIA Aktie: Singapur klagt Megaspeed wegen 576 Servern an",
+   "titel_original": "NVIDIA Aktie: Singapur klagt Megaspeed wegen 576 Servern an",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdjlvTmxOUFN3VkQ5YVI2SldkcnZTbjRKNEczaGtwRW1zWS1pTHhrQUczaml4SkM1MnV1aVBHWUhkcW05cmRpalV3bFJTUl9wLVRTUVBqLUtFWWhsZ2hHMzlTNTFKNDJ2V2s3RWdyMWp1YUpmNWFTMEUtd1oxY2NyRzE3VW5mQmlEV2JxYnIzY0VJRTYt?oc=5",
+   "quelle": "Goldesel.de",
+   "zeit": "2026-12-28T05:39:06Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "NVIDIA Aktie: Singapur klagt Megaspeed wegen 576 Servern an",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-28T06:00:24Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 43,
+    "mittel": 0.59,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.62,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.3,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 141.3272,
+    "markt_start": 447.25,
+    "seit": 0.36
+   }
+  },
   {
    "key": "7d67e3f5e2867a:NVDA",
    "ticker": "NVDA",
@@ -760,6 +801,92 @@
     "start": 94.51,
     "markt_start": 158.8233461270729,
     "seit": 0.7
+   }
+  },
+  {
+   "key": "46dd0d88bfdbc8:AAPL",
+   "ticker": "AAPL",
+   "titel": "TSMC hisseleri çip yasası kararıyla geriledi",
+   "titel_original": "TSMC hisseleri çip yasası kararıyla geriledi",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9MSnJDTHNxZlR6eFRvdGdMQ1owRUxsbWRQbkhUbWVNSTVCemVncVZnUU1FTVQzcFF6TGRZaWxPSjEzOW10WnBnNlpBcVdMZFphaGUwZm1mdVF3dVZjTHFJSklHZS1hdkdBWG9SdmVGUQ?oc=5",
+   "quelle": "Borsatek",
+   "zeit": "2026-12-28T03:54:00Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "tsmc"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "TSMC hisseleri çip yasası kararıyla geriledi",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-28T06:00:24Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 43,
+    "mittel": 0.59,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.62,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.3,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "XLK",
+    "start": 345.2248,
+    "markt_start": 167.14,
+    "seit": 0.13
+   }
+  },
+  {
+   "key": "46dd0d88bfdbc8:NVDA",
+   "ticker": "NVDA",
+   "titel": "TSMC hisseleri çip yasası kararıyla geriledi",
+   "titel_original": "TSMC hisseleri çip yasası kararıyla geriledi",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9MSnJDTHNxZlR6eFRvdGdMQ1owRUxsbWRQbkhUbWVNSTVCemVncVZnUU1FTVQzcFF6TGRZaWxPSjEzOW10WnBnNlpBcVdMZFphaGUwZm1mdVF3dVZjTHFJSklHZS1hdkdBWG9SdmVGUQ?oc=5",
+   "quelle": "Borsatek",
+   "zeit": "2026-12-28T03:54:00Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "tsmc"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "TSMC hisseleri çip yasası kararıyla geriledi",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-28T06:00:24Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 43,
+    "mittel": 0.59,
+    "streuung": 3.46,
+    "treffer": null,
+    "mittel_3d": 1.62,
+    "ebene": "alle",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.3,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 141.3272,
+    "markt_start": 447.25,
+    "seit": 0.36
    }
   },
   {
