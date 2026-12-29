@@ -1,6 +1,6 @@
 {
- "stand": "2026-12-29T15:50:32Z",
- "faelle": 914,
+ "stand": "2026-12-29T16:06:07Z",
+ "faelle": 915,
  "offen": 54,
  "kurve": [
   {
@@ -26,9 +26,9 @@
   },
   {
    "woche": "2026-W53",
-   "faelle": 40,
-   "treffer": 0.46,
-   "fehler": 1.44,
+   "faelle": 41,
+   "treffer": 0.48,
+   "fehler": 1.38,
    "fehler_ki": null
   }
  ],
@@ -40,15 +40,15 @@
    "mittel": 0.39,
    "streuung": 2.8,
    "treffer": null,
-   "mittel_3d": 0.94,
+   "mittel_3d": 0.95,
    "verlaesslich": "unklar"
   },
   {
    "kategorie": "Produkt",
    "richtung": 1,
    "n": 55,
-   "mittel": 0.15,
-   "streuung": 2.51,
+   "mittel": 0.16,
+   "streuung": 2.5,
    "treffer": 0.55,
    "mittel_3d": 0.04,
    "verlaesslich": "unklar"
@@ -56,10 +56,10 @@
   {
    "kategorie": "Analysten",
    "richtung": 1,
-   "n": 51,
-   "mittel": -0.06,
-   "streuung": 2.69,
-   "treffer": 0.53,
+   "n": 52,
+   "mittel": -0.05,
+   "streuung": 2.66,
+   "treffer": 0.54,
    "mittel_3d": -0.09,
    "verlaesslich": "unklar"
   },
@@ -70,7 +70,7 @@
    "mittel": 0.22,
    "streuung": 2.51,
    "treffer": 0.54,
-   "mittel_3d": 0.16,
+   "mittel_3d": 0.19,
    "verlaesslich": "unklar"
   },
   {
@@ -87,7 +87,7 @@
    "kategorie": "Recht",
    "richtung": 0,
    "n": 37,
-   "mittel": -0.62,
+   "mittel": -0.63,
    "streuung": 2.74,
    "treffer": null,
    "mittel_3d": 0.25,
@@ -480,7 +480,7 @@
    "mittel": 1.99,
    "streuung": 4.16,
    "treffer": 0.55,
-   "mittel_3d": 5.47,
+   "mittel_3d": 5.38,
    "verlaesslich": "unklar"
   },
   "RGTI": {
@@ -517,16 +517,16 @@
   },
   "NBIS": {
    "n": 179,
-   "mittel": -1.65,
+   "mittel": -1.64,
    "streuung": 2.6,
    "treffer": 0.42,
    "mittel_3d": -4.55,
    "verlaesslich": "gut"
   },
   "NVDA": {
-   "n": 237,
+   "n": 238,
    "mittel": 1.68,
-   "streuung": 1.61,
+   "streuung": 1.6,
    "treffer": 0.48,
    "mittel_3d": 3.17,
    "verlaesslich": "unklar"
@@ -546,16 +546,16 @@
    "treffer": 0.54
   },
   {
+   "regel": "Analysten: upgrade",
+   "richtung": 1,
+   "n": 45,
+   "treffer": 0.53
+  },
+  {
    "regel": "Recht: klage",
    "richtung": -1,
    "n": 44,
    "treffer": 0.45
-  },
-  {
-   "regel": "Analysten: upgrade",
-   "richtung": 1,
-   "n": 44,
-   "treffer": 0.52
   },
   {
    "regel": "Kurs: stürzt",
