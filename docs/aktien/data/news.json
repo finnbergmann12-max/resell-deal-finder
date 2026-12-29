@@ -1,6 +1,90 @@
 {
- "stand": "2026-12-29T07:33:57Z",
+ "stand": "2026-12-29T07:49:09Z",
  "meldungen": [
+  {
+   "key": "edc279610c4c7d:QBTS",
+   "ticker": "QBTS",
+   "titel": "D-Wave Quantum-Aktie: Das ist heiß!",
+   "titel_original": "D-Wave Quantum-Aktie: Das ist heiß!",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBJVEktTXEtcklfd3lhTU11RXc3ZVh0c29DMm1EbWdNS1hhdjBKalpjQ0FudjVNNjA4WE9GcFE1a245QTdfcEI1VjM0SWxFd2xkbXJJN1g0THN3bGt6NmpFNl9wU1VDUWZkMzNIMQ?oc=5",
+   "quelle": "Finanztrends",
+   "zeit": "2026-12-29T07:40:18Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "quanten-thema"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "D-Wave Quantum-Aktie: Das ist heiß!",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-29T07:49:05Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 11,
+    "mittel": 1.29,
+    "streuung": 2.54,
+    "treffer": null,
+    "mittel_3d": 2.22,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.8,
+    1.7
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,RGTI",
+    "start": 8.72,
+    "markt_start": 17.39255875367394,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "7eedd19391a9ed:IONQ",
+   "ticker": "IONQ",
+   "titel": "IonQ, Nabors Industries And 3 Stocks To Watch Heading Into Tuesday",
+   "titel_original": "IonQ, Nabors Industries And 3 Stocks To Watch Heading Into Tuesday",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOM3d2N0VsdFJEMENYdk5MRTlVeTlQRTEzZjZ6X0dlNm9iTjNibnlqSnFqVUVrUEVzcTE5REdMUDI5T1F3WlBXTE5HSU5HaE9yM0RkRWhaV0hEeUtwTEkzeXp5V2luSGczUll3dWIwVzcxX21yNGh2LVdxcmRzZFFHYmt6SXN0VVdnMzloSGExTGxaSnhhTmZWYlctU2p2TW5sVlNlVEJJMUFfcE13MElVYUZFandSS2lDd2RqV1dMQWl1bi1NNGxYcDBR?oc=5",
+   "quelle": "Benzinga",
+   "zeit": "2026-12-29T07:34:12Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IonQ, Nabors Industries And 3 Stocks To Watch Heading Into Tuesday",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-29T07:49:05Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 10,
+    "mittel": -0.36,
+    "streuung": 0.74,
+    "treffer": null,
+    "mittel_3d": -0.24,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    0.2
+   ],
+   "reaktion": {
+    "vergleich": "QBTS,RGTI",
+    "start": 29.57,
+    "markt_start": 9.444871624326082,
+    "seit": 0.0
+   }
+  },
   {
    "key": "96f44a4ed174b1:NVDA",
    "ticker": "NVDA",
@@ -365,6 +449,49 @@
    "sicherheit": 0.15,
    "methode": "regel",
    "gefunden": "2026-12-29T07:10:54Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 10,
+    "mittel": 0.73,
+    "streuung": 1.46,
+    "treffer": null,
+    "mittel_3d": 1.53,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    1.0
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 141.85,
+    "markt_start": 451.88,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "02ca56392a05e5:NVDA",
+   "ticker": "NVDA",
+   "titel": "SK hynix begins mass production of HBM4E memory for AI infrastructure",
+   "titel_original": "SK hynix begins mass production of HBM4E memory for AI infrastructure",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUlZFM3lxTTdqX3ZxM1NHY3Nnajgzb2Fxdi16dHBfeEwzYzFWY1hnOVFNYXhueGtKNjFFbVk4bWtJMlJXTXpRZ1FPY0Zfd0lkODY4UFl6RVpZX2l6ZkdFVXlZXzZ0NHE1LVN2dTdDdEtTWnphcW8yRWRfYjdDNXpCUkNMdm5EeE3SAYwBQVVfeXFMT2NxVU1TcDFFN01pZjhxWVdUbk8tT3NvTnNxcVR5alYtbnQyOFpTYzhIejhXYkVnb2QwWGJ3NTN5Nl9WVjlfRm5jNk9RVDZtZ3V0WnBiMUlPclAwTzExTDNjREMySVFTUXZ0ejdCdlo5LTdNczYzc0MtYUNDUkM2WnpFNDRhanpneXNNYzg?oc=5",
+   "quelle": "FoneArena.com",
+   "zeit": "2026-12-29T07:01:12Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "sk-hynix"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "SK hynix begins mass production of HBM4E memory for AI infrastructure",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-29T07:49:05Z",
    "verlaesslich": "unklar",
    "erfahrung": {
     "n": 10,
@@ -7119,6 +7246,92 @@
    }
   },
   {
+   "key": "08ff7d14fb21f4:AAPL",
+   "ticker": "AAPL",
+   "titel": "Philadelphia Semiconductor Index's Outperformance Lifts Taiwan Stocks Nearly 600 Points Back Above 38,000; TSMC and GlobalWafers Rise in Tandem",
+   "titel_original": "Philadelphia Semiconductor Index's Outperformance Lifts Taiwan Stocks Nearly 600 Points Back Above 38,000; TSMC and GlobalWafers Rise in Tandem",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1Lb0ljUkZzcXNqdWRDN2xqUzB1S2Q4YXptNjRNMVRkQkRvNEVHc1JsSkJVS2dnM0F4eExWOF9RbFBsMlFWczR3aGVKV1BjV1dKRUV6ZDcwLTZKWWJPZWhST2lxZTQtbDVER25JMmtkWTRtMk14NWc?oc=5",
+   "quelle": "BigGo Finance",
+   "zeit": "2026-12-29T01:35:00Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "tsmc"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Philadelphia Semiconductor Index's Outperformance Lifts Taiwan Stocks Nearly 600 Points Back Above 38,000; TSMC and GlobalWafers Rise in Tandem",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-29T07:49:05Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 10,
+    "mittel": 1.37,
+    "streuung": 1.07,
+    "treffer": null,
+    "mittel_3d": 2.42,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.1,
+    1.0
+   ],
+   "reaktion": {
+    "vergleich": "XLK",
+    "start": 343.76,
+    "markt_start": 167.34,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "08ff7d14fb21f4:NVDA",
+   "ticker": "NVDA",
+   "titel": "Philadelphia Semiconductor Index's Outperformance Lifts Taiwan Stocks Nearly 600 Points Back Above 38,000; TSMC and GlobalWafers Rise in Tandem",
+   "titel_original": "Philadelphia Semiconductor Index's Outperformance Lifts Taiwan Stocks Nearly 600 Points Back Above 38,000; TSMC and GlobalWafers Rise in Tandem",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1Lb0ljUkZzcXNqdWRDN2xqUzB1S2Q4YXptNjRNMVRkQkRvNEVHc1JsSkJVS2dnM0F4eExWOF9RbFBsMlFWczR3aGVKV1BjV1dKRUV6ZDcwLTZKWWJPZWhST2lxZTQtbDVER25JMmtkWTRtMk14NWc?oc=5",
+   "quelle": "BigGo Finance",
+   "zeit": "2026-12-29T01:35:00Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "tsmc"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Philadelphia Semiconductor Index's Outperformance Lifts Taiwan Stocks Nearly 600 Points Back Above 38,000; TSMC and GlobalWafers Rise in Tandem",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-29T07:49:05Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 10,
+    "mittel": 0.73,
+    "streuung": 1.46,
+    "treffer": null,
+    "mittel_3d": 1.53,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    1.0
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 141.85,
+    "markt_start": 451.88,
+    "seit": 0.0
+   }
+  },
+  {
    "key": "b388b984fbb9f7:NBIS",
    "ticker": "NBIS",
    "titel": "Renting Out Chips “to Take Advantage of the Shortage” Ends When the Shortage Does. CoreWeave and Nebius Should Worry",
@@ -8516,6 +8729,49 @@
    "sicherheit": 0.15,
    "methode": "regel",
    "gefunden": "2026-12-29T02:48:09Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 10,
+    "mittel": 0.73,
+    "streuung": 1.46,
+    "treffer": null,
+    "mittel_3d": 1.53,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    1.0
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 141.85,
+    "markt_start": 451.88,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "eae3ea1d163b64:NVDA",
+   "ticker": "NVDA",
+   "titel": "SK hynix terminates first solar PPA after two years amid Topson sale",
+   "titel_original": "SK hynix terminates first solar PPA after two years amid Topson sale",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5oV1BKeGN6RzgyZWMyRlNNVERKYXlCM0FoNUd2dFdpYkI5NzZoRUdyZlpaNWVCeTRvWmJka1VWSHRrcFE0cUx0SVdJZjAxajZLWkRkYnpzSQ?oc=5",
+   "quelle": "헤럴드경제",
+   "zeit": "2026-12-29T00:41:19Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "sk-hynix"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "SK hynix terminates first solar PPA after two years amid Topson sale",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-29T07:49:05Z",
    "verlaesslich": "unklar",
    "erfahrung": {
     "n": 10,
@@ -19818,6 +20074,100 @@
    "sicherheit": 0.15,
    "methode": "regel",
    "gefunden": "2026-12-28T21:32:20Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 10,
+    "mittel": -2.56,
+    "streuung": 1.43,
+    "treffer": null,
+    "mittel_3d": -4.6,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.6,
+    -0.1
+   ],
+   "reaktion": {
+    "vergleich": "CRWV,SMH",
+    "start": 91.725,
+    "markt_start": 158.52581724123047,
+    "15m": 0.0,
+    "15m_b": -0.37,
+    "1h": 0.35,
+    "1h_b": -0.58,
+    "seit": 2.33
+   }
+  },
+  {
+   "key": "7e966189092ba8:NVDA",
+   "ticker": "NVDA",
+   "titel": "When coding agents agree",
+   "titel_original": "When coding agents agree",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPc1JoSUVFdDg4ZmxCSDVlOFFLR1VtT3prRmJsaC1CNnd2WXI2cHRLU3pqczQ1eDYzUWREM1JBNTJidHE3OUtocG90SlJ2bUNhQjJEbVdTdEg4YkFOWlJHYlNiWnhYQ3R6NkltcWRMdlVUbU02WW5DYXdyQUI3TDZUZTFhWVphSkpDUFIxMHcyaGltaXBNcWVQODNsUXFzQQ?oc=5",
+   "quelle": "Microsoft",
+   "zeit": "2026-12-28T17:45:28Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "When coding agents agree",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-29T07:49:05Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 10,
+    "mittel": 0.73,
+    "streuung": 1.46,
+    "treffer": null,
+    "mittel_3d": 1.53,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    1.0
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 139.82,
+    "markt_start": 444.145,
+    "15m": 0.41,
+    "15m_b": 0.02,
+    "1h": 0.7,
+    "1h_b": -0.12,
+    "seit": 1.45
+   }
+  },
+  {
+   "key": "7e966189092ba8:NBIS",
+   "ticker": "NBIS",
+   "titel": "When coding agents agree",
+   "titel_original": "When coding agents agree",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPc1JoSUVFdDg4ZmxCSDVlOFFLR1VtT3prRmJsaC1CNnd2WXI2cHRLU3pqczQ1eDYzUWREM1JBNTJidHE3OUtocG90SlJ2bUNhQjJEbVdTdEg4YkFOWlJHYlNiWnhYQ3R6NkltcWRMdlVUbU02WW5DYXdyQUI3TDZUZTFhWVphSkpDUFIxMHcyaGltaXBNcWVQODNsUXFzQQ?oc=5",
+   "quelle": "Microsoft",
+   "zeit": "2026-12-28T17:45:28Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "When coding agents agree",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-29T07:49:05Z",
    "verlaesslich": "unklar",
    "erfahrung": {
     "n": 10,
@@ -34138,6 +34488,38 @@
     "seit": -0.42,
     "1h": -0.5,
     "1h_b": 0.25
+   }
+  },
+  {
+   "key": "28a5144277af64:NVDA",
+   "ticker": "NVDA",
+   "titel": "Stock Market Today: Futures Fall After U.S. Launches Strikes Against Cuba; Nvidia Leads Chip Stocks Lower",
+   "titel_original": "Stock Market Today: Futures Fall After U.S. Launches Strikes Against Cuba; Nvidia Leads Chip Stocks Lower",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZkZzc3luM1NCSmNSdnRYYzQzRTF0TzJ6cGhMQ0tNNEpiT1h3QkZieGVPX3EtbzVCU043ZjRGUzlIcVh3b0Zsdkd5aUpxUDhIQ0JDckgzR3N5N3JLTjBXbFZQeEtfTjhWM2lSaVRPc0psY2k2aXd6bGhwM1JUajdycU56OF9abU1QOHAtUnNSQjBrWmY2UWdZQnJXbVY?oc=5",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-28T13:52:50Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [],
+   "stimmung": 0,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "Stock Market Today: Futures Fall After U.S. Launches Strikes Against Cuba; Nvidia Leads Chip Stocks Lower",
+   "wirkung": "Lieferprobleme können Produktion und Umsatz bremsen.",
+   "sicherheit": 0.3,
+   "methode": "regel",
+   "gefunden": "2026-12-29T07:49:05Z",
+   "verlaesslich": "unklar",
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 141.3272,
+    "markt_start": 447.25,
+    "15m": -1.9,
+    "15m_b": -1.07,
+    "1h": -0.9,
+    "1h_b": -0.93,
+    "seit": 0.37
    }
   },
   {
