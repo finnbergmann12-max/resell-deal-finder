@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-29T04:48:24Z",
+ "stand": "2026-12-29T05:03:36Z",
  "meldungen": [
   {
    "key": "d20ba690a642d7:QBTS",
@@ -1372,6 +1372,49 @@
    }
   },
   {
+   "key": "b119aa637b6648:IONQ",
+   "ticker": "IONQ",
+   "titel": "Why Is IonQ Stock Down? Shares Fall 4.7% as Quantum Slides (Dec 28)",
+   "titel_original": "Why Is IonQ Stock Down? Shares Fall 4.7% as Quantum Slides (Dec 28)",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE01MHRCNnFSOGVxUGN2bzFOTk1JUTVpVVhKclBqQWl0MlRNenktUjhJclp4aEJUeUNoeW9SRXRiOW5xdHNad2FFZU5mdGNHV1ZGZjNRbEoxdHNHbjgxQUh2YWU5bVEzMU4xR3E2ekhBN3RNVEVid2F0RG44Q2FPUQ?oc=5",
+   "quelle": "Gotrade",
+   "zeit": "2026-12-29T03:30:00Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "quanten-thema"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Why Is IonQ Stock Down? Shares Fall 4.7% as Quantum Slides (Dec 28)",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-29T05:03:34Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 10,
+    "mittel": -0.36,
+    "streuung": 0.74,
+    "treffer": null,
+    "mittel_3d": -0.24,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    0.2
+   ],
+   "reaktion": {
+    "vergleich": "QBTS,RGTI",
+    "start": 29.57,
+    "markt_start": 9.444871624326082,
+    "seit": 0.0
+   }
+  },
+  {
    "key": "5bc18491214f49:NVDA",
    "ticker": "NVDA",
    "titel": "Microsoft Aktie: OpenAI-Umsatz stagniert bei 50 Milliarden Dollar",
@@ -1757,6 +1800,47 @@
     "vergleich": "CRWV,SMH",
     "start": 93.86,
     "markt_start": 161.59871657906197,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "019065392a78d8:NVDA",
+   "ticker": "NVDA",
+   "titel": "Nvidia Stock (NVDA) Flat at $141.85 (Dec 28)",
+   "titel_original": "Nvidia Stock (NVDA) Flat at $141.85 (Dec 28)",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQU52c0JqT1RwTnhGUTBEMHJ6aDc3c2ZfaklzdzFQaGNIWFppNFBGX01OS0E5RWlLQUh5aDI0eGRGNEZiTFF5d1A2QmJvTUlGTDZTTVhiVkdKMU1peUpKQWpWbWlnYlJwdDBrYlF4NWhoZnNyeVJQRFpUazdudGMzOA?oc=5",
+   "quelle": "Gotrade",
+   "zeit": "2026-12-29T03:00:00Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Nvidia Stock (NVDA) Flat at $141.85 (Dec 28)",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-29T05:03:34Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 10,
+    "mittel": 0.73,
+    "streuung": 1.46,
+    "treffer": null,
+    "mittel_3d": 1.53,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    1.0
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 141.85,
+    "markt_start": 451.88,
     "seit": 0.0
    }
   },
@@ -30484,6 +30568,53 @@
    }
   },
   {
+   "key": "ab0e9d7bc51582:NVDA",
+   "ticker": "NVDA",
+   "titel": "Microsoft Teams Adds Custom File Extension Blocking, but Admin Lists Replace Microsoft Defaults — Megathread",
+   "titel_original": "Microsoft Teams Adds Custom File Extension Blocking, but Admin Lists Replace Microsoft Defaults — Megathread",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNckx6bkVXeXN1OWdXODNJalk4UDNEanpKQVdvVWlaclNHYjVzbG42VGJadDZSZHUzRFB5WGdMV1gzRHgwbDFDZ1NiSGFPQW53b0pPLXdvLXRucDlNMXZ6WnBudlZHTE5ubVZlX2szb2FjbXZIMjVsTWZXOUR6cjB3UUFSa1lvVk5qaWM2aUgzSTQxbENPWUFBcUo3dW5vdG5YS2JWc3RhLVRqOUlwSTY3Mk1DSTVsV3FObW85dkI0YkYyYXluU196ZVVtZ1F1WWJwNUhmOWdyclBmYUU?oc=5",
+   "quelle": "Windows Forum",
+   "zeit": "2026-12-28T13:39:49Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Microsoft Teams Adds Custom File Extension Blocking, but Admin Lists Replace Microsoft Defaults — Megathread",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-29T05:03:34Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 10,
+    "mittel": 0.73,
+    "streuung": 1.46,
+    "treffer": null,
+    "mittel_3d": 1.53,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    1.0
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 141.3272,
+    "markt_start": 447.25,
+    "15m": -1.9,
+    "15m_b": -1.07,
+    "1h": -1.52,
+    "1h_b": -0.72,
+    "seit": 0.37
+   }
+  },
+  {
    "key": "6265695b586265:NBIS",
    "ticker": "NBIS",
    "titel": "Hackers Use Fake Microsoft Teams Calls to Steal Crypto Wallets and Passwords",
@@ -31279,6 +31410,53 @@
    }
   },
   {
+   "key": "3cb3d18537e9d8:NVDA",
+   "ticker": "NVDA",
+   "titel": "SK hynix startet die Massenproduktion von HBM4E Monate vor Samsungs angeblichem Zieltermin im März",
+   "titel_original": "SK hynix startet die Massenproduktion von HBM4E Monate vor Samsungs angeblichem Zieltermin im März",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSnNTRXZ1M0JocHdLNFJyd3ZLN1JzVDdTZjJheElMa01XX0tWVkJvSVhwa1M2dzFKd0V3SkhScWFHQW44RWZjSjVPUkltRnZ3eVk4RlY0Y1VHd0JpV0ZDaW5RdFo5eUlCTUxESV9Vd0VGbGxwN2p3Y0ZWajJIR1lfOHo0ZHJESzNVNG4wYkszb3V0Y3RrOXBUT0FJUUZYU2dDWlk2NEVTMkQzdHNQNnRrNzBzeU1oeG5Db2NoVGRLYTlBYUI1M1BNa0RR?oc=5",
+   "quelle": "news.lavx.hu",
+   "zeit": "2026-12-28T13:31:22Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "sk-hynix"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "SK hynix startet die Massenproduktion von HBM4E Monate vor Samsungs angeblichem Zieltermin im März",
+   "wirkung": "Produktnachrichten beeinflussen die Umsatzerwartung.",
+   "sicherheit": 0.3,
+   "methode": "regel",
+   "gefunden": "2026-12-29T05:03:34Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 11,
+    "mittel": 1.06,
+    "streuung": 1.7,
+    "treffer": 0.64,
+    "mittel_3d": 2.49,
+    "ebene": "aktie",
+    "kategorie": "Produkt"
+   },
+   "erwartung": [
+    -0.5,
+    1.2
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 141.3272,
+    "markt_start": 447.25,
+    "15m": -1.9,
+    "15m_b": -1.07,
+    "1h": -1.52,
+    "1h_b": -0.72,
+    "seit": 0.37
+   }
+  },
+  {
    "key": "63db5528913998:NBIS",
    "ticker": "NBIS",
    "titel": "Microsoft CEO Sends Stark Warning on Dangerous AI Risks",
@@ -31373,6 +31551,53 @@
    }
   },
   {
+   "key": "655d43dbbdc695:NVDA",
+   "ticker": "NVDA",
+   "titel": "Microsoft Aktie: Nadella will eine Notbremse für KI-Agenten",
+   "titel_original": "Microsoft Aktie: Nadella will eine Notbremse für KI-Agenten",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVkgxYjl5NzhGUmtLSlBhaEdKckxMbmtHQU9WdDhlaGdBR2tnX1RVeHBVNXR3bkw3ckFPTDY5MkNyamFWdmtHUk9NS3NuZy10V1diaUdXQXhnUmw4UlJXcUdJTG1rOTYyaG1ISzNJQmdlYlpNandBZlJma0ZydEZENk5saEZwM3h2eXBtZG90dEJTcVp4X1ZVcjdIR1Q3aDJ1UnRFVVJtenFyMDJucWRMWQ?oc=5",
+   "quelle": "Börse Express",
+   "zeit": "2026-12-28T13:29:03Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Microsoft Aktie: Nadella will eine Notbremse für KI-Agenten",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-29T05:03:34Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 10,
+    "mittel": 0.73,
+    "streuung": 1.46,
+    "treffer": null,
+    "mittel_3d": 1.53,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    1.0
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 141.3272,
+    "markt_start": 447.25,
+    "15m": -1.9,
+    "15m_b": -1.07,
+    "1h": -1.9,
+    "1h_b": -1.07,
+    "seit": 0.37
+   }
+  },
+  {
    "key": "b1767c220ec801:NBIS",
    "ticker": "NBIS",
    "titel": "Microsoft Teams now lets admins block custom file extensions",
@@ -31417,6 +31642,53 @@
     "15m_b": -1.13,
     "1h": -3.36,
     "1h_b": -1.13
+   }
+  },
+  {
+   "key": "b1767c220ec801:NVDA",
+   "ticker": "NVDA",
+   "titel": "Microsoft Teams now lets admins block custom file extensions",
+   "titel_original": "Microsoft Teams now lets admins block custom file extensions",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRnVxM0VLUjhtQXRhejFqaXd4M3NjU3VLQThVTXFRVHBCdGRGTUdIc2sxMGlyUUdXcFMxYVNKU0NzaDB5TEJZX09zaXhaZnp5eW9CZlRSMVlWVkZoNkl1VTdCWjZEanpSdVgzcFpqb3hLOUc4bWFxb0NkbVE2X1dNZ2dseDJ3cHpDUFp0NC1Bdkt2clliS2ppeUsxSUF3SllxVjlHMFU0anMzU2Qzd1HSAbMBQVVfeXFMTXdEd1dzQlhvTExwdGJJeDlBZlNNWnU5ck1EZ1BLUTZ6aDNSalcwRW41RXdBNXNfQWZTQkJrczREYjExYnJ4SVVqS0NnMXhBTXR5emNsNERaYXVrNl8xZ2xTNXZfbTc4NmpTT1M4cUttVkV3aGcxUmJkdGNhV0RGQzdFcUtOcUJtdVY4bGd0aVBSME1Qb0oxQWxMemUyaDFERmNyNGtrUWpDUWdOV3gzcWwxVnM?oc=5",
+   "quelle": "BleepingComputer",
+   "zeit": "2026-12-28T13:28:56Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Microsoft Teams now lets admins block custom file extensions",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-29T05:03:34Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 10,
+    "mittel": 0.73,
+    "streuung": 1.46,
+    "treffer": null,
+    "mittel_3d": 1.53,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    1.0
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 141.3272,
+    "markt_start": 447.25,
+    "15m": -1.9,
+    "15m_b": -1.07,
+    "1h": -1.9,
+    "1h_b": -1.07,
+    "seit": 0.37
    }
   },
   {
@@ -34629,6 +34901,147 @@
     "15m_b": -0.64,
     "1h": -2.23,
     "1h_b": -0.64
+   }
+  },
+  {
+   "key": "4fc3a5f230c77e:IONQ",
+   "ticker": "IONQ",
+   "titel": "IBM, Microsoft employees face Dec 31 exit date after companies offer 2 choices to them",
+   "titel_original": "IBM, Microsoft employees face Dec 31 exit date after companies offer 2 choices to them",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQb0kxOTc0TFI1TE16emlzT1ZmaXdUUHo2eUw3ekZjRkJycTZXU0Q3SkREMVEzOXh3M2hSeXVSMWd0OHVMc3ZhcFlLUHdLMFl4NDlXWlVuZUE0MTVVaFF1U2ZEamlubkFVMjdzVnhBTVVFbWRnUmZGZFhBdFNTb3FSWXZkdXBJRUo3dHZiZGJvVUJiNTN3d29GQWZpMlRYaXVmX09nT1NTcjdDSWVRVlM3bjRDeEhTRkhvazBha19LN1hObWdQN2V2WEI1UzZLTjRvTVRLWEJiTEstYzFIczNB0gHkAUFVX3lxTE04Z240dGdyM3FxeUJ2N0lRTmM2TExpd1JKN3ZZUm40VXJ3UWVpUGQ2V24zYkZyNmRiaGRYSDVXc081Y0p3VGgzVlhLWktQY0l2MkxsbTd2MmhZZDk2a29QY2s3dzYyejZUYWtIZHlkM3c1RmMyWkhZWmdnOThlMnZ2djA4UjEyNmVUaGF0cUF3ZVBVOUZxRkNIQmd5QXpUQkZMUkNtZ3J2ZF9lLWdkSVRMZUxldTdmYlVOenZhYzN3YlVMazcwMmZ0V3RCeVpYdzJvcEh1cWF4V3ZBUWdhSncteldMeQ?oc=5",
+   "quelle": "India Today",
+   "zeit": "2026-12-28T12:20:46Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM, Microsoft employees face Dec 31 exit date after companies offer 2 choices to them",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-29T05:03:34Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 10,
+    "mittel": -0.36,
+    "streuung": 0.74,
+    "treffer": null,
+    "mittel_3d": -0.24,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    0.2
+   ],
+   "reaktion": {
+    "vergleich": "QBTS,RGTI",
+    "start": 30.91,
+    "markt_start": 9.906942010529788,
+    "15m": -4.11,
+    "15m_b": 0.19,
+    "1h": -4.11,
+    "1h_b": 0.19,
+    "seit": -4.34
+   }
+  },
+  {
+   "key": "4fc3a5f230c77e:QBTS",
+   "ticker": "QBTS",
+   "titel": "IBM, Microsoft employees face Dec 31 exit date after companies offer 2 choices to them",
+   "titel_original": "IBM, Microsoft employees face Dec 31 exit date after companies offer 2 choices to them",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQb0kxOTc0TFI1TE16emlzT1ZmaXdUUHo2eUw3ekZjRkJycTZXU0Q3SkREMVEzOXh3M2hSeXVSMWd0OHVMc3ZhcFlLUHdLMFl4NDlXWlVuZUE0MTVVaFF1U2ZEamlubkFVMjdzVnhBTVVFbWRnUmZGZFhBdFNTb3FSWXZkdXBJRUo3dHZiZGJvVUJiNTN3d29GQWZpMlRYaXVmX09nT1NTcjdDSWVRVlM3bjRDeEhTRkhvazBha19LN1hObWdQN2V2WEI1UzZLTjRvTVRLWEJiTEstYzFIczNB0gHkAUFVX3lxTE04Z240dGdyM3FxeUJ2N0lRTmM2TExpd1JKN3ZZUm40VXJ3UWVpUGQ2V24zYkZyNmRiaGRYSDVXc081Y0p3VGgzVlhLWktQY0l2MkxsbTd2MmhZZDk2a29QY2s3dzYyejZUYWtIZHlkM3c1RmMyWkhZWmdnOThlMnZ2djA4UjEyNmVUaGF0cUF3ZVBVOUZxRkNIQmd5QXpUQkZMUkNtZ3J2ZF9lLWdkSVRMZUxldTdmYlVOenZhYzN3YlVMazcwMmZ0V3RCeVpYdzJvcEh1cWF4V3ZBUWdhSncteldMeQ?oc=5",
+   "quelle": "India Today",
+   "zeit": "2026-12-28T12:20:46Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM, Microsoft employees face Dec 31 exit date after companies offer 2 choices to them",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-29T05:03:34Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 11,
+    "mittel": 1.29,
+    "streuung": 2.54,
+    "treffer": null,
+    "mittel_3d": 2.22,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.8,
+    1.7
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,RGTI",
+    "start": 9.13,
+    "markt_start": 18.228617610778937,
+    "15m": -3.67,
+    "15m_b": 0.85,
+    "1h": -3.67,
+    "1h_b": 0.85,
+    "seit": -4.49
+   }
+  },
+  {
+   "key": "4fc3a5f230c77e:RGTI",
+   "ticker": "RGTI",
+   "titel": "IBM, Microsoft employees face Dec 31 exit date after companies offer 2 choices to them",
+   "titel_original": "IBM, Microsoft employees face Dec 31 exit date after companies offer 2 choices to them",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQb0kxOTc0TFI1TE16emlzT1ZmaXdUUHo2eUw3ekZjRkJycTZXU0Q3SkREMVEzOXh3M2hSeXVSMWd0OHVMc3ZhcFlLUHdLMFl4NDlXWlVuZUE0MTVVaFF1U2ZEamlubkFVMjdzVnhBTVVFbWRnUmZGZFhBdFNTb3FSWXZkdXBJRUo3dHZiZGJvVUJiNTN3d29GQWZpMlRYaXVmX09nT1NTcjdDSWVRVlM3bjRDeEhTRkhvazBha19LN1hObWdQN2V2WEI1UzZLTjRvTVRLWEJiTEstYzFIczNB0gHkAUFVX3lxTE04Z240dGdyM3FxeUJ2N0lRTmM2TExpd1JKN3ZZUm40VXJ3UWVpUGQ2V24zYkZyNmRiaGRYSDVXc081Y0p3VGgzVlhLWktQY0l2MkxsbTd2MmhZZDk2a29QY2s3dzYyejZUYWtIZHlkM3c1RmMyWkhZWmdnOThlMnZ2djA4UjEyNmVUaGF0cUF3ZVBVOUZxRkNIQmd5QXpUQkZMUkNtZ3J2ZF9lLWdkSVRMZUxldTdmYlVOenZhYzN3YlVMazcwMmZ0V3RCeVpYdzJvcEh1cWF4V3ZBUWdhSncteldMeQ?oc=5",
+   "quelle": "India Today",
+   "zeit": "2026-12-28T12:20:46Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM, Microsoft employees face Dec 31 exit date after companies offer 2 choices to them",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-29T05:03:34Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 10,
+    "mittel": -0.6,
+    "streuung": 1.05,
+    "treffer": null,
+    "mittel_3d": -2.21,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.7,
+    0.3
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,QBTS",
+    "start": 10.75,
+    "markt_start": 16.799056521126417,
+    "15m": -4.93,
+    "15m_b": -1.04,
+    "1h": -4.93,
+    "1h_b": -1.04,
+    "seit": -4.84
    }
   },
   {
