@@ -1,7 +1,7 @@
 {
- "stand": "2026-12-29T15:35:27Z",
- "faelle": 912,
- "offen": 55,
+ "stand": "2026-12-29T15:48:23Z",
+ "faelle": 914,
+ "offen": 54,
  "kurve": [
   {
    "woche": "2026-W50",
@@ -26,9 +26,9 @@
   },
   {
    "woche": "2026-W53",
-   "faelle": 38,
-   "treffer": 0.5,
-   "fehler": 1.48,
+   "faelle": 40,
+   "treffer": 0.46,
+   "fehler": 1.44,
    "fehler_ki": null
   }
  ],
@@ -87,7 +87,7 @@
    "kategorie": "Recht",
    "richtung": 0,
    "n": 37,
-   "mittel": -0.63,
+   "mittel": -0.62,
    "streuung": 2.74,
    "treffer": null,
    "mittel_3d": 0.25,
@@ -186,10 +186,10 @@
   {
    "kategorie": "Kapital",
    "richtung": 1,
-   "n": 22,
-   "mittel": -0.09,
-   "streuung": 2.94,
-   "treffer": 0.68,
+   "n": 23,
+   "mittel": -0.12,
+   "streuung": 2.87,
+   "treffer": 0.65,
    "mittel_3d": -0.13,
    "verlaesslich": "mittel"
   },
@@ -307,7 +307,7 @@
    "kategorie": "Politik",
    "richtung": 0,
    "n": 13,
-   "mittel": -0.3,
+   "mittel": -0.29,
    "streuung": 3.24,
    "treffer": null,
    "mittel_3d": 0.82,
@@ -334,6 +334,16 @@
    "verlaesslich": "unklar"
   },
   {
+   "kategorie": "Kurs",
+   "richtung": -1,
+   "n": 11,
+   "mittel": 1.11,
+   "streuung": 3.16,
+   "treffer": 0.27,
+   "mittel_3d": 0.64,
+   "verlaesslich": "unklar"
+  },
+  {
    "kategorie": "Lieferkette",
    "richtung": 1,
    "n": 10,
@@ -351,16 +361,6 @@
    "streuung": 2.75,
    "treffer": null,
    "mittel_3d": 1.4,
-   "verlaesslich": "unklar"
-  },
-  {
-   "kategorie": "Kurs",
-   "richtung": -1,
-   "n": 10,
-   "mittel": 0.5,
-   "streuung": 2.57,
-   "treffer": 0.3,
-   "mittel_3d": 0.64,
    "verlaesslich": "unklar"
   },
   {
@@ -492,18 +492,18 @@
    "verlaesslich": "unklar"
   },
   "AAPL": {
-   "n": 155,
+   "n": 156,
    "mittel": -0.72,
-   "streuung": 3.13,
-   "treffer": 0.52,
+   "streuung": 3.12,
+   "treffer": 0.51,
    "mittel_3d": 0.04,
    "verlaesslich": "unklar"
   },
   "IONQ": {
-   "n": 100,
-   "mittel": -0.13,
-   "streuung": 2.33,
-   "treffer": 0.5,
+   "n": 101,
+   "mittel": -0.05,
+   "streuung": 2.43,
+   "treffer": 0.49,
    "mittel_3d": -0.55,
    "verlaesslich": "unklar"
   },
@@ -560,8 +560,8 @@
   {
    "regel": "Kurs: stürzt",
    "richtung": -1,
-   "n": 40,
-   "treffer": 0.45
+   "n": 41,
+   "treffer": 0.44
   },
   {
    "regel": "Übernahme: übernahme",
@@ -590,8 +590,8 @@
   {
    "regel": "Kapital: aktienrückkauf",
    "richtung": 1,
-   "n": 14,
-   "treffer": 0.79
+   "n": 15,
+   "treffer": 0.73
   },
   {
    "regel": "Management: rücktritt",

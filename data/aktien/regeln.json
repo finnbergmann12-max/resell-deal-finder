@@ -1,15 +1,9 @@
 {
- "20": {
-  "regel": "Kurs: steigt",
+ "15": {
+  "regel": "Kapital: aktienrückkauf",
   "richtung": 1,
-  "n": 70,
-  "treffer": 0.56
- },
- "18": {
-  "regel": "Produkt: launch",
-  "richtung": 1,
-  "n": 50,
-  "treffer": 0.54
+  "n": 15,
+  "treffer": 0.73
  },
  "9": {
   "regel": "Recht: klage",
@@ -17,11 +11,23 @@
   "n": 44,
   "treffer": 0.45
  },
+ "18": {
+  "regel": "Produkt: launch",
+  "richtung": 1,
+  "n": 50,
+  "treffer": 0.54
+ },
  "19": {
   "regel": "Kurs: stürzt",
   "richtung": -1,
-  "n": 40,
-  "treffer": 0.45
+  "n": 41,
+  "treffer": 0.44
+ },
+ "20": {
+  "regel": "Kurs: steigt",
+  "richtung": 1,
+  "n": 70,
+  "treffer": 0.56
  },
  "13": {
   "regel": "Lieferkette: streik",
@@ -34,12 +40,6 @@
   "richtung": -1,
   "n": 17,
   "treffer": 0.41
- },
- "15": {
-  "regel": "Kapital: aktienrückkauf",
-  "richtung": 1,
-  "n": 14,
-  "treffer": 0.79
  },
  "6": {
   "regel": "Übernahme: übernahme",
