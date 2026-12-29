@@ -1,7 +1,7 @@
 {
- "stand": "2026-12-29T15:20:29Z",
- "faelle": 910,
- "offen": 56,
+ "stand": "2026-12-29T15:35:27Z",
+ "faelle": 912,
+ "offen": 55,
  "kurve": [
   {
    "woche": "2026-W50",
@@ -26,9 +26,9 @@
   },
   {
    "woche": "2026-W53",
-   "faelle": 36,
-   "treffer": 0.45,
-   "fehler": 1.1,
+   "faelle": 38,
+   "treffer": 0.5,
+   "fehler": 1.48,
    "fehler_ki": null
   }
  ],
@@ -38,7 +38,7 @@
    "richtung": 0,
    "n": 78,
    "mittel": 0.39,
-   "streuung": 2.79,
+   "streuung": 2.8,
    "treffer": null,
    "mittel_3d": 0.94,
    "verlaesslich": "unklar"
@@ -46,10 +46,10 @@
   {
    "kategorie": "Produkt",
    "richtung": 1,
-   "n": 54,
-   "mittel": 0.03,
-   "streuung": 2.37,
-   "treffer": 0.54,
+   "n": 55,
+   "mittel": 0.15,
+   "streuung": 2.51,
+   "treffer": 0.55,
    "mittel_3d": 0.04,
    "verlaesslich": "unklar"
   },
@@ -66,10 +66,10 @@
   {
    "kategorie": "Kurs",
    "richtung": 1,
-   "n": 47,
-   "mittel": 0.08,
-   "streuung": 2.36,
-   "treffer": 0.53,
+   "n": 48,
+   "mittel": 0.22,
+   "streuung": 2.51,
+   "treffer": 0.54,
    "mittel_3d": 0.16,
    "verlaesslich": "unklar"
   },
@@ -80,7 +80,7 @@
    "mittel": 0.03,
    "streuung": 2.22,
    "treffer": null,
-   "mittel_3d": 0.23,
+   "mittel_3d": 0.29,
    "verlaesslich": "unklar"
   },
   {
@@ -480,7 +480,7 @@
    "mittel": 1.99,
    "streuung": 4.16,
    "treffer": 0.55,
-   "mittel_3d": 5.54,
+   "mittel_3d": 5.47,
    "verlaesslich": "unklar"
   },
   "RGTI": {
@@ -500,10 +500,10 @@
    "verlaesslich": "unklar"
   },
   "IONQ": {
-   "n": 98,
-   "mittel": -0.26,
-   "streuung": 2.14,
-   "treffer": 0.48,
+   "n": 100,
+   "mittel": -0.13,
+   "streuung": 2.33,
+   "treffer": 0.5,
    "mittel_3d": -0.55,
    "verlaesslich": "unklar"
   },
@@ -536,14 +536,14 @@
   {
    "regel": "Kurs: steigt",
    "richtung": 1,
-   "n": 69,
-   "treffer": 0.55
+   "n": 70,
+   "treffer": 0.56
   },
   {
    "regel": "Produkt: launch",
    "richtung": 1,
-   "n": 49,
-   "treffer": 0.53
+   "n": 50,
+   "treffer": 0.54
   },
   {
    "regel": "Recht: klage",
