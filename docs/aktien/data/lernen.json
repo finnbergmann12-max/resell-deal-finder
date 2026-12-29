@@ -1,6 +1,6 @@
 {
- "stand": "2026-12-29T19:06:38Z",
- "faelle": 918,
+ "stand": "2026-12-29T19:20:59Z",
+ "faelle": 919,
  "offen": 55,
  "kurve": [
   {
@@ -26,9 +26,9 @@
   },
   {
    "woche": "2026-W53",
-   "faelle": 44,
-   "treffer": 0.48,
-   "fehler": 1.33,
+   "faelle": 45,
+   "treffer": 0.46,
+   "fehler": 1.37,
    "fehler_ki": null
   }
  ],
@@ -40,7 +40,7 @@
    "mittel": 0.39,
    "streuung": 2.79,
    "treffer": null,
-   "mittel_3d": 0.95,
+   "mittel_3d": 0.94,
    "verlaesslich": "unklar"
   },
   {
@@ -66,10 +66,10 @@
   {
    "kategorie": "Kurs",
    "richtung": 1,
-   "n": 48,
-   "mittel": 0.22,
+   "n": 49,
+   "mittel": 0.17,
    "streuung": 2.52,
-   "treffer": 0.54,
+   "treffer": 0.53,
    "mittel_3d": 0.19,
    "verlaesslich": "unklar"
   },
@@ -484,9 +484,9 @@
    "verlaesslich": "unklar"
   },
   "RGTI": {
-   "n": 89,
-   "mittel": -0.12,
-   "streuung": 2.18,
+   "n": 90,
+   "mittel": -0.14,
+   "streuung": 2.19,
    "treffer": 0.4,
    "mittel_3d": 1.01,
    "verlaesslich": "unklar"
@@ -536,8 +536,8 @@
   {
    "regel": "Kurs: steigt",
    "richtung": 1,
-   "n": 70,
-   "treffer": 0.56
+   "n": 71,
+   "treffer": 0.55
   },
   {
    "regel": "Produkt: launch",
