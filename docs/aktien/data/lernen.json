@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-29T19:50:57Z",
+ "stand": "2026-12-29T20:06:05Z",
  "faelle": 920,
  "offen": 56,
  "kurve": [
@@ -40,7 +40,7 @@
    "mittel": 0.39,
    "streuung": 2.79,
    "treffer": null,
-   "mittel_3d": 0.95,
+   "mittel_3d": 0.94,
    "verlaesslich": "unklar"
   },
   {
@@ -80,7 +80,7 @@
    "mittel": 0.02,
    "streuung": 2.19,
    "treffer": null,
-   "mittel_3d": 0.29,
+   "mittel_3d": 0.2,
    "verlaesslich": "unklar"
   },
   {
@@ -147,7 +147,7 @@
    "kategorie": "Lieferkette",
    "richtung": -1,
    "n": 27,
-   "mittel": -0.06,
+   "mittel": -0.07,
    "streuung": 2.49,
    "treffer": 0.44,
    "mittel_3d": -0.47,
@@ -520,7 +520,7 @@
    "mittel": -1.63,
    "streuung": 2.59,
    "treffer": 0.42,
-   "mittel_3d": -4.55,
+   "mittel_3d": -4.54,
    "verlaesslich": "gut"
   },
   "NVDA": {
@@ -546,16 +546,16 @@
    "treffer": 0.54
   },
   {
-   "regel": "Recht: klage",
-   "richtung": -1,
-   "n": 45,
-   "treffer": 0.47
-  },
-  {
    "regel": "Analysten: upgrade",
    "richtung": 1,
    "n": 45,
    "treffer": 0.53
+  },
+  {
+   "regel": "Recht: klage",
+   "richtung": -1,
+   "n": 45,
+   "treffer": 0.47
   },
   {
    "regel": "Kurs: stürzt",
