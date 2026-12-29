@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-29T04:03:17Z",
+ "stand": "2026-12-29T04:18:28Z",
  "meldungen": [
   {
    "key": "a05ce2b5465bea:NVDA",
@@ -217,6 +217,47 @@
    }
   },
   {
+   "key": "9eb70bc22626df:NVDA",
+   "ticker": "NVDA",
+   "titel": "NVIDIA Aktie: Burry nennt Huangs Rückkehr ein Zeichen der Schwäche",
+   "titel_original": "NVIDIA Aktie: Burry nennt Huangs Rückkehr ein Zeichen der Schwäche",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQVQyZjAzdXU0TDBVSHlkMXIxTkRPQVNHQWZiQVFYMHJ5WXgtamxnUGJqUk13QkluTVMzR2NiSVluT3Q4c2pMY1lCMFdsSWVtcE5VLW5lM2JjRW9maFlmbnZSc2lZYkwtNnRwQ0VyeDItRG4ySnI5S3NBZnNzQkRHTVRaZGczNTRDREFJZ2NqYzcyb3FmT3Z3ZjhuNzRzZw?oc=5",
+   "quelle": "Goldesel.de",
+   "zeit": "2026-12-29T03:40:00Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "NVIDIA Aktie: Burry nennt Huangs Rückkehr ein Zeichen der Schwäche",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-29T04:18:24Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 10,
+    "mittel": 0.73,
+    "streuung": 1.46,
+    "treffer": null,
+    "mittel_3d": 1.53,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    1.0
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 141.85,
+    "markt_start": 451.88,
+    "seit": 0.0
+   }
+  },
+  {
    "key": "7b820ddec98138:NVDA",
    "ticker": "NVDA",
    "titel": "SK Hynix Aktie: HBM4E läuft jetzt in Serie!",
@@ -383,6 +424,92 @@
     "vergleich": "SMH",
     "start": 141.85,
     "markt_start": 451.88,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "5bc18491214f49:NVDA",
+   "ticker": "NVDA",
+   "titel": "Microsoft Aktie: OpenAI-Umsatz stagniert bei 50 Milliarden Dollar",
+   "titel_original": "Microsoft Aktie: OpenAI-Umsatz stagniert bei 50 Milliarden Dollar",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbGlWbWUzLWtNUnVaUDVnakpHemNPa2VkU2VBZmFSa1BHaENyLVRwRnpJTkstUVJnQmdrME9XWHZoNVB5YTBSb3VwUjFPVUtOa0lNTGpEZmtZTjVlcUR6blgwTzR4RnFibUhJU0ZEM3QyWlpWNjVSRGwtRFhOYTdSd19hOEVjWU1icFg4NkRIbmxwZVd1blU0cFJSQnk?oc=5",
+   "quelle": "Goldesel.de",
+   "zeit": "2026-12-29T03:21:33Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Microsoft Aktie: OpenAI-Umsatz stagniert bei 50 Milliarden Dollar",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-29T04:18:24Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 10,
+    "mittel": 0.73,
+    "streuung": 1.46,
+    "treffer": null,
+    "mittel_3d": 1.53,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    1.0
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 141.85,
+    "markt_start": 451.88,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "5bc18491214f49:NBIS",
+   "ticker": "NBIS",
+   "titel": "Microsoft Aktie: OpenAI-Umsatz stagniert bei 50 Milliarden Dollar",
+   "titel_original": "Microsoft Aktie: OpenAI-Umsatz stagniert bei 50 Milliarden Dollar",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbGlWbWUzLWtNUnVaUDVnakpHemNPa2VkU2VBZmFSa1BHaENyLVRwRnpJTkstUVJnQmdrME9XWHZoNVB5YTBSb3VwUjFPVUtOa0lNTGpEZmtZTjVlcUR6blgwTzR4RnFibUhJU0ZEM3QyWlpWNjVSRGwtRFhOYTdSd19hOEVjWU1icFg4NkRIbmxwZVd1blU0cFJSQnk?oc=5",
+   "quelle": "Goldesel.de",
+   "zeit": "2026-12-29T03:21:33Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Microsoft Aktie: OpenAI-Umsatz stagniert bei 50 Milliarden Dollar",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-29T04:18:24Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 10,
+    "mittel": -2.56,
+    "streuung": 1.43,
+    "treffer": null,
+    "mittel_3d": -4.6,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.6,
+    -0.1
+   ],
+   "reaktion": {
+    "vergleich": "CRWV,SMH",
+    "start": 93.86,
+    "markt_start": 161.59871657906197,
     "seit": 0.0
    }
   },
@@ -13116,6 +13243,53 @@
     "15m_b": -0.11,
     "1h": 0.07,
     "1h_b": -0.25
+   }
+  },
+  {
+   "key": "9e7dd9a762a0d8:NVDA",
+   "ticker": "NVDA",
+   "titel": "SK Hynix soll 2027 KI-Speichermuster der nächsten Generation auf den Markt bringen",
+   "titel_original": "SK Hynix soll 2027 KI-Speichermuster der nächsten Generation auf den Markt bringen",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcUw2ZHdEY1laMlhtVEl3cGR2YnQxMno3cWdCSEUyaGo0VDFCUlRHUGtadm5EWDZPQzYxR29USU9XeXlZS05Nc0J2WnVjRUdtV0xtZVVGQXk1UC00UldkSDM4NEdLSWVmbWM3Vzd3Zi1JWndQWE1jSkVfWnFvd2s4TEdxTVc4S3lHUlZuNjhOcFg3QmpsYkM1UkZKdTBacXNNbTU5S0hBM0tadUpaR3Z4T2JPaklKZ05DT0R1clpZeGRxUnM?oc=5",
+   "quelle": "TradingKey",
+   "zeit": "2026-12-28T18:25:00Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "sk-hynix"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "SK Hynix soll 2027 KI-Speichermuster der nächsten Generation auf den Markt bringen",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-29T04:18:24Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 10,
+    "mittel": 0.73,
+    "streuung": 1.46,
+    "treffer": null,
+    "mittel_3d": 1.53,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    1.0
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 140.39,
+    "markt_start": 445.88,
+    "15m": 0.06,
+    "15m_b": -0.2,
+    "1h": 0.61,
+    "1h_b": -0.06,
+    "seit": 1.04
    }
   },
   {
@@ -28078,6 +28252,53 @@
    }
   },
   {
+   "key": "844ea6f4dbd824:NVDA",
+   "ticker": "NVDA",
+   "titel": "Cathie Wood schichtet um: Tech-Riesen raus, TSMC und Crispr rein",
+   "titel_original": "Cathie Wood schichtet um: Tech-Riesen raus, TSMC und Crispr rein",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeVlqR0p3bGdVMERVNF9ETDJmV05jM3NKOGxUTUprZFhmZ05qbkNua1JuTTJLRXpUR0x5aXhiZXQ1Q2F3US1IYWlwSGtpdE1IQ0VERXpzUWJkZkF5elNWbk1IdWN3R3QxaUs5RVZKX2xyWUFMQ1V6Ul9qQTQxT2ZYVWJPYktpNy1zOU5TV1hTTW5GVk9paWQwbWh4OFd3YWNGQW5jWDJKRDM?oc=5",
+   "quelle": "Dosya Haber",
+   "zeit": "2026-12-28T13:57:45Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "tsmc"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Cathie Wood schichtet um: Tech-Riesen raus, TSMC und Crispr rein",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-29T04:18:24Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 10,
+    "mittel": 0.73,
+    "streuung": 1.46,
+    "treffer": null,
+    "mittel_3d": 1.53,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    1.0
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 141.3272,
+    "markt_start": 447.25,
+    "15m": -1.9,
+    "15m_b": -1.07,
+    "1h": -0.9,
+    "1h_b": -0.93,
+    "seit": 0.37
+   }
+  },
+  {
    "key": "2d8299636b4770:AAPL",
    "ticker": "AAPL",
    "titel": "After a 25% Quarterly Correction in Taiwan Stocks, Macro Economist Sees Nvidia and TSMC Bottoming in Q1 2027",
@@ -28402,6 +28623,53 @@
     "1h": -2.87,
     "1h_b": -1.91,
     "seit": -0.69
+   }
+  },
+  {
+   "key": "016dba9ccd2550:NVDA",
+   "ticker": "NVDA",
+   "titel": "Microsoft 365 Outage Phishing: Fake Recovery Notices and Device-Code Sign-In Risks",
+   "titel_original": "Microsoft 365 Outage Phishing: Fake Recovery Notices and Device-Code Sign-In Risks",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVjcwNW1ISzAyWnA5VHQ3blhEQTZxWS03RFNKenMwVF82dW9jXzRjUkFFaFpjMXF1ZXVPM1JIZ212Yjd0U0ZNb1gxa0pLRW9ZY2l6MENXb1FiWnY2cGlBQlFzaUZXVzdnVVdHRnhHZ2VqeFAwU3dUQzhlSVdnTjNGcHREc3o2VTk0NmJxZW1DRHhSVV93dHZSSVVtUG02MDN2cHJfcl85WjlIOElwZjZPbTU0cXdvSER3QlFHZmUtdVVBc0U?oc=5",
+   "quelle": "Windows Forum",
+   "zeit": "2026-12-28T13:44:23Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Microsoft 365 Outage Phishing: Fake Recovery Notices and Device-Code Sign-In Risks",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-29T04:18:24Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 10,
+    "mittel": 0.73,
+    "streuung": 1.46,
+    "treffer": null,
+    "mittel_3d": 1.53,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    1.0
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 141.3272,
+    "markt_start": 447.25,
+    "15m": -1.9,
+    "15m_b": -1.07,
+    "1h": -1.52,
+    "1h_b": -0.72,
+    "seit": 0.37
    }
   },
   {
