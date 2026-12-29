@@ -1,7 +1,7 @@
 {
- "stand": "2026-12-29T14:50:09Z",
- "faelle": 909,
- "offen": 57,
+ "stand": "2026-12-29T15:05:06Z",
+ "faelle": 910,
+ "offen": 56,
  "kurve": [
   {
    "woche": "2026-W50",
@@ -26,9 +26,9 @@
   },
   {
    "woche": "2026-W53",
-   "faelle": 35,
-   "treffer": 0.42,
-   "fehler": 1.11,
+   "faelle": 36,
+   "treffer": 0.45,
+   "fehler": 1.08,
    "fehler_ki": null
   }
  ],
@@ -37,7 +37,7 @@
    "kategorie": "Allgemein",
    "richtung": 0,
    "n": 78,
-   "mittel": 0.37,
+   "mittel": 0.38,
    "streuung": 2.79,
    "treffer": null,
    "mittel_3d": 0.94,
@@ -67,8 +67,8 @@
    "kategorie": "Kurs",
    "richtung": 1,
    "n": 47,
-   "mittel": 0.07,
-   "streuung": 2.37,
+   "mittel": 0.08,
+   "streuung": 2.36,
    "treffer": 0.53,
    "mittel_3d": 0.16,
    "verlaesslich": "unklar"
@@ -354,6 +354,16 @@
    "verlaesslich": "unklar"
   },
   {
+   "kategorie": "Kurs",
+   "richtung": -1,
+   "n": 10,
+   "mittel": 0.5,
+   "streuung": 2.57,
+   "treffer": 0.3,
+   "mittel_3d": 0.64,
+   "verlaesslich": "unklar"
+  },
+  {
    "kategorie": "Kapital",
    "richtung": -1,
    "n": 9,
@@ -371,16 +381,6 @@
    "streuung": 3.01,
    "treffer": 0.78,
    "mittel_3d": 1.32,
-   "verlaesslich": "unklar"
-  },
-  {
-   "kategorie": "Kurs",
-   "richtung": -1,
-   "n": 9,
-   "mittel": 0.62,
-   "streuung": 2.69,
-   "treffer": 0.22,
-   "mittel_3d": 0.64,
    "verlaesslich": "unklar"
   },
   {
@@ -477,7 +477,7 @@
  "aktien": {
   "MP": {
    "n": 47,
-   "mittel": 1.97,
+   "mittel": 1.98,
    "streuung": 4.17,
    "treffer": 0.55,
    "mittel_3d": 5.54,
@@ -516,10 +516,10 @@
    "verlaesslich": "mittel"
   },
   "NBIS": {
-   "n": 178,
-   "mittel": -1.66,
+   "n": 179,
+   "mittel": -1.65,
    "streuung": 2.6,
-   "treffer": 0.41,
+   "treffer": 0.42,
    "mittel_3d": -4.55,
    "verlaesslich": "gut"
   },
