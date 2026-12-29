@@ -1,7 +1,7 @@
 {
- "stand": "2026-12-29T16:50:41Z",
- "faelle": 916,
- "offen": 55,
+ "stand": "2026-12-29T17:05:42Z",
+ "faelle": 918,
+ "offen": 54,
  "kurve": [
   {
    "woche": "2026-W50",
@@ -26,9 +26,9 @@
   },
   {
    "woche": "2026-W53",
-   "faelle": 42,
+   "faelle": 44,
    "treffer": 0.48,
-   "fehler": 1.34,
+   "fehler": 1.33,
    "fehler_ki": null
   }
  ],
@@ -147,8 +147,8 @@
    "kategorie": "Lieferkette",
    "richtung": -1,
    "n": 27,
-   "mittel": -0.04,
-   "streuung": 2.5,
+   "mittel": -0.06,
+   "streuung": 2.49,
    "treffer": 0.44,
    "mittel_3d": -0.47,
    "verlaesslich": "unklar"
@@ -284,6 +284,16 @@
    "verlaesslich": "unklar"
   },
   {
+   "kategorie": "Politik",
+   "richtung": 1,
+   "n": 15,
+   "mittel": 0.3,
+   "streuung": 2.63,
+   "treffer": 0.6,
+   "mittel_3d": 2.11,
+   "verlaesslich": "unklar"
+  },
+  {
    "kategorie": "Kapital",
    "richtung": 0,
    "n": 14,
@@ -291,16 +301,6 @@
    "streuung": 3.16,
    "treffer": null,
    "mittel_3d": -0.14,
-   "verlaesslich": "unklar"
-  },
-  {
-   "kategorie": "Politik",
-   "richtung": 1,
-   "n": 13,
-   "mittel": 0.24,
-   "streuung": 2.82,
-   "treffer": 0.62,
-   "mittel_3d": 2.11,
    "verlaesslich": "unklar"
   },
   {
@@ -476,10 +476,10 @@
  ],
  "aktien": {
   "MP": {
-   "n": 47,
-   "mittel": 1.99,
-   "streuung": 4.16,
-   "treffer": 0.55,
+   "n": 48,
+   "mittel": 1.98,
+   "streuung": 4.12,
+   "treffer": 0.57,
    "mittel_3d": 5.38,
    "verlaesslich": "unklar"
   },
@@ -524,8 +524,8 @@
    "verlaesslich": "gut"
   },
   "NVDA": {
-   "n": 238,
-   "mittel": 1.68,
+   "n": 239,
+   "mittel": 1.67,
    "streuung": 1.61,
    "treffer": 0.48,
    "mittel_3d": 3.17,
