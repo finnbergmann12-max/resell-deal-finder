@@ -1,6 +1,648 @@
 {
- "stand": "2026-12-29T01:02:55Z",
+ "stand": "2026-12-29T01:48:22Z",
  "meldungen": [
+  {
+   "key": "ba9f4c3c5ef3eb:AAPL",
+   "ticker": "AAPL",
+   "titel": "TSMC 2nm shortage reportedly forces Nvidia to adjust Feynman GPU design",
+   "titel_original": "TSMC 2nm shortage reportedly forces Nvidia to adjust Feynman GPU design",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORDVIVHFIQWxhMWpGanhYcXo4OVZnX2xkMU9sWWlIbUh5akpZVTJsekt0b0FIME81ZVI3SUc5WUlwSmh1NFZZZkowRjdwVTdRWjh1T3cxcVJiZTE5YWU5QWozSkR4UHZpRVNJU0F5QzJBUXVKdjVpekk1SEFqM0YxZWJRUU1UQ29ydVRiajE2ZG1mN25CQ1pEWXYtWFdTcGlq?oc=5",
+   "quelle": "Crypto Briefing",
+   "zeit": "2026-12-29T01:46:43Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "tsmc"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "TSMC 2nm shortage reportedly forces Nvidia to adjust Feynman GPU design",
+   "wirkung": "Lieferprobleme können Produktion und Umsatz bremsen.",
+   "sicherheit": 0.3,
+   "methode": "regel",
+   "gefunden": "2026-12-29T01:48:19Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 25,
+    "mittel": -0.02,
+    "streuung": 2.56,
+    "treffer": 0.44,
+    "mittel_3d": -0.45,
+    "ebene": "alle",
+    "kategorie": "Lieferkette"
+   },
+   "erwartung": [
+    -1.3,
+    1.3
+   ],
+   "reaktion": {
+    "vergleich": "XLK",
+    "start": 343.76,
+    "markt_start": 167.34,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "0aed63e76a4706:IONQ",
+   "ticker": "IONQ",
+   "titel": "IonQ Aktie: Aufstieg in den MidCap 400",
+   "titel_original": "IonQ Aktie: Aufstieg in den MidCap 400",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMks2NFppVmNWVW9McE9zYnZUR2pWa0Z0eDFpNVV3NGpqbk93YUlnUXFXNmtyXzY1ai1tdlgxRFkxWVFCZlBuMXJZMkltNnJhX3dETnNINV9vSDdKWmRjQ3BacG5iZUVCZGM1SE5lY1M2cngwQTVnaGRTTUpVYzZpU0Q3Zm1hdldLTnNJQjhuVVUyaVU?oc=5",
+   "quelle": "Börse Express",
+   "zeit": "2026-12-29T01:35:06Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IonQ Aktie: Aufstieg in den MidCap 400",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-29T01:48:19Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 10,
+    "mittel": -0.36,
+    "streuung": 0.74,
+    "treffer": null,
+    "mittel_3d": -0.24,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    0.2
+   ],
+   "reaktion": {
+    "vergleich": "QBTS,RGTI",
+    "start": 29.57,
+    "markt_start": 9.444871624326082,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "aad558695463bd:AAPL",
+   "ticker": "AAPL",
+   "titel": "Taiwan Stocks Rebound Nearly 500 Points to Reclaim 38,300 on TSMC, GlobalWafers Rally",
+   "titel_original": "Taiwan Stocks Rebound Nearly 500 Points to Reclaim 38,300 on TSMC, GlobalWafers Rally",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1Lb0ljUkZzcXNqdWRDN2xqUzB1S2Q4YXptNjRNMVRkQkRvNEVHc1JsSkJVS2dnM0F4eExWOF9RbFBsMlFWczR3aGVKV1BjV1dKRUV6ZDcwLTZKWWJPZWhST2lxZTQtbDVER25JMmtkWTRtMk14NWc?oc=5",
+   "quelle": "BigGo Finance",
+   "zeit": "2026-12-29T01:35:00Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "tsmc"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Taiwan Stocks Rebound Nearly 500 Points to Reclaim 38,300 on TSMC, GlobalWafers Rally",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-29T01:48:19Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 10,
+    "mittel": 1.37,
+    "streuung": 1.07,
+    "treffer": null,
+    "mittel_3d": 2.42,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.1,
+    1.0
+   ],
+   "reaktion": {
+    "vergleich": "XLK",
+    "start": 343.76,
+    "markt_start": 167.34,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "aad558695463bd:NVDA",
+   "ticker": "NVDA",
+   "titel": "Taiwan Stocks Rebound Nearly 500 Points to Reclaim 38,300 on TSMC, GlobalWafers Rally",
+   "titel_original": "Taiwan Stocks Rebound Nearly 500 Points to Reclaim 38,300 on TSMC, GlobalWafers Rally",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1Lb0ljUkZzcXNqdWRDN2xqUzB1S2Q4YXptNjRNMVRkQkRvNEVHc1JsSkJVS2dnM0F4eExWOF9RbFBsMlFWczR3aGVKV1BjV1dKRUV6ZDcwLTZKWWJPZWhST2lxZTQtbDVER25JMmtkWTRtMk14NWc?oc=5",
+   "quelle": "BigGo Finance",
+   "zeit": "2026-12-29T01:35:00Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "tsmc"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Taiwan Stocks Rebound Nearly 500 Points to Reclaim 38,300 on TSMC, GlobalWafers Rally",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-29T01:48:19Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 10,
+    "mittel": 0.73,
+    "streuung": 1.46,
+    "treffer": null,
+    "mittel_3d": 1.53,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    1.0
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 141.85,
+    "markt_start": 451.88,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "b388b984fbb9f7:NBIS",
+   "ticker": "NBIS",
+   "titel": "Renting Out Chips “to Take Advantage of the Shortage” Ends When the Shortage Does. CoreWeave and Nebius Should Worry",
+   "titel_original": "Renting Out Chips “to Take Advantage of the Shortage” Ends When the Shortage Does. CoreWeave and Nebius Should Worry",
+   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxON0J0bnhNLUUxUmtmdk84QXl5dGpRUnhYT1A0Q0wzY0xpUDB4S3JHVVlUeTNtallfSmJLaUhiVXdvZDJjT1hDZ0J2Q2tOQUEwWmpvS0tsWjNKVzk4Ukg2NGlGa2REcEh1RXdBM2lsVkVsU1dDdm4xSWFyRHYxeTY5bGNQajktN2lvZWpCeHR3UU4xQVQteEU3VWJFWXVfNVpKY0NBemp3Nm9kak5qNF8xMWZfUFV1eWs3NUU1YWRTY21fYnZ6RHVjZGZ3RGZVOEhVaTE0bVRfSWxyNnBrNmNlQ3VLUEtGb0FFVUxUb0cxSGxGUkN1dDM5N1pBTFlWcTdwQzREY3F3MmFYYkZ2?oc=5",
+   "quelle": "TIKR.com",
+   "zeit": "2026-12-29T01:29:19Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "coreweave"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "Renting Out Chips “to Take Advantage of the Shortage” Ends When the Shortage Does. CoreWeave and Nebius Should Worry",
+   "wirkung": "Lieferprobleme können Produktion und Umsatz bremsen.",
+   "sicherheit": 0.3,
+   "methode": "regel",
+   "gefunden": "2026-12-29T01:48:19Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 8,
+    "mittel": -1.43,
+    "streuung": 2.67,
+    "treffer": 0.75,
+    "mittel_3d": -5.06,
+    "ebene": "aktie",
+    "kategorie": "Lieferkette"
+   },
+   "erwartung": [
+    -1.7,
+    0.9
+   ],
+   "reaktion": {
+    "vergleich": "CRWV,SMH",
+    "start": 93.86,
+    "markt_start": 161.59871657906197,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "e6c37f5923c66e:IONQ",
+   "ticker": "IONQ",
+   "titel": "International Business Machines (IBM) Falls 1.0%, GF Score 78/100",
+   "titel_original": "International Business Machines (IBM) Falls 1.0%, GF Score 78/100",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTXV4LVlUZFgxYjZPWTlOb1dVdFBTREFOV0V4b0VRajV5SUcxcDlMQXZ0Ri11dnZSaUZGbGM0Z0FOSW9fWkYxYWFHRjdFUE5JUWxNUV82ZExGbHNSYmJGdzRqUGtjeDkwYTVvRHNYWnliQVF4bS03Ni1zbGxCVVI2R0VpRjY4WXBrMm5SeVFaaG1XMVMwVHB1WDN0Q3JBTGc?oc=5",
+   "quelle": "GuruFocus",
+   "zeit": "2026-12-29T01:25:29Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "International Business Machines (IBM) Falls 1.0%, GF Score 78/100",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-29T01:48:19Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 10,
+    "mittel": -0.36,
+    "streuung": 0.74,
+    "treffer": null,
+    "mittel_3d": -0.24,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    0.2
+   ],
+   "reaktion": {
+    "vergleich": "QBTS,RGTI",
+    "start": 29.57,
+    "markt_start": 9.444871624326082,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "e6c37f5923c66e:QBTS",
+   "ticker": "QBTS",
+   "titel": "International Business Machines (IBM) Falls 1.0%, GF Score 78/100",
+   "titel_original": "International Business Machines (IBM) Falls 1.0%, GF Score 78/100",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTXV4LVlUZFgxYjZPWTlOb1dVdFBTREFOV0V4b0VRajV5SUcxcDlMQXZ0Ri11dnZSaUZGbGM0Z0FOSW9fWkYxYWFHRjdFUE5JUWxNUV82ZExGbHNSYmJGdzRqUGtjeDkwYTVvRHNYWnliQVF4bS03Ni1zbGxCVVI2R0VpRjY4WXBrMm5SeVFaaG1XMVMwVHB1WDN0Q3JBTGc?oc=5",
+   "quelle": "GuruFocus",
+   "zeit": "2026-12-29T01:25:29Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "International Business Machines (IBM) Falls 1.0%, GF Score 78/100",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-29T01:48:19Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 11,
+    "mittel": 1.29,
+    "streuung": 2.54,
+    "treffer": null,
+    "mittel_3d": 2.22,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.8,
+    1.7
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,RGTI",
+    "start": 8.72,
+    "markt_start": 17.39255875367394,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "e6c37f5923c66e:RGTI",
+   "ticker": "RGTI",
+   "titel": "International Business Machines (IBM) Falls 1.0%, GF Score 78/100",
+   "titel_original": "International Business Machines (IBM) Falls 1.0%, GF Score 78/100",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTXV4LVlUZFgxYjZPWTlOb1dVdFBTREFOV0V4b0VRajV5SUcxcDlMQXZ0Ri11dnZSaUZGbGM0Z0FOSW9fWkYxYWFHRjdFUE5JUWxNUV82ZExGbHNSYmJGdzRqUGtjeDkwYTVvRHNYWnliQVF4bS03Ni1zbGxCVVI2R0VpRjY4WXBrMm5SeVFaaG1XMVMwVHB1WDN0Q3JBTGc?oc=5",
+   "quelle": "GuruFocus",
+   "zeit": "2026-12-29T01:25:29Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "International Business Machines (IBM) Falls 1.0%, GF Score 78/100",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-29T01:48:19Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 10,
+    "mittel": -0.6,
+    "streuung": 1.05,
+    "treffer": null,
+    "mittel_3d": -2.21,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.7,
+    0.3
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,QBTS",
+    "start": 10.23,
+    "markt_start": 16.05772088435965,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "a3bdb77f361ec3:NVDA",
+   "ticker": "NVDA",
+   "titel": "Microsoft CEO's year-end post: Don't let future generations listen to our complaints about how terrible the AI era really is",
+   "titel_original": "Microsoft CEO's year-end post: Don't let future generations listen to our complaints about how terrible the AI era really is",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9ZOWZXc0lrM0JFaTgyR2oyOGdRVzJYNTh0bVluQVoxaG9FTFNmNDlOdm1UTjVidWRMV0dubTJEdDFZUHRyXzhudEtyLUlodTk4ZFlv?oc=5",
+   "quelle": "36Kr",
+   "zeit": "2026-12-29T01:13:17Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Microsoft CEO's year-end post: Don't let future generations listen to our complaints about how terrible the AI era really is",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-29T01:48:19Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 10,
+    "mittel": 0.73,
+    "streuung": 1.46,
+    "treffer": null,
+    "mittel_3d": 1.53,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    1.0
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 141.85,
+    "markt_start": 451.88,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "a3bdb77f361ec3:NBIS",
+   "ticker": "NBIS",
+   "titel": "Microsoft CEO's year-end post: Don't let future generations listen to our complaints about how terrible the AI era really is",
+   "titel_original": "Microsoft CEO's year-end post: Don't let future generations listen to our complaints about how terrible the AI era really is",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9ZOWZXc0lrM0JFaTgyR2oyOGdRVzJYNTh0bVluQVoxaG9FTFNmNDlOdm1UTjVidWRMV0dubTJEdDFZUHRyXzhudEtyLUlodTk4ZFlv?oc=5",
+   "quelle": "36Kr",
+   "zeit": "2026-12-29T01:13:17Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Microsoft CEO's year-end post: Don't let future generations listen to our complaints about how terrible the AI era really is",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-29T01:48:19Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 10,
+    "mittel": -2.56,
+    "streuung": 1.43,
+    "treffer": null,
+    "mittel_3d": -4.6,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.6,
+    -0.1
+   ],
+   "reaktion": {
+    "vergleich": "CRWV,SMH",
+    "start": 93.86,
+    "markt_start": 161.59871657906197,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "52f9ee2c44af87:NVDA",
+   "ticker": "NVDA",
+   "titel": "South Korea's SK Hynix Rises Over 2% Early; Samsung Electronics Holds Firm on Ex-Dividend Day",
+   "titel_original": "South Korea's SK Hynix Rises Over 2% Early; Samsung Electronics Holds Firm on Ex-Dividend Day",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0xR2psSEVlRHhvWFpCcEhiYXc0RUk5WWZHdm5xdVRYZ0dlZTdRNmNVbU5DbGtJNElSTjZpR1RsZGdTaHczOFBkMlBLWVVUOEJfYktSSE1ZdzhTSHdrYzVRMHFyd2IxUXp3ZkM3dC1MTld0YlgwbHc?oc=5",
+   "quelle": "BigGo Finance",
+   "zeit": "2026-12-29T01:05:00Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "samsung",
+    "sk-hynix"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "South Korea's SK Hynix Rises Over 2% Early; Samsung Electronics Holds Firm on Ex-Dividend Day",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-29T01:48:19Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 10,
+    "mittel": 0.73,
+    "streuung": 1.46,
+    "treffer": null,
+    "mittel_3d": 1.53,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    1.0
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 141.85,
+    "markt_start": 451.88,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "e1caf97ec56e64:NBIS",
+   "ticker": "NBIS",
+   "titel": "CoreWeave (CRWV) Was Removed From The NASDAQ 100 Index",
+   "titel_original": "CoreWeave (CRWV) Was Removed From The NASDAQ 100 Index",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZGlCSm1PbUp4Y3VCM3NnY0ptZ0JjWXZiVktpNzlEak0yTEh4SWh0T0dobWF3aHAyR1BRdUtZa2F1M0NEMU1ZZ1BzWnpqWXR2ZUhCc19VYThHQnllQ3BhWjBXY0NCZUNkZmtLRHNTUlJHVDVUMS0zcW5neWFLUTdRUV9nRHNhei1kelhFbXNkU3Z2WE5QeS1CeFh5RTNvUWs?oc=5",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-29T01:05:00Z",
+   "via": "coreweave",
+   "via_name": "CoreWeave",
+   "knoten": [
+    "coreweave"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "CoreWeave (CRWV) Was Removed From The NASDAQ 100 Index",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-29T01:48:19Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 10,
+    "mittel": -2.56,
+    "streuung": 1.43,
+    "treffer": null,
+    "mittel_3d": -4.6,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.6,
+    -0.1
+   ],
+   "reaktion": {
+    "vergleich": "CRWV,SMH",
+    "start": 93.86,
+    "markt_start": 161.59871657906197,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "0d6d802bf1cc70:AAPL",
+   "ticker": "AAPL",
+   "titel": "Key facts: TSMC; ARK bought 25,733 depositary shares; Q4 revenue forecast at $52.3B-$54.3B",
+   "titel_original": "Key facts: TSMC; ARK bought 25,733 depositary shares; Q4 revenue forecast at $52.3B-$54.3B",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNVnBxWThxRkRFMTBsRnhGZTRpX0x1ZXpNazhiYnZqeHhmTTZwVm0xYVNjaXFiWVFXQ0xzNnBFX1Y0WDRDWnhQYk5GdkJuMDIxTzFET2tBTk9VUG1OZ0QzOW1LNWpfMlctSXVhbXRJWmxtV1RUeENWMGZVNG9ib1FHZ000RlBQZzdzbUp3aHBFWVVBT0QtdTBvZXROTXZVWjBUTlNjaXlhT1dxRksyUzNRVG4yUUNtN1JheUVfSm1YaWVUZkJrZ3BQOWNhQ29vQ1E0MzFqbHNGSnRhQy1DNllUMw?oc=5",
+   "quelle": "TradingView",
+   "zeit": "2026-12-29T01:00:00Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "tsmc"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Key facts: TSMC; ARK bought 25,733 depositary shares; Q4 revenue forecast at $52.3B-$54.3B",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-29T01:48:19Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 10,
+    "mittel": 1.37,
+    "streuung": 1.07,
+    "treffer": null,
+    "mittel_3d": 2.42,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.1,
+    1.0
+   ],
+   "reaktion": {
+    "vergleich": "XLK",
+    "start": 343.76,
+    "markt_start": 167.34,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "f21faf213288d5:NVDA",
+   "ticker": "NVDA",
+   "titel": "Did Anthropic Just Say \"Checkmate\" to Nvidia?",
+   "titel_original": "Did Anthropic Just Say \"Checkmate\" to Nvidia?",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNEYtQkg5Wk5zRGdjb1NodlAwXzh2cHFsZjRNampEYVhNdndWcUg4TkNqam5zRlA0LUFPYlZSLWdLZWU0ZS0wWHp4Nm5weTVSbkJ2WXQ0cUhZaHNfTkUxdkZDZjluOVN6M21NbVVldTBwSjg2emw2RUJJRFRJVGlrQ0tMbVJCVWtYbTN3VFpn?oc=5",
+   "quelle": "The Motley Fool",
+   "zeit": "2026-12-29T01:00:00Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Did Anthropic Just Say \"Checkmate\" to Nvidia?",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-29T01:48:19Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 10,
+    "mittel": 0.73,
+    "streuung": 1.46,
+    "treffer": null,
+    "mittel_3d": 1.53,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    1.0
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 141.85,
+    "markt_start": 451.88,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "0d6d802bf1cc70:NVDA",
+   "ticker": "NVDA",
+   "titel": "Key facts: TSMC; ARK bought 25,733 depositary shares; Q4 revenue forecast at $52.3B-$54.3B",
+   "titel_original": "Key facts: TSMC; ARK bought 25,733 depositary shares; Q4 revenue forecast at $52.3B-$54.3B",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNVnBxWThxRkRFMTBsRnhGZTRpX0x1ZXpNazhiYnZqeHhmTTZwVm0xYVNjaXFiWVFXQ0xzNnBFX1Y0WDRDWnhQYk5GdkJuMDIxTzFET2tBTk9VUG1OZ0QzOW1LNWpfMlctSXVhbXRJWmxtV1RUeENWMGZVNG9ib1FHZ000RlBQZzdzbUp3aHBFWVVBT0QtdTBvZXROTXZVWjBUTlNjaXlhT1dxRksyUzNRVG4yUUNtN1JheUVfSm1YaWVUZkJrZ3BQOWNhQ29vQ1E0MzFqbHNGSnRhQy1DNllUMw?oc=5",
+   "quelle": "TradingView",
+   "zeit": "2026-12-29T01:00:00Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "tsmc"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Key facts: TSMC; ARK bought 25,733 depositary shares; Q4 revenue forecast at $52.3B-$54.3B",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-29T01:48:19Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 10,
+    "mittel": 0.73,
+    "streuung": 1.46,
+    "treffer": null,
+    "mittel_3d": 1.53,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    1.0
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 141.85,
+    "markt_start": 451.88,
+    "seit": 0.0
+   }
+  },
   {
    "key": "3eeb0a43ac2392:IONQ",
    "ticker": "IONQ",
@@ -3644,6 +4286,49 @@
    }
   },
   {
+   "key": "ef47d705a8ee55:NBIS",
+   "ticker": "NBIS",
+   "titel": "CoreWeave, Inc. (CRWV) stock price, news, quote and history",
+   "titel_original": "CoreWeave, Inc. (CRWV) stock price, news, quote and history",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5zWEI2cTNFMTU1M2lZQVRiUzZnSlhiNVJXZ3VnanBsSk5ZdWxYQ05zRVRDZmlFa05mQ0pNX2wxRXpIdG4zaVU3VllQT2dqWjg4WmNHZE5RVG5oME5tVVpZSjdR?oc=5",
+   "quelle": "Yahoo Finance Australia",
+   "zeit": "2026-12-28T21:50:02Z",
+   "via": "coreweave",
+   "via_name": "CoreWeave",
+   "knoten": [
+    "coreweave"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "CoreWeave, Inc. (CRWV) stock price, news, quote and history",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-29T01:48:19Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 10,
+    "mittel": -2.56,
+    "streuung": 1.43,
+    "treffer": null,
+    "mittel_3d": -4.6,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.6,
+    -0.1
+   ],
+   "reaktion": {
+    "vergleich": "CRWV,SMH",
+    "start": 93.86,
+    "markt_start": 161.59871657906197,
+    "seit": 0.0
+   }
+  },
+  {
    "key": "db07d053e8f757:IONQ",
    "ticker": "IONQ",
    "titel": "IBM Aktie: Das Jahresplus rückt in weite Ferne",
@@ -6890,6 +7575,53 @@
    "sicherheit": 0.15,
    "methode": "regel",
    "gefunden": "2026-12-28T21:02:38Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 10,
+    "mittel": -2.56,
+    "streuung": 1.43,
+    "treffer": null,
+    "mittel_3d": -4.6,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.6,
+    -0.1
+   ],
+   "reaktion": {
+    "vergleich": "CRWV,SMH",
+    "start": 92.675,
+    "markt_start": 160.41374785223366,
+    "15m": 0.61,
+    "15m_b": 0.62,
+    "1h": 1.28,
+    "1h_b": 0.56,
+    "seit": 1.28
+   }
+  },
+  {
+   "key": "7f769a57201f3a:NBIS",
+   "ticker": "NBIS",
+   "titel": "Microsoft gibt angesichts regulatorischer Prüfungen zu Offshore-Praktiken bei Regierungsaufträgen leicht nach",
+   "titel_original": "Microsoft gibt angesichts regulatorischer Prüfungen zu Offshore-Praktiken bei Regierungsaufträgen leicht nach",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRXVhNEQ2NnVSQVhLeld6QlhpV3BsT2RiNEZXTG9mZy1UMklnVnktQWJMbzdCNk12OWk0TVhJeVpZQUx5ZERjUGZmbHY3N3AwWk1NRzU1Zkh3LXE5MlFBSC0zOVNKNHp6UDFUbzBPUGxBU1BueHNySWxjU1Z2MUM2N18xdzY0bUlGZTBVcXhqQW5QQmY2TVNJ?oc=5",
+   "quelle": "Traders Union",
+   "zeit": "2026-12-28T19:43:56Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Microsoft gibt angesichts regulatorischer Prüfungen zu Offshore-Praktiken bei Regierungsaufträgen leicht nach",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-29T01:48:19Z",
    "verlaesslich": "unklar",
    "erfahrung": {
     "n": 10,
