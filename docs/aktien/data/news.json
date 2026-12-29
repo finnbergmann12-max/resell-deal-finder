@@ -1,6 +1,90 @@
 {
- "stand": "2026-12-29T23:24:05Z",
+ "stand": "2026-12-29T23:36:57Z",
  "meldungen": [
+  {
+   "key": "8e4939f4c546f3:AAPL",
+   "ticker": "AAPL",
+   "titel": "Apple Aktie: Spitze der Weltrangliste",
+   "titel_original": "Apple Aktie: Spitze der Weltrangliste",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRy1sUllDUU5JdVNMZlI5anlteUc1N1Y3VExSRzl6S0ZDOFVaSzJmNERDdzVDeTBvVGlvUTItMjM2dmlLQWotR0tWSWlOWFowc1JNMEQ2bWJaYzdYSGxmSGp0OUt2eDk0UmF1U3dCcG5JeTdfYlRjYS0yMU1zM2JOZW1tQ2p0dk9yTV9tOUpINk90UQ?oc=5",
+   "quelle": "Börse Express",
+   "zeit": "2026-12-29T23:24:07Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Apple Aktie: Spitze der Weltrangliste",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-29T23:36:53Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 11,
+    "mittel": 1.2,
+    "streuung": 1.14,
+    "treffer": null,
+    "mittel_3d": 2.1,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.1,
+    1.0
+   ],
+   "reaktion": {
+    "vergleich": "XLK",
+    "start": 343.4,
+    "markt_start": 166.3,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "ae32fe9521861a:QBTS",
+   "ticker": "QBTS",
+   "titel": "D-Wave Quantum (QBTS) Lands Its First Gate Model Sale, Is 13% Undervalued Enough?",
+   "titel_original": "D-Wave Quantum (QBTS) Lands Its First Gate Model Sale, Is 13% Undervalued Enough?",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPMWRpdU44THNrR3NDY3E0Ym9Da0lwNWZhdWp6OVJhWE15VTlacEczQnZhQ0lPYU51bnpTWWJ1U3VEcEduNnRkdlJ2S2w1MGtnQ19XZS00T09sTHhaUU5mUi1pSTlBV2pfV21wY0hFQ2xtZnNhNXdDb0l2M3pzLWZqVThHSmlWcUZGNU52cDB2SmJGWWpsdzkxNWcyby1MQWhVTFVGN19EZnFoTGFma0N3aFluWm5oRmpZNFAxLWVxajhLdGFtaVhUR0ZqUXRzUdIB0wFBVV95cUxPdkNYeDlJMVhMM1Jrdm5sUmtZZS1pTGQ5YjhFMjZOZDBzVWdlSFFxaEFzdGV5UDZ2aHo4MFpXc0g3N2oxZHN4SzNXOUpCRG5yTlNmWEpFUWw0OW5lYjZha1FoTVFmVFZqTklTQlZwaldkY0Q4cUo3c01wOThCQU1LTXhGY3lWZU5WNHpuNnBvVi03SE10Z1VqREMxd3lpUDdoYTh4SUdpcHRDcVF2MTAwNGJZSkM2MHQ0Y1ZQcmU0bkh6Zm1Zclh6WTFNTUJMbERoeEJv?oc=5",
+   "quelle": "Simply Wall St",
+   "zeit": "2026-12-29T23:14:09Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "quanten-thema"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "D-Wave Quantum (QBTS) Lands Its First Gate Model Sale, Is 13% Undervalued Enough?",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-29T23:36:53Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 12,
+    "mittel": 0.75,
+    "streuung": 2.95,
+    "treffer": null,
+    "mittel_3d": 1.54,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.2,
+    1.8
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,RGTI",
+    "start": 8.99,
+    "markt_start": 18.396956269992057,
+    "seit": 0.0
+   }
+  },
   {
    "key": "7d12f81602661d:RGTI",
    "ticker": "RGTI",
@@ -575,6 +659,49 @@
    "sicherheit": 0.15,
    "methode": "regel",
    "gefunden": "2026-12-29T23:22:09Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 11,
+    "mittel": 0.71,
+    "streuung": 1.37,
+    "treffer": null,
+    "mittel_3d": 1.39,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.4,
+    0.9
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 140.11,
+    "markt_start": 444.03,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "8bf3bbd0b3f3a8:NVDA",
+   "ticker": "NVDA",
+   "titel": "Nvidia Will Sell Only to “Highly Trusted American Partners,” per Brad Gerstner. Everyone Else Rents. So What Happens to Margins?",
+   "titel_original": "Nvidia Will Sell Only to “Highly Trusted American Partners,” per Brad Gerstner. Everyone Else Rents. So What Happens to Margins?",
+   "link": "https://www.tikr.com/blog/nvidia-will-sell-only-to-highly-trusted-american-partners-per-brad-gerstner-everyone-else-rents-so-what-happens-to-margins?ref=yahoofinance&tlnk=yf-261229-7p9hwxgg&.tsrc=rss",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-29T22:51:06Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "ki-boom"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Nvidia Will Sell Only to “Highly Trusted American Partners,” per Brad Gerstner. Everyone Else Rents. So What Happens to Margins?",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-29T23:36:53Z",
    "verlaesslich": "unklar",
    "erfahrung": {
     "n": 11,
@@ -1400,6 +1527,47 @@
    }
   },
   {
+   "key": "04ed730f7c0498:NBIS",
+   "ticker": "NBIS",
+   "titel": "Nebius (NBIS): COO’s October Sale Would Bring $72M Less Now",
+   "titel_original": "Nebius (NBIS): COO’s October Sale Would Bring $72M Less Now",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPU0lnRjJaQXlTN2o3bnNmaXZCeGJsR1BtTmdyMldyWXhTU3pGS1JXc0lpTVpMODU4Tk1EN1Jqc3lrTzBuYS1sVWgxZlVnSFQxNjJWaXJPYmQzcFZYY0xlcWY4ZTFLRlJIbzdraXRKLXdYYVlscF9ueGFEM3kyejZHdnJXYjJvdlpWenRHYQ?oc=5",
+   "quelle": "FourWeekMBA",
+   "zeit": "2026-12-29T22:16:14Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Nebius (NBIS): COO’s October Sale Would Bring $72M Less Now",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-29T23:36:53Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 11,
+    "mittel": -2.44,
+    "streuung": 1.41,
+    "treffer": null,
+    "mittel_3d": -4.35,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.6,
+    -0.2
+   ],
+   "reaktion": {
+    "vergleich": "CRWV,SMH",
+    "start": 91.11,
+    "markt_start": 158.3348786591255,
+    "seit": 0.0
+   }
+  },
+  {
    "key": "18767b39961153:NVDA",
    "ticker": "NVDA",
    "titel": "Demon Cookies: A New Phishing Kit That Steals Microsoft 365 Sessions",
@@ -1525,6 +1693,49 @@
     "vergleich": "CRWV,SMH",
     "start": 91.11,
     "markt_start": 158.3348786591255,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "aefda9e9cd4e18:NVDA",
+   "ticker": "NVDA",
+   "titel": "How to Fix a Missing Phone in the Microsoft Defender Family Dashboard",
+   "titel_original": "How to Fix a Missing Phone in the Microsoft Defender Family Dashboard",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQYlFiMkRiSU84Vk1sanVrZncxZzl6VV9wRHBrdjZRLXpVdjhEYk04TnkzZ3g5T1IyTUQtNGZPRW9PVG5rNURZTE16X29CbTJNanhKTHdWZktvVElpNFowdEg4ZUg5bHNMNDFuVmgtckRaaXN2UFBFbTdBUkxzcGt6TXQ3dWpNai1IcU93aExtdXkwMnpqUzZqeHNTd25uSkNlQU1DaEtDc1h0cEk?oc=5",
+   "quelle": "Windows Forum",
+   "zeit": "2026-12-29T22:13:47Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "How to Fix a Missing Phone in the Microsoft Defender Family Dashboard",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-29T23:36:53Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 11,
+    "mittel": 0.71,
+    "streuung": 1.37,
+    "treffer": null,
+    "mittel_3d": 1.39,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.4,
+    0.9
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 140.11,
+    "markt_start": 444.03,
     "seit": 0.0
    }
   },
@@ -2298,6 +2509,49 @@
     "vergleich": "XLK",
     "start": 343.4,
     "markt_start": 166.3,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "f3b9917c83f004:NVDA",
+   "ticker": "NVDA",
+   "titel": "Here's Why TSMC (TSM) Fell More Than Broader Market",
+   "titel_original": "Here's Why TSMC (TSM) Fell More Than Broader Market",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWTJBb2hMdmJkbHVNUlFIbDJERVo5UkZfTW8tZkZMM2pua0ZGNm9JYWptTUJ5dnJ0bkpPbFNOTVVRSmpfQVdPcDROVW4yb1dzLXQ2NHdkRmo5bXNueTJyNF9hWk8wUHRKSGcwTGlNN0I2LTJHUEM1UlFqbDkxa2JvVHVJMkI4SVB5TkZQWnV3US0wdw?oc=5",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-29T21:45:03Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "tsmc"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Here's Why TSMC (TSM) Fell More Than Broader Market",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-29T23:36:53Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 11,
+    "mittel": 0.71,
+    "streuung": 1.37,
+    "treffer": null,
+    "mittel_3d": 1.39,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.4,
+    0.9
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 140.11,
+    "markt_start": 444.03,
     "seit": 0.0
    }
   },
@@ -3448,6 +3702,49 @@
     "vergleich": "QBTS,RGTI",
     "start": 32.05,
     "markt_start": 9.743428554672118,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "843033fd799ba6:RGTI",
+   "ticker": "RGTI",
+   "titel": "Rigetti Computing (RGTI) Stock: Rises as India Accepts 108-Qubit Quantum System",
+   "titel_original": "Rigetti Computing (RGTI) Stock: Rises as India Accepts 108-Qubit Quantum System",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZUNickpsOXZXRlVFb0dNVDRMS3gxX21IanBDeDhMTDNyRnEyYmJrZW85UWt1Mkk1WUg1Z2p6YXFhNXRaeFZDMVhxRFZhR2lrcW1RLU1GeXJKQS1ONDIzdC14N0FqdHNQX1JYZ2RGTFd1R2t3MEl1SWVPeXQ0UG90aWN5VEpuZWo2UGlsTzQ5TnhUc005ZDFhU1VmV3Jrclh3WFE?oc=5",
+   "quelle": "Blockonomi",
+   "zeit": "2026-12-29T21:00:13Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "quanten-thema"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Rigetti Computing (RGTI) Stock: Rises as India Accepts 108-Qubit Quantum System",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-29T23:36:53Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 11,
+    "mittel": -0.72,
+    "streuung": 1.06,
+    "treffer": null,
+    "mittel_3d": -2.19,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.8,
+    0.3
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,QBTS",
+    "start": 10.56,
+    "markt_start": 16.974377750008983,
     "seit": 0.0
    }
   },
@@ -7640,6 +7937,53 @@
     "15m_b": 0.17,
     "1h": 0.19,
     "1h_b": 0.26
+   }
+  },
+  {
+   "key": "cbb12fbce41db9:NVDA",
+   "ticker": "NVDA",
+   "titel": "Microsoft Teams Adds Custom File Extension Blocking",
+   "titel_original": "Microsoft Teams Adds Custom File Extension Blocking",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcDM1eGY0VWR2M3lDeThMLTMyY0VhVEd6RmU2Nl9TNWRvdFhYbjZubEpta1dLaFNTX2VMZkhzWTdVdWV5UjY1bFNrdmpUS3hTaU1pZHpib3pIbWNmb3Q4clM5ZzZsSkRLc3NaOFdDc0ZRWkUzM1o5VzRpX3VWNkN1bnoyMjliT2FHNWM1Uml2czJFb080UTF4LWZ0cWZqQQ?oc=5",
+   "quelle": "eSecurity Planet",
+   "zeit": "2026-12-29T18:43:05Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Microsoft Teams Adds Custom File Extension Blocking",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-29T23:36:53Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 11,
+    "mittel": 0.71,
+    "streuung": 1.37,
+    "treffer": null,
+    "mittel_3d": 1.39,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.4,
+    0.9
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 139.475,
+    "markt_start": 443.57,
+    "15m": 0.06,
+    "15m_b": 0.15,
+    "1h": 0.2,
+    "1h_b": 0.27,
+    "seit": 0.46
    }
   },
   {
@@ -15038,6 +15382,53 @@
    }
   },
   {
+   "key": "a33e9281b8b936:NVDA",
+   "ticker": "NVDA",
+   "titel": "iPhone: Microsoft warnt vor Defender-Webschutzlücke",
+   "titel_original": "iPhone: Microsoft warnt vor Defender-Webschutzlücke",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOeUsxNG1jM25leDdzb295MHFrUGZ5a1lrREFRY2ZBc2JMRmNOSGxQNm9OcWktZzhQd3dXaTJmSnpxLUttOTh4ZzdtcThOU1ZaNWZzajR6LW1kLVRnUTU4clhxdDI3ckVHaFlFWVBNQ2owZnZEUGxFcjhyLV90YjY4YldyTXBhc1BpTndKTA?oc=5",
+   "quelle": "NeoTeo",
+   "zeit": "2026-12-29T16:52:22Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "iPhone: Microsoft warnt vor Defender-Webschutzlücke",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-29T23:36:53Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 11,
+    "mittel": 0.71,
+    "streuung": 1.37,
+    "treffer": null,
+    "mittel_3d": 1.39,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.4,
+    0.9
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 140.94,
+    "markt_start": 446.505,
+    "15m": -0.56,
+    "15m_b": -0.25,
+    "1h": -0.61,
+    "1h_b": -0.31,
+    "seit": -0.59
+   }
+  },
+  {
    "key": "d2939be95439ac:MP",
    "ticker": "MP",
    "titel": "Why Is MP Materials (NYSE:MP) Up 3.3% as Rare Earth Stocks Extend Their Rally on China's Vow of Countermeasures?",
@@ -20601,6 +20992,53 @@
     "15m_b": 0.14,
     "1h": -0.42,
     "1h_b": -0.07
+   }
+  },
+  {
+   "key": "6ffe86fce8dc15:NBIS",
+   "ticker": "NBIS",
+   "titel": "Get Microsoft Office Pro Plus 2024 for just $49.97 — no subscription fees attached",
+   "titel_original": "Get Microsoft Office Pro Plus 2024 for just $49.97 — no subscription fees attached",
+   "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPQVltVHQ0R2hQRFZYalE1T1J3QVFGVDNFNDVxa1RqTm95aExReFdIeFVGdHlGT3lXbTU1YndPMExtNUVMT0JpX2o5SU0wRDVZcFNHZWc2Uy14N251Sk9iSkpueE9NbVNSMUF1QXMwczlDaWhNXzNlT2s4VlV2TWZnWlQwQUpTdmRFUmVONEFUai1mdUF0WG1JUnhsS1JXQ2tMbWw2LTZrRU5yeTU1NS1YSUhxaHpfUkpZaGlKX1M1S2d3Uml5b1RkSUttQWdRVUhnaTB6QmkzTHIzbENCUEU0a0Y1MDJFNkJGY3lvbkg2cjZsdk1EM1JQZE5xb3JGU3oyMGhYUzVEbWZVRG9WV2JMVVdPQjk0dUpyRFlJ?oc=5",
+   "quelle": "weareiowa.com",
+   "zeit": "2026-12-29T15:10:10Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Get Microsoft Office Pro Plus 2024 for just $49.97 — no subscription fees attached",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-29T23:36:53Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 11,
+    "mittel": -2.44,
+    "streuung": 1.41,
+    "treffer": null,
+    "mittel_3d": -4.35,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.6,
+    -0.2
+   ],
+   "reaktion": {
+    "vergleich": "CRWV,SMH",
+    "start": 93.26,
+    "markt_start": 161.51376760202209,
+    "15m": -0.56,
+    "15m_b": -0.17,
+    "1h": -1.26,
+    "1h_b": -0.06,
+    "seit": -2.31
    }
   },
   {
@@ -26984,6 +27422,147 @@
    }
   },
   {
+   "key": "4443e378f62551:IONQ",
+   "ticker": "IONQ",
+   "titel": "IBM Jan 2027 335.000 call (IBM270122C00335000) interactive stock chart",
+   "titel_original": "IBM Jan 2027 335.000 call (IBM270122C00335000) interactive stock chart",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Ha0tid3M3akk0X21Jel9yRmdxYVlSOHg1a0tvQXlWNFVoeFVnTEc4NTdXejJOaGhFUlJ5X0N6TmxXc215WHVqaE5VYzN6eWtBdko0ak51bnlQQ1kzb1YtWkFHOGg0bmZhdmlyTw?oc=5",
+   "quelle": "Yahoo Finance UK",
+   "zeit": "2026-12-29T13:38:55Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM Jan 2027 335.000 call (IBM270122C00335000) interactive stock chart",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-29T23:36:53Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 11,
+    "mittel": 0.33,
+    "streuung": 2.13,
+    "treffer": null,
+    "mittel_3d": 0.54,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.9,
+    1.2
+   ],
+   "reaktion": {
+    "vergleich": "QBTS,RGTI",
+    "start": 29.55,
+    "markt_start": 9.459919397119618,
+    "15m": 13.11,
+    "15m_b": 6.22,
+    "1h": 15.3,
+    "1h_b": 6.44,
+    "seit": 8.46
+   }
+  },
+  {
+   "key": "4443e378f62551:QBTS",
+   "ticker": "QBTS",
+   "titel": "IBM Jan 2027 335.000 call (IBM270122C00335000) interactive stock chart",
+   "titel_original": "IBM Jan 2027 335.000 call (IBM270122C00335000) interactive stock chart",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Ha0tid3M3akk0X21Jel9yRmdxYVlSOHg1a0tvQXlWNFVoeFVnTEc4NTdXejJOaGhFUlJ5X0N6TmxXc215WHVqaE5VYzN6eWtBdko0ak51bnlQQ1kzb1YtWkFHOGg0bmZhdmlyTw?oc=5",
+   "quelle": "Yahoo Finance UK",
+   "zeit": "2026-12-29T13:38:55Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM Jan 2027 335.000 call (IBM270122C00335000) interactive stock chart",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-29T23:36:53Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 12,
+    "mittel": 0.75,
+    "streuung": 2.95,
+    "treffer": null,
+    "mittel_3d": 1.54,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.2,
+    1.8
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,RGTI",
+    "start": 8.735,
+    "markt_start": 17.399418093717962,
+    "15m": 5.94,
+    "15m_b": -4.51,
+    "1h": 8.01,
+    "1h_b": -4.46,
+    "seit": 2.92
+   }
+  },
+  {
+   "key": "4443e378f62551:RGTI",
+   "ticker": "RGTI",
+   "titel": "IBM Jan 2027 335.000 call (IBM270122C00335000) interactive stock chart",
+   "titel_original": "IBM Jan 2027 335.000 call (IBM270122C00335000) interactive stock chart",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Ha0tid3M3akk0X21Jel9yRmdxYVlSOHg1a0tvQXlWNFVoeFVnTEc4NTdXejJOaGhFUlJ5X0N6TmxXc215WHVqaE5VYzN6eWtBdko0ak51bnlQQ1kzb1YtWkFHOGg0bmZhdmlyTw?oc=5",
+   "quelle": "Yahoo Finance UK",
+   "zeit": "2026-12-29T13:38:55Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM Jan 2027 335.000 call (IBM270122C00335000) interactive stock chart",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-29T23:36:53Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 11,
+    "mittel": -0.72,
+    "streuung": 1.06,
+    "treffer": null,
+    "mittel_3d": -2.19,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.8,
+    0.3
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,QBTS",
+    "start": 10.245,
+    "markt_start": 16.066090065725387,
+    "15m": 7.84,
+    "15m_b": -1.63,
+    "1h": 9.71,
+    "1h_b": -1.89,
+    "seit": 3.07
+   }
+  },
+  {
    "key": "c2d8b75eccd2e1:AAPL",
    "ticker": "AAPL",
    "titel": "Can Apple Sustain Its Gross Margin Expansion Amid Rising Memory Costs?",
@@ -27312,6 +27891,147 @@
     "15m_b": 1.09,
     "1h": -0.29,
     "1h_b": 0.64
+   }
+  },
+  {
+   "key": "55d59e160af54b:IONQ",
+   "ticker": "IONQ",
+   "titel": "IBM Dec 2026 175.000 put (IBM261231P00175000) interactive stock chart",
+   "titel_original": "IBM Dec 2026 175.000 put (IBM261231P00175000) interactive stock chart",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5OZFdzRTRmVklFRHFxWVhqY0s3TTlUb2k5OXRzTEFRSGlpVzVPdFFSZDF0eTR1X293SDhqcWFJX3VvbXUwRm05U3NLTXk3UFJRUXFKR0NKRUtxc1ZIeTlKQVB4NWVvMUtOaERsdg?oc=5",
+   "quelle": "Yahoo Finance UK",
+   "zeit": "2026-12-29T13:34:53Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM Dec 2026 175.000 put (IBM261231P00175000) interactive stock chart",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-29T23:36:53Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 11,
+    "mittel": 0.33,
+    "streuung": 2.13,
+    "treffer": null,
+    "mittel_3d": 0.54,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.9,
+    1.2
+   ],
+   "reaktion": {
+    "vergleich": "QBTS,RGTI",
+    "start": 29.55,
+    "markt_start": 9.459919397119618,
+    "15m": 13.11,
+    "15m_b": 6.22,
+    "1h": 15.3,
+    "1h_b": 6.44,
+    "seit": 8.46
+   }
+  },
+  {
+   "key": "55d59e160af54b:QBTS",
+   "ticker": "QBTS",
+   "titel": "IBM Dec 2026 175.000 put (IBM261231P00175000) interactive stock chart",
+   "titel_original": "IBM Dec 2026 175.000 put (IBM261231P00175000) interactive stock chart",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5OZFdzRTRmVklFRHFxWVhqY0s3TTlUb2k5OXRzTEFRSGlpVzVPdFFSZDF0eTR1X293SDhqcWFJX3VvbXUwRm05U3NLTXk3UFJRUXFKR0NKRUtxc1ZIeTlKQVB4NWVvMUtOaERsdg?oc=5",
+   "quelle": "Yahoo Finance UK",
+   "zeit": "2026-12-29T13:34:53Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM Dec 2026 175.000 put (IBM261231P00175000) interactive stock chart",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-29T23:36:53Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 12,
+    "mittel": 0.75,
+    "streuung": 2.95,
+    "treffer": null,
+    "mittel_3d": 1.54,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.2,
+    1.8
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,RGTI",
+    "start": 8.735,
+    "markt_start": 17.399418093717962,
+    "15m": 5.94,
+    "15m_b": -4.51,
+    "1h": 8.01,
+    "1h_b": -4.46,
+    "seit": 2.92
+   }
+  },
+  {
+   "key": "55d59e160af54b:RGTI",
+   "ticker": "RGTI",
+   "titel": "IBM Dec 2026 175.000 put (IBM261231P00175000) interactive stock chart",
+   "titel_original": "IBM Dec 2026 175.000 put (IBM261231P00175000) interactive stock chart",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5OZFdzRTRmVklFRHFxWVhqY0s3TTlUb2k5OXRzTEFRSGlpVzVPdFFSZDF0eTR1X293SDhqcWFJX3VvbXUwRm05U3NLTXk3UFJRUXFKR0NKRUtxc1ZIeTlKQVB4NWVvMUtOaERsdg?oc=5",
+   "quelle": "Yahoo Finance UK",
+   "zeit": "2026-12-29T13:34:53Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM Dec 2026 175.000 put (IBM261231P00175000) interactive stock chart",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-29T23:36:53Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 11,
+    "mittel": -0.72,
+    "streuung": 1.06,
+    "treffer": null,
+    "mittel_3d": -2.19,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.8,
+    0.3
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,QBTS",
+    "start": 10.245,
+    "markt_start": 16.066090065725387,
+    "15m": 7.84,
+    "15m_b": -1.63,
+    "1h": 9.71,
+    "1h_b": -1.89,
+    "seit": 3.07
    }
   },
   {
@@ -33418,6 +34138,53 @@
    }
   },
   {
+   "key": "0a8923e9600659:IONQ",
+   "ticker": "IONQ",
+   "titel": "IBM Dec 2026 272.500 call (IBM261231C00272500) stock price, news, quote and history",
+   "titel_original": "IBM Dec 2026 272.500 call (IBM261231C00272500) stock price, news, quote and history",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE81WHFQVVNpUTNGY0lsbGUzbnh0dk9uUXZGSDdMaGd5blkzN0RXcUh6RnA4RXVEUTVIbllTUGJ5bVNfU2VlTHVQRjBIRDZUOVFVdGZhSFBPN1BPQnI2cm52LUVfQkE?oc=5",
+   "quelle": "Yahoo Finance UK",
+   "zeit": "2026-12-29T12:33:49Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM Dec 2026 272.500 call (IBM261231C00272500) stock price, news, quote and history",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-29T23:36:53Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 11,
+    "mittel": 0.33,
+    "streuung": 2.13,
+    "treffer": null,
+    "mittel_3d": 0.54,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.9,
+    1.2
+   ],
+   "reaktion": {
+    "vergleich": "QBTS,RGTI",
+    "start": 29.55,
+    "markt_start": 9.459919397119618,
+    "15m": 13.11,
+    "15m_b": 6.22,
+    "1h": 13.11,
+    "1h_b": 6.22,
+    "seit": 8.46
+   }
+  },
+  {
    "key": "3082705c0013e6:NVDA",
    "ticker": "NVDA",
    "titel": "Jensen Huang’s Family Still Holds $115 Billion of Nvidia After a $126 Million Gift",
@@ -33919,6 +34686,53 @@
     "1h": 7.84,
     "1h_b": -1.63,
     "seit": 3.07
+   }
+  },
+  {
+   "key": "df962082369988:IONQ",
+   "ticker": "IONQ",
+   "titel": "IBM Dec 2026 155.000 put (IBM261231P00155000) stock price, news, quote and history",
+   "titel_original": "IBM Dec 2026 155.000 put (IBM261231P00155000) stock price, news, quote and history",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBNRkVFZHdXLUpxalR4d0dpSDZGOTRIVEZudGNncDJpSnhQcEI1cW1EQ1VseDZ6N0puTHhCXzFkalBhRldkMFpGSVpaUVhKOF9QMy1fMHNKNDhFMVR6LXk5WERnaHU?oc=5",
+   "quelle": "Yahoo Finance UK",
+   "zeit": "2026-12-29T12:27:51Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM Dec 2026 155.000 put (IBM261231P00155000) stock price, news, quote and history",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-29T23:36:53Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 11,
+    "mittel": 0.33,
+    "streuung": 2.13,
+    "treffer": null,
+    "mittel_3d": 0.54,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.9,
+    1.2
+   ],
+   "reaktion": {
+    "vergleich": "QBTS,RGTI",
+    "start": 29.55,
+    "markt_start": 9.459919397119618,
+    "15m": 13.11,
+    "15m_b": 6.22,
+    "1h": 13.11,
+    "1h_b": 6.22,
+    "seit": 8.46
    }
   },
   {
@@ -44673,6 +45487,241 @@
     "15m_b": -1.39,
     "1h": 8.41,
     "1h_b": -1.39
+   }
+  },
+  {
+   "key": "4c2cb139bf33b4:IONQ",
+   "ticker": "IONQ",
+   "titel": "IBM Jan 2027 200.000 call (IBM270115C00200000) Seasonal Returns Chart - Yahoo Finance",
+   "titel_original": "IBM Jan 2027 200.000 call (IBM270115C00200000) Seasonal Returns Chart - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5rREIwQjN2di1hVVB0bnVCZXF2RkNXTXdmRkdaRWdJVWtWblB4RmZWU21SbGk2czRleVZLanEwaFVMeEJCSFpkclBZdEMwWHFwUFRfekwwbWg2TVhlQlA4VWpBTGI0em9SclAxZl80RnRQRlpM?oc=5",
+   "quelle": "Yahoo! Finance Canada",
+   "zeit": "2026-12-29T09:14:37Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM Jan 2027 200.000 call (IBM270115C00200000) Seasonal Returns Chart - Yahoo Finance",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-29T23:36:53Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 11,
+    "mittel": 0.33,
+    "streuung": 2.13,
+    "treffer": null,
+    "mittel_3d": 0.54,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.9,
+    1.2
+   ],
+   "reaktion": {
+    "vergleich": "QBTS,RGTI",
+    "start": 29.55,
+    "markt_start": 9.459919397119618,
+    "15m": 13.11,
+    "15m_b": 6.22,
+    "1h": 13.11,
+    "1h_b": 6.22,
+    "seit": 8.46
+   }
+  },
+  {
+   "key": "4c2cb139bf33b4:QBTS",
+   "ticker": "QBTS",
+   "titel": "IBM Jan 2027 200.000 call (IBM270115C00200000) Seasonal Returns Chart - Yahoo Finance",
+   "titel_original": "IBM Jan 2027 200.000 call (IBM270115C00200000) Seasonal Returns Chart - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5rREIwQjN2di1hVVB0bnVCZXF2RkNXTXdmRkdaRWdJVWtWblB4RmZWU21SbGk2czRleVZLanEwaFVMeEJCSFpkclBZdEMwWHFwUFRfekwwbWg2TVhlQlA4VWpBTGI0em9SclAxZl80RnRQRlpM?oc=5",
+   "quelle": "Yahoo! Finance Canada",
+   "zeit": "2026-12-29T09:14:37Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM Jan 2027 200.000 call (IBM270115C00200000) Seasonal Returns Chart - Yahoo Finance",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-29T23:36:53Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 12,
+    "mittel": 0.75,
+    "streuung": 2.95,
+    "treffer": null,
+    "mittel_3d": 1.54,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.2,
+    1.8
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,RGTI",
+    "start": 8.735,
+    "markt_start": 17.399418093717962,
+    "15m": 5.94,
+    "15m_b": -4.51,
+    "1h": 5.94,
+    "1h_b": -4.51,
+    "seit": 2.92
+   }
+  },
+  {
+   "key": "4c2cb139bf33b4:RGTI",
+   "ticker": "RGTI",
+   "titel": "IBM Jan 2027 200.000 call (IBM270115C00200000) Seasonal Returns Chart - Yahoo Finance",
+   "titel_original": "IBM Jan 2027 200.000 call (IBM270115C00200000) Seasonal Returns Chart - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5rREIwQjN2di1hVVB0bnVCZXF2RkNXTXdmRkdaRWdJVWtWblB4RmZWU21SbGk2czRleVZLanEwaFVMeEJCSFpkclBZdEMwWHFwUFRfekwwbWg2TVhlQlA4VWpBTGI0em9SclAxZl80RnRQRlpM?oc=5",
+   "quelle": "Yahoo! Finance Canada",
+   "zeit": "2026-12-29T09:14:37Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM Jan 2027 200.000 call (IBM270115C00200000) Seasonal Returns Chart - Yahoo Finance",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-29T23:36:53Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 11,
+    "mittel": -0.72,
+    "streuung": 1.06,
+    "treffer": null,
+    "mittel_3d": -2.19,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.8,
+    0.3
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,QBTS",
+    "start": 10.245,
+    "markt_start": 16.066090065725387,
+    "15m": 7.84,
+    "15m_b": -1.63,
+    "1h": 7.84,
+    "1h_b": -1.63,
+    "seit": 3.07
+   }
+  },
+  {
+   "key": "8f8e7cb2fe6509:QBTS",
+   "ticker": "QBTS",
+   "titel": "IBM Jul 2027 290.000 put (IBM270716P00290000) stock price, news, quote and history",
+   "titel_original": "IBM Jul 2027 290.000 put (IBM270716P00290000) stock price, news, quote and history",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1Veks4eWc2LUtxMkQ0dy1uWGJlQ2swTS1UVHd3LTNFTnRkSUJEdE1JNmQ4Mmh4WmNpM2hSZWoyUy14ekJEaVM4X2VsRDFGN202S3BSbmxyenZ5RWVtbnJNRnROSEs?oc=5",
+   "quelle": "Yahoo Finance UK",
+   "zeit": "2026-12-29T09:14:31Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM Jul 2027 290.000 put (IBM270716P00290000) stock price, news, quote and history",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-29T23:36:53Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 12,
+    "mittel": 0.75,
+    "streuung": 2.95,
+    "treffer": null,
+    "mittel_3d": 1.54,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.2,
+    1.8
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,RGTI",
+    "start": 8.735,
+    "markt_start": 17.399418093717962,
+    "15m": 5.94,
+    "15m_b": -4.51,
+    "1h": 5.94,
+    "1h_b": -4.51,
+    "seit": 2.92
+   }
+  },
+  {
+   "key": "8f8e7cb2fe6509:RGTI",
+   "ticker": "RGTI",
+   "titel": "IBM Jul 2027 290.000 put (IBM270716P00290000) stock price, news, quote and history",
+   "titel_original": "IBM Jul 2027 290.000 put (IBM270716P00290000) stock price, news, quote and history",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1Veks4eWc2LUtxMkQ0dy1uWGJlQ2swTS1UVHd3LTNFTnRkSUJEdE1JNmQ4Mmh4WmNpM2hSZWoyUy14ekJEaVM4X2VsRDFGN202S3BSbmxyenZ5RWVtbnJNRnROSEs?oc=5",
+   "quelle": "Yahoo Finance UK",
+   "zeit": "2026-12-29T09:14:31Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM Jul 2027 290.000 put (IBM270716P00290000) stock price, news, quote and history",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-29T23:36:53Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 11,
+    "mittel": -0.72,
+    "streuung": 1.06,
+    "treffer": null,
+    "mittel_3d": -2.19,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.8,
+    0.3
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,QBTS",
+    "start": 10.245,
+    "markt_start": 16.066090065725387,
+    "15m": 7.84,
+    "15m_b": -1.63,
+    "1h": 7.84,
+    "1h_b": -1.63,
+    "seit": 3.07
    }
   },
   {
