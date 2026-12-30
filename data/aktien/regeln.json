@@ -1,69 +1,75 @@
 {
- "7": {
-  "regel": "Analysten: upgrade",
-  "richtung": 1,
-  "n": 45,
-  "treffer": 0.53
- },
  "20": {
   "regel": "Kurs: steigt",
   "richtung": 1,
-  "n": 71,
+  "n": 75,
   "treffer": 0.55
+ },
+ "19": {
+  "regel": "Kurs: stürzt",
+  "richtung": -1,
+  "n": 44,
+  "treffer": 0.45
+ },
+ "8": {
+  "regel": "Analysten: downgrade",
+  "richtung": -1,
+  "n": 19,
+  "treffer": 0.63
+ },
+ "15": {
+  "regel": "Kapital: aktienrückkauf",
+  "richtung": 1,
+  "n": 17,
+  "treffer": 0.65
+ },
+ "18": {
+  "regel": "Produkt: launch",
+  "richtung": 1,
+  "n": 54,
+  "treffer": 0.54
+ },
+ "11": {
+  "regel": "Politik: export ban",
+  "richtung": -1,
+  "n": 18,
+  "treffer": 0.44
+ },
+ "13": {
+  "regel": "Lieferkette: streik",
+  "richtung": -1,
+  "n": 24,
+  "treffer": 0.58
+ },
+ "17": {
+  "regel": "Management: rücktritt",
+  "richtung": -1,
+  "n": 16,
+  "treffer": 0.56
+ },
+ "6": {
+  "regel": "Übernahme: übernahme",
+  "richtung": 1,
+  "n": 28,
+  "treffer": 0.5
+ },
+ "9": {
+  "regel": "Recht: klage",
+  "richtung": -1,
+  "n": 49,
+  "treffer": 0.49
+ },
+ "7": {
+  "regel": "Analysten: upgrade",
+  "richtung": 1,
+  "n": 49,
+  "treffer": 0.51
  },
  "12": {
   "regel": "Politik: zoll",
   "richtung": -1,
   "n": 8,
   "treffer": 0.38
- },
- "8": {
-  "regel": "Analysten: downgrade",
-  "richtung": -1,
-  "n": 18,
-  "treffer": 0.56
- },
- "15": {
-  "regel": "Kapital: aktienrückkauf",
-  "richtung": 1,
-  "n": 15,
-  "treffer": 0.73
- },
- "13": {
-  "regel": "Lieferkette: streik",
-  "richtung": -1,
-  "n": 21,
-  "treffer": 0.57
- },
- "9": {
-  "regel": "Recht: klage",
-  "richtung": -1,
-  "n": 45,
-  "treffer": 0.47
- },
- "18": {
-  "regel": "Produkt: launch",
-  "richtung": 1,
-  "n": 50,
-  "treffer": 0.54
- },
- "19": {
-  "regel": "Kurs: stürzt",
-  "richtung": -1,
-  "n": 41,
-  "treffer": 0.44
- },
- "11": {
-  "regel": "Politik: export ban",
-  "richtung": -1,
-  "n": 17,
-  "treffer": 0.41
- },
- "6": {
-  "regel": "Übernahme: übernahme",
-  "richtung": 1,
-  "n": 25,
-  "treffer": 0.52
  },
  "3": {
   "regel": "Zahlen: verfehlt",
@@ -76,12 +82,6 @@
   "richtung": -1,
   "n": 2,
   "treffer": 1.0
- },
- "17": {
-  "regel": "Management: rücktritt",
-  "richtung": -1,
-  "n": 11,
-  "treffer": 0.45
  },
  "2": {
   "regel": "Zahlen: übertrifft",
