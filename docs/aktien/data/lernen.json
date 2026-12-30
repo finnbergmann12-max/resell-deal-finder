@@ -1,7 +1,7 @@
 {
- "stand": "2026-12-30T16:55:49Z",
- "faelle": 973,
- "offen": 47,
+ "stand": "2026-12-30T17:10:49Z",
+ "faelle": 974,
+ "offen": 46,
  "kurve": [
   {
    "woche": "2026-W50",
@@ -26,9 +26,9 @@
   },
   {
    "woche": "2026-W53",
-   "faelle": 99,
+   "faelle": 100,
    "treffer": 0.45,
-   "fehler": 1.99,
+   "fehler": 1.98,
    "fehler_ki": null
   }
  ],
@@ -90,7 +90,7 @@
    "mittel": -0.59,
    "streuung": 2.98,
    "treffer": null,
-   "mittel_3d": 0.18,
+   "mittel_3d": 0.19,
    "verlaesslich": "unklar"
   },
   {
@@ -244,6 +244,16 @@
    "verlaesslich": "unklar"
   },
   {
+   "kategorie": "Kurs",
+   "richtung": 0,
+   "n": 19,
+   "mittel": -0.2,
+   "streuung": 1.52,
+   "treffer": null,
+   "mittel_3d": -0.46,
+   "verlaesslich": "unklar"
+  },
+  {
    "kategorie": "Konkurrenz",
    "richtung": -1,
    "n": 18,
@@ -271,16 +281,6 @@
    "streuung": 2.83,
    "treffer": 0.5,
    "mittel_3d": -0.95,
-   "verlaesslich": "unklar"
-  },
-  {
-   "kategorie": "Kurs",
-   "richtung": 0,
-   "n": 18,
-   "mittel": -0.16,
-   "streuung": 1.55,
-   "treffer": null,
-   "mittel_3d": -0.46,
    "verlaesslich": "unklar"
   },
   {
@@ -524,8 +524,8 @@
    "verlaesslich": "gut"
   },
   "NVDA": {
-   "n": 253,
-   "mittel": 1.49,
+   "n": 254,
+   "mittel": 1.48,
    "streuung": 1.71,
    "treffer": 0.48,
    "mittel_3d": 2.94,
