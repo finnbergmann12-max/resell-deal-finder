@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-30T14:55:24Z",
+ "stand": "2026-12-30T15:10:20Z",
  "faelle": 969,
  "offen": 47,
  "kurve": [
@@ -28,7 +28,7 @@
    "woche": "2026-W53",
    "faelle": 95,
    "treffer": 0.51,
-   "fehler": 2.08,
+   "fehler": 2.04,
    "fehler_ki": null
   }
  ],
@@ -37,7 +37,7 @@
    "kategorie": "Allgemein",
    "richtung": 0,
    "n": 85,
-   "mittel": 0.31,
+   "mittel": 0.3,
    "streuung": 2.89,
    "treffer": null,
    "mittel_3d": 0.72,
@@ -107,8 +107,8 @@
    "kategorie": "Lieferkette",
    "richtung": -1,
    "n": 31,
-   "mittel": 0.1,
-   "streuung": 2.75,
+   "mittel": 0.01,
+   "streuung": 2.51,
    "treffer": 0.45,
    "mittel_3d": -0.47,
    "verlaesslich": "unklar"
@@ -287,8 +287,8 @@
    "kategorie": "Politik",
    "richtung": 0,
    "n": 16,
-   "mittel": -0.44,
-   "streuung": 2.92,
+   "mittel": -0.51,
+   "streuung": 2.96,
    "treffer": null,
    "mittel_3d": 0.82,
    "verlaesslich": "unklar"
@@ -477,8 +477,8 @@
  "aktien": {
   "MP": {
    "n": 51,
-   "mittel": 1.77,
-   "streuung": 4.09,
+   "mittel": 1.74,
+   "streuung": 4.11,
    "treffer": 0.55,
    "mittel_3d": 5.18,
    "verlaesslich": "unklar"
@@ -501,15 +501,15 @@
   },
   "IONQ": {
    "n": 108,
-   "mittel": 0.45,
-   "streuung": 3.04,
+   "mittel": 0.42,
+   "streuung": 2.97,
    "treffer": 0.5,
    "mittel_3d": -0.29,
    "verlaesslich": "unklar"
   },
   "QBTS": {
    "n": 109,
-   "mittel": 0.44,
+   "mittel": 0.45,
    "streuung": 2.91,
    "treffer": 0.64,
    "mittel_3d": 0.69,
@@ -572,8 +572,8 @@
   {
    "regel": "Lieferkette: streik",
    "richtung": -1,
-   "n": 24,
-   "treffer": 0.58
+   "n": 25,
+   "treffer": 0.56
   },
   {
    "regel": "Analysten: downgrade",

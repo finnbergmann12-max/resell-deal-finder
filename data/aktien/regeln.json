@@ -1,15 +1,27 @@
 {
- "20": {
-  "regel": "Kurs: steigt",
-  "richtung": 1,
-  "n": 75,
-  "treffer": 0.55
+ "11": {
+  "regel": "Politik: export ban",
+  "richtung": -1,
+  "n": 18,
+  "treffer": 0.44
+ },
+ "13": {
+  "regel": "Lieferkette: streik",
+  "richtung": -1,
+  "n": 25,
+  "treffer": 0.56
  },
  "18": {
   "regel": "Produkt: launch",
   "richtung": 1,
   "n": 54,
   "treffer": 0.54
+ },
+ "20": {
+  "regel": "Kurs: steigt",
+  "richtung": 1,
+  "n": 75,
+  "treffer": 0.55
  },
  "19": {
   "regel": "Kurs: stürzt",
@@ -28,18 +40,6 @@
   "richtung": 1,
   "n": 17,
   "treffer": 0.65
- },
- "11": {
-  "regel": "Politik: export ban",
-  "richtung": -1,
-  "n": 18,
-  "treffer": 0.44
- },
- "13": {
-  "regel": "Lieferkette: streik",
-  "richtung": -1,
-  "n": 24,
-  "treffer": 0.58
  },
  "17": {
   "regel": "Management: rücktritt",
