@@ -1,7 +1,7 @@
 {
- "stand": "2026-12-30T15:25:27Z",
- "faelle": 970,
- "offen": 46,
+ "stand": "2026-12-30T15:40:35Z",
+ "faelle": 972,
+ "offen": 45,
  "kurve": [
   {
    "woche": "2026-W50",
@@ -26,9 +26,9 @@
   },
   {
    "woche": "2026-W53",
-   "faelle": 96,
-   "treffer": 0.5,
-   "fehler": 2.05,
+   "faelle": 98,
+   "treffer": 0.47,
+   "fehler": 2.0,
    "fehler_ki": null
   }
  ],
@@ -38,7 +38,7 @@
    "richtung": 0,
    "n": 85,
    "mittel": 0.3,
-   "streuung": 2.89,
+   "streuung": 2.88,
    "treffer": null,
    "mittel_3d": 0.72,
    "verlaesslich": "unklar"
@@ -66,10 +66,10 @@
   {
    "kategorie": "Kurs",
    "richtung": 1,
-   "n": 54,
-   "mittel": 0.17,
-   "streuung": 2.57,
-   "treffer": 0.52,
+   "n": 56,
+   "mittel": 0.13,
+   "streuung": 2.52,
+   "treffer": 0.5,
    "mittel_3d": 0.23,
    "verlaesslich": "unklar"
   },
@@ -77,7 +77,7 @@
    "kategorie": "Zahlen",
    "richtung": 0,
    "n": 48,
-   "mittel": -0.01,
+   "mittel": -0.02,
    "streuung": 2.15,
    "treffer": null,
    "mittel_3d": 0.14,
@@ -107,7 +107,7 @@
    "kategorie": "Lieferkette",
    "richtung": -1,
    "n": 31,
-   "mittel": 0.01,
+   "mittel": 0.02,
    "streuung": 2.51,
    "treffer": 0.45,
    "mittel_3d": -0.47,
@@ -167,9 +167,9 @@
    "kategorie": "Kapital",
    "richtung": 1,
    "n": 25,
-   "mittel": -0.17,
+   "mittel": -0.18,
    "streuung": 2.76,
-   "treffer": 0.6,
+   "treffer": 0.56,
    "mittel_3d": -0.13,
    "verlaesslich": "unklar"
   },
@@ -493,9 +493,9 @@
   },
   "AAPL": {
    "n": 167,
-   "mittel": -0.66,
+   "mittel": -0.67,
    "streuung": 3.03,
-   "treffer": 0.52,
+   "treffer": 0.51,
    "mittel_3d": 0.03,
    "verlaesslich": "unklar"
   },
@@ -508,20 +508,20 @@
    "verlaesslich": "unklar"
   },
   "QBTS": {
-   "n": 109,
-   "mittel": 0.45,
-   "streuung": 2.91,
-   "treffer": 0.64,
+   "n": 110,
+   "mittel": 0.44,
+   "streuung": 2.9,
+   "treffer": 0.63,
    "mittel_3d": 0.69,
    "verlaesslich": "mittel"
   },
   "NBIS": {
-   "n": 188,
-   "mittel": -1.62,
-   "streuung": 2.54,
-   "treffer": 0.43,
+   "n": 189,
+   "mittel": -1.61,
+   "streuung": 2.53,
+   "treffer": 0.42,
    "mittel_3d": -4.52,
-   "verlaesslich": "unklar"
+   "verlaesslich": "gut"
   },
   "NVDA": {
    "n": 252,
@@ -536,8 +536,8 @@
   {
    "regel": "Kurs: steigt",
    "richtung": 1,
-   "n": 76,
-   "treffer": 0.54
+   "n": 78,
+   "treffer": 0.53
   },
   {
    "regel": "Produkt: launch",
@@ -591,7 +591,7 @@
    "regel": "Kapital: aktienrückkauf",
    "richtung": 1,
    "n": 17,
-   "treffer": 0.65
+   "treffer": 0.59
   },
   {
    "regel": "Management: rücktritt",
