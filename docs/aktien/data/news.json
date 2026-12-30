@@ -1,6 +1,47 @@
 {
- "stand": "2026-12-30T03:53:03Z",
+ "stand": "2026-12-30T04:08:10Z",
  "meldungen": [
+  {
+   "key": "5c820c9f365187:AAPL",
+   "ticker": "AAPL",
+   "titel": "Dow, S&P 500, Nasdaq Futures Recover Overnight Ahead Of Fed December Minutes — PANW, RBLX, AAPL, FTNT In Focus",
+   "titel_original": "Dow, S&P 500, Nasdaq Futures Recover Overnight Ahead Of Fed December Minutes — PANW, RBLX, AAPL, FTNT In Focus",
+   "link": "https://stocktwits.com/news-articles/markets/equity/dow-sp500-nasdaq-futures-today-cuba-iran-santa-rally-fed-minutes-year-enddow-sp500-nasdaq-futures-today-cuba-iran-santa-rally-fed-minutes-year-end/cNdyNLuRaf8?.tsrc=rss",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-30T03:47:23Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Dow, S&P 500, Nasdaq Futures Recover Overnight Ahead Of Fed December Minutes — PANW, RBLX, AAPL, FTNT In Focus",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-30T04:08:06Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 11,
+    "mittel": 1.2,
+    "streuung": 1.14,
+    "treffer": null,
+    "mittel_3d": 2.1,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.1,
+    1.0
+   ],
+   "reaktion": {
+    "vergleich": "XLK",
+    "start": 343.4,
+    "markt_start": 166.3,
+    "seit": 0.0
+   }
+  },
   {
    "key": "7910b64fd4b95c:NVDA",
    "ticker": "NVDA",
@@ -217,6 +258,50 @@
    }
   },
   {
+   "key": "c8e83e87b7c00c:NVDA",
+   "ticker": "NVDA",
+   "titel": "Samsung, SK Hynix favor NAND upgrades over expansion in 2027",
+   "titel_original": "Samsung, SK Hynix favor NAND upgrades over expansion in 2027",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQS2t0MU9jWHJjUWM4NERKUk5wMmtkQmZKS1VJTVNkVjVsRzRpU3Qybk43Z29SbUhDcnh5ZGtaX0RoMUlzMDFld05GV1gtU1p0anVnTVFlNGRRRkR3MGQwTEF2S1pvRzNnYWxNM2wtSVB1TW9jWmNZZkpXY0l1bzgtdHpiaFZKSGZPOXdLQVhYTzM?oc=5",
+   "quelle": "digitimes",
+   "zeit": "2026-12-30T03:26:09Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "samsung",
+    "sk-hynix"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Samsung, SK Hynix favor NAND upgrades over expansion in 2027",
+   "wirkung": "Analysten-Einstufungen bewegen den Kurs oft kurzfristig.",
+   "sicherheit": 0.3,
+   "methode": "regel",
+   "gefunden": "2026-12-30T04:08:06Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 9,
+    "mittel": 1.46,
+    "streuung": 1.61,
+    "treffer": 0.89,
+    "mittel_3d": 3.42,
+    "ebene": "aktie",
+    "kategorie": "Analysten"
+   },
+   "erwartung": [
+    -0.4,
+    1.3
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 140.11,
+    "markt_start": 444.03,
+    "seit": 0.0
+   }
+  },
+  {
    "key": "c6de80e95b9df3:NVDA",
    "ticker": "NVDA",
    "titel": "Microsoft CEO Satya Nadella Questions AI’s Growing Influence, Stresses Need for Human Control: Here's Why",
@@ -281,6 +366,178 @@
    "sicherheit": 0.15,
    "methode": "regel",
    "gefunden": "2026-12-30T03:37:52Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 11,
+    "mittel": -2.44,
+    "streuung": 1.41,
+    "treffer": null,
+    "mittel_3d": -4.35,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.6,
+    -0.2
+   ],
+   "reaktion": {
+    "vergleich": "CRWV,SMH",
+    "start": 91.11,
+    "markt_start": 158.3348786591255,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "160c1e2409fee7:NVDA",
+   "ticker": "NVDA",
+   "titel": "Microsoft AI CEO predicts what AI will look like in 2027 | 'World leaders will agree to a pause' | Inshorts",
+   "titel_original": "Microsoft AI CEO predicts what AI will look like in 2027 | 'World leaders will agree to a pause' | Inshorts",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQS2theHFDZndlOGg3QlRSUmNPSVQ3ODhjR1l3VndJSmZzaE9fN1VfTFNjaHZRNmNtZ1VvOFVzZ1VqSVZQeWdMazJibnBMNDN0ZHh5bGh4aGdieUVSNkYyWnAtczBnSTVCYk9sSGgxQklGRi1ndUR5NXo4SFAzUTloRFE3OUpkbzJfU1RqSVJpdzJ4UlFsZmxoTUs4aHhJUzJfTFdhSG9B0gGmAUFVX3lxTFBLa2F4cUNmd2U4aDdCVFJSY09JVDc4OGNHWXdWd0lKZnNoT183VV9MU2NodlE2Y21nVW84VXNnVWpJVlB5Z0xrMmJucEw0M3RkeHlsaHhoZ2J5RVI2RjJacC1zMGdJNUJiT2xIaDFCSUZGLWd1RHk1ejhIUDNROWhEUTc5SmRvMl9TVGpJUml3MnhSUWxmbGhNSzhoeElTMl9MV2FIb0E?oc=5",
+   "quelle": "Inshorts",
+   "zeit": "2026-12-30T03:18:38Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Microsoft AI CEO predicts what AI will look like in 2027 | 'World leaders will agree to a pause' | Inshorts",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-30T04:08:06Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 11,
+    "mittel": 0.71,
+    "streuung": 1.37,
+    "treffer": null,
+    "mittel_3d": 1.39,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.4,
+    0.9
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 140.11,
+    "markt_start": 444.03,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "160c1e2409fee7:NBIS",
+   "ticker": "NBIS",
+   "titel": "Microsoft AI CEO predicts what AI will look like in 2027 | 'World leaders will agree to a pause' | Inshorts",
+   "titel_original": "Microsoft AI CEO predicts what AI will look like in 2027 | 'World leaders will agree to a pause' | Inshorts",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQS2theHFDZndlOGg3QlRSUmNPSVQ3ODhjR1l3VndJSmZzaE9fN1VfTFNjaHZRNmNtZ1VvOFVzZ1VqSVZQeWdMazJibnBMNDN0ZHh5bGh4aGdieUVSNkYyWnAtczBnSTVCYk9sSGgxQklGRi1ndUR5NXo4SFAzUTloRFE3OUpkbzJfU1RqSVJpdzJ4UlFsZmxoTUs4aHhJUzJfTFdhSG9B0gGmAUFVX3lxTFBLa2F4cUNmd2U4aDdCVFJSY09JVDc4OGNHWXdWd0lKZnNoT183VV9MU2NodlE2Y21nVW84VXNnVWpJVlB5Z0xrMmJucEw0M3RkeHlsaHhoZ2J5RVI2RjJacC1zMGdJNUJiT2xIaDFCSUZGLWd1RHk1ejhIUDNROWhEUTc5SmRvMl9TVGpJUml3MnhSUWxmbGhNSzhoeElTMl9MV2FIb0E?oc=5",
+   "quelle": "Inshorts",
+   "zeit": "2026-12-30T03:18:38Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Microsoft AI CEO predicts what AI will look like in 2027 | 'World leaders will agree to a pause' | Inshorts",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-30T04:08:06Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 11,
+    "mittel": -2.44,
+    "streuung": 1.41,
+    "treffer": null,
+    "mittel_3d": -4.35,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.6,
+    -0.2
+   ],
+   "reaktion": {
+    "vergleich": "CRWV,SMH",
+    "start": 91.11,
+    "markt_start": 158.3348786591255,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "a682eb62ecbd9a:NVDA",
+   "ticker": "NVDA",
+   "titel": "Microsoft AI CEO Mustafa Suleyman predicts AI could surpass human intelligence by 2027",
+   "titel_original": "Microsoft AI CEO Mustafa Suleyman predicts AI could surpass human intelligence by 2027",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPc3ZzaTYwLS1kVnpxVzBUazBtX3BUTWtoM2FTMGRtT1JRM0Z4UkJqMk9iV0ZvdVo4SElxRGIwTXpQbk9oYXdFamNpUzRDd2VyQXFXcEdGc1k1SlFqTm8xdkRiZk5xaFF4LUxEaDF4ZFp3TVE0TlU4b2N3M1lrVDhXd0thS1VON3VHVzhFM21TNGxGSWR1ZGVNb2hlMGVzWU0zSk11aDMyQk0wYjFtakVuODJaMDkzRTdsWXlQb3hVYmFRMUROUTVNcUZQY3ZhNkNnQ0xzS3FBTndUUEJ2OElDcjh2UFlVaUVs0gHvAUFVX3lxTFBTdWRzbTZuWHlSZnladFJoZy1fTVdGV3Q4ek5QdVZDV2JDdDJaay1tLXZsNFZTWDVfNkhzT2xKUTJlSnNtWmcyQ3NRLUVGQnpLVHdXX3k0TkEtYmxWYUVzTVFaaFpLWEd5d1NEMFIwVGNqWUhDb3YxeVd6TFFjZmttdzVzUk5sSW14bGpJLUE4MmNXd0FRUWxKeTNCazJOQWV6Mm1sT1pTdmQtUWFZbEhlbXI0OXc0UzJCejl1ZkRlLWhIUHhJMnZwUHJmb3lIc2dMODVGRm5pNV9LRE9qQl9IelYtOVZfZzZsZWhzMndv?oc=5",
+   "quelle": "BusinessLine",
+   "zeit": "2026-12-30T03:13:15Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Microsoft AI CEO Mustafa Suleyman predicts AI could surpass human intelligence by 2027",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-30T04:08:06Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 11,
+    "mittel": 0.71,
+    "streuung": 1.37,
+    "treffer": null,
+    "mittel_3d": 1.39,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.4,
+    0.9
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 140.11,
+    "markt_start": 444.03,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "a682eb62ecbd9a:NBIS",
+   "ticker": "NBIS",
+   "titel": "Microsoft AI CEO Mustafa Suleyman predicts AI could surpass human intelligence by 2027",
+   "titel_original": "Microsoft AI CEO Mustafa Suleyman predicts AI could surpass human intelligence by 2027",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPc3ZzaTYwLS1kVnpxVzBUazBtX3BUTWtoM2FTMGRtT1JRM0Z4UkJqMk9iV0ZvdVo4SElxRGIwTXpQbk9oYXdFamNpUzRDd2VyQXFXcEdGc1k1SlFqTm8xdkRiZk5xaFF4LUxEaDF4ZFp3TVE0TlU4b2N3M1lrVDhXd0thS1VON3VHVzhFM21TNGxGSWR1ZGVNb2hlMGVzWU0zSk11aDMyQk0wYjFtakVuODJaMDkzRTdsWXlQb3hVYmFRMUROUTVNcUZQY3ZhNkNnQ0xzS3FBTndUUEJ2OElDcjh2UFlVaUVs0gHvAUFVX3lxTFBTdWRzbTZuWHlSZnladFJoZy1fTVdGV3Q4ek5QdVZDV2JDdDJaay1tLXZsNFZTWDVfNkhzT2xKUTJlSnNtWmcyQ3NRLUVGQnpLVHdXX3k0TkEtYmxWYUVzTVFaaFpLWEd5d1NEMFIwVGNqWUhDb3YxeVd6TFFjZmttdzVzUk5sSW14bGpJLUE4MmNXd0FRUWxKeTNCazJOQWV6Mm1sT1pTdmQtUWFZbEhlbXI0OXc0UzJCejl1ZkRlLWhIUHhJMnZwUHJmb3lIc2dMODVGRm5pNV9LRE9qQl9IelYtOVZfZzZsZWhzMndv?oc=5",
+   "quelle": "BusinessLine",
+   "zeit": "2026-12-30T03:13:15Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Microsoft AI CEO Mustafa Suleyman predicts AI could surpass human intelligence by 2027",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-30T04:08:06Z",
    "verlaesslich": "unklar",
    "erfahrung": {
     "n": 11,
@@ -938,6 +1195,49 @@
     "vergleich": "CRWV,SMH",
     "start": 91.11,
     "markt_start": 158.3348786591255,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "d0821fcf33c704:NVDA",
+   "ticker": "NVDA",
+   "titel": "South Korea's Dongbu Construction Wins 321.3 Billion Won SK hynix Yongin Fab 2 Order; Semiconductor Facility Orders Top 1 Trillion Won",
+   "titel_original": "South Korea's Dongbu Construction Wins 321.3 Billion Won SK hynix Yongin Fab 2 Order; Semiconductor Facility Orders Top 1 Trillion Won",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5jZUpPSE5VdGxPMlVSanRwZExhaU9iSlVBSjh3TmlET09lUG9od2xDUmJBVTNIVWJfT0t5ang2WHVzVHRkdTBYWFE5cDdfeno0eHRtblA2VzI3ek8wLXB6UFlQbTV1YjhTU2F4bE9WSXZjRnljd3c?oc=5",
+   "quelle": "BigGo Finance",
+   "zeit": "2026-12-30T02:35:00Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "sk-hynix"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "South Korea's Dongbu Construction Wins 321.3 Billion Won SK hynix Yongin Fab 2 Order; Semiconductor Facility Orders Top 1 Trillion Won",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-30T04:08:06Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 11,
+    "mittel": 0.71,
+    "streuung": 1.37,
+    "treffer": null,
+    "mittel_3d": 1.39,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.4,
+    0.9
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 140.11,
+    "markt_start": 444.03,
     "seit": 0.0
    }
   },
@@ -2317,6 +2617,135 @@
     "vergleich": "CRWV,SMH",
     "start": 91.11,
     "markt_start": 158.3348786591255,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "37ac9b1d853f1d:IONQ",
+   "ticker": "IONQ",
+   "titel": "Windows 3.1 Source Code Surfaces Online via Preserved IBM Archive Disc",
+   "titel_original": "Windows 3.1 Source Code Surfaces Online via Preserved IBM Archive Disc",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBXcDBOOGwySE1wSWhnbjNfcTlHQ21sVGxpZEoyZ2d1cV90NnppeEpBRTktaVlmU2NUTnZCVlJCRDJnaFZyU202S3RiVmgxY1pZemVEOEN3ZzlVNDVmc1pQZ3pn?oc=5",
+   "quelle": "재경일보",
+   "zeit": "2026-12-30T01:34:51Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Windows 3.1 Source Code Surfaces Online via Preserved IBM Archive Disc",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-30T04:08:06Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 11,
+    "mittel": 0.33,
+    "streuung": 2.13,
+    "treffer": null,
+    "mittel_3d": 0.54,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.9,
+    1.2
+   ],
+   "reaktion": {
+    "vergleich": "QBTS,RGTI",
+    "start": 32.05,
+    "markt_start": 9.743428554672118,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "37ac9b1d853f1d:QBTS",
+   "ticker": "QBTS",
+   "titel": "Windows 3.1 Source Code Surfaces Online via Preserved IBM Archive Disc",
+   "titel_original": "Windows 3.1 Source Code Surfaces Online via Preserved IBM Archive Disc",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBXcDBOOGwySE1wSWhnbjNfcTlHQ21sVGxpZEoyZ2d1cV90NnppeEpBRTktaVlmU2NUTnZCVlJCRDJnaFZyU202S3RiVmgxY1pZemVEOEN3ZzlVNDVmc1pQZ3pn?oc=5",
+   "quelle": "재경일보",
+   "zeit": "2026-12-30T01:34:51Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Windows 3.1 Source Code Surfaces Online via Preserved IBM Archive Disc",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-30T04:08:06Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 12,
+    "mittel": 0.75,
+    "streuung": 2.94,
+    "treffer": null,
+    "mittel_3d": 1.54,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.2,
+    1.8
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,RGTI",
+    "start": 8.99,
+    "markt_start": 18.396956269992057,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "37ac9b1d853f1d:RGTI",
+   "ticker": "RGTI",
+   "titel": "Windows 3.1 Source Code Surfaces Online via Preserved IBM Archive Disc",
+   "titel_original": "Windows 3.1 Source Code Surfaces Online via Preserved IBM Archive Disc",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBXcDBOOGwySE1wSWhnbjNfcTlHQ21sVGxpZEoyZ2d1cV90NnppeEpBRTktaVlmU2NUTnZCVlJCRDJnaFZyU202S3RiVmgxY1pZemVEOEN3ZzlVNDVmc1pQZ3pn?oc=5",
+   "quelle": "재경일보",
+   "zeit": "2026-12-30T01:34:51Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Windows 3.1 Source Code Surfaces Online via Preserved IBM Archive Disc",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-30T04:08:06Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 11,
+    "mittel": -0.73,
+    "streuung": 1.06,
+    "treffer": null,
+    "mittel_3d": -2.19,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.8,
+    0.3
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,QBTS",
+    "start": 10.56,
+    "markt_start": 16.974377750008983,
     "seit": 0.0
    }
   },
@@ -4654,6 +5083,138 @@
    }
   },
   {
+   "key": "8fabe10849a29c:IONQ",
+   "ticker": "IONQ",
+   "titel": "IBM Receives California Funding for Quantum FAST Challenge Collaboration",
+   "titel_original": "IBM Receives California Funding for Quantum FAST Challenge Collaboration",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQd2E1VVZmQmthRUJNUlNfTWxWNUZBZmpVbDNOaFgxNmFudjl6akZKOXMwMVVna2hMaV9ZdlV1cWtIUVhCS1lWMXNia1h3bmRlbUVVSkNYcW9lM1EtNjBUdmJkMmhJSFhUV0h3SG1TOXJlbm9kWFZrZjlFR1kwNkQ0bVMtWUFZcUhtQmM5dF9VQmlhdU5nOHMzeHJ6Z2ZVNzFlaEtxZTF6aXFBQTZzS3lSSVNyalZwSElsM0M3Nlo2cmZGZ2FTVEhneG40eUxCZFNQ?oc=5",
+   "quelle": "TradingView",
+   "zeit": "2026-12-29T23:46:46Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm",
+    "quanten-thema"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM Receives California Funding for Quantum FAST Challenge Collaboration",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-30T04:08:06Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 11,
+    "mittel": 0.33,
+    "streuung": 2.13,
+    "treffer": null,
+    "mittel_3d": 0.54,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.9,
+    1.2
+   ],
+   "reaktion": {
+    "vergleich": "QBTS,RGTI",
+    "start": 32.05,
+    "markt_start": 9.743428554672118,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "8fabe10849a29c:QBTS",
+   "ticker": "QBTS",
+   "titel": "IBM Receives California Funding for Quantum FAST Challenge Collaboration",
+   "titel_original": "IBM Receives California Funding for Quantum FAST Challenge Collaboration",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQd2E1VVZmQmthRUJNUlNfTWxWNUZBZmpVbDNOaFgxNmFudjl6akZKOXMwMVVna2hMaV9ZdlV1cWtIUVhCS1lWMXNia1h3bmRlbUVVSkNYcW9lM1EtNjBUdmJkMmhJSFhUV0h3SG1TOXJlbm9kWFZrZjlFR1kwNkQ0bVMtWUFZcUhtQmM5dF9VQmlhdU5nOHMzeHJ6Z2ZVNzFlaEtxZTF6aXFBQTZzS3lSSVNyalZwSElsM0M3Nlo2cmZGZ2FTVEhneG40eUxCZFNQ?oc=5",
+   "quelle": "TradingView",
+   "zeit": "2026-12-29T23:46:46Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm",
+    "quanten-thema"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM Receives California Funding for Quantum FAST Challenge Collaboration",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-30T04:08:06Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 12,
+    "mittel": 0.75,
+    "streuung": 2.94,
+    "treffer": null,
+    "mittel_3d": 1.54,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.2,
+    1.8
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,RGTI",
+    "start": 8.99,
+    "markt_start": 18.396956269992057,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "8fabe10849a29c:RGTI",
+   "ticker": "RGTI",
+   "titel": "IBM Receives California Funding for Quantum FAST Challenge Collaboration",
+   "titel_original": "IBM Receives California Funding for Quantum FAST Challenge Collaboration",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQd2E1VVZmQmthRUJNUlNfTWxWNUZBZmpVbDNOaFgxNmFudjl6akZKOXMwMVVna2hMaV9ZdlV1cWtIUVhCS1lWMXNia1h3bmRlbUVVSkNYcW9lM1EtNjBUdmJkMmhJSFhUV0h3SG1TOXJlbm9kWFZrZjlFR1kwNkQ0bVMtWUFZcUhtQmM5dF9VQmlhdU5nOHMzeHJ6Z2ZVNzFlaEtxZTF6aXFBQTZzS3lSSVNyalZwSElsM0M3Nlo2cmZGZ2FTVEhneG40eUxCZFNQ?oc=5",
+   "quelle": "TradingView",
+   "zeit": "2026-12-29T23:46:46Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm",
+    "quanten-thema"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM Receives California Funding for Quantum FAST Challenge Collaboration",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-30T04:08:06Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 11,
+    "mittel": -0.73,
+    "streuung": 1.06,
+    "treffer": null,
+    "mittel_3d": -2.19,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.8,
+    0.3
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,QBTS",
+    "start": 10.56,
+    "markt_start": 16.974377750008983,
+    "seit": 0.0
+   }
+  },
+  {
    "key": "6528586949ce4e:IONQ",
    "ticker": "IONQ",
    "titel": "IBM to Collaborate with State of California to Advance Its Quantum Ecosystem",
@@ -5343,6 +5904,135 @@
     "vergleich": "XLK",
     "start": 343.4,
     "markt_start": 166.3,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "921d552416eb65:IONQ",
+   "ticker": "IONQ",
+   "titel": "IBM Sep 2027 205.000 put (IBM270917P00205000) stock price, news, quote and history",
+   "titel_original": "IBM Sep 2027 205.000 put (IBM270917P00205000) stock price, news, quote and history",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5TaVNkaFFOYWtQdzhtdGpxV2RUOTBVM01fRjl2YnotWUZ3RDRLTWk1TERoOHFjRDRIZTFfd0RDU2R4QldHMW1tZU5zcVQ5S3pWbzBiTHBDQzF0Uzl6UHhOLTJ2VjU?oc=5",
+   "quelle": "Yahoo Finance UK",
+   "zeit": "2026-12-29T23:22:39Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM Sep 2027 205.000 put (IBM270917P00205000) stock price, news, quote and history",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-30T04:08:06Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 11,
+    "mittel": 0.33,
+    "streuung": 2.13,
+    "treffer": null,
+    "mittel_3d": 0.54,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.9,
+    1.2
+   ],
+   "reaktion": {
+    "vergleich": "QBTS,RGTI",
+    "start": 32.05,
+    "markt_start": 9.743428554672118,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "921d552416eb65:QBTS",
+   "ticker": "QBTS",
+   "titel": "IBM Sep 2027 205.000 put (IBM270917P00205000) stock price, news, quote and history",
+   "titel_original": "IBM Sep 2027 205.000 put (IBM270917P00205000) stock price, news, quote and history",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5TaVNkaFFOYWtQdzhtdGpxV2RUOTBVM01fRjl2YnotWUZ3RDRLTWk1TERoOHFjRDRIZTFfd0RDU2R4QldHMW1tZU5zcVQ5S3pWbzBiTHBDQzF0Uzl6UHhOLTJ2VjU?oc=5",
+   "quelle": "Yahoo Finance UK",
+   "zeit": "2026-12-29T23:22:39Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM Sep 2027 205.000 put (IBM270917P00205000) stock price, news, quote and history",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-30T04:08:06Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 12,
+    "mittel": 0.75,
+    "streuung": 2.94,
+    "treffer": null,
+    "mittel_3d": 1.54,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.2,
+    1.8
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,RGTI",
+    "start": 8.99,
+    "markt_start": 18.396956269992057,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "921d552416eb65:RGTI",
+   "ticker": "RGTI",
+   "titel": "IBM Sep 2027 205.000 put (IBM270917P00205000) stock price, news, quote and history",
+   "titel_original": "IBM Sep 2027 205.000 put (IBM270917P00205000) stock price, news, quote and history",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5TaVNkaFFOYWtQdzhtdGpxV2RUOTBVM01fRjl2YnotWUZ3RDRLTWk1TERoOHFjRDRIZTFfd0RDU2R4QldHMW1tZU5zcVQ5S3pWbzBiTHBDQzF0Uzl6UHhOLTJ2VjU?oc=5",
+   "quelle": "Yahoo Finance UK",
+   "zeit": "2026-12-29T23:22:39Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM Sep 2027 205.000 put (IBM270917P00205000) stock price, news, quote and history",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-30T04:08:06Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 11,
+    "mittel": -0.73,
+    "streuung": 1.06,
+    "treffer": null,
+    "mittel_3d": -2.19,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.8,
+    0.3
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,QBTS",
+    "start": 10.56,
+    "markt_start": 16.974377750008983,
     "seit": 0.0
    }
   },
@@ -23077,6 +23767,53 @@
     "15m_b": 0.35,
     "1h": 0.09,
     "1h_b": 0.2
+   }
+  },
+  {
+   "key": "de8ce41a68ac95:NBIS",
+   "ticker": "NBIS",
+   "titel": "Volozh Files to Sell 38,000 Nebius Class A Shares Jan 5",
+   "titel_original": "Volozh Files to Sell 38,000 Nebius Class A Shares Jan 5",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNU3J5Y081SGlnMmQ3OE9laV8zaEx5NExTUS10SDRobFJ5VC1KNm5nUHV6OVljMC0zR01fZDlCTllOdXJ1VFpQV2YxeGRtZEZrUHpKX2gySExKejJPV2QxUm1XdE1FVVpNWFRJeExPcEExSURYYUpVLXE5NDZwclppZDB2dWQtTlhNanNBUlVDcUZZZHgtT0paZw?oc=5",
+   "quelle": "kalkine.com",
+   "zeit": "2026-12-29T16:26:11Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "volozh"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Volozh Files to Sell 38,000 Nebius Class A Shares Jan 5",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-30T04:08:06Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 11,
+    "mittel": -2.44,
+    "streuung": 1.41,
+    "treffer": null,
+    "mittel_3d": -4.35,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.6,
+    -0.2
+   ],
+   "reaktion": {
+    "vergleich": "CRWV,SMH",
+    "start": 92.0861,
+    "markt_start": 159.57410504214022,
+    "15m": 0.51,
+    "15m_b": 0.35,
+    "1h": -0.03,
+    "1h_b": 0.01,
+    "seit": -1.06
    }
   },
   {
@@ -44830,6 +45567,53 @@
     "1h": 7.84,
     "1h_b": -1.63,
     "seit": 3.07
+   }
+  },
+  {
+   "key": "ace7b8ad7b8299:NVDA",
+   "ticker": "NVDA",
+   "titel": "HF3Y2Q | Open End Turbo auf SK Hynix ADR von HSBC | DE000HF3Y2Q9",
+   "titel_original": "HF3Y2Q | Open End Turbo auf SK Hynix ADR von HSBC | DE000HF3Y2Q9",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9YOExvQngwT0NFTVdUbmRGanF1NlByclN4Q3l3d3ZqM3ZrVk1ScU9XN0VvelUwWlRhRW84NVFiSE5GY0FjY3lUZnl3clJXZXV1TkNqbmZIdktpcHBDLUQxTE11Ynk4MEhtVlFqb2N0WQ?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-29T12:26:56Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "sk-hynix"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "HF3Y2Q | Open End Turbo auf SK Hynix ADR von HSBC | DE000HF3Y2Q9",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-30T04:08:06Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 11,
+    "mittel": 0.71,
+    "streuung": 1.37,
+    "treffer": null,
+    "mittel_3d": 1.39,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.4,
+    0.9
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 141.87,
+    "markt_start": 451.87,
+    "15m": -0.07,
+    "15m_b": 0.66,
+    "1h": -0.07,
+    "1h_b": 0.66,
+    "seit": -1.24
    }
   },
   {
