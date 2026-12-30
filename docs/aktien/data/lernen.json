@@ -1,7 +1,7 @@
 {
- "stand": "2026-12-30T20:41:23Z",
- "faelle": 977,
- "offen": 45,
+ "stand": "2026-12-30T20:56:16Z",
+ "faelle": 978,
+ "offen": 44,
  "kurve": [
   {
    "woche": "2026-W50",
@@ -26,9 +26,9 @@
   },
   {
    "woche": "2026-W53",
-   "faelle": 103,
-   "treffer": 0.47,
-   "fehler": 2.03,
+   "faelle": 104,
+   "treffer": 0.48,
+   "fehler": 2.04,
    "fehler_ki": null
   }
  ],
@@ -40,7 +40,7 @@
    "mittel": 0.3,
    "streuung": 2.87,
    "treffer": null,
-   "mittel_3d": 0.71,
+   "mittel_3d": 0.72,
    "verlaesslich": "unklar"
   },
   {
@@ -67,8 +67,8 @@
    "kategorie": "Kurs",
    "richtung": 1,
    "n": 56,
-   "mittel": 0.09,
-   "streuung": 2.55,
+   "mittel": 0.08,
+   "streuung": 2.56,
    "treffer": 0.48,
    "mittel_3d": 0.23,
    "verlaesslich": "unklar"
@@ -134,6 +134,16 @@
    "verlaesslich": "unklar"
   },
   {
+   "kategorie": "Recht",
+   "richtung": -1,
+   "n": 29,
+   "mittel": 0.51,
+   "streuung": 2.46,
+   "treffer": 0.31,
+   "mittel_3d": -0.14,
+   "verlaesslich": "mittel"
+  },
+  {
    "kategorie": "Markt",
    "richtung": 1,
    "n": 28,
@@ -142,16 +152,6 @@
    "treffer": 0.54,
    "mittel_3d": 0.51,
    "verlaesslich": "unklar"
-  },
-  {
-   "kategorie": "Recht",
-   "richtung": -1,
-   "n": 28,
-   "mittel": 0.57,
-   "streuung": 2.49,
-   "treffer": 0.29,
-   "mittel_3d": -0.14,
-   "verlaesslich": "mittel"
   },
   {
    "kategorie": "Konkurrenz",
@@ -502,14 +502,14 @@
   "IONQ": {
    "n": 108,
    "mittel": 0.42,
-   "streuung": 2.97,
+   "streuung": 2.98,
    "treffer": 0.5,
    "mittel_3d": -0.29,
    "verlaesslich": "unklar"
   },
   "QBTS": {
    "n": 111,
-   "mittel": 0.39,
+   "mittel": 0.38,
    "streuung": 2.92,
    "treffer": 0.63,
    "mittel_3d": 0.68,
@@ -524,8 +524,8 @@
    "verlaesslich": "unklar"
   },
   "NVDA": {
-   "n": 254,
-   "mittel": 1.48,
+   "n": 255,
+   "mittel": 1.47,
    "streuung": 1.71,
    "treffer": 0.48,
    "mittel_3d": 2.94,
