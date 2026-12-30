@@ -1,7 +1,7 @@
 {
- "stand": "2026-12-30T18:10:57Z",
- "faelle": 974,
- "offen": 47,
+ "stand": "2026-12-30T18:26:04Z",
+ "faelle": 977,
+ "offen": 44,
  "kurve": [
   {
    "woche": "2026-W50",
@@ -26,9 +26,9 @@
   },
   {
    "woche": "2026-W53",
-   "faelle": 100,
-   "treffer": 0.45,
-   "fehler": 1.97,
+   "faelle": 103,
+   "treffer": 0.47,
+   "fehler": 2.01,
    "fehler_ki": null
   }
  ],
@@ -106,10 +106,10 @@
   {
    "kategorie": "Lieferkette",
    "richtung": -1,
-   "n": 31,
-   "mittel": 0.03,
-   "streuung": 2.53,
-   "treffer": 0.45,
+   "n": 33,
+   "mittel": -0.16,
+   "streuung": 2.63,
+   "treffer": 0.48,
    "mittel_3d": -0.47,
    "verlaesslich": "unklar"
   },
@@ -326,10 +326,10 @@
   {
    "kategorie": "Zahlen",
    "richtung": -1,
-   "n": 12,
-   "mittel": 0.43,
-   "streuung": 3.71,
-   "treffer": 0.5,
+   "n": 13,
+   "mittel": 0.4,
+   "streuung": 3.55,
+   "treffer": 0.54,
    "mittel_3d": 0.01,
    "verlaesslich": "unklar"
   },
@@ -484,10 +484,10 @@
    "verlaesslich": "unklar"
   },
   "RGTI": {
-   "n": 95,
-   "mittel": -0.33,
+   "n": 96,
+   "mittel": -0.36,
    "streuung": 2.28,
-   "treffer": 0.39,
+   "treffer": 0.4,
    "mittel_3d": 0.95,
    "verlaesslich": "unklar"
   },
@@ -501,27 +501,27 @@
   },
   "IONQ": {
    "n": 108,
-   "mittel": 0.41,
-   "streuung": 2.96,
+   "mittel": 0.42,
+   "streuung": 2.97,
    "treffer": 0.5,
    "mittel_3d": -0.29,
    "verlaesslich": "unklar"
   },
   "QBTS": {
-   "n": 110,
-   "mittel": 0.43,
-   "streuung": 2.9,
+   "n": 111,
+   "mittel": 0.39,
+   "streuung": 2.91,
    "treffer": 0.63,
    "mittel_3d": 0.68,
    "verlaesslich": "mittel"
   },
   "NBIS": {
-   "n": 189,
-   "mittel": -1.61,
+   "n": 190,
+   "mittel": -1.6,
    "streuung": 2.53,
-   "treffer": 0.42,
+   "treffer": 0.43,
    "mittel_3d": -4.52,
-   "verlaesslich": "gut"
+   "verlaesslich": "unklar"
   },
   "NVDA": {
    "n": 254,
@@ -572,8 +572,8 @@
   {
    "regel": "Lieferkette: streik",
    "richtung": -1,
-   "n": 25,
-   "treffer": 0.56
+   "n": 27,
+   "treffer": 0.59
   },
   {
    "regel": "Analysten: downgrade",
@@ -612,16 +612,16 @@
    "treffer": 0.57
   },
   {
+   "regel": "Zahlen: verfehlt",
+   "richtung": -2,
+   "n": 3,
+   "treffer": 0.67
+  },
+  {
    "regel": "Auftrag: großauftrag",
    "richtung": 2,
    "n": 3,
    "treffer": 0.33
-  },
-  {
-   "regel": "Zahlen: verfehlt",
-   "richtung": -2,
-   "n": 2,
-   "treffer": 0.5
   },
   {
    "regel": "Produkt: rückruf",
