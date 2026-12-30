@@ -1,6 +1,133 @@
 {
- "stand": "2026-12-30T03:07:55Z",
+ "stand": "2026-12-30T03:23:17Z",
  "meldungen": [
+  {
+   "key": "fe164d0c82c15e:IONQ",
+   "ticker": "IONQ",
+   "titel": "IonQ (NYSE: IONQ) Posts Soaring Revenue But Deepening Losses As Stock Sits 57% Off Its Peak",
+   "titel_original": "IonQ (NYSE: IONQ) Posts Soaring Revenue But Deepening Losses As Stock Sits 57% Off Its Peak",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPRjdOOHJlbEc1YWdueFpYYmlBcThudWJkSWlPUzhLVGhqeWZIR1NjSy1mMHJfcXhTSlZTb0pPclZIQnNJT3BRX1g1NENzNWs1QkpzREZOVXMzZFlQMGVzOXdHa19DUWRCLU1iVWcyZjFMUHYzNi1EaGVLWHEySEd0NExEOUZVTlhnX3YtQ0w4VXk5dmVpMmtlQmpyUTdUV3ZtTm5CNlNOY1NoSXd6ZG8yV3NTbE1yTnJPTUhoanppclF1WE0tY0R3bTZPUzBKQU9XSEE?oc=5",
+   "quelle": "Foreign Policy Journal",
+   "zeit": "2026-12-30T03:10:00Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Kurs",
+   "zusammenfassung": "IonQ (NYSE: IONQ) Posts Soaring Revenue But Deepening Losses As Stock Sits 57% Off Its Peak",
+   "wirkung": "Bericht über eine Kursbewegung, eher Folge als Ursache.",
+   "sicherheit": 0.3,
+   "methode": "regel",
+   "gefunden": "2026-12-30T03:23:14Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 49,
+    "mittel": 0.17,
+    "streuung": 2.52,
+    "treffer": 0.53,
+    "mittel_3d": 0.19,
+    "ebene": "alle",
+    "kategorie": "Kurs"
+   },
+   "erwartung": [
+    -1.1,
+    1.4
+   ],
+   "reaktion": {
+    "vergleich": "QBTS,RGTI",
+    "start": 32.05,
+    "markt_start": 9.743428554672118,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "b244b4d068cb04:NVDA",
+   "ticker": "NVDA",
+   "titel": "AI could surpass human capabilities by end-2027: Microsoft AI CEO Mustafa Suleyman warns",
+   "titel_original": "AI could surpass human capabilities by end-2027: Microsoft AI CEO Mustafa Suleyman warns",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOMWZOOEp3U0duaWxjX0FvR2VqdS1RQm9TZEFUTG1zTVFKbmpRSHhDQmtDeGZnbUpQejUwVWJiMkhzUm5ZT0ZrNnRnV21xRUMzLWo1a25xTU5oTDVFSS1wWmpsT0Z6aFNEcDBnRlI0NzZWZVVydnFiNHlmZ3owdUphUzFkM3dKcXhqdWhrSE1kTVZIWEp4MER1SmFWd252MExDUXVSMGpFVnV5bXd0cUJ3RFhPTDBMN1MtUkJJVkxaQUdBR1RZTk9qTks3U2JzZ0gwa01UaXU2M0RmWGc?oc=5",
+   "quelle": "Livemint",
+   "zeit": "2026-12-30T03:03:11Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "AI could surpass human capabilities by end-2027: Microsoft AI CEO Mustafa Suleyman warns",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-30T03:23:14Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 11,
+    "mittel": 0.71,
+    "streuung": 1.37,
+    "treffer": null,
+    "mittel_3d": 1.39,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.4,
+    0.9
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 140.11,
+    "markt_start": 444.03,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "b244b4d068cb04:NBIS",
+   "ticker": "NBIS",
+   "titel": "AI could surpass human capabilities by end-2027: Microsoft AI CEO Mustafa Suleyman warns",
+   "titel_original": "AI could surpass human capabilities by end-2027: Microsoft AI CEO Mustafa Suleyman warns",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOMWZOOEp3U0duaWxjX0FvR2VqdS1RQm9TZEFUTG1zTVFKbmpRSHhDQmtDeGZnbUpQejUwVWJiMkhzUm5ZT0ZrNnRnV21xRUMzLWo1a25xTU5oTDVFSS1wWmpsT0Z6aFNEcDBnRlI0NzZWZVVydnFiNHlmZ3owdUphUzFkM3dKcXhqdWhrSE1kTVZIWEp4MER1SmFWd252MExDUXVSMGpFVnV5bXd0cUJ3RFhPTDBMN1MtUkJJVkxaQUdBR1RZTk9qTks3U2JzZ0gwa01UaXU2M0RmWGc?oc=5",
+   "quelle": "Livemint",
+   "zeit": "2026-12-30T03:03:11Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "AI could surpass human capabilities by end-2027: Microsoft AI CEO Mustafa Suleyman warns",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-30T03:23:14Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 11,
+    "mittel": -2.44,
+    "streuung": 1.41,
+    "treffer": null,
+    "mittel_3d": -4.35,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.6,
+    -0.2
+   ],
+   "reaktion": {
+    "vergleich": "CRWV,SMH",
+    "start": 91.11,
+    "markt_start": 158.3348786591255,
+    "seit": 0.0
+   }
+  },
   {
    "key": "3c103318a70ab7:NVDA",
    "ticker": "NVDA",
@@ -495,6 +622,49 @@
    "sicherheit": 0.15,
    "methode": "regel",
    "gefunden": "2026-12-30T02:52:47Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 11,
+    "mittel": 0.71,
+    "streuung": 1.37,
+    "treffer": null,
+    "mittel_3d": 1.39,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.4,
+    0.9
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 140.11,
+    "markt_start": 444.03,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "234c5928802b38:NVDA",
+   "ticker": "NVDA",
+   "titel": "Dongbu Corporation’s Semiconductor Orders Top 1 Trillion Won With New SK hynix Deal",
+   "titel_original": "Dongbu Corporation’s Semiconductor Orders Top 1 Trillion Won With New SK hynix Deal",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBiWFRsOEdKaG9jVmZ0QXhPczFlb0haVk1EeXI5Z2pqR3c0MUNvTHAtc3FLLWJrRTlHREpka3NrdzBkekYwWWE3ZG4xT0I2dEE5MGV4STZsZWwyV015Nl9nZUlvLTg1V2pNOXZqU2VyU1V0N3JC?oc=5",
+   "quelle": "Businesskorea",
+   "zeit": "2026-12-30T02:24:48Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "sk-hynix"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Dongbu Corporation’s Semiconductor Orders Top 1 Trillion Won With New SK hynix Deal",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-30T03:23:14Z",
    "verlaesslich": "unklar",
    "erfahrung": {
     "n": 11,
@@ -1381,6 +1551,47 @@
    }
   },
   {
+   "key": "da59158184c246:NVDA",
+   "ticker": "NVDA",
+   "titel": "NVIDIA Aktie: Custom-Chips könnten GPUs 2027 bei Stückzahlen überholen",
+   "titel_original": "NVIDIA Aktie: Custom-Chips könnten GPUs 2027 bei Stückzahlen überholen",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUWJ6dUxrNWZ3Rk4xcmg2dE9BZzR5LS10WC1ucUhkOWpQdDh0b0hiX1Z3VUNaZ2JMekxaTlM0Y2ZzdS1TbWQySjhja2FHRjFicUxyazh0Mk15OFROcXhnRVc3MFJtX0lxUm81RXc0dHBaR21nZDFQbzFoNFFhSjV3WVJvTkR1RHdUQ0U2T245bWhFNHNsRjJlU2E0TTJxN1Ewb0o0?oc=5",
+   "quelle": "Goldesel.de",
+   "zeit": "2026-12-30T01:51:23Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "NVIDIA Aktie: Custom-Chips könnten GPUs 2027 bei Stückzahlen überholen",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-30T03:23:14Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 11,
+    "mittel": 0.71,
+    "streuung": 1.37,
+    "treffer": null,
+    "mittel_3d": 1.39,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.4,
+    0.9
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 140.11,
+    "markt_start": 444.03,
+    "seit": 0.0
+   }
+  },
+  {
    "key": "6cc2b86b432374:NVDA",
    "ticker": "NVDA",
    "titel": "Microsoft is getting rid of an unnecessary step when downloading files in Edge",
@@ -1445,6 +1656,92 @@
    "sicherheit": 0.15,
    "methode": "regel",
    "gefunden": "2026-12-30T01:52:39Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 11,
+    "mittel": -2.44,
+    "streuung": 1.41,
+    "treffer": null,
+    "mittel_3d": -4.35,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.6,
+    -0.2
+   ],
+   "reaktion": {
+    "vergleich": "CRWV,SMH",
+    "start": 91.11,
+    "markt_start": 158.3348786591255,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "bfd046e0fa6fa7:NVDA",
+   "ticker": "NVDA",
+   "titel": "Microsoft Aktie: Suleyman erwartet Superintelligenz bis Ende 2027",
+   "titel_original": "Microsoft Aktie: Suleyman erwartet Superintelligenz bis Ende 2027",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYXFUYlBKZWljMksyaXVBd2tKZVd2azFoNmdkMjRHelVlSTVrdXV1clA5LWhzRjBPeGFJVnRKbTcxUS15WlI5YlRTRXJLVUMxcTJacnAtMkNKS1VydXIxNFNSdzNZYllIZ3VfMmRjUjVJZzhvZXI5SzRnU0dqVzZ6U1YwQXdqM0lZNmJOVjlsNjdUT3VCdVJfNE1kc0k?oc=5",
+   "quelle": "Goldesel.de",
+   "zeit": "2026-12-30T01:40:00Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Microsoft Aktie: Suleyman erwartet Superintelligenz bis Ende 2027",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-30T03:23:14Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 11,
+    "mittel": 0.71,
+    "streuung": 1.37,
+    "treffer": null,
+    "mittel_3d": 1.39,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.4,
+    0.9
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 140.11,
+    "markt_start": 444.03,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "bfd046e0fa6fa7:NBIS",
+   "ticker": "NBIS",
+   "titel": "Microsoft Aktie: Suleyman erwartet Superintelligenz bis Ende 2027",
+   "titel_original": "Microsoft Aktie: Suleyman erwartet Superintelligenz bis Ende 2027",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYXFUYlBKZWljMksyaXVBd2tKZVd2azFoNmdkMjRHelVlSTVrdXV1clA5LWhzRjBPeGFJVnRKbTcxUS15WlI5YlRTRXJLVUMxcTJacnAtMkNKS1VydXIxNFNSdzNZYllIZ3VfMmRjUjVJZzhvZXI5SzRnU0dqVzZ6U1YwQXdqM0lZNmJOVjlsNjdUT3VCdVJfNE1kc0k?oc=5",
+   "quelle": "Goldesel.de",
+   "zeit": "2026-12-30T01:40:00Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Microsoft Aktie: Suleyman erwartet Superintelligenz bis Ende 2027",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-30T03:23:14Z",
    "verlaesslich": "unklar",
    "erfahrung": {
     "n": 11,
@@ -1635,6 +1932,50 @@
     "vergleich": "CRWV,SMH",
     "start": 91.11,
     "markt_start": 158.3348786591255,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "69ab9b7ef288d3:NVDA",
+   "ticker": "NVDA",
+   "titel": "Trotz schwankender Speicherpreise: Shinhan Securities hält an „Kaufen“-Empfehlung für Samsung Electronics und SK Hynix fest",
+   "titel_original": "Trotz schwankender Speicherpreise: Shinhan Securities hält an „Kaufen“-Empfehlung für Samsung Electronics und SK Hynix fest",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE03dnlMeFMxb0FPdWtRdkg5TEZSdkpnblZ2MmRTRWlSOXJjYk9IamotaVR1SHdQSm1DVnktdHJxbXVzNXd2QUNXTUtBbUNlQUROOERyejI5OTZhSlBKaDZEMw?oc=5",
+   "quelle": "재경일보",
+   "zeit": "2026-12-30T01:30:13Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "samsung",
+    "sk-hynix"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Trotz schwankender Speicherpreise: Shinhan Securities hält an „Kaufen“-Empfehlung für Samsung Electronics und SK Hynix fest",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-30T03:23:14Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 11,
+    "mittel": 0.71,
+    "streuung": 1.37,
+    "treffer": null,
+    "mittel_3d": 1.39,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.4,
+    0.9
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 140.11,
+    "markt_start": 444.03,
     "seit": 0.0
    }
   },
@@ -7296,6 +7637,49 @@
    "erwartung": [
     -1.9,
     0.6
+   ],
+   "reaktion": {
+    "vergleich": "CRWV,SMH",
+    "start": 91.11,
+    "markt_start": 158.3348786591255,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "c5deb166abcfc6:NBIS",
+   "ticker": "NBIS",
+   "titel": "Apple Plans iPhone-to-Windows Clipboard Support After Microsoft DMA Request",
+   "titel_original": "Apple Plans iPhone-to-Windows Clipboard Support After Microsoft DMA Request",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZjdmT3d6a0hFb0MyZEZoam5lVDU2TUpQc1JrSzNINXVuV2FDUnRNbmlYalU0NTZHb3g5V2RxQ3d0UjN4MTZEN3ZNWmxZeGNxU1F3dG5KUFI0Y2FjZ2IwMlpIWmxnNGF2Y1kxeFlQRDBZRU0tUzVjdkNfd3lDanA4al93UzRtN3Ixc011STJRdXFrdEU?oc=5",
+   "quelle": "TechRepublic",
+   "zeit": "2026-12-29T21:43:15Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Apple Plans iPhone-to-Windows Clipboard Support After Microsoft DMA Request",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-30T03:23:14Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 11,
+    "mittel": -2.44,
+    "streuung": 1.41,
+    "treffer": null,
+    "mittel_3d": -4.35,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.6,
+    -0.2
    ],
    "reaktion": {
     "vergleich": "CRWV,SMH",
