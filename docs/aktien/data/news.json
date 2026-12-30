@@ -1,6 +1,308 @@
 {
- "stand": "2026-12-30T05:38:19Z",
+ "stand": "2026-12-30T05:53:23Z",
  "meldungen": [
+  {
+   "key": "0044034656d691:NVDA",
+   "ticker": "NVDA",
+   "titel": "DAX stabil erwartet: Bayer, Omterra, Rheinmetall, SAP und VW sowie Moderna und SK Hynix im Fokus",
+   "titel_original": "DAX stabil erwartet: Bayer, Omterra, Rheinmetall, SAP und VW sowie Moderna und SK Hynix im Fokus",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOYW5JNlQ2UGpHMmxVdkJOVUxjSk14R1BuTTgyZUhvRXpQc0YtWDZZd2VNYmVza2Z2RjFjZTBHUE5IVWVlRElmS2w3Z2lldmxyZXpJVDdsQzg5TXRJaUNjRzl1UkgwNHQ4LU5RMks2eklvWHVJcDQtSzdsS2tLTjAxNWFQdVNFLUVSNXh2NGMxTHFhZlEzLURUOGxpSnZ1M3I3OEl1emRCSEN0ZGk5YWFnS0I2aU1xMVVYalE3M3lucURaM3lGT0ZUamlKNmZlTGFVSGotNTY0TkRQZVk5QWI3aHkyNA?oc=5",
+   "quelle": "Der Aktionär",
+   "zeit": "2026-12-30T05:51:27Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "sk-hynix"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "DAX stabil erwartet: Bayer, Omterra, Rheinmetall, SAP und VW sowie Moderna und SK Hynix im Fokus",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-30T05:53:17Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 11,
+    "mittel": 0.71,
+    "streuung": 1.37,
+    "treffer": null,
+    "mittel_3d": 1.39,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.4,
+    0.9
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 140.11,
+    "markt_start": 444.03,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "30f80e72a6a136:NVDA",
+   "ticker": "NVDA",
+   "titel": "Superhuman AI, 100K Humanoid Robots, AI Doctors — Microsoft AI Chief’s 2027 Forecast",
+   "titel_original": "Superhuman AI, 100K Humanoid Robots, AI Doctors — Microsoft AI Chief’s 2027 Forecast",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQMmhEblNDRHVGd2I1SkZ5SDZWUnR0aWVWeFFKaXRxZ1RRcUsyRjNxVjRtSGwtZ1lKV1QyMGRsdzNIQWFGaTVKQzBKVktaVU1ST3F2VFkycktkMHhFX292MWI0amc5c0gxUmJnb1kwellXQXVzSkJIUmtmTW02X0ZQeUxQaGppalZzM3lkdk1jdFY4Mk1zbVhlRF90WHpqR3NyeTZIRkh2bDdpclhHSGFXQVBsMXVtYXRHQXhzVkRIZVZhZ0Y3S09OdTNrbF9HY25uR1kzSnVHVHR3NGhnZGc?oc=5",
+   "quelle": "Stocktwits",
+   "zeit": "2026-12-30T05:48:50Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Superhuman AI, 100K Humanoid Robots, AI Doctors — Microsoft AI Chief’s 2027 Forecast",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-30T05:53:17Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 11,
+    "mittel": 0.71,
+    "streuung": 1.37,
+    "treffer": null,
+    "mittel_3d": 1.39,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.4,
+    0.9
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 140.11,
+    "markt_start": 444.03,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "30f80e72a6a136:NBIS",
+   "ticker": "NBIS",
+   "titel": "Superhuman AI, 100K Humanoid Robots, AI Doctors — Microsoft AI Chief’s 2027 Forecast",
+   "titel_original": "Superhuman AI, 100K Humanoid Robots, AI Doctors — Microsoft AI Chief’s 2027 Forecast",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQMmhEblNDRHVGd2I1SkZ5SDZWUnR0aWVWeFFKaXRxZ1RRcUsyRjNxVjRtSGwtZ1lKV1QyMGRsdzNIQWFGaTVKQzBKVktaVU1ST3F2VFkycktkMHhFX292MWI0amc5c0gxUmJnb1kwellXQXVzSkJIUmtmTW02X0ZQeUxQaGppalZzM3lkdk1jdFY4Mk1zbVhlRF90WHpqR3NyeTZIRkh2bDdpclhHSGFXQVBsMXVtYXRHQXhzVkRIZVZhZ0Y3S09OdTNrbF9HY25uR1kzSnVHVHR3NGhnZGc?oc=5",
+   "quelle": "Stocktwits",
+   "zeit": "2026-12-30T05:48:50Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Superhuman AI, 100K Humanoid Robots, AI Doctors — Microsoft AI Chief’s 2027 Forecast",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-30T05:53:17Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 11,
+    "mittel": -2.44,
+    "streuung": 1.41,
+    "treffer": null,
+    "mittel_3d": -4.35,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.6,
+    -0.2
+   ],
+   "reaktion": {
+    "vergleich": "CRWV,SMH",
+    "start": 91.11,
+    "markt_start": 158.3348786591255,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "1a8c8aba1c4540:NVDA",
+   "ticker": "NVDA",
+   "titel": "Nvidia Aktie: 820-Mio.-Deal holt Huang vor der CES ein",
+   "titel_original": "Nvidia Aktie: 820-Mio.-Deal holt Huang vor der CES ein",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSWx1bzRiQldFVVZsN0RIZlFBRUZNUnZaSDJkNnhwRmdFQktyOUNFVHJEeDc1S201aFNsc0pBTlNxbWZKLU1WdVkwa1VybGFKYTdEQ0tKek1HdmVRR3UzclU5WmQ1elY3cWpHMXBES0hWM1U4VWYxcTdqcmxTc1BUcDd5QmtpcWZ0VXF0dl9uYTNPZw?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-30T05:43:13Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Nvidia Aktie: 820-Mio.-Deal holt Huang vor der CES ein",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-30T05:53:17Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 11,
+    "mittel": 0.71,
+    "streuung": 1.37,
+    "treffer": null,
+    "mittel_3d": 1.39,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.4,
+    0.9
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 140.11,
+    "markt_start": 444.03,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "ab671aab22a39b:IONQ",
+   "ticker": "IONQ",
+   "titel": "IBM To Collaborate With California To Advance Quantum Computing Development",
+   "titel_original": "IBM To Collaborate With California To Advance Quantum Computing Development",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOc1pFSkxVcEtlRllmYVlhcFFVWVBSZFVOZVM3UkRwSUdJclJPZjFsSHN3QkNDcHB3YTc4US0tV3dvbm5VZUdsWjBQWkdKY24yUFR2d3RCaTFvNWtTNVlTWXZ6S1ZBbTdsSTM4aXUwWGRPUG9nano0NmJvLTdlZ1NCU09JVUNWd3IyelZGNjlXUTU3ZFJtSnZvcFVXMGpZek9McVQ0cUstc2pIZnVYcXVRS0Q3bHdKYUdTdTlPR2R6VUlIUk5FaThFaQ?oc=5",
+   "quelle": "finanzen.ch",
+   "zeit": "2026-12-30T05:41:47Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm",
+    "quanten-thema"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM To Collaborate With California To Advance Quantum Computing Development",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-30T05:53:17Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 11,
+    "mittel": 0.33,
+    "streuung": 2.13,
+    "treffer": null,
+    "mittel_3d": 0.54,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.9,
+    1.2
+   ],
+   "reaktion": {
+    "vergleich": "QBTS,RGTI",
+    "start": 32.05,
+    "markt_start": 9.743428554672118,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "ab671aab22a39b:QBTS",
+   "ticker": "QBTS",
+   "titel": "IBM To Collaborate With California To Advance Quantum Computing Development",
+   "titel_original": "IBM To Collaborate With California To Advance Quantum Computing Development",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOc1pFSkxVcEtlRllmYVlhcFFVWVBSZFVOZVM3UkRwSUdJclJPZjFsSHN3QkNDcHB3YTc4US0tV3dvbm5VZUdsWjBQWkdKY24yUFR2d3RCaTFvNWtTNVlTWXZ6S1ZBbTdsSTM4aXUwWGRPUG9nano0NmJvLTdlZ1NCU09JVUNWd3IyelZGNjlXUTU3ZFJtSnZvcFVXMGpZek9McVQ0cUstc2pIZnVYcXVRS0Q3bHdKYUdTdTlPR2R6VUlIUk5FaThFaQ?oc=5",
+   "quelle": "finanzen.ch",
+   "zeit": "2026-12-30T05:41:47Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm",
+    "quanten-thema"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM To Collaborate With California To Advance Quantum Computing Development",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-30T05:53:17Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 12,
+    "mittel": 0.75,
+    "streuung": 2.94,
+    "treffer": null,
+    "mittel_3d": 1.54,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.2,
+    1.8
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,RGTI",
+    "start": 8.99,
+    "markt_start": 18.396956269992057,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "ab671aab22a39b:RGTI",
+   "ticker": "RGTI",
+   "titel": "IBM To Collaborate With California To Advance Quantum Computing Development",
+   "titel_original": "IBM To Collaborate With California To Advance Quantum Computing Development",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOc1pFSkxVcEtlRllmYVlhcFFVWVBSZFVOZVM3UkRwSUdJclJPZjFsSHN3QkNDcHB3YTc4US0tV3dvbm5VZUdsWjBQWkdKY24yUFR2d3RCaTFvNWtTNVlTWXZ6S1ZBbTdsSTM4aXUwWGRPUG9nano0NmJvLTdlZ1NCU09JVUNWd3IyelZGNjlXUTU3ZFJtSnZvcFVXMGpZek9McVQ0cUstc2pIZnVYcXVRS0Q3bHdKYUdTdTlPR2R6VUlIUk5FaThFaQ?oc=5",
+   "quelle": "finanzen.ch",
+   "zeit": "2026-12-30T05:41:47Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm",
+    "quanten-thema"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM To Collaborate With California To Advance Quantum Computing Development",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-30T05:53:17Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 11,
+    "mittel": -0.73,
+    "streuung": 1.06,
+    "treffer": null,
+    "mittel_3d": -2.19,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.8,
+    0.3
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,QBTS",
+    "start": 10.56,
+    "markt_start": 16.974377750008983,
+    "seit": 0.0
+   }
+  },
   {
    "key": "4536ad8fe20609:IONQ",
    "ticker": "IONQ",
@@ -134,6 +436,49 @@
    }
   },
   {
+   "key": "dc987c03205389:NVDA",
+   "ticker": "NVDA",
+   "titel": "Dongbu Construction Wins 321.3 Billion Won Contract for SK hynix's Yongin Semiconductor Project",
+   "titel_original": "Dongbu Construction Wins 321.3 Billion Won Contract for SK hynix's Yongin Semiconductor Project",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE15djdMdnh6bXJSV1FvVllaRmFnOXpfeHl4azZUazVTMVBaZmF5MVRCaVVMenZjVl85RUtocVZEN3FBSV91VUVuckotUFdpekhUNUttUmFteVE?oc=5",
+   "quelle": "파이낸셜뉴스",
+   "zeit": "2026-12-30T05:32:48Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "sk-hynix"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Dongbu Construction Wins 321.3 Billion Won Contract for SK hynix's Yongin Semiconductor Project",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-30T05:53:17Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 11,
+    "mittel": 0.71,
+    "streuung": 1.37,
+    "treffer": null,
+    "mittel_3d": 1.39,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.4,
+    0.9
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 140.11,
+    "markt_start": 444.03,
+    "seit": 0.0
+   }
+  },
+  {
    "key": "473c2a8a9d245a:IONQ",
    "ticker": "IONQ",
    "titel": "CBI cash haul in IBM bribery case crosses Rs 4 crore",
@@ -259,6 +604,47 @@
     "vergleich": "IONQ,QBTS",
     "start": 10.56,
     "markt_start": 16.974377750008983,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "d9aa9ada795c4d:NVDA",
+   "ticker": "NVDA",
+   "titel": "NVDA, BE, GEV, EOSE In Focus As Trump’s AI Ambitions Hit A Power Snag — America’s Largest Grid Operator Flags 2027 Risks",
+   "titel_original": "NVDA, BE, GEV, EOSE In Focus As Trump’s AI Ambitions Hit A Power Snag — America’s Largest Grid Operator Flags 2027 Risks",
+   "link": "https://stocktwits.com/news-articles/markets/equity/nvda-be-gev-eose-trump-ai-ambitions-power-snag-america-largest-grid-operator-2027-risks/cNdyoEgRaft?.tsrc=rss",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-30T05:29:23Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "NVDA, BE, GEV, EOSE In Focus As Trump’s AI Ambitions Hit A Power Snag — America’s Largest Grid Operator Flags 2027 Risks",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-30T05:53:17Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 11,
+    "mittel": 0.71,
+    "streuung": 1.37,
+    "treffer": null,
+    "mittel_3d": 1.39,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.4,
+    0.9
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 140.11,
+    "markt_start": 444.03,
     "seit": 0.0
    }
   },
@@ -1929,6 +2315,135 @@
    }
   },
   {
+   "key": "0b965f5054de73:IONQ",
+   "ticker": "IONQ",
+   "titel": "Wie IBM, Chevron, McDonalds, Nike, Boeing und Goldman Sachs für Gesprächsstoff im Dow Jones sorgten",
+   "titel_original": "Wie IBM, Chevron, McDonalds, Nike, Boeing und Goldman Sachs für Gesprächsstoff im Dow Jones sorgten",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNWN5ajNtenBSVlhMeTd1YjNia2VadHd6R2Vzc3VDOWw5TWNoZ09sOWROR3E5Nlh1WENGUVNudEVrRVcxMXlqcHczdFhhTWVXN1lJbU9wRGhISXF2cVFYVTdoM2p2eERrRGMzcEtTYl9uWWJaRUcyUWpyT0ozN2VjX1Z3UTRWOXA5MV80LTR0SUJpV0dHcXZVaXhnYzZaejJIUGFQVUUyTlBYbnFPZlY0N1VmU3UtMlRTdnp6Nmt2ZUJ4dERvUEY1cWl5UDRfX0Uw?oc=5",
+   "quelle": "Börse Social",
+   "zeit": "2026-12-30T04:15:00Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Wie IBM, Chevron, McDonalds, Nike, Boeing und Goldman Sachs für Gesprächsstoff im Dow Jones sorgten",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-30T05:53:17Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 11,
+    "mittel": 0.33,
+    "streuung": 2.13,
+    "treffer": null,
+    "mittel_3d": 0.54,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.9,
+    1.2
+   ],
+   "reaktion": {
+    "vergleich": "QBTS,RGTI",
+    "start": 32.05,
+    "markt_start": 9.743428554672118,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "0b965f5054de73:QBTS",
+   "ticker": "QBTS",
+   "titel": "Wie IBM, Chevron, McDonalds, Nike, Boeing und Goldman Sachs für Gesprächsstoff im Dow Jones sorgten",
+   "titel_original": "Wie IBM, Chevron, McDonalds, Nike, Boeing und Goldman Sachs für Gesprächsstoff im Dow Jones sorgten",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNWN5ajNtenBSVlhMeTd1YjNia2VadHd6R2Vzc3VDOWw5TWNoZ09sOWROR3E5Nlh1WENGUVNudEVrRVcxMXlqcHczdFhhTWVXN1lJbU9wRGhISXF2cVFYVTdoM2p2eERrRGMzcEtTYl9uWWJaRUcyUWpyT0ozN2VjX1Z3UTRWOXA5MV80LTR0SUJpV0dHcXZVaXhnYzZaejJIUGFQVUUyTlBYbnFPZlY0N1VmU3UtMlRTdnp6Nmt2ZUJ4dERvUEY1cWl5UDRfX0Uw?oc=5",
+   "quelle": "Börse Social",
+   "zeit": "2026-12-30T04:15:00Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Wie IBM, Chevron, McDonalds, Nike, Boeing und Goldman Sachs für Gesprächsstoff im Dow Jones sorgten",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-30T05:53:17Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 12,
+    "mittel": 0.75,
+    "streuung": 2.94,
+    "treffer": null,
+    "mittel_3d": 1.54,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.2,
+    1.8
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,RGTI",
+    "start": 8.99,
+    "markt_start": 18.396956269992057,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "0b965f5054de73:RGTI",
+   "ticker": "RGTI",
+   "titel": "Wie IBM, Chevron, McDonalds, Nike, Boeing und Goldman Sachs für Gesprächsstoff im Dow Jones sorgten",
+   "titel_original": "Wie IBM, Chevron, McDonalds, Nike, Boeing und Goldman Sachs für Gesprächsstoff im Dow Jones sorgten",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNWN5ajNtenBSVlhMeTd1YjNia2VadHd6R2Vzc3VDOWw5TWNoZ09sOWROR3E5Nlh1WENGUVNudEVrRVcxMXlqcHczdFhhTWVXN1lJbU9wRGhISXF2cVFYVTdoM2p2eERrRGMzcEtTYl9uWWJaRUcyUWpyT0ozN2VjX1Z3UTRWOXA5MV80LTR0SUJpV0dHcXZVaXhnYzZaejJIUGFQVUUyTlBYbnFPZlY0N1VmU3UtMlRTdnp6Nmt2ZUJ4dERvUEY1cWl5UDRfX0Uw?oc=5",
+   "quelle": "Börse Social",
+   "zeit": "2026-12-30T04:15:00Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Wie IBM, Chevron, McDonalds, Nike, Boeing und Goldman Sachs für Gesprächsstoff im Dow Jones sorgten",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-30T05:53:17Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 11,
+    "mittel": -0.73,
+    "streuung": 1.06,
+    "treffer": null,
+    "mittel_3d": -2.19,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.8,
+    0.3
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,QBTS",
+    "start": 10.56,
+    "markt_start": 16.974377750008983,
+    "seit": 0.0
+   }
+  },
+  {
    "key": "332079d9770b0a:AAPL",
    "ticker": "AAPL",
    "titel": "[News] NVIDIA Eyes 2-Trillion-Parameter AI Model for 2027, Taiwan’s Suppliers From TSMC to Foxconn Could Benefit",
@@ -3382,6 +3897,47 @@
     "vergleich": "SMH",
     "start": 140.11,
     "markt_start": 444.03,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "72b5506dc3657b:IONQ",
+   "ticker": "IONQ",
+   "titel": "IonQ Stock Jumps 8.39% Ahead of S&P MidCap 400 Index Inclusion",
+   "titel_original": "IonQ Stock Jumps 8.39% Ahead of S&P MidCap 400 Index Inclusion",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1HOW15emlsVWhVaDZUY0tiLTVpaWVYTUtQbmlLUE9MMENjbXVtVVk1NkRjYVZHVFc3N1JVVGdqSVN1NVVnTjVibGNmbHY3Y3RBbUxwVld2cWdFX3hDV2dpQkNwd2x0OWQ4aFdkNk5rYmpROUI1?oc=5",
+   "quelle": "EBC Financial Group",
+   "zeit": "2026-12-30T02:42:00Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Kurs",
+   "zusammenfassung": "IonQ Stock Jumps 8.39% Ahead of S&P MidCap 400 Index Inclusion",
+   "wirkung": "Bericht über eine Kursbewegung, eher Folge als Ursache.",
+   "sicherheit": 0.3,
+   "methode": "regel",
+   "gefunden": "2026-12-30T05:53:17Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 49,
+    "mittel": 0.17,
+    "streuung": 2.52,
+    "treffer": 0.53,
+    "mittel_3d": 0.19,
+    "ebene": "alle",
+    "kategorie": "Kurs"
+   },
+   "erwartung": [
+    -1.1,
+    1.4
+   ],
+   "reaktion": {
+    "vergleich": "QBTS,RGTI",
+    "start": 32.05,
+    "markt_start": 9.743428554672118,
     "seit": 0.0
    }
   },
@@ -46921,6 +47477,53 @@
    }
   },
   {
+   "key": "dce8940e597801:IONQ",
+   "ticker": "IONQ",
+   "titel": "IBM Dec 2026 287.500 call (IBM261231C00287500) stock price, news, quote and history",
+   "titel_original": "IBM Dec 2026 287.500 call (IBM261231C00287500) stock price, news, quote and history",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBDbXdfZlVGTEotZHZadUNILU1rT0gzWF9MbzNxY1BiU0VhMjRQbW82YXBGekY1dzFVVVp4X0RPLV94QnVWNjNtdmdrVmlFUk5QX21xcm5mVlNhZ1Q0cllHcF90bTU?oc=5",
+   "quelle": "Yahoo Finance UK",
+   "zeit": "2026-12-29T12:37:36Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM Dec 2026 287.500 call (IBM261231C00287500) stock price, news, quote and history",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-30T05:53:17Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 11,
+    "mittel": 0.33,
+    "streuung": 2.13,
+    "treffer": null,
+    "mittel_3d": 0.54,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.9,
+    1.2
+   ],
+   "reaktion": {
+    "vergleich": "QBTS,RGTI",
+    "start": 29.55,
+    "markt_start": 9.459919397119618,
+    "15m": 13.11,
+    "15m_b": 6.22,
+    "1h": 13.11,
+    "1h_b": 6.22,
+    "seit": 8.46
+   }
+  },
+  {
    "key": "23f0d8cd67eae3:NVDA",
    "ticker": "NVDA",
    "titel": "Super Micro Computer Shed 38% Of Its Market Cap in 3 Months: This Wall Street Pro Says 143% Will Materialize Within 12 Months",
@@ -47147,6 +47750,53 @@
     "1h": 7.84,
     "1h_b": -1.63,
     "seit": 3.07
+   }
+  },
+  {
+   "key": "00bffcb0b12144:IONQ",
+   "ticker": "IONQ",
+   "titel": "IBM Dec 2026 257.500 put (IBM261231P00257500) stock price, news, quote and history",
+   "titel_original": "IBM Dec 2026 257.500 put (IBM261231P00257500) stock price, news, quote and history",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE84YjlySVFOOC1VNmRxZE15LUVEcHFuOVVSMVQ5RmQ5UzRNZE9JM0I3ckNOQ0VuZjNxQmwtSWxxOUl3bWRlNFJMaHI2RVgwRHJ6RVk1Q08zYWRNN0gxU0hMdnA3M3E?oc=5",
+   "quelle": "Yahoo Finance UK",
+   "zeit": "2026-12-29T12:36:56Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM Dec 2026 257.500 put (IBM261231P00257500) stock price, news, quote and history",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-30T05:53:17Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 11,
+    "mittel": 0.33,
+    "streuung": 2.13,
+    "treffer": null,
+    "mittel_3d": 0.54,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.9,
+    1.2
+   ],
+   "reaktion": {
+    "vergleich": "QBTS,RGTI",
+    "start": 29.55,
+    "markt_start": 9.459919397119618,
+    "15m": 13.11,
+    "15m_b": 6.22,
+    "1h": 13.11,
+    "1h_b": 6.22,
+    "seit": 8.46
    }
   },
   {
@@ -48555,6 +49205,100 @@
     "15m_b": 0.64,
     "1h": 2.01,
     "1h_b": 0.64
+   }
+  },
+  {
+   "key": "b4c1d720cd8c23:QBTS",
+   "ticker": "QBTS",
+   "titel": "IBM Dec 2026 280.000 call (IBM261231C00280000) stock price, news, quote and history",
+   "titel_original": "IBM Dec 2026 280.000 call (IBM261231C00280000) stock price, news, quote and history",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE90T0NMVmlGb1JFM0VxdTJwNlE0LWVnQWI4dm5WZEdGT2JoanNMeGllQkloU0lrcERxSmRLZWNoSS1BRFA1VzF4UVQ5TEh2dDdER1RHV0VxQnhKazg5NjF5anAwMVk?oc=5",
+   "quelle": "Yahoo Finance UK",
+   "zeit": "2026-12-29T12:30:46Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM Dec 2026 280.000 call (IBM261231C00280000) stock price, news, quote and history",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-30T05:53:17Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 12,
+    "mittel": 0.75,
+    "streuung": 2.94,
+    "treffer": null,
+    "mittel_3d": 1.54,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.2,
+    1.8
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,RGTI",
+    "start": 8.735,
+    "markt_start": 17.399418093717962,
+    "15m": 5.94,
+    "15m_b": -4.51,
+    "1h": 5.94,
+    "1h_b": -4.51,
+    "seit": 2.92
+   }
+  },
+  {
+   "key": "b4c1d720cd8c23:RGTI",
+   "ticker": "RGTI",
+   "titel": "IBM Dec 2026 280.000 call (IBM261231C00280000) stock price, news, quote and history",
+   "titel_original": "IBM Dec 2026 280.000 call (IBM261231C00280000) stock price, news, quote and history",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE90T0NMVmlGb1JFM0VxdTJwNlE0LWVnQWI4dm5WZEdGT2JoanNMeGllQkloU0lrcERxSmRLZWNoSS1BRFA1VzF4UVQ5TEh2dDdER1RHV0VxQnhKazg5NjF5anAwMVk?oc=5",
+   "quelle": "Yahoo Finance UK",
+   "zeit": "2026-12-29T12:30:46Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM Dec 2026 280.000 call (IBM261231C00280000) stock price, news, quote and history",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-30T05:53:17Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 11,
+    "mittel": -0.73,
+    "streuung": 1.06,
+    "treffer": null,
+    "mittel_3d": -2.19,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.8,
+    0.3
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,QBTS",
+    "start": 10.245,
+    "markt_start": 16.066090065725387,
+    "15m": 7.84,
+    "15m_b": -1.63,
+    "1h": 7.84,
+    "1h_b": -1.63,
+    "seit": 3.07
    }
   },
   {
