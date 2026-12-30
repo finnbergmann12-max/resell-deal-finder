@@ -1,6 +1,93 @@
 {
- "stand": "2026-12-30T22:11:46Z",
+ "stand": "2026-12-30T22:26:56Z",
  "meldungen": [
+  {
+   "key": "936cbab68bc7b7:NVDA",
+   "ticker": "NVDA",
+   "titel": "Jensen Huang Gives Away $126 Million of Nvidia Stock in a Single Day",
+   "titel_original": "Jensen Huang Gives Away $126 Million of Nvidia Stock in a Single Day",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/jensen-huang-gives-away-126-221032920.html?.tsrc=rss",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-30T22:10:32Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "jensen-huang"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Jensen Huang Gives Away $126 Million of Nvidia Stock in a Single Day",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-30T22:26:52Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 12,
+    "mittel": 0.55,
+    "streuung": 1.42,
+    "treffer": null,
+    "mittel_3d": 1.05,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    0.9
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 136.67,
+    "markt_start": 437.14,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "5011e6ee73fced:NVDA",
+   "ticker": "NVDA",
+   "titel": "Hydra Host co-founder thinks OpenAI Jalapeno chip unlikely to dent Nvidia's lead",
+   "titel_original": "Hydra Host co-founder thinks OpenAI Jalapeno chip unlikely to dent Nvidia's lead",
+   "link": "https://finance.yahoo.com/video/hydra-host-co-founder-thinks-220500391.html?.tsrc=rss",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-30T22:05:00Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "broadcom",
+    "oracle"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 4,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Politik",
+   "zusammenfassung": "Hydra Host co-founder thinks OpenAI Jalapeno chip unlikely to dent Nvidia's lead",
+   "wirkung": "Politische Entscheidungen können Absatz oder Kosten verändern.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-30T22:26:52Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 16,
+    "mittel": -0.51,
+    "streuung": 2.96,
+    "treffer": null,
+    "mittel_3d": 0.82,
+    "ebene": "alle",
+    "kategorie": "Politik"
+   },
+   "erwartung": [
+    -1.7,
+    1.3
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 136.67,
+    "markt_start": 437.14,
+    "seit": 0.0
+   }
+  },
   {
    "key": "42811effe92eb3:NVDA",
    "ticker": "NVDA",
@@ -936,6 +1023,49 @@
    }
   },
   {
+   "key": "52761ad394b84e:NVDA",
+   "ticker": "NVDA",
+   "titel": "Microsoft Aktie hält stand, während Big Tech nachgibt",
+   "titel_original": "Microsoft Aktie hält stand, während Big Tech nachgibt",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZnFVaWJQR1dUNjlmdm5KMENDdy16Qnc3NFo1eFBMVF9HM1NrLUFhbmtYUklFUk84Qm9XOHEzcmhoOWdGSkNwcC1iLVFmMEZBSi10cl9JWjk2WWdfQUlJREpsTUdwNVFuR2xtd1lKMEhSUy1ockNMRDEyREZENWQ5ekI2UEwzVWNrZ0E?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-30T21:42:09Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Microsoft Aktie hält stand, während Big Tech nachgibt",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-30T22:26:52Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 12,
+    "mittel": 0.55,
+    "streuung": 1.42,
+    "treffer": null,
+    "mittel_3d": 1.05,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    0.9
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 136.67,
+    "markt_start": 437.14,
+    "seit": 0.0
+   }
+  },
+  {
    "key": "1648ed0859b663:NBIS",
    "ticker": "NBIS",
    "titel": "Microsoft Account and SIM-Swap Security: Lessons From an Unverified Takeover Report",
@@ -975,6 +1105,90 @@
     "vergleich": "CRWV,SMH",
     "start": 88.2,
     "markt_start": 153.38472805334956,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "1648ed0859b663:NVDA",
+   "ticker": "NVDA",
+   "titel": "Microsoft Account and SIM-Swap Security: Lessons From an Unverified Takeover Report",
+   "titel_original": "Microsoft Account and SIM-Swap Security: Lessons From an Unverified Takeover Report",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQeTBqbFJ3OWlGS2VCcVVHT3RBaU5UenBqSmFtVU5sS25ZMHpYZVF2NzJMcS1YVGpWUDZvb19hMTRHczhraXZCVEdPMC1MNDhLV1R3eEc5Z0hWaFBReXFtckFTcjlhNUhvZU9hZUVaczU2N3RmNGdvczBINlJLdEdmZ0V3T1BMenU5WkFvMmdqbVZhYkVLckFSNFp3a1l4Q1V1YnpxdDQ4R0l3Q1dvNjhzaU03d0luOGlCQTZjVA?oc=5",
+   "quelle": "Windows Forum",
+   "zeit": "2026-12-30T21:39:10Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Microsoft Account and SIM-Swap Security: Lessons From an Unverified Takeover Report",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-30T22:26:52Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 12,
+    "mittel": 0.55,
+    "streuung": 1.42,
+    "treffer": null,
+    "mittel_3d": 1.05,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    0.9
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 136.67,
+    "markt_start": 437.14,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "5cc551d08490f2:NVDA",
+   "ticker": "NVDA",
+   "titel": "Prediction: Here's What a $12,000 Investment in Nvidia Stock Could Be Worth by the End of 2027",
+   "titel_original": "Prediction: Here's What a $12,000 Investment in Nvidia Stock Could Be Worth by the End of 2027",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPdEVHMTFCU1FOcExVa0IwNy1pbVFlR2Nlc3BxRUdHbHEwVHhuMllsR2xYaHpNVVFwMTN2ZmttdTZSWUpsbGs5ajdpY2w3QVk0UDU1TGlqSmw1emZhVldBWmJpZWx6LU1xbGFqS0FuandxUjR5aWFvQTY3U1czYi0tWG5mUnhualdHZUFnakdJbzRjMXkybmZab0htdjdOZTdxY09NT0JQYzFJbFNwcl9oRWtBRTlTMGNJWkZSa2x6WXVVM2RpNFIwVmR1ZDdjdXg3?oc=5",
+   "quelle": "The Motley Fool",
+   "zeit": "2026-12-30T21:38:01Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Prediction: Here's What a $12,000 Investment in Nvidia Stock Could Be Worth by the End of 2027",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-30T22:26:52Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 12,
+    "mittel": 0.55,
+    "streuung": 1.42,
+    "treffer": null,
+    "mittel_3d": 1.05,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    0.9
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 136.67,
+    "markt_start": 437.14,
     "seit": 0.0
    }
   },
@@ -1964,6 +2178,49 @@
     "start": 136.575,
     "markt_start": 437.4,
     "seit": 0.07
+   }
+  },
+  {
+   "key": "67efe0ee5bc362:NBIS",
+   "ticker": "NBIS",
+   "titel": "Questions Mount as Outages Hit Microsoft, Banks, FAA, and NSA | EWTN News Nightly",
+   "titel_original": "Questions Mount as Outages Hit Microsoft, Banks, FAA, and NSA | EWTN News Nightly",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE53VlJJWC1Bamk0TW9FZy1TREw0QTU4M0FYbl94U1dQa3BZc3h4dHNMVlN5VWNxM1JpWU9JUE1fWmR5eU5DQXdvRk1EbW1HX2VxUEZTYThYR2U?oc=5",
+   "quelle": "EWTN News",
+   "zeit": "2026-12-30T20:46:45Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Questions Mount as Outages Hit Microsoft, Banks, FAA, and NSA | EWTN News Nightly",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-30T22:26:52Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 12,
+    "mittel": -2.31,
+    "streuung": 1.42,
+    "treffer": null,
+    "mittel_3d": -4.29,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.6,
+    -0.2
+   ],
+   "reaktion": {
+    "vergleich": "CRWV,SMH",
+    "start": 88.18,
+    "markt_start": 153.44458934742534,
+    "seit": 0.02
    }
   },
   {
