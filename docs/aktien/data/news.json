@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-30T22:56:52Z",
+ "stand": "2026-12-30T22:59:03Z",
  "meldungen": [
   {
    "key": "74d3face204f01:NVDA",
@@ -2256,6 +2256,49 @@
    }
   },
   {
+   "key": "08c69e533dd7b4:NVDA",
+   "ticker": "NVDA",
+   "titel": "City Council approves revised $35 million deal with Microsoft",
+   "titel_original": "City Council approves revised $35 million deal with Microsoft",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQMV9mM2ZFZU8xcFlCdnk5YXdaUnA4cmQyZ2pZR25pUFZKYnNFMV9aVFR2Nng3eXU4SUFSSlhXbjhqZDd5SjVoUW0xZXkxdVc0M0VOaXFoVXBRdFBrdmducEc2Z0ZrZFozampLRi1UZzhFQ2NfN0dySWN0X2QxYk9veHdpTmZlTTY4Z093c013NURaVXd2YWJLWUNYdkRFZHViM3AwQ1prUVNCdlc5dG8wNVNVcUh4NmktOWh5cTBzZ2U1WG8tMWpoaERnSjB0SndNQmVGM3FzUGlzN1QxbUFsWnlkUEw?oc=5",
+   "quelle": "wyomingnewsnow.tv",
+   "zeit": "2026-12-30T21:33:00Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "City Council approves revised $35 million deal with Microsoft",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-30T22:58:59Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 12,
+    "mittel": 0.55,
+    "streuung": 1.42,
+    "treffer": null,
+    "mittel_3d": 1.05,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    0.9
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 136.67,
+    "markt_start": 437.14,
+    "seit": 0.0
+   }
+  },
+  {
    "key": "6323d5dd77789d:NVDA",
    "ticker": "NVDA",
    "titel": "Nvidia: Setting Out My Top Pick For 2027 (Rating Upgrade) (NASDAQ:NVDA)",
@@ -2288,6 +2331,92 @@
    "erwartung": [
     -0.4,
     1.2
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 136.67,
+    "markt_start": 437.14,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "de33973528cae1:NVDA",
+   "ticker": "NVDA",
+   "titel": "SpaceX, Anthropic, Palo Alto, Okta, Oracle, Nvidia, and More Stocks That Explain Today’s Market",
+   "titel_original": "SpaceX, Anthropic, Palo Alto, Okta, Oracle, Nvidia, and More Stocks That Explain Today’s Market",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1RYUVjQzhFa25iQXdYbC1XSHk2Z21tbWd3ZVAtY1RhdVFuMUt4dDVRUVRQZ1c4NzBqTGFIQncyNW1IUU9zR2lrRzVhTzcwVG9IaE84NGRJdFZ2ZkpmMUNIQlY4dFo?oc=5",
+   "quelle": "Barron's",
+   "zeit": "2026-12-30T21:25:00Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "oracle"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "SpaceX, Anthropic, Palo Alto, Okta, Oracle, Nvidia, and More Stocks That Explain Today’s Market",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-30T22:58:59Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 12,
+    "mittel": 0.55,
+    "streuung": 1.42,
+    "treffer": null,
+    "mittel_3d": 1.05,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    0.9
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 136.67,
+    "markt_start": 437.14,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "e848ad1d6df73d:NVDA",
+   "ticker": "NVDA",
+   "titel": "US Stocks Fall For Third Day as Tech Drops on Mounting AI Worry",
+   "titel_original": "US Stocks Fall For Third Day as Tech Drops on Mounting AI Worry",
+   "link": "https://finance.yahoo.com/video/us-stocks-fall-third-day-212436391.html?.tsrc=rss",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-30T21:24:36Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "meta"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "US Stocks Fall For Third Day as Tech Drops on Mounting AI Worry",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-30T22:58:59Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 12,
+    "mittel": 0.55,
+    "streuung": 1.42,
+    "treffer": null,
+    "mittel_3d": 1.05,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    0.9
    ],
    "reaktion": {
     "vergleich": "SMH",
@@ -2693,6 +2822,49 @@
     "vergleich": "CRWV,SMH",
     "start": 88.2,
     "markt_start": 153.38472805334956,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "f0d95bb59d4b67:NVDA",
+   "ticker": "NVDA",
+   "titel": "Microsoft AI chief predicts major rogue AI incident, medical breakthroughs in 2027 By Reuters",
+   "titel_original": "Microsoft AI chief predicts major rogue AI incident, medical breakthroughs in 2027 By Reuters",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQcVAzTE1uQ2RraWxBaHEyS2dwVGs0TVNyc3NLeFlsOG9IaWx3MFg4M2ZWMjUtTUlxNmplaU5YTjFiM0VFXzhseTl2N0pQODItbnJEbFcwaWI5a1FXdGFmVmlPbGw0ZGs4LXBkbG9iZ3lNdEE2aTZtTmFEWWQ0MUxWc0FVdUloMV9Ed05zQVJScU9kWFBuV3A4QkctQU55UFBSTzV1aGY1ZElUSHZuVnM3TTl5a3JKWE4xMHVxemU1MUhHdW1iNkZzejMwRlk0bVFRR0pidw?oc=5",
+   "quelle": "Investing.com",
+   "zeit": "2026-12-30T21:01:01Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Microsoft AI chief predicts major rogue AI incident, medical breakthroughs in 2027 By Reuters",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-30T22:58:59Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 12,
+    "mittel": 0.55,
+    "streuung": 1.42,
+    "treffer": null,
+    "mittel_3d": 1.05,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    0.9
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 136.67,
+    "markt_start": 437.14,
     "seit": 0.0
    }
   },
@@ -5112,6 +5284,51 @@
     "1h": 1.26,
     "1h_b": 0.95,
     "seit": 0.68
+   }
+  },
+  {
+   "key": "fd67527c0c5df5:NVDA",
+   "ticker": "NVDA",
+   "titel": "NVIDIA Aktie News: NVIDIA am Mittwochabend mit negativen Vorzeichen | 30.12.26",
+   "titel_original": "NVIDIA Aktie News: NVIDIA am Mittwochabend mit negativen Vorzeichen | 30.12.26",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRDBVc19EREVpV1BEWTRwdFNoai1rLWVFbllfTlVsUkdzOUhaanh0dkJxOUU3N2NQRmpfeEJhWjVnU1BjQ0VNVzJjSVFHZXlOWnpIZ0hWTTQxUjlWNlBzZHk0QlgzUUttV2c5X1dhYnhJa3A5TDdCTHd2dElFMXNuRmRLd2d4RFhCZnZ6a3BZbS1kdVpH?oc=5",
+   "quelle": "finanzen.ch",
+   "zeit": "2026-12-30T19:27:13Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "NVIDIA Aktie News: NVIDIA am Mittwochabend mit negativen Vorzeichen | 30.12.26",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-30T22:58:59Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 12,
+    "mittel": 0.55,
+    "streuung": 1.42,
+    "treffer": null,
+    "mittel_3d": 1.05,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    0.9
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 135.51,
+    "markt_start": 435.0601,
+    "15m": 0.38,
+    "15m_b": 0.13,
+    "1h": 0.6,
+    "1h_b": 0.1,
+    "seit": 0.86
    }
   },
   {
