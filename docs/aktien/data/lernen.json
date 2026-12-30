@@ -1,7 +1,7 @@
 {
- "stand": "2026-12-30T15:55:34Z",
- "faelle": 972,
- "offen": 45,
+ "stand": "2026-12-30T16:10:28Z",
+ "faelle": 973,
+ "offen": 44,
  "kurve": [
   {
    "woche": "2026-W50",
@@ -26,8 +26,8 @@
   },
   {
    "woche": "2026-W53",
-   "faelle": 98,
-   "treffer": 0.47,
+   "faelle": 99,
+   "treffer": 0.45,
    "fehler": 2.0,
    "fehler_ki": null
   }
@@ -50,16 +50,16 @@
    "mittel": 0.24,
    "streuung": 2.63,
    "treffer": 0.54,
-   "mittel_3d": -0.17,
+   "mittel_3d": -0.16,
    "verlaesslich": "unklar"
   },
   {
    "kategorie": "Analysten",
    "richtung": 1,
-   "n": 56,
-   "mittel": -0.08,
-   "streuung": 2.88,
-   "treffer": 0.52,
+   "n": 57,
+   "mittel": -0.1,
+   "streuung": 2.85,
+   "treffer": 0.51,
    "mittel_3d": -0.1,
    "verlaesslich": "unklar"
   },
@@ -69,7 +69,7 @@
    "n": 56,
    "mittel": 0.12,
    "streuung": 2.51,
-   "treffer": 0.5,
+   "treffer": 0.48,
    "mittel_3d": 0.23,
    "verlaesslich": "unklar"
   },
@@ -494,8 +494,8 @@
   "AAPL": {
    "n": 167,
    "mittel": -0.67,
-   "streuung": 3.03,
-   "treffer": 0.51,
+   "streuung": 3.02,
+   "treffer": 0.5,
    "mittel_3d": 0.03,
    "verlaesslich": "unklar"
   },
@@ -524,9 +524,9 @@
    "verlaesslich": "gut"
   },
   "NVDA": {
-   "n": 252,
-   "mittel": 1.5,
-   "streuung": 1.7,
+   "n": 253,
+   "mittel": 1.49,
+   "streuung": 1.71,
    "treffer": 0.48,
    "mittel_3d": 2.94,
    "verlaesslich": "unklar"
@@ -537,7 +537,7 @@
    "regel": "Kurs: steigt",
    "richtung": 1,
    "n": 78,
-   "treffer": 0.53
+   "treffer": 0.51
   },
   {
    "regel": "Produkt: launch",
@@ -546,16 +546,16 @@
    "treffer": 0.54
   },
   {
+   "regel": "Analysten: upgrade",
+   "richtung": 1,
+   "n": 50,
+   "treffer": 0.5
+  },
+  {
    "regel": "Recht: klage",
    "richtung": -1,
    "n": 49,
    "treffer": 0.49
-  },
-  {
-   "regel": "Analysten: upgrade",
-   "richtung": 1,
-   "n": 49,
-   "treffer": 0.51
   },
   {
    "regel": "Kurs: stürzt",
