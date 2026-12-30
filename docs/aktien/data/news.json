@@ -1,6 +1,555 @@
 {
- "stand": "2026-12-30T22:26:56Z",
+ "stand": "2026-12-30T22:41:56Z",
  "meldungen": [
+  {
+   "key": "a92d62056673f2:NVDA",
+   "ticker": "NVDA",
+   "titel": "I'm Calling It: Nvidia Will Be a Very Different Stock After Jan. 3, 2027 for 1 Reason",
+   "titel_original": "I'm Calling It: Nvidia Will Be a Very Different Stock After Jan. 3, 2027 for 1 Reason",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcGhKZnRGVHllMEE3ZDFsTVlQNzdNS3FTWnR4UUtYSmRfeG9xalR1SVQtVlRaa0Yybk11WkZEdy1JWGsxbkREOWpSNmhpX2pKODhnREpDS0ZQYkh4UVNDMng5bFJMRHNMcWozaVJIamtWbHZmU3FGemxNRHRIRGYtT1FSZXBjd1BnVHRDSW5YMXZSNENKM1ByYk8zTzZ4T2U0VHNyOGxuTTJTTnBYRm5DQ2EwWWpBVXRSMjh4Smh6WTBxYVE?oc=5",
+   "quelle": "The Motley Fool",
+   "zeit": "2026-12-30T22:37:02Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "I'm Calling It: Nvidia Will Be a Very Different Stock After Jan. 3, 2027 for 1 Reason",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-30T22:41:51Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 12,
+    "mittel": 0.55,
+    "streuung": 1.42,
+    "treffer": null,
+    "mittel_3d": 1.05,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    0.9
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 136.67,
+    "markt_start": 437.14,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "80ef27f209824b:IONQ",
+   "ticker": "IONQ",
+   "titel": "Rigetti Computing vs. IonQ: Which Is the Better Quantum Computing Stock to Own for the Next 5 Years?",
+   "titel_original": "Rigetti Computing vs. IonQ: Which Is the Better Quantum Computing Stock to Own for the Next 5 Years?",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNaEI2X2NqNU1YZEpaSVZsc21sWXM3cmRCeURnd1FYOWdjUVEyY2J1UWJ5TTZ6OE9rZlZPc1ZxLUotQVNkZUpkMmJpZ2J6dVlkbkVoY2FkandfbVl2dHFKeW5ZNkFtTlI1UEQ1RkdBOF9SM3B0MmFKekxaUkJPSk9iQ0lvYlJNck9sbjRYampRalJOMlRBSWJzVm1udllnRHZLRmxmWW9ma0szaEtCX3RmX3RuUTBsdklZcnJORnJwWndZS1BqNzhSWDFjdm9ReXJWQWV0TDljTQ?oc=5",
+   "quelle": "The Motley Fool",
+   "zeit": "2026-12-30T22:37:02Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "quanten-thema"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Rigetti Computing vs. IonQ: Which Is the Better Quantum Computing Stock to Own for the Next 5 Years?",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-30T22:41:51Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 12,
+    "mittel": 0.92,
+    "streuung": 2.88,
+    "treffer": null,
+    "mittel_3d": 1.38,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.1,
+    1.8
+   ],
+   "reaktion": {
+    "vergleich": "QBTS,RGTI",
+    "start": 33.92,
+    "markt_start": 9.604202205284935,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "80ef27f209824b:RGTI",
+   "ticker": "RGTI",
+   "titel": "Rigetti Computing vs. IonQ: Which Is the Better Quantum Computing Stock to Own for the Next 5 Years?",
+   "titel_original": "Rigetti Computing vs. IonQ: Which Is the Better Quantum Computing Stock to Own for the Next 5 Years?",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNaEI2X2NqNU1YZEpaSVZsc21sWXM3cmRCeURnd1FYOWdjUVEyY2J1UWJ5TTZ6OE9rZlZPc1ZxLUotQVNkZUpkMmJpZ2J6dVlkbkVoY2FkandfbVl2dHFKeW5ZNkFtTlI1UEQ1RkdBOF9SM3B0MmFKekxaUkJPSk9iQ0lvYlJNck9sbjRYampRalJOMlRBSWJzVm1udllnRHZLRmxmWW9ma0szaEtCX3RmX3RuUTBsdklZcnJORnJwWndZS1BqNzhSWDFjdm9ReXJWQWV0TDljTQ?oc=5",
+   "quelle": "The Motley Fool",
+   "zeit": "2026-12-30T22:37:02Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "quanten-thema"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Rigetti Computing vs. IonQ: Which Is the Better Quantum Computing Stock to Own for the Next 5 Years?",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-30T22:41:51Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 12,
+    "mittel": -0.99,
+    "streuung": 1.34,
+    "treffer": null,
+    "mittel_3d": -2.43,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.0,
+    0.3
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,QBTS",
+    "start": 10.47,
+    "markt_start": 17.286850493944815,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "e4f9f69b25826a:NVDA",
+   "ticker": "NVDA",
+   "titel": "Nvidia-linked stock hits 52-week high despite declining revenue",
+   "titel_original": "Nvidia-linked stock hits 52-week high despite declining revenue",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbU5iNkZtempmMGVKZlVEMTFTdk1hQnVnSXQwUDV2eGFpZzdzcllxb2pSZmo2dDRaM0J5bmZmNGNIUXVwUUdaRFg1Q0daM2ZJUDdydjU0bHZMMk94UDhyMnVaTTVjcW90OGZvQXFWcTRQZ0FnbUpWTUo4T1JwSF9XWFZQcXl1MHJZbXA4Rmo0UzJhUFdyNHlKalZ2Tjdqa1ZlNUNkZk1USy1TMUh2SVpjeC03Yw?oc=5",
+   "quelle": "TheStreet",
+   "zeit": "2026-12-30T22:37:00Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Nvidia-linked stock hits 52-week high despite declining revenue",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-30T22:41:51Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 12,
+    "mittel": 0.55,
+    "streuung": 1.42,
+    "treffer": null,
+    "mittel_3d": 1.05,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    0.9
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 136.67,
+    "markt_start": 437.14,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "d20e37ebcd5248:NVDA",
+   "ticker": "NVDA",
+   "titel": "SK hynix (NASDAQ:SKHY) Shares Down 1.1% - What's Next?",
+   "titel_original": "SK hynix (NASDAQ:SKHY) Shares Down 1.1% - What's Next?",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUjdyR0I4RU1YWUFlaFJPYUhtYUtXa0U1U0FmY1MxUnJJdmxncktieDdFM2lhU3VDdXJUSzJ4QlZKdEtpT2VjZTlIS3JTVTlKaUl0MGNTeU9ia0dyUHRSX1pJUTJ5ZDd6cVFrSmNzSWl4a3F5OUdlSHdhLU1IV0JsSW9MTDJ6aTd5SFpRTzdFdF9UZE94dHU5TTNwN0pyQzhBY2xEcGxVWmF3dw?oc=5",
+   "quelle": "MarketBeat",
+   "zeit": "2026-12-30T22:35:11Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "sk-hynix"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "SK hynix (NASDAQ:SKHY) Shares Down 1.1% - What's Next?",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-30T22:41:51Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 12,
+    "mittel": 0.55,
+    "streuung": 1.42,
+    "treffer": null,
+    "mittel_3d": 1.05,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    0.9
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 136.67,
+    "markt_start": 437.14,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "49fe7aab0efb08:IONQ",
+   "ticker": "IONQ",
+   "titel": "IonQ (NYSE:IONQ) Shares Climb 6.1% - Time to Buy?",
+   "titel_original": "IonQ (NYSE:IONQ) Shares Climb 6.1% - Time to Buy?",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUXhrUEd6dGlBeUNBUTRaSmg2dWJuVTRWYUdtY3FhY0l5OWhuRk1RUFI0WWc2MHlfdzU4NlgzX3lfYS1oRlZnV0xDRnpTYnJla1hfdFRhcV83dDdKbnBrRVNWMkdqdkpFRnFMSjRnRU1CRXlWTndTVUMycWhjMVR3S0MwdWdMdHFySjFyOW9qb3V1RXJiLUhRTUQ2QmdHWDlHX1F2bg?oc=5",
+   "quelle": "MarketBeat",
+   "zeit": "2026-12-30T22:35:11Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IonQ (NYSE:IONQ) Shares Climb 6.1% - Time to Buy?",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-30T22:41:51Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 12,
+    "mittel": 0.92,
+    "streuung": 2.88,
+    "treffer": null,
+    "mittel_3d": 1.38,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.1,
+    1.8
+   ],
+   "reaktion": {
+    "vergleich": "QBTS,RGTI",
+    "start": 33.92,
+    "markt_start": 9.604202205284935,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "be9a12bf61e8d6:NBIS",
+   "ticker": "NBIS",
+   "titel": "CoreWeave (NASDAQ:CRWV) Shares Down 4.7% - Here's What Happened",
+   "titel_original": "CoreWeave (NASDAQ:CRWV) Shares Down 4.7% - Here's What Happened",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQUJwYks2TElFNzFaYjF1MEdPNzAwVk1OWUk3VW1XYmtvSENkVVFFcElRRVU0ZHRYVktpZVJUZzN6ejRYSG9seFNKUkdrN0IzQXRqV2FjZmowdzA2RVF1cFVFUkxJcHBWSmdTd01TaTRJRGRjeGU5NGhXRTVPdXhudFl4T0FaOERPdjJycFVlTjkxTHgzak1WZEJsYmhLazhMM2VLV240ODJPS0V5N3R0VWZhYUtWMVk?oc=5",
+   "quelle": "MarketBeat",
+   "zeit": "2026-12-30T22:35:10Z",
+   "via": "coreweave",
+   "via_name": "CoreWeave",
+   "knoten": [
+    "coreweave"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "CoreWeave (NASDAQ:CRWV) Shares Down 4.7% - Here's What Happened",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-30T22:41:51Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 12,
+    "mittel": -2.31,
+    "streuung": 1.42,
+    "treffer": null,
+    "mittel_3d": -4.29,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.6,
+    -0.2
+   ],
+   "reaktion": {
+    "vergleich": "CRWV,SMH",
+    "start": 88.2,
+    "markt_start": 153.38472805334956,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "1c5277a26d72ef:NBIS",
+   "ticker": "NBIS",
+   "titel": "Nebius Group (NASDAQ:NBIS) Stock Price Down 3.2% - Here's What Happened",
+   "titel_original": "Nebius Group (NASDAQ:NBIS) Stock Price Down 3.2% - Here's What Happened",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNUWlqbjN3MnpjLW5NeDNpWjZWeWRJWnBkci1FeVNVeGd4Vnl2eXF2OUEwbWR1MjMyeGdRc0l2alNoZ2ozSXBFVGtiXzBQX3VYZktZNDNZRXFHam14UWF4Y0Q1dTgtSGRBU1dNWU9lN2RYV1M3Q1ZlRjNra3d0QWdxT2FfZ3J5ME9KOGNFTldMZFhjRjY1VUVYWnFYN0k1enVMelhlOUlkQnY3d0hkR1RfTTh4azlIeUpvU1JfUFZkMUxVQQ?oc=5",
+   "quelle": "MarketBeat",
+   "zeit": "2026-12-30T22:35:09Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Nebius Group (NASDAQ:NBIS) Stock Price Down 3.2% - Here's What Happened",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-30T22:41:51Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 12,
+    "mittel": -2.31,
+    "streuung": 1.42,
+    "treffer": null,
+    "mittel_3d": -4.29,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.6,
+    -0.2
+   ],
+   "reaktion": {
+    "vergleich": "CRWV,SMH",
+    "start": 88.2,
+    "markt_start": 153.38472805334956,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "09d79eba0cd19a:QBTS",
+   "ticker": "QBTS",
+   "titel": "D-Wave Quantum (NASDAQ:QBTS) Shares Down 2% - What's Next?",
+   "titel_original": "D-Wave Quantum (NASDAQ:QBTS) Shares Down 2% - What's Next?",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPT0ZQYU5PX1ZQTExZWUVZWWRYZjdhdzJoMEpsVUM5bzBPdE9xS04zcHlscEhnbzFvOFJSQkM5VHRmMTVNRllVZm5NNmxiUGRTX0Q1YUdKekxJa3gwdll3THRPbm12RmxIcEE3Q1hzTk4yTWdTczBkVkVRdHJZcGs2eUZ3aFpTSzVScFFCUzJaNGJkNi04cE9MekFJR2RpdElWNkYwdEc3NDdFZDBpTzMzMw?oc=5",
+   "quelle": "MarketBeat",
+   "zeit": "2026-12-30T22:35:09Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "quanten-thema"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "D-Wave Quantum (NASDAQ:QBTS) Shares Down 2% - What's Next?",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-30T22:41:51Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": 0.44,
+    "streuung": 3.03,
+    "treffer": null,
+    "mittel_3d": 0.99,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.3,
+    1.7
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,RGTI",
+    "start": 8.81,
+    "markt_start": 18.845222206172046,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "0d85a32dec5127:AAPL",
+   "ticker": "AAPL",
+   "titel": "TSMC Aktienanalyse: Umsatz plus 41 Prozent, Kurs 30 Prozent unter dem Oktober-Rekord, Exportgesetz vor der Tür – wie viel Washington steckt in der TSMC Aktie?",
+   "titel_original": "TSMC Aktienanalyse: Umsatz plus 41 Prozent, Kurs 30 Prozent unter dem Oktober-Rekord, Exportgesetz vor der Tür – wie viel Washington steckt in der TSMC Aktie?",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZklzbXdacl9oUmZIWmd3SlF4RWJQZFFFTHNVZlJiVjFhY2dmR3l1ZC0yazJ5MGh3ZDRrN3pRaEJEUzBady1aQldxcHhIcVpHY2I3aHZuZkNQdHdtRERFWDBTcUJ4TGtXMndjT3FpbWtGbjZSajNKa01zb1VUemlKVFRsMllqcnRRSUZZRVFNLWQzWk9Gc0lwQWplTFRoekpZUzFB?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-30T22:33:01Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "tsmc"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "TSMC Aktienanalyse: Umsatz plus 41 Prozent, Kurs 30 Prozent unter dem Oktober-Rekord, Exportgesetz vor der Tür – wie viel Washington steckt in der TSMC Aktie?",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-30T22:41:51Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 12,
+    "mittel": 1.09,
+    "streuung": 1.16,
+    "treffer": null,
+    "mittel_3d": 1.84,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.2,
+    1.0
+   ],
+   "reaktion": {
+    "vergleich": "XLK",
+    "start": 339.98,
+    "markt_start": 165.25,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "b4ee64eb4f203b:NVDA",
+   "ticker": "NVDA",
+   "titel": "Reichste Menschen: Carlos Slim überholt Nvidia-Chef Huang",
+   "titel_original": "Reichste Menschen: Carlos Slim überholt Nvidia-Chef Huang",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA0ZF9nWjZFWEhRUWVCYTloMmt5MGNxTld2dy1HQ3YydmNxSnUtSnJCOHNmUXQ0d0dSdzlJNFBIUlNsTF9CX0FIaXRfbGpFTVA2UkNJQ08xSVJUZkJ3Y2F3UFRuUmxUdG9VTGpGZzVKdHR1MFJqcHpON2djdHN2TnM?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-30T22:33:01Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Reichste Menschen: Carlos Slim überholt Nvidia-Chef Huang",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-30T22:41:51Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 12,
+    "mittel": 0.55,
+    "streuung": 1.42,
+    "treffer": null,
+    "mittel_3d": 1.05,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    0.9
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 136.67,
+    "markt_start": 437.14,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "0d85a32dec5127:NVDA",
+   "ticker": "NVDA",
+   "titel": "TSMC Aktienanalyse: Umsatz plus 41 Prozent, Kurs 30 Prozent unter dem Oktober-Rekord, Exportgesetz vor der Tür – wie viel Washington steckt in der TSMC Aktie?",
+   "titel_original": "TSMC Aktienanalyse: Umsatz plus 41 Prozent, Kurs 30 Prozent unter dem Oktober-Rekord, Exportgesetz vor der Tür – wie viel Washington steckt in der TSMC Aktie?",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZklzbXdacl9oUmZIWmd3SlF4RWJQZFFFTHNVZlJiVjFhY2dmR3l1ZC0yazJ5MGh3ZDRrN3pRaEJEUzBady1aQldxcHhIcVpHY2I3aHZuZkNQdHdtRERFWDBTcUJ4TGtXMndjT3FpbWtGbjZSajNKa01zb1VUemlKVFRsMllqcnRRSUZZRVFNLWQzWk9Gc0lwQWplTFRoekpZUzFB?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-30T22:33:01Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "tsmc"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "TSMC Aktienanalyse: Umsatz plus 41 Prozent, Kurs 30 Prozent unter dem Oktober-Rekord, Exportgesetz vor der Tür – wie viel Washington steckt in der TSMC Aktie?",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-30T22:41:51Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 12,
+    "mittel": 0.55,
+    "streuung": 1.42,
+    "treffer": null,
+    "mittel_3d": 1.05,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    0.9
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 136.67,
+    "markt_start": 437.14,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "29ef57e7e4737d:NBIS",
+   "ticker": "NBIS",
+   "titel": "Microsoft AI chief predicts serious loss-of-control incident in 2027 as agents become ‘smarter and more capable than any human’ and harder to turn off",
+   "titel_original": "Microsoft AI chief predicts serious loss-of-control incident in 2027 as agents become ‘smarter and more capable than any human’ and harder to turn off",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQaGFCdDlrbXdpTXlDOUthVVpQYmdHemVYWXFGLWw2S05rS2h1aG1mbC1rMDE5SUxQRFRlNmIxQlNvakw0Ty0wa0pHTkEzZ2o2M1NNbFVJVnBoejFJN2xodjhvNUxSYThySG5tNnBGcVFUWnRsakxwVVJqbFZzY2hkelhsOFZXRFlzblN2QWNJcVEzdE0tQTBQZXJlTmJqaTZK?oc=5",
+   "quelle": "Investor Junkie",
+   "zeit": "2026-12-30T22:27:17Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Microsoft AI chief predicts serious loss-of-control incident in 2027 as agents become ‘smarter and more capable than any human’ and harder to turn off",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-30T22:41:51Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 12,
+    "mittel": -2.31,
+    "streuung": 1.42,
+    "treffer": null,
+    "mittel_3d": -4.29,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.6,
+    -0.2
+   ],
+   "reaktion": {
+    "vergleich": "CRWV,SMH",
+    "start": 88.2,
+    "markt_start": 153.38472805334956,
+    "seit": 0.0
+   }
+  },
   {
    "key": "936cbab68bc7b7:NVDA",
    "ticker": "NVDA",
