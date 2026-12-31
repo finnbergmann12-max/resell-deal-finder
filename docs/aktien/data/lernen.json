@@ -1,7 +1,7 @@
 {
- "stand": "2026-12-31T16:30:13Z",
- "faelle": 1021,
- "offen": 34,
+ "stand": "2026-12-31T16:44:46Z",
+ "faelle": 1022,
+ "offen": 33,
  "kurve": [
   {
    "woche": "2026-W50",
@@ -26,8 +26,8 @@
   },
   {
    "woche": "2026-W53",
-   "faelle": 147,
-   "treffer": 0.45,
+   "faelle": 148,
+   "treffer": 0.44,
    "fehler": 2.03,
    "fehler_ki": null
   }
@@ -287,9 +287,9 @@
    "kategorie": "Kurs",
    "richtung": -1,
    "n": 17,
-   "mittel": 0.66,
+   "mittel": 0.68,
    "streuung": 2.63,
-   "treffer": 0.35,
+   "treffer": 0.29,
    "mittel_3d": 1.67,
    "verlaesslich": "mittel"
   },
@@ -316,9 +316,9 @@
   {
    "kategorie": "Kapital",
    "richtung": 0,
-   "n": 14,
-   "mittel": -0.05,
-   "streuung": 3.16,
+   "n": 15,
+   "mittel": -0.02,
+   "streuung": 3.05,
    "treffer": null,
    "mittel_3d": -0.14,
    "verlaesslich": "unklar"
@@ -524,10 +524,10 @@
    "verlaesslich": "unklar"
   },
   "NVDA": {
-   "n": 267,
+   "n": 268,
    "mittel": 1.38,
    "streuung": 1.72,
-   "treffer": 0.48,
+   "treffer": 0.47,
    "mittel_3d": 2.68,
    "verlaesslich": "unklar"
   }
@@ -590,8 +590,8 @@
   {
    "regel": "Kapital: aktienrückkauf",
    "richtung": 1,
-   "n": 18,
-   "treffer": 0.56
+   "n": 19,
+   "treffer": 0.58
   },
   {
    "regel": "Politik: export ban",
