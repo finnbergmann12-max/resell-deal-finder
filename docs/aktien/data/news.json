@@ -1,6 +1,50 @@
 {
- "stand": "2026-12-31T23:32:22Z",
+ "stand": "2026-12-31T23:46:54Z",
  "meldungen": [
+  {
+   "key": "3ac24b3cdaff46:NVDA",
+   "ticker": "NVDA",
+   "titel": "Samsung is projected to overtake SK Hynix in AI memory next year",
+   "titel_original": "Samsung is projected to overtake SK Hynix in AI memory next year",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxObHlxZGx5U0VZYkhYZlgyV1VNTEY0ZlNDdWRNMHdPTnI0WHpkdGp2dEgzVldKMUlOS0VVSTBIdXpMQjE3SUU4YUxjR2FwRjJ6ZUhDRkJEcXV5aUFxU3RsWjZxSndMR0pVNk5pdkhQTGhQOTVjejhNbk5QOXJhSGxNSHFkbU5ZNXM0NktOLTNnbUNXVU1xOC1IX2ZTdzhqNDcwS3BNd1B0am8zYlNrSHEybXEtbkRUcGE5eUJtWE0yVzkzc0RveEEtRm5WOFY?oc=5",
+   "quelle": "TechRadar",
+   "zeit": "2026-12-31T23:40:00Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "samsung",
+    "sk-hynix"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Samsung is projected to overtake SK Hynix in AI memory next year",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-31T23:46:49Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": 0.49,
+    "streuung": 1.37,
+    "treffer": null,
+    "mittel_3d": 0.9,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    0.9
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 134.85,
+    "markt_start": 431.04,
+    "seit": 0.0
+   }
+  },
   {
    "key": "4d6a2d49df3394:NVDA",
    "ticker": "NVDA",
@@ -7558,6 +7602,53 @@
     "seit": 0.63,
     "1h": -0.15,
     "1h_b": -0.26
+   }
+  },
+  {
+   "key": "a15d79aba8ff0c:NVDA",
+   "ticker": "NVDA",
+   "titel": "Drei Tech-Aktien für 2027: Warum ein Analyst Nvidia, Microsoft und Salesforce zu seinen Top-Picks macht",
+   "titel_original": "Drei Tech-Aktien für 2027: Warum ein Analyst Nvidia, Microsoft und Salesforce zu seinen Top-Picks macht",
+   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPWkhiN2VqS2pFUkhZc0o4T0dIWnhNVXVWZmo1LV9JaE5nRXV3TmNkaXRKOHk1MENsRFJiZldHdm9ZeVcxY1VzNk5ELUhkcjNFTlhsNkdweTRpTVdnVEJVVDJONFhZZ3RuNHg0SHhtbGF2OUVTZlJSa1UzdDBPUjNjWS00Y1JvUWdlYkQ2bGZHakc5SDhZZHh6aUdueEdGLWRZcFVaZXFVUDd0QUhtUFRJR1l1NWR6WE8ycHdWU1NGcWlMTGVTcEhfblhzSHJ0UDNTY3FBbkFjWXdjdkRaeHUwNjQyUjZQWEV4MHlmZFZURHowRGdXRktCTXBxODdkdmdRYVE?oc=5",
+   "quelle": "FinanzNachrichten.de",
+   "zeit": "2026-12-31T17:41:00Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Drei Tech-Aktien für 2027: Warum ein Analyst Nvidia, Microsoft und Salesforce zu seinen Top-Picks macht",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-31T23:46:49Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": 0.49,
+    "streuung": 1.37,
+    "treffer": null,
+    "mittel_3d": 0.9,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    0.9
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 134.0501,
+    "markt_start": 427.57,
+    "15m": 0.1,
+    "15m_b": -0.03,
+    "1h": -0.0,
+    "1h_b": -0.09,
+    "seit": 0.6
    }
   },
   {
@@ -36796,6 +36887,100 @@
     "15m_b": 0.19,
     "1h": -0.57,
     "1h_b": 0.19
+   }
+  },
+  {
+   "key": "e38d8715d68192:AAPL",
+   "ticker": "AAPL",
+   "titel": "Taiwan Must Keep 11 Days of Gas; TSMC Takes 9% of Power",
+   "titel_original": "Taiwan Must Keep 11 Days of Gas; TSMC Takes 9% of Power",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA1aEw4YmlBT1dyVWRsVWJ1QmJZd3ItRzRHV2N6VzdOTzlMY3ZlUFcybEMxR2M5TWg0am1uNVZaYW9HeU5NcnYxUGcxWVZGS0h6LVJfUDNyeG1tcEdXRUVwMGZMMVBOZm9vX2F3?oc=5",
+   "quelle": "FourWeekMBA",
+   "zeit": "2026-12-31T02:21:34Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "tsmc"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Taiwan Must Keep 11 Days of Gas; TSMC Takes 9% of Power",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-31T23:46:49Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": 1.01,
+    "streuung": 1.15,
+    "treffer": null,
+    "mittel_3d": 1.64,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.2,
+    1.0
+   ],
+   "reaktion": {
+    "vergleich": "XLK",
+    "start": 339.81,
+    "markt_start": 165.2,
+    "15m": -0.73,
+    "15m_b": -0.03,
+    "1h": -0.73,
+    "1h_b": -0.03,
+    "seit": -0.73
+   }
+  },
+  {
+   "key": "e38d8715d68192:NVDA",
+   "ticker": "NVDA",
+   "titel": "Taiwan Must Keep 11 Days of Gas; TSMC Takes 9% of Power",
+   "titel_original": "Taiwan Must Keep 11 Days of Gas; TSMC Takes 9% of Power",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA1aEw4YmlBT1dyVWRsVWJ1QmJZd3ItRzRHV2N6VzdOTzlMY3ZlUFcybEMxR2M5TWg0am1uNVZaYW9HeU5NcnYxUGcxWVZGS0h6LVJfUDNyeG1tcEdXRUVwMGZMMVBOZm9vX2F3?oc=5",
+   "quelle": "FourWeekMBA",
+   "zeit": "2026-12-31T02:21:34Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "tsmc"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Taiwan Must Keep 11 Days of Gas; TSMC Takes 9% of Power",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-31T23:46:49Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": 0.49,
+    "streuung": 1.37,
+    "treffer": null,
+    "mittel_3d": 0.9,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    0.9
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 136.575,
+    "markt_start": 437.4,
+    "15m": -0.57,
+    "15m_b": 0.41,
+    "1h": -0.57,
+    "1h_b": 0.41,
+    "seit": -1.26
    }
   },
   {
@@ -82780,6 +82965,55 @@
    }
   },
   {
+   "key": "eb1367dc5a4fd5:NVDA",
+   "ticker": "NVDA",
+   "titel": "SK Hynix bestellt DUV-Lithografiesysteme von ASML für 6,9 Milliarden Dollar",
+   "titel_original": "SK Hynix bestellt DUV-Lithografiesysteme von ASML für 6,9 Milliarden Dollar",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNbkZwNnpvTEc4R3Y4bnQxS05ZRHU4dFB0SjZSeGpZbVV0MnB3S2JabVJWY1pGNERSVlpLUFc2WDk1N1YwdUpBV3EybkFEWXZGeWNJQUlIMVdJMnl3UHpuUUxWUnh6TFAwNERYT0ZkVW5uMk1mZVZ6SDN0d3JVeXNUYkNObEtuQ3dwQTRVa2JodFhPS0RhYXljMkZyRjhHYWYxQmR0cjQ4UW4yZG5mM2JNeERCVHUzaHVXSG1BbFhlbHRXVXNGbm9RNWdyVzBoeUpuVGtaQUNZdw?oc=5",
+   "quelle": "Investing.com Deutsch",
+   "zeit": "2026-12-30T08:41:00Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "sk-hynix"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "SK Hynix bestellt DUV-Lithografiesysteme von ASML für 6,9 Milliarden Dollar",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-31T23:46:49Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": 0.49,
+    "streuung": 1.37,
+    "treffer": null,
+    "mittel_3d": 0.9,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    0.9
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 140.1,
+    "markt_start": 444.125,
+    "15m": -1.93,
+    "15m_b": -1.7,
+    "1h": -1.93,
+    "1h_b": -1.7,
+    "1d": -3.07,
+    "1d_b": -0.59,
+    "seit": -3.75
+   }
+  },
+  {
    "key": "bfe1ba93cb4e53:IONQ",
    "ticker": "IONQ",
    "titel": "IBM Dec 2026 160.000 put (IBM261231P00160000) Interactive Stock Chart - Yahoo Finance",
@@ -83812,6 +84046,55 @@
     "1h_b": -0.53,
     "1d": -4.05,
     "1d_b": 0.65
+   }
+  },
+  {
+   "key": "e471824fe22ebc:NVDA",
+   "ticker": "NVDA",
+   "titel": "Microsoft verschenkt Windows-Hintergrundbilder und muss betonen, dass es keine KI einsetzt.",
+   "titel_original": "Microsoft verschenkt Windows-Hintergrundbilder und muss betonen, dass es keine KI einsetzt.",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbG9YZ2szOElsQnhuNTJQNnJXRlozZzZjbVkyTGFoN1VxbGN4UGx4bE1CdkF6R0FIbm1aZ01FeEJIXzlpOEMzTnNncGtNTmozdEM2YlJHRnJ6RS1xUERreW4tbTI3V2M1VEZ1RjRzOEdqME5taVluX1k4SnRmYmwzbzd5Q3E1clBRQ2w1THRjMjBDRWtS?oc=5",
+   "quelle": "Vietnam.vn",
+   "zeit": "2026-12-30T08:30:09Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Microsoft verschenkt Windows-Hintergrundbilder und muss betonen, dass es keine KI einsetzt.",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-31T23:46:49Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": 0.49,
+    "streuung": 1.37,
+    "treffer": null,
+    "mittel_3d": 0.9,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    0.9
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 140.1,
+    "markt_start": 444.125,
+    "15m": -1.93,
+    "15m_b": -1.7,
+    "1h": -1.93,
+    "1h_b": -1.7,
+    "1d": -3.07,
+    "1d_b": -0.59,
+    "seit": -3.75
    }
   },
   {
