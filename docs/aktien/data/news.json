@@ -1,6 +1,179 @@
 {
- "stand": "2026-12-31T01:12:24Z",
+ "stand": "2026-12-31T01:27:34Z",
  "meldungen": [
+  {
+   "key": "38eb0dae12b1cd:AAPL",
+   "ticker": "AAPL",
+   "titel": "A significant portion of Intel's Nova Lake lineup is initially built on TSMC's 2nm process technology.",
+   "titel_original": "A significant portion of Intel's Nova Lake lineup is initially built on TSMC's 2nm process technology.",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQb2w0U2pycDhJS3pZUGRTdHNoX09MSlRwaU1fMHlwUFRaSkdQa3h5cTBKczlUTXM4SG5TYkNkYzlTSmEwNjJ3RTBZdnkxYzUxYWE5ZXNNYUFrZkpmTUxLdmxUWDVxMGczWG9iVVV0cm8wOXF3UXNieW5RYTQxUTVLZk9FU3lodmx4NTlJak1kRHlOVEVRRTNLZ21yamprV0JCQ29hS1ROMVZPTkJ4OWo0eUZkVHBZRFpOVzJvTzY5VWlzb0RPZHJOTw?oc=5",
+   "quelle": "GameGPU",
+   "zeit": "2026-12-31T01:16:02Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "tsmc"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "A significant portion of Intel's Nova Lake lineup is initially built on TSMC's 2nm process technology.",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-31T01:27:31Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 12,
+    "mittel": 1.09,
+    "streuung": 1.16,
+    "treffer": null,
+    "mittel_3d": 1.84,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.2,
+    1.0
+   ],
+   "reaktion": {
+    "vergleich": "XLK",
+    "start": 339.98,
+    "markt_start": 165.25,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "38eb0dae12b1cd:NVDA",
+   "ticker": "NVDA",
+   "titel": "A significant portion of Intel's Nova Lake lineup is initially built on TSMC's 2nm process technology.",
+   "titel_original": "A significant portion of Intel's Nova Lake lineup is initially built on TSMC's 2nm process technology.",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQb2w0U2pycDhJS3pZUGRTdHNoX09MSlRwaU1fMHlwUFRaSkdQa3h5cTBKczlUTXM4SG5TYkNkYzlTSmEwNjJ3RTBZdnkxYzUxYWE5ZXNNYUFrZkpmTUxLdmxUWDVxMGczWG9iVVV0cm8wOXF3UXNieW5RYTQxUTVLZk9FU3lodmx4NTlJak1kRHlOVEVRRTNLZ21yamprV0JCQ29hS1ROMVZPTkJ4OWo0eUZkVHBZRFpOVzJvTzY5VWlzb0RPZHJOTw?oc=5",
+   "quelle": "GameGPU",
+   "zeit": "2026-12-31T01:16:02Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "intel",
+    "tsmc"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "A significant portion of Intel's Nova Lake lineup is initially built on TSMC's 2nm process technology.",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-31T01:27:31Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 12,
+    "mittel": 0.55,
+    "streuung": 1.42,
+    "treffer": null,
+    "mittel_3d": 1.05,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    0.9
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 136.67,
+    "markt_start": 437.14,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "f7199528a891d0:NVDA",
+   "ticker": "NVDA",
+   "titel": "AI could become smarter than humans in 2027, Microsoft AI chief warns of safety risks | Hindustan Times",
+   "titel_original": "AI could become smarter than humans in 2027, Microsoft AI chief warns of safety risks | Hindustan Times",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxObU1JUmNTTzd2YTFiN1dKQ1lkRTBDTUlQQ2RWQWhjV3ZjYXoxc0JtYU5ZWUJZOEY1U2hMcnhOaE52S0RYcnFzYXNJWFZkYWhGaUxzdjFHN0x5aEJXLUdGLVZ6RXpEd2hJRkUwNFpBZDd5RUN1Z2FJTDhIdjR3Y1U2dTZtS1drUnVWc3l5bEdsMm1RdE40ZFpGbVlEM2pwNTlGdmZsSEt0V1hYb2NMN0M2M3NrSW94Z3B2ZEExT0FEcmdWSXZQTXFveW85X1NhTGoyby04UmEtck5kOVZMSk40SVJFX3ZTX0ZQZHE00gHwAUFVX3lxTE5YZVhTRVE3QjJmN3pLanJ5SHlxa0VuVjFMUERIbnpwLVBfZS1DeXVXU3pyR0FINnlvZ0x2UTdkZFEyYjUwT3VoTGRRbWtxVXhBQWhvYUM3czJ4Q3FYMlJyWktyMDZzX3gzX2p0WTgwbTI1RFB4d1Y0ZzhEYS1GZ3Nudl9ZS2VTNUwyalBXRzVJMnhQSVdfcGU2UmNTTS1VdVMyM04zQm9yRXc5dmVEWEdFOHAxSU5SQVdObkFLOWwxOUt2Y0tSZUQ1aUpJMDZJVlV2Qm5DR0t2QnNROW1rUTZkcVkydzRjMHBTQnYwaVlLQw?oc=5",
+   "quelle": "Hindustan Times",
+   "zeit": "2026-12-31T01:12:46Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "AI could become smarter than humans in 2027, Microsoft AI chief warns of safety risks | Hindustan Times",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-31T01:27:31Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 12,
+    "mittel": 0.55,
+    "streuung": 1.42,
+    "treffer": null,
+    "mittel_3d": 1.05,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    0.9
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 136.67,
+    "markt_start": 437.14,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "f7199528a891d0:NBIS",
+   "ticker": "NBIS",
+   "titel": "AI could become smarter than humans in 2027, Microsoft AI chief warns of safety risks | Hindustan Times",
+   "titel_original": "AI could become smarter than humans in 2027, Microsoft AI chief warns of safety risks | Hindustan Times",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxObU1JUmNTTzd2YTFiN1dKQ1lkRTBDTUlQQ2RWQWhjV3ZjYXoxc0JtYU5ZWUJZOEY1U2hMcnhOaE52S0RYcnFzYXNJWFZkYWhGaUxzdjFHN0x5aEJXLUdGLVZ6RXpEd2hJRkUwNFpBZDd5RUN1Z2FJTDhIdjR3Y1U2dTZtS1drUnVWc3l5bEdsMm1RdE40ZFpGbVlEM2pwNTlGdmZsSEt0V1hYb2NMN0M2M3NrSW94Z3B2ZEExT0FEcmdWSXZQTXFveW85X1NhTGoyby04UmEtck5kOVZMSk40SVJFX3ZTX0ZQZHE00gHwAUFVX3lxTE5YZVhTRVE3QjJmN3pLanJ5SHlxa0VuVjFMUERIbnpwLVBfZS1DeXVXU3pyR0FINnlvZ0x2UTdkZFEyYjUwT3VoTGRRbWtxVXhBQWhvYUM3czJ4Q3FYMlJyWktyMDZzX3gzX2p0WTgwbTI1RFB4d1Y0ZzhEYS1GZ3Nudl9ZS2VTNUwyalBXRzVJMnhQSVdfcGU2UmNTTS1VdVMyM04zQm9yRXc5dmVEWEdFOHAxSU5SQVdObkFLOWwxOUt2Y0tSZUQ1aUpJMDZJVlV2Qm5DR0t2QnNROW1rUTZkcVkydzRjMHBTQnYwaVlLQw?oc=5",
+   "quelle": "Hindustan Times",
+   "zeit": "2026-12-31T01:12:46Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "AI could become smarter than humans in 2027, Microsoft AI chief warns of safety risks | Hindustan Times",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-31T01:27:31Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 12,
+    "mittel": -2.31,
+    "streuung": 1.42,
+    "treffer": null,
+    "mittel_3d": -4.29,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.6,
+    -0.2
+   ],
+   "reaktion": {
+    "vergleich": "CRWV,SMH",
+    "start": 88.2,
+    "markt_start": 153.38472805334956,
+    "seit": 0.0
+   }
+  },
   {
    "key": "5937c7f9b81ee8:NVDA",
    "ticker": "NVDA",
@@ -84,6 +257,92 @@
     "vergleich": "CRWV,SMH",
     "start": 88.2,
     "markt_start": 153.38472805334956,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "0dad12d89726d3:AAPL",
+   "ticker": "AAPL",
+   "titel": "Key facts: TSMC revenue rose 63.5%; ARK added shares; plans Texas plant",
+   "titel_original": "Key facts: TSMC revenue rose 63.5%; ARK added shares; plans Texas plant",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRVhnOGtaUVdXcjJKTGl6QkNScDRDdHpDQndEWTBBOUVjT3FXczFsLU1LdEtmSVVtSHhVZTNsWkhtLTMxVzliMFVhWmRSbVU1eVluWEJBaWhzbVRJNFRZZVk4QVozU2pQYzBXemVuUXZ4aWRETW9XR01UMmVrSnV5bDJlWlRjTHZ6bDdDN1hUNF9YcWZQSmd5bFJLYlZwaF91NzZTZlNpaENlMEx2UWJjUUtBUDExSzNjX1Bha3NsRXpoTERaZTFFdA?oc=5",
+   "quelle": "TradingView",
+   "zeit": "2026-12-31T01:00:00Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "tsmc"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Key facts: TSMC revenue rose 63.5%; ARK added shares; plans Texas plant",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-31T01:27:31Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 12,
+    "mittel": 1.09,
+    "streuung": 1.16,
+    "treffer": null,
+    "mittel_3d": 1.84,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.2,
+    1.0
+   ],
+   "reaktion": {
+    "vergleich": "XLK",
+    "start": 339.98,
+    "markt_start": 165.25,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "0dad12d89726d3:NVDA",
+   "ticker": "NVDA",
+   "titel": "Key facts: TSMC revenue rose 63.5%; ARK added shares; plans Texas plant",
+   "titel_original": "Key facts: TSMC revenue rose 63.5%; ARK added shares; plans Texas plant",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRVhnOGtaUVdXcjJKTGl6QkNScDRDdHpDQndEWTBBOUVjT3FXczFsLU1LdEtmSVVtSHhVZTNsWkhtLTMxVzliMFVhWmRSbVU1eVluWEJBaWhzbVRJNFRZZVk4QVozU2pQYzBXemVuUXZ4aWRETW9XR01UMmVrSnV5bDJlWlRjTHZ6bDdDN1hUNF9YcWZQSmd5bFJLYlZwaF91NzZTZlNpaENlMEx2UWJjUUtBUDExSzNjX1Bha3NsRXpoTERaZTFFdA?oc=5",
+   "quelle": "TradingView",
+   "zeit": "2026-12-31T01:00:00Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "tsmc"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Key facts: TSMC revenue rose 63.5%; ARK added shares; plans Texas plant",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-31T01:27:31Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 12,
+    "mittel": 0.55,
+    "streuung": 1.42,
+    "treffer": null,
+    "mittel_3d": 1.05,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    0.9
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 136.67,
+    "markt_start": 437.14,
     "seit": 0.0
    }
   },
@@ -13082,6 +13341,53 @@
    }
   },
   {
+   "key": "3ab322045acf70:NVDA",
+   "ticker": "NVDA",
+   "titel": "Microsoft Flight Simulator 2024 PC-Leistungsbenchmarks — GPU & CPU FPS (1080p, 1440p, 4K)",
+   "titel_original": "Microsoft Flight Simulator 2024 PC-Leistungsbenchmarks — GPU & CPU FPS (1080p, 1440p, 4K)",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0waE1yNjFxeGZRd2hVY3hYOEF1aDkyMUljZnJrcmZIa1NoM0JoMHM4Z1RwQTQ2N2VmVHd1QkI3VVVyMHlNTy1WY1I5YkxoOXY0QjkwOHc2N2s1WDJNdDMyS1pMZGNpMnlLRkhDb2lkdmk3X3BUYUJ4MzZhMjJqMVE?oc=5",
+   "quelle": "GameGPU",
+   "zeit": "2026-12-30T16:45:15Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Microsoft Flight Simulator 2024 PC-Leistungsbenchmarks — GPU & CPU FPS (1080p, 1440p, 4K)",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-31T01:27:31Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 12,
+    "mittel": 0.55,
+    "streuung": 1.42,
+    "treffer": null,
+    "mittel_3d": 1.05,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    0.9
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 137.01,
+    "markt_start": 439.06,
+    "15m": -0.01,
+    "15m_b": 0.01,
+    "1h": -0.43,
+    "1h_b": 0.14,
+    "seit": -0.25
+   }
+  },
+  {
    "key": "69cbd614e281f7:IONQ",
    "ticker": "IONQ",
    "titel": "We’re Raising Our IBM Price Target After 33% Gain for Us in 2026",
@@ -13347,6 +13653,53 @@
     "1h": -0.28,
     "1h_b": 0.22,
     "seit": -0.56
+   }
+  },
+  {
+   "key": "d38d9616bb3ac1:NVDA",
+   "ticker": "NVDA",
+   "titel": "Today in Apple history: Microsoft hits the height of its ’90s power",
+   "titel_original": "Today in Apple history: Microsoft hits the height of its ’90s power",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQS05vQXdJRldTYnJteTQ3QTdKMlBWOG1wRDNzWXNKVUVXODJBbHg2LTV0aGRTdWZxRmp6bDJtdHdURkV4bnRYbGlNUXVQMkc1MTc1ei1yaGJaVjRQRFM3YWpRaGVtNE1XenRjQjg3LVptd2ZRRkhJc1E0MUwzclpUOHZzUXg2TVpQaDcxRjVUOXZycG5SSFJ4eXZOc2VhdGFHaHFNRURR?oc=5",
+   "quelle": "Yahoo Tech",
+   "zeit": "2026-12-30T16:39:40Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Today in Apple history: Microsoft hits the height of its ’90s power",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-31T01:27:31Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 12,
+    "mittel": 0.55,
+    "streuung": 1.42,
+    "treffer": null,
+    "mittel_3d": 1.05,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    0.9
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 137.0894,
+    "markt_start": 438.7,
+    "15m": -0.21,
+    "15m_b": -0.25,
+    "1h": -0.32,
+    "1h_b": 0.02,
+    "seit": -0.31
    }
   },
   {
