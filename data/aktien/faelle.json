@@ -13949,7 +13949,7 @@
   "15m": -0.7,
   "1h": -0.75,
   "1d": -1.21,
-  "3d": -1.9
+  "3d": -1.88
  },
  "IONQ|2026-12-27|Recht|0": {
   "ticker": "IONQ",
@@ -14013,7 +14013,7 @@
   "15m": 0.66,
   "1h": 0.56,
   "1d": -0.32,
-  "3d": -0.44
+  "3d": -0.43
  },
  "NVDA|2026-12-28|Zahlen|0": {
   "ticker": "NVDA",
@@ -14365,7 +14365,7 @@
   "15m": 0.15,
   "1h": 0.18,
   "1d": 0.07,
-  "3d": -0.2
+  "3d": -0.25
  },
  "NVDA|2026-12-28|Zahlen|-1": {
   "ticker": "NVDA",
@@ -15660,7 +15660,7 @@
   "zahlen_tag": false,
   "15m": 1.81,
   "1h": 2.07,
-  "1d": 6.6,
+  "1d": 6.54,
   "3d": null
  },
  "QBTS|2026-12-30|Allgemein|0": {
@@ -15676,7 +15676,7 @@
   "zahlen_tag": false,
   "15m": -0.76,
   "1h": -0.94,
-  "1d": -3.67,
+  "1d": -3.6,
   "3d": null
  },
  "RGTI|2026-12-30|Allgemein|0": {
@@ -15692,7 +15692,7 @@
   "zahlen_tag": false,
   "15m": -1.14,
   "1h": -1.21,
-  "1d": -2.87,
+  "1d": -2.86,
   "3d": null
  },
  "NVDA|2026-12-30|Allgemein|0": {
@@ -15708,7 +15708,7 @@
   "zahlen_tag": false,
   "15m": -0.92,
   "1h": -0.89,
-  "1d": -0.45,
+  "1d": -0.44,
   "3d": null
  },
  "NBIS|2026-12-30|Allgemein|0": {
@@ -15756,7 +15756,7 @@
   "zahlen_tag": false,
   "15m": -0.24,
   "1h": -0.24,
-  "1d": -0.09,
+  "1d": -0.06,
   "3d": null
  },
  "IONQ|2026-12-30|Kurs|1": {
@@ -16092,7 +16092,7 @@
   "zahlen_tag": false,
   "15m": -0.88,
   "1h": -1.07,
-  "1d": -0.71,
+  "1d": -0.22,
   "3d": null
  },
  "NBIS|2026-12-30|Lieferkette|-1": {
@@ -16388,7 +16388,7 @@
   "datum": "2026-12-31",
   "kategorie": "Allgemein",
   "richtung": 0,
-  "meldungen": 270,
+  "meldungen": 274,
   "wichtigkeit": 1,
   "ki": false,
   "erwartung": 0.2,
@@ -16404,14 +16404,14 @@
   "datum": "2026-12-31",
   "kategorie": "Allgemein",
   "richtung": 0,
-  "meldungen": 147,
+  "meldungen": 150,
   "wichtigkeit": 1,
   "ki": false,
   "erwartung": -0.86,
   "erwartung_ki": null,
   "zahlen_tag": false,
-  "15m": 0.58,
-  "1h": 0.54,
+  "15m": 0.56,
+  "1h": 0.52,
   "1d": null,
   "3d": null
  },
@@ -16420,7 +16420,7 @@
   "datum": "2026-12-31",
   "kategorie": "Allgemein",
   "richtung": 0,
-  "meldungen": 60,
+  "meldungen": 61,
   "wichtigkeit": 1,
   "ki": false,
   "erwartung": 0.4,
@@ -16523,7 +16523,7 @@
   "erwartung_ki": null,
   "zahlen_tag": false,
   "15m": 0.07,
-  "1h": 0.07,
+  "1h": 0.08,
   "1d": null,
   "3d": null
  },
@@ -16571,7 +16571,7 @@
   "erwartung_ki": null,
   "zahlen_tag": false,
   "15m": -0.34,
-  "1h": -0.46,
+  "1h": -0.45,
   "1d": null,
   "3d": null
  },
@@ -16876,6 +16876,22 @@
   "zahlen_tag": false,
   "15m": 0.1,
   "1h": -0.11,
+  "1d": null,
+  "3d": null
+ },
+ "NVDA|2026-12-31|Kurs|-1": {
+  "ticker": "NVDA",
+  "datum": "2026-12-31",
+  "kategorie": "Kurs",
+  "richtung": -1,
+  "meldungen": 1,
+  "wichtigkeit": 2,
+  "ki": false,
+  "erwartung": 0.3,
+  "erwartung_ki": null,
+  "zahlen_tag": false,
+  "15m": 0.41,
+  "1h": 0.41,
   "1d": null,
   "3d": null
  }

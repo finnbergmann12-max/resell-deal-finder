@@ -1,7 +1,7 @@
 {
- "stand": "2026-12-31T17:45:11Z",
+ "stand": "2026-12-31T18:00:04Z",
  "faelle": 1024,
- "offen": 31,
+ "offen": 32,
  "kurve": [
   {
    "woche": "2026-W50",
@@ -28,7 +28,7 @@
    "woche": "2026-W53",
    "faelle": 150,
    "treffer": 0.44,
-   "fehler": 2.01,
+   "fehler": 2.0,
    "fehler_ki": null
   }
  ],
@@ -107,10 +107,10 @@
    "kategorie": "Lieferkette",
    "richtung": -1,
    "n": 35,
-   "mittel": -0.15,
+   "mittel": -0.14,
    "streuung": 2.56,
    "treffer": 0.49,
-   "mittel_3d": -0.53,
+   "mittel_3d": -0.54,
    "verlaesslich": "unklar"
   },
   {
@@ -526,7 +526,7 @@
   "NVDA": {
    "n": 269,
    "mittel": 1.38,
-   "streuung": 1.72,
+   "streuung": 1.71,
    "treffer": 0.47,
    "mittel_3d": 2.67,
    "verlaesslich": "unklar"
@@ -564,16 +564,16 @@
    "treffer": 0.49
   },
   {
-   "regel": "Übernahme: übernahme",
-   "richtung": 1,
-   "n": 29,
-   "treffer": 0.48
-  },
-  {
    "regel": "Lieferkette: streik",
    "richtung": -1,
    "n": 29,
    "treffer": 0.59
+  },
+  {
+   "regel": "Übernahme: übernahme",
+   "richtung": 1,
+   "n": 29,
+   "treffer": 0.48
   },
   {
    "regel": "Management: rücktritt",
