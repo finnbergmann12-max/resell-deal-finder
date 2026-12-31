@@ -1,7 +1,7 @@
 {
- "stand": "2026-12-31T15:14:33Z",
- "faelle": 1017,
- "offen": 37,
+ "stand": "2026-12-31T15:31:28Z",
+ "faelle": 1019,
+ "offen": 35,
  "kurve": [
   {
    "woche": "2026-W50",
@@ -26,9 +26,9 @@
   },
   {
    "woche": "2026-W53",
-   "faelle": 143,
-   "treffer": 0.45,
-   "fehler": 2.08,
+   "faelle": 145,
+   "treffer": 0.44,
+   "fehler": 2.04,
    "fehler_ki": null
   }
  ],
@@ -50,7 +50,7 @@
    "mittel": 0.24,
    "streuung": 2.75,
    "treffer": 0.53,
-   "mittel_3d": -0.22,
+   "mittel_3d": 0.04,
    "verlaesslich": "unklar"
   },
   {
@@ -60,7 +60,7 @@
    "mittel": 0.07,
    "streuung": 2.7,
    "treffer": 0.47,
-   "mittel_3d": 0.12,
+   "mittel_3d": 0.42,
    "verlaesslich": "unklar"
   },
   {
@@ -90,7 +90,7 @@
    "mittel": -0.59,
    "streuung": 2.98,
    "treffer": null,
-   "mittel_3d": 0.09,
+   "mittel_3d": 0.12,
    "verlaesslich": "unklar"
   },
   {
@@ -156,10 +156,10 @@
   {
    "kategorie": "Management",
    "richtung": -1,
-   "n": 27,
-   "mittel": -0.02,
-   "streuung": 3.48,
-   "treffer": 0.56,
+   "n": 28,
+   "mittel": -0.01,
+   "streuung": 3.3,
+   "treffer": 0.54,
    "mittel_3d": 1.58,
    "verlaesslich": "unklar"
   },
@@ -304,6 +304,16 @@
    "verlaesslich": "unklar"
   },
   {
+   "kategorie": "Kurs",
+   "richtung": -1,
+   "n": 15,
+   "mittel": 0.7,
+   "streuung": 2.81,
+   "treffer": 0.33,
+   "mittel_3d": 0.42,
+   "verlaesslich": "mittel"
+  },
+  {
    "kategorie": "Kapital",
    "richtung": 0,
    "n": 14,
@@ -311,16 +321,6 @@
    "streuung": 3.16,
    "treffer": null,
    "mittel_3d": -0.14,
-   "verlaesslich": "unklar"
-  },
-  {
-   "kategorie": "Kurs",
-   "richtung": -1,
-   "n": 14,
-   "mittel": 0.69,
-   "streuung": 2.91,
-   "treffer": 0.36,
-   "mittel_3d": 0.42,
    "verlaesslich": "unklar"
   },
   {
@@ -501,32 +501,32 @@
   },
   "IONQ": {
    "n": 112,
-   "mittel": 0.67,
-   "streuung": 3.2,
+   "mittel": 0.66,
+   "streuung": 3.18,
    "treffer": 0.51,
-   "mittel_3d": -0.01,
+   "mittel_3d": 0.28,
    "verlaesslich": "unklar"
   },
   "QBTS": {
    "n": 115,
-   "mittel": 0.23,
-   "streuung": 2.98,
+   "mittel": 0.24,
+   "streuung": 2.97,
    "treffer": 0.62,
    "mittel_3d": 0.53,
    "verlaesslich": "mittel"
   },
   "NBIS": {
-   "n": 197,
-   "mittel": -1.52,
+   "n": 198,
+   "mittel": -1.51,
    "streuung": 2.52,
    "treffer": 0.43,
    "mittel_3d": -4.37,
    "verlaesslich": "unklar"
   },
   "NVDA": {
-   "n": 265,
+   "n": 266,
    "mittel": 1.39,
-   "streuung": 1.73,
+   "streuung": 1.72,
    "treffer": 0.47,
    "mittel_3d": 2.7,
    "verlaesslich": "unklar"
@@ -560,8 +560,8 @@
   {
    "regel": "Kurs: stürzt",
    "richtung": -1,
-   "n": 47,
-   "treffer": 0.49
+   "n": 48,
+   "treffer": 0.48
   },
   {
    "regel": "Übernahme: übernahme",
@@ -578,8 +578,8 @@
   {
    "regel": "Management: rücktritt",
    "richtung": -1,
-   "n": 21,
-   "treffer": 0.57
+   "n": 22,
+   "treffer": 0.55
   },
   {
    "regel": "Analysten: downgrade",
@@ -656,7 +656,7 @@
   "aufrufe_heute": 0,
   "30_tage_usd": 0.0,
   "budget_pro_tag_usd": 0.08,
-  "pause_bis": "2026-12-31T15:28:36Z",
+  "pause_bis": "2026-12-31T21:29:30Z",
   "grund": "Guthaben leer"
  }
 }
