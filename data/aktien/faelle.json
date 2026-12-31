@@ -13933,7 +13933,7 @@
   "15m": -0.54,
   "1h": -0.45,
   "1d": 0.28,
-  "3d": -0.68
+  "3d": -0.67
  },
  "NBIS|2026-12-28|Allgemein|0": {
   "ticker": "NBIS",
@@ -13949,7 +13949,7 @@
   "15m": -0.7,
   "1h": -0.75,
   "1d": -1.21,
-  "3d": -1.85
+  "3d": -1.83
  },
  "IONQ|2026-12-27|Recht|0": {
   "ticker": "IONQ",
@@ -14013,7 +14013,7 @@
   "15m": 0.66,
   "1h": 0.56,
   "1d": -0.32,
-  "3d": -0.43
+  "3d": -0.42
  },
  "NVDA|2026-12-28|Zahlen|0": {
   "ticker": "NVDA",
@@ -15708,7 +15708,7 @@
   "zahlen_tag": false,
   "15m": -0.92,
   "1h": -0.89,
-  "1d": -0.42,
+  "1d": -0.41,
   "3d": null
  },
  "NBIS|2026-12-30|Allgemein|0": {
@@ -15724,7 +15724,7 @@
   "zahlen_tag": false,
   "15m": -0.21,
   "1h": -0.15,
-  "1d": 0.55,
+  "1d": 0.54,
   "3d": null
  },
  "AAPL|2026-12-29|Übernahme|1": {
@@ -15756,7 +15756,7 @@
   "zahlen_tag": false,
   "15m": -0.24,
   "1h": -0.24,
-  "1d": -0.01,
+  "1d": -0.0,
   "3d": null
  },
  "IONQ|2026-12-30|Kurs|1": {
@@ -16388,7 +16388,7 @@
   "datum": "2026-12-31",
   "kategorie": "Allgemein",
   "richtung": 0,
-  "meldungen": 278,
+  "meldungen": 283,
   "wichtigkeit": 1,
   "ki": false,
   "erwartung": 0.2,
@@ -16404,14 +16404,14 @@
   "datum": "2026-12-31",
   "kategorie": "Allgemein",
   "richtung": 0,
-  "meldungen": 154,
+  "meldungen": 158,
   "wichtigkeit": 1,
   "ki": false,
   "erwartung": -0.86,
   "erwartung_ki": null,
   "zahlen_tag": false,
-  "15m": 0.56,
-  "1h": 0.52,
+  "15m": 0.53,
+  "1h": 0.51,
   "1d": null,
   "3d": null
  },
@@ -16484,13 +16484,13 @@
   "datum": "2026-12-31",
   "kategorie": "Kurs",
   "richtung": -1,
-  "meldungen": 1,
+  "meldungen": 2,
   "wichtigkeit": 2,
   "ki": false,
-  "erwartung": null,
+  "erwartung": 0.3,
   "erwartung_ki": null,
   "zahlen_tag": false,
-  "15m": 0.74,
+  "15m": 0.41,
   "1h": 0.74,
   "1d": null,
   "3d": null
@@ -16555,7 +16555,7 @@
   "erwartung_ki": null,
   "zahlen_tag": false,
   "15m": 0.26,
-  "1h": 0.33,
+  "1h": 0.34,
   "1d": null,
   "3d": null
  },
@@ -16571,7 +16571,7 @@
   "erwartung_ki": null,
   "zahlen_tag": false,
   "15m": -0.33,
-  "1h": -0.45,
+  "1h": -0.44,
   "1d": null,
   "3d": null
  },
@@ -16907,6 +16907,22 @@
   "erwartung_ki": null,
   "zahlen_tag": false,
   "15m": -0.09,
+  "1h": null,
+  "1d": null,
+  "3d": null
+ },
+ "MP|2026-12-31|Allgemein|0": {
+  "ticker": "MP",
+  "datum": "2026-12-31",
+  "kategorie": "Allgemein",
+  "richtung": 0,
+  "meldungen": 1,
+  "wichtigkeit": 1,
+  "ki": false,
+  "erwartung": 0.8,
+  "erwartung_ki": null,
+  "zahlen_tag": false,
+  "15m": 0.24,
   "1h": null,
   "1d": null,
   "3d": null
