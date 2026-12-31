@@ -1,7 +1,7 @@
 {
- "stand": "2026-12-31T16:44:46Z",
- "faelle": 1022,
- "offen": 33,
+ "stand": "2026-12-31T16:59:50Z",
+ "faelle": 1023,
+ "offen": 32,
  "kurve": [
   {
    "woche": "2026-W50",
@@ -26,7 +26,7 @@
   },
   {
    "woche": "2026-W53",
-   "faelle": 148,
+   "faelle": 149,
    "treffer": 0.44,
    "fehler": 2.03,
    "fehler_ki": null
@@ -286,10 +286,10 @@
   {
    "kategorie": "Kurs",
    "richtung": -1,
-   "n": 17,
-   "mittel": 0.68,
-   "streuung": 2.63,
-   "treffer": 0.29,
+   "n": 18,
+   "mittel": 0.62,
+   "streuung": 2.56,
+   "treffer": 0.33,
    "mittel_3d": 1.67,
    "verlaesslich": "mittel"
   },
@@ -310,7 +310,7 @@
    "mittel": 0.3,
    "streuung": 2.63,
    "treffer": 0.6,
-   "mittel_3d": 2.11,
+   "mittel_3d": 1.56,
    "verlaesslich": "unklar"
   },
   {
@@ -480,7 +480,7 @@
    "mittel": 1.67,
    "streuung": 4.11,
    "treffer": 0.55,
-   "mittel_3d": 4.59,
+   "mittel_3d": 4.42,
    "verlaesslich": "unklar"
   },
   "RGTI": {
@@ -508,9 +508,9 @@
    "verlaesslich": "unklar"
   },
   "QBTS": {
-   "n": 115,
-   "mittel": 0.24,
-   "streuung": 2.97,
+   "n": 116,
+   "mittel": 0.23,
+   "streuung": 2.96,
    "treffer": 0.62,
    "mittel_3d": 0.53,
    "verlaesslich": "mittel"
@@ -528,7 +528,7 @@
    "mittel": 1.38,
    "streuung": 1.72,
    "treffer": 0.47,
-   "mittel_3d": 2.68,
+   "mittel_3d": 2.67,
    "verlaesslich": "unklar"
   }
  },
@@ -560,8 +560,8 @@
   {
    "regel": "Kurs: stürzt",
    "richtung": -1,
-   "n": 48,
-   "treffer": 0.48
+   "n": 49,
+   "treffer": 0.49
   },
   {
    "regel": "Übernahme: übernahme",
