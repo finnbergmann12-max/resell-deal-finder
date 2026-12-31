@@ -13949,7 +13949,7 @@
   "15m": -0.7,
   "1h": -0.75,
   "1d": -1.21,
-  "3d": -1.64
+  "3d": -1.63
  },
  "IONQ|2026-12-27|Recht|0": {
   "ticker": "IONQ",
@@ -14013,7 +14013,7 @@
   "15m": 0.66,
   "1h": 0.56,
   "1d": -0.32,
-  "3d": -0.36
+  "3d": -0.33
  },
  "NVDA|2026-12-28|Zahlen|0": {
   "ticker": "NVDA",
@@ -15652,15 +15652,15 @@
   "datum": "2026-12-30",
   "kategorie": "Allgemein",
   "richtung": 0,
-  "meldungen": 99,
+  "meldungen": 100,
   "wichtigkeit": 1,
   "ki": false,
   "erwartung": 0.23,
   "erwartung_ki": null,
   "zahlen_tag": false,
-  "15m": 1.81,
-  "1h": 2.07,
-  "1d": 6.4,
+  "15m": 1.79,
+  "1h": 2.04,
+  "1d": 6.34,
   "3d": null
  },
  "QBTS|2026-12-30|Allgemein|0": {
@@ -15700,7 +15700,7 @@
   "datum": "2026-12-30",
   "kategorie": "Allgemein",
   "richtung": 0,
-  "meldungen": 481,
+  "meldungen": 484,
   "wichtigkeit": 1,
   "ki": false,
   "erwartung": 0.22,
@@ -15708,7 +15708,7 @@
   "zahlen_tag": false,
   "15m": -0.92,
   "1h": -0.89,
-  "1d": -0.33,
+  "1d": -0.32,
   "3d": null
  },
  "NBIS|2026-12-30|Allgemein|0": {
@@ -15724,7 +15724,7 @@
   "zahlen_tag": false,
   "15m": -0.21,
   "1h": -0.16,
-  "1d": 0.49,
+  "1d": 0.47,
   "3d": null
  },
  "AAPL|2026-12-29|Übernahme|1": {
@@ -16388,7 +16388,7 @@
   "datum": "2026-12-31",
   "kategorie": "Allgemein",
   "richtung": 0,
-  "meldungen": 321,
+  "meldungen": 323,
   "wichtigkeit": 1,
   "ki": false,
   "erwartung": 0.2,
@@ -16420,14 +16420,14 @@
   "datum": "2026-12-31",
   "kategorie": "Allgemein",
   "richtung": 0,
-  "meldungen": 66,
+  "meldungen": 67,
   "wichtigkeit": 1,
   "ki": false,
   "erwartung": 0.4,
   "erwartung_ki": null,
   "zahlen_tag": false,
   "15m": -0.07,
-  "1h": -0.01,
+  "1h": -0.02,
   "1d": null,
   "3d": null
  },
@@ -16522,7 +16522,7 @@
   "erwartung": 0.14,
   "erwartung_ki": null,
   "zahlen_tag": false,
-  "15m": 0.08,
+  "15m": 0.07,
   "1h": 0.1,
   "1d": null,
   "3d": null
@@ -16548,10 +16548,10 @@
   "datum": "2026-12-31",
   "kategorie": "Allgemein",
   "richtung": 0,
-  "meldungen": 46,
+  "meldungen": 47,
   "wichtigkeit": 1,
   "ki": false,
-  "erwartung": 0.4,
+  "erwartung": 0.41,
   "erwartung_ki": null,
   "zahlen_tag": false,
   "15m": 0.21,
@@ -16939,6 +16939,22 @@
   "erwartung_ki": null,
   "zahlen_tag": false,
   "15m": -0.06,
+  "1h": null,
+  "1d": null,
+  "3d": null
+ },
+ "QBTS|2026-12-31|Kurs|1": {
+  "ticker": "QBTS",
+  "datum": "2026-12-31",
+  "kategorie": "Kurs",
+  "richtung": 1,
+  "meldungen": 1,
+  "wichtigkeit": 2,
+  "ki": false,
+  "erwartung": 0.0,
+  "erwartung_ki": null,
+  "zahlen_tag": false,
+  "15m": -0.12,
   "1h": null,
   "1d": null,
   "3d": null
