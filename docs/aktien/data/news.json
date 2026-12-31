@@ -1,6 +1,49 @@
 {
- "stand": "2026-12-31T06:58:08Z",
+ "stand": "2026-12-31T07:13:07Z",
  "meldungen": [
+  {
+   "key": "d73853ca1578ff:NBIS",
+   "ticker": "NBIS",
+   "titel": "CoreWeave Stock 2027: Feb 5, Ban on New Shares Ends",
+   "titel_original": "CoreWeave Stock 2027: Feb 5, Ban on New Shares Ends",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA4RUs2YWQ5U1Q1SkVaUElVR0pUOEJYS0tpWUlyTkNLTFNZdVJBVG5WZkwwV1ZMNVFhX2syakpJVTVMNndzTkVlQmxEZ1ljcTJsY0FvUTA5cC1NTFFGSm4tTQ?oc=5",
+   "quelle": "FourWeekMBA",
+   "zeit": "2026-12-31T07:03:56Z",
+   "via": "coreweave",
+   "via_name": "CoreWeave",
+   "knoten": [
+    "coreweave"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "CoreWeave Stock 2027: Feb 5, Ban on New Shares Ends",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-31T07:13:03Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 12,
+    "mittel": -2.31,
+    "streuung": 1.42,
+    "treffer": null,
+    "mittel_3d": -4.29,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.6,
+    -0.2
+   ],
+   "reaktion": {
+    "vergleich": "CRWV,SMH",
+    "start": 88.2,
+    "markt_start": 153.38472805334956,
+    "seit": 0.0
+   }
+  },
   {
    "key": "53284a58e1b54c:IONQ",
    "ticker": "IONQ",
@@ -157,6 +200,49 @@
    "sicherheit": 0.15,
    "methode": "regel",
    "gefunden": "2026-12-31T06:58:05Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 12,
+    "mittel": 0.55,
+    "streuung": 1.42,
+    "treffer": null,
+    "mittel_3d": 1.05,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    0.9
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 136.67,
+    "markt_start": 437.14,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "0a2725c9f56a8f:NVDA",
+   "ticker": "NVDA",
+   "titel": "NVIDIA Aktie: Musk nennt mehr als 1,2 Millionen Blackwell-Chips bei SpaceX",
+   "titel_original": "NVIDIA Aktie: Musk nennt mehr als 1,2 Millionen Blackwell-Chips bei SpaceX",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdEl0clBDZzBZRE03U3RIbGsxRzd2Uko1SkxLd0hoOGtMaF82U09MLUVmaUJzY3RXczk4VjBuMVUtWGc4ajdJdUdRV2UzUGZwMktXcWd5RUhVY1BBSFNoNWwzOUpUalUxeC1TZVJadUFBdHFZM2ZodEp0THF2ZGlvVlE2aTl6clFYelBXaFZ6OWxteWQ5RDN5NUxGaHc0cXA4VTNxenNvOA?oc=5",
+   "quelle": "Goldesel.de",
+   "zeit": "2026-12-31T06:30:23Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "nvidia-datacenter"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "NVIDIA Aktie: Musk nennt mehr als 1,2 Millionen Blackwell-Chips bei SpaceX",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-31T07:13:03Z",
    "verlaesslich": "unklar",
    "erfahrung": {
     "n": 12,
@@ -38651,6 +38737,98 @@
    }
   },
   {
+   "key": "7b21c39ea9f6b1:NVDA",
+   "ticker": "NVDA",
+   "titel": "ASML Aktie: SK hynix bestellt für 6,5 Milliarden Euro",
+   "titel_original": "ASML Aktie: SK hynix bestellt für 6,5 Milliarden Euro",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBWVnVrZnA3Q1ZMMWNoaVN1N1JaWXVWWVdZUzd2V1JqdmhzdkVEeEpFem1Tb3hXU290UWxiTUxIdFZMUHJXUl9Kd3VyRC14MkZxSzBlZWlDaUZ6NVZUMFZQZllPU3RtZmNjd0VCNDRLYw?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-30T11:25:58Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "sk-hynix"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "ASML Aktie: SK hynix bestellt für 6,5 Milliarden Euro",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-31T07:13:03Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 12,
+    "mittel": 0.55,
+    "streuung": 1.42,
+    "treffer": null,
+    "mittel_3d": 1.05,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    0.9
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 140.1,
+    "markt_start": 444.125,
+    "15m": -1.93,
+    "15m_b": -1.7,
+    "1h": -1.93,
+    "1h_b": -1.7,
+    "seit": -2.45
+   }
+  },
+  {
+   "key": "20e204144a227f:NVDA",
+   "ticker": "NVDA",
+   "titel": "CES 2027: Bei Roboter-Aktien liegt Hyundai vor Nvidia",
+   "titel_original": "CES 2027: Bei Roboter-Aktien liegt Hyundai vor Nvidia",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9CejZFY3ZuaW9jLXRhWHpGUTNvMkREOFdUMW9hejg2RVJwQl92OEhZQUJRVEVMdzUxdmFmYlZOU1dqYkh4aTFzYVduT21zaS1mWmtYTUE5a3hVaGxzZE93UnFzUzVCSDYw?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-30T11:25:51Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "CES 2027: Bei Roboter-Aktien liegt Hyundai vor Nvidia",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-31T07:13:03Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 12,
+    "mittel": 0.55,
+    "streuung": 1.42,
+    "treffer": null,
+    "mittel_3d": 1.05,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    0.9
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 140.1,
+    "markt_start": 444.125,
+    "15m": -1.93,
+    "15m_b": -1.7,
+    "1h": -1.93,
+    "1h_b": -1.7,
+    "seit": -2.45
+   }
+  },
+  {
    "key": "a50adf313b39b2:NBIS",
    "ticker": "NBIS",
    "titel": "NBIS' Prepayments Cross 100% of CapEx: What it Means for Investors?",
@@ -39120,6 +39298,53 @@
    }
   },
   {
+   "key": "ab4eabda2f024f:NVDA",
+   "ticker": "NVDA",
+   "titel": "TSMC Displays What Foundry Domination Looks Like; Research Firm Predicts That For Every $10 Added To Global Sales, $9 Will Go To The Taiwanese Giant In Q4 2026",
+   "titel_original": "TSMC Displays What Foundry Domination Looks Like; Research Firm Predicts That For Every $10 Added To Global Sales, $9 Will Go To The Taiwanese Giant In Q4 2026",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA3UWZXX25SYV9KZ1BNcW5veHJGd3Ixa0wtVUotVjRlbGdTS3RrLU8wcVl0TU1va3BGVUowVkZUU1NTbUdRTFc2b1hhU2txX0xTMzZ1TmFvSTl6ZzhaTXVzWnUxcEZvcFJOOW5ZM0RISkQtQTRpRWtJd9IBfkFVX3lxTE1Xc180R1RtdS1CTDlheS1hVlZEYlROOXd0MzM1UVUxWHFvbW9kNmtudHI1YkNpSVRWS1pLWUIzM3hiN1NkM25GYklfeVFVR19nU2VaeEVSQjU1UkdNM0x5MUNRSVY1ZWcxVWs0Q3pPNDJPRFdVQWctbjBPM25tdw?oc=5",
+   "quelle": "Wccftech",
+   "zeit": "2026-12-30T11:14:16Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "tsmc"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "TSMC Displays What Foundry Domination Looks Like; Research Firm Predicts That For Every $10 Added To Global Sales, $9 Will Go To The Taiwanese Giant In Q4 2026",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-31T07:13:03Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 12,
+    "mittel": 0.55,
+    "streuung": 1.42,
+    "treffer": null,
+    "mittel_3d": 1.05,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    0.9
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 140.1,
+    "markt_start": 444.125,
+    "15m": -1.93,
+    "15m_b": -1.7,
+    "1h": -1.93,
+    "1h_b": -1.7,
+    "seit": -2.45
+   }
+  },
+  {
    "key": "a0b2cfe7bfd8bf:NVDA",
    "ticker": "NVDA",
    "titel": "Microsoft Aktie: Sicherheitsproblem auf dem iPhone – wie groß ist das Risiko?",
@@ -39354,6 +39579,53 @@
     "15m_b": -0.53,
     "1h": -1.27,
     "1h_b": -0.53
+   }
+  },
+  {
+   "key": "27711b31297813:NVDA",
+   "ticker": "NVDA",
+   "titel": "SK Hynix Aktie: Vorstand segnet Scanner-Kauf bei ASML ab",
+   "titel_original": "SK Hynix Aktie: Vorstand segnet Scanner-Kauf bei ASML ab",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNd2ctcXdHbk5UZkQyUDlwQXhnMGhiZjRpZmtLcV91bno0bDVLQ0h0NlYwUi0zUzB0eDJsQTBSNFdKM0tjNUxieDJRWW1yN0lKUEJkbXdEMlVZa2Jlbm4xYjQxS0VuQ2V1N3hHQlRHYTBzWjBOUmtISElCbWEyajBRZEJnN1F6Q0RVR3Z4WUdfVEVCRHRXYUE?oc=5",
+   "quelle": "Börse Global",
+   "zeit": "2026-12-30T11:09:20Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "sk-hynix"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "SK Hynix Aktie: Vorstand segnet Scanner-Kauf bei ASML ab",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-31T07:13:03Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 12,
+    "mittel": 0.55,
+    "streuung": 1.42,
+    "treffer": null,
+    "mittel_3d": 1.05,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    0.9
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 140.1,
+    "markt_start": 444.125,
+    "15m": -1.93,
+    "15m_b": -1.7,
+    "1h": -1.93,
+    "1h_b": -1.7,
+    "seit": -2.45
    }
   },
   {
