@@ -1,7 +1,7 @@
 {
- "stand": "2026-12-31T14:29:30Z",
- "faelle": 978,
- "offen": 76,
+ "stand": "2026-12-31T14:44:27Z",
+ "faelle": 1017,
+ "offen": 37,
  "kurve": [
   {
    "woche": "2026-W50",
@@ -26,9 +26,9 @@
   },
   {
    "woche": "2026-W53",
-   "faelle": 104,
-   "treffer": 0.48,
-   "fehler": 2.04,
+   "faelle": 143,
+   "treffer": 0.45,
+   "fehler": 2.09,
    "fehler_ki": null
   }
  ],
@@ -36,51 +36,51 @@
   {
    "kategorie": "Allgemein",
    "richtung": 0,
-   "n": 85,
-   "mittel": 0.3,
-   "streuung": 2.87,
+   "n": 92,
+   "mittel": 0.25,
+   "streuung": 2.93,
    "treffer": null,
-   "mittel_3d": 0.72,
+   "mittel_3d": 0.59,
    "verlaesslich": "unklar"
   },
   {
    "kategorie": "Produkt",
    "richtung": 1,
-   "n": 59,
-   "mittel": 0.24,
-   "streuung": 2.63,
-   "treffer": 0.54,
-   "mittel_3d": -0.16,
-   "verlaesslich": "unklar"
-  },
-  {
-   "kategorie": "Analysten",
-   "richtung": 1,
-   "n": 57,
-   "mittel": -0.09,
-   "streuung": 2.85,
-   "treffer": 0.51,
-   "mittel_3d": -0.1,
+   "n": 64,
+   "mittel": 0.23,
+   "streuung": 2.77,
+   "treffer": 0.53,
+   "mittel_3d": -0.22,
    "verlaesslich": "unklar"
   },
   {
    "kategorie": "Kurs",
    "richtung": 1,
-   "n": 56,
-   "mittel": 0.08,
-   "streuung": 2.56,
-   "treffer": 0.48,
-   "mittel_3d": 0.23,
+   "n": 62,
+   "mittel": 0.07,
+   "streuung": 2.7,
+   "treffer": 0.47,
+   "mittel_3d": 0.09,
+   "verlaesslich": "unklar"
+  },
+  {
+   "kategorie": "Analysten",
+   "richtung": 1,
+   "n": 60,
+   "mittel": -0.1,
+   "streuung": 2.78,
+   "treffer": 0.5,
+   "mittel_3d": -0.1,
    "verlaesslich": "unklar"
   },
   {
    "kategorie": "Zahlen",
    "richtung": 0,
-   "n": 48,
-   "mittel": -0.01,
-   "streuung": 2.15,
+   "n": 49,
+   "mittel": -0.02,
+   "streuung": 2.13,
    "treffer": null,
-   "mittel_3d": 0.14,
+   "mittel_3d": 0.11,
    "verlaesslich": "unklar"
   },
   {
@@ -90,7 +90,7 @@
    "mittel": -0.59,
    "streuung": 2.98,
    "treffer": null,
-   "mittel_3d": 0.19,
+   "mittel_3d": 0.09,
    "verlaesslich": "unklar"
   },
   {
@@ -106,42 +106,42 @@
   {
    "kategorie": "Lieferkette",
    "richtung": -1,
-   "n": 33,
-   "mittel": -0.16,
-   "streuung": 2.63,
-   "treffer": 0.48,
-   "mittel_3d": -0.47,
+   "n": 35,
+   "mittel": -0.15,
+   "streuung": 2.56,
+   "treffer": 0.49,
+   "mittel_3d": -0.53,
    "verlaesslich": "unklar"
   },
   {
    "kategorie": "Politik",
    "richtung": -1,
-   "n": 30,
-   "mittel": 1.08,
-   "streuung": 2.41,
-   "treffer": 0.3,
-   "mittel_3d": 1.56,
+   "n": 31,
+   "mittel": 1.02,
+   "streuung": 2.39,
+   "treffer": 0.32,
+   "mittel_3d": 1.36,
    "verlaesslich": "gut"
   },
   {
    "kategorie": "Analysten",
    "richtung": -1,
-   "n": 29,
-   "mittel": -0.06,
-   "streuung": 2.67,
-   "treffer": 0.52,
-   "mittel_3d": -0.3,
+   "n": 30,
+   "mittel": -0.01,
+   "streuung": 2.62,
+   "treffer": 0.5,
+   "mittel_3d": -0.4,
    "verlaesslich": "unklar"
   },
   {
    "kategorie": "Recht",
    "richtung": -1,
-   "n": 29,
-   "mittel": 0.51,
-   "streuung": 2.46,
-   "treffer": 0.31,
-   "mittel_3d": -0.14,
-   "verlaesslich": "mittel"
+   "n": 30,
+   "mittel": 0.47,
+   "streuung": 2.43,
+   "treffer": 0.33,
+   "mittel_3d": -0.17,
+   "verlaesslich": "gut"
   },
   {
    "kategorie": "Markt",
@@ -151,6 +151,26 @@
    "streuung": 3.04,
    "treffer": 0.54,
    "mittel_3d": 0.51,
+   "verlaesslich": "unklar"
+  },
+  {
+   "kategorie": "Management",
+   "richtung": -1,
+   "n": 27,
+   "mittel": -0.02,
+   "streuung": 3.48,
+   "treffer": 0.56,
+   "mittel_3d": 1.58,
+   "verlaesslich": "unklar"
+  },
+  {
+   "kategorie": "Kapital",
+   "richtung": 1,
+   "n": 26,
+   "mittel": -0.19,
+   "streuung": 2.7,
+   "treffer": 0.54,
+   "mittel_3d": -0.27,
    "verlaesslich": "unklar"
   },
   {
@@ -164,13 +184,13 @@
    "verlaesslich": "unklar"
   },
   {
-   "kategorie": "Kapital",
+   "kategorie": "Übernahme",
    "richtung": 1,
-   "n": 25,
-   "mittel": -0.18,
-   "streuung": 2.76,
-   "treffer": 0.56,
-   "mittel_3d": -0.13,
+   "n": 26,
+   "mittel": -0.19,
+   "streuung": 1.86,
+   "treffer": 0.46,
+   "mittel_3d": -0.36,
    "verlaesslich": "unklar"
   },
   {
@@ -194,23 +214,13 @@
    "verlaesslich": "unklar"
   },
   {
-   "kategorie": "Übernahme",
+   "kategorie": "Auftrag",
    "richtung": 1,
-   "n": 25,
-   "mittel": -0.17,
-   "streuung": 1.9,
-   "treffer": 0.48,
-   "mittel_3d": -0.21,
-   "verlaesslich": "unklar"
-  },
-  {
-   "kategorie": "Management",
-   "richtung": -1,
    "n": 22,
-   "mittel": -0.04,
-   "streuung": 3.31,
-   "treffer": 0.55,
-   "mittel_3d": 1.58,
+   "mittel": -0.26,
+   "streuung": 3.69,
+   "treffer": 0.41,
+   "mittel_3d": -0.05,
    "verlaesslich": "unklar"
   },
   {
@@ -224,13 +234,13 @@
    "verlaesslich": "unklar"
   },
   {
-   "kategorie": "Auftrag",
-   "richtung": 1,
-   "n": 21,
-   "mittel": -0.24,
-   "streuung": 3.78,
-   "treffer": 0.43,
-   "mittel_3d": -0.05,
+   "kategorie": "Kurs",
+   "richtung": 0,
+   "n": 22,
+   "mittel": -0.36,
+   "streuung": 1.53,
+   "treffer": null,
+   "mittel_3d": -0.67,
    "verlaesslich": "unklar"
   },
   {
@@ -244,13 +254,13 @@
    "verlaesslich": "unklar"
   },
   {
-   "kategorie": "Kurs",
-   "richtung": 0,
+   "kategorie": "Zahlen",
+   "richtung": 1,
    "n": 19,
-   "mittel": -0.2,
-   "streuung": 1.52,
-   "treffer": null,
-   "mittel_3d": -0.46,
+   "mittel": 0.05,
+   "streuung": 2.81,
+   "treffer": 0.47,
+   "mittel_3d": 0.32,
    "verlaesslich": "unklar"
   },
   {
@@ -261,16 +271,6 @@
    "streuung": 3.7,
    "treffer": 0.5,
    "mittel_3d": -0.87,
-   "verlaesslich": "unklar"
-  },
-  {
-   "kategorie": "Zahlen",
-   "richtung": 1,
-   "n": 18,
-   "mittel": 0.08,
-   "streuung": 2.89,
-   "treffer": 0.5,
-   "mittel_3d": 0.32,
    "verlaesslich": "unklar"
   },
   {
@@ -290,7 +290,7 @@
    "mittel": -0.51,
    "streuung": 2.96,
    "treffer": null,
-   "mittel_3d": 0.82,
+   "mittel_3d": 0.69,
    "verlaesslich": "unklar"
   },
   {
@@ -330,7 +330,7 @@
    "mittel": 0.4,
    "streuung": 3.55,
    "treffer": 0.54,
-   "mittel_3d": 0.01,
+   "mittel_3d": -0.27,
    "verlaesslich": "unklar"
   },
   {
@@ -360,7 +360,7 @@
    "mittel": 0.46,
    "streuung": 2.75,
    "treffer": null,
-   "mittel_3d": 1.4,
+   "mittel_3d": 1.18,
    "verlaesslich": "unklar"
   },
   {
@@ -476,59 +476,59 @@
  ],
  "aktien": {
   "MP": {
-   "n": 51,
-   "mittel": 1.73,
+   "n": 52,
+   "mittel": 1.65,
    "streuung": 4.12,
    "treffer": 0.55,
-   "mittel_3d": 5.18,
+   "mittel_3d": 4.59,
    "verlaesslich": "unklar"
   },
   "RGTI": {
-   "n": 96,
-   "mittel": -0.37,
-   "streuung": 2.29,
+   "n": 101,
+   "mittel": -0.5,
+   "streuung": 2.3,
    "treffer": 0.4,
-   "mittel_3d": 0.95,
-   "verlaesslich": "unklar"
+   "mittel_3d": 0.79,
+   "verlaesslich": "mittel"
   },
   "AAPL": {
-   "n": 167,
-   "mittel": -0.67,
-   "streuung": 3.02,
-   "treffer": 0.5,
-   "mittel_3d": 0.03,
+   "n": 175,
+   "mittel": -0.66,
+   "streuung": 2.95,
+   "treffer": 0.49,
+   "mittel_3d": 0.02,
    "verlaesslich": "unklar"
   },
   "IONQ": {
-   "n": 108,
-   "mittel": 0.42,
-   "streuung": 2.98,
-   "treffer": 0.5,
-   "mittel_3d": -0.28,
+   "n": 112,
+   "mittel": 0.67,
+   "streuung": 3.2,
+   "treffer": 0.51,
+   "mittel_3d": -0.01,
    "verlaesslich": "unklar"
   },
   "QBTS": {
-   "n": 111,
-   "mittel": 0.38,
-   "streuung": 2.92,
-   "treffer": 0.63,
-   "mittel_3d": 0.68,
+   "n": 115,
+   "mittel": 0.22,
+   "streuung": 3.0,
+   "treffer": 0.62,
+   "mittel_3d": 0.53,
    "verlaesslich": "mittel"
   },
   "NBIS": {
-   "n": 190,
-   "mittel": -1.6,
-   "streuung": 2.53,
+   "n": 197,
+   "mittel": -1.52,
+   "streuung": 2.52,
    "treffer": 0.43,
-   "mittel_3d": -4.51,
+   "mittel_3d": -4.4,
    "verlaesslich": "unklar"
   },
   "NVDA": {
-   "n": 255,
-   "mittel": 1.47,
-   "streuung": 1.71,
-   "treffer": 0.48,
-   "mittel_3d": 2.94,
+   "n": 265,
+   "mittel": 1.39,
+   "streuung": 1.73,
+   "treffer": 0.47,
+   "mittel_3d": 2.69,
    "verlaesslich": "unklar"
   }
  },
@@ -536,50 +536,62 @@
   {
    "regel": "Kurs: steigt",
    "richtung": 1,
-   "n": 78,
-   "treffer": 0.51
+   "n": 84,
+   "treffer": 0.5
   },
   {
    "regel": "Produkt: launch",
    "richtung": 1,
-   "n": 54,
-   "treffer": 0.54
+   "n": 59,
+   "treffer": 0.53
   },
   {
    "regel": "Analysten: upgrade",
    "richtung": 1,
-   "n": 50,
-   "treffer": 0.5
+   "n": 53,
+   "treffer": 0.49
   },
   {
    "regel": "Recht: klage",
    "richtung": -1,
-   "n": 49,
-   "treffer": 0.49
+   "n": 50,
+   "treffer": 0.5
   },
   {
    "regel": "Kurs: stürzt",
    "richtung": -1,
-   "n": 44,
-   "treffer": 0.45
+   "n": 47,
+   "treffer": 0.49
   },
   {
    "regel": "Übernahme: übernahme",
    "richtung": 1,
-   "n": 28,
-   "treffer": 0.5
+   "n": 29,
+   "treffer": 0.48
   },
   {
    "regel": "Lieferkette: streik",
    "richtung": -1,
-   "n": 27,
+   "n": 29,
    "treffer": 0.59
+  },
+  {
+   "regel": "Management: rücktritt",
+   "richtung": -1,
+   "n": 21,
+   "treffer": 0.57
   },
   {
    "regel": "Analysten: downgrade",
    "richtung": -1,
-   "n": 19,
-   "treffer": 0.63
+   "n": 20,
+   "treffer": 0.6
+  },
+  {
+   "regel": "Kapital: aktienrückkauf",
+   "richtung": 1,
+   "n": 18,
+   "treffer": 0.56
   },
   {
    "regel": "Politik: export ban",
@@ -588,40 +600,28 @@
    "treffer": 0.44
   },
   {
-   "regel": "Kapital: aktienrückkauf",
-   "richtung": 1,
-   "n": 17,
-   "treffer": 0.59
-  },
-  {
-   "regel": "Management: rücktritt",
-   "richtung": -1,
-   "n": 16,
-   "treffer": 0.56
-  },
-  {
    "regel": "Politik: zoll",
    "richtung": -1,
-   "n": 8,
-   "treffer": 0.38
+   "n": 9,
+   "treffer": 0.44
   },
   {
    "regel": "Zahlen: übertrifft",
    "richtung": 2,
-   "n": 7,
-   "treffer": 0.57
+   "n": 8,
+   "treffer": 0.5
+  },
+  {
+   "regel": "Auftrag: großauftrag",
+   "richtung": 2,
+   "n": 4,
+   "treffer": 0.25
   },
   {
    "regel": "Zahlen: verfehlt",
    "richtung": -2,
    "n": 3,
    "treffer": 0.67
-  },
-  {
-   "regel": "Auftrag: großauftrag",
-   "richtung": 2,
-   "n": 3,
-   "treffer": 0.33
   },
   {
    "regel": "Produkt: rückruf",

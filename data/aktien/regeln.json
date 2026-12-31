@@ -1,27 +1,81 @@
 {
- "9": {
-  "regel": "Recht: klage",
-  "richtung": -1,
-  "n": 49,
-  "treffer": 0.49
+ "5": {
+  "regel": "Auftrag: großauftrag",
+  "richtung": 2,
+  "n": 4,
+  "treffer": 0.25
  },
  "20": {
   "regel": "Kurs: steigt",
   "richtung": 1,
-  "n": 78,
-  "treffer": 0.51
+  "n": 84,
+  "treffer": 0.5
  },
  "19": {
   "regel": "Kurs: stürzt",
   "richtung": -1,
-  "n": 44,
-  "treffer": 0.45
+  "n": 47,
+  "treffer": 0.49
+ },
+ "6": {
+  "regel": "Übernahme: übernahme",
+  "richtung": 1,
+  "n": 29,
+  "treffer": 0.48
  },
  "13": {
   "regel": "Lieferkette: streik",
   "richtung": -1,
-  "n": 27,
+  "n": 29,
   "treffer": 0.59
+ },
+ "17": {
+  "regel": "Management: rücktritt",
+  "richtung": -1,
+  "n": 21,
+  "treffer": 0.57
+ },
+ "7": {
+  "regel": "Analysten: upgrade",
+  "richtung": 1,
+  "n": 53,
+  "treffer": 0.49
+ },
+ "18": {
+  "regel": "Produkt: launch",
+  "richtung": 1,
+  "n": 59,
+  "treffer": 0.53
+ },
+ "2": {
+  "regel": "Zahlen: übertrifft",
+  "richtung": 2,
+  "n": 8,
+  "treffer": 0.5
+ },
+ "12": {
+  "regel": "Politik: zoll",
+  "richtung": -1,
+  "n": 9,
+  "treffer": 0.44
+ },
+ "8": {
+  "regel": "Analysten: downgrade",
+  "richtung": -1,
+  "n": 20,
+  "treffer": 0.6
+ },
+ "9": {
+  "regel": "Recht: klage",
+  "richtung": -1,
+  "n": 50,
+  "treffer": 0.5
+ },
+ "15": {
+  "regel": "Kapital: aktienrückkauf",
+  "richtung": 1,
+  "n": 18,
+  "treffer": 0.56
  },
  "3": {
   "regel": "Zahlen: verfehlt",
@@ -29,53 +83,11 @@
   "n": 3,
   "treffer": 0.67
  },
- "18": {
-  "regel": "Produkt: launch",
-  "richtung": 1,
-  "n": 54,
-  "treffer": 0.54
- },
- "7": {
-  "regel": "Analysten: upgrade",
-  "richtung": 1,
-  "n": 50,
-  "treffer": 0.5
- },
- "15": {
-  "regel": "Kapital: aktienrückkauf",
-  "richtung": 1,
-  "n": 17,
-  "treffer": 0.59
- },
  "11": {
   "regel": "Politik: export ban",
   "richtung": -1,
   "n": 18,
   "treffer": 0.44
- },
- "8": {
-  "regel": "Analysten: downgrade",
-  "richtung": -1,
-  "n": 19,
-  "treffer": 0.63
- },
- "17": {
-  "regel": "Management: rücktritt",
-  "richtung": -1,
-  "n": 16,
-  "treffer": 0.56
- },
- "6": {
-  "regel": "Übernahme: übernahme",
-  "richtung": 1,
-  "n": 28,
-  "treffer": 0.5
- },
- "12": {
-  "regel": "Politik: zoll",
-  "richtung": -1,
-  "n": 8,
-  "treffer": 0.38
  },
  "10": {
   "regel": "Produkt: rückruf",
@@ -83,23 +95,11 @@
   "n": 2,
   "treffer": 1.0
  },
- "2": {
-  "regel": "Zahlen: übertrifft",
-  "richtung": 2,
-  "n": 7,
-  "treffer": 0.57
- },
  "14": {
   "regel": "Politik: waffenstillstand",
   "richtung": -1,
   "n": 1,
   "treffer": 0.0
- },
- "5": {
-  "regel": "Auftrag: großauftrag",
-  "richtung": 2,
-  "n": 3,
-  "treffer": 0.33
  },
  "1": {
   "regel": "Prognose: hebt die prognose",
