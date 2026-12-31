@@ -1,6 +1,50 @@
 {
- "stand": "2026-12-31T03:36:24Z",
+ "stand": "2026-12-31T03:42:40Z",
  "meldungen": [
+  {
+   "key": "07926bd4ba356a:NVDA",
+   "ticker": "NVDA",
+   "titel": "Micron Falls for Eighth Straight Session as SK Hynix's ₩10 Trillion Equipment Investment Stokes Memory Oversupply Fears",
+   "titel_original": "Micron Falls for Eighth Straight Session as SK Hynix's ₩10 Trillion Equipment Investment Stokes Memory Oversupply Fears",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5VT19uUzJtVXdxT3hUSzdWMXRSaEVSZldkM0lFLUx5RWIyNjlwTDRENi03SmV3clc4ZmhYVXd0SHZKVm5OdkUycEVEd2xZWlNOX3JxeURsLUFNcnpLZkpkeUo2ZHRNTjc5VzVpY1o5SVJsdHJsaEE?oc=5",
+   "quelle": "BigGo Finance",
+   "zeit": "2026-12-31T03:25:00Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "micron",
+    "sk-hynix"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Micron Falls for Eighth Straight Session as SK Hynix's ₩10 Trillion Equipment Investment Stokes Memory Oversupply Fears",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-31T03:42:35Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 12,
+    "mittel": 0.55,
+    "streuung": 1.42,
+    "treffer": null,
+    "mittel_3d": 1.05,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    0.9
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 136.67,
+    "markt_start": 437.14,
+    "seit": 0.0
+   }
+  },
   {
    "key": "f9fc4bd36cd5df:NVDA",
    "ticker": "NVDA",
@@ -968,6 +1012,92 @@
     "vergleich": "SMH",
     "start": 136.67,
     "markt_start": 437.14,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "a67e1c692aee17:NVDA",
+   "ticker": "NVDA",
+   "titel": "Microsoft Aktie: KI-Chef warnt vor Kontrollverlust und skizziert 15 Prognosen",
+   "titel_original": "Microsoft Aktie: KI-Chef warnt vor Kontrollverlust und skizziert 15 Prognosen",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeVZqdDhsd1ZZWm1EV1hQTk8yd1RNTUJFZ2FLOEVYUl9HVjJ0T1VEcWFuaEpPVmV1dmZibUhSTUFXY0RVaThvVFdWZHF4SlVCZFN0UEk5bEMxdkNFcVpjWnNTVlliLThBMmdfbWU3Ni1GZGlhcXRfLVotNTQ5WmI5M2Q5TDVNa3o4ZFgzY2picDVNX3lYWUNmLVhibWdtcHNNdlhkMXlmYzkzWWo4?oc=5",
+   "quelle": "Goldesel.de",
+   "zeit": "2026-12-31T02:05:00Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Microsoft Aktie: KI-Chef warnt vor Kontrollverlust und skizziert 15 Prognosen",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-31T03:42:35Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 12,
+    "mittel": 0.55,
+    "streuung": 1.42,
+    "treffer": null,
+    "mittel_3d": 1.05,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    0.9
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 136.67,
+    "markt_start": 437.14,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "a67e1c692aee17:NBIS",
+   "ticker": "NBIS",
+   "titel": "Microsoft Aktie: KI-Chef warnt vor Kontrollverlust und skizziert 15 Prognosen",
+   "titel_original": "Microsoft Aktie: KI-Chef warnt vor Kontrollverlust und skizziert 15 Prognosen",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeVZqdDhsd1ZZWm1EV1hQTk8yd1RNTUJFZ2FLOEVYUl9HVjJ0T1VEcWFuaEpPVmV1dmZibUhSTUFXY0RVaThvVFdWZHF4SlVCZFN0UEk5bEMxdkNFcVpjWnNTVlliLThBMmdfbWU3Ni1GZGlhcXRfLVotNTQ5WmI5M2Q5TDVNa3o4ZFgzY2picDVNX3lYWUNmLVhibWdtcHNNdlhkMXlmYzkzWWo4?oc=5",
+   "quelle": "Goldesel.de",
+   "zeit": "2026-12-31T02:05:00Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Microsoft Aktie: KI-Chef warnt vor Kontrollverlust und skizziert 15 Prognosen",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-31T03:42:35Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 12,
+    "mittel": -2.31,
+    "streuung": 1.42,
+    "treffer": null,
+    "mittel_3d": -4.29,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.6,
+    -0.2
+   ],
+   "reaktion": {
+    "vergleich": "CRWV,SMH",
+    "start": 88.2,
+    "markt_start": 153.38472805334956,
     "seit": 0.0
    }
   },
@@ -23758,6 +23888,53 @@
    }
   },
   {
+   "key": "d7d97c5a400d2d:NVDA",
+   "ticker": "NVDA",
+   "titel": "Google Now Expects to Build as Many AI Chips as Nvidia in 2027",
+   "titel_original": "Google Now Expects to Build as Many AI Chips as Nvidia in 2027",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNW9SSFNvY3loeWJqeDc3eUd2RXNNM0RWXzBPYUszaDBxSWdYcGlfc3g2bzVTYWlVdDZYNUpfaUZ2T0ptRk9ZeUwtZ1NMMWhJa1Z5bjNIYUdNejA5aVJuS0d2ZWRCbUk0LXNSaWZ2MjR3eW4zSURRZV9UODR1OWlaYlNmeE5sUVRvdExjTGIzVnM1NkRpY0NVSw?oc=5",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-30T14:52:39Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "alphabet"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Google Now Expects to Build as Many AI Chips as Nvidia in 2027",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-31T03:42:35Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 12,
+    "mittel": 0.55,
+    "streuung": 1.42,
+    "treffer": null,
+    "mittel_3d": 1.05,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    0.9
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 138.75,
+    "markt_start": 444.67,
+    "15m": -0.56,
+    "15m_b": 0.02,
+    "1h": -1.0,
+    "1h_b": 0.23,
+    "seit": -1.5
+   }
+  },
+  {
    "key": "e1ba71590e5c0e:IONQ",
    "ticker": "IONQ",
    "titel": "IBM Is Helping Build the Quantum Workforce",
@@ -24925,6 +25102,54 @@
    }
   },
   {
+   "key": "2109c17d5a1f71:NVDA",
+   "ticker": "NVDA",
+   "titel": "TSMC Aktie: Wedbush sieht 80 Milliarden Dollar Capex für 2027",
+   "titel_original": "TSMC Aktie: Wedbush sieht 80 Milliarden Dollar Capex für 2027",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMGlVWGNsTGQzcHowcFo2c29pbUNQUG50aVBQdTQ1WTNzRGhVdENsRHZkTU1IZXpYWUNkeWd6WFR2QlVHdWdsNmtHMGJQZF9fNGE4NmpZYjFzUVFMVk4wZGtyZ0NBTXRXUG01LTlKeHI2Z0J0N1VfQnVvTktQejgzSHdlMndYeUVVWjZnX3JQekpLRGpvb2xN?oc=5",
+   "quelle": "Goldesel.de",
+   "zeit": "2026-12-30T14:28:30Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "ki-boom",
+    "tsmc"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "TSMC Aktie: Wedbush sieht 80 Milliarden Dollar Capex für 2027",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-31T03:42:35Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 12,
+    "mittel": 0.55,
+    "streuung": 1.42,
+    "treffer": null,
+    "mittel_3d": 1.05,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    0.9
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 140.1,
+    "markt_start": 444.125,
+    "15m": -0.96,
+    "15m_b": -1.08,
+    "1h": -1.89,
+    "1h_b": -0.85,
+    "seit": -2.45
+   }
+  },
+  {
    "key": "274df5ca5fcf24:NVDA",
    "ticker": "NVDA",
    "titel": "CNBC’s 'Squawk on the Street' crew breaks down Microsoft AI chief's warnings",
@@ -25251,6 +25476,53 @@
     "1h": -2.36,
     "1h_b": -0.18,
     "seit": -3.19
+   }
+  },
+  {
+   "key": "e2fa6ee5d84bd2:NVDA",
+   "ticker": "NVDA",
+   "titel": "Microsoft-Aktie kommt unterhalb des Widerstands ins Stocken: Konsolidierung setzt sich fort – Wochenanalyse",
+   "titel_original": "Microsoft-Aktie kommt unterhalb des Widerstands ins Stocken: Konsolidierung setzt sich fort – Wochenanalyse",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxONHVtWmhYSU9vS0ZhQUVOdURidGs3YldBY0MtbXFQUVRicUU4dFNXV0FqWjc0Q2c4NnJ0Q0xxV3ZYN3hHYTY4WEo4OGJYQzFHNlR6emg1ZGhnc1V4Q2hxYUVRU3R4aFg0VlN1a2h1ZTdiOVdHS094ZlJ3MDRQME1wQ0UzVGVmYnJiaWtsdTg2U2d4dVEtQlE?oc=5",
+   "quelle": "Traders Union",
+   "zeit": "2026-12-30T14:24:52Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Microsoft-Aktie kommt unterhalb des Widerstands ins Stocken: Konsolidierung setzt sich fort – Wochenanalyse",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-31T03:42:35Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 12,
+    "mittel": 0.55,
+    "streuung": 1.42,
+    "treffer": null,
+    "mittel_3d": 1.05,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    0.9
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 140.1,
+    "markt_start": 444.125,
+    "15m": -0.96,
+    "15m_b": -1.08,
+    "1h": -1.89,
+    "1h_b": -0.85,
+    "seit": -2.45
    }
   },
   {
