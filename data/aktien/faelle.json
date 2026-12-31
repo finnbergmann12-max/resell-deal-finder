@@ -13949,7 +13949,7 @@
   "15m": -0.7,
   "1h": -0.75,
   "1d": -1.21,
-  "3d": -1.88
+  "3d": -1.85
  },
  "IONQ|2026-12-27|Recht|0": {
   "ticker": "IONQ",
@@ -14157,7 +14157,7 @@
   "15m": -0.78,
   "1h": -0.81,
   "1d": 0.21,
-  "3d": -0.83
+  "3d": -0.72
  },
  "QBTS|2026-12-28|Allgemein|0": {
   "ticker": "QBTS",
@@ -14205,7 +14205,7 @@
   "15m": -0.07,
   "1h": -0.1,
   "1d": -0.34,
-  "3d": -0.83
+  "3d": -0.67
  },
  "NBIS|2026-12-28|Analysten|-1": {
   "ticker": "NBIS",
@@ -14349,7 +14349,7 @@
   "15m": -0.21,
   "1h": -0.24,
   "1d": -0.08,
-  "3d": -0.78
+  "3d": -0.71
  },
  "NVDA|2026-12-28|Lieferkette|-1": {
   "ticker": "NVDA",
@@ -15708,7 +15708,7 @@
   "zahlen_tag": false,
   "15m": -0.92,
   "1h": -0.89,
-  "1d": -0.44,
+  "1d": -0.42,
   "3d": null
  },
  "NBIS|2026-12-30|Allgemein|0": {
@@ -15724,7 +15724,7 @@
   "zahlen_tag": false,
   "15m": -0.21,
   "1h": -0.15,
-  "1d": 0.56,
+  "1d": 0.55,
   "3d": null
  },
  "AAPL|2026-12-29|Übernahme|1": {
@@ -15756,7 +15756,7 @@
   "zahlen_tag": false,
   "15m": -0.24,
   "1h": -0.24,
-  "1d": -0.06,
+  "1d": -0.01,
   "3d": null
  },
  "IONQ|2026-12-30|Kurs|1": {
@@ -16172,7 +16172,7 @@
   "zahlen_tag": false,
   "15m": -0.59,
   "1h": -0.34,
-  "1d": -1.27,
+  "1d": -1.17,
   "3d": null
  },
  "AAPL|2026-12-30|Zahlen|0": {
@@ -16388,7 +16388,7 @@
   "datum": "2026-12-31",
   "kategorie": "Allgemein",
   "richtung": 0,
-  "meldungen": 274,
+  "meldungen": 278,
   "wichtigkeit": 1,
   "ki": false,
   "erwartung": 0.2,
@@ -16404,7 +16404,7 @@
   "datum": "2026-12-31",
   "kategorie": "Allgemein",
   "richtung": 0,
-  "meldungen": 150,
+  "meldungen": 154,
   "wichtigkeit": 1,
   "ki": false,
   "erwartung": -0.86,
@@ -16426,8 +16426,8 @@
   "erwartung": 0.4,
   "erwartung_ki": null,
   "zahlen_tag": false,
-  "15m": -0.08,
-  "1h": -0.03,
+  "15m": -0.07,
+  "1h": -0.02,
   "1d": null,
   "3d": null
  },
@@ -16516,13 +16516,13 @@
   "datum": "2026-12-31",
   "kategorie": "Allgemein",
   "richtung": 0,
-  "meldungen": 40,
+  "meldungen": 41,
   "wichtigkeit": 1,
   "ki": false,
   "erwartung": 0.16,
   "erwartung_ki": null,
   "zahlen_tag": false,
-  "15m": 0.07,
+  "15m": 0.08,
   "1h": 0.08,
   "1d": null,
   "3d": null
@@ -16548,14 +16548,14 @@
   "datum": "2026-12-31",
   "kategorie": "Allgemein",
   "richtung": 0,
-  "meldungen": 40,
+  "meldungen": 41,
   "wichtigkeit": 1,
   "ki": false,
   "erwartung": 0.39,
   "erwartung_ki": null,
   "zahlen_tag": false,
   "15m": 0.26,
-  "1h": 0.34,
+  "1h": 0.33,
   "1d": null,
   "3d": null
  },
@@ -16564,13 +16564,13 @@
   "datum": "2026-12-31",
   "kategorie": "Allgemein",
   "richtung": 0,
-  "meldungen": 36,
+  "meldungen": 37,
   "wichtigkeit": 1,
   "ki": false,
   "erwartung": -0.38,
   "erwartung_ki": null,
   "zahlen_tag": false,
-  "15m": -0.34,
+  "15m": -0.33,
   "1h": -0.45,
   "1d": null,
   "3d": null
@@ -16836,13 +16836,13 @@
   "datum": "2026-12-31",
   "kategorie": "Zahlen",
   "richtung": 1,
-  "meldungen": 2,
+  "meldungen": 3,
   "wichtigkeit": 4,
   "ki": false,
   "erwartung": 0.2,
   "erwartung_ki": null,
   "zahlen_tag": false,
-  "15m": 0.01,
+  "15m": 0.03,
   "1h": 0.11,
   "1d": null,
   "3d": null
@@ -16892,6 +16892,22 @@
   "zahlen_tag": false,
   "15m": 0.41,
   "1h": 0.41,
+  "1d": null,
+  "3d": null
+ },
+ "NBIS|2026-12-31|Zahlen|1": {
+  "ticker": "NBIS",
+  "datum": "2026-12-31",
+  "kategorie": "Zahlen",
+  "richtung": 1,
+  "meldungen": 1,
+  "wichtigkeit": 4,
+  "ki": false,
+  "erwartung": 0.0,
+  "erwartung_ki": null,
+  "zahlen_tag": false,
+  "15m": -0.09,
+  "1h": null,
   "1d": null,
   "3d": null
  }
