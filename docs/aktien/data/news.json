@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-31T03:27:40Z",
+ "stand": "2026-12-31T03:36:24Z",
  "meldungen": [
   {
    "key": "f9fc4bd36cd5df:NVDA",
@@ -39,6 +39,47 @@
     "vergleich": "SMH",
     "start": 136.67,
     "markt_start": 437.14,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "04f3cb5f944602:AAPL",
+   "ticker": "AAPL",
+   "titel": "Apple Aktie: US-Gericht setzt Bildsensor-Patentklage bis zur USPTO-Prüfung aus",
+   "titel_original": "Apple Aktie: US-Gericht setzt Bildsensor-Patentklage bis zur USPTO-Prüfung aus",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYXhhSV9hYzJNQkNJZVUzR001ZUlsbWVoRlU0UXp1MThETUhtMkxfb1plcVRRY01rN1FnVkFwdUZmaXEwbW1sQm9ZSzVmdTl5ZUkxV25VT3Zsa1JzR2RtMTJmdHdWUnFDQm41SmpkOWtCZWpnSENMM2F4Mlg1Z3hMQURoNm53bVpJaXNzZHFQbVVrN0EwZEhld2ljYkVucFJ0cFFMc2ptYk1SSmRya2c?oc=5",
+   "quelle": "Goldesel.de",
+   "zeit": "2026-12-31T03:06:13Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [],
+   "stimmung": -1,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Recht",
+   "zusammenfassung": "Apple Aktie: US-Gericht setzt Bildsensor-Patentklage bis zur USPTO-Prüfung aus",
+   "wirkung": "Rechtliche Risiken können Strafen oder Auflagen bedeuten.",
+   "sicherheit": 0.3,
+   "methode": "regel",
+   "gefunden": "2026-12-31T03:36:21Z",
+   "verlaesslich": "mittel",
+   "erfahrung": {
+    "n": 29,
+    "mittel": 0.51,
+    "streuung": 2.46,
+    "treffer": 0.31,
+    "mittel_3d": -0.14,
+    "ebene": "alle",
+    "kategorie": "Recht"
+   },
+   "erwartung": [
+    -0.9,
+    1.5
+   ],
+   "reaktion": {
+    "vergleich": "XLK",
+    "start": 339.98,
+    "markt_start": 165.25,
     "seit": 0.0
    }
   },
@@ -1124,6 +1165,49 @@
    "sicherheit": 0.15,
    "methode": "regel",
    "gefunden": "2026-12-31T02:27:29Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 12,
+    "mittel": -2.31,
+    "streuung": 1.42,
+    "treffer": null,
+    "mittel_3d": -4.29,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.6,
+    -0.2
+   ],
+   "reaktion": {
+    "vergleich": "CRWV,SMH",
+    "start": 88.2,
+    "markt_start": 153.38472805334956,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "ce17bf21d13077:NBIS",
+   "ticker": "NBIS",
+   "titel": "Independence business owners & city manager shares impact of Nebius data center on finances",
+   "titel_original": "Independence business owners & city manager shares impact of Nebius data center on finances",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOT2JlRlhuTTQ4ck9kN3lDTS1FWC1ZekVNWXB1SlE1eVFzUmV4Rk1zRGs4LWV3bUpVU0JpdEs5Yk9tcWM2QU9UUmdIRG1LV2xIOXkxTUtyWi1KSG01SXd4dDAtWFpQb0lSOXVsYU1NUGZLT2lTbndya25VU1JURGxVQmFPdEVTaExZMUpQOGxzR0xFTmRkN0d6UEd3eWtvanZrc2tqQUVORzlfcDlMaElBVnBtUzUtM2RTOEpiS3dQNm5TZUtWdjJLWkd5X0U0ajRVYUwyZl9UcHRqZkxvcktRdnItQXFqZUFkMU1SRw?oc=5",
+   "quelle": "NewsBreak: Local News & Alerts",
+   "zeit": "2026-12-31T01:46:49Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "ki-boom"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Independence business owners & city manager shares impact of Nebius data center on finances",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-31T03:36:21Z",
    "verlaesslich": "unklar",
    "erfahrung": {
     "n": 12,
@@ -9194,6 +9278,49 @@
     "15m": 0.58,
     "15m_b": 0.05,
     "seit": -0.47
+   }
+  },
+  {
+   "key": "80b5989607450f:NBIS",
+   "ticker": "NBIS",
+   "titel": "Option traders moderately bearish in Nebius with shares down 3.43%",
+   "titel_original": "Option traders moderately bearish in Nebius with shares down 3.43%",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQb0R5SHMtNldOZnE3QkxWZmNqdWgtZGpfSEdEb1U1TkdPdFZybjZPcllucUJfUHhoc1VvME91LWdUN3RqdEplX0pMVnFqb29BT3ZyWmFCX21MUG5qUXEzQkNqVTZwalJNcFFueXlLdEctTHZVLWlpOUNtLW55ZnBRRE13ejI3WW14TWI3YmNYVzd1MUMtU0p1VUl2Y3c4UVZHNmpOcGV4MjJmUHNmX0MtVjVZNU5odw?oc=5",
+   "quelle": "TipRanks",
+   "zeit": "2026-12-30T20:05:08Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Option traders moderately bearish in Nebius with shares down 3.43%",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-31T03:36:21Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 12,
+    "mittel": -2.31,
+    "streuung": 1.42,
+    "treffer": null,
+    "mittel_3d": -4.29,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.6,
+    -0.2
+   ],
+   "reaktion": {
+    "vergleich": "CRWV,SMH",
+    "start": 88.01,
+    "markt_start": 152.39003084191566,
+    "15m": 0.78,
+    "15m_b": 0.38,
+    "seit": 0.22
    }
   },
   {
@@ -21221,6 +21348,53 @@
    }
   },
   {
+   "key": "1e2df3a988ab02:NVDA",
+   "ticker": "NVDA",
+   "titel": "Microsoft Aktie News: Microsoft am Mittwochnachmittag fester",
+   "titel_original": "Microsoft Aktie News: Microsoft am Mittwochnachmittag fester",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcklRTWdJSklnRjA5d0gweGlsc2NWNzdMcHJESjF1aEdfWm5ieS01TW96MEZzVUZGamw1WVNHdjA3RnRSNlFqb0dxMWtfZE42Y3FteUJST3dSODVucXNacHRiY1A3S3Q5cGUyRDA1N0ZBYWhVbm45bktuc0Ixc3BNWS1qeU42Wnh2a3BONTZYTEZCb29ZUTJtUA?oc=5",
+   "quelle": "finanzen.ch",
+   "zeit": "2026-12-30T15:29:00Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Microsoft Aktie News: Microsoft am Mittwochnachmittag fester",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-31T03:36:21Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 12,
+    "mittel": 0.55,
+    "streuung": 1.42,
+    "treffer": null,
+    "mittel_3d": 1.05,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    0.9
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 137.975,
+    "markt_start": 442.07,
+    "15m": -0.37,
+    "15m_b": 0.12,
+    "1h": -0.64,
+    "1h_b": 0.12,
+    "seit": -0.95
+   }
+  },
+  {
    "key": "a2235b52c00ff8:NVDA",
    "ticker": "NVDA",
    "titel": "Microsoft's buyout offer to 60,000 employees, IBM's 'relocate or resign' ultimatum: What tech workers get",
@@ -21962,6 +22136,53 @@
    }
   },
   {
+   "key": "292895345f384b:NVDA",
+   "ticker": "NVDA",
+   "titel": "SK Hynix to buy $7 billion of ASML lithography machines to boost AI chip output",
+   "titel_original": "SK Hynix to buy $7 billion of ASML lithography machines to boost AI chip output",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPdmJDcnZ6SE9xVEtaSFZqOXNLLTV5Z0NSS0w0a2VkbTh4dXVGNGczdEJoMm5ZTDBHN2JiMW9IZ2MwRFI1S2I1WFNwbTlrWHZLSTB2UjR3YllzTXVxckxyOWlZYlp5SWFLSjBKc2pnMk5ZWXhpbW9NR2pKMm5XWHByNTU0aWIxMzhFSVJVa1Zud0VDY2Nra2hSdWI5VDh1ZkU0OEFOZUx0YkhWOHhMQU5pQ0JaT1pYempJVlFUVV9GNHhtbkVVVk1iblNHSkxQSFJlY2VCMkJ0bGl4QQ?oc=5",
+   "quelle": "Yahoo Finance",
+   "zeit": "2026-12-30T15:21:20Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "sk-hynix"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "SK Hynix to buy $7 billion of ASML lithography machines to boost AI chip output",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-31T03:36:21Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 12,
+    "mittel": 0.55,
+    "streuung": 1.42,
+    "treffer": null,
+    "mittel_3d": 1.05,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    0.9
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 137.975,
+    "markt_start": 442.07,
+    "15m": -0.37,
+    "15m_b": 0.12,
+    "1h": -0.64,
+    "1h_b": 0.12,
+    "seit": -0.95
+   }
+  },
+  {
    "key": "edddf94bb80c14:NVDA",
    "ticker": "NVDA",
    "titel": "Nvidia Aktie: Broadcom soll Oracles Kredit stemmen",
@@ -22006,6 +22227,51 @@
     "15m_b": 0.17,
     "1h": -0.78,
     "1h_b": 0.11
+   }
+  },
+  {
+   "key": "03b222a1018feb:NVDA",
+   "ticker": "NVDA",
+   "titel": "Nvidia Aktie: Vor dem Chipgesetz schmilzt der Kurs",
+   "titel_original": "Nvidia Aktie: Vor dem Chipgesetz schmilzt der Kurs",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQ015OGJyT0Q4YnNQRXhDSmRlS0xHMmhvbE1Db1V3WGhsSWIzM2VtUGNINkVqaGlOUjM5SVRkVXlaNWFYQzY5bDJTX0xqWXFTZUVsVDdZS291ZkpSNnV3Zk93ek1IZ0JuODR3YWlWQVFMTlFmLWd3dVROS1pkeVlRWVVURDFTQQ?oc=5",
+   "quelle": "AktienCheck.de",
+   "zeit": "2026-12-30T15:19:55Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Nvidia Aktie: Vor dem Chipgesetz schmilzt der Kurs",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-31T03:36:21Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 12,
+    "mittel": 0.55,
+    "streuung": 1.42,
+    "treffer": null,
+    "mittel_3d": 1.05,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    0.9
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 137.975,
+    "markt_start": 442.07,
+    "15m": -0.37,
+    "15m_b": 0.12,
+    "1h": -0.64,
+    "1h_b": 0.12,
+    "seit": -0.95
    }
   },
   {
@@ -22891,6 +23157,53 @@
    }
   },
   {
+   "key": "0f8ac1ba7d23f8:NVDA",
+   "ticker": "NVDA",
+   "titel": "Learn Coding Level Three: Bug Hunter",
+   "titel_original": "Learn Coding Level Three: Bug Hunter",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZ3V6cmo5aERBLUp4eTlDWFVfaThjZm5fOTU4TEp6UlR5a2Nvd2VQUXloYUtmbDAxRi1XTERLZkRJVzBOWnNaaXRGOWRiZE94MUp3M3g0TkdrMWM1cHZPQlI2UUZPQ2tfY0lEYkQ5UWVtODUzMVNQS241ZjlTRFVxRXJ3TDBETV9EVkE?oc=5",
+   "quelle": "Microsoft",
+   "zeit": "2026-12-30T15:08:01Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Learn Coding Level Three: Bug Hunter",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-31T03:36:21Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 12,
+    "mittel": 0.55,
+    "streuung": 1.42,
+    "treffer": null,
+    "mittel_3d": 1.05,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    0.9
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 138.2843,
+    "markt_start": 443.0,
+    "15m": -0.6,
+    "15m_b": 0.19,
+    "1h": -0.86,
+    "1h_b": 0.07,
+    "seit": -1.17
+   }
+  },
+  {
    "key": "93ca093b51b82f:NVDA",
    "ticker": "NVDA",
    "titel": "Nvidia “Has Been Losing Market Share,” per Dan Niles. Evercore Sees Its Share Above 65% in 2028. Who’s Right?",
@@ -23395,6 +23708,53 @@
     "seit": -4.31,
     "1h": -2.92,
     "1h_b": -0.69
+   }
+  },
+  {
+   "key": "3d342a2ce12dc0:NVDA",
+   "ticker": "NVDA",
+   "titel": "Microsoft lässt warten, ein Tüftler baut selbst: Die Xbox Series S als vollwertiger Handheld",
+   "titel_original": "Microsoft lässt warten, ein Tüftler baut selbst: Die Xbox Series S als vollwertiger Handheld",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9BSHBaNlhocWtUUEtNTWEtRG5rdmt6eGpmOU45aHhxaXZwYzF6aVlXTWVzRlI2YXJpVnQ4LVJFM0puOVc2ZWFJSGV5TzJreDZkM3pXTk51dnB4ek9ZcWt5RmthQnBSTVU?oc=5",
+   "quelle": "Eurogamer.de",
+   "zeit": "2026-12-30T14:53:30Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Microsoft lässt warten, ein Tüftler baut selbst: Die Xbox Series S als vollwertiger Handheld",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-31T03:36:21Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 12,
+    "mittel": 0.55,
+    "streuung": 1.42,
+    "treffer": null,
+    "mittel_3d": 1.05,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    0.9
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 138.75,
+    "markt_start": 444.67,
+    "15m": -0.56,
+    "15m_b": 0.02,
+    "1h": -1.0,
+    "1h_b": 0.23,
+    "seit": -1.5
    }
   },
   {
@@ -41575,6 +41935,51 @@
     "15m_b": -1.57,
     "1h": -1.3,
     "1h_b": -1.57
+   }
+  },
+  {
+   "key": "e7c76d0461d500:IONQ",
+   "ticker": "IONQ",
+   "titel": "IonQ (IONQ) Sold Stock at $93; a Year Later, It Got $40",
+   "titel_original": "IonQ (IONQ) Sold Stock at $93; a Year Later, It Got $40",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ZVW5hckRIQjQ5UU9GWV9jNkl5WEx5eGg4a213Y3d6WEt2VV83MmJFS3YxMWpOUkVTMDQ1Q29DVDhCSDdYb3poNTZoTEE4YXpJY040WFVYXzM?oc=5",
+   "quelle": "FourWeekMBA",
+   "zeit": "2026-12-30T07:45:14Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IonQ (IONQ) Sold Stock at $93; a Year Later, It Got $40",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-31T03:36:21Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 12,
+    "mittel": 0.92,
+    "streuung": 2.88,
+    "treffer": null,
+    "mittel_3d": 1.38,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.1,
+    1.8
+   ],
+   "reaktion": {
+    "vergleich": "QBTS,RGTI",
+    "start": 32.09,
+    "markt_start": 9.7376223997442,
+    "15m": 1.51,
+    "15m_b": 2.2,
+    "1h": 1.51,
+    "1h_b": 2.2,
+    "seit": 5.7
    }
   },
   {
