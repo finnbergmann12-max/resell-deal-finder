@@ -1,6 +1,49 @@
 {
- "stand": "2026-12-31T04:42:47Z",
+ "stand": "2026-12-31T04:57:57Z",
  "meldungen": [
+  {
+   "key": "1569a942193230:NBIS",
+   "ticker": "NBIS",
+   "titel": "Nebius: A Low-Risk, High-Reward Neocloud Play For 2027",
+   "titel_original": "Nebius: A Low-Risk, High-Reward Neocloud Play For 2027",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOY3k5b3NTaW1XRDRiUTVRa1Jyc3ZiZmNGeTA0QWFmQWx1VG5ja2cwb3UwemxHaVFEdlBYTjc4NThYbXRrZENsNGtlX3ZVYzZnNk40ajBjTzBLZ3ZPbVNRMm1ydXMwOGpKSk1QUTkwdkNlVUxKY2xpQ3lvRUNyb2ZSNk5YQzhwZ1k5NWhULU9rSTEtMDFqSmpCOA?oc=5",
+   "quelle": "Seeking Alpha",
+   "zeit": "2026-12-31T04:43:00Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "nebius-cloud"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Nebius: A Low-Risk, High-Reward Neocloud Play For 2027",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-31T04:57:54Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 12,
+    "mittel": -2.31,
+    "streuung": 1.42,
+    "treffer": null,
+    "mittel_3d": -4.29,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.6,
+    -0.2
+   ],
+   "reaktion": {
+    "vergleich": "CRWV,SMH",
+    "start": 88.2,
+    "markt_start": 153.38472805334956,
+    "seit": 0.0
+   }
+  },
   {
    "key": "13add41651aab6:IONQ",
    "ticker": "IONQ",
@@ -521,6 +564,49 @@
    }
   },
   {
+   "key": "ced6ecbdf5a9ba:AAPL",
+   "ticker": "AAPL",
+   "titel": "Foxconn commits $419M to expand AI server bases in US, Vietnam",
+   "titel_original": "Foxconn commits $419M to expand AI server bases in US, Vietnam",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUFlzNVAxRHNQcnlkcE5rMTVYNmhELVkwZW1uUXZObzFCNHpJQUVTa0dYVFg4ZW1RSEIxSE5oamRjZ2VDT1djSlBESVFIREZNWE1Za2JFMm5fUm9QY2ZlMzhnTFdLME9rSEViU3NjN3hZV2hiVUxub3RtLU55S2pvVVFfR0dkdE5FVXdJX1JXOG9XQVNac2NzS3hB?oc=5",
+   "quelle": "Dealroom",
+   "zeit": "2026-12-31T03:25:39Z",
+   "via": "foxconn",
+   "via_name": "Foxconn",
+   "knoten": [
+    "foxconn"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Foxconn commits $419M to expand AI server bases in US, Vietnam",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-31T04:57:54Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 12,
+    "mittel": 1.09,
+    "streuung": 1.16,
+    "treffer": null,
+    "mittel_3d": 1.84,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.2,
+    1.0
+   ],
+   "reaktion": {
+    "vergleich": "XLK",
+    "start": 339.98,
+    "markt_start": 165.25,
+    "seit": 0.0
+   }
+  },
+  {
    "key": "07926bd4ba356a:NVDA",
    "ticker": "NVDA",
    "titel": "Micron Falls for Eighth Straight Session as SK Hynix's ₩10 Trillion Equipment Investment Stokes Memory Oversupply Fears",
@@ -561,6 +647,92 @@
     "vergleich": "SMH",
     "start": 136.67,
     "markt_start": 437.14,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "d6567701c4c5d9:NVDA",
+   "ticker": "NVDA",
+   "titel": "Microsoft boss reveals his 15 AI predictions for next year",
+   "titel_original": "Microsoft boss reveals his 15 AI predictions for next year",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPYkZ5YVVPeU1hN0dhNEFxMjR0MV9RXzRuMmtnTGF3Ukh1TzZUY1cxam5KWlR3ZWxzcXJKRHRTTEViR21kRzNwRXA1V3ltWFdETE9vWXVwMzhQYVFaRGloRUtsZjhWa1QtLVFaM2NtZ0trTFg1ZVBBWlJsRjM2SWw4bHBMaTc2U0dVbWFOazBXa1lMcWxST05tYmNvLUdOcW9KSE1IUUM2VmtnV2pV?oc=5",
+   "quelle": "Sky News",
+   "zeit": "2026-12-31T03:23:41Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Microsoft boss reveals his 15 AI predictions for next year",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-31T04:57:54Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 12,
+    "mittel": 0.55,
+    "streuung": 1.42,
+    "treffer": null,
+    "mittel_3d": 1.05,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    0.9
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 136.67,
+    "markt_start": 437.14,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "d6567701c4c5d9:NBIS",
+   "ticker": "NBIS",
+   "titel": "Microsoft boss reveals his 15 AI predictions for next year",
+   "titel_original": "Microsoft boss reveals his 15 AI predictions for next year",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPYkZ5YVVPeU1hN0dhNEFxMjR0MV9RXzRuMmtnTGF3Ukh1TzZUY1cxam5KWlR3ZWxzcXJKRHRTTEViR21kRzNwRXA1V3ltWFdETE9vWXVwMzhQYVFaRGloRUtsZjhWa1QtLVFaM2NtZ0trTFg1ZVBBWlJsRjM2SWw4bHBMaTc2U0dVbWFOazBXa1lMcWxST05tYmNvLUdOcW9KSE1IUUM2VmtnV2pV?oc=5",
+   "quelle": "Sky News",
+   "zeit": "2026-12-31T03:23:41Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Microsoft boss reveals his 15 AI predictions for next year",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-31T04:57:54Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 12,
+    "mittel": -2.31,
+    "streuung": 1.42,
+    "treffer": null,
+    "mittel_3d": -4.29,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.6,
+    -0.2
+   ],
+   "reaktion": {
+    "vergleich": "CRWV,SMH",
+    "start": 88.2,
+    "markt_start": 153.38472805334956,
     "seit": 0.0
    }
   },
@@ -32113,6 +32285,53 @@
    }
   },
   {
+   "key": "b0ee583d477853:NVDA",
+   "ticker": "NVDA",
+   "titel": "Ich arbeitete in den USA bei Microsoft – jetzt sitze ich seit neun Monaten wegen meines Visums in Indien fest",
+   "titel_original": "Ich arbeitete in den USA bei Microsoft – jetzt sitze ich seit neun Monaten wegen meines Visums in Indien fest",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPUER1OU5mMEtrTDh1NE5Rdlk2aGZ5ZVNrNTlqaFoxeURrV3NEYkRCMTV1ZFRJMFZNSXU2TDRYc2RlMm5FczdkOHBTd0ZRNWYzMnVHOW9zLWk5RHhQZWh3MHRyTWNmakp4RlV6QnJjUjU1TEwxY1VyX0wzWVIwWDVNdHU4endKdk1EZnFreE8tendwUG5vWkpXQ1otV1VEZHE2Szd3UmFaLVlYYnFHd3JtVjNXWksxM0toeE1mRVVucmozV18wZTZpWTA4cw?oc=5",
+   "quelle": "Business Insider Deutschland",
+   "zeit": "2026-12-30T12:16:58Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Ich arbeitete in den USA bei Microsoft – jetzt sitze ich seit neun Monaten wegen meines Visums in Indien fest",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-31T04:57:54Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 12,
+    "mittel": 0.55,
+    "streuung": 1.42,
+    "treffer": null,
+    "mittel_3d": 1.05,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    0.9
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 140.1,
+    "markt_start": 444.125,
+    "15m": -1.93,
+    "15m_b": -1.7,
+    "1h": -1.93,
+    "1h_b": -1.7,
+    "seit": -2.45
+   }
+  },
+  {
    "key": "08d458df6653d5:NVDA",
    "ticker": "NVDA",
    "titel": "SK Hynix plans to spend about $7 billion on ASML chipmaking machines through 2028",
@@ -32204,6 +32423,53 @@
     "1h": -1.04,
     "1h_b": -0.59,
     "seit": -3.19
+   }
+  },
+  {
+   "key": "7b28a89110de55:NVDA",
+   "ticker": "NVDA",
+   "titel": "Microsoft SC26 Chicago-Azure HDv2 11",
+   "titel_original": "Microsoft SC26 Chicago-Azure HDv2 11",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdFNvSHg2VEd3NlZkU0wtOFlCdm1GU0hRdURJUG9CWER0VUVMalNxRXZQNjVtQTdyMWgzcmlxZURNMmNNamI2QW9CUUc5TmtndzE1OVBHdEZueUh1NTgtSUdXVE9tcEhBbXVyV3o3Y0xENU1iV2VzNmpCQlJzV1N4Q0ZzQ0t0VU9pQ1JlbXZKZTdMaWhKSk9vbHlqVUhpYTJVUF9PaU90Z3kwUUZRdDhfMDBWcFd3QmVLY0J4ZHZQZw?oc=5",
+   "quelle": "ServeTheHome",
+   "zeit": "2026-12-30T12:12:20Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Microsoft SC26 Chicago-Azure HDv2 11",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-31T04:57:54Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 12,
+    "mittel": 0.55,
+    "streuung": 1.42,
+    "treffer": null,
+    "mittel_3d": 1.05,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    0.9
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 140.1,
+    "markt_start": 444.125,
+    "15m": -1.93,
+    "15m_b": -1.7,
+    "1h": -1.93,
+    "1h_b": -1.7,
+    "seit": -2.45
    }
   },
   {
@@ -33141,6 +33407,53 @@
    }
   },
   {
+   "key": "6cd266536c4d84:NVDA",
+   "ticker": "NVDA",
+   "titel": "Better Quantum Computing Stock: Nvidia vs. Alphabet",
+   "titel_original": "Better Quantum Computing Stock: Nvidia vs. Alphabet",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZlZsdGQtVkpvZ2lEeU1qU0w2UXdwamg4eTBGNEFIWkFrUkVvNHF6eklOYzV4VlAyTDhLZXNwQzItQ3h0SDQ0NGhhQ1F2ZS1GU190NWd1U1llV3ZwN0dHZjZJWTFacjBTd3pVMmFKQkZrRUdSZTBaMVV2empWRkVSZUIzNEIzenpO?oc=5",
+   "quelle": "Nasdaq",
+   "zeit": "2026-12-30T11:57:00Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "alphabet"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Better Quantum Computing Stock: Nvidia vs. Alphabet",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-31T04:57:54Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 12,
+    "mittel": 0.55,
+    "streuung": 1.42,
+    "treffer": null,
+    "mittel_3d": 1.05,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    0.9
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 140.1,
+    "markt_start": 444.125,
+    "15m": -1.93,
+    "15m_b": -1.7,
+    "1h": -1.93,
+    "1h_b": -1.7,
+    "seit": -2.45
+   }
+  },
+  {
    "key": "97429f6c4df81b:IONQ",
    "ticker": "IONQ",
    "titel": "IBM-Aktie +14%: Wie weit trägt die Quantenfantasie noch?",
@@ -33418,6 +33731,54 @@
     "15m_b": 2.54,
     "1h": 1.44,
     "1h_b": 2.54
+   }
+  },
+  {
+   "key": "cefa0011533158:NVDA",
+   "ticker": "NVDA",
+   "titel": "Micron Technology Aktie: SK Hynix ordert ASML-Anlagen für 6,9 Milliarden Dollar",
+   "titel_original": "Micron Technology Aktie: SK Hynix ordert ASML-Anlagen für 6,9 Milliarden Dollar",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbV9YQlRSY1BFSzMyb0x6VWFtUlV5Q01QdHNsWW9lSTd5aGdrLXhiU3pVdWNuYm9KYVBlODdjcEIyUUlZNXlTNWE5TTA4Z1lhaE1wemVLemtyYklpeXctaGw1TnpBSU94ZHRPdWJjZ2pibnhPbGF6X2FYbDRYRUdtWVVZRGNSSFNwNVdhUE80bnYzR0poVzU2blhvZjJVeG5HQjlVaUZSb3Z4MWt2M3c?oc=5",
+   "quelle": "Goldesel.de",
+   "zeit": "2026-12-30T11:52:11Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "micron",
+    "sk-hynix"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Micron Technology Aktie: SK Hynix ordert ASML-Anlagen für 6,9 Milliarden Dollar",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2026-12-31T04:57:54Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 12,
+    "mittel": 0.55,
+    "streuung": 1.42,
+    "treffer": null,
+    "mittel_3d": 1.05,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    0.9
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 140.1,
+    "markt_start": 444.125,
+    "15m": -1.93,
+    "15m_b": -1.7,
+    "1h": -1.93,
+    "1h_b": -1.7,
+    "seit": -2.45
    }
   },
   {
