@@ -1,7 +1,7 @@
 {
- "stand": "2026-12-31T15:31:28Z",
- "faelle": 1019,
- "offen": 35,
+ "stand": "2026-12-31T15:44:56Z",
+ "faelle": 1021,
+ "offen": 33,
  "kurve": [
   {
    "woche": "2026-W50",
@@ -26,8 +26,8 @@
   },
   {
    "woche": "2026-W53",
-   "faelle": 145,
-   "treffer": 0.44,
+   "faelle": 147,
+   "treffer": 0.45,
    "fehler": 2.04,
    "fehler_ki": null
   }
@@ -90,7 +90,7 @@
    "mittel": -0.59,
    "streuung": 2.98,
    "treffer": null,
-   "mittel_3d": 0.12,
+   "mittel_3d": 0.13,
    "verlaesslich": "unklar"
   },
   {
@@ -284,6 +284,16 @@
    "verlaesslich": "unklar"
   },
   {
+   "kategorie": "Kurs",
+   "richtung": -1,
+   "n": 17,
+   "mittel": 0.66,
+   "streuung": 2.63,
+   "treffer": 0.35,
+   "mittel_3d": 1.67,
+   "verlaesslich": "mittel"
+  },
+  {
    "kategorie": "Politik",
    "richtung": 0,
    "n": 16,
@@ -302,16 +312,6 @@
    "treffer": 0.6,
    "mittel_3d": 2.11,
    "verlaesslich": "unklar"
-  },
-  {
-   "kategorie": "Kurs",
-   "richtung": -1,
-   "n": 15,
-   "mittel": 0.7,
-   "streuung": 2.81,
-   "treffer": 0.33,
-   "mittel_3d": 0.42,
-   "verlaesslich": "mittel"
   },
   {
    "kategorie": "Kapital",
@@ -492,8 +492,8 @@
    "verlaesslich": "mittel"
   },
   "AAPL": {
-   "n": 175,
-   "mittel": -0.66,
+   "n": 176,
+   "mittel": -0.65,
    "streuung": 2.95,
    "treffer": 0.49,
    "mittel_3d": 0.02,
@@ -504,7 +504,7 @@
    "mittel": 0.66,
    "streuung": 3.18,
    "treffer": 0.51,
-   "mittel_3d": 0.28,
+   "mittel_3d": 0.42,
    "verlaesslich": "unklar"
   },
   "QBTS": {
@@ -520,14 +520,14 @@
    "mittel": -1.51,
    "streuung": 2.52,
    "treffer": 0.43,
-   "mittel_3d": -4.37,
+   "mittel_3d": -4.36,
    "verlaesslich": "unklar"
   },
   "NVDA": {
-   "n": 266,
-   "mittel": 1.39,
+   "n": 267,
+   "mittel": 1.38,
    "streuung": 1.72,
-   "treffer": 0.47,
+   "treffer": 0.48,
    "mittel_3d": 2.7,
    "verlaesslich": "unklar"
   }
