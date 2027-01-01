@@ -1,5 +1,5 @@
 {
- "stand": "2027-01-01T07:41:38Z",
+ "stand": "2027-01-01T07:47:21Z",
  "meldungen": [
   {
    "key": "3a556a8fc93e8f:NVDA",
@@ -1760,6 +1760,135 @@
    }
   },
   {
+   "key": "d6413d5df9dcf0:IONQ",
+   "ticker": "IONQ",
+   "titel": "IBM Sep 2027 295.000 call (IBM270917C00295000) Seasonal returns chart",
+   "titel_original": "IBM Sep 2027 295.000 call (IBM270917C00295000) Seasonal returns chart",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAxRFJ0M0VNZHg3RDgwTWlIeXZidEtYYzB5ZFdFVXYzX2dNSzRUMU4xblhrNnlMMWhYTFdjTm42OVM0QzJkN0JqUzdGSnI4VWRxVEpJd2Z5cjN3d0FQMzlGLXFCXzVXY3pILWF1bkc1dDUzdTJh?oc=5",
+   "quelle": "Yahoo Finance Australia",
+   "zeit": "2027-01-01T04:36:39Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM Sep 2027 295.000 call (IBM270917C00295000) Seasonal returns chart",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-01T07:47:17Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": 1.33,
+    "streuung": 3.12,
+    "treffer": null,
+    "mittel_3d": 2.52,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.0,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "QBTS,RGTI",
+    "start": 32.49,
+    "markt_start": 9.146310731655687,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "d6413d5df9dcf0:QBTS",
+   "ticker": "QBTS",
+   "titel": "IBM Sep 2027 295.000 call (IBM270917C00295000) Seasonal returns chart",
+   "titel_original": "IBM Sep 2027 295.000 call (IBM270917C00295000) Seasonal returns chart",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAxRFJ0M0VNZHg3RDgwTWlIeXZidEtYYzB5ZFdFVXYzX2dNSzRUMU4xblhrNnlMMWhYTFdjTm42OVM0QzJkN0JqUzdGSnI4VWRxVEpJd2Z5cjN3d0FQMzlGLXFCXzVXY3pILWF1bkc1dDUzdTJh?oc=5",
+   "quelle": "Yahoo Finance Australia",
+   "zeit": "2027-01-01T04:36:39Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM Sep 2027 295.000 call (IBM270917C00295000) Seasonal returns chart",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-01T07:47:17Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 14,
+    "mittel": 0.17,
+    "streuung": 3.09,
+    "treffer": null,
+    "mittel_3d": 0.3,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.5,
+    1.6
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,RGTI",
+    "start": 8.45,
+    "markt_start": 17.93463130370959,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "d6413d5df9dcf0:RGTI",
+   "ticker": "RGTI",
+   "titel": "IBM Sep 2027 295.000 call (IBM270917C00295000) Seasonal returns chart",
+   "titel_original": "IBM Sep 2027 295.000 call (IBM270917C00295000) Seasonal returns chart",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAxRFJ0M0VNZHg3RDgwTWlIeXZidEtYYzB5ZFdFVXYzX2dNSzRUMU4xblhrNnlMMWhYTFdjTm42OVM0QzJkN0JqUzdGSnI4VWRxVEpJd2Z5cjN3d0FQMzlGLXFCXzVXY3pILWF1bkc1dDUzdTJh?oc=5",
+   "quelle": "Yahoo Finance Australia",
+   "zeit": "2027-01-01T04:36:39Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM Sep 2027 295.000 call (IBM270917C00295000) Seasonal returns chart",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-01T07:47:17Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": -1.13,
+    "streuung": 1.37,
+    "treffer": null,
+    "mittel_3d": -2.76,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.1,
+    0.2
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,QBTS",
+    "start": 9.9,
+    "markt_start": 16.569263713273443,
+    "seit": 0.0
+   }
+  },
+  {
    "key": "74d29e9e314b16:NVDA",
    "ticker": "NVDA",
    "titel": "Memory Wins Despite Stock Halving, Nvidia Falls and Apple Smiles",
@@ -2082,6 +2211,135 @@
    "sicherheit": 0.15,
    "methode": "regel",
    "gefunden": "2027-01-01T05:47:22Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": -1.13,
+    "streuung": 1.37,
+    "treffer": null,
+    "mittel_3d": -2.76,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.1,
+    0.2
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,QBTS",
+    "start": 9.9,
+    "markt_start": 16.569263713273443,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "2a6a6e8a2a13e6:IONQ",
+   "ticker": "IONQ",
+   "titel": "IBM Jan 2027 185.000 put (IBM270122P00185000) Seasonal returns chart",
+   "titel_original": "IBM Jan 2027 185.000 put (IBM270122P00185000) Seasonal returns chart",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5HOFV0a2xiMmtkMGVNR2NPSUVjS0ZBcVY5b2VjajNfQUxkc1l2Vkl1Z095WXB2aFRQb3NoSHBvN1hGMklOUk5LV2U3TXVhaTlZNDNwTTl0aUxocTQ4bW9VcHc4dnEtSW1YXzY0c29BTjhBT3lN?oc=5",
+   "quelle": "Yahoo Finance Australia",
+   "zeit": "2027-01-01T04:10:56Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM Jan 2027 185.000 put (IBM270122P00185000) Seasonal returns chart",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-01T07:47:17Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": 1.33,
+    "streuung": 3.12,
+    "treffer": null,
+    "mittel_3d": 2.52,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.0,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "QBTS,RGTI",
+    "start": 32.49,
+    "markt_start": 9.146310731655687,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "2a6a6e8a2a13e6:QBTS",
+   "ticker": "QBTS",
+   "titel": "IBM Jan 2027 185.000 put (IBM270122P00185000) Seasonal returns chart",
+   "titel_original": "IBM Jan 2027 185.000 put (IBM270122P00185000) Seasonal returns chart",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5HOFV0a2xiMmtkMGVNR2NPSUVjS0ZBcVY5b2VjajNfQUxkc1l2Vkl1Z095WXB2aFRQb3NoSHBvN1hGMklOUk5LV2U3TXVhaTlZNDNwTTl0aUxocTQ4bW9VcHc4dnEtSW1YXzY0c29BTjhBT3lN?oc=5",
+   "quelle": "Yahoo Finance Australia",
+   "zeit": "2027-01-01T04:10:56Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM Jan 2027 185.000 put (IBM270122P00185000) Seasonal returns chart",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-01T07:47:17Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 14,
+    "mittel": 0.17,
+    "streuung": 3.09,
+    "treffer": null,
+    "mittel_3d": 0.3,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.5,
+    1.6
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,RGTI",
+    "start": 8.45,
+    "markt_start": 17.93463130370959,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "2a6a6e8a2a13e6:RGTI",
+   "ticker": "RGTI",
+   "titel": "IBM Jan 2027 185.000 put (IBM270122P00185000) Seasonal returns chart",
+   "titel_original": "IBM Jan 2027 185.000 put (IBM270122P00185000) Seasonal returns chart",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5HOFV0a2xiMmtkMGVNR2NPSUVjS0ZBcVY5b2VjajNfQUxkc1l2Vkl1Z095WXB2aFRQb3NoSHBvN1hGMklOUk5LV2U3TXVhaTlZNDNwTTl0aUxocTQ4bW9VcHc4dnEtSW1YXzY0c29BTjhBT3lN?oc=5",
+   "quelle": "Yahoo Finance Australia",
+   "zeit": "2027-01-01T04:10:56Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM Jan 2027 185.000 put (IBM270122P00185000) Seasonal returns chart",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-01T07:47:17Z",
    "verlaesslich": "unklar",
    "erfahrung": {
     "n": 13,
