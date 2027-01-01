@@ -1,5 +1,5 @@
 {
- "stand": "2027-01-01T02:46:41Z",
+ "stand": "2027-01-01T03:02:12Z",
  "meldungen": [
   {
    "key": "f1897f0cadedba:NVDA",
@@ -4426,6 +4426,92 @@
     "vergleich": "CRWV,SMH",
     "start": 85.93,
     "markt_start": 149.09178381118122,
+    "seit": 0.01
+   }
+  },
+  {
+   "key": "6a8ededef37d4a:AAPL",
+   "ticker": "AAPL",
+   "titel": "Tesla Stock Rises Overnight After Musk Says ‘Something May Come Of’ TSMC Talks On Terafab",
+   "titel_original": "Tesla Stock Rises Overnight After Musk Says ‘Something May Come Of’ TSMC Talks On Terafab",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMVdwcEo5aGVxaFhqT1cxTTJtME0tSzFUeEEzVmJhQ2tubmVJdms2RGFsT1NEX0Z2NXNNNDNHbXR3NWRLczFyU2pUSGk3djNRcjZjRUVxbXZYa3lsN2d0dWVZZXpfTGk2eVlGUWkyWmN5RUNfVlhSSFViajhibXlXQzJxQi00bjcyTFF6MGwzOTZoY2FzaXdqZVk2TmFJQ0JQTnhKYUZqczBsRm9IMW40RzB6anpQbE1XbUVaTlQxYmxKZw?oc=5",
+   "quelle": "Stocktwits",
+   "zeit": "2026-12-31T20:50:34Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "tsmc"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Tesla Stock Rises Overnight After Musk Says ‘Something May Come Of’ TSMC Talks On Terafab",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-01T03:02:06Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": 1.01,
+    "streuung": 1.15,
+    "treffer": null,
+    "mittel_3d": 1.64,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.2,
+    1.0
+   ],
+   "reaktion": {
+    "vergleich": "XLK",
+    "start": 336.84,
+    "markt_start": 162.94,
+    "seit": 0.15
+   }
+  },
+  {
+   "key": "6a8ededef37d4a:NVDA",
+   "ticker": "NVDA",
+   "titel": "Tesla Stock Rises Overnight After Musk Says ‘Something May Come Of’ TSMC Talks On Terafab",
+   "titel_original": "Tesla Stock Rises Overnight After Musk Says ‘Something May Come Of’ TSMC Talks On Terafab",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMVdwcEo5aGVxaFhqT1cxTTJtME0tSzFUeEEzVmJhQ2tubmVJdms2RGFsT1NEX0Z2NXNNNDNHbXR3NWRLczFyU2pUSGk3djNRcjZjRUVxbXZYa3lsN2d0dWVZZXpfTGk2eVlGUWkyWmN5RUNfVlhSSFViajhibXlXQzJxQi00bjcyTFF6MGwzOTZoY2FzaXdqZVk2TmFJQ0JQTnhKYUZqczBsRm9IMW40RzB6anpQbE1XbUVaTlQxYmxKZw?oc=5",
+   "quelle": "Stocktwits",
+   "zeit": "2026-12-31T20:50:34Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "tsmc"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Tesla Stock Rises Overnight After Musk Says ‘Something May Come Of’ TSMC Talks On Terafab",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-01T03:02:06Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": 0.48,
+    "streuung": 1.37,
+    "treffer": null,
+    "mittel_3d": 0.9,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    0.9
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 134.84,
+    "markt_start": 431.2,
     "seit": 0.01
    }
   },
@@ -72620,6 +72706,55 @@
    }
   },
   {
+   "key": "80490473e04f14:NVDA",
+   "ticker": "NVDA",
+   "titel": "HF1YP6 | Open End Turbo auf SK Hynix Inc von HSBC | DE000HF1YP68",
+   "titel_original": "HF1YP6 | Open End Turbo auf SK Hynix Inc von HSBC | DE000HF1YP68",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA0dHIwUm1ZMWJUUGtOLUFOWnlsS3JrSHowTzJ1VnN4eFhrS0RvRVFsbFN4ck9FUnFhb1ZSV3RpTFU4Zy1oTDMxWGdpa0Z3SWg1NlpRdUhMVUVRMFpLdVBqWS1KTzA2b0s0N3c?oc=5",
+   "quelle": "Finanzen.net",
+   "zeit": "2026-12-30T12:57:08Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "sk-hynix"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "HF1YP6 | Open End Turbo auf SK Hynix Inc von HSBC | DE000HF1YP68",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-01T03:02:06Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": 0.48,
+    "streuung": 1.37,
+    "treffer": null,
+    "mittel_3d": 0.9,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    0.9
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 140.1,
+    "markt_start": 444.125,
+    "15m": -1.93,
+    "15m_b": -1.7,
+    "1h": -1.93,
+    "1h_b": -1.7,
+    "1d": -3.07,
+    "1d_b": -0.59,
+    "seit": -3.75
+   }
+  },
+  {
    "key": "b525ca84858923:NVDA",
    "ticker": "NVDA",
    "titel": "Oracle vs Microsoft: comparing AI valuations and investment cases By Investing.com",
@@ -85028,6 +85163,55 @@
    }
   },
   {
+   "key": "06c9d572e5b8fe:NVDA",
+   "ticker": "NVDA",
+   "titel": "SK Hynix moves ahead with second Yongin fab",
+   "titel_original": "SK Hynix moves ahead with second Yongin fab",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQX05fVEtUTFJWWFhlQ29xV0JTenZlZTZyQnZwNXU4TUNWUjhuSE95QzNnd1plSF9HYmI1Q1FFWFpOalBYVGZRQi1tQjVQdS14MmVjUE9OS3JhdGhob0puLVA3X0RkTHZWejNWMmhvUjAyU1BVakpTZFlXS1lfNk9GQnJOOTJjTFFheEdXbVlMSVUtQVpVVEVvQUlVekx3blJRNUE?oc=5",
+   "quelle": "digitimes",
+   "zeit": "2026-12-30T09:17:45Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "sk-hynix"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "SK Hynix moves ahead with second Yongin fab",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-01T03:02:06Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": 0.48,
+    "streuung": 1.37,
+    "treffer": null,
+    "mittel_3d": 0.9,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    0.9
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 140.1,
+    "markt_start": 444.125,
+    "15m": -1.93,
+    "15m_b": -1.7,
+    "1h": -1.93,
+    "1h_b": -1.7,
+    "1d": -3.07,
+    "1d_b": -0.59,
+    "seit": -3.75
+   }
+  },
+  {
    "key": "5f0ee89841b726:NBIS",
    "ticker": "NBIS",
    "titel": "How far could AI go in 2027? Microsoft AI CEO shares outlook",
@@ -91743,6 +91927,104 @@
     "1h_b": -1.76,
     "1d": -3.01,
     "1d_b": -0.71
+   }
+  },
+  {
+   "key": "a3024b5d3dc356:AAPL",
+   "ticker": "AAPL",
+   "titel": "TSMC Quarterly Plunge of 25% Met With Morgan Stanley's Contrarian Overweight Call, NT$3,088 Target",
+   "titel_original": "TSMC Quarterly Plunge of 25% Met With Morgan Stanley's Contrarian Overweight Call, NT$3,088 Target",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBzZ3JtcmozVXBONUd3ZDdvaXJRdXg5UVNYWWtlYVljZGZiVnAxUWRWU2E1aktFY2c2eWt4YkpIUkVQUHVQd0ZfVjFGTUVtdjRFWWNLZGZET2JrMDdXdzFjX1RIQkNzRFJrbVJfNG9FZ29rV3lTR1E?oc=5",
+   "quelle": "BigGo Finance",
+   "zeit": "2026-12-30T07:05:00Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "tsmc"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Kurs",
+   "zusammenfassung": "TSMC Quarterly Plunge of 25% Met With Morgan Stanley's Contrarian Overweight Call, NT$3,088 Target",
+   "wirkung": "Bericht über eine Kursbewegung, eher Folge als Ursache.",
+   "sicherheit": 0.3,
+   "methode": "regel",
+   "gefunden": "2027-01-01T03:02:06Z",
+   "verlaesslich": "mittel",
+   "erfahrung": {
+    "n": 18,
+    "mittel": 0.62,
+    "streuung": 2.56,
+    "treffer": 0.33,
+    "mittel_3d": 1.67,
+    "ebene": "alle",
+    "kategorie": "Kurs"
+   },
+   "erwartung": [
+    -1.0,
+    1.6
+   ],
+   "reaktion": {
+    "vergleich": "XLK",
+    "start": 343.41,
+    "markt_start": 166.3,
+    "15m": -0.17,
+    "15m_b": -0.58,
+    "1h": -0.17,
+    "1h_b": -0.58,
+    "1d": -1.77,
+    "1d_b": -0.41,
+    "seit": -1.77
+   }
+  },
+  {
+   "key": "a3024b5d3dc356:NVDA",
+   "ticker": "NVDA",
+   "titel": "TSMC Quarterly Plunge of 25% Met With Morgan Stanley's Contrarian Overweight Call, NT$3,088 Target",
+   "titel_original": "TSMC Quarterly Plunge of 25% Met With Morgan Stanley's Contrarian Overweight Call, NT$3,088 Target",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBzZ3JtcmozVXBONUd3ZDdvaXJRdXg5UVNYWWtlYVljZGZiVnAxUWRWU2E1aktFY2c2eWt4YkpIUkVQUHVQd0ZfVjFGTUVtdjRFWWNLZGZET2JrMDdXdzFjX1RIQkNzRFJrbVJfNG9FZ29rV3lTR1E?oc=5",
+   "quelle": "BigGo Finance",
+   "zeit": "2026-12-30T07:05:00Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "tsmc"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Kurs",
+   "zusammenfassung": "TSMC Quarterly Plunge of 25% Met With Morgan Stanley's Contrarian Overweight Call, NT$3,088 Target",
+   "wirkung": "Bericht über eine Kursbewegung, eher Folge als Ursache.",
+   "sicherheit": 0.3,
+   "methode": "regel",
+   "gefunden": "2027-01-01T03:02:06Z",
+   "verlaesslich": "mittel",
+   "erfahrung": {
+    "n": 18,
+    "mittel": 0.62,
+    "streuung": 2.56,
+    "treffer": 0.33,
+    "mittel_3d": 1.67,
+    "ebene": "alle",
+    "kategorie": "Kurs"
+   },
+   "erwartung": [
+    -1.0,
+    1.6
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 140.1,
+    "markt_start": 444.125,
+    "15m": -1.93,
+    "15m_b": -1.7,
+    "1h": -1.93,
+    "1h_b": -1.7,
+    "1d": -3.07,
+    "1d_b": -0.59,
+    "seit": -3.75
    }
   },
   {
