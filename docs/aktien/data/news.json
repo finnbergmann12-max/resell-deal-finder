@@ -1,6 +1,47 @@
 {
- "stand": "2027-01-01T12:03:04Z",
+ "stand": "2027-01-01T12:18:49Z",
  "meldungen": [
+  {
+   "key": "743ee45a580503:NVDA",
+   "ticker": "NVDA",
+   "titel": "Nvidia Stock (NVDA): 2024’s Price, 3.7 Times Profit a Share",
+   "titel_original": "Nvidia Stock (NVDA): 2024’s Price, 3.7 Times Profit a Share",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBVS0J3dnNCS2hWZHhGOG1OZWlUWDJLRWFRZDVrYVdqX2swNWVnbm83WlZZaGI0VU5lZXJqNjNlcVlIZHMwQk1SMUlQaWlQN3JwcnpBT0hySlBXR0tRVnlwX2otT0ZtdjlmYjZrWHVzUjRUUjFpeTcwb3RHaVdrZw?oc=5",
+   "quelle": "FourWeekMBA",
+   "zeit": "2027-01-01T12:13:18Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Nvidia Stock (NVDA): 2024’s Price, 3.7 Times Profit a Share",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-01T12:18:45Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": 0.48,
+    "streuung": 1.37,
+    "treffer": null,
+    "mittel_3d": 0.9,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    0.9
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 134.85,
+    "markt_start": 431.04,
+    "seit": 0.0
+   }
+  },
   {
    "key": "16e9b77a725e93:AAPL",
    "ticker": "AAPL",
@@ -725,6 +766,92 @@
     "vergleich": "SMH",
     "start": 134.85,
     "markt_start": 431.04,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "4a362a79c060a5:NVDA",
+   "ticker": "NVDA",
+   "titel": "Microsoft PowerToys for Windows 10 and 11: Free Workflow Tools Beyond Settings",
+   "titel_original": "Microsoft PowerToys for Windows 10 and 11: Free Workflow Tools Beyond Settings",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbnVLS2NYVk1LOUk0ZVVka3JjZGctb1NYbzBMQ19wZFB4bWtvYWlWYnJaZTU1QlNPYTUxbkhwTE00cjEtcFVfb1ZTN2Q0ek9BWHhtUkhlMmNhS2pjd1pjd3ZLdnBXdkswTUphWkhOUmd0UHpsRmxtb0dMTEVQdzBxbG5nalFfTVljT1lnaHhsdzZpRkFZUURQWlBxZDhlWnducUg2UEpDRThOOGMwLWdUNVBncW9YZw?oc=5",
+   "quelle": "Windows Forum",
+   "zeit": "2027-01-01T11:14:03Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Microsoft PowerToys for Windows 10 and 11: Free Workflow Tools Beyond Settings",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-01T12:18:45Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": 0.48,
+    "streuung": 1.37,
+    "treffer": null,
+    "mittel_3d": 0.9,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    0.9
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 134.85,
+    "markt_start": 431.04,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "4a362a79c060a5:NBIS",
+   "ticker": "NBIS",
+   "titel": "Microsoft PowerToys for Windows 10 and 11: Free Workflow Tools Beyond Settings",
+   "titel_original": "Microsoft PowerToys for Windows 10 and 11: Free Workflow Tools Beyond Settings",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbnVLS2NYVk1LOUk0ZVVka3JjZGctb1NYbzBMQ19wZFB4bWtvYWlWYnJaZTU1QlNPYTUxbkhwTE00cjEtcFVfb1ZTN2Q0ek9BWHhtUkhlMmNhS2pjd1pjd3ZLdnBXdkswTUphWkhOUmd0UHpsRmxtb0dMTEVQdzBxbG5nalFfTVljT1lnaHhsdzZpRkFZUURQWlBxZDhlWnducUg2UEpDRThOOGMwLWdUNVBncW9YZw?oc=5",
+   "quelle": "Windows Forum",
+   "zeit": "2027-01-01T11:14:03Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Microsoft PowerToys for Windows 10 and 11: Free Workflow Tools Beyond Settings",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-01T12:18:45Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": -2.08,
+    "streuung": 1.57,
+    "treffer": null,
+    "mittel_3d": -4.04,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.6,
+    -0.0
+   ],
+   "reaktion": {
+    "vergleich": "CRWV,SMH",
+    "start": 85.94,
+    "markt_start": 149.0930340425065,
     "seit": 0.0
    }
   },
@@ -1669,6 +1796,93 @@
    }
   },
   {
+   "key": "6325bb406c9fb0:NVDA",
+   "ticker": "NVDA",
+   "titel": "Intel’s 2026 Comeback: Microsoft EMIB Deal, 18A Progress and Supply Challenges",
+   "titel_original": "Intel’s 2026 Comeback: Microsoft EMIB Deal, 18A Progress and Supply Challenges",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMmN0ZWxqbWZxSjlRekRod2Z0R0pYYWl0UjVUc2hfODdoRkFHT3ZjVldma1RSNUx4SUMyWndTdzE4SS1mdVZPQ0xOZkh2QkpVM2ptRnF5UlRSOU1wX2FYeDJ1WUZxNlRub2s3N2RrYXgtZk0tV1RnOWQ3T1kxMklTcGhVVjJqWDd6X3V2ZjFlRE94S1RNSEV0Mi1mdDRKYzFBQU1HQzFON2pmc01wb3VsVE9Qbw?oc=5",
+   "quelle": "Windows Forum",
+   "zeit": "2027-01-01T10:15:11Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "intel",
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Intel’s 2026 Comeback: Microsoft EMIB Deal, 18A Progress and Supply Challenges",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-01T12:18:45Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": 0.48,
+    "streuung": 1.37,
+    "treffer": null,
+    "mittel_3d": 0.9,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    0.9
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 134.85,
+    "markt_start": 431.04,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "6325bb406c9fb0:NBIS",
+   "ticker": "NBIS",
+   "titel": "Intel’s 2026 Comeback: Microsoft EMIB Deal, 18A Progress and Supply Challenges",
+   "titel_original": "Intel’s 2026 Comeback: Microsoft EMIB Deal, 18A Progress and Supply Challenges",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMmN0ZWxqbWZxSjlRekRod2Z0R0pYYWl0UjVUc2hfODdoRkFHT3ZjVldma1RSNUx4SUMyWndTdzE4SS1mdVZPQ0xOZkh2QkpVM2ptRnF5UlRSOU1wX2FYeDJ1WUZxNlRub2s3N2RrYXgtZk0tV1RnOWQ3T1kxMklTcGhVVjJqWDd6X3V2ZjFlRE94S1RNSEV0Mi1mdDRKYzFBQU1HQzFON2pmc01wb3VsVE9Qbw?oc=5",
+   "quelle": "Windows Forum",
+   "zeit": "2027-01-01T10:15:11Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Intel’s 2026 Comeback: Microsoft EMIB Deal, 18A Progress and Supply Challenges",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-01T12:18:45Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": -2.08,
+    "streuung": 1.57,
+    "treffer": null,
+    "mittel_3d": -4.04,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.6,
+    -0.0
+   ],
+   "reaktion": {
+    "vergleich": "CRWV,SMH",
+    "start": 85.94,
+    "markt_start": 149.0930340425065,
+    "seit": 0.0
+   }
+  },
+  {
    "key": "64bdbe5e6ea6e3:NVDA",
    "ticker": "NVDA",
    "titel": "AODocs Document Control in Microsoft 365: SharePoint Embedded, Azure Billing and AI",
@@ -2311,6 +2525,92 @@
    }
   },
   {
+   "key": "f64a29a120e4ff:NVDA",
+   "ticker": "NVDA",
+   "titel": "Why Microsoft Used Apple Power Mac G5s to Develop Xbox 360 Games",
+   "titel_original": "Why Microsoft Used Apple Power Mac G5s to Develop Xbox 360 Games",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNW0yV2E3WjRMZ25oeGFIeFVXZVNmaU9tcWg2XzhwYnJhYzlUNm54Z0h6MS1CeWJ5cUdiS2hVaTJDMlFMeUdNNEI2TzBzWXJISDlKUjlfcHI1TWFRdnB3SnhxLVFDbWM2NHJlVi0zZWNtRzBjSkdPd1JVYXVwV2hQdXJHdnh3OU00dVBhU2NidmVMVk9RR29DdEtZQktQV08wN1NzbA?oc=5",
+   "quelle": "Windows Forum",
+   "zeit": "2027-01-01T09:37:28Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Why Microsoft Used Apple Power Mac G5s to Develop Xbox 360 Games",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-01T12:18:45Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": 0.48,
+    "streuung": 1.37,
+    "treffer": null,
+    "mittel_3d": 0.9,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    0.9
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 134.85,
+    "markt_start": 431.04,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "f64a29a120e4ff:NBIS",
+   "ticker": "NBIS",
+   "titel": "Why Microsoft Used Apple Power Mac G5s to Develop Xbox 360 Games",
+   "titel_original": "Why Microsoft Used Apple Power Mac G5s to Develop Xbox 360 Games",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNW0yV2E3WjRMZ25oeGFIeFVXZVNmaU9tcWg2XzhwYnJhYzlUNm54Z0h6MS1CeWJ5cUdiS2hVaTJDMlFMeUdNNEI2TzBzWXJISDlKUjlfcHI1TWFRdnB3SnhxLVFDbWM2NHJlVi0zZWNtRzBjSkdPd1JVYXVwV2hQdXJHdnh3OU00dVBhU2NidmVMVk9RR29DdEtZQktQV08wN1NzbA?oc=5",
+   "quelle": "Windows Forum",
+   "zeit": "2027-01-01T09:37:28Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Why Microsoft Used Apple Power Mac G5s to Develop Xbox 360 Games",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-01T12:18:45Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": -2.08,
+    "streuung": 1.57,
+    "treffer": null,
+    "mittel_3d": -4.04,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.6,
+    -0.0
+   ],
+   "reaktion": {
+    "vergleich": "CRWV,SMH",
+    "start": 85.94,
+    "markt_start": 149.0930340425065,
+    "seit": 0.0
+   }
+  },
+  {
    "key": "c0d5e2f03a5b11:NVDA",
    "ticker": "NVDA",
    "titel": "Billionen an Börsenwert an der NASDAQ verpufft: Kann die NVIDIA-Aktie 2027 zum Comeback ansetzen?",
@@ -2688,6 +2988,47 @@
    }
   },
   {
+   "key": "23bf99546045dd:NVDA",
+   "ticker": "NVDA",
+   "titel": "An Nvidia Inspector Was “Paid Off,” a Lawsuit Claims. Super Micro Has More to Lose From It",
+   "titel_original": "An Nvidia Inspector Was “Paid Off,” a Lawsuit Claims. Super Micro Has More to Lose From It",
+   "link": "https://www.tikr.com/blog/an-nvidia-inspector-was-paid-off-a-lawsuit-claims-super-micro-has-more-to-lose-from-it?ref=yahoofinance&tlnk=yf-270101-j74rjw23&.tsrc=rss",
+   "quelle": "Yahoo Finance",
+   "zeit": "2027-01-01T09:00:18Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [],
+   "stimmung": -1,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Recht",
+   "zusammenfassung": "An Nvidia Inspector Was “Paid Off,” a Lawsuit Claims. Super Micro Has More to Lose From It",
+   "wirkung": "Rechtliche Risiken können Strafen oder Auflagen bedeuten.",
+   "sicherheit": 0.3,
+   "methode": "regel",
+   "gefunden": "2027-01-01T12:18:45Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 10,
+    "mittel": 1.36,
+    "streuung": 1.55,
+    "treffer": 0.2,
+    "mittel_3d": 3.35,
+    "ebene": "aktie",
+    "kategorie": "Recht"
+   },
+   "erwartung": [
+    -0.3,
+    1.2
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 134.85,
+    "markt_start": 431.04,
+    "seit": 0.0
+   }
+  },
+  {
    "key": "c3735f52988e83:NVDA",
    "ticker": "NVDA",
    "titel": "Microsoft AI Chief Warns Humanity Could Lose Control of AI in 2027",
@@ -2940,6 +3281,49 @@
     "vergleich": "SMH",
     "start": 134.85,
     "markt_start": 431.04,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "2ca3c42efd8795:NBIS",
+   "ticker": "NBIS",
+   "titel": "Microsoft Azure Host Agent Bug Triggered by Security Scan; No Evidence of Global Internet Blackout",
+   "titel_original": "Microsoft Azure Host Agent Bug Triggered by Security Scan; No Evidence of Global Internet Blackout",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPMmZ0R09tbU9kdW45OVpmU0IxdXh2LU55UWp6ZUMwcjZfYjBCSEF6VU1Pbnh4Z2pHRXYzNFVhYVJXU0pEbFZ5Ml9td1plUDNfa0dlRjR3NWJKSGFZMlZvSFVHb1hXa1RsMnJTMUl5V1RLVVIzTnhMa2RUZ0tESFg0eFVYZDNGQ3BmdmZoN2t4OFpGRElOeGpubTVhLWdIZXdTNkdkU0hybnY4WF9JUXR5cTNaUlhjVGJMM0NTeUdMd2phOVJvTEM0M0VlcW13aHgx?oc=5",
+   "quelle": "Windows Forum",
+   "zeit": "2027-01-01T08:32:15Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Microsoft Azure Host Agent Bug Triggered by Security Scan; No Evidence of Global Internet Blackout",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-01T12:18:45Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": -2.08,
+    "streuung": 1.57,
+    "treffer": null,
+    "mittel_3d": -4.04,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.6,
+    -0.0
+   ],
+   "reaktion": {
+    "vergleich": "CRWV,SMH",
+    "start": 85.94,
+    "markt_start": 149.0930340425065,
     "seit": 0.0
    }
   },
