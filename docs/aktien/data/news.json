@@ -1,6 +1,47 @@
 {
- "stand": "2027-01-01T02:16:26Z",
+ "stand": "2027-01-01T02:31:55Z",
  "meldungen": [
+  {
+   "key": "f1897f0cadedba:NVDA",
+   "ticker": "NVDA",
+   "titel": "Nvidia Has Fallen Nearly 28% in a Year, but Wall Street Still Says Buy",
+   "titel_original": "Nvidia Has Fallen Nearly 28% in a Year, but Wall Street Still Says Buy",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB4TUs5UHgtQl8xTzBHeThLc0o2Z0RPeTNUMDlYemluaU9ocUMwMU4xdk5kXzdzNy1ucm54T05oQWUtXzZXTzlmY19ZMmNET0IyR1JiOQ?oc=5",
+   "quelle": "bloomingbit",
+   "zeit": "2027-01-01T02:21:57Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Nvidia Has Fallen Nearly 28% in a Year, but Wall Street Still Says Buy",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-01T02:31:49Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": 0.48,
+    "streuung": 1.37,
+    "treffer": null,
+    "mittel_3d": 0.9,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    0.9
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 134.85,
+    "markt_start": 431.04,
+    "seit": 0.0
+   }
+  },
   {
    "key": "ccabb87865d0f9:MP",
    "ticker": "MP",
@@ -5132,6 +5173,141 @@
     "seit": -0.47,
     "15m": -0.71,
     "15m_b": -0.12
+   }
+  },
+  {
+   "key": "3039c3505c81e6:IONQ",
+   "ticker": "IONQ",
+   "titel": "Honeywell, IBM Share Losses Lead Dow's 450-Point Drop",
+   "titel_original": "Honeywell, IBM Share Losses Lead Dow's 450-Point Drop",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNkRzbGFuLTJtNGNxay11ZFhpM3YwQVFTcDJpa25XWU1Qa0lmZXozRG9tYTJEd201YVJwN3gxVGpfZUZJVWVHcjU3d24zYUNVSElZcnE1cFFhZkFWZTZVQU11RzFhdy04cnh4Q1hlN2dFSFAyalhYMVI3Ukt4a213NmlZREpaa2ZzZXlCU01JSDFsdktYd0VwbV9LbGI?oc=5",
+   "quelle": "Moomoo",
+   "zeit": "2026-12-31T20:18:00Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Honeywell, IBM Share Losses Lead Dow's 450-Point Drop",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-01T02:31:49Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": 1.33,
+    "streuung": 3.13,
+    "treffer": null,
+    "mittel_3d": 2.52,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.0,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "QBTS,RGTI",
+    "start": 32.75,
+    "markt_start": 9.197980756666107,
+    "15m": -0.89,
+    "15m_b": -0.24,
+    "seit": -0.79
+   }
+  },
+  {
+   "key": "3039c3505c81e6:QBTS",
+   "ticker": "QBTS",
+   "titel": "Honeywell, IBM Share Losses Lead Dow's 450-Point Drop",
+   "titel_original": "Honeywell, IBM Share Losses Lead Dow's 450-Point Drop",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNkRzbGFuLTJtNGNxay11ZFhpM3YwQVFTcDJpa25XWU1Qa0lmZXozRG9tYTJEd201YVJwN3gxVGpfZUZJVWVHcjU3d24zYUNVSElZcnE1cFFhZkFWZTZVQU11RzFhdy04cnh4Q1hlN2dFSFAyalhYMVI3Ukt4a213NmlZREpaa2ZzZXlCU01JSDFsdktYd0VwbV9LbGI?oc=5",
+   "quelle": "Moomoo",
+   "zeit": "2026-12-31T20:18:00Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Honeywell, IBM Share Losses Lead Dow's 450-Point Drop",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-01T02:31:49Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 14,
+    "mittel": 0.16,
+    "streuung": 3.09,
+    "treffer": null,
+    "mittel_3d": 0.3,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.5,
+    1.6
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,RGTI",
+    "start": 8.49,
+    "markt_start": 18.06526362940768,
+    "15m": -0.65,
+    "15m_b": 0.12,
+    "seit": -0.47
+   }
+  },
+  {
+   "key": "3039c3505c81e6:RGTI",
+   "ticker": "RGTI",
+   "titel": "Honeywell, IBM Share Losses Lead Dow's 450-Point Drop",
+   "titel_original": "Honeywell, IBM Share Losses Lead Dow's 450-Point Drop",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNkRzbGFuLTJtNGNxay11ZFhpM3YwQVFTcDJpa25XWU1Qa0lmZXozRG9tYTJEd201YVJwN3gxVGpfZUZJVWVHcjU3d24zYUNVSElZcnE1cFFhZkFWZTZVQU11RzFhdy04cnh4Q1hlN2dFSFAyalhYMVI3Ukt4a213NmlZREpaa2ZzZXlCU01JSDFsdktYd0VwbV9LbGI?oc=5",
+   "quelle": "Moomoo",
+   "zeit": "2026-12-31T20:18:00Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Honeywell, IBM Share Losses Lead Dow's 450-Point Drop",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-01T02:31:49Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": -1.13,
+    "streuung": 1.37,
+    "treffer": null,
+    "mittel_3d": -2.76,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.1,
+    0.2
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,QBTS",
+    "start": 9.965,
+    "markt_start": 16.674756370034316,
+    "15m": -0.65,
+    "15m_b": 0.12,
+    "seit": -0.65
    }
   },
   {
