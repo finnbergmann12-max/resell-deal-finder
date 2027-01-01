@@ -15700,7 +15700,7 @@
   "datum": "2026-12-30",
   "kategorie": "Allgemein",
   "richtung": 0,
-  "meldungen": 515,
+  "meldungen": 517,
   "wichtigkeit": 1,
   "ki": false,
   "erwartung": 0.22,
@@ -15708,7 +15708,7 @@
   "zahlen_tag": false,
   "15m": -0.97,
   "1h": -0.94,
-  "1d": -0.33,
+  "1d": -0.34,
   "3d": null
  },
  "NBIS|2026-12-30|Allgemein|0": {
@@ -16964,7 +16964,7 @@
   "datum": "2027-01-01",
   "kategorie": "Allgemein",
   "richtung": 0,
-  "meldungen": 4,
+  "meldungen": 6,
   "wichtigkeit": 1,
   "ki": false,
   "erwartung": 0.2,
@@ -16980,7 +16980,7 @@
   "datum": "2027-01-01",
   "kategorie": "Allgemein",
   "richtung": 0,
-  "meldungen": 2,
+  "meldungen": 4,
   "wichtigkeit": 1,
   "ki": false,
   "erwartung": -0.8,
@@ -17100,6 +17100,22 @@
   "zahlen_tag": false,
   "15m": null,
   "1h": null,
+  "1d": null,
+  "3d": null
+ },
+ "AAPL|2026-12-31|Analysten|1": {
+  "ticker": "AAPL",
+  "datum": "2026-12-31",
+  "kategorie": "Analysten",
+  "richtung": 1,
+  "meldungen": 1,
+  "wichtigkeit": 3,
+  "ki": false,
+  "erwartung": -0.4,
+  "erwartung_ki": null,
+  "zahlen_tag": false,
+  "15m": -0.15,
+  "1h": -0.17,
   "1d": null,
   "3d": null
  }
