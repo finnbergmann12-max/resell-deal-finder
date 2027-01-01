@@ -1,5 +1,5 @@
 {
- "stand": "2027-01-01T18:49:28Z",
+ "stand": "2027-01-01T19:04:31Z",
  "meldungen": [
   {
    "key": "555f0e75511e77:NVDA",
@@ -67742,6 +67742,53 @@
    }
   },
   {
+   "key": "55fc74a724c144:NVDA",
+   "ticker": "NVDA",
+   "titel": "Microsoft-Ausfall sollte ein Weckruf sein - sind wir zu abhängig von dem Konzern?",
+   "titel_original": "Microsoft-Ausfall sollte ein Weckruf sein - sind wir zu abhängig von dem Konzern?",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQ3ZvN185QjR1UmhldFNWeXBsZEEzUGlnOVZLN1hCN0tRRzExTHcwaHpNUGpPdmExQ3hPMGZSekJZM3d2am5oMnBteUFEOHJhUzRLZ1VXM0JxaG5zb2pCVE5DbEVERk1FQXVoSGE0djhycUpuZldaRldIazJCenNpSHZ1WjNWR2lhWTVEd1gza0k?oc=5",
+   "quelle": "SWR",
+   "zeit": "2026-12-30T23:00:00Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Microsoft-Ausfall sollte ein Weckruf sein - sind wir zu abhängig von dem Konzern?",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-01T19:04:26Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": 0.49,
+    "streuung": 1.37,
+    "treffer": null,
+    "mittel_3d": 0.9,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    0.9
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 136.575,
+    "markt_start": 437.4,
+    "15m": -0.57,
+    "15m_b": 0.41,
+    "1h": -0.57,
+    "1h_b": 0.41,
+    "seit": -1.26
+   }
+  },
+  {
    "key": "4053979d4b4901:NVDA",
    "ticker": "NVDA",
    "titel": "SK Hynix Unveils Crosspoint Patent With Staggered Wiring Heights as AI Memory \"Intermediate Warehouse\" Race Heats Up",
@@ -74469,6 +74516,153 @@
     "1h_b": 0.34,
     "1d": -1.0,
     "1d_b": 0.31
+   }
+  },
+  {
+   "key": "a1ca91751af556:IONQ",
+   "ticker": "IONQ",
+   "titel": "IBM Dec 2026 247.500 put (IBM261231P00247500) Seasonal Returns Chart - Yahoo Finance",
+   "titel_original": "IBM Dec 2026 247.500 put (IBM261231P00247500) Seasonal Returns Chart - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1oeU1PX08yTlZaQ0Y3bHBTMElvZzhRd2I2UlFzMS1PVmRqY2o5MHZXS1hFRW1jSFpVN0xXT2g1WklCMGhDSFAydDRybHl3dmpHVFd3Rmk0eUFDcDZrZ1g2NUlMc3NpMDk3TDdPZmg5R1dzdjZX?oc=5",
+   "quelle": "Yahoo! Finance Canada",
+   "zeit": "2026-12-30T19:56:14Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM Dec 2026 247.500 put (IBM261231P00247500) Seasonal Returns Chart - Yahoo Finance",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-01T19:04:26Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": 1.31,
+    "streuung": 3.1,
+    "treffer": null,
+    "mittel_3d": 2.52,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.0,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "QBTS,RGTI",
+    "start": 34.245,
+    "markt_start": 9.58783604365448,
+    "15m": 0.42,
+    "15m_b": -0.09,
+    "1h": -3.75,
+    "1h_b": -0.97,
+    "1d": -4.92,
+    "1d_b": -0.18,
+    "seit": -5.12
+   }
+  },
+  {
+   "key": "a1ca91751af556:QBTS",
+   "ticker": "QBTS",
+   "titel": "IBM Dec 2026 247.500 put (IBM261231P00247500) Seasonal Returns Chart - Yahoo Finance",
+   "titel_original": "IBM Dec 2026 247.500 put (IBM261231P00247500) Seasonal Returns Chart - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1oeU1PX08yTlZaQ0Y3bHBTMElvZzhRd2I2UlFzMS1PVmRqY2o5MHZXS1hFRW1jSFpVN0xXT2g1WklCMGhDSFAydDRybHl3dmpHVFd3Rmk0eUFDcDZrZ1g2NUlMc3NpMDk3TDdPZmg5R1dzdjZX?oc=5",
+   "quelle": "Yahoo! Finance Canada",
+   "zeit": "2026-12-30T19:56:14Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM Dec 2026 247.500 put (IBM261231P00247500) Seasonal Returns Chart - Yahoo Finance",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-01T19:04:26Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 14,
+    "mittel": 0.18,
+    "streuung": 3.08,
+    "treffer": null,
+    "mittel_3d": 0.3,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.5,
+    1.6
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,RGTI",
+    "start": 8.78,
+    "markt_start": 18.93528848473136,
+    "15m": 0.68,
+    "15m_b": 0.3,
+    "1h": -2.51,
+    "1h_b": 0.89,
+    "1d": -3.99,
+    "1d_b": 1.22,
+    "seit": -3.76
+   }
+  },
+  {
+   "key": "a1ca91751af556:RGTI",
+   "ticker": "RGTI",
+   "titel": "IBM Dec 2026 247.500 put (IBM261231P00247500) Seasonal Returns Chart - Yahoo Finance",
+   "titel_original": "IBM Dec 2026 247.500 put (IBM261231P00247500) Seasonal Returns Chart - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1oeU1PX08yTlZaQ0Y3bHBTMElvZzhRd2I2UlFzMS1PVmRqY2o5MHZXS1hFRW1jSFpVN0xXT2g1WklCMGhDSFAydDRybHl3dmpHVFd3Rmk0eUFDcDZrZ1g2NUlMc3NpMDk3TDdPZmg5R1dzdjZX?oc=5",
+   "quelle": "Yahoo! Finance Canada",
+   "zeit": "2026-12-30T19:56:14Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM Dec 2026 247.500 put (IBM261231P00247500) Seasonal Returns Chart - Yahoo Finance",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-01T19:04:26Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": -1.12,
+    "streuung": 1.36,
+    "treffer": null,
+    "mittel_3d": -2.76,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.1,
+    0.2
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,QBTS",
+    "start": 10.47,
+    "markt_start": 17.33987024172903,
+    "15m": 0.33,
+    "15m_b": -0.22,
+    "1h": -3.06,
+    "1h_b": 0.07,
+    "1d": -5.49,
+    "1d_b": -1.04,
+    "seit": -5.44
    }
   },
   {
