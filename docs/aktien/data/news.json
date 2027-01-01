@@ -1,5 +1,5 @@
 {
- "stand": "2027-01-01T21:04:47Z",
+ "stand": "2027-01-01T21:19:51Z",
  "meldungen": [
   {
    "key": "0bc84e47970b77:NVDA",
@@ -256,6 +256,138 @@
     "vergleich": "SMH",
     "start": 134.85,
     "markt_start": 431.04,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "7642cf188d3c8e:IONQ",
+   "ticker": "IONQ",
+   "titel": "IBM (NYSE:IBM) Joins California in a Quantum Plan as Its Old Promise Nears a Real Test",
+   "titel_original": "IBM (NYSE:IBM) Joins California in a Quantum Plan as Its Old Promise Nears a Real Test",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWFpEcUJkVG1mTllsSmRQdzU5ajJMc1R0SE54b1dPbkNhUGtGRWhhclF5aHVDZS1CeUIzZDZWNVpmQ3paZTdnYUsxYk1fYW9mVExlZU1BcWVPQ0dWVnk5aXJYR3laeTZ3azY5THVGZ0puQ1JGbS01X2QzdkZ3MjZDam10eFZkamsxVWpFR0xwOUdWb1g1NnBZRFVVR1ZJUWtJRHdoTktzRzU0T25iTUFZU1lwczFGbXhoNlc1a2hJZzFQQ09tSlE?oc=5",
+   "quelle": "Kalkine Media",
+   "zeit": "2027-01-01T20:38:00Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm",
+    "quanten-thema"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM (NYSE:IBM) Joins California in a Quantum Plan as Its Old Promise Nears a Real Test",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-01T21:19:47Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": 1.31,
+    "streuung": 3.1,
+    "treffer": null,
+    "mittel_3d": 2.52,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.0,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "QBTS,RGTI",
+    "start": 32.49,
+    "markt_start": 9.146310731655687,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "7642cf188d3c8e:QBTS",
+   "ticker": "QBTS",
+   "titel": "IBM (NYSE:IBM) Joins California in a Quantum Plan as Its Old Promise Nears a Real Test",
+   "titel_original": "IBM (NYSE:IBM) Joins California in a Quantum Plan as Its Old Promise Nears a Real Test",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWFpEcUJkVG1mTllsSmRQdzU5ajJMc1R0SE54b1dPbkNhUGtGRWhhclF5aHVDZS1CeUIzZDZWNVpmQ3paZTdnYUsxYk1fYW9mVExlZU1BcWVPQ0dWVnk5aXJYR3laeTZ3azY5THVGZ0puQ1JGbS01X2QzdkZ3MjZDam10eFZkamsxVWpFR0xwOUdWb1g1NnBZRFVVR1ZJUWtJRHdoTktzRzU0T25iTUFZU1lwczFGbXhoNlc1a2hJZzFQQ09tSlE?oc=5",
+   "quelle": "Kalkine Media",
+   "zeit": "2027-01-01T20:38:00Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm",
+    "quanten-thema"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM (NYSE:IBM) Joins California in a Quantum Plan as Its Old Promise Nears a Real Test",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-01T21:19:47Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 14,
+    "mittel": 0.18,
+    "streuung": 3.07,
+    "treffer": null,
+    "mittel_3d": 0.3,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.5,
+    1.6
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,RGTI",
+    "start": 8.45,
+    "markt_start": 17.93463130370959,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "7642cf188d3c8e:RGTI",
+   "ticker": "RGTI",
+   "titel": "IBM (NYSE:IBM) Joins California in a Quantum Plan as Its Old Promise Nears a Real Test",
+   "titel_original": "IBM (NYSE:IBM) Joins California in a Quantum Plan as Its Old Promise Nears a Real Test",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWFpEcUJkVG1mTllsSmRQdzU5ajJMc1R0SE54b1dPbkNhUGtGRWhhclF5aHVDZS1CeUIzZDZWNVpmQ3paZTdnYUsxYk1fYW9mVExlZU1BcWVPQ0dWVnk5aXJYR3laeTZ3azY5THVGZ0puQ1JGbS01X2QzdkZ3MjZDam10eFZkamsxVWpFR0xwOUdWb1g1NnBZRFVVR1ZJUWtJRHdoTktzRzU0T25iTUFZU1lwczFGbXhoNlc1a2hJZzFQQ09tSlE?oc=5",
+   "quelle": "Kalkine Media",
+   "zeit": "2027-01-01T20:38:00Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm",
+    "quanten-thema"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM (NYSE:IBM) Joins California in a Quantum Plan as Its Old Promise Nears a Real Test",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-01T21:19:47Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": -1.12,
+    "streuung": 1.36,
+    "treffer": null,
+    "mittel_3d": -2.76,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.1,
+    0.2
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,QBTS",
+    "start": 9.9,
+    "markt_start": 16.569263713273443,
     "seit": 0.0
    }
   },
@@ -52593,6 +52725,55 @@
     "15m_b": 0.19,
     "1h": -0.57,
     "1h_b": 0.19
+   }
+  },
+  {
+   "key": "712827a94ee6fa:NVDA",
+   "ticker": "NVDA",
+   "titel": "Samsung, SK hynix face uncertainty over renewal of US chip equipment permits for China plants - MoneyToday",
+   "titel_original": "Samsung, SK hynix face uncertainty over renewal of US chip equipment permits for China plants - MoneyToday",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9JVzF1LXEtbV9veUc0ZHFNU1VHQmkybkJwcjJuTVR3VVAxenU4N1o0NURER3REZV9TTTE5Q2lJLUF0TmJfLVFEWkdXZG96UFVqR2NuVGhMNmR4dV91LUc1Sm5VWldONHFaS05QVXZocl8?oc=5",
+   "quelle": "머니투데이",
+   "zeit": "2026-12-31T10:04:35Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "china",
+    "samsung",
+    "sk-hynix"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Samsung, SK hynix face uncertainty over renewal of US chip equipment permits for China plants - MoneyToday",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-01T21:19:47Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": 0.49,
+    "streuung": 1.37,
+    "treffer": null,
+    "mittel_3d": 0.9,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    0.9
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 136.575,
+    "markt_start": 437.4,
+    "15m": -0.57,
+    "15m_b": 0.41,
+    "1h": -0.57,
+    "1h_b": 0.41,
+    "seit": -1.26
    }
   },
   {
@@ -792750,50 +792931,6 @@
     "1h_b": 3.73,
     "1d_b": 0.23,
     "3d_b": -1.11
-   }
-  },
-  {
-   "key": "79050a4cd5206a:MP",
-   "ticker": "MP",
-   "titel": "MP Materials ist der eigentliche Verlierer, wenn der Kongress Trumps Staatsbeteiligungen einschränkt",
-   "titel_original": "MP Materials Is the Real Loser if Congress Curbs Trump’s Government Equity Stakes",
-   "link": "https://www.tikr.com/blog/mp-materials-is-the-real-loser-if-congress-curbs-trumps-government-equity-stakes?ref=yahoofinance&tlnk=yf-261211-4qg426rm&.tsrc=rss",
-   "quelle": "Yahoo Finance",
-   "zeit": "2026-12-11T21:17:36Z",
-   "via": null,
-   "via_name": null,
-   "knoten": [
-    "mp-magnete",
-    "ndpr",
-    "pentagon",
-    "staatsfoerderung"
-   ],
-   "stimmung": -2,
-   "wichtigkeit": 4,
-   "zeitraum": "kurzfristig",
-   "kategorie": "Politik",
-   "zusammenfassung": "Sowohl die Haus- als auch die Senatsfassung des 1,15 Billionen Dollar schweren Verteidigungshaushalts begrenzen die Möglichkeit des Pentagons, Unternehmensanteile zu übernehmen. Es wäre der erste große Widerstand des Kongresses gegen die Staatsbeteiligungen der Trump-Regierung.",
-   "wirkung": "Das Pentagon ist Großaktionär und Hauptkunde von MP Materials; ein eingeschränkter Spielraum für Staatsbeteiligungen könnte den Rückhalt und die Attraktivität der Staatsunterstützung schwächen und den Kurs belasten. Das Ausmaß ist unsicher, da die Gesetzgebung noch nicht final ist.",
-   "sicherheit": 0.6,
-   "erwartung": [
-    -6.0,
-    -1.0
-   ],
-   "methode": "ki",
-   "gefunden": "2026-12-17T08:12:32Z",
-   "reaktion": {
-    "start": 35.21,
-    "1h": -2.17,
-    "1d": -2.17,
-    "seit": 19.68,
-    "15m": -3.44,
-    "3d": -5.77,
-    "vergleich": "REMX",
-    "markt_start": 44.32,
-    "15m_b": -3.21,
-    "1h_b": -1.94,
-    "1d_b": -1.94,
-    "3d_b": -5.14
    }
   }
  ]
