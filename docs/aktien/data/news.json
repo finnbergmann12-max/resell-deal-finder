@@ -1,5 +1,5 @@
 {
- "stand": "2027-01-01T22:50:28Z",
+ "stand": "2027-01-01T23:05:25Z",
  "meldungen": [
   {
    "key": "54bb7dfd0b276a:NVDA",
@@ -30880,6 +30880,51 @@
    }
   },
   {
+   "key": "34c56ffc8ed60e:NVDA",
+   "ticker": "NVDA",
+   "titel": "Windows 11 und WESP: Microsoft verlagert Antivirus-Schutz aus dem Kernel",
+   "titel_original": "Windows 11 und WESP: Microsoft verlagert Antivirus-Schutz aus dem Kernel",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTmRUN0d6SzgwWGFmMUFmaVI5V3VFdGsxTkFLajY3RnpHajBOdnp4bHlEVnQ3Tl9GYWs0TGFzMWNrRjRlcnczWlBMQjJtbV9tbTFjanRyY3EwdGkzVlB4ZmFNcWo1NjNwZFdWaXV0eFhLN1QzQVpQVEtkdGdKNkc1Z3A4WkY5RnBIVHlVdTNyV0RmQWZsUlVyV2tsM2U5dnA5VVpvRGVuWjJtVTdndXhnUnhpdVhhd01MNjlwWA?oc=5",
+   "quelle": "AD HOC NEWS",
+   "zeit": "2026-12-31T20:02:59Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Windows 11 und WESP: Microsoft verlagert Antivirus-Schutz aus dem Kernel",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-01T23:05:22Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": 0.49,
+    "streuung": 1.37,
+    "treffer": null,
+    "mittel_3d": 0.9,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    0.9
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 134.835,
+    "markt_start": 430.62,
+    "15m": -0.28,
+    "15m_b": -0.1,
+    "seit": 0.01
+   }
+  },
+  {
    "key": "4847a65abe8380:IONQ",
    "ticker": "IONQ",
    "titel": "IonQ Is Down 4% Today but Up 24% in a Month Ahead of Its S&P MidCap Index Addition. What Will It Take to Get IONQ Stock Back to $40?",
@@ -35323,6 +35368,51 @@
     "1h": -0.0,
     "1h_b": -0.09,
     "seit": 0.6
+   }
+  },
+  {
+   "key": "9b0c9a0b3bc22e:RGTI",
+   "ticker": "RGTI",
+   "titel": "Who Owns Rigetti (RGTI)? Vanguard 11%, US Government 2%",
+   "titel_original": "Who Owns Rigetti (RGTI)? Vanguard 11%, US Government 2%",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB6RjZUM0tNZE1fOGxCXzRvZXVSUDJ4RTdvTll0X0l3QjJvNzN5ZFFoWVJHZXFnUWljUUI5SC1RTktuejBYZVduUldfY0RUYjBmVURV?oc=5",
+   "quelle": "FourWeekMBA",
+   "zeit": "2026-12-31T17:36:49Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Who Owns Rigetti (RGTI)? Vanguard 11%, US Government 2%",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-01T23:05:22Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": -1.12,
+    "streuung": 1.36,
+    "treffer": null,
+    "mittel_3d": -2.76,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.1,
+    0.2
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,QBTS",
+    "start": 9.83,
+    "markt_start": 16.537614897560047,
+    "15m": 0.36,
+    "15m_b": -0.29,
+    "1h": -0.46,
+    "1h_b": -0.59,
+    "seit": 0.71
    }
   },
   {
