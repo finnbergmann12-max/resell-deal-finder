@@ -1,6 +1,218 @@
 {
- "stand": "2027-01-01T08:02:47Z",
+ "stand": "2027-01-01T08:17:33Z",
  "meldungen": [
+  {
+   "key": "7ef283973e7cf3:NVDA",
+   "ticker": "NVDA",
+   "titel": "Samsung Electronics and SK Hynix performance bonuses estimated at 500 million won range... SME labor shortage",
+   "titel_original": "Samsung Electronics and SK Hynix performance bonuses estimated at 500 million won range... SME labor shortage",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5oOHBCR2JSa3cyVE95c0xmYXlwTmdlbHI4TnpUS2ZHM1RNWXZIZ3gyUE9lbDRaXzhWWDNtdC1ISnRndk04UHZZYURzZUdrc0htdUVza05kaEcyT3oySDlGd1Vn?oc=5",
+   "quelle": "재경일보",
+   "zeit": "2027-01-01T08:05:04Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "samsung",
+    "sk-hynix"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Lieferkette",
+   "zusammenfassung": "Samsung Electronics and SK Hynix performance bonuses estimated at 500 million won range... SME labor shortage",
+   "wirkung": "Lieferprobleme können Produktion und Umsatz bremsen.",
+   "sicherheit": 0.3,
+   "methode": "regel",
+   "gefunden": "2027-01-01T08:17:29Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 11,
+    "mittel": 0.89,
+    "streuung": 1.72,
+    "treffer": 0.36,
+    "mittel_3d": 2.26,
+    "ebene": "aktie",
+    "kategorie": "Lieferkette"
+   },
+   "erwartung": [
+    -0.5,
+    1.2
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 134.85,
+    "markt_start": 431.04,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "80da773c64a496:QBTS",
+   "ticker": "QBTS",
+   "titel": "D-Wave (QBTS) Sold Stock at $6.10, Months Later at $15.18",
+   "titel_original": "D-Wave (QBTS) Sold Stock at $6.10, Months Later at $15.18",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5fMEdiRnRJWnVQSG9KTFFraU1DOTcxT2hRU1V0bG56cDdST0dNLVVoTWVvMXBrUC1HMW11ZVB4Z01YcHVqenJNVlFDNHhUWWtWQmN2cExZSjBlMzZNdG5BcQ?oc=5",
+   "quelle": "FourWeekMBA",
+   "zeit": "2027-01-01T08:04:59Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "D-Wave (QBTS) Sold Stock at $6.10, Months Later at $15.18",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-01T08:17:29Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 14,
+    "mittel": 0.17,
+    "streuung": 3.09,
+    "treffer": null,
+    "mittel_3d": 0.3,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.5,
+    1.6
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,RGTI",
+    "start": 8.45,
+    "markt_start": 17.93463130370959,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "507217a3c2d77a:NVDA",
+   "ticker": "NVDA",
+   "titel": "Microsoft is bringing new special edition hardware for $80: Here’s what we know about the Lunar New Year c",
+   "titel_original": "Microsoft is bringing new special edition hardware for $80: Here’s what we know about the Lunar New Year c",
+   "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxORmxMXzI4UjRFTVlVT3M1YkVPR3o2V0N4UmxhUnlYR05HRnNEMEw0cmtXWXpyZ1Z1MnRTdkd5SlhDSWlJdGxmWURFdDBvUkE3WTJzS0daNzRXMHF5elhfWGstYTQ3eDFhTjFNcVg1NXpHc1d2eGdadUxfT0xnLTZWWUJnS2NhTXBDRS1iWmw5THBUU2ZYYjBmRG5VaEFYeGEwT24tckxraGJrWS1vdkt0Mk5LYkh6UzNic0RVeUt0amtrSTNPNGU2VThjV2hfckQ2VVNTUUg0ZUR6YUdTejBCN3RBa0hLeVNIRDJXcTYwbVhQajJBTlRhM1ZiU2h4UmZDMGp6bk1QOVZNR1pORkFQVzhUcEZTZW9UX2pBZjQ1b2hPM0HSAagCQVVfeXFMTWdod1Aya1RPYkhOMzZ1U2JXQjNLUlpYeWJweXRNQThHX3BuNm01WFpzUXNHaU84cUNqVkNTZHlrMnZUS0g3R0VkZDljZzQ5YWZMaXFoa2R5REt3Mlo4Nm1TSGY1ZW91dy11TWtMNGRzZFRmdlNUVHZaRUtDTlVXc1RwS3dnR1FELVMyVlZaZl8yRGg0YUZuZ3JVUncyQmI0aEcwM3RkS0RfSWo1cGplSzJKNWhaQ2VOWWRqa0FOdW03NExOVDZkMUhFeDRMSDFKX0I1RVI2R2VfZURmN0dNa2VySU52dTJwMl8xcDBYMG1tRVI0Vi16ZkF4R0pYUU5ncEF0OWt2aUk0MTVaVXotZFRFVGM1QzJVOGFuY3psU1VCUF9ZVUhVQzc?oc=5",
+   "quelle": "The Economic Times",
+   "zeit": "2027-01-01T08:04:26Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Microsoft is bringing new special edition hardware for $80: Here’s what we know about the Lunar New Year c",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-01T08:17:29Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": 0.48,
+    "streuung": 1.37,
+    "treffer": null,
+    "mittel_3d": 0.9,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    0.9
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 134.85,
+    "markt_start": 431.04,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "507217a3c2d77a:NBIS",
+   "ticker": "NBIS",
+   "titel": "Microsoft is bringing new special edition hardware for $80: Here’s what we know about the Lunar New Year c",
+   "titel_original": "Microsoft is bringing new special edition hardware for $80: Here’s what we know about the Lunar New Year c",
+   "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxORmxMXzI4UjRFTVlVT3M1YkVPR3o2V0N4UmxhUnlYR05HRnNEMEw0cmtXWXpyZ1Z1MnRTdkd5SlhDSWlJdGxmWURFdDBvUkE3WTJzS0daNzRXMHF5elhfWGstYTQ3eDFhTjFNcVg1NXpHc1d2eGdadUxfT0xnLTZWWUJnS2NhTXBDRS1iWmw5THBUU2ZYYjBmRG5VaEFYeGEwT24tckxraGJrWS1vdkt0Mk5LYkh6UzNic0RVeUt0amtrSTNPNGU2VThjV2hfckQ2VVNTUUg0ZUR6YUdTejBCN3RBa0hLeVNIRDJXcTYwbVhQajJBTlRhM1ZiU2h4UmZDMGp6bk1QOVZNR1pORkFQVzhUcEZTZW9UX2pBZjQ1b2hPM0HSAagCQVVfeXFMTWdod1Aya1RPYkhOMzZ1U2JXQjNLUlpYeWJweXRNQThHX3BuNm01WFpzUXNHaU84cUNqVkNTZHlrMnZUS0g3R0VkZDljZzQ5YWZMaXFoa2R5REt3Mlo4Nm1TSGY1ZW91dy11TWtMNGRzZFRmdlNUVHZaRUtDTlVXc1RwS3dnR1FELVMyVlZaZl8yRGg0YUZuZ3JVUncyQmI0aEcwM3RkS0RfSWo1cGplSzJKNWhaQ2VOWWRqa0FOdW03NExOVDZkMUhFeDRMSDFKX0I1RVI2R2VfZURmN0dNa2VySU52dTJwMl8xcDBYMG1tRVI0Vi16ZkF4R0pYUU5ncEF0OWt2aUk0MTVaVXotZFRFVGM1QzJVOGFuY3psU1VCUF9ZVUhVQzc?oc=5",
+   "quelle": "The Economic Times",
+   "zeit": "2027-01-01T08:04:26Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Microsoft is bringing new special edition hardware for $80: Here’s what we know about the Lunar New Year c",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-01T08:17:29Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": -2.08,
+    "streuung": 1.57,
+    "treffer": null,
+    "mittel_3d": -4.04,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.6,
+    -0.0
+   ],
+   "reaktion": {
+    "vergleich": "CRWV,SMH",
+    "start": 85.94,
+    "markt_start": 149.0930340425065,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "29977e11608cf3:NVDA",
+   "ticker": "NVDA",
+   "titel": "Börsenausblick 2027: Erholungschancen für gefallene Tech-Giganten wie Nvidia und ServiceNow",
+   "titel_original": "Börsenausblick 2027: Erholungschancen für gefallene Tech-Giganten wie Nvidia und ServiceNow",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMzIzYXJzUWJIUHZ5a1A4RkE1cXJ3U1k3SDRWd1pQNG5VWUVkemJMSTRDdDFBdEQ5NC1WRlJ6enNVb3JrdnBMdDAzdmc4SU4ycXZQOUhrZXp5ZzAweHotRW9CaGswM0lzaHE1S1YwNUsyTm9NSU9Ia2t6a2stZDJTR0tzOWx4THB5OTN1S2F1dHBUUVVoQzBkbFduS3FianVKbEFxUTE1Z3d1WWxoVVJmaXhsbXc?oc=5",
+   "quelle": "aktien.news",
+   "zeit": "2027-01-01T08:02:48Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Börsenausblick 2027: Erholungschancen für gefallene Tech-Giganten wie Nvidia und ServiceNow",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-01T08:17:29Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": 0.48,
+    "streuung": 1.37,
+    "treffer": null,
+    "mittel_3d": 0.9,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    0.9
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 134.85,
+    "markt_start": 431.04,
+    "seit": 0.0
+   }
+  },
   {
    "key": "3a556a8fc93e8f:NVDA",
    "ticker": "NVDA",
@@ -66,6 +278,92 @@
    "sicherheit": 0.15,
    "methode": "regel",
    "gefunden": "2027-01-01T07:32:26Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": -2.08,
+    "streuung": 1.57,
+    "treffer": null,
+    "mittel_3d": -4.04,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.6,
+    -0.0
+   ],
+   "reaktion": {
+    "vergleich": "CRWV,SMH",
+    "start": 85.94,
+    "markt_start": 149.0930340425065,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "da5b6c3571d0c0:NVDA",
+   "ticker": "NVDA",
+   "titel": "Foxit-Cyberangriff: Warnung für Microsoft Entra-Nutzer",
+   "titel_original": "Foxit-Cyberangriff: Warnung für Microsoft Entra-Nutzer",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdFpuVmIxZnVEMGdDanFRczhMUkluUjJ4bDc1X2tiUHFDdF9uNGNiWDN2bHg5VHdsU1liRWxMYms0MWRjcjg1NzV1dFZISjhkc2lxdUoxMEFzTjFUWFB1ZTV4Sks2c3h0OXlzSGpXMGY5cDFQUVZTaWdlSldpVklNVkxNQ0dNSU9ldnhRQU93N1N1RUZmM1BhWkJUMnlIbU9QNEtZVDNDTm1fZG1EMkZvUUduaHZOUDVSOEE?oc=5",
+   "quelle": "KarloBag.eu",
+   "zeit": "2027-01-01T07:22:04Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Foxit-Cyberangriff: Warnung für Microsoft Entra-Nutzer",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-01T08:17:29Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": 0.48,
+    "streuung": 1.37,
+    "treffer": null,
+    "mittel_3d": 0.9,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    0.9
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 134.85,
+    "markt_start": 431.04,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "da5b6c3571d0c0:NBIS",
+   "ticker": "NBIS",
+   "titel": "Foxit-Cyberangriff: Warnung für Microsoft Entra-Nutzer",
+   "titel_original": "Foxit-Cyberangriff: Warnung für Microsoft Entra-Nutzer",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdFpuVmIxZnVEMGdDanFRczhMUkluUjJ4bDc1X2tiUHFDdF9uNGNiWDN2bHg5VHdsU1liRWxMYms0MWRjcjg1NzV1dFZISjhkc2lxdUoxMEFzTjFUWFB1ZTV4Sks2c3h0OXlzSGpXMGY5cDFQUVZTaWdlSldpVklNVkxNQ0dNSU9ldnhRQU93N1N1RUZmM1BhWkJUMnlIbU9QNEtZVDNDTm1fZG1EMkZvUUduaHZOUDVSOEE?oc=5",
+   "quelle": "KarloBag.eu",
+   "zeit": "2027-01-01T07:22:04Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Foxit-Cyberangriff: Warnung für Microsoft Entra-Nutzer",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-01T08:17:29Z",
    "verlaesslich": "unklar",
    "erfahrung": {
     "n": 13,
