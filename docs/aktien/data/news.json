@@ -1,5 +1,5 @@
 {
- "stand": "2027-01-01T00:31:34Z",
+ "stand": "2027-01-01T00:38:43Z",
  "meldungen": [
   {
    "key": "b282fd7e734245:IONQ",
@@ -127,6 +127,49 @@
     "vergleich": "IONQ,QBTS",
     "start": 9.9,
     "markt_start": 16.569263713273443,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "f1acee37e09a49:AAPL",
+   "ticker": "AAPL",
+   "titel": "Apple (AAPL) Is Carrying A Record $14.5 Billion Of Inventory",
+   "titel_original": "Apple (AAPL) Is Carrying A Record $14.5 Billion Of Inventory",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/apple-aapl-carrying-record-14-001111132.html?.tsrc=rss",
+   "quelle": "Yahoo Finance",
+   "zeit": "2027-01-01T00:11:11Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "samsung"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Apple (AAPL) Is Carrying A Record $14.5 Billion Of Inventory",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-01T00:38:38Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": 1.01,
+    "streuung": 1.15,
+    "treffer": null,
+    "mittel_3d": 1.64,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.2,
+    1.0
+   ],
+   "reaktion": {
+    "vergleich": "XLK",
+    "start": 337.33,
+    "markt_start": 162.99,
     "seit": 0.0
    }
   },
@@ -342,6 +385,135 @@
     "vergleich": "SMH",
     "start": 134.85,
     "markt_start": 431.04,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "2bbd22b88a914c:IONQ",
+   "ticker": "IONQ",
+   "titel": "IBM ends H1B visa sponsorship: Company employs around 1 lakh Indians; tells them leave US or quit job; sets...",
+   "titel_original": "IBM ends H1B visa sponsorship: Company employs around 1 lakh Indians; tells them leave US or quit job; sets...",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNaVFyY1hGQzFIbGhvMy1pWVdfcFh6QV9TWkgxZXA0ODZZSnRHMUp5d0xvWk9jYnd0Yy1nN3JJZXFXZm5feGhjNnpreTFra3JDZjVXdDRsOHFNQWIwYjVlQXNYQkpSYWEyeVRPckJPZ09ZNEx5dDdENVdqRnEwZnRheEp4R3NWOU9icE04WUVMaGpBZW92XzJ3eFJGR29rNU96U3IzT05CZml3YVlIYkFrU3FSa3ZJMFBtdGRj0gHAAUFVX3lxTFBuNTIwRGFMdlpqN09la2lpbmx1ckRHMHVDSXhOdjVJMERqdlBPaUs3LUU1UWR4OU1fNktKTGFySE9iTXFORWoxSWUyOUZSUG41dDIwNkZHNEhLZklzRVpGb3lLb1ZpMF9KWDNKVkhlbWNQT2M1eDg5VXQ0X3ZIMU5ZMjd6b1l2SV9WdG5BMG11Z3VjVmc3Y1hsbTZQZl9WcXVCbC03Q19FMmYybVhtbW9qeDR1WkFNRWJBM3pmYk10eQ?oc=5",
+   "quelle": "Bhaskar English",
+   "zeit": "2026-12-31T23:45:40Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM ends H1B visa sponsorship: Company employs around 1 lakh Indians; tells them leave US or quit job; sets...",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-01T00:38:38Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": 1.33,
+    "streuung": 3.13,
+    "treffer": null,
+    "mittel_3d": 2.52,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.0,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "QBTS,RGTI",
+    "start": 32.49,
+    "markt_start": 9.146310731655687,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "2bbd22b88a914c:QBTS",
+   "ticker": "QBTS",
+   "titel": "IBM ends H1B visa sponsorship: Company employs around 1 lakh Indians; tells them leave US or quit job; sets...",
+   "titel_original": "IBM ends H1B visa sponsorship: Company employs around 1 lakh Indians; tells them leave US or quit job; sets...",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNaVFyY1hGQzFIbGhvMy1pWVdfcFh6QV9TWkgxZXA0ODZZSnRHMUp5d0xvWk9jYnd0Yy1nN3JJZXFXZm5feGhjNnpreTFra3JDZjVXdDRsOHFNQWIwYjVlQXNYQkpSYWEyeVRPckJPZ09ZNEx5dDdENVdqRnEwZnRheEp4R3NWOU9icE04WUVMaGpBZW92XzJ3eFJGR29rNU96U3IzT05CZml3YVlIYkFrU3FSa3ZJMFBtdGRj0gHAAUFVX3lxTFBuNTIwRGFMdlpqN09la2lpbmx1ckRHMHVDSXhOdjVJMERqdlBPaUs3LUU1UWR4OU1fNktKTGFySE9iTXFORWoxSWUyOUZSUG41dDIwNkZHNEhLZklzRVpGb3lLb1ZpMF9KWDNKVkhlbWNQT2M1eDg5VXQ0X3ZIMU5ZMjd6b1l2SV9WdG5BMG11Z3VjVmc3Y1hsbTZQZl9WcXVCbC03Q19FMmYybVhtbW9qeDR1WkFNRWJBM3pmYk10eQ?oc=5",
+   "quelle": "Bhaskar English",
+   "zeit": "2026-12-31T23:45:40Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM ends H1B visa sponsorship: Company employs around 1 lakh Indians; tells them leave US or quit job; sets...",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-01T00:38:38Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 14,
+    "mittel": 0.16,
+    "streuung": 3.09,
+    "treffer": null,
+    "mittel_3d": 0.3,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.5,
+    1.6
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,RGTI",
+    "start": 8.45,
+    "markt_start": 17.93463130370959,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "2bbd22b88a914c:RGTI",
+   "ticker": "RGTI",
+   "titel": "IBM ends H1B visa sponsorship: Company employs around 1 lakh Indians; tells them leave US or quit job; sets...",
+   "titel_original": "IBM ends H1B visa sponsorship: Company employs around 1 lakh Indians; tells them leave US or quit job; sets...",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNaVFyY1hGQzFIbGhvMy1pWVdfcFh6QV9TWkgxZXA0ODZZSnRHMUp5d0xvWk9jYnd0Yy1nN3JJZXFXZm5feGhjNnpreTFra3JDZjVXdDRsOHFNQWIwYjVlQXNYQkpSYWEyeVRPckJPZ09ZNEx5dDdENVdqRnEwZnRheEp4R3NWOU9icE04WUVMaGpBZW92XzJ3eFJGR29rNU96U3IzT05CZml3YVlIYkFrU3FSa3ZJMFBtdGRj0gHAAUFVX3lxTFBuNTIwRGFMdlpqN09la2lpbmx1ckRHMHVDSXhOdjVJMERqdlBPaUs3LUU1UWR4OU1fNktKTGFySE9iTXFORWoxSWUyOUZSUG41dDIwNkZHNEhLZklzRVpGb3lLb1ZpMF9KWDNKVkhlbWNQT2M1eDg5VXQ0X3ZIMU5ZMjd6b1l2SV9WdG5BMG11Z3VjVmc3Y1hsbTZQZl9WcXVCbC03Q19FMmYybVhtbW9qeDR1WkFNRWJBM3pmYk10eQ?oc=5",
+   "quelle": "Bhaskar English",
+   "zeit": "2026-12-31T23:45:40Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM ends H1B visa sponsorship: Company employs around 1 lakh Indians; tells them leave US or quit job; sets...",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-01T00:38:38Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": -1.13,
+    "streuung": 1.37,
+    "treffer": null,
+    "mittel_3d": -2.76,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.1,
+    0.2
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,QBTS",
+    "start": 9.9,
+    "markt_start": 16.569263713273443,
     "seit": 0.0
    }
   },
@@ -6704,6 +6876,53 @@
    }
   },
   {
+   "key": "6a265a5acb74da:NVDA",
+   "ticker": "NVDA",
+   "titel": "SK hynix Inc. (SKHY) Stock forecasts",
+   "titel_original": "SK hynix Inc. (SKHY) Stock forecasts",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOZW5ldHVSb2tXT0hkbzFQeGJDOFpMOUEwWkZZVHliNlk5WG9fd3VtT1dxeWlQZjBOU3czS240aXhVOGFWTm5aUmdSRXVyZFhEOGlmQklub1JrME5zcE9YeExBVnIyMjNhT2xsdWtsRzFiYjJKSm5YSmNqN3ZjNTlveVlEclVKWmUzNDhTNTdnSTY?oc=5",
+   "quelle": "Yahoo Finance UK",
+   "zeit": "2026-12-31T18:33:28Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "sk-hynix"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "SK hynix Inc. (SKHY) Stock forecasts",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-01T00:38:38Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": 0.49,
+    "streuung": 1.37,
+    "treffer": null,
+    "mittel_3d": 0.9,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    0.9
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 134.365,
+    "markt_start": 429.13,
+    "15m": -0.17,
+    "15m_b": 0.01,
+    "1h": 0.13,
+    "1h_b": 0.03,
+    "seit": 0.36
+   }
+  },
+  {
    "key": "d2b628a41d4a7e:NVDA",
    "ticker": "NVDA",
    "titel": "Nvidia Stock (NVDA) Is Set to Finish 2026 Down Nearly 27% as Leadership Turmoil and Order Cancellations Hit Stock",
@@ -9762,6 +9981,147 @@
     "15m_b": 0.22,
     "1h": 0.66,
     "1h_b": 0.19
+   }
+  },
+  {
+   "key": "27d4b4a31fbcf6:IONQ",
+   "ticker": "IONQ",
+   "titel": "IBM Jul 2027 410.000 call (IBM270716C00410000) stock price, news, quote and history",
+   "titel_original": "IBM Jul 2027 410.000 call (IBM270716C00410000) stock price, news, quote and history",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1RRW14bXBzZk15TjBnbFRVaEpvRHdPNzc4Y3ViMkxSRDlBNlRPTnRGeDAybklXTkY3NTA0ZDBXS1dhaEZsdERnc0wtOUhkTWc0dm13N0pES09VcGhVWTktVVRsWUk?oc=5",
+   "quelle": "Yahoo Finance UK",
+   "zeit": "2026-12-31T16:45:58Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM Jul 2027 410.000 call (IBM270716C00410000) stock price, news, quote and history",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-01T00:38:38Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": 1.33,
+    "streuung": 3.13,
+    "treffer": null,
+    "mittel_3d": 2.52,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.0,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "QBTS,RGTI",
+    "start": 32.62,
+    "markt_start": 9.08767767364138,
+    "15m": 0.02,
+    "15m_b": 0.07,
+    "1h": 0.92,
+    "1h_b": 0.65,
+    "seit": -0.4
+   }
+  },
+  {
+   "key": "27d4b4a31fbcf6:QBTS",
+   "ticker": "QBTS",
+   "titel": "IBM Jul 2027 410.000 call (IBM270716C00410000) stock price, news, quote and history",
+   "titel_original": "IBM Jul 2027 410.000 call (IBM270716C00410000) stock price, news, quote and history",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1RRW14bXBzZk15TjBnbFRVaEpvRHdPNzc4Y3ViMkxSRDlBNlRPTnRGeDAybklXTkY3NTA0ZDBXS1dhaEZsdERnc0wtOUhkTWc0dm13N0pES09VcGhVWTktVVRsWUk?oc=5",
+   "quelle": "Yahoo Finance UK",
+   "zeit": "2026-12-31T16:45:58Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM Jul 2027 410.000 call (IBM270716C00410000) stock price, news, quote and history",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-01T00:38:38Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 14,
+    "mittel": 0.16,
+    "streuung": 3.09,
+    "treffer": null,
+    "mittel_3d": 0.3,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.5,
+    1.6
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,RGTI",
+    "start": 8.3801,
+    "markt_start": 17.929587279131663,
+    "15m": -0.0,
+    "15m_b": 0.04,
+    "1h": 0.43,
+    "1h_b": -0.08,
+    "seit": 0.83
+   }
+  },
+  {
+   "key": "27d4b4a31fbcf6:RGTI",
+   "ticker": "RGTI",
+   "titel": "IBM Jul 2027 410.000 call (IBM270716C00410000) stock price, news, quote and history",
+   "titel_original": "IBM Jul 2027 410.000 call (IBM270716C00410000) stock price, news, quote and history",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1RRW14bXBzZk15TjBnbFRVaEpvRHdPNzc4Y3ViMkxSRDlBNlRPTnRGeDAybklXTkY3NTA0ZDBXS1dhaEZsdERnc0wtOUhkTWc0dm13N0pES09VcGhVWTktVVRsWUk?oc=5",
+   "quelle": "Yahoo Finance UK",
+   "zeit": "2026-12-31T16:45:58Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM Jul 2027 410.000 call (IBM270716C00410000) stock price, news, quote and history",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-01T00:38:38Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": -1.13,
+    "streuung": 1.37,
+    "treffer": null,
+    "mittel_3d": -2.76,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.1,
+    0.2
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,QBTS",
+    "start": 9.855,
+    "markt_start": 16.533567733553458,
+    "15m": -0.1,
+    "15m_b": -0.11,
+    "1h": 0.1,
+    "1h_b": -0.58,
+    "seit": 0.46
    }
   },
   {
@@ -90966,6 +91326,56 @@
    }
   },
   {
+   "key": "95f5cff91a000f:NVDA",
+   "ticker": "NVDA",
+   "titel": "Warum Shinhan die Kursziele für Samsung und SK Hynix gesenkt hat",
+   "titel_original": "Warum Shinhan die Kursziele für Samsung und SK Hynix gesenkt hat",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBrZGd0Y0p2Ml9QcUZ2dktBRzBjOWs1X3BCQXc4TDRUbUtIZ20tOGU1bDQyaFF5akk1VEZwRXVySXR6WnN1dHdqSktQTllrblNVN1NGMlliTXh0ZFpwNlhFRmJmeHpMZw?oc=5",
+   "quelle": "TradingView",
+   "zeit": "2026-12-30T06:27:47Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "samsung",
+    "sk-hynix"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Warum Shinhan die Kursziele für Samsung und SK Hynix gesenkt hat",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-01T00:38:38Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": 0.49,
+    "streuung": 1.37,
+    "treffer": null,
+    "mittel_3d": 0.9,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    0.9
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 140.1,
+    "markt_start": 444.125,
+    "15m": -1.93,
+    "15m_b": -1.7,
+    "1h": -1.93,
+    "1h_b": -1.7,
+    "1d": -3.07,
+    "1d_b": -0.59,
+    "seit": -3.75
+   }
+  },
+  {
    "key": "14e6f4f717de51:AAPL",
    "ticker": "AAPL",
    "titel": "Through the Lens: How a longtime KMT stronghold fell in Taiwan's TSMC heartland",
@@ -91555,6 +91965,56 @@
     "1h_b": -1.76,
     "1d": -3.01,
     "1d_b": -0.71
+   }
+  },
+  {
+   "key": "3b280e2ce1bd8e:NVDA",
+   "ticker": "NVDA",
+   "titel": "Shinhan Investment senkt Kursziele für Samsung Electronics auf 320.000 Won und SK Hynix auf 1,9 Millionen Won",
+   "titel_original": "Shinhan Investment senkt Kursziele für Samsung Electronics auf 320.000 Won und SK Hynix auf 1,9 Millionen Won",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5iZnY1R2pEUTFuRE5MbTJXV3ZmWkZ1Y3RrMTBpTVRuSExTdGRmRENMNDdaQk0temVMSmlfMjE3SDdOT0pBdkMtek9paG1ZamJsVzdBcHFUQkl0Q0p6eF9PQw?oc=5",
+   "quelle": "재경일보",
+   "zeit": "2026-12-30T06:12:13Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "samsung",
+    "sk-hynix"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Analysten",
+   "zusammenfassung": "Shinhan Investment senkt Kursziele für Samsung Electronics auf 320.000 Won und SK Hynix auf 1,9 Millionen Won",
+   "wirkung": "Analysten-Einstufungen bewegen den Kurs oft kurzfristig.",
+   "sicherheit": 0.3,
+   "methode": "regel",
+   "gefunden": "2027-01-01T00:38:38Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 9,
+    "mittel": 1.83,
+    "streuung": 1.37,
+    "treffer": 0.22,
+    "mittel_3d": 2.91,
+    "ebene": "aktie",
+    "kategorie": "Analysten"
+   },
+   "erwartung": [
+    -0.1,
+    1.3
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 140.1,
+    "markt_start": 444.125,
+    "15m": -1.93,
+    "15m_b": -1.7,
+    "1h": -1.93,
+    "1h_b": -1.7,
+    "1d": -3.07,
+    "1d_b": -0.59,
+    "seit": -3.75
    }
   },
   {
@@ -96494,6 +96954,55 @@
    }
   },
   {
+   "key": "88b9b47e31d72f:NVDA",
+   "ticker": "NVDA",
+   "titel": "TSMC yatırımları 85 milyar dolara çıkabilir",
+   "titel_original": "TSMC yatırımları 85 milyar dolara çıkabilir",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9KYmRYSXVZOWwzY09yZm8zUF9pbnN4dGNrOUk4ZENndFpzTFFzWnhVVjRDMGFYellLeTRxbDBhM0RLQVQ0amVQVU8zNzhEVm5XZmthd0tjNjdTRDQ4Z1UtV1BMY2xHRlF2WmpraWRKU0xrZw?oc=5",
+   "quelle": "Borsatek",
+   "zeit": "2026-12-30T04:10:53Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "tsmc"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "TSMC yatırımları 85 milyar dolara çıkabilir",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-01T00:38:38Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": 0.49,
+    "streuung": 1.37,
+    "treffer": null,
+    "mittel_3d": 0.9,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    0.9
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 140.1,
+    "markt_start": 444.125,
+    "15m": -1.93,
+    "15m_b": -1.7,
+    "1h": -1.93,
+    "1h_b": -1.7,
+    "1d": -3.07,
+    "1d_b": -0.59,
+    "seit": -3.75
+   }
+  },
+  {
    "key": "557b33415e3379:IONQ",
    "ticker": "IONQ",
    "titel": "Diskussion: IBM Aktie Forum",
@@ -99079,6 +99588,56 @@
     "seit": -5.67,
     "1d": -4.05,
     "1d_b": 0.62
+   }
+  },
+  {
+   "key": "3a8cbd5b2e2ee9:NVDA",
+   "ticker": "NVDA",
+   "titel": "Aktien von Samsung und SK Hynix brechen im 4. Quartal um über 30 % ein, da Speicherchipbranche vor Gewinnabwärtsrisiken für 2027 steht",
+   "titel_original": "Aktien von Samsung und SK Hynix brechen im 4. Quartal um über 30 % ein, da Speicherchipbranche vor Gewinnabwärtsrisiken für 2027 steht",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPMkc0WmswT01Md3VzcmFLc0w5U2lhcUhGUTZBNklJakd1Vkt1N2p5NlptWG1Md2thUVY4aDZBcUxyc0p5WlJuX2RFMVRWZjlIdEJkZ3kzc0RjcjYzS1NRQkR4WnNKZDFvdldFMEZGT01GZ3FfS1JVZ3F0VjV3WmhHMnYwMVZBMlJyZjFOWG14Qmo4Wm56QzBkZkpZMk11cmRBNm4zbGlSS2NSMlRUYl80WW1fejVpWk41aGpHMnhXeUxra0wtYjVwQ2ZCSFk?oc=5",
+   "quelle": "TradingKey",
+   "zeit": "2026-12-30T02:30:00Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "samsung",
+    "sk-hynix"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Aktien von Samsung und SK Hynix brechen im 4. Quartal um über 30 % ein, da Speicherchipbranche vor Gewinnabwärtsrisiken für 2027 steht",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-01T00:38:38Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": 0.49,
+    "streuung": 1.37,
+    "treffer": null,
+    "mittel_3d": 0.9,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    0.9
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 140.1,
+    "markt_start": 444.125,
+    "15m": -1.93,
+    "15m_b": -1.7,
+    "1h": -1.93,
+    "1h_b": -1.7,
+    "1d": -3.07,
+    "1d_b": -0.59,
+    "seit": -3.75
    }
   },
   {
