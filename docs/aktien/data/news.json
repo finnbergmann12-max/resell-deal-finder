@@ -1,5 +1,5 @@
 {
- "stand": "2027-01-01T09:33:09Z",
+ "stand": "2027-01-01T09:47:51Z",
  "meldungen": [
   {
    "key": "c0d5e2f03a5b11:NVDA",
@@ -62,6 +62,178 @@
    "sicherheit": 0.15,
    "methode": "regel",
    "gefunden": "2027-01-01T09:33:06Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": -2.08,
+    "streuung": 1.57,
+    "treffer": null,
+    "mittel_3d": -4.04,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.6,
+    -0.0
+   ],
+   "reaktion": {
+    "vergleich": "CRWV,SMH",
+    "start": 85.94,
+    "markt_start": 149.0930340425065,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "3a42a9f03f8486:NVDA",
+   "ticker": "NVDA",
+   "titel": "Anthropic Ranks Ahead of Microsoft and OpenAI as AI Partner for Tech Chiefs",
+   "titel_original": "Anthropic Ranks Ahead of Microsoft and OpenAI as AI Partner for Tech Chiefs",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWWtWVElCemx5MXhwOXhBLWQyWUV5TEJvVmwyanF1bjlPd2FIcFF0b083LVJ3QVpOMlZwelczOURUdXVzVUpsUjdXbEVoeWl2eTEwMlJneUJIbk8xV3ZLejFnSk9fYVl3bS1kNXdXemYtWEZsZjAxMldpelpGaDlsX1hTRUotV1ZRelhnM0RDc1N6TFlsbnZ2c1BsemlEZVFlWDJPRnpOOHg2d01t?oc=5",
+   "quelle": "upday News",
+   "zeit": "2027-01-01T09:19:47Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Anthropic Ranks Ahead of Microsoft and OpenAI as AI Partner for Tech Chiefs",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-01T09:47:48Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": 0.48,
+    "streuung": 1.37,
+    "treffer": null,
+    "mittel_3d": 0.9,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    0.9
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 134.85,
+    "markt_start": 431.04,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "3a42a9f03f8486:NBIS",
+   "ticker": "NBIS",
+   "titel": "Anthropic Ranks Ahead of Microsoft and OpenAI as AI Partner for Tech Chiefs",
+   "titel_original": "Anthropic Ranks Ahead of Microsoft and OpenAI as AI Partner for Tech Chiefs",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWWtWVElCemx5MXhwOXhBLWQyWUV5TEJvVmwyanF1bjlPd2FIcFF0b083LVJ3QVpOMlZwelczOURUdXVzVUpsUjdXbEVoeWl2eTEwMlJneUJIbk8xV3ZLejFnSk9fYVl3bS1kNXdXemYtWEZsZjAxMldpelpGaDlsX1hTRUotV1ZRelhnM0RDc1N6TFlsbnZ2c1BsemlEZVFlWDJPRnpOOHg2d01t?oc=5",
+   "quelle": "upday News",
+   "zeit": "2027-01-01T09:19:47Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Anthropic Ranks Ahead of Microsoft and OpenAI as AI Partner for Tech Chiefs",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-01T09:47:48Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": -2.08,
+    "streuung": 1.57,
+    "treffer": null,
+    "mittel_3d": -4.04,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.6,
+    -0.0
+   ],
+   "reaktion": {
+    "vergleich": "CRWV,SMH",
+    "start": 85.94,
+    "markt_start": 149.0930340425065,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "5e71a333bb11db:NVDA",
+   "ticker": "NVDA",
+   "titel": "Anthropic liegt bei Tech-Chefs als KI-Partner vor Microsoft und OpenAI",
+   "titel_original": "Anthropic liegt bei Tech-Chefs als KI-Partner vor Microsoft und OpenAI",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQ3BkUTA0T2M4YVFvLWx0VGZHYlE0RlJmekU4Zy13M093THBVbG9USjNQZ19WbUhVdlI0bHpUOHJyOFQ5b2JZNGpsckE2SGo5TGlnd2c1M3E3aHBDakRFOFBiRkF4UFd5ZzVaUUFDdUJVMnRNRE0xOGRJYzQzR0xodW43b0sxQkdqSkNfaU4zd2pYVkR3WVdBTmxna0FSLUZmN0J2R2V3?oc=5",
+   "quelle": "upday News",
+   "zeit": "2027-01-01T09:19:29Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Anthropic liegt bei Tech-Chefs als KI-Partner vor Microsoft und OpenAI",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-01T09:47:48Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": 0.48,
+    "streuung": 1.37,
+    "treffer": null,
+    "mittel_3d": 0.9,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    0.9
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 134.85,
+    "markt_start": 431.04,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "5e71a333bb11db:NBIS",
+   "ticker": "NBIS",
+   "titel": "Anthropic liegt bei Tech-Chefs als KI-Partner vor Microsoft und OpenAI",
+   "titel_original": "Anthropic liegt bei Tech-Chefs als KI-Partner vor Microsoft und OpenAI",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQ3BkUTA0T2M4YVFvLWx0VGZHYlE0RlJmekU4Zy13M093THBVbG9USjNQZ19WbUhVdlI0bHpUOHJyOFQ5b2JZNGpsckE2SGo5TGlnd2c1M3E3aHBDakRFOFBiRkF4UFd5ZzVaUUFDdUJVMnRNRE0xOGRJYzQzR0xodW43b0sxQkdqSkNfaU4zd2pYVkR3WVdBTmxna0FSLUZmN0J2R2V3?oc=5",
+   "quelle": "upday News",
+   "zeit": "2027-01-01T09:19:29Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Anthropic liegt bei Tech-Chefs als KI-Partner vor Microsoft und OpenAI",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-01T09:47:48Z",
    "verlaesslich": "unklar",
    "erfahrung": {
     "n": 13,
@@ -5310,6 +5482,49 @@
     "vergleich": "SMH",
     "start": 134.85,
     "markt_start": 431.04,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "a0175dfe4bed6c:NBIS",
+   "ticker": "NBIS",
+   "titel": "Nebius Increases Debt Raise Plan To $5B: Neocloud Operator Reportedly Bids For Decart AI Buyout Eyed by Anthropic",
+   "titel_original": "Nebius Increases Debt Raise Plan To $5B: Neocloud Operator Reportedly Bids For Decart AI Buyout Eyed by Anthropic",
+   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNMW8wUWpWQVpJX0hvak5QR2FFdXhvazZmT3BzaENkSm1jMHlzbElBamk4ZGVqMXFSd0FrZF9UNEpyQXduOWJZLXFsemJkYlhVX2hBYWx2LVlsYWFweWlwanZVOTVyc2pDalNjMEhNaHk5U1lTY24zcjRzeERraGQxbldnZW5oZTlMN3dqWWVVYzlDQzNReDNXV3JUN1FiQlRzeERmNlJFUjJ2eG5aM3FtcU14ekJLS2pVRGhGQnhlYzR1QnN3UVk1SHhKM0JQZGx1M1JYQ2JXbWFQWTdqSk1MRllZcnJ2N0RlS2c4YWZrTjhaYzJJY2E3c3NmLWRuOEhtTWFZcnVMUQ?oc=5",
+   "quelle": "Stocktwits",
+   "zeit": "2027-01-01T02:17:53Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "nebius-cloud"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Nebius Increases Debt Raise Plan To $5B: Neocloud Operator Reportedly Bids For Decart AI Buyout Eyed by Anthropic",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-01T09:47:48Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": -2.08,
+    "streuung": 1.57,
+    "treffer": null,
+    "mittel_3d": -4.04,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.6,
+    -0.0
+   ],
+   "reaktion": {
+    "vergleich": "CRWV,SMH",
+    "start": 85.94,
+    "markt_start": 149.0930340425065,
     "seit": 0.0
    }
   },
@@ -17231,6 +17446,147 @@
     "15m_b": -0.15,
     "1h": -0.37,
     "1h_b": 0.01
+   }
+  },
+  {
+   "key": "ffa57f535d9747:IONQ",
+   "ticker": "IONQ",
+   "titel": "Dow's Nearly 600-Point Drop Led By Losses In Shares Of IBM, Honeywell",
+   "titel_original": "Dow's Nearly 600-Point Drop Led By Losses In Shares Of IBM, Honeywell",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZlNWaFhKYkloNnkzUGZRLUdaSjM2RzJWTHlJNVpONWR5S0R2WS04c0RMb3UzRWtFNVhvTjlnSHpqVjJEdnBnekh3TUQ5OFFaY2szdXZpbXNoV3BPUEdjUzk4S20yV3lMSE5XTnRvOWpUemwzR3JHaUFyci04YjdBY2tscWg5a3dIV2ZWUFNVNTBWZw?oc=5",
+   "quelle": "Moomoo",
+   "zeit": "2026-12-31T17:11:00Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Dow's Nearly 600-Point Drop Led By Losses In Shares Of IBM, Honeywell",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-01T09:47:48Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": 1.33,
+    "streuung": 3.13,
+    "treffer": null,
+    "mittel_3d": 2.52,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.0,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "QBTS,RGTI",
+    "start": 32.44,
+    "markt_start": 9.070268739127854,
+    "15m": 0.55,
+    "15m_b": 0.46,
+    "1h": 0.8,
+    "1h_b": 0.48,
+    "seit": 0.15
+   }
+  },
+  {
+   "key": "ffa57f535d9747:QBTS",
+   "ticker": "QBTS",
+   "titel": "Dow's Nearly 600-Point Drop Led By Losses In Shares Of IBM, Honeywell",
+   "titel_original": "Dow's Nearly 600-Point Drop Led By Losses In Shares Of IBM, Honeywell",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZlNWaFhKYkloNnkzUGZRLUdaSjM2RzJWTHlJNVpONWR5S0R2WS04c0RMb3UzRWtFNVhvTjlnSHpqVjJEdnBnekh3TUQ5OFFaY2szdXZpbXNoV3BPUEdjUzk4S20yV3lMSE5XTnRvOWpUemwzR3JHaUFyci04YjdBY2tscWg5a3dIV2ZWUFNVNTBWZw?oc=5",
+   "quelle": "Moomoo",
+   "zeit": "2026-12-31T17:11:00Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Dow's Nearly 600-Point Drop Led By Losses In Shares Of IBM, Honeywell",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-01T09:47:48Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 14,
+    "mittel": 0.17,
+    "streuung": 3.09,
+    "treffer": null,
+    "mittel_3d": 0.3,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.5,
+    1.6
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,RGTI",
+    "start": 8.365,
+    "markt_start": 17.861897995453898,
+    "15m": 0.24,
+    "15m_b": -0.01,
+    "1h": 0.6,
+    "1h_b": 0.18,
+    "seit": 1.02
+   }
+  },
+  {
+   "key": "ffa57f535d9747:RGTI",
+   "ticker": "RGTI",
+   "titel": "Dow's Nearly 600-Point Drop Led By Losses In Shares Of IBM, Honeywell",
+   "titel_original": "Dow's Nearly 600-Point Drop Led By Losses In Shares Of IBM, Honeywell",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZlNWaFhKYkloNnkzUGZRLUdaSjM2RzJWTHlJNVpONWR5S0R2WS04c0RMb3UzRWtFNVhvTjlnSHpqVjJEdnBnekh3TUQ5OFFaY2szdXZpbXNoV3BPUEdjUzk4S20yV3lMSE5XTnRvOWpUemwzR3JHaUFyci04YjdBY2tscWg5a3dIV2ZWUFNVNTBWZw?oc=5",
+   "quelle": "Moomoo",
+   "zeit": "2026-12-31T17:11:00Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Dow's Nearly 600-Point Drop Led By Losses In Shares Of IBM, Honeywell",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-01T09:47:48Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": -1.13,
+    "streuung": 1.37,
+    "treffer": null,
+    "mittel_3d": -2.76,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.1,
+    0.2
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,QBTS",
+    "start": 9.835,
+    "markt_start": 16.47302643717905,
+    "15m": -0.05,
+    "15m_b": -0.44,
+    "1h": 0.04,
+    "1h_b": -0.66,
+    "seit": 0.66
    }
   },
   {
