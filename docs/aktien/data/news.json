@@ -1,5 +1,5 @@
 {
- "stand": "2027-01-01T00:46:32Z",
+ "stand": "2027-01-01T01:02:14Z",
  "meldungen": [
   {
    "key": "b282fd7e734245:IONQ",
@@ -127,6 +127,49 @@
     "vergleich": "IONQ,QBTS",
     "start": 9.9,
     "markt_start": 16.569263713273443,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "f1737eeac27b1b:AAPL",
+   "ticker": "AAPL",
+   "titel": "Foxconn invests an additional $370 million in Vietnam EV unit",
+   "titel_original": "Foxconn invests an additional $370 million in Vietnam EV unit",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQektnN2xGRWt5U2lfUjZyb0xqMUptV2RkY0g0ellhNEFKVTl6Z0pFR3FVTzZBenktY2toSXZRN25QWUJ3ZzlkdHFpSFY2c21oQTN5aXFnVXJZd2R6cjBKQnZuWVp1QkZzWVFVcVVTWk43YWZiYjJIc296ZGpzX19rMGp5aC1LV1NSMWNqR3VVTTNldw?oc=5",
+   "quelle": "Vietnam Economic Times",
+   "zeit": "2027-01-01T00:20:00Z",
+   "via": "foxconn",
+   "via_name": "Foxconn",
+   "knoten": [
+    "foxconn"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Foxconn invests an additional $370 million in Vietnam EV unit",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-01T01:02:11Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": 1.01,
+    "streuung": 1.15,
+    "treffer": null,
+    "mittel_3d": 1.64,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.2,
+    1.0
+   ],
+   "reaktion": {
+    "vergleich": "XLK",
+    "start": 337.33,
+    "markt_start": 162.99,
     "seit": 0.0
    }
   },
@@ -36471,6 +36514,51 @@
     "15m_b": 0.19,
     "1h": -0.57,
     "1h_b": 0.19
+   }
+  },
+  {
+   "key": "09b5c2ee9532db:IONQ",
+   "ticker": "IONQ",
+   "titel": "IonQ Joins the S&P MidCap 400 on January 4: What It Means for IONQ Stock",
+   "titel_original": "IonQ Joins the S&P MidCap 400 on January 4: What It Means for IONQ Stock",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZzdrVEhBYmo1YXA4LXowTEVxMnJtRFVlVTh2OFNabTN2Z1YwbFFwMVZ2NVJKTVNDY0xTVE00NFdmN3liZHBrTU9sYm1mUFpad3FDVWRIc1M1MTlsZU5HcllpbS1EcXV1c3pPVmNDbUU3WEI2cXpFTENCT3FRZHJ0a1htNXdPamtxTUVGTWxPc2JNd2NhQ1E?oc=5",
+   "quelle": "MEXC",
+   "zeit": "2026-12-31T04:17:53Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IonQ Joins the S&P MidCap 400 on January 4: What It Means for IONQ Stock",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-01T01:02:11Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": 1.33,
+    "streuung": 3.13,
+    "treffer": null,
+    "mittel_3d": 2.52,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.0,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "QBTS,RGTI",
+    "start": 33.92,
+    "markt_start": 9.591438891011089,
+    "15m": -2.83,
+    "15m_b": -0.01,
+    "1h": -2.83,
+    "1h_b": -0.01,
+    "seit": -4.22
    }
   },
   {
@@ -89706,6 +89794,56 @@
     "1h_b": -0.53,
     "1d": -4.05,
     "1d_b": 0.65
+   }
+  },
+  {
+   "key": "731a0dfaf62aea:NVDA",
+   "ticker": "NVDA",
+   "titel": "Der Azure-HDv2-Knoten von Microsoft zeigt AMD-EPYC-9006-Hardware mit über 500 Kernen auf der SC26",
+   "titel_original": "Der Azure-HDv2-Knoten von Microsoft zeigt AMD-EPYC-9006-Hardware mit über 500 Kernen auf der SC26",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbVl2Tm5sdnhrMW8yNVhYSy04REliVnBfVHU2SkdBU0lVaUdhU0hoMGVkR1B2SkhFSW4xalRPUENBaEdHeUtsaldNYmVTMUJ2cWdMN2dUQk1CaTF0TGlDamFQRGNHWDBJZ1N1VlNmeG9nc2haODRwcUY2WE1mc1hMdHhCYmQwUjZJa0x2YTdaMkFDb1JKN0VoanZ3SUR2WXpUaTBSSWttbzFZUlUyc1dZQ19MdE11a2pweGllM2s3RllFN3F4TkJQcQ?oc=5",
+   "quelle": "news.lavx.hu",
+   "zeit": "2026-12-30T07:17:13Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "amd",
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Der Azure-HDv2-Knoten von Microsoft zeigt AMD-EPYC-9006-Hardware mit über 500 Kernen auf der SC26",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-01T01:02:11Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": 0.49,
+    "streuung": 1.37,
+    "treffer": null,
+    "mittel_3d": 0.9,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    0.9
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 140.1,
+    "markt_start": 444.125,
+    "15m": -1.93,
+    "15m_b": -1.7,
+    "1h": -1.93,
+    "1h_b": -1.7,
+    "1d": -3.07,
+    "1d_b": -0.59,
+    "seit": -3.75
    }
   },
   {
