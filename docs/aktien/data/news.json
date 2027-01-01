@@ -1,6 +1,49 @@
 {
- "stand": "2027-01-01T06:17:43Z",
+ "stand": "2027-01-01T06:32:52Z",
  "meldungen": [
+  {
+   "key": "8b7b587d235444:AAPL",
+   "ticker": "AAPL",
+   "titel": "Qualcomm Aktie: SemiAnalysis beziffert Apple-Lücke!",
+   "titel_original": "Qualcomm Aktie: SemiAnalysis beziffert Apple-Lücke!",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObW44X0JrTy1sWnh6MHE3R2EtN0NzZUJWcmhRbC11TEtoZ1FQbThRTHcteklXaHRwSnhoZ25ScTRKUG5DUDBtMmtlbnlFcDlZWGlCdV9DblNRVVNxa3VZRF8xN3ZaSUo0bFMyamZkejZkSnd1STFrdWJ1SThiZTlqV1ZZb0tESnhxaEdwZkVBellMQ0tQVWtNMDJkUkRfNk1iNlFWeA?oc=5",
+   "quelle": "Börse Express",
+   "zeit": "2027-01-01T06:23:03Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "qualcomm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Qualcomm Aktie: SemiAnalysis beziffert Apple-Lücke!",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-01T06:32:47Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": 1.01,
+    "streuung": 1.15,
+    "treffer": null,
+    "mittel_3d": 1.64,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.2,
+    1.0
+   ],
+   "reaktion": {
+    "vergleich": "XLK",
+    "start": 337.33,
+    "markt_start": 162.99,
+    "seit": 0.0
+   }
+  },
   {
    "key": "ed3c0056b8d7d9:NVDA",
    "ticker": "NVDA",
@@ -1819,6 +1862,50 @@
    "sicherheit": 0.15,
    "methode": "regel",
    "gefunden": "2027-01-01T02:02:22Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": 0.48,
+    "streuung": 1.37,
+    "treffer": null,
+    "mittel_3d": 0.9,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    0.9
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 134.85,
+    "markt_start": 431.04,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "62b4251746afd4:NVDA",
+   "ticker": "NVDA",
+   "titel": "\"I Was Stuck in Samsung and SK hynix, Crying...\" Retail Investors May Be 'Surprised' by January Outlook [Weekend Money]",
+   "titel_original": "\"I Was Stuck in Samsung and SK hynix, Crying...\" Retail Investors May Be 'Surprised' by January Outlook [Weekend Money]",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1MN0RWOTNBdWE5Y0ZLc09PeXZfVVhJZVlaZzR4SXF5aEVzRGZ3cWxhQ2xMeUVza044SDJOalVYYVlZOWIydVBhTXp4N25uVl91bkhUQ3dKN0QxeTZzUVJwSUdNMnM?oc=5",
+   "quelle": "아시아경제",
+   "zeit": "2027-01-01T01:39:00Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "samsung",
+    "sk-hynix"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "\"I Was Stuck in Samsung and SK hynix, Crying...\" Retail Investors May Be 'Surprised' by January Outlook [Weekend Money]",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-01T06:32:47Z",
    "verlaesslich": "unklar",
    "erfahrung": {
     "n": 13,
@@ -91811,6 +91898,153 @@
     "1h_b": -0.53,
     "1d": -4.05,
     "1d_b": 0.65
+   }
+  },
+  {
+   "key": "372c002b7be9a0:IONQ",
+   "ticker": "IONQ",
+   "titel": "Boeing, GM Sell HRL Laboratories to IBM",
+   "titel_original": "Boeing, GM Sell HRL Laboratories to IBM",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE03SE1Sa0N1TzRuaktjelhmNjFFOG9wdkF6ZjVCR0tHbUtUZTV3c2ZzdGFyN1BFWDlJdFpaOVh3QW8ydk1QRVJOejZaV1Z0bnJPbHFYazFqaW44WWUyXzUwMDFYVzJEM05nemN0YnNBQlc?oc=5",
+   "quelle": "https://safariindia.com/",
+   "zeit": "2026-12-30T08:06:50Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Boeing, GM Sell HRL Laboratories to IBM",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-01T06:32:47Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": 1.32,
+    "streuung": 3.12,
+    "treffer": null,
+    "mittel_3d": 2.52,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.0,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "QBTS,RGTI",
+    "start": 32.09,
+    "markt_start": 9.7376223997442,
+    "15m": 1.51,
+    "15m_b": 2.2,
+    "1h": 1.51,
+    "1h_b": 2.2,
+    "1d": 2.71,
+    "1d_b": 6.99,
+    "seit": 1.25
+   }
+  },
+  {
+   "key": "372c002b7be9a0:QBTS",
+   "ticker": "QBTS",
+   "titel": "Boeing, GM Sell HRL Laboratories to IBM",
+   "titel_original": "Boeing, GM Sell HRL Laboratories to IBM",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE03SE1Sa0N1TzRuaktjelhmNjFFOG9wdkF6ZjVCR0tHbUtUZTV3c2ZzdGFyN1BFWDlJdFpaOVh3QW8ydk1QRVJOejZaV1Z0bnJPbHFYazFqaW44WWUyXzUwMDFYVzJEM05nemN0YnNBQlc?oc=5",
+   "quelle": "https://safariindia.com/",
+   "zeit": "2026-12-30T08:06:50Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Boeing, GM Sell HRL Laboratories to IBM",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-01T06:32:47Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 14,
+    "mittel": 0.17,
+    "streuung": 3.08,
+    "treffer": null,
+    "mittel_3d": 0.3,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.5,
+    1.6
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,RGTI",
+    "start": 8.9878,
+    "markt_start": 18.399714671700757,
+    "15m": -0.81,
+    "15m_b": -1.28,
+    "1h": -0.81,
+    "1h_b": -1.28,
+    "1d": -4.76,
+    "1d_b": -4.17,
+    "seit": -5.98
+   }
+  },
+  {
+   "key": "372c002b7be9a0:RGTI",
+   "ticker": "RGTI",
+   "titel": "Boeing, GM Sell HRL Laboratories to IBM",
+   "titel_original": "Boeing, GM Sell HRL Laboratories to IBM",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE03SE1Sa0N1TzRuaktjelhmNjFFOG9wdkF6ZjVCR0tHbUtUZTV3c2ZzdGFyN1BFWDlJdFpaOVh3QW8ydk1QRVJOejZaV1Z0bnJPbHFYazFqaW44WWUyXzUwMDFYVzJEM05nemN0YnNBQlc?oc=5",
+   "quelle": "https://safariindia.com/",
+   "zeit": "2026-12-30T08:06:50Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Boeing, GM Sell HRL Laboratories to IBM",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-01T06:32:47Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": -1.13,
+    "streuung": 1.37,
+    "treffer": null,
+    "mittel_3d": -2.76,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.1,
+    0.2
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,QBTS",
+    "start": 10.55,
+    "markt_start": 16.98288850578723,
+    "15m": -0.57,
+    "15m_b": -0.91,
+    "1h": -0.57,
+    "1h_b": -0.91,
+    "1d": -3.79,
+    "1d_b": -2.7,
+    "seit": -6.16
    }
   },
   {
