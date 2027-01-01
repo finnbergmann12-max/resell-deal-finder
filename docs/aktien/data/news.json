@@ -1,6 +1,47 @@
 {
- "stand": "2027-01-01T18:19:14Z",
+ "stand": "2027-01-01T18:34:31Z",
  "meldungen": [
+  {
+   "key": "b6029e4927d9aa:AAPL",
+   "ticker": "AAPL",
+   "titel": "Apple Shares Close Lower Following Market Activity in New York",
+   "titel_original": "Apple Shares Close Lower Following Market Activity in New York",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE42dXB6TDJPY2c0RjVfdmU4QWJEN2N0UksxVjRwQmg4VDhLYzBsTThxbHZrV0ZRb0JTMHRlUE5OZ2ZyaUpBWmxWa3NZTDhzVXBmZVJLZDItV3YxZm1seFNoNklR?oc=5",
+   "quelle": "재경일보",
+   "zeit": "2027-01-01T18:18:00Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Apple Shares Close Lower Following Market Activity in New York",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-01T18:34:25Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": 1.01,
+    "streuung": 1.15,
+    "treffer": null,
+    "mittel_3d": 1.64,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.2,
+    1.0
+   ],
+   "reaktion": {
+    "vergleich": "XLK",
+    "start": 337.33,
+    "markt_start": 162.99,
+    "seit": 0.0
+   }
+  },
   {
    "key": "6651276241888f:NVDA",
    "ticker": "NVDA",
@@ -84,6 +125,49 @@
     "vergleich": "CRWV,SMH",
     "start": 85.94,
     "markt_start": 149.0930340425065,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "6ca4cc9197593d:NVDA",
+   "ticker": "NVDA",
+   "titel": "AMD Aktie: Luria sieht Nvidia beim Finanzieren vorn",
+   "titel_original": "AMD Aktie: Luria sieht Nvidia beim Finanzieren vorn",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdEREZ19GYUd1aG5rdGo2V2YtZmU3eEZEZjUxcmhNaEJxd0VPckFVWWxKOHB3ZTJQcnpwOVVXM2xwQVNKaHZfMmFadFBNWDh4UlhPcERSSkZOdEVUdXpzbjc3MnQzOXEyLTc2aVFQc1lPbWRGWmMwdk0xYVRkY0VlbGFQREVJZzJXaEdNUFNpdw?oc=5",
+   "quelle": "Börse Global",
+   "zeit": "2027-01-01T18:03:21Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "amd"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "AMD Aktie: Luria sieht Nvidia beim Finanzieren vorn",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-01T18:34:25Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": 0.48,
+    "streuung": 1.37,
+    "treffer": null,
+    "mittel_3d": 0.9,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    0.9
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 134.85,
+    "markt_start": 431.04,
     "seit": 0.0
    }
   },
@@ -195,6 +279,92 @@
    "sicherheit": 0.15,
    "methode": "regel",
    "gefunden": "2027-01-01T18:04:15Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": -2.08,
+    "streuung": 1.57,
+    "treffer": null,
+    "mittel_3d": -4.04,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.6,
+    -0.0
+   ],
+   "reaktion": {
+    "vergleich": "CRWV,SMH",
+    "start": 85.94,
+    "markt_start": 149.0930340425065,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "33b4badff46657:NVDA",
+   "ticker": "NVDA",
+   "titel": "Attackers Exploit Stolen Foxit Credentials to Infiltrate Customer Microsoft Entra ID Applications",
+   "titel_original": "Attackers Exploit Stolen Foxit Credentials to Infiltrate Customer Microsoft Entra ID Applications",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5MdFdjX194bVk5RzRKOGh3S0pITDNmVmpiV2JRSUtwMWN4b2lHNC15bnI0aG8yMnhtZWZveG9hbnRoTGlzYlpqdEtsX3NJOWdNYWJxU1FSQVlaN0XSAWBBVV95cUxOcFR5a084OVJzdXRTQzBtQk5SakZ0SThwb3lxX0UwcVptcVRxNW9DczF1ZE9lRUhTNHdEVVpCb3JNcXluelZULTJvdlAtYWFwT244Rm1yMlIyMl9CME5KM2g?oc=5",
+   "quelle": "GBHackers News",
+   "zeit": "2027-01-01T17:47:14Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Attackers Exploit Stolen Foxit Credentials to Infiltrate Customer Microsoft Entra ID Applications",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-01T18:34:25Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": 0.48,
+    "streuung": 1.37,
+    "treffer": null,
+    "mittel_3d": 0.9,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    0.9
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 134.85,
+    "markt_start": 431.04,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "33b4badff46657:NBIS",
+   "ticker": "NBIS",
+   "titel": "Attackers Exploit Stolen Foxit Credentials to Infiltrate Customer Microsoft Entra ID Applications",
+   "titel_original": "Attackers Exploit Stolen Foxit Credentials to Infiltrate Customer Microsoft Entra ID Applications",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5MdFdjX194bVk5RzRKOGh3S0pITDNmVmpiV2JRSUtwMWN4b2lHNC15bnI0aG8yMnhtZWZveG9hbnRoTGlzYlpqdEtsX3NJOWdNYWJxU1FSQVlaN0XSAWBBVV95cUxOcFR5a084OVJzdXRTQzBtQk5SakZ0SThwb3lxX0UwcVptcVRxNW9DczF1ZE9lRUhTNHdEVVpCb3JNcXluelZULTJvdlAtYWFwT244Rm1yMlIyMl9CME5KM2g?oc=5",
+   "quelle": "GBHackers News",
+   "zeit": "2027-01-01T17:47:14Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Attackers Exploit Stolen Foxit Credentials to Infiltrate Customer Microsoft Entra ID Applications",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-01T18:34:25Z",
    "verlaesslich": "unklar",
    "erfahrung": {
     "n": 13,
@@ -599,6 +769,135 @@
    }
   },
   {
+   "key": "05be4e1c59e9c8:IONQ",
+   "ticker": "IONQ",
+   "titel": "IBM L-Couplers: 99% Transfer, 94.75% Cross-Chip Gates",
+   "titel_original": "IBM L-Couplers: 99% Transfer, 94.75% Cross-Chip Gates",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBpdHEzNjF6TGZXaTJPdUdtU1dnSXA1d3ROWGxSczhENUJJQmhzaTlhS0JOc1VtZ0s2SHpsbDVSaVBXbU9rZkxjV1R1V2JlSWFpUUlTdEdMNUQ4UWNnRF9HNVhEQkZsbmRCQjAyZ09TLVlpVUl6UXBV?oc=5",
+   "quelle": "PostQuantum.com",
+   "zeit": "2027-01-01T17:08:09Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM L-Couplers: 99% Transfer, 94.75% Cross-Chip Gates",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-01T18:34:25Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": 1.31,
+    "streuung": 3.1,
+    "treffer": null,
+    "mittel_3d": 2.52,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.0,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "QBTS,RGTI",
+    "start": 32.49,
+    "markt_start": 9.146310731655687,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "05be4e1c59e9c8:QBTS",
+   "ticker": "QBTS",
+   "titel": "IBM L-Couplers: 99% Transfer, 94.75% Cross-Chip Gates",
+   "titel_original": "IBM L-Couplers: 99% Transfer, 94.75% Cross-Chip Gates",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBpdHEzNjF6TGZXaTJPdUdtU1dnSXA1d3ROWGxSczhENUJJQmhzaTlhS0JOc1VtZ0s2SHpsbDVSaVBXbU9rZkxjV1R1V2JlSWFpUUlTdEdMNUQ4UWNnRF9HNVhEQkZsbmRCQjAyZ09TLVlpVUl6UXBV?oc=5",
+   "quelle": "PostQuantum.com",
+   "zeit": "2027-01-01T17:08:09Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM L-Couplers: 99% Transfer, 94.75% Cross-Chip Gates",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-01T18:34:25Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 14,
+    "mittel": 0.18,
+    "streuung": 3.08,
+    "treffer": null,
+    "mittel_3d": 0.3,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.5,
+    1.6
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,RGTI",
+    "start": 8.45,
+    "markt_start": 17.93463130370959,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "05be4e1c59e9c8:RGTI",
+   "ticker": "RGTI",
+   "titel": "IBM L-Couplers: 99% Transfer, 94.75% Cross-Chip Gates",
+   "titel_original": "IBM L-Couplers: 99% Transfer, 94.75% Cross-Chip Gates",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBpdHEzNjF6TGZXaTJPdUdtU1dnSXA1d3ROWGxSczhENUJJQmhzaTlhS0JOc1VtZ0s2SHpsbDVSaVBXbU9rZkxjV1R1V2JlSWFpUUlTdEdMNUQ4UWNnRF9HNVhEQkZsbmRCQjAyZ09TLVlpVUl6UXBV?oc=5",
+   "quelle": "PostQuantum.com",
+   "zeit": "2027-01-01T17:08:09Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM L-Couplers: 99% Transfer, 94.75% Cross-Chip Gates",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-01T18:34:25Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": -1.12,
+    "streuung": 1.36,
+    "treffer": null,
+    "mittel_3d": -2.76,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.1,
+    0.2
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,QBTS",
+    "start": 9.9,
+    "markt_start": 16.569263713273443,
+    "seit": 0.0
+   }
+  },
+  {
    "key": "551c3f3414b1b0:NVDA",
    "ticker": "NVDA",
    "titel": "AI Compute Is “Really a Race of Two,” Nvidia and Broadcom, per Gil Luria. So Where Does That Leave AMD?",
@@ -835,6 +1134,92 @@
    "sicherheit": 0.15,
    "methode": "regel",
    "gefunden": "2027-01-01T17:04:03Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": -2.08,
+    "streuung": 1.57,
+    "treffer": null,
+    "mittel_3d": -4.04,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.6,
+    -0.0
+   ],
+   "reaktion": {
+    "vergleich": "CRWV,SMH",
+    "start": 85.94,
+    "markt_start": 149.0930340425065,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "c7b4064573df92:NVDA",
+   "ticker": "NVDA",
+   "titel": "Microsoft Edge Has Built-In Speed Boosters. Here's How to Use Them",
+   "titel_original": "Microsoft Edge Has Built-In Speed Boosters. Here's How to Use Them",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNN1dKdFhlZ1dubFdHS2NIY1N2dkdVSGwtXzBiTzNLY0s0QjB3RDlLSXhyM2haSkdNWktxUnhYdDA1cFl6OF85ajhyekpEVWItYVl1cXBxYVVNRVJNSF8teWNxVGt0NmZoS3JtS2xQWEVvMUtac05PZmpWdFR0V002VXppaHp2V1BienZCamZPRXhlUDdMcnp1V3ZWN2Jkdw?oc=5",
+   "quelle": "PCMag",
+   "zeit": "2027-01-01T17:00:33Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Microsoft Edge Has Built-In Speed Boosters. Here's How to Use Them",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-01T18:34:25Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": 0.48,
+    "streuung": 1.37,
+    "treffer": null,
+    "mittel_3d": 0.9,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    0.9
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 134.85,
+    "markt_start": 431.04,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "c7b4064573df92:NBIS",
+   "ticker": "NBIS",
+   "titel": "Microsoft Edge Has Built-In Speed Boosters. Here's How to Use Them",
+   "titel_original": "Microsoft Edge Has Built-In Speed Boosters. Here's How to Use Them",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNN1dKdFhlZ1dubFdHS2NIY1N2dkdVSGwtXzBiTzNLY0s0QjB3RDlLSXhyM2haSkdNWktxUnhYdDA1cFl6OF85ajhyekpEVWItYVl1cXBxYVVNRVJNSF8teWNxVGt0NmZoS3JtS2xQWEVvMUtac05PZmpWdFR0V002VXppaHp2V1BienZCamZPRXhlUDdMcnp1V3ZWN2Jkdw?oc=5",
+   "quelle": "PCMag",
+   "zeit": "2027-01-01T17:00:33Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Microsoft Edge Has Built-In Speed Boosters. Here's How to Use Them",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-01T18:34:25Z",
    "verlaesslich": "unklar",
    "erfahrung": {
     "n": 13,
@@ -4821,6 +5206,135 @@
     "vergleich": "CRWV,SMH",
     "start": 85.94,
     "markt_start": 149.0930340425065,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "6344c9746cd7d8:IONQ",
+   "ticker": "IONQ",
+   "titel": "IBM Mar 2027 235.000 call (IBM270319C00235000) Seasonal Returns Chart - Yahoo Finance",
+   "titel_original": "IBM Mar 2027 235.000 call (IBM270319C00235000) Seasonal Returns Chart - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9ITGhXUXNBVlh4NUl1dzJVN3lOd1lrSDlPX3ozNVVaSFF6c2RIWFUwUnpqTVRvVWZqaU9HWkxGQThoMTNscUpFRkxjdkRkSHRQUGhPdG9KakxlUWwwSWJrVnBQRFVqOFJkNWotTjFIcTZhcjlk?oc=5",
+   "quelle": "Yahoo! Finance Canada",
+   "zeit": "2027-01-01T13:15:56Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM Mar 2027 235.000 call (IBM270319C00235000) Seasonal Returns Chart - Yahoo Finance",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-01T18:34:25Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": 1.31,
+    "streuung": 3.1,
+    "treffer": null,
+    "mittel_3d": 2.52,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.0,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "QBTS,RGTI",
+    "start": 32.49,
+    "markt_start": 9.146310731655687,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "6344c9746cd7d8:QBTS",
+   "ticker": "QBTS",
+   "titel": "IBM Mar 2027 235.000 call (IBM270319C00235000) Seasonal Returns Chart - Yahoo Finance",
+   "titel_original": "IBM Mar 2027 235.000 call (IBM270319C00235000) Seasonal Returns Chart - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9ITGhXUXNBVlh4NUl1dzJVN3lOd1lrSDlPX3ozNVVaSFF6c2RIWFUwUnpqTVRvVWZqaU9HWkxGQThoMTNscUpFRkxjdkRkSHRQUGhPdG9KakxlUWwwSWJrVnBQRFVqOFJkNWotTjFIcTZhcjlk?oc=5",
+   "quelle": "Yahoo! Finance Canada",
+   "zeit": "2027-01-01T13:15:56Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM Mar 2027 235.000 call (IBM270319C00235000) Seasonal Returns Chart - Yahoo Finance",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-01T18:34:25Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 14,
+    "mittel": 0.18,
+    "streuung": 3.08,
+    "treffer": null,
+    "mittel_3d": 0.3,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.5,
+    1.6
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,RGTI",
+    "start": 8.45,
+    "markt_start": 17.93463130370959,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "6344c9746cd7d8:RGTI",
+   "ticker": "RGTI",
+   "titel": "IBM Mar 2027 235.000 call (IBM270319C00235000) Seasonal Returns Chart - Yahoo Finance",
+   "titel_original": "IBM Mar 2027 235.000 call (IBM270319C00235000) Seasonal Returns Chart - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9ITGhXUXNBVlh4NUl1dzJVN3lOd1lrSDlPX3ozNVVaSFF6c2RIWFUwUnpqTVRvVWZqaU9HWkxGQThoMTNscUpFRkxjdkRkSHRQUGhPdG9KakxlUWwwSWJrVnBQRFVqOFJkNWotTjFIcTZhcjlk?oc=5",
+   "quelle": "Yahoo! Finance Canada",
+   "zeit": "2027-01-01T13:15:56Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM Mar 2027 235.000 call (IBM270319C00235000) Seasonal Returns Chart - Yahoo Finance",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-01T18:34:25Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": -1.12,
+    "streuung": 1.36,
+    "treffer": null,
+    "mittel_3d": -2.76,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.1,
+    0.2
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,QBTS",
+    "start": 9.9,
+    "markt_start": 16.569263713273443,
     "seit": 0.0
    }
   },
@@ -16152,6 +16666,47 @@
     "vergleich": "SMH",
     "start": 134.85,
     "markt_start": 431.04,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "ae5f15d9df4397:NBIS",
+   "ticker": "NBIS",
+   "titel": "Nebius Secures $3.5B From Citi, Says Larger Asset-Backed Loans Are Still Ahead",
+   "titel_original": "Nebius Secures $3.5B From Citi, Says Larger Asset-Backed Loans Are Still Ahead",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZW8xVVZNbkt3MDlRWFlYdm5aQS1EMjQxamRtWFUzYW9lalNJQ09TOHpfcDZNWTBkLXFncG9VNTlpd2lJVUlXX0ptSVlzNlRkT0VsWHNFVV9jZG96aVlLTlRSU19JQkp2cTA1NE5MV1NJdE5sWGhhQjJxSDJGUlpKSURtQmFwaXpNUm43aWxRa0xvSUxReVd2RFRxeHhhSEpkQXFpdzhFTHF5c2pROUZuWUpReUMtZVBqNmduSjFzdVFIWFlmS1ZST1VZNA?oc=5",
+   "quelle": "Stocktwits",
+   "zeit": "2027-01-01T04:28:18Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Nebius Secures $3.5B From Citi, Says Larger Asset-Backed Loans Are Still Ahead",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-01T18:34:25Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": -2.08,
+    "streuung": 1.57,
+    "treffer": null,
+    "mittel_3d": -4.04,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.6,
+    -0.0
+   ],
+   "reaktion": {
+    "vergleich": "CRWV,SMH",
+    "start": 85.94,
+    "markt_start": 149.0930340425065,
     "seit": 0.0
    }
   },
@@ -76332,6 +76887,55 @@
     "seit": -2.47,
     "1d": -3.24,
     "1d_b": -0.07
+   }
+  },
+  {
+   "key": "3c6ea4372494b1:NVDA",
+   "ticker": "NVDA",
+   "titel": "SK Hynix to buy $6.9 billion of ASML DUV scanners through 2028 By Investing.com",
+   "titel_original": "SK Hynix to buy $6.9 billion of ASML DUV scanners through 2028 By Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQemhxQnkwY2VMVjR0MEpuaTc5TDhwVU9sYUo0OGt4Z195V1doRDlSUGtSSWkzblRyU1Rwd2ZjQ0R3WmhJU2pHUmZDOEx5bzhSVzBXSExmeVlUbUpVeno0bkVQQlNOM3g0MGJFVjAzamY0WkV4YmROaHdFaVBTTkF5STZNMUM1LXUzb2tMdU41TXVOLW5hd05haFMyQWtLd2wtcEtpcmxPUWxKMzlwLXcyVEhzVnFHd1k?oc=5",
+   "quelle": "Investing.com South Africa",
+   "zeit": "2026-12-30T18:59:57Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "sk-hynix"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "SK Hynix to buy $6.9 billion of ASML DUV scanners through 2028 By Investing.com",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-01T18:34:25Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": 0.48,
+    "streuung": 1.37,
+    "treffer": null,
+    "mittel_3d": 0.9,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    0.9
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 136.2299,
+    "markt_start": 436.895,
+    "15m": -0.53,
+    "15m_b": -0.11,
+    "1h": -0.24,
+    "1h_b": 0.13,
+    "1d": -1.54,
+    "1d_b": 0.41,
+    "seit": -1.01
    }
   },
   {
