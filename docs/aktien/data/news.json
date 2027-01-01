@@ -1,5 +1,5 @@
 {
- "stand": "2027-01-01T02:31:55Z",
+ "stand": "2027-01-01T02:46:41Z",
  "meldungen": [
   {
    "key": "f1897f0cadedba:NVDA",
@@ -237,6 +237,47 @@
    "sicherheit": 0.15,
    "methode": "regel",
    "gefunden": "2027-01-01T02:02:22Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": 0.48,
+    "streuung": 1.37,
+    "treffer": null,
+    "mittel_3d": 0.9,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    0.9
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 134.85,
+    "markt_start": 431.04,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "c991900437a651:NVDA",
+   "ticker": "NVDA",
+   "titel": "Michael Burry Thinks AI’s Biggest Boom Is Already Over — Nvidia Is at the Center of His Warning",
+   "titel_original": "Michael Burry Thinks AI’s Biggest Boom Is Already Over — Nvidia Is at the Center of His Warning",
+   "link": "https://finance.yahoo.com/technology/ai/articles/michael-burry-thinks-ai-biggest-013004675.html?.tsrc=rss",
+   "quelle": "Yahoo Finance",
+   "zeit": "2027-01-01T01:30:04Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Michael Burry Thinks AI’s Biggest Boom Is Already Over — Nvidia Is at the Center of His Warning",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-01T02:46:36Z",
    "verlaesslich": "unklar",
    "erfahrung": {
     "n": 13,
@@ -15493,6 +15534,147 @@
     "15m_b": -0.15,
     "1h": -2.09,
     "1h_b": -0.64
+   }
+  },
+  {
+   "key": "7a9dd6fc2943a8:IONQ",
+   "ticker": "IONQ",
+   "titel": "IBM Dec 2026 290.000 put (IBM261231P00290000) Interaktive Aktienkurve",
+   "titel_original": "IBM Dec 2026 290.000 put (IBM261231P00290000) Interaktive Aktienkurve",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9NcGFReUpVTWxWakx0OTRpaWxXVkMzUS11SlBFbUF0ZWg4bmhsWHgyaC04LXBrSEx3OU1zRmJuckRxeVdFb0NQSXlFTWFpWTFTbS10VXNkcjNhT093cWtMU1ZOTnhsQzNZanNkTA?oc=5",
+   "quelle": "Yahoo! Finanzen Deutschland",
+   "zeit": "2026-12-31T15:04:55Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM Dec 2026 290.000 put (IBM261231P00290000) Interaktive Aktienkurve",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-01T02:46:36Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": 1.33,
+    "streuung": 3.13,
+    "treffer": null,
+    "mittel_3d": 2.52,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.0,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "QBTS,RGTI",
+    "start": 33.08,
+    "markt_start": 9.248829925996045,
+    "15m": -1.48,
+    "15m_b": -0.47,
+    "1h": -1.54,
+    "1h_b": -0.11,
+    "seit": -1.78
+   }
+  },
+  {
+   "key": "7a9dd6fc2943a8:QBTS",
+   "ticker": "QBTS",
+   "titel": "IBM Dec 2026 290.000 put (IBM261231P00290000) Interaktive Aktienkurve",
+   "titel_original": "IBM Dec 2026 290.000 put (IBM261231P00290000) Interaktive Aktienkurve",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9NcGFReUpVTWxWakx0OTRpaWxXVkMzUS11SlBFbUF0ZWg4bmhsWHgyaC04LXBrSEx3OU1zRmJuckRxeVdFb0NQSXlFTWFpWTFTbS10VXNkcjNhT093cWtMU1ZOTnhsQzNZanNkTA?oc=5",
+   "quelle": "Yahoo! Finanzen Deutschland",
+   "zeit": "2026-12-31T15:04:55Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM Dec 2026 290.000 put (IBM261231P00290000) Interaktive Aktienkurve",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-01T02:46:36Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 14,
+    "mittel": 0.16,
+    "streuung": 3.09,
+    "treffer": null,
+    "mittel_3d": 0.3,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.5,
+    1.6
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,RGTI",
+    "start": 8.5285,
+    "markt_start": 18.215169502368074,
+    "15m": -1.27,
+    "15m_b": -0.15,
+    "1h": -1.57,
+    "1h_b": -0.15,
+    "seit": -0.92
+   }
+  },
+  {
+   "key": "7a9dd6fc2943a8:RGTI",
+   "ticker": "RGTI",
+   "titel": "IBM Dec 2026 290.000 put (IBM261231P00290000) Interaktive Aktienkurve",
+   "titel_original": "IBM Dec 2026 290.000 put (IBM261231P00290000) Interaktive Aktienkurve",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9NcGFReUpVTWxWakx0OTRpaWxXVkMzUS11SlBFbUF0ZWg4bmhsWHgyaC04LXBrSEx3OU1zRmJuckRxeVdFb0NQSXlFTWFpWTFTbS10VXNkcjNhT093cWtMU1ZOTnhsQzNZanNkTA?oc=5",
+   "quelle": "Yahoo! Finanzen Deutschland",
+   "zeit": "2026-12-31T15:04:55Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM Dec 2026 290.000 put (IBM261231P00290000) Interaktive Aktienkurve",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-01T02:46:36Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": -1.13,
+    "streuung": 1.37,
+    "treffer": null,
+    "mittel_3d": -2.76,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.1,
+    0.2
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,QBTS",
+    "start": 10.03,
+    "markt_start": 16.79651094721758,
+    "15m": -0.75,
+    "15m_b": 0.63,
+    "1h": -1.3,
+    "1h_b": 0.25,
+    "seit": -1.3
    }
   },
   {
