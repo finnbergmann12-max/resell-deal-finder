@@ -1,6 +1,47 @@
 {
- "stand": "2027-01-01T05:17:00Z",
+ "stand": "2027-01-01T05:32:21Z",
  "meldungen": [
+  {
+   "key": "a2ad835b90aa1d:NVDA",
+   "ticker": "NVDA",
+   "titel": "Nvidia Aktie: Anleger legen mit neuer Klage nach",
+   "titel_original": "Nvidia Aktie: Anleger legen mit neuer Klage nach",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQV1ptanBxcVJ3dzdQU2NnanNHU3RNM1k2Vnh1OUtWVDBOOXdQd1NQaTVLc3loX1RGYVRqc2lLeElkbzNtUENyWnlDc1VhWE9BVnR4WDRCcWlqbm9aSE9mYjBUUUxNVWdpV2p0R1NkZW5zTFdUenV4WENTdUl3Vko1bWRZSmdXMEEx?oc=5",
+   "quelle": "Finanztrends",
+   "zeit": "2027-01-01T05:30:13Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [],
+   "stimmung": -1,
+   "wichtigkeit": 3,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Recht",
+   "zusammenfassung": "Nvidia Aktie: Anleger legen mit neuer Klage nach",
+   "wirkung": "Rechtliche Risiken können Strafen oder Auflagen bedeuten.",
+   "sicherheit": 0.3,
+   "methode": "regel",
+   "gefunden": "2027-01-01T05:32:17Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 10,
+    "mittel": 1.36,
+    "streuung": 1.55,
+    "treffer": 0.2,
+    "mittel_3d": 3.35,
+    "ebene": "aktie",
+    "kategorie": "Recht"
+   },
+   "erwartung": [
+    -0.3,
+    1.2
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 134.85,
+    "markt_start": 431.04,
+    "seit": 0.0
+   }
+  },
   {
    "key": "56b7e2e46b25bc:NVDA",
    "ticker": "NVDA",
@@ -1279,6 +1320,135 @@
     "vergleich": "XLK",
     "start": 337.33,
     "markt_start": 162.99,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "b84be327112457:IONQ",
+   "ticker": "IONQ",
+   "titel": "IBM Jul 2027 420.000 call (IBM270716C00420000) Seasonal Returns Chart - Yahoo Finance",
+   "titel_original": "IBM Jul 2027 420.000 call (IBM270716C00420000) Seasonal Returns Chart - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1VUW9EYmVQSWVqOFp2RE54VDY3dnJYTFU0N3AzMU1qUUxBSHM1bmh4eXVPc0dnU3pUVTQ1WUNCR2RkRDI5TnZIc2lWblVfVXl0M1hPaXd2RmNFeWFrZDc5bVdPUzdmWUhNM241Yk91cjA1eXAx?oc=5",
+   "quelle": "Yahoo! Finance Canada",
+   "zeit": "2027-01-01T01:04:09Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM Jul 2027 420.000 call (IBM270716C00420000) Seasonal Returns Chart - Yahoo Finance",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-01T05:32:17Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": 1.33,
+    "streuung": 3.13,
+    "treffer": null,
+    "mittel_3d": 2.52,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.0,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "QBTS,RGTI",
+    "start": 32.49,
+    "markt_start": 9.146310731655687,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "b84be327112457:QBTS",
+   "ticker": "QBTS",
+   "titel": "IBM Jul 2027 420.000 call (IBM270716C00420000) Seasonal Returns Chart - Yahoo Finance",
+   "titel_original": "IBM Jul 2027 420.000 call (IBM270716C00420000) Seasonal Returns Chart - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1VUW9EYmVQSWVqOFp2RE54VDY3dnJYTFU0N3AzMU1qUUxBSHM1bmh4eXVPc0dnU3pUVTQ1WUNCR2RkRDI5TnZIc2lWblVfVXl0M1hPaXd2RmNFeWFrZDc5bVdPUzdmWUhNM241Yk91cjA1eXAx?oc=5",
+   "quelle": "Yahoo! Finance Canada",
+   "zeit": "2027-01-01T01:04:09Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM Jul 2027 420.000 call (IBM270716C00420000) Seasonal Returns Chart - Yahoo Finance",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-01T05:32:17Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 14,
+    "mittel": 0.16,
+    "streuung": 3.09,
+    "treffer": null,
+    "mittel_3d": 0.3,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.5,
+    1.6
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,RGTI",
+    "start": 8.45,
+    "markt_start": 17.93463130370959,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "b84be327112457:RGTI",
+   "ticker": "RGTI",
+   "titel": "IBM Jul 2027 420.000 call (IBM270716C00420000) Seasonal Returns Chart - Yahoo Finance",
+   "titel_original": "IBM Jul 2027 420.000 call (IBM270716C00420000) Seasonal Returns Chart - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1VUW9EYmVQSWVqOFp2RE54VDY3dnJYTFU0N3AzMU1qUUxBSHM1bmh4eXVPc0dnU3pUVTQ1WUNCR2RkRDI5TnZIc2lWblVfVXl0M1hPaXd2RmNFeWFrZDc5bVdPUzdmWUhNM241Yk91cjA1eXAx?oc=5",
+   "quelle": "Yahoo! Finance Canada",
+   "zeit": "2027-01-01T01:04:09Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM Jul 2027 420.000 call (IBM270716C00420000) Seasonal Returns Chart - Yahoo Finance",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-01T05:32:17Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": -1.13,
+    "streuung": 1.37,
+    "treffer": null,
+    "mittel_3d": -2.76,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.1,
+    0.2
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,QBTS",
+    "start": 9.9,
+    "markt_start": 16.569263713273443,
     "seit": 0.0
    }
   },
@@ -4811,6 +4981,49 @@
    "erwartung": [
     -1.6,
     -0.0
+   ],
+   "reaktion": {
+    "vergleich": "CRWV,SMH",
+    "start": 85.94,
+    "markt_start": 149.0930340425065,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "8a5d2cc79d5df2:NBIS",
+   "ticker": "NBIS",
+   "titel": "CRWV Stock Tumbles Premarket: HSBC Sees 36% Downside For CoreWeave As AI Boom Faces Debt Test",
+   "titel_original": "CRWV Stock Tumbles Premarket: HSBC Sees 36% Downside For CoreWeave As AI Boom Faces Debt Test",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQRWJiUE5GMXctQTY1Z2g0TnFfTGl6Q2NDTnp2TUR6NzdZUVVjY3RFXzJPSXUwUndySXlPc1dSbHhrSkVsUHNHYVBKek0yeDdjRnFLN1pkNjNqTGZPaHNFcURuWmIzblRveFlZVExmaHRuNWd1OXN6Y1NfX1BiYWlyVzlTX0xFRy1QdXFPbWVIaGdoQ1RJd2tIdzJqWlBZVExLZ01qZG1ZVlFiQU1wU2pPWlp0NWw0VmJHWWZFcU5TejRHcE13Sjh0a01oSjBvRS1MNDBMUFMwcVRzdEdHT0NOQlhLSDBTN21vSy1SUQ?oc=5",
+   "quelle": "Stocktwits",
+   "zeit": "2026-12-31T21:29:59Z",
+   "via": "coreweave",
+   "via_name": "CoreWeave",
+   "knoten": [
+    "coreweave"
+   ],
+   "stimmung": -1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Kurs",
+   "zusammenfassung": "CRWV Stock Tumbles Premarket: HSBC Sees 36% Downside For CoreWeave As AI Boom Faces Debt Test",
+   "wirkung": "Bericht über eine Kursbewegung, eher Folge als Ursache.",
+   "sicherheit": 0.3,
+   "methode": "regel",
+   "gefunden": "2027-01-01T05:32:17Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 18,
+    "mittel": 0.57,
+    "streuung": 2.57,
+    "treffer": 0.39,
+    "mittel_3d": 1.67,
+    "ebene": "alle",
+    "kategorie": "Kurs"
+   },
+   "erwartung": [
+    -1.0,
+    1.6
    ],
    "reaktion": {
     "vergleich": "CRWV,SMH",
@@ -39801,6 +40014,100 @@
     "15m_b": 0.19,
     "1h": -0.57,
     "1h_b": 0.19
+   }
+  },
+  {
+   "key": "2d7660e4681397:AAPL",
+   "ticker": "AAPL",
+   "titel": "TSMC Tokenized Stock (Robinhood) price today, TSM to USD live price, marketcap and chart",
+   "titel_original": "TSMC Tokenized Stock (Robinhood) price today, TSM to USD live price, marketcap and chart",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0xNFFKWHFNVmR1Y0JxOVQ0Mi1jaERCOG9lQ19SSjlxYnlhdTA2TjZERzFLczRfNGhwaTZMVV9CQzRoY2hzQTVXSXdFdkFVTzEySkhWdVZ4bjl2YlFyMWF1VmI5NjVvWUF1eTd4S0dPc0JKeUlFU3Yw?oc=5",
+   "quelle": "CoinMarketCap",
+   "zeit": "2026-12-31T04:12:15Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "tsmc"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "TSMC Tokenized Stock (Robinhood) price today, TSM to USD live price, marketcap and chart",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-01T05:32:17Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": 1.01,
+    "streuung": 1.15,
+    "treffer": null,
+    "mittel_3d": 1.64,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.2,
+    1.0
+   ],
+   "reaktion": {
+    "vergleich": "XLK",
+    "start": 339.81,
+    "markt_start": 165.2,
+    "15m": -0.73,
+    "15m_b": -0.03,
+    "1h": -0.73,
+    "1h_b": -0.03,
+    "seit": -0.73
+   }
+  },
+  {
+   "key": "2d7660e4681397:NVDA",
+   "ticker": "NVDA",
+   "titel": "TSMC Tokenized Stock (Robinhood) price today, TSM to USD live price, marketcap and chart",
+   "titel_original": "TSMC Tokenized Stock (Robinhood) price today, TSM to USD live price, marketcap and chart",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0xNFFKWHFNVmR1Y0JxOVQ0Mi1jaERCOG9lQ19SSjlxYnlhdTA2TjZERzFLczRfNGhwaTZMVV9CQzRoY2hzQTVXSXdFdkFVTzEySkhWdVZ4bjl2YlFyMWF1VmI5NjVvWUF1eTd4S0dPc0JKeUlFU3Yw?oc=5",
+   "quelle": "CoinMarketCap",
+   "zeit": "2026-12-31T04:12:15Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "tsmc"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "TSMC Tokenized Stock (Robinhood) price today, TSM to USD live price, marketcap and chart",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-01T05:32:17Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": 0.48,
+    "streuung": 1.37,
+    "treffer": null,
+    "mittel_3d": 0.9,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    0.9
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 136.575,
+    "markt_start": 437.4,
+    "15m": -0.57,
+    "15m_b": 0.41,
+    "1h": -0.57,
+    "1h_b": 0.41,
+    "seit": -1.26
    }
   },
   {
