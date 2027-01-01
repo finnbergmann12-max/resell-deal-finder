@@ -1,5 +1,5 @@
 {
- "stand": "2027-01-01T06:47:16Z",
+ "stand": "2027-01-01T07:02:41Z",
  "meldungen": [
   {
    "key": "1d6efa4f29a3eb:NVDA",
@@ -366,6 +366,179 @@
    "sicherheit": 0.15,
    "methode": "regel",
    "gefunden": "2027-01-01T06:17:39Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": 0.48,
+    "streuung": 1.37,
+    "treffer": null,
+    "mittel_3d": 0.9,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    0.9
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 134.85,
+    "markt_start": 431.04,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "5894f5189128b5:IONQ",
+   "ticker": "IONQ",
+   "titel": "MINIONs Compiler Lowers Error Rates On IBM Quantum Chips",
+   "titel_original": "MINIONs Compiler Lowers Error Rates On IBM Quantum Chips",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBvdUpsYkwtWXI0UEJIdXhWYVdUUkVCa0NuZzlRRzQxT19sZ21qRG5IQ1d0NUtYaGhsbTE1SEkxdzJKRmNuc2F3ZFdCY3FXdkFIU2FfaVdtR1VyNGhmaWJFcmE5X1VfSmJuUjF2NXQzOVJLR19k?oc=5",
+   "quelle": "Quantum Zeitgeist",
+   "zeit": "2027-01-01T05:58:39Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm",
+    "quanten-thema"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "MINIONs Compiler Lowers Error Rates On IBM Quantum Chips",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-01T07:02:35Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": 1.33,
+    "streuung": 3.12,
+    "treffer": null,
+    "mittel_3d": 2.52,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.0,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "QBTS,RGTI",
+    "start": 32.49,
+    "markt_start": 9.146310731655687,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "5894f5189128b5:QBTS",
+   "ticker": "QBTS",
+   "titel": "MINIONs Compiler Lowers Error Rates On IBM Quantum Chips",
+   "titel_original": "MINIONs Compiler Lowers Error Rates On IBM Quantum Chips",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBvdUpsYkwtWXI0UEJIdXhWYVdUUkVCa0NuZzlRRzQxT19sZ21qRG5IQ1d0NUtYaGhsbTE1SEkxdzJKRmNuc2F3ZFdCY3FXdkFIU2FfaVdtR1VyNGhmaWJFcmE5X1VfSmJuUjF2NXQzOVJLR19k?oc=5",
+   "quelle": "Quantum Zeitgeist",
+   "zeit": "2027-01-01T05:58:39Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm",
+    "quanten-thema"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "MINIONs Compiler Lowers Error Rates On IBM Quantum Chips",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-01T07:02:35Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 14,
+    "mittel": 0.17,
+    "streuung": 3.09,
+    "treffer": null,
+    "mittel_3d": 0.3,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.5,
+    1.6
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,RGTI",
+    "start": 8.45,
+    "markt_start": 17.93463130370959,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "5894f5189128b5:RGTI",
+   "ticker": "RGTI",
+   "titel": "MINIONs Compiler Lowers Error Rates On IBM Quantum Chips",
+   "titel_original": "MINIONs Compiler Lowers Error Rates On IBM Quantum Chips",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBvdUpsYkwtWXI0UEJIdXhWYVdUUkVCa0NuZzlRRzQxT19sZ21qRG5IQ1d0NUtYaGhsbTE1SEkxdzJKRmNuc2F3ZFdCY3FXdkFIU2FfaVdtR1VyNGhmaWJFcmE5X1VfSmJuUjF2NXQzOVJLR19k?oc=5",
+   "quelle": "Quantum Zeitgeist",
+   "zeit": "2027-01-01T05:58:39Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm",
+    "quanten-thema"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "MINIONs Compiler Lowers Error Rates On IBM Quantum Chips",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-01T07:02:35Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": -1.13,
+    "streuung": 1.37,
+    "treffer": null,
+    "mittel_3d": -2.76,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.1,
+    0.2
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,QBTS",
+    "start": 9.9,
+    "markt_start": 16.569263713273443,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "e9c15115802944:NVDA",
+   "ticker": "NVDA",
+   "titel": "Nvidia-Aktie fällt innerhalb eines Jahres um 28 % – die Wall Street setzt auf Erholung",
+   "titel_original": "Nvidia-Aktie fällt innerhalb eines Jahres um 28 % – die Wall Street setzt auf Erholung",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9sMkR6Q0pIOURIc3RZcHRJbkh1QkU0QzUzSVFGbTFveE9Ea0pQbkhqUXNfc2phQ2FQWTNMY0U2elM3aUV5N0dpaGRlVDMwSHRGYlB4SGNRNVVJaDhiVU1uUg?oc=5",
+   "quelle": "재경일보",
+   "zeit": "2027-01-01T05:50:13Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Nvidia-Aktie fällt innerhalb eines Jahres um 28 % – die Wall Street setzt auf Erholung",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-01T07:02:35Z",
    "verlaesslich": "unklar",
    "erfahrung": {
     "n": 13,
@@ -2986,6 +3159,49 @@
    "erwartung": [
     -1.0,
     1.6
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 134.85,
+    "markt_start": 431.04,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "cb27d3058323a4:NVDA",
+   "ticker": "NVDA",
+   "titel": "SK Hynix Options Spot-On: On December 31st, 75,070 Contracts Were Traded, With 1.1 Million Open Interest",
+   "titel_original": "SK Hynix Options Spot-On: On December 31st, 75,070 Contracts Were Traded, With 1.1 Million Open Interest",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQajFvU1FsMHNQUnpoNWxoZER4Z1VfRkJnNVBMazlxZmZQaDhreVJad0YyN0ZIc3FxXzUyRE1Eb2MxeHBfTVNPZWNlM05XeG0zWHZkZlRhczBnaUlSVVNLaGFkb2J5azVla1o0NUFhNEdERjNVVm5vUWNiU19GM3FJTUM0TGxVS0JxV2VpWVdFSHNLWWNZT0tYUFRxMS1CUlNpUXcw?oc=5",
+   "quelle": "Moomoo",
+   "zeit": "2026-12-31T23:51:36Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "sk-hynix"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "SK Hynix Options Spot-On: On December 31st, 75,070 Contracts Were Traded, With 1.1 Million Open Interest",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-01T07:02:35Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": 0.48,
+    "streuung": 1.37,
+    "treffer": null,
+    "mittel_3d": 0.9,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    0.9
    ],
    "reaktion": {
     "vergleich": "SMH",
@@ -65312,6 +65528,104 @@
     "1h_b": -0.16,
     "1d": -1.62,
     "1d_b": 0.08
+   }
+  },
+  {
+   "key": "5f0548935a3d9e:AAPL",
+   "ticker": "AAPL",
+   "titel": "TSMC bags up $9 of every $10 of 2026 foundry market growth",
+   "titel_original": "TSMC bags up $9 of every $10 of 2026 foundry market growth",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRi1GMExXNkFxZm9rUUI4OFFIb1VWcS1NdlhZd1ZKZ1lGckl5OUZsaUhGV2Y1NE5qWk1ZRktWUXFJVzJOZWRFcjQzUkF1WTZpZEN1TkVheFF6Q2xNNVNRTjJHZ05vUUdBMGlUcHJ0NDgybzB1R1NsSXVUSVFVT1lrMnEwcFpFZlpkMWJ0N3J4Um5YWW1IdjdlTFp1VTF2QTQyMlgzX05yS05FY2xmZUVMcXhKYw?oc=5",
+   "quelle": "Electronics Weekly",
+   "zeit": "2026-12-30T15:53:41Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "tsmc"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "TSMC bags up $9 of every $10 of 2026 foundry market growth",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-01T07:02:35Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": 1.01,
+    "streuung": 1.15,
+    "treffer": null,
+    "mittel_3d": 1.64,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.2,
+    1.0
+   ],
+   "reaktion": {
+    "vergleich": "XLK",
+    "start": 339.96,
+    "markt_start": 166.37,
+    "15m": -0.01,
+    "15m_b": 0.22,
+    "1h": 0.02,
+    "1h_b": 0.3,
+    "1d": -0.99,
+    "1d_b": 1.13,
+    "seit": -0.77
+   }
+  },
+  {
+   "key": "5f0548935a3d9e:NVDA",
+   "ticker": "NVDA",
+   "titel": "TSMC bags up $9 of every $10 of 2026 foundry market growth",
+   "titel_original": "TSMC bags up $9 of every $10 of 2026 foundry market growth",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRi1GMExXNkFxZm9rUUI4OFFIb1VWcS1NdlhZd1ZKZ1lGckl5OUZsaUhGV2Y1NE5qWk1ZRktWUXFJVzJOZWRFcjQzUkF1WTZpZEN1TkVheFF6Q2xNNVNRTjJHZ05vUUdBMGlUcHJ0NDgybzB1R1NsSXVUSVFVT1lrMnEwcFpFZlpkMWJ0N3J4Um5YWW1IdjdlTFp1VTF2QTQyMlgzX05yS05FY2xmZUVMcXhKYw?oc=5",
+   "quelle": "Electronics Weekly",
+   "zeit": "2026-12-30T15:53:41Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "tsmc"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "TSMC bags up $9 of every $10 of 2026 foundry market growth",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-01T07:02:35Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": 0.48,
+    "streuung": 1.37,
+    "treffer": null,
+    "mittel_3d": 0.9,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    0.9
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 137.47,
+    "markt_start": 439.885,
+    "15m": -0.27,
+    "15m_b": -0.04,
+    "1h": -0.48,
+    "1h_b": -0.25,
+    "1d": -1.8,
+    "1d_b": 0.15,
+    "seit": -1.91
    }
   },
   {
