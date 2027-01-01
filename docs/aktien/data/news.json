@@ -1,5 +1,5 @@
 {
- "stand": "2027-01-01T05:47:25Z",
+ "stand": "2027-01-01T06:03:16Z",
  "meldungen": [
   {
    "key": "4630ad97023e77:AAPL",
@@ -578,6 +578,94 @@
    "sicherheit": 0.15,
    "methode": "regel",
    "gefunden": "2027-01-01T04:32:17Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": 0.48,
+    "streuung": 1.37,
+    "treffer": null,
+    "mittel_3d": 0.9,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    0.9
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 134.85,
+    "markt_start": 431.04,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "bf5c10019f01ee:AAPL",
+   "ticker": "AAPL",
+   "titel": "TSMC's U.S. investment shows Taiwan is distinct from China: Lai",
+   "titel_original": "TSMC's U.S. investment shows Taiwan is distinct from China: Lai",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1uZ1NIbkpvYWtmVmN2b3dmRWh5VTRPVDEwQTJPX0xGeU1iMFJOOGlkMUVUQk1XS3pWNkN3SFZLdWJZc3JmdlBmMks4Vlhsa0IwNlNRM0w1UQ?oc=5",
+   "quelle": "Focus Taiwan",
+   "zeit": "2027-01-01T04:19:00Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "china",
+    "tsmc"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "TSMC's U.S. investment shows Taiwan is distinct from China: Lai",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-01T06:03:10Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": 1.01,
+    "streuung": 1.15,
+    "treffer": null,
+    "mittel_3d": 1.64,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.2,
+    1.0
+   ],
+   "reaktion": {
+    "vergleich": "XLK",
+    "start": 337.33,
+    "markt_start": 162.99,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "bf5c10019f01ee:NVDA",
+   "ticker": "NVDA",
+   "titel": "TSMC's U.S. investment shows Taiwan is distinct from China: Lai",
+   "titel_original": "TSMC's U.S. investment shows Taiwan is distinct from China: Lai",
+   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1uZ1NIbkpvYWtmVmN2b3dmRWh5VTRPVDEwQTJPX0xGeU1iMFJOOGlkMUVUQk1XS3pWNkN3SFZLdWJZc3JmdlBmMks4Vlhsa0IwNlNRM0w1UQ?oc=5",
+   "quelle": "Focus Taiwan",
+   "zeit": "2027-01-01T04:19:00Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "china",
+    "tsmc"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "TSMC's U.S. investment shows Taiwan is distinct from China: Lai",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-01T06:03:10Z",
    "verlaesslich": "unklar",
    "erfahrung": {
     "n": 13,
@@ -32138,6 +32226,147 @@
    }
   },
   {
+   "key": "3b8080561a7ed5:IONQ",
+   "ticker": "IONQ",
+   "titel": "Microsoft, IBM Exits: What Departing Employees Are Getting As Severance",
+   "titel_original": "Microsoft, IBM Exits: What Departing Employees Are Getting As Severance",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUExLTzlQUnR5ckhnN0wxOXI3V3Vpak9Nc28zMnE3bkFmNTdzbTZZOTdLZnpmbmU1LVd4M3BkUFVQeFF3dUpSc1RuQWtWNmU0cHBTdk92MUhUdWhqWXFuTGd3ZWdyNkk5ZlZFaFcwX1hEQjNKa19YbE9zdTRPMlpEYTg0Y2R2bTU3V2NraEZIYjRISDdud2Nxd0dibzFUazdpdjlBZS1Gd2hLd9IBrwFBVV95cUxPQkd6VkNhUXRodXlyLVM2NEU5bFJwLWg4X2RMMmlyNnF2c2tnTUQxUjZIRk5rNThUM0hCcFIyXzZmNVFpQ1hTWU9Kb0lHTTVabkZFRUh1M0h3U3FXODlxdkpzeV9WVmZDRUU3M3g4MVBGOFpCbzFtYVhwTXJXanp0OGhxbUZURUpLQXVwQWNDRlNWWW1hV24wSUc3SUJfOWtDYlhFR01MMUcyQ2ZlSE5R?oc=5",
+   "quelle": "Free Press Journal",
+   "zeit": "2026-12-31T08:46:54Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Microsoft, IBM Exits: What Departing Employees Are Getting As Severance",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-01T06:03:10Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": 1.33,
+    "streuung": 3.13,
+    "treffer": null,
+    "mittel_3d": 2.52,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.0,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "QBTS,RGTI",
+    "start": 33.92,
+    "markt_start": 9.591438891011089,
+    "15m": -2.83,
+    "15m_b": -0.01,
+    "1h": -2.83,
+    "1h_b": -0.01,
+    "seit": -4.22
+   }
+  },
+  {
+   "key": "3b8080561a7ed5:QBTS",
+   "ticker": "QBTS",
+   "titel": "Microsoft, IBM Exits: What Departing Employees Are Getting As Severance",
+   "titel_original": "Microsoft, IBM Exits: What Departing Employees Are Getting As Severance",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUExLTzlQUnR5ckhnN0wxOXI3V3Vpak9Nc28zMnE3bkFmNTdzbTZZOTdLZnpmbmU1LVd4M3BkUFVQeFF3dUpSc1RuQWtWNmU0cHBTdk92MUhUdWhqWXFuTGd3ZWdyNkk5ZlZFaFcwX1hEQjNKa19YbE9zdTRPMlpEYTg0Y2R2bTU3V2NraEZIYjRISDdud2Nxd0dibzFUazdpdjlBZS1Gd2hLd9IBrwFBVV95cUxPQkd6VkNhUXRodXlyLVM2NEU5bFJwLWg4X2RMMmlyNnF2c2tnTUQxUjZIRk5rNThUM0hCcFIyXzZmNVFpQ1hTWU9Kb0lHTTVabkZFRUh1M0h3U3FXODlxdkpzeV9WVmZDRUU3M3g4MVBGOFpCbzFtYVhwTXJXanp0OGhxbUZURUpLQXVwQWNDRlNWWW1hV24wSUc3SUJfOWtDYlhFR01MMUcyQ2ZlSE5R?oc=5",
+   "quelle": "Free Press Journal",
+   "zeit": "2026-12-31T08:46:54Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Microsoft, IBM Exits: What Departing Employees Are Getting As Severance",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-01T06:03:10Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 14,
+    "mittel": 0.16,
+    "streuung": 3.09,
+    "treffer": null,
+    "mittel_3d": 0.3,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.5,
+    1.6
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,RGTI",
+    "start": 8.795,
+    "markt_start": 18.83622042767604,
+    "15m": -2.67,
+    "15m_b": 0.23,
+    "1h": -2.67,
+    "1h_b": 0.23,
+    "seit": -3.92
+   }
+  },
+  {
+   "key": "3b8080561a7ed5:RGTI",
+   "ticker": "RGTI",
+   "titel": "Microsoft, IBM Exits: What Departing Employees Are Getting As Severance",
+   "titel_original": "Microsoft, IBM Exits: What Departing Employees Are Getting As Severance",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUExLTzlQUnR5ckhnN0wxOXI3V3Vpak9Nc28zMnE3bkFmNTdzbTZZOTdLZnpmbmU1LVd4M3BkUFVQeFF3dUpSc1RuQWtWNmU0cHBTdk92MUhUdWhqWXFuTGd3ZWdyNkk5ZlZFaFcwX1hEQjNKa19YbE9zdTRPMlpEYTg0Y2R2bTU3V2NraEZIYjRISDdud2Nxd0dibzFUazdpdjlBZS1Gd2hLd9IBrwFBVV95cUxPQkd6VkNhUXRodXlyLVM2NEU5bFJwLWg4X2RMMmlyNnF2c2tnTUQxUjZIRk5rNThUM0hCcFIyXzZmNVFpQ1hTWU9Kb0lHTTVabkZFRUh1M0h3U3FXODlxdkpzeV9WVmZDRUU3M3g4MVBGOFpCbzFtYVhwTXJXanp0OGhxbUZURUpLQXVwQWNDRlNWWW1hV24wSUc3SUJfOWtDYlhFR01MMUcyQ2ZlSE5R?oc=5",
+   "quelle": "Free Press Journal",
+   "zeit": "2026-12-31T08:46:54Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Microsoft, IBM Exits: What Departing Employees Are Getting As Severance",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-01T06:03:10Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": -1.13,
+    "streuung": 1.37,
+    "treffer": null,
+    "mittel_3d": -2.76,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.1,
+    0.2
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,QBTS",
+    "start": 10.46,
+    "markt_start": 17.272127836488476,
+    "15m": -2.96,
+    "15m_b": -0.21,
+    "1h": -2.96,
+    "1h_b": -0.21,
+    "seit": -5.35
+   }
+  },
+  {
    "key": "4c9b5e32608b83:NVDA",
    "ticker": "NVDA",
    "titel": "Microsoft Teams Phishing: Silent Video Call and Telegram Audio Fix Lure CEO Into Installing Mac Malware",
@@ -55012,6 +55241,153 @@
    }
   },
   {
+   "key": "206d7f732a1320:IONQ",
+   "ticker": "IONQ",
+   "titel": "Microsoft, IBM Employees Face December 31 Deadline: Buyout Offers, Relocation And Severance Explained",
+   "titel_original": "Microsoft, IBM Employees Face December 31 Deadline: Buyout Offers, Relocation And Severance Explained",
+   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPMzZMZVZrdzM3ZEsxQU1WZ2M4Q2tOSkppX3JsUTdKRTNQbG9VNXI0TzdRc2I5aEZlWFhHeGNXZUh5Z2lQZEZQMjZPdk9MSHRwLVdlamJxVno5MGtMenBHQXVkT2gzRDlCZ2xqbEVDcFZKbWdJVjdxcThGaHpWZGVJMnNlOWMzZ0g4aXEtbWFrRmFhWWpmbllieUtUMlBkdEY1OVZVck1XTUlJRzYzRVlJYjh0ZlZrQUpIenJxbWRheFd2cmpTOFFOLXVUTTBqTVpKdTJUZm9kclRuMnNPb3R5SE5kNEhGN0xTWHI2Y002Q2IyYUlkUXBNSDV5cmxaSlg2X1HSAYcCQVVfeXFMT1RTdlRucFNQd0VLdHhMaWJ2WTVXVUVlTGdndzBOY2llSUxfNXREMUlUSlRpbVRsSEo5MU9JZjM3LUpFMDYyNmZBTUtlQWpOaDU2bXFpQXJoa2RKZlk5aElzdlhEeEQ0amtoc1ZFUDUyTXlPWUwwOWVRMjBEaTlJYzZnd2NzZ1JrWERRUzFJdm9PUG9tZnp2SDVRdnJNd2dZTjhqQjVmUEVJQUFJZGFxR2x1TU9Ua3pKSU90VjNUWU5oMXo3cnVoUjl3N2YyUEtpbUVaYWh2RUZpVm5xOWotLUYwd0JYU0YzTkZ3NUNEazNnRlhGR3VTSDdMcG80d01Iemd2SEtWM1k?oc=5",
+   "quelle": "Times Now",
+   "zeit": "2026-12-30T19:22:01Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Microsoft, IBM Employees Face December 31 Deadline: Buyout Offers, Relocation And Severance Explained",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-01T06:03:10Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": 1.33,
+    "streuung": 3.13,
+    "treffer": null,
+    "mittel_3d": 2.52,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.0,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "QBTS,RGTI",
+    "start": 33.9,
+    "markt_start": 9.484185521171547,
+    "15m": 1.02,
+    "15m_b": -0.07,
+    "1h": 1.15,
+    "1h_b": -1.15,
+    "1d": -3.88,
+    "1d_b": 0.66,
+    "seit": -4.16
+   }
+  },
+  {
+   "key": "206d7f732a1320:QBTS",
+   "ticker": "QBTS",
+   "titel": "Microsoft, IBM Employees Face December 31 Deadline: Buyout Offers, Relocation And Severance Explained",
+   "titel_original": "Microsoft, IBM Employees Face December 31 Deadline: Buyout Offers, Relocation And Severance Explained",
+   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPMzZMZVZrdzM3ZEsxQU1WZ2M4Q2tOSkppX3JsUTdKRTNQbG9VNXI0TzdRc2I5aEZlWFhHeGNXZUh5Z2lQZEZQMjZPdk9MSHRwLVdlamJxVno5MGtMenBHQXVkT2gzRDlCZ2xqbEVDcFZKbWdJVjdxcThGaHpWZGVJMnNlOWMzZ0g4aXEtbWFrRmFhWWpmbllieUtUMlBkdEY1OVZVck1XTUlJRzYzRVlJYjh0ZlZrQUpIenJxbWRheFd2cmpTOFFOLXVUTTBqTVpKdTJUZm9kclRuMnNPb3R5SE5kNEhGN0xTWHI2Y002Q2IyYUlkUXBNSDV5cmxaSlg2X1HSAYcCQVVfeXFMT1RTdlRucFNQd0VLdHhMaWJ2WTVXVUVlTGdndzBOY2llSUxfNXREMUlUSlRpbVRsSEo5MU9JZjM3LUpFMDYyNmZBTUtlQWpOaDU2bXFpQXJoa2RKZlk5aElzdlhEeEQ0amtoc1ZFUDUyTXlPWUwwOWVRMjBEaTlJYzZnd2NzZ1JrWERRUzFJdm9PUG9tZnp2SDVRdnJNd2dZTjhqQjVmUEVJQUFJZGFxR2x1TU9Ua3pKSU90VjNUWU5oMXo3cnVoUjl3N2YyUEtpbUVaYWh2RUZpVm5xOWotLUYwd0JYU0YzTkZ3NUNEazNnRlhGR3VTSDdMcG80d01Iemd2SEtWM1k?oc=5",
+   "quelle": "Times Now",
+   "zeit": "2026-12-30T19:22:01Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Microsoft, IBM Employees Face December 31 Deadline: Buyout Offers, Relocation And Severance Explained",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-01T06:03:10Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 14,
+    "mittel": 0.16,
+    "streuung": 3.09,
+    "treffer": null,
+    "mittel_3d": 0.3,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.5,
+    1.6
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,RGTI",
+    "start": 8.695,
+    "markt_start": 18.726865728145754,
+    "15m": 0.98,
+    "15m_b": -0.13,
+    "1h": 2.47,
+    "1h_b": 0.83,
+    "1d": -3.75,
+    "1d_b": 0.85,
+    "seit": -2.82
+   }
+  },
+  {
+   "key": "206d7f732a1320:RGTI",
+   "ticker": "RGTI",
+   "titel": "Microsoft, IBM Employees Face December 31 Deadline: Buyout Offers, Relocation And Severance Explained",
+   "titel_original": "Microsoft, IBM Employees Face December 31 Deadline: Buyout Offers, Relocation And Severance Explained",
+   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPMzZMZVZrdzM3ZEsxQU1WZ2M4Q2tOSkppX3JsUTdKRTNQbG9VNXI0TzdRc2I5aEZlWFhHeGNXZUh5Z2lQZEZQMjZPdk9MSHRwLVdlamJxVno5MGtMenBHQXVkT2gzRDlCZ2xqbEVDcFZKbWdJVjdxcThGaHpWZGVJMnNlOWMzZ0g4aXEtbWFrRmFhWWpmbllieUtUMlBkdEY1OVZVck1XTUlJRzYzRVlJYjh0ZlZrQUpIenJxbWRheFd2cmpTOFFOLXVUTTBqTVpKdTJUZm9kclRuMnNPb3R5SE5kNEhGN0xTWHI2Y002Q2IyYUlkUXBNSDV5cmxaSlg2X1HSAYcCQVVfeXFMT1RTdlRucFNQd0VLdHhMaWJ2WTVXVUVlTGdndzBOY2llSUxfNXREMUlUSlRpbVRsSEo5MU9JZjM3LUpFMDYyNmZBTUtlQWpOaDU2bXFpQXJoa2RKZlk5aElzdlhEeEQ0amtoc1ZFUDUyTXlPWUwwOWVRMjBEaTlJYzZnd2NzZ1JrWERRUzFJdm9PUG9tZnp2SDVRdnJNd2dZTjhqQjVmUEVJQUFJZGFxR2x1TU9Ua3pKSU90VjNUWU5oMXo3cnVoUjl3N2YyUEtpbUVaYWh2RUZpVm5xOWotLUYwd0JYU0YzTkZ3NUNEazNnRlhGR3VTSDdMcG80d01Iemd2SEtWM1k?oc=5",
+   "quelle": "Times Now",
+   "zeit": "2026-12-30T19:22:01Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Microsoft, IBM Employees Face December 31 Deadline: Buyout Offers, Relocation And Severance Explained",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-01T06:03:10Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": -1.13,
+    "streuung": 1.37,
+    "treffer": null,
+    "mittel_3d": -2.76,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.1,
+    0.2
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,QBTS",
+    "start": 10.345,
+    "markt_start": 17.1685905070859,
+    "15m": 1.21,
+    "15m_b": 0.21,
+    "1h": 2.13,
+    "1h_b": 0.32,
+    "1d": -5.32,
+    "1d_b": -1.51,
+    "seit": -4.3
+   }
+  },
+  {
    "key": "1cd9048bec50b9:NBIS",
    "ticker": "NBIS",
    "titel": "SpaceX zieht es zum Mond, NHTSA erhöht den Druck auf Tesla, Moderna siegt vor Gericht und Microsoft zweifelt am Nutzen von KI für die Menschen",
@@ -66936,6 +67312,153 @@
     "seit": -5.43,
     "1d": -5.26,
     "1d_b": -2.03
+   }
+  },
+  {
+   "key": "5f5230c8491495:IONQ",
+   "ticker": "IONQ",
+   "titel": "Relocate Or Leave: Inside IBM and Microsoft's Year-End Tech Shakeup and the December 31 Deadline",
+   "titel_original": "Relocate Or Leave: Inside IBM and Microsoft's Year-End Tech Shakeup and the December 31 Deadline",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQN2U1UGEwNWc0aG5ya0lpVE1JSmI0M0p4SVhpanphTzZ1NHMtUVJaUE5IN2R5dk5TSjA1MF8yMHRNbnhQbnM2Ry1WLXJWeGVXZFpLX2NaNnFXVHVhMjlxa2VfdUZCdHgyai1CQkdPYk1wYjYxZ05XdjR6ajBFcHlOUktkcFRMX0pXZjZtWEdRUS1Id1U2eHEydFhjQTlUMUxVdkIzb19aYmdjZkdyQUZQbmZXUzVvTXY2bUhGaDVjNWpXeFNmNVcxTdIBzgFBVV95cUxNWV91Y0ZQWFhKVEF6Z1dlNTd0c2RtbGw0UkQzWGlsdUthdDdBRnFTWWRXNVM3OFdaV2xFU0hJdFhNR2JJb0JoVm5wYVF0d2xkTDRFcGZVV1ZUMDF1LXpCY2RFcFVGdmFPN1JLdzNzdGNVSTJZMTB0RVFCeDd0UW94LUV1ZHROSmZfWDFhaFVuZ01uMTJPNlZfRWtoWjJLT2h6OFhLY2Z6M3lmTjRWb2d2TVpKQXVFZ3ozcG14Q1V0eTdpcmZpLXdNV2tsNDNkQQ?oc=5",
+   "quelle": "Asianet Newsable",
+   "zeit": "2026-12-30T15:27:08Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Relocate Or Leave: Inside IBM and Microsoft's Year-End Tech Shakeup and the December 31 Deadline",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-01T06:03:10Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": 1.33,
+    "streuung": 3.13,
+    "treffer": null,
+    "mittel_3d": 2.52,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.0,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "QBTS,RGTI",
+    "start": 33.12,
+    "markt_start": 9.72966212157442,
+    "15m": 0.09,
+    "15m_b": 0.65,
+    "1h": 1.4,
+    "1h_b": 2.33,
+    "1d": -1.6,
+    "1d_b": 4.3,
+    "seit": -1.9
+   }
+  },
+  {
+   "key": "5f5230c8491495:QBTS",
+   "ticker": "QBTS",
+   "titel": "Relocate Or Leave: Inside IBM and Microsoft's Year-End Tech Shakeup and the December 31 Deadline",
+   "titel_original": "Relocate Or Leave: Inside IBM and Microsoft's Year-End Tech Shakeup and the December 31 Deadline",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQN2U1UGEwNWc0aG5ya0lpVE1JSmI0M0p4SVhpanphTzZ1NHMtUVJaUE5IN2R5dk5TSjA1MF8yMHRNbnhQbnM2Ry1WLXJWeGVXZFpLX2NaNnFXVHVhMjlxa2VfdUZCdHgyai1CQkdPYk1wYjYxZ05XdjR6ajBFcHlOUktkcFRMX0pXZjZtWEdRUS1Id1U2eHEydFhjQTlUMUxVdkIzb19aYmdjZkdyQUZQbmZXUzVvTXY2bUhGaDVjNWpXeFNmNVcxTdIBzgFBVV95cUxNWV91Y0ZQWFhKVEF6Z1dlNTd0c2RtbGw0UkQzWGlsdUthdDdBRnFTWWRXNVM3OFdaV2xFU0hJdFhNR2JJb0JoVm5wYVF0d2xkTDRFcGZVV1ZUMDF1LXpCY2RFcFVGdmFPN1JLdzNzdGNVSTJZMTB0RVFCeDd0UW94LUV1ZHROSmZfWDFhaFVuZ01uMTJPNlZfRWtoWjJLT2h6OFhLY2Z6M3lmTjRWb2d2TVpKQXVFZ3ozcG14Q1V0eTdpcmZpLXdNV2tsNDNkQQ?oc=5",
+   "quelle": "Asianet Newsable",
+   "zeit": "2026-12-30T15:27:08Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Relocate Or Leave: Inside IBM and Microsoft's Year-End Tech Shakeup and the December 31 Deadline",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-01T06:03:10Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 14,
+    "mittel": 0.16,
+    "streuung": 3.09,
+    "treffer": null,
+    "mittel_3d": 0.3,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.5,
+    1.6
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,RGTI",
+    "start": 8.935,
+    "markt_start": 18.73249582944035,
+    "15m": -0.56,
+    "15m_b": -0.32,
+    "1h": -1.34,
+    "1h_b": -1.78,
+    "1d": -5.76,
+    "1d_b": -1.91,
+    "seit": -5.43
+   }
+  },
+  {
+   "key": "5f5230c8491495:RGTI",
+   "ticker": "RGTI",
+   "titel": "Relocate Or Leave: Inside IBM and Microsoft's Year-End Tech Shakeup and the December 31 Deadline",
+   "titel_original": "Relocate Or Leave: Inside IBM and Microsoft's Year-End Tech Shakeup and the December 31 Deadline",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQN2U1UGEwNWc0aG5ya0lpVE1JSmI0M0p4SVhpanphTzZ1NHMtUVJaUE5IN2R5dk5TSjA1MF8yMHRNbnhQbnM2Ry1WLXJWeGVXZFpLX2NaNnFXVHVhMjlxa2VfdUZCdHgyai1CQkdPYk1wYjYxZ05XdjR6ajBFcHlOUktkcFRMX0pXZjZtWEdRUS1Id1U2eHEydFhjQTlUMUxVdkIzb19aYmdjZkdyQUZQbmZXUzVvTXY2bUhGaDVjNWpXeFNmNVcxTdIBzgFBVV95cUxNWV91Y0ZQWFhKVEF6Z1dlNTd0c2RtbGw0UkQzWGlsdUthdDdBRnFTWWRXNVM3OFdaV2xFU0hJdFhNR2JJb0JoVm5wYVF0d2xkTDRFcGZVV1ZUMDF1LXpCY2RFcFVGdmFPN1JLdzNzdGNVSTJZMTB0RVFCeDd0UW94LUV1ZHROSmZfWDFhaFVuZ01uMTJPNlZfRWtoWjJLT2h6OFhLY2Z6M3lmTjRWb2d2TVpKQXVFZ3ozcG14Q1V0eTdpcmZpLXdNV2tsNDNkQQ?oc=5",
+   "quelle": "Asianet Newsable",
+   "zeit": "2026-12-30T15:27:08Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Relocate Or Leave: Inside IBM and Microsoft's Year-End Tech Shakeup and the December 31 Deadline",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-01T06:03:10Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": -1.13,
+    "streuung": 1.37,
+    "treffer": null,
+    "mittel_3d": -2.76,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.1,
+    0.2
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,QBTS",
+    "start": 10.595,
+    "markt_start": 17.202534696956725,
+    "15m": -0.57,
+    "15m_b": -0.33,
+    "1h": -0.52,
+    "1h_b": -0.54,
+    "1d": -6.04,
+    "1d_b": -2.34,
+    "seit": -6.56
    }
   },
   {
@@ -88289,6 +88812,55 @@
     "1h_b": -0.53,
     "1d": -4.05,
     "1d_b": 0.65
+   }
+  },
+  {
+   "key": "468c6df578fb98:NVDA",
+   "ticker": "NVDA",
+   "titel": "SK Hynix plans $6.9 billion ASML DUV scanner purchase through 2028",
+   "titel_original": "SK Hynix plans $6.9 billion ASML DUV scanner purchase through 2028",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPV2RRV0s4Z0FJdXJqR3pIcUNKUEFkMk1FUy1uV0hZZEtxYnJNZ2JnU2RsNlFmWlN1dmJzLWFEWmZ0VU1KS0JfYm9vX2RGREZ2cVFLZWJkWEd1eDBOWWJxZVZud25hekFzNUxSXzNoMG9iZFYwWVZ2MXA2SVFqX3YyVE1talFNTEo3UlprU1V0WWluN1VaMkE?oc=5",
+   "quelle": "PrimeXBT",
+   "zeit": "2026-12-30T09:03:16Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "sk-hynix"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "SK Hynix plans $6.9 billion ASML DUV scanner purchase through 2028",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-01T06:03:10Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": 0.48,
+    "streuung": 1.37,
+    "treffer": null,
+    "mittel_3d": 0.9,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    0.9
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 140.1,
+    "markt_start": 444.125,
+    "15m": -1.93,
+    "15m_b": -1.7,
+    "1h": -1.93,
+    "1h_b": -1.7,
+    "1d": -3.07,
+    "1d_b": -0.59,
+    "seit": -3.75
    }
   },
   {
