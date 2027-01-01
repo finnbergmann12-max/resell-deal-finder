@@ -1,6 +1,49 @@
 {
- "stand": "2027-01-01T03:16:56Z",
+ "stand": "2027-01-01T03:32:21Z",
  "meldungen": [
+  {
+   "key": "ba1f152f5230c7:NVDA",
+   "ticker": "NVDA",
+   "titel": "SK hynix Japan plant plan remains unconfirmed after 133 days as response deadline extended to six months",
+   "titel_original": "SK hynix Japan plant plan remains unconfirmed after 133 days as response deadline extended to six months",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1WUldQWEdOUXg0Ym1EcUNFTXgxakVadGlhOUpBQlhUQjZSb3F5MEp4Q2dHNDdBdmR3YTRub3NQcC05NWp2b3duTEg0bzE?oc=5",
+   "quelle": "뉴스필드",
+   "zeit": "2027-01-01T03:15:18Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "sk-hynix"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "SK hynix Japan plant plan remains unconfirmed after 133 days as response deadline extended to six months",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-01T03:32:17Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": 0.48,
+    "streuung": 1.37,
+    "treffer": null,
+    "mittel_3d": 0.9,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    0.9
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 134.85,
+    "markt_start": 431.04,
+    "seit": 0.0
+   }
+  },
   {
    "key": "d52605349d151d:AAPL",
    "ticker": "AAPL",
@@ -84,6 +127,92 @@
    }
   },
   {
+   "key": "05bde8cfd4533f:NVDA",
+   "ticker": "NVDA",
+   "titel": "Microsoft AI CEO Mustafa Suleyman Shares 15 Predictions For AI In 2027",
+   "titel_original": "Microsoft AI CEO Mustafa Suleyman Shares 15 Predictions For AI In 2027",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZ2ZGVzlyQ0tvMHpmYU1yZmNzZFNvSndJSF80OGpGS2wzdTBFVnVvcUdCenRJOVU0Xzc5ODB4VElMbDd2d1ZvZmJKOTFEeU1JcXFIb3NFTFphUEJyS0VmUlY2MkhocGtkQnFqNFlIOFRmLTdmVE5zelFKSFZCOUVjT3VlR290U3U1d1ZBMVRzLV9QdGZ5R19OQ0ROZWRiTkZ4bFByWFNDa0xjUktLZ2hJdtIBuAFBVV95cUxPX09NdHBCNEVVaW9kVXhweEFra1c5R0t6cXJfbVhJb2I1Rnk4MU1oVWY4SkpkT2J5VHllWWRma3Q0UFppamVGdHpoSk5rZDJVQTh0NlhOaVBsSm9RMGJmSG5STV9TTlpab2tMSHpoSUZGZEw3ek8zN2h6Qkhya1FyYWM4SGVlSUhjTkxFOGVCenB0dllleEhnQktwS19rYXNQeWNKMVZWbklDUm5QQ0dmODl5bThUR2JG?oc=5",
+   "quelle": "NDTV",
+   "zeit": "2027-01-01T02:43:32Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Microsoft AI CEO Mustafa Suleyman Shares 15 Predictions For AI In 2027",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-01T03:32:17Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": 0.48,
+    "streuung": 1.37,
+    "treffer": null,
+    "mittel_3d": 0.9,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    0.9
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 134.85,
+    "markt_start": 431.04,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "05bde8cfd4533f:NBIS",
+   "ticker": "NBIS",
+   "titel": "Microsoft AI CEO Mustafa Suleyman Shares 15 Predictions For AI In 2027",
+   "titel_original": "Microsoft AI CEO Mustafa Suleyman Shares 15 Predictions For AI In 2027",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZ2ZGVzlyQ0tvMHpmYU1yZmNzZFNvSndJSF80OGpGS2wzdTBFVnVvcUdCenRJOVU0Xzc5ODB4VElMbDd2d1ZvZmJKOTFEeU1JcXFIb3NFTFphUEJyS0VmUlY2MkhocGtkQnFqNFlIOFRmLTdmVE5zelFKSFZCOUVjT3VlR290U3U1d1ZBMVRzLV9QdGZ5R19OQ0ROZWRiTkZ4bFByWFNDa0xjUktLZ2hJdtIBuAFBVV95cUxPX09NdHBCNEVVaW9kVXhweEFra1c5R0t6cXJfbVhJb2I1Rnk4MU1oVWY4SkpkT2J5VHllWWRma3Q0UFppamVGdHpoSk5rZDJVQTh0NlhOaVBsSm9RMGJmSG5STV9TTlpab2tMSHpoSUZGZEw3ek8zN2h6Qkhya1FyYWM4SGVlSUhjTkxFOGVCenB0dllleEhnQktwS19rYXNQeWNKMVZWbklDUm5QQ0dmODl5bThUR2JG?oc=5",
+   "quelle": "NDTV",
+   "zeit": "2027-01-01T02:43:32Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Microsoft AI CEO Mustafa Suleyman Shares 15 Predictions For AI In 2027",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-01T03:32:17Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": -2.08,
+    "streuung": 1.57,
+    "treffer": null,
+    "mittel_3d": -4.04,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.6,
+    -0.0
+   ],
+   "reaktion": {
+    "vergleich": "CRWV,SMH",
+    "start": 85.94,
+    "markt_start": 149.0930340425065,
+    "seit": 0.0
+   }
+  },
+  {
    "key": "f1897f0cadedba:NVDA",
    "ticker": "NVDA",
    "titel": "Nvidia Has Fallen Nearly 28% in a Year, but Wall Street Still Says Buy",
@@ -162,6 +291,92 @@
     "vergleich": "REMX",
     "start": 42.14,
     "markt_start": 48.38,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "6985efa198f10d:NVDA",
+   "ticker": "NVDA",
+   "titel": "Microsoft Office Chief Calls AI-Native Tools Like ChatGPT and Claude Mere \"Toys\"",
+   "titel_original": "Microsoft Office Chief Calls AI-Native Tools Like ChatGPT and Claude Mere \"Toys\"",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE4tZnBkR0hzblY2REV1cFh0Y0s1QWdwTjAtMkFuZEp2cE9oNDhaLVFfcWNXU1NwZkNSbGNrWm90dGFBbVR5T0hpMXhWeDhQSEhURVd0Smd6UkQ1VHdCVk5YLUc5anYwSG1MVEFBMmhWMmxpUQ?oc=5",
+   "quelle": "mashdigi.com",
+   "zeit": "2027-01-01T02:00:25Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Microsoft Office Chief Calls AI-Native Tools Like ChatGPT and Claude Mere \"Toys\"",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-01T03:32:17Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": 0.48,
+    "streuung": 1.37,
+    "treffer": null,
+    "mittel_3d": 0.9,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    0.9
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 134.85,
+    "markt_start": 431.04,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "6985efa198f10d:NBIS",
+   "ticker": "NBIS",
+   "titel": "Microsoft Office Chief Calls AI-Native Tools Like ChatGPT and Claude Mere \"Toys\"",
+   "titel_original": "Microsoft Office Chief Calls AI-Native Tools Like ChatGPT and Claude Mere \"Toys\"",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE4tZnBkR0hzblY2REV1cFh0Y0s1QWdwTjAtMkFuZEp2cE9oNDhaLVFfcWNXU1NwZkNSbGNrWm90dGFBbVR5T0hpMXhWeDhQSEhURVd0Smd6UkQ1VHdCVk5YLUc5anYwSG1MVEFBMmhWMmxpUQ?oc=5",
+   "quelle": "mashdigi.com",
+   "zeit": "2027-01-01T02:00:25Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Microsoft Office Chief Calls AI-Native Tools Like ChatGPT and Claude Mere \"Toys\"",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-01T03:32:17Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": -2.08,
+    "streuung": 1.57,
+    "treffer": null,
+    "mittel_3d": -4.04,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.6,
+    -0.0
+   ],
+   "reaktion": {
+    "vergleich": "CRWV,SMH",
+    "start": 85.94,
+    "markt_start": 149.0930340425065,
     "seit": 0.0
    }
   },
@@ -618,6 +833,47 @@
    "erfahrung": {
     "n": 13,
     "mittel": 0.49,
+    "streuung": 1.37,
+    "treffer": null,
+    "mittel_3d": 0.9,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    0.9
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 134.85,
+    "markt_start": 431.04,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "a850760e1f0cf9:NVDA",
+   "ticker": "NVDA",
+   "titel": "NVIDIA Aktie: Börsenwert liegt 2,6 Billionen Dollar unter dem Höchststand",
+   "titel_original": "NVIDIA Aktie: Börsenwert liegt 2,6 Billionen Dollar unter dem Höchststand",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMEJXQUVpcjJ5TlRyWFhNY1lkR1ZOcEFPRnl3LUdGZEdEMWRydDYwZFNPOVpLN0h1YlQ5cmJzYWI5YUdRZlQyanlERU5ISWcxclI5NTVkY2ZRUXp3NHVRd3RraUlyazhtNjh0NE12M2U1RHByUWNJREtYTFNtUjJSOEZwWExKemFHOWhwekRVVXBTdmx5cXZhZXk0c01xTE9aLXhERnpn?oc=5",
+   "quelle": "Goldesel.de",
+   "zeit": "2027-01-01T00:32:03Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "NVIDIA Aktie: Börsenwert liegt 2,6 Billionen Dollar unter dem Höchststand",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-01T03:32:17Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": 0.48,
     "streuung": 1.37,
     "treffer": null,
     "mittel_3d": 0.9,
@@ -1276,6 +1532,135 @@
     "vergleich": "SMH",
     "start": 134.85,
     "markt_start": 431.04,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "a5fa01bad8f0d4:IONQ",
+   "ticker": "IONQ",
+   "titel": "IBM Dec 2026 290.000 put (IBM261231P00290000) Interactive Stock Chart - Yahoo Finance",
+   "titel_original": "IBM Dec 2026 290.000 put (IBM261231P00290000) Interactive Stock Chart - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9zVWZLTk1NSlp6UzhfNEpGcFhIdzZDeE9zRTlEN2taa29aV1lUVmlYenYxUmhWY2swSEtQMVM4R25BRVFMcXEyY2ZmSjFWM1lnSE1nYTJTWFozSHVPWlYxWjFJNTkzN2wxRzZuXw?oc=5",
+   "quelle": "Yahoo! Finance Canada",
+   "zeit": "2026-12-31T23:32:37Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM Dec 2026 290.000 put (IBM261231P00290000) Interactive Stock Chart - Yahoo Finance",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-01T03:32:17Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": 1.33,
+    "streuung": 3.13,
+    "treffer": null,
+    "mittel_3d": 2.52,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.0,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "QBTS,RGTI",
+    "start": 32.49,
+    "markt_start": 9.146310731655687,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "a5fa01bad8f0d4:QBTS",
+   "ticker": "QBTS",
+   "titel": "IBM Dec 2026 290.000 put (IBM261231P00290000) Interactive Stock Chart - Yahoo Finance",
+   "titel_original": "IBM Dec 2026 290.000 put (IBM261231P00290000) Interactive Stock Chart - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9zVWZLTk1NSlp6UzhfNEpGcFhIdzZDeE9zRTlEN2taa29aV1lUVmlYenYxUmhWY2swSEtQMVM4R25BRVFMcXEyY2ZmSjFWM1lnSE1nYTJTWFozSHVPWlYxWjFJNTkzN2wxRzZuXw?oc=5",
+   "quelle": "Yahoo! Finance Canada",
+   "zeit": "2026-12-31T23:32:37Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM Dec 2026 290.000 put (IBM261231P00290000) Interactive Stock Chart - Yahoo Finance",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-01T03:32:17Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 14,
+    "mittel": 0.16,
+    "streuung": 3.09,
+    "treffer": null,
+    "mittel_3d": 0.3,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.5,
+    1.6
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,RGTI",
+    "start": 8.45,
+    "markt_start": 17.93463130370959,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "a5fa01bad8f0d4:RGTI",
+   "ticker": "RGTI",
+   "titel": "IBM Dec 2026 290.000 put (IBM261231P00290000) Interactive Stock Chart - Yahoo Finance",
+   "titel_original": "IBM Dec 2026 290.000 put (IBM261231P00290000) Interactive Stock Chart - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9zVWZLTk1NSlp6UzhfNEpGcFhIdzZDeE9zRTlEN2taa29aV1lUVmlYenYxUmhWY2swSEtQMVM4R25BRVFMcXEyY2ZmSjFWM1lnSE1nYTJTWFozSHVPWlYxWjFJNTkzN2wxRzZuXw?oc=5",
+   "quelle": "Yahoo! Finance Canada",
+   "zeit": "2026-12-31T23:32:37Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM Dec 2026 290.000 put (IBM261231P00290000) Interactive Stock Chart - Yahoo Finance",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-01T03:32:17Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": -1.13,
+    "streuung": 1.37,
+    "treffer": null,
+    "mittel_3d": -2.76,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.1,
+    0.2
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,QBTS",
+    "start": 9.9,
+    "markt_start": 16.569263713273443,
     "seit": 0.0
    }
   },
@@ -2891,6 +3276,92 @@
     "vergleich": "SMH",
     "start": 134.85,
     "markt_start": 431.04,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "604a538c007881:NVDA",
+   "ticker": "NVDA",
+   "titel": "Screenshot_31-12-2026_164644_outlook.cloud.microsoft",
+   "titel_original": "Screenshot_31-12-2026_164644_outlook.cloud.microsoft",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQejNnRWhNNlJ3UjE0dHZkYzRnNEoxUzJQbzh5dzI5RG5vRnlFUGdtdzZNNHh3cDIwN3lodWVVVF9fR3JTOWtPc1JzeEhyYTd1NFdaM0dpNFMzRGtWellxSW5mNXRQMTJWZHFPREpJREFOWjV0SXAyZUhOVW5KWG1melFoRUFpYVlYWHg3a1RGZXg2Vk1EN1Npd1VpNV9BcDExVnNmd2ZlV1F0WWhSNTZFUjlaYkZBRnEtcGoyRExYZGdpSC1VZ3ZYcU5wc2RfNnZlQXUzUDBkOFdkTTdwTS0yaVQ3RWtCakRxWEFHdTRNTUhTdGxxX3Rj?oc=5",
+   "quelle": "WV MetroNews",
+   "zeit": "2026-12-31T21:46:49Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Screenshot_31-12-2026_164644_outlook.cloud.microsoft",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-01T03:32:17Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": 0.48,
+    "streuung": 1.37,
+    "treffer": null,
+    "mittel_3d": 0.9,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    0.9
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 134.85,
+    "markt_start": 431.04,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "604a538c007881:NBIS",
+   "ticker": "NBIS",
+   "titel": "Screenshot_31-12-2026_164644_outlook.cloud.microsoft",
+   "titel_original": "Screenshot_31-12-2026_164644_outlook.cloud.microsoft",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQejNnRWhNNlJ3UjE0dHZkYzRnNEoxUzJQbzh5dzI5RG5vRnlFUGdtdzZNNHh3cDIwN3lodWVVVF9fR3JTOWtPc1JzeEhyYTd1NFdaM0dpNFMzRGtWellxSW5mNXRQMTJWZHFPREpJREFOWjV0SXAyZUhOVW5KWG1melFoRUFpYVlYWHg3a1RGZXg2Vk1EN1Npd1VpNV9BcDExVnNmd2ZlV1F0WWhSNTZFUjlaYkZBRnEtcGoyRExYZGdpSC1VZ3ZYcU5wc2RfNnZlQXUzUDBkOFdkTTdwTS0yaVQ3RWtCakRxWEFHdTRNTUhTdGxxX3Rj?oc=5",
+   "quelle": "WV MetroNews",
+   "zeit": "2026-12-31T21:46:49Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Screenshot_31-12-2026_164644_outlook.cloud.microsoft",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-01T03:32:17Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": -2.08,
+    "streuung": 1.57,
+    "treffer": null,
+    "mittel_3d": -4.04,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.6,
+    -0.0
+   ],
+   "reaktion": {
+    "vergleich": "CRWV,SMH",
+    "start": 85.94,
+    "markt_start": 149.0930340425065,
     "seit": 0.0
    }
   },
@@ -8345,6 +8816,51 @@
     "seit": 0.32,
     "1h": 0.12,
     "1h_b": 0.05
+   }
+  },
+  {
+   "key": "dba32737de4725:MP",
+   "ticker": "MP",
+   "titel": "ETFs Investing in MP Materials Corp Class A (GEM) Stocks",
+   "titel_original": "ETFs Investing in MP Materials Corp Class A (GEM) Stocks",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5KVG9yYV9NMzVhXzZnbkdoQ1JUWDJubnVSdEtySzFjVkFJUGE3YTdNQm1PMmhSY1F2a3BUWWlaRVhKbGhnTmR6VzRyaHY1S2Foek9BaVRmcW1fbmNZQWhWaGVDWjY?oc=5",
+   "quelle": "TradingView",
+   "zeit": "2026-12-31T18:22:35Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "ETFs Investing in MP Materials Corp Class A (GEM) Stocks",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-01T03:32:17Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": 2.11,
+    "streuung": 4.62,
+    "treffer": null,
+    "mittel_3d": 5.71,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.5,
+    3.1
+   ],
+   "reaktion": {
+    "vergleich": "REMX",
+    "start": 42.365,
+    "markt_start": 48.3,
+    "15m": -0.51,
+    "15m_b": -0.3,
+    "1h": 0.18,
+    "1h_b": 0.1,
+    "seit": -0.53
    }
   },
   {
