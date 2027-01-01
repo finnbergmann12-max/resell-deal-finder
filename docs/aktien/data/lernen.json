@@ -1,5 +1,5 @@
 {
- "stand": "2027-01-01T04:17:02Z",
+ "stand": "2027-01-01T04:32:20Z",
  "faelle": 1025,
  "offen": 48,
  "kurve": [
@@ -7,8 +7,8 @@
    "woche": "2026-W50",
    "faelle": 3,
    "treffer": 0.5,
-   "fehler": 0.98,
-   "fehler_ki": 0.98
+   "fehler": 1.19,
+   "fehler_ki": 1.19
   },
   {
    "woche": "2026-W51",
@@ -117,10 +117,10 @@
    "kategorie": "Politik",
    "richtung": -1,
    "n": 31,
-   "mittel": 1.02,
-   "streuung": 2.39,
+   "mittel": 1.07,
+   "streuung": 2.32,
    "treffer": 0.32,
-   "mittel_3d": 1.37,
+   "mittel_3d": 1.38,
    "verlaesslich": "gut"
   },
   {
@@ -477,10 +477,10 @@
  "aktien": {
   "MP": {
    "n": 52,
-   "mittel": 1.67,
-   "streuung": 4.1,
+   "mittel": 1.7,
+   "streuung": 4.08,
    "treffer": 0.55,
-   "mittel_3d": 4.42,
+   "mittel_3d": 4.43,
    "verlaesslich": "unklar"
   },
   "RGTI": {
@@ -560,8 +560,8 @@
   {
    "regel": "Kurs: stürzt",
    "richtung": -1,
-   "n": 49,
-   "treffer": 0.49
+   "n": 48,
+   "treffer": 0.48
   },
   {
    "regel": "Lieferkette: streik",
