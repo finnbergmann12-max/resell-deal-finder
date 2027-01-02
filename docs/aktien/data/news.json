@@ -1,5 +1,5 @@
 {
- "stand": "2027-01-02T04:06:14Z",
+ "stand": "2027-01-02T04:21:11Z",
  "meldungen": [
   {
    "key": "93c16b3515e02c:NVDA",
@@ -707,6 +707,49 @@
    "sicherheit": 0.15,
    "methode": "regel",
    "gefunden": "2027-01-02T02:20:52Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": 0.49,
+    "streuung": 1.37,
+    "treffer": null,
+    "mittel_3d": 0.9,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    0.9
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 134.85,
+    "markt_start": 431.04,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "e82e3acc008dad:NVDA",
+   "ticker": "NVDA",
+   "titel": "Direxion Daily SK Hynix Bull 2X ETF (SKHL) Seasonal Returns Chart - Yahoo Finance",
+   "titel_original": "Direxion Daily SK Hynix Bull 2X ETF (SKHL) Seasonal Returns Chart - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9IeUQyTlBDNWNSSlJyNnQ4eDN1aVhDR0pDVDVhakdWaGd2LTY3TzQtdDZkZTMycGJRX2FVUzNNOTRtSmFMUmdEUXBiRHl1cldlTEFFQ2cycW1ldHpTZTNVaHVn?oc=5",
+   "quelle": "Yahoo! Finance Canada",
+   "zeit": "2027-01-02T01:35:44Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "sk-hynix"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Direxion Daily SK Hynix Bull 2X ETF (SKHL) Seasonal Returns Chart - Yahoo Finance",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-02T04:21:07Z",
    "verlaesslich": "unklar",
    "erfahrung": {
     "n": 13,
@@ -2911,6 +2954,92 @@
     "vergleich": "SMH",
     "start": 134.85,
     "markt_start": 431.04,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "4ee306d98885a6:NVDA",
+   "ticker": "NVDA",
+   "titel": "Passkey Test of 344 Accounts: Only Microsoft and PlayStation Allowed Password Removal",
+   "titel_original": "Passkey Test of 344 Accounts: Only Microsoft and PlayStation Allowed Password Removal",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPY0p0YXVwRnZST1JxLUFEVGVVT1htdUc0aUh5aXBEWnJwdkRFQUs1aXJuRlZqbEJBSWZJQWllTU1ZTHItcDNST3d2Mm9rX2lWWjdaM0pTVHRMUHVSM18xcy1VcEdPaHVMQW1Kb3MwclpUd3JzOUtaWFJsTUJXX1QxOUJQMkNGbmZlYXlXeFpWNHEzMU5nTEwxblp0Nl9GQWR1a3VVRUQxaC0xVnRHNGRxNG5aZG9jR2J1a29HMDZuVQ?oc=5",
+   "quelle": "Windows Forum",
+   "zeit": "2027-01-01T22:03:04Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Passkey Test of 344 Accounts: Only Microsoft and PlayStation Allowed Password Removal",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-02T04:21:07Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": 0.49,
+    "streuung": 1.37,
+    "treffer": null,
+    "mittel_3d": 0.9,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    0.9
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 134.85,
+    "markt_start": 431.04,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "4ee306d98885a6:NBIS",
+   "ticker": "NBIS",
+   "titel": "Passkey Test of 344 Accounts: Only Microsoft and PlayStation Allowed Password Removal",
+   "titel_original": "Passkey Test of 344 Accounts: Only Microsoft and PlayStation Allowed Password Removal",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPY0p0YXVwRnZST1JxLUFEVGVVT1htdUc0aUh5aXBEWnJwdkRFQUs1aXJuRlZqbEJBSWZJQWllTU1ZTHItcDNST3d2Mm9rX2lWWjdaM0pTVHRMUHVSM18xcy1VcEdPaHVMQW1Kb3MwclpUd3JzOUtaWFJsTUJXX1QxOUJQMkNGbmZlYXlXeFpWNHEzMU5nTEwxblp0Nl9GQWR1a3VVRUQxaC0xVnRHNGRxNG5aZG9jR2J1a29HMDZuVQ?oc=5",
+   "quelle": "Windows Forum",
+   "zeit": "2027-01-01T22:03:04Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Passkey Test of 344 Accounts: Only Microsoft and PlayStation Allowed Password Removal",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-02T04:21:07Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": -2.08,
+    "streuung": 1.57,
+    "treffer": null,
+    "mittel_3d": -4.04,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.6,
+    -0.0
+   ],
+   "reaktion": {
+    "vergleich": "CRWV,SMH",
+    "start": 85.94,
+    "markt_start": 149.0930340425065,
     "seit": 0.0
    }
   },
@@ -12074,6 +12203,49 @@
     "vergleich": "SMH",
     "start": 134.85,
     "markt_start": 431.04,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "cb2a039f6b1769:NBIS",
+   "ticker": "NBIS",
+   "titel": "Nebius Less Exposed To AI Cloud Debt Concerns, Says CRO Marc Boroditsky — Piper Sandler Cuts Target 22%",
+   "titel_original": "Nebius Less Exposed To AI Cloud Debt Concerns, Says CRO Marc Boroditsky — Piper Sandler Cuts Target 22%",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOUmpseXYwb0NoQlZqemJ3M0NfMHhfZUg5LVJaZm03c09meFFVZnJxYzB6RUk0ZzByZ0pvc29iR2k0RXRlNDR1d25pRGJocEVlUmRacF9hX3ZIaFY0bHJMSGtCZTZ1dnpad3dtdmdFcjEtUnlZWlgzVlpWX1B0UjJCNEc1akdBTmJIblpXdHY4dFJsUjZlWkJDQ2JhM1R3dTc3WUFudzlTZVMzWXJ6WkNmdUVDaUdoM1FSVENrMVhveVJDYm43NWlvRlFXVmJTd1VvazdubU1xaHVJdmVOT2ZCOW9KNV81T3AxeGJEXzhvVy1jU2Zxemc?oc=5",
+   "quelle": "Stocktwits",
+   "zeit": "2027-01-01T14:20:50Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "nebius-cloud"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Nebius Less Exposed To AI Cloud Debt Concerns, Says CRO Marc Boroditsky — Piper Sandler Cuts Target 22%",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-02T04:21:07Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": -2.08,
+    "streuung": 1.57,
+    "treffer": null,
+    "mittel_3d": -4.04,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.6,
+    -0.0
+   ],
+   "reaktion": {
+    "vergleich": "CRWV,SMH",
+    "start": 85.94,
+    "markt_start": 149.0930340425065,
     "seit": 0.0
    }
   },
