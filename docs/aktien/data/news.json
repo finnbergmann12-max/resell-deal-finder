@@ -1,5 +1,5 @@
 {
- "stand": "2027-01-02T02:20:56Z",
+ "stand": "2027-01-02T02:35:58Z",
  "meldungen": [
   {
    "key": "e6e9007f34099c:AAPL",
@@ -2993,6 +2993,92 @@
     "vergleich": "XLK",
     "start": 337.33,
     "markt_start": 162.99,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "6237eb18122dd7:NVDA",
+   "ticker": "NVDA",
+   "titel": "Regionale Wirtschaft: Wie sich die Störung bei Microsoft-Diensten auf ostfriesische Firmen auswirkte",
+   "titel_original": "Regionale Wirtschaft: Wie sich die Störung bei Microsoft-Diensten auf ostfriesische Firmen auswirkte",
+   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQRVFScm1wOXBXeDJ1QTNsbnRST2w5VWR1R0E1Sng1UWxocDBYT1BUT0lEWUZQSm91aTVud1JVTmtGX3J3enFXQlpTb05IVmlpdjhVX3lLMU1qNlV5MjczUXR0Nkg5d2sxVW1CeG9wY0hINHVrSG40Uk5IUFhhWjNqTHZkb1dlV0hhVDBUXy0zSXgzbkF4ZF9HYVE0NVo1ZHZwZ1JNTEpneVhYSTJBc0dfVUswekhpOEtfR3R2R19vTDYwajFoQ2EzLXBMVE5VZnlWNVY2YkpZaEtLcmNFZU16Y3JoQUVNMG1VRE9kWm1oUEJIMjlaQXpyQ2IwQnplUGFqbUZZ?oc=5",
+   "quelle": "Nordwest-Zeitung",
+   "zeit": "2027-01-01T20:54:19Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Regionale Wirtschaft: Wie sich die Störung bei Microsoft-Diensten auf ostfriesische Firmen auswirkte",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-02T02:35:54Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": 0.49,
+    "streuung": 1.37,
+    "treffer": null,
+    "mittel_3d": 0.9,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    0.9
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 134.85,
+    "markt_start": 431.04,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "6237eb18122dd7:NBIS",
+   "ticker": "NBIS",
+   "titel": "Regionale Wirtschaft: Wie sich die Störung bei Microsoft-Diensten auf ostfriesische Firmen auswirkte",
+   "titel_original": "Regionale Wirtschaft: Wie sich die Störung bei Microsoft-Diensten auf ostfriesische Firmen auswirkte",
+   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQRVFScm1wOXBXeDJ1QTNsbnRST2w5VWR1R0E1Sng1UWxocDBYT1BUT0lEWUZQSm91aTVud1JVTmtGX3J3enFXQlpTb05IVmlpdjhVX3lLMU1qNlV5MjczUXR0Nkg5d2sxVW1CeG9wY0hINHVrSG40Uk5IUFhhWjNqTHZkb1dlV0hhVDBUXy0zSXgzbkF4ZF9HYVE0NVo1ZHZwZ1JNTEpneVhYSTJBc0dfVUswekhpOEtfR3R2R19vTDYwajFoQ2EzLXBMVE5VZnlWNVY2YkpZaEtLcmNFZU16Y3JoQUVNMG1VRE9kWm1oUEJIMjlaQXpyQ2IwQnplUGFqbUZZ?oc=5",
+   "quelle": "Nordwest-Zeitung",
+   "zeit": "2027-01-01T20:54:19Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Regionale Wirtschaft: Wie sich die Störung bei Microsoft-Diensten auf ostfriesische Firmen auswirkte",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-02T02:35:54Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": -2.08,
+    "streuung": 1.57,
+    "treffer": null,
+    "mittel_3d": -4.04,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.6,
+    -0.0
+   ],
+   "reaktion": {
+    "vergleich": "CRWV,SMH",
+    "start": 85.94,
+    "markt_start": 149.0930340425065,
     "seit": 0.0
    }
   },
@@ -6993,6 +7079,47 @@
     "vergleich": "CRWV,SMH",
     "start": 85.94,
     "markt_start": 149.0930340425065,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "4321d1e4dab587:AAPL",
+   "ticker": "AAPL",
+   "titel": "Tesla Stock Lags Apple Because Of ‘Communications Problem,’ Says Investor Gary Black",
+   "titel_original": "Tesla Stock Lags Apple Because Of ‘Communications Problem,’ Says Investor Gary Black",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOSXVHOUp2dWRFZmdBZi1CZlZUaFltNXZxWjYxUGtnc05qTmhXNkNJcGhEUkVCaGgzaU5nV185TDhTUHRGN0V0cmZkUEdEVkhKVVZzenRycFBUUXVTeF9CbG1uc05BZGI5bkNNdG5lUlBUSUJoRXpES0pub1A2S2lwMnJkSzdWTHk1MG5UQTg5Wk8ycGZCZkhaZXUzblo5SUJBamtMWXBGVW42bWV0R2VzM3pWZmM3OFdaQ3hkMUowc0cwSFJJcWl4QUlzUzkwTkRVdmxiclNGU3NwR1dWVHc?oc=5",
+   "quelle": "Stocktwits",
+   "zeit": "2027-01-01T16:59:28Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Tesla Stock Lags Apple Because Of ‘Communications Problem,’ Says Investor Gary Black",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-02T02:35:54Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": 1.01,
+    "streuung": 1.15,
+    "treffer": null,
+    "mittel_3d": 1.64,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.2,
+    1.0
+   ],
+   "reaktion": {
+    "vergleich": "XLK",
+    "start": 337.33,
+    "markt_start": 162.99,
     "seit": 0.0
    }
   },
@@ -14625,6 +14752,92 @@
     "vergleich": "CRWV,SMH",
     "start": 85.94,
     "markt_start": 149.0930340425065,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "3fa0605854c0f2:AAPL",
+   "ticker": "AAPL",
+   "titel": "TSMC Faces Revenue 'Uncertainty' In 2028-29 As AI Investments Need To Prove Their Returns, Morningstar Analyst Says",
+   "titel_original": "TSMC Faces Revenue 'Uncertainty' In 2028-29 As AI Investments Need To Prove Their Returns, Morningstar Analyst Says",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNmFsNzl4TU16dUxqTXhCMVlNcXZvSXJ0ZWJKSU1OcDRpTnJwdkZxN3RHTmpGSUV5Nnh0Um12SG5ibTJGZUhQUVN4ZmtXQUdheXJmcVVzRm9qZWdNQWdmTG02dFl5V2dQLXJuUUVBeTBjZ0hhZDdhc3FqRko2ZVg2TEljNE9lV0pTSjlIUVBvYllOY19BQmZDME9KMHduZ2RWVWM2b09XQlNveEYzQnBJUzFSWXRZU0ROUXNhbkZvTE5nbEFfSnc?oc=5",
+   "quelle": "Stocktwits",
+   "zeit": "2027-01-01T11:31:28Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "tsmc"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "TSMC Faces Revenue 'Uncertainty' In 2028-29 As AI Investments Need To Prove Their Returns, Morningstar Analyst Says",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-02T02:35:54Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": 1.01,
+    "streuung": 1.15,
+    "treffer": null,
+    "mittel_3d": 1.64,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.2,
+    1.0
+   ],
+   "reaktion": {
+    "vergleich": "XLK",
+    "start": 337.33,
+    "markt_start": 162.99,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "3fa0605854c0f2:NVDA",
+   "ticker": "NVDA",
+   "titel": "TSMC Faces Revenue 'Uncertainty' In 2028-29 As AI Investments Need To Prove Their Returns, Morningstar Analyst Says",
+   "titel_original": "TSMC Faces Revenue 'Uncertainty' In 2028-29 As AI Investments Need To Prove Their Returns, Morningstar Analyst Says",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNmFsNzl4TU16dUxqTXhCMVlNcXZvSXJ0ZWJKSU1OcDRpTnJwdkZxN3RHTmpGSUV5Nnh0Um12SG5ibTJGZUhQUVN4ZmtXQUdheXJmcVVzRm9qZWdNQWdmTG02dFl5V2dQLXJuUUVBeTBjZ0hhZDdhc3FqRko2ZVg2TEljNE9lV0pTSjlIUVBvYllOY19BQmZDME9KMHduZ2RWVWM2b09XQlNveEYzQnBJUzFSWXRZU0ROUXNhbkZvTE5nbEFfSnc?oc=5",
+   "quelle": "Stocktwits",
+   "zeit": "2027-01-01T11:31:28Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "tsmc"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "TSMC Faces Revenue 'Uncertainty' In 2028-29 As AI Investments Need To Prove Their Returns, Morningstar Analyst Says",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-02T02:35:54Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": 0.49,
+    "streuung": 1.37,
+    "treffer": null,
+    "mittel_3d": 0.9,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    0.9
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 134.85,
+    "markt_start": 431.04,
     "seit": 0.0
    }
   },
@@ -63850,6 +64063,54 @@
     "1h": -2.67,
     "1h_b": 0.23,
     "seit": -3.92
+   }
+  },
+  {
+   "key": "379bc0d979ca6d:NVDA",
+   "ticker": "NVDA",
+   "titel": "An author names Alphabet, TSMC and Apple as thr...",
+   "titel_original": "An author names Alphabet, TSMC and Apple as thr...",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZTJvaFFXbjJoZy0zTVZYZEkyV0xZcHhMeXFtdjV4aVF0OG1XR0VXc0hNQmFQYy1YVVJBQnlGUVdJanluM0FDaFJYQlp5N2hUa2pqajAwWVZkZHVDRlFvY3pHbk55d18zdVM1TzFLcG1vLUNjbzBHZWtfTW8tNFROSHVTUQ?oc=5",
+   "quelle": "Pluang",
+   "zeit": "2026-12-31T08:00:00Z",
+   "via": "tsmc",
+   "via_name": "TSMC",
+   "knoten": [
+    "alphabet",
+    "tsmc"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "An author names Alphabet, TSMC and Apple as thr...",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-02T02:35:54Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": 0.49,
+    "streuung": 1.37,
+    "treffer": null,
+    "mittel_3d": 0.9,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    0.9
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 136.575,
+    "markt_start": 437.4,
+    "15m": -0.57,
+    "15m_b": 0.41,
+    "1h": -0.57,
+    "1h_b": 0.41,
+    "seit": -1.26
    }
   },
   {
