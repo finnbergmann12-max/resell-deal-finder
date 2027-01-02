@@ -1,6 +1,215 @@
 {
- "stand": "2027-01-02T07:38:38Z",
+ "stand": "2027-01-02T07:51:53Z",
  "meldungen": [
+  {
+   "key": "2fbf65ce5f379b:NVDA",
+   "ticker": "NVDA",
+   "titel": "Nvidia Aktie: Kreditrating rutscht auf AA−!",
+   "titel_original": "Nvidia Aktie: Kreditrating rutscht auf AA−!",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeUF4NUVIMF9XbDhNOFNOMDJOMEhIVXNSY2k1bHpHUnBaZnVHN1RfNE80cmY1VlU2cmE3cUtwNTY2NUlvZGlsN2JXS1pwR2FFWjM5Z01YX21pQW5tSHZxZ1pqaUFLLXNuVnJTdWUwTUZGQk0yZ2dCYjNqby04RWt6UjV5cmZtNFVLS2pPWXNMc2dEVE5aNGxF?oc=5",
+   "quelle": "Börse Express",
+   "zeit": "2027-01-02T07:49:03Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Nvidia Aktie: Kreditrating rutscht auf AA−!",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-02T07:51:47Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": 0.49,
+    "streuung": 1.37,
+    "treffer": null,
+    "mittel_3d": 0.9,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    0.9
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 134.85,
+    "markt_start": 431.04,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "bb86e6c1306b6e:AAPL",
+   "ticker": "AAPL",
+   "titel": "Vanguard-ETF: Fast die Hälfte steckt in Apple, Nvidia und Microsoft",
+   "titel_original": "Vanguard-ETF: Fast die Hälfte steckt in Apple, Nvidia und Microsoft",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTDI2RWR3ZjZyZ2tEaFNVTjAyMFVRQTJod0VmN29jN004dm8wNjR4TmtQRzMxR1hXZlBjNVN5QXptQmRhMHBlV0V3ZTZtbzFZeFVyWkdtUEFYZVFPcVhGaXh2RUwydGdPeXBIdWxGTUVDMi00a3BrYkdTZ3NUeDRlVWRWVnVGZnJUZEdyWnAzVGtqUFk?oc=5",
+   "quelle": "aktien.news",
+   "zeit": "2027-01-02T07:34:43Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Vanguard-ETF: Fast die Hälfte steckt in Apple, Nvidia und Microsoft",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-02T07:51:47Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": 1.01,
+    "streuung": 1.15,
+    "treffer": null,
+    "mittel_3d": 1.64,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.2,
+    1.0
+   ],
+   "reaktion": {
+    "vergleich": "XLK",
+    "start": 337.33,
+    "markt_start": 162.99,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "bb86e6c1306b6e:NVDA",
+   "ticker": "NVDA",
+   "titel": "Vanguard-ETF: Fast die Hälfte steckt in Apple, Nvidia und Microsoft",
+   "titel_original": "Vanguard-ETF: Fast die Hälfte steckt in Apple, Nvidia und Microsoft",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTDI2RWR3ZjZyZ2tEaFNVTjAyMFVRQTJod0VmN29jN004dm8wNjR4TmtQRzMxR1hXZlBjNVN5QXptQmRhMHBlV0V3ZTZtbzFZeFVyWkdtUEFYZVFPcVhGaXh2RUwydGdPeXBIdWxGTUVDMi00a3BrYkdTZ3NUeDRlVWRWVnVGZnJUZEdyWnAzVGtqUFk?oc=5",
+   "quelle": "aktien.news",
+   "zeit": "2027-01-02T07:34:43Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Vanguard-ETF: Fast die Hälfte steckt in Apple, Nvidia und Microsoft",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-02T07:51:47Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": 0.49,
+    "streuung": 1.37,
+    "treffer": null,
+    "mittel_3d": 0.9,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    0.9
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 134.85,
+    "markt_start": 431.04,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "bb86e6c1306b6e:NBIS",
+   "ticker": "NBIS",
+   "titel": "Vanguard-ETF: Fast die Hälfte steckt in Apple, Nvidia und Microsoft",
+   "titel_original": "Vanguard-ETF: Fast die Hälfte steckt in Apple, Nvidia und Microsoft",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTDI2RWR3ZjZyZ2tEaFNVTjAyMFVRQTJod0VmN29jN004dm8wNjR4TmtQRzMxR1hXZlBjNVN5QXptQmRhMHBlV0V3ZTZtbzFZeFVyWkdtUEFYZVFPcVhGaXh2RUwydGdPeXBIdWxGTUVDMi00a3BrYkdTZ3NUeDRlVWRWVnVGZnJUZEdyWnAzVGtqUFk?oc=5",
+   "quelle": "aktien.news",
+   "zeit": "2027-01-02T07:34:43Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Vanguard-ETF: Fast die Hälfte steckt in Apple, Nvidia und Microsoft",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-02T07:51:47Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": -2.08,
+    "streuung": 1.57,
+    "treffer": null,
+    "mittel_3d": -4.04,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.6,
+    -0.0
+   ],
+   "reaktion": {
+    "vergleich": "CRWV,SMH",
+    "start": 85.94,
+    "markt_start": 149.0930340425065,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "8f5f957c27ad6c:AAPL",
+   "ticker": "AAPL",
+   "titel": "Can Apple stock drift higher without a clear trend for NASDAQ:AAPL by chanceuponatrade",
+   "titel_original": "Can Apple stock drift higher without a clear trend for NASDAQ:AAPL by chanceuponatrade",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZ1Y3d1FBZTVmaERKcE5pWTQ0YVpvSVNiTGh2clhqNGdURDV0SDdmbHR4UEhhTi1GZ3ZNaHNURUNLaDVXNDBXOFZyYVJ1UU9QQWZNdncxZUk2SmVjZTBNUGEtUktNUWZEay1WYjVsV2N0THQ2OGsxOXp0YjdldnMyMkRNWEF2Vm9HUWg1NXFtdkVhZTVtbnA2NnNIcUFZa1RY?oc=5",
+   "quelle": "TradingView",
+   "zeit": "2027-01-02T07:30:28Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Can Apple stock drift higher without a clear trend for NASDAQ:AAPL by chanceuponatrade",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-02T07:51:47Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": 1.01,
+    "streuung": 1.15,
+    "treffer": null,
+    "mittel_3d": 1.64,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.2,
+    1.0
+   ],
+   "reaktion": {
+    "vergleich": "XLK",
+    "start": 337.33,
+    "markt_start": 162.99,
+    "seit": 0.0
+   }
+  },
   {
    "key": "5f3fdf57893ce7:AAPL",
    "ticker": "AAPL",
