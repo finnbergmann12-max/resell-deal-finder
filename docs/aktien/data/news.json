@@ -1,6 +1,47 @@
 {
- "stand": "2027-01-02T14:53:11Z",
+ "stand": "2027-01-02T15:08:15Z",
  "meldungen": [
+  {
+   "key": "05052319675694:NVDA",
+   "ticker": "NVDA",
+   "titel": "Die NVIDIA-Aktie zieht an: Dieser Faktor macht Anleger bullish",
+   "titel_original": "Die NVIDIA-Aktie zieht an: Dieser Faktor macht Anleger bullish",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQemVONHJLZF9fZ2h2eUpROU5GVEl3czFGelVlNHNKb1Ytb0NzSVJSamR6WWVqMTdaYi1HN2hsWm9yVTJBYVYtcUFkdzliX1F2Z2NneTVGYmdSaWFpWURNakYwWktjWWh6Z05jeXBnSUxTckctUEtIMDREVkNualFGcHEzaXpUQmdYYXRYY2t3MDZrYzdPZTJpZFBhZUE2WjhjOWRjdEtMRQ?oc=5",
+   "quelle": "wallstreetONLINE",
+   "zeit": "2027-01-02T15:00:00Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Die NVIDIA-Aktie zieht an: Dieser Faktor macht Anleger bullish",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-02T15:08:10Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": 0.49,
+    "streuung": 1.37,
+    "treffer": null,
+    "mittel_3d": 0.9,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    0.9
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 134.85,
+    "markt_start": 431.04,
+    "seit": 0.0
+   }
+  },
   {
    "key": "d5868a1def3e0c:NVDA",
    "ticker": "NVDA",
@@ -4692,6 +4733,135 @@
     "vergleich": "SMH",
     "start": 134.85,
     "markt_start": 431.04,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "48bed5949c02bb:IONQ",
+   "ticker": "IONQ",
+   "titel": "IBM Jan 2027 245.000 call (IBM270122C00245000) stock price, news, quote and history",
+   "titel_original": "IBM Jan 2027 245.000 call (IBM270122C00245000) stock price, news, quote and history",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBSRVdEc04xc0xmM2tneENUSHhmR1VWa2lTdHRjTFVSN2Nsb1ZOUlVwZjJZQ0NVV3NPMFpsaXhpYW1tMHFqTnhNc2k5WFdvT0xFZUtaVkdPS1RRR05RSkltNTVFeXk?oc=5",
+   "quelle": "Yahoo Finance Australia",
+   "zeit": "2027-01-02T10:00:45Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM Jan 2027 245.000 call (IBM270122C00245000) stock price, news, quote and history",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-02T15:08:10Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": 1.31,
+    "streuung": 3.1,
+    "treffer": null,
+    "mittel_3d": 2.52,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.0,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "QBTS,RGTI",
+    "start": 32.49,
+    "markt_start": 9.146310731655687,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "48bed5949c02bb:QBTS",
+   "ticker": "QBTS",
+   "titel": "IBM Jan 2027 245.000 call (IBM270122C00245000) stock price, news, quote and history",
+   "titel_original": "IBM Jan 2027 245.000 call (IBM270122C00245000) stock price, news, quote and history",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBSRVdEc04xc0xmM2tneENUSHhmR1VWa2lTdHRjTFVSN2Nsb1ZOUlVwZjJZQ0NVV3NPMFpsaXhpYW1tMHFqTnhNc2k5WFdvT0xFZUtaVkdPS1RRR05RSkltNTVFeXk?oc=5",
+   "quelle": "Yahoo Finance Australia",
+   "zeit": "2027-01-02T10:00:45Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM Jan 2027 245.000 call (IBM270122C00245000) stock price, news, quote and history",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-02T15:08:10Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 14,
+    "mittel": 0.18,
+    "streuung": 3.07,
+    "treffer": null,
+    "mittel_3d": 0.3,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.5,
+    1.6
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,RGTI",
+    "start": 8.45,
+    "markt_start": 17.93463130370959,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "48bed5949c02bb:RGTI",
+   "ticker": "RGTI",
+   "titel": "IBM Jan 2027 245.000 call (IBM270122C00245000) stock price, news, quote and history",
+   "titel_original": "IBM Jan 2027 245.000 call (IBM270122C00245000) stock price, news, quote and history",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBSRVdEc04xc0xmM2tneENUSHhmR1VWa2lTdHRjTFVSN2Nsb1ZOUlVwZjJZQ0NVV3NPMFpsaXhpYW1tMHFqTnhNc2k5WFdvT0xFZUtaVkdPS1RRR05RSkltNTVFeXk?oc=5",
+   "quelle": "Yahoo Finance Australia",
+   "zeit": "2027-01-02T10:00:45Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM Jan 2027 245.000 call (IBM270122C00245000) stock price, news, quote and history",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-02T15:08:10Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": -1.12,
+    "streuung": 1.36,
+    "treffer": null,
+    "mittel_3d": -2.76,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.1,
+    0.2
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,QBTS",
+    "start": 9.9,
+    "markt_start": 16.569263713273443,
     "seit": 0.0
    }
   },
@@ -34339,6 +34509,47 @@
    }
   },
   {
+   "key": "5ad19da41bbae5:IONQ",
+   "ticker": "IONQ",
+   "titel": "Why Are Nasdaq, Dow Futures Falling Premarket? MU, TSM, APLD, IONQ, HOOD, BULL, SLS In Focus",
+   "titel_original": "Why Are Nasdaq, Dow Futures Falling Premarket? MU, TSM, APLD, IONQ, HOOD, BULL, SLS In Focus",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNaUVXaWMwOGlJeTdwZE1GLVdvZUowUGR6T1phb2ZNZlhod0VXeUdFZFlfazdNeUVadjZtam1UVHJRbFBRaVQ5RnRpMHhtNDJScWhoNG9aRWdYemVZcFUtcmJYOUE2TWpkZ1ZJMF80ckVPdGx6bkF4ZkFobTdLbm00S2lGMGplTnc3MTVzbk1PNi1xaVkyVzZpSVFHTmNPX1oxdkt5cnM0YXNUMVlBSERZRUVZbFQ0WUlRNmxLUVlQaUtFT0lXSEhFOTEyVWpCYk5oYmxTbXZLOWd0ODd0SHdzR1Z3?oc=5",
+   "quelle": "Stocktwits",
+   "zeit": "2027-01-01T07:17:54Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Why Are Nasdaq, Dow Futures Falling Premarket? MU, TSM, APLD, IONQ, HOOD, BULL, SLS In Focus",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-02T15:08:10Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": 1.31,
+    "streuung": 3.1,
+    "treffer": null,
+    "mittel_3d": 2.52,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.0,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "QBTS,RGTI",
+    "start": 32.49,
+    "markt_start": 9.146310731655687,
+    "seit": 0.0
+   }
+  },
+  {
    "key": "4e9b8ee76358fa:NVDA",
    "ticker": "NVDA",
    "titel": "Microsoft may have the strongest case to buy CoreWeave's $94B in capacity",
@@ -49407,6 +49618,147 @@
     "seit": 0.9,
     "1h": 0.99,
     "1h_b": 0.33
+   }
+  },
+  {
+   "key": "6d62d8c6aef08b:IONQ",
+   "ticker": "IONQ",
+   "titel": "IBM Jan 2027 290.000 call (IBM270129C00290000) Stock Price, News, Quote & History",
+   "titel_original": "IBM Jan 2027 290.000 call (IBM270129C00290000) Stock Price, News, Quote & History",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1Va1Z1a2tNX2RhcDVXbTFaRVMtWFRmbDREeVF3RGdUa05rYUJFX2IwbFZfOW9lSGRyalZDdXk5RVN2R0k4eDNWSTRYdjBlZDlkZzBmcnN3WWNqNVVFMnBHSDFGN1g?oc=5",
+   "quelle": "Yahoo! Finance Canada",
+   "zeit": "2026-12-31T19:42:57Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM Jan 2027 290.000 call (IBM270129C00290000) Stock Price, News, Quote & History",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-02T15:08:10Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": 1.31,
+    "streuung": 3.1,
+    "treffer": null,
+    "mittel_3d": 2.52,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.0,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "QBTS,RGTI",
+    "start": 32.585,
+    "markt_start": 9.05396901916502,
+    "15m": -0.08,
+    "15m_b": -0.95,
+    "1h": -0.38,
+    "1h_b": -1.31,
+    "seit": -0.29
+   }
+  },
+  {
+   "key": "6d62d8c6aef08b:QBTS",
+   "ticker": "QBTS",
+   "titel": "IBM Jan 2027 290.000 call (IBM270129C00290000) Stock Price, News, Quote & History",
+   "titel_original": "IBM Jan 2027 290.000 call (IBM270129C00290000) Stock Price, News, Quote & History",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1Va1Z1a2tNX2RhcDVXbTFaRVMtWFRmbDREeVF3RGdUa05rYUJFX2IwbFZfOW9lSGRyalZDdXk5RVN2R0k4eDNWSTRYdjBlZDlkZzBmcnN3WWNqNVVFMnBHSDFGN1g?oc=5",
+   "quelle": "Yahoo! Finance Canada",
+   "zeit": "2026-12-31T19:42:57Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM Jan 2027 290.000 call (IBM270129C00290000) Stock Price, News, Quote & History",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-02T15:08:10Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 14,
+    "mittel": 0.18,
+    "streuung": 3.07,
+    "treffer": null,
+    "mittel_3d": 0.3,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.5,
+    1.6
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,RGTI",
+    "start": 8.369,
+    "markt_start": 17.865331650993777,
+    "15m": 0.73,
+    "15m_b": 0.26,
+    "1h": 0.79,
+    "1h_b": 0.45,
+    "seit": 0.97
+   }
+  },
+  {
+   "key": "6d62d8c6aef08b:RGTI",
+   "ticker": "RGTI",
+   "titel": "IBM Jan 2027 290.000 call (IBM270129C00290000) Stock Price, News, Quote & History",
+   "titel_original": "IBM Jan 2027 290.000 call (IBM270129C00290000) Stock Price, News, Quote & History",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1Va1Z1a2tNX2RhcDVXbTFaRVMtWFRmbDREeVF3RGdUa05rYUJFX2IwbFZfOW9lSGRyalZDdXk5RVN2R0k4eDNWSTRYdjBlZDlkZzBmcnN3WWNqNVVFMnBHSDFGN1g?oc=5",
+   "quelle": "Yahoo! Finance Canada",
+   "zeit": "2026-12-31T19:42:57Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM Jan 2027 290.000 call (IBM270129C00290000) Stock Price, News, Quote & History",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-02T15:08:10Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": -1.12,
+    "streuung": 1.36,
+    "treffer": null,
+    "mittel_3d": -2.76,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.1,
+    0.2
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,QBTS",
+    "start": 9.795,
+    "markt_start": 16.513747757550373,
+    "15m": 1.02,
+    "15m_b": 0.69,
+    "1h": 1.07,
+    "1h_b": 0.87,
+    "seit": 1.07
    }
   },
   {
