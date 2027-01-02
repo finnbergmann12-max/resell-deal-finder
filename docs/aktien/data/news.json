@@ -1,5 +1,5 @@
 {
- "stand": "2027-01-02T01:35:48Z",
+ "stand": "2027-01-02T01:50:54Z",
  "meldungen": [
   {
    "key": "2df20ed886294f:NVDA",
@@ -237,6 +237,49 @@
    "sicherheit": 0.15,
    "methode": "regel",
    "gefunden": "2027-01-02T01:21:16Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": 0.49,
+    "streuung": 1.37,
+    "treffer": null,
+    "mittel_3d": 0.9,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    0.9
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 134.85,
+    "markt_start": 431.04,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "469ed0c3058975:NVDA",
+   "ticker": "NVDA",
+   "titel": "South Korea's SK Hynix CEO Kwak Noh-jung Says Change Must Outpace AI, Sets Three Priorities for 2027",
+   "titel_original": "South Korea's SK Hynix CEO Kwak Noh-jung Says Change Must Outpace AI, Sets Three Priorities for 2027",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5IdmtnUHhzeGUwUWxVT09jWHFuVHB2bm5qbjhmYndtWFhrSkhXOHBnQmEzUzBBUUQ1NGk3b3ZMekFoM1l6c3VXbnM1b0JtMk50Qk1oZHpnaUI0NlZuQllNQkpEdkhCTV81LXEyTm9yMWo1bmJUY2c?oc=5",
+   "quelle": "BigGo Finance",
+   "zeit": "2027-01-02T00:55:00Z",
+   "via": "sk-hynix",
+   "via_name": "SK Hynix",
+   "knoten": [
+    "sk-hynix"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "South Korea's SK Hynix CEO Kwak Noh-jung Says Change Must Outpace AI, Sets Three Priorities for 2027",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-02T01:50:51Z",
    "verlaesslich": "unklar",
    "erfahrung": {
     "n": 13,
@@ -1030,6 +1073,135 @@
     "vergleich": "CRWV,SMH",
     "start": 85.94,
     "markt_start": 149.0930340425065,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "a0af0ef2c4a7bb:IONQ",
+   "ticker": "IONQ",
+   "titel": "IBM Jan 2027 175.000 put (IBM270122P00175000) Seasonal Returns Chart",
+   "titel_original": "IBM Jan 2027 175.000 put (IBM270122P00175000) Seasonal Returns Chart",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9hV25Well0TWR0MUFUNkVrRGN2RjUyMmVqQ1hMNUQ4NXVWTkVNT1VnYmI4UFg0NHBFdnNZd0pxN29OZU5GSXVzd0t2QlRjclFNbUFUdDV6MGRra0pjY21obDhVQ0paTmRDVmxNeEVaV0FLUWdW?oc=5",
+   "quelle": "Yahoo! Finance Canada",
+   "zeit": "2027-01-01T23:39:11Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM Jan 2027 175.000 put (IBM270122P00175000) Seasonal Returns Chart",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-02T01:50:51Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": 1.31,
+    "streuung": 3.1,
+    "treffer": null,
+    "mittel_3d": 2.52,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.0,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "QBTS,RGTI",
+    "start": 32.49,
+    "markt_start": 9.146310731655687,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "a0af0ef2c4a7bb:QBTS",
+   "ticker": "QBTS",
+   "titel": "IBM Jan 2027 175.000 put (IBM270122P00175000) Seasonal Returns Chart",
+   "titel_original": "IBM Jan 2027 175.000 put (IBM270122P00175000) Seasonal Returns Chart",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9hV25Well0TWR0MUFUNkVrRGN2RjUyMmVqQ1hMNUQ4NXVWTkVNT1VnYmI4UFg0NHBFdnNZd0pxN29OZU5GSXVzd0t2QlRjclFNbUFUdDV6MGRra0pjY21obDhVQ0paTmRDVmxNeEVaV0FLUWdW?oc=5",
+   "quelle": "Yahoo! Finance Canada",
+   "zeit": "2027-01-01T23:39:11Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM Jan 2027 175.000 put (IBM270122P00175000) Seasonal Returns Chart",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-02T01:50:51Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 14,
+    "mittel": 0.18,
+    "streuung": 3.07,
+    "treffer": null,
+    "mittel_3d": 0.3,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.5,
+    1.6
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,RGTI",
+    "start": 8.45,
+    "markt_start": 17.93463130370959,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "a0af0ef2c4a7bb:RGTI",
+   "ticker": "RGTI",
+   "titel": "IBM Jan 2027 175.000 put (IBM270122P00175000) Seasonal Returns Chart",
+   "titel_original": "IBM Jan 2027 175.000 put (IBM270122P00175000) Seasonal Returns Chart",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9hV25Well0TWR0MUFUNkVrRGN2RjUyMmVqQ1hMNUQ4NXVWTkVNT1VnYmI4UFg0NHBFdnNZd0pxN29OZU5GSXVzd0t2QlRjclFNbUFUdDV6MGRra0pjY21obDhVQ0paTmRDVmxNeEVaV0FLUWdW?oc=5",
+   "quelle": "Yahoo! Finance Canada",
+   "zeit": "2027-01-01T23:39:11Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM Jan 2027 175.000 put (IBM270122P00175000) Seasonal Returns Chart",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-02T01:50:51Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": -1.12,
+    "streuung": 1.36,
+    "treffer": null,
+    "mittel_3d": -2.76,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.1,
+    0.2
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,QBTS",
+    "start": 9.9,
+    "markt_start": 16.569263713273443,
     "seit": 0.0
    }
   },
@@ -1886,6 +2058,135 @@
    }
   },
   {
+   "key": "97a6ac93a6acf4:IONQ",
+   "ticker": "IONQ",
+   "titel": "IBM May 2027 315.000 put (IBM270521P00315000) interactive stock chart",
+   "titel_original": "IBM May 2027 315.000 put (IBM270521P00315000) interactive stock chart",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBsbWR5dHJfTGwzSmtMLW9HREFkQzRNXzRtYzJVUFlLWjBzcm9nckNoWkVtRUwzYm9tODRoUzlrS1M0V1RCTnFEMjFIa3dNQUJSVlVUUXl5T3FCc1gtQVhSMEp4Qi1jTGwyM0lqaw?oc=5",
+   "quelle": "Yahoo Finance UK",
+   "zeit": "2027-01-01T21:39:34Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM May 2027 315.000 put (IBM270521P00315000) interactive stock chart",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-02T01:50:51Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": 1.31,
+    "streuung": 3.1,
+    "treffer": null,
+    "mittel_3d": 2.52,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.0,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "QBTS,RGTI",
+    "start": 32.49,
+    "markt_start": 9.146310731655687,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "97a6ac93a6acf4:QBTS",
+   "ticker": "QBTS",
+   "titel": "IBM May 2027 315.000 put (IBM270521P00315000) interactive stock chart",
+   "titel_original": "IBM May 2027 315.000 put (IBM270521P00315000) interactive stock chart",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBsbWR5dHJfTGwzSmtMLW9HREFkQzRNXzRtYzJVUFlLWjBzcm9nckNoWkVtRUwzYm9tODRoUzlrS1M0V1RCTnFEMjFIa3dNQUJSVlVUUXl5T3FCc1gtQVhSMEp4Qi1jTGwyM0lqaw?oc=5",
+   "quelle": "Yahoo Finance UK",
+   "zeit": "2027-01-01T21:39:34Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM May 2027 315.000 put (IBM270521P00315000) interactive stock chart",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-02T01:50:51Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 14,
+    "mittel": 0.18,
+    "streuung": 3.07,
+    "treffer": null,
+    "mittel_3d": 0.3,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.5,
+    1.6
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,RGTI",
+    "start": 8.45,
+    "markt_start": 17.93463130370959,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "97a6ac93a6acf4:RGTI",
+   "ticker": "RGTI",
+   "titel": "IBM May 2027 315.000 put (IBM270521P00315000) interactive stock chart",
+   "titel_original": "IBM May 2027 315.000 put (IBM270521P00315000) interactive stock chart",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBsbWR5dHJfTGwzSmtMLW9HREFkQzRNXzRtYzJVUFlLWjBzcm9nckNoWkVtRUwzYm9tODRoUzlrS1M0V1RCTnFEMjFIa3dNQUJSVlVUUXl5T3FCc1gtQVhSMEp4Qi1jTGwyM0lqaw?oc=5",
+   "quelle": "Yahoo Finance UK",
+   "zeit": "2027-01-01T21:39:34Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM May 2027 315.000 put (IBM270521P00315000) interactive stock chart",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-02T01:50:51Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": -1.12,
+    "streuung": 1.36,
+    "treffer": null,
+    "mittel_3d": -2.76,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.1,
+    0.2
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,QBTS",
+    "start": 9.9,
+    "markt_start": 16.569263713273443,
+    "seit": 0.0
+   }
+  },
+  {
    "key": "60de2cdcae56a6:NVDA",
    "ticker": "NVDA",
    "titel": "Nvidia Stock Is Down 44% from Its High. Dan Ives Thinks Investors Are Getting AI Wrong",
@@ -2438,6 +2739,92 @@
     "vergleich": "QBTS,RGTI",
     "start": 32.49,
     "markt_start": 9.146310731655687,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "b92df60d53fc9b:NVDA",
+   "ticker": "NVDA",
+   "titel": "Patchy 1.65 schaltet Nutzungsberichte an Microsoft ab",
+   "titel_original": "Patchy 1.65 schaltet Nutzungsberichte an Microsoft ab",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE84bmwzVWktekNZQldTMFZCZ3ZUWDlsLWxZNXhRNE9ZOTNUcnBneHM4cTY0U25ZSVY3QnNTaVhTWXZTSHRwaXo3YnhOUy12Wk00Rkx2OWNWNVR1RHFMLVB1RGlqM2xwRG5hOTVpRjlndTZ1bGU3Wnlz?oc=5",
+   "quelle": "Netz Trends",
+   "zeit": "2027-01-01T21:08:00Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Patchy 1.65 schaltet Nutzungsberichte an Microsoft ab",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-02T01:50:51Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": 0.49,
+    "streuung": 1.37,
+    "treffer": null,
+    "mittel_3d": 0.9,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    0.9
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 134.85,
+    "markt_start": 431.04,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "b92df60d53fc9b:NBIS",
+   "ticker": "NBIS",
+   "titel": "Patchy 1.65 schaltet Nutzungsberichte an Microsoft ab",
+   "titel_original": "Patchy 1.65 schaltet Nutzungsberichte an Microsoft ab",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE84bmwzVWktekNZQldTMFZCZ3ZUWDlsLWxZNXhRNE9ZOTNUcnBneHM4cTY0U25ZSVY3QnNTaVhTWXZTSHRwaXo3YnhOUy12Wk00Rkx2OWNWNVR1RHFMLVB1RGlqM2xwRG5hOTVpRjlndTZ1bGU3Wnlz?oc=5",
+   "quelle": "Netz Trends",
+   "zeit": "2027-01-01T21:08:00Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Patchy 1.65 schaltet Nutzungsberichte an Microsoft ab",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-02T01:50:51Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": -2.08,
+    "streuung": 1.57,
+    "treffer": null,
+    "mittel_3d": -4.04,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.6,
+    -0.0
+   ],
+   "reaktion": {
+    "vergleich": "CRWV,SMH",
+    "start": 85.94,
+    "markt_start": 149.0930340425065,
     "seit": 0.0
    }
   },
