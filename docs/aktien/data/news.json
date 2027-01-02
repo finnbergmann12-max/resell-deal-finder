@@ -1,6 +1,47 @@
 {
- "stand": "2027-01-02T02:50:38Z",
+ "stand": "2027-01-02T03:06:04Z",
  "meldungen": [
+  {
+   "key": "a8c4d872d30217:NVDA",
+   "ticker": "NVDA",
+   "titel": "Nvidia Is Down 28% for 2026. Here's What History Says About the Year After a Down Year. (Hint: It's a Smart Time to Buy)",
+   "titel_original": "Nvidia Is Down 28% for 2026. Here's What History Says About the Year After a Down Year. (Hint: It's a Smart Time to Buy)",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZ2RtbEVPLXV0VnRRbVdoVXZ6T0JTTGxLVTNKQW5hMlRNQ0tXVHZmUDdrV0F5cDB1ZVdzZk5tYngydVFwTllUUmZ6eXBHN1JXYnBPX0FlMGNJRVpUbEttMlRVb19NZ1dvTDlYR1BCWDZBYWNMa1dmLUF5S3hXNTBOSm81TGx5X1VTanlWT0h1M3FKdjFIRk03Zl9RRWJQWHRXUDAyQVFlaFk1NEVUMk9kekdEcTB2V3VtcVJQUkVPM1BscUtO?oc=5",
+   "quelle": "The Motley Fool",
+   "zeit": "2027-01-02T03:00:00Z",
+   "via": null,
+   "via_name": null,
+   "knoten": [],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "Nvidia Is Down 28% for 2026. Here's What History Says About the Year After a Down Year. (Hint: It's a Smart Time to Buy)",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-02T03:05:58Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": 0.49,
+    "streuung": 1.37,
+    "treffer": null,
+    "mittel_3d": 0.9,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -0.5,
+    0.9
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 134.85,
+    "markt_start": 431.04,
+    "seit": 0.0
+   }
+  },
   {
    "key": "dc3da19e64cda0:IONQ",
    "ticker": "IONQ",
@@ -383,6 +424,135 @@
     "vergleich": "SMH",
     "start": 134.85,
     "markt_start": 431.04,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "95a9bd6d3fb040:IONQ",
+   "ticker": "IONQ",
+   "titel": "PNB taps IBM to strengthen operational resilience and performance with core banking modernization",
+   "titel_original": "PNB taps IBM to strengthen operational resilience and performance with core banking modernization",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOTVpDOXc3QnJJN2t3S2FzY0RTa2dlR3dHWHNsNDdROXFBUmZpemRwakJOZm4xaGJiVWRYdEJHQUxOdnQ3UU0wMTE5ZFlnTzBPcUZ3M0ZjS2NNSXBkTlpfU0djMTFiMUJsQjEzTGZMZ0E2NkF5bllXQTlmdVROblZHUzU4XzVhWURCSUxRTElKZVlTZloxZU5sS1FEdDZlQVYwbUt3YUdfaVN3MjhNZDRoVnpWWmcySWZZbktvVEdmYmF4SFlMZWpnaGVkYWpKR1E?oc=5",
+   "quelle": "Manila Standard",
+   "zeit": "2027-01-02T01:21:22Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "PNB taps IBM to strengthen operational resilience and performance with core banking modernization",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-02T03:05:58Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": 1.31,
+    "streuung": 3.1,
+    "treffer": null,
+    "mittel_3d": 2.52,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.0,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "QBTS,RGTI",
+    "start": 32.49,
+    "markt_start": 9.146310731655687,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "95a9bd6d3fb040:QBTS",
+   "ticker": "QBTS",
+   "titel": "PNB taps IBM to strengthen operational resilience and performance with core banking modernization",
+   "titel_original": "PNB taps IBM to strengthen operational resilience and performance with core banking modernization",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOTVpDOXc3QnJJN2t3S2FzY0RTa2dlR3dHWHNsNDdROXFBUmZpemRwakJOZm4xaGJiVWRYdEJHQUxOdnQ3UU0wMTE5ZFlnTzBPcUZ3M0ZjS2NNSXBkTlpfU0djMTFiMUJsQjEzTGZMZ0E2NkF5bllXQTlmdVROblZHUzU4XzVhWURCSUxRTElKZVlTZloxZU5sS1FEdDZlQVYwbUt3YUdfaVN3MjhNZDRoVnpWWmcySWZZbktvVEdmYmF4SFlMZWpnaGVkYWpKR1E?oc=5",
+   "quelle": "Manila Standard",
+   "zeit": "2027-01-02T01:21:22Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "PNB taps IBM to strengthen operational resilience and performance with core banking modernization",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-02T03:05:58Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 14,
+    "mittel": 0.18,
+    "streuung": 3.07,
+    "treffer": null,
+    "mittel_3d": 0.3,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.5,
+    1.6
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,RGTI",
+    "start": 8.45,
+    "markt_start": 17.93463130370959,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "95a9bd6d3fb040:RGTI",
+   "ticker": "RGTI",
+   "titel": "PNB taps IBM to strengthen operational resilience and performance with core banking modernization",
+   "titel_original": "PNB taps IBM to strengthen operational resilience and performance with core banking modernization",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOTVpDOXc3QnJJN2t3S2FzY0RTa2dlR3dHWHNsNDdROXFBUmZpemRwakJOZm4xaGJiVWRYdEJHQUxOdnQ3UU0wMTE5ZFlnTzBPcUZ3M0ZjS2NNSXBkTlpfU0djMTFiMUJsQjEzTGZMZ0E2NkF5bllXQTlmdVROblZHUzU4XzVhWURCSUxRTElKZVlTZloxZU5sS1FEdDZlQVYwbUt3YUdfaVN3MjhNZDRoVnpWWmcySWZZbktvVEdmYmF4SFlMZWpnaGVkYWpKR1E?oc=5",
+   "quelle": "Manila Standard",
+   "zeit": "2027-01-02T01:21:22Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "PNB taps IBM to strengthen operational resilience and performance with core banking modernization",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-02T03:05:58Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": -1.12,
+    "streuung": 1.36,
+    "treffer": null,
+    "mittel_3d": -2.76,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.1,
+    0.2
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,QBTS",
+    "start": 9.9,
+    "markt_start": 16.569263713273443,
     "seit": 0.0
    }
   },
@@ -5874,6 +6044,92 @@
     "vergleich": "XLK",
     "start": 337.33,
     "markt_start": 162.99,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "ec76a904ba610e:NVDA",
+   "ticker": "NVDA",
+   "titel": "Microsoft Launches MAI Cyber 2 Flash for Security",
+   "titel_original": "Microsoft Launches MAI Cyber 2 Flash for Security",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOREFpWFFNT0hCcklXUlJOVTN4blNBVXBZM0FwYjJhRUVuVE12dlp2SmVHTHFKcVNRWGdSai1zTzllUUoxdVlFSHFWZVctZFEyc20zb2c5OEJoU2FsalJ0eUR6cGVYUk1RZ2UtY3JfSUliNHBoM2h2M0xMT2k3T2JMQnE3bFhxTnJwTmVaVm9PMTRXczJMR1E?oc=5",
+   "quelle": "JournalArta",
+   "zeit": "2027-01-01T17:44:02Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "Microsoft Launches MAI Cyber 2 Flash for Security",
+   "wirkung": "Produktnachrichten beeinflussen die Umsatzerwartung.",
+   "sicherheit": 0.3,
+   "methode": "regel",
+   "gefunden": "2027-01-02T03:05:58Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 14,
+    "mittel": 0.74,
+    "streuung": 1.65,
+    "treffer": 0.57,
+    "mittel_3d": 1.56,
+    "ebene": "aktie",
+    "kategorie": "Produkt"
+   },
+   "erwartung": [
+    -0.5,
+    1.1
+   ],
+   "reaktion": {
+    "vergleich": "SMH",
+    "start": 134.85,
+    "markt_start": 431.04,
+    "seit": 0.0
+   }
+  },
+  {
+   "key": "ec76a904ba610e:NBIS",
+   "ticker": "NBIS",
+   "titel": "Microsoft Launches MAI Cyber 2 Flash for Security",
+   "titel_original": "Microsoft Launches MAI Cyber 2 Flash for Security",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOREFpWFFNT0hCcklXUlJOVTN4blNBVXBZM0FwYjJhRUVuVE12dlp2SmVHTHFKcVNRWGdSai1zTzllUUoxdVlFSHFWZVctZFEyc20zb2c5OEJoU2FsalJ0eUR6cGVYUk1RZ2UtY3JfSUliNHBoM2h2M0xMT2k3T2JMQnE3bFhxTnJwTmVaVm9PMTRXczJMR1E?oc=5",
+   "quelle": "JournalArta",
+   "zeit": "2027-01-01T17:44:02Z",
+   "via": "microsoft",
+   "via_name": "Microsoft",
+   "knoten": [
+    "microsoft"
+   ],
+   "stimmung": 1,
+   "wichtigkeit": 2,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Produkt",
+   "zusammenfassung": "Microsoft Launches MAI Cyber 2 Flash for Security",
+   "wirkung": "Produktnachrichten beeinflussen die Umsatzerwartung.",
+   "sicherheit": 0.3,
+   "methode": "regel",
+   "gefunden": "2027-01-02T03:05:58Z",
+   "verlaesslich": "mittel",
+   "erfahrung": {
+    "n": 15,
+    "mittel": -1.57,
+    "streuung": 2.14,
+    "treffer": 0.2,
+    "mittel_3d": -4.05,
+    "ebene": "aktie",
+    "kategorie": "Produkt"
+   },
+   "erwartung": [
+    -1.7,
+    0.4
+   ],
+   "reaktion": {
+    "vergleich": "CRWV,SMH",
+    "start": 85.94,
+    "markt_start": 149.0930340425065,
     "seit": 0.0
    }
   },
@@ -33856,6 +34112,141 @@
     "seit": -0.13,
     "15m": -0.41,
     "15m_b": -0.03
+   }
+  },
+  {
+   "key": "29e2d491d8556e:IONQ",
+   "ticker": "IONQ",
+   "titel": "IBM Jan 2027 175.000 put (IBM270122P00175000) Interactive Stock Chart - Yahoo Finance",
+   "titel_original": "IBM Jan 2027 175.000 put (IBM270122P00175000) Interactive Stock Chart - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9jb3FxMWRmTGZPQ1Y3aVZRVm9hcVhDT2Z0T1RheFNmU0IxVFBSNGw0cmhuc3dlY05SN3dpN1VEYjB6QlRfdkF2NGFOeV9fS3F4TXliMEozMnMyQ2U3ZUxaVzVIdHJMcWtWUEhQMQ?oc=5",
+   "quelle": "Yahoo! Finance Canada",
+   "zeit": "2026-12-31T20:22:28Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM Jan 2027 175.000 put (IBM270122P00175000) Interactive Stock Chart - Yahoo Finance",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-02T03:05:58Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": 1.31,
+    "streuung": 3.1,
+    "treffer": null,
+    "mittel_3d": 2.52,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.0,
+    2.1
+   ],
+   "reaktion": {
+    "vergleich": "QBTS,RGTI",
+    "start": 32.75,
+    "markt_start": 9.197980756666107,
+    "15m": -0.89,
+    "15m_b": -0.24,
+    "seit": -0.79
+   }
+  },
+  {
+   "key": "29e2d491d8556e:QBTS",
+   "ticker": "QBTS",
+   "titel": "IBM Jan 2027 175.000 put (IBM270122P00175000) Interactive Stock Chart - Yahoo Finance",
+   "titel_original": "IBM Jan 2027 175.000 put (IBM270122P00175000) Interactive Stock Chart - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9jb3FxMWRmTGZPQ1Y3aVZRVm9hcVhDT2Z0T1RheFNmU0IxVFBSNGw0cmhuc3dlY05SN3dpN1VEYjB6QlRfdkF2NGFOeV9fS3F4TXliMEozMnMyQ2U3ZUxaVzVIdHJMcWtWUEhQMQ?oc=5",
+   "quelle": "Yahoo! Finance Canada",
+   "zeit": "2026-12-31T20:22:28Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM Jan 2027 175.000 put (IBM270122P00175000) Interactive Stock Chart - Yahoo Finance",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-02T03:05:58Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 14,
+    "mittel": 0.18,
+    "streuung": 3.07,
+    "treffer": null,
+    "mittel_3d": 0.3,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.5,
+    1.6
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,RGTI",
+    "start": 8.49,
+    "markt_start": 18.06526362940768,
+    "15m": -0.65,
+    "15m_b": 0.12,
+    "seit": -0.47
+   }
+  },
+  {
+   "key": "29e2d491d8556e:RGTI",
+   "ticker": "RGTI",
+   "titel": "IBM Jan 2027 175.000 put (IBM270122P00175000) Interactive Stock Chart - Yahoo Finance",
+   "titel_original": "IBM Jan 2027 175.000 put (IBM270122P00175000) Interactive Stock Chart - Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9jb3FxMWRmTGZPQ1Y3aVZRVm9hcVhDT2Z0T1RheFNmU0IxVFBSNGw0cmhuc3dlY05SN3dpN1VEYjB6QlRfdkF2NGFOeV9fS3F4TXliMEozMnMyQ2U3ZUxaVzVIdHJMcWtWUEhQMQ?oc=5",
+   "quelle": "Yahoo! Finance Canada",
+   "zeit": "2026-12-31T20:22:28Z",
+   "via": "ibm",
+   "via_name": "IBM",
+   "knoten": [
+    "ibm"
+   ],
+   "stimmung": 0,
+   "wichtigkeit": 1,
+   "zeitraum": "kurzfristig",
+   "kategorie": "Allgemein",
+   "zusammenfassung": "IBM Jan 2027 175.000 put (IBM270122P00175000) Interactive Stock Chart - Yahoo Finance",
+   "wirkung": "Keine eindeutigen Signale erkannt, vermutlich wenig Einfluss auf den Kurs.",
+   "sicherheit": 0.15,
+   "methode": "regel",
+   "gefunden": "2027-01-02T03:05:58Z",
+   "verlaesslich": "unklar",
+   "erfahrung": {
+    "n": 13,
+    "mittel": -1.12,
+    "streuung": 1.36,
+    "treffer": null,
+    "mittel_3d": -2.76,
+    "ebene": "aktie",
+    "kategorie": "Allgemein"
+   },
+   "erwartung": [
+    -1.1,
+    0.2
+   ],
+   "reaktion": {
+    "vergleich": "IONQ,QBTS",
+    "start": 9.965,
+    "markt_start": 16.674756370034316,
+    "15m": -0.65,
+    "15m_b": 0.12,
+    "seit": -0.65
    }
   },
   {
